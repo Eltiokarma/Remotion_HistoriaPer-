@@ -4074,6 +4074,36 @@
       }
     },
     {
+      "id": "tipografia-bloque2-2026-12-08",
+      "fase": "e1",
+      "titulo": "Tipografía del Ep. 1 · bloque 2: jerarquía y piso de lectura en pantalla",
+      "entregable": "Ficha (título tam·1,2; cuerpo y sub al nivel 3), tira (sub al cuerpo del texto), acta (cuatro cuerpos, cifras alineadas en el nombre), aviso del comprobador para cuerpo bajo 24 px de pantalla mientras se lee, y motor: la toma encuadra solo lo nombrado si el contexto lo deja bajo el piso, y se acerca a lo que hay que leer al volver de una foto. Ep. 1: avisos de cuerpo 21 → 12; mediana del cuerpo al entrar 26,1 → 30,2 px; piezas bajo 24 px 25 → 14. Falta: el repaso de alineación (los avisos de composición subieron de 102 a 120: casi alineadas 9 → 21) y 12 piezas en tomas fijas escritas a mano",
+      "estado": "en_curso",
+      "depende_de": [
+        "tipografia-bloque1-2026-12-08"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-08",
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/src/escenas/Riel/Escena.tsx",
+        "historia/src/components/expediente/Acta.tsx",
+        "historia/scripts/riel_compone.py",
+        "historia/scripts/riel_comprueba.py",
+        "historia/scripts/riel_motor.py",
+        "historia/videos/005-la-plata-y-el-mercurio/escenas.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor de la sesión"
+      }
+    },
+    {
       "id": "e2-nivel-ep1",
       "fase": "e2",
       "titulo": "Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md): riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones",

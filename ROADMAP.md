@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **118** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **118** · 🔄 en curso: **16** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -176,7 +176,7 @@ gantt
   Vista previa del Ep. 2 con la música v4 (720p, menos de 50 MB) :done, e2vistam4, 2026-12-05, 2d
 ```
 
-Sin fecha (31): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
+Sin fecha (32): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `tipografia-bloque2-2026-12-08` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
 
 ## Tareas
 
@@ -703,6 +703,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-08
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [scripts/riel_motor.py](historia/scripts/riel_motor.py) · [expediente/Linea.tsx](historia/src/components/expediente/Linea.tsx) · [texto/Cifras.tsx](historia/src/components/texto/Cifras.tsx) · [Mesa/Escena.tsx](historia/src/escenas/Mesa/Escena.tsx) · [Riel/Escena.tsx](historia/src/escenas/Riel/Escena.tsx) · [005-la-plata-y-el-mercurio/animatic_escenas.py](historia/videos/005-la-plata-y-el-mercurio/animatic_escenas.py) · [005-la-plata-y-el-mercurio/escenas.json](historia/videos/005-la-plata-y-el-mercurio/escenas.json)
+- [ ] **Tipografía del Ep. 1 · bloque 2: jerarquía y piso de lectura en pantalla** `tipografia-bloque2-2026-12-08` — 🔄 en curso
+  - Entregable: Ficha (título tam·1,2; cuerpo y sub al nivel 3), tira (sub al cuerpo del texto), acta (cuatro cuerpos, cifras alineadas en el nombre), aviso del comprobador para cuerpo bajo 24 px de pantalla mientras se lee, y motor: la toma encuadra solo lo nombrado si el contexto lo deja bajo el piso, y se acerca a lo que hay que leer al volver de una foto. Ep. 1: avisos de cuerpo 21 → 12; mediana del cuerpo al entrar 26,1 → 30,2 px; piezas bajo 24 px 25 → 14. Falta: el repaso de alineación (los avisos de composición subieron de 102 a 120: casi alineadas 9 → 21) y 12 piezas en tomas fijas escritas a mano
+  - Depende de: `tipografia-bloque1-2026-12-08`
+  - Prevista: — · Real: 2026-12-08 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [Riel/Escena.tsx](historia/src/escenas/Riel/Escena.tsx) · [expediente/Acta.tsx](historia/src/components/expediente/Acta.tsx) · [scripts/riel_compone.py](historia/scripts/riel_compone.py) · [scripts/riel_comprueba.py](historia/scripts/riel_comprueba.py) · [scripts/riel_motor.py](historia/scripts/riel_motor.py) · [005-la-plata-y-el-mercurio/escenas.json](historia/videos/005-la-plata-y-el-mercurio/escenas.json)
 - [x] **Ep. 1, 0:36–1:02: auditoría de la cuenta del interino y propuesta con su proporción verdadera** `e1p-ep1-auditoria-cuenta` — ✅ hecho
   - Entregable: Auditoría con Block, Shaw y Mayer sobre 27 cuadros (uno por segundo) y muestra 22 del laboratorio: 150 montoncitos de un año de paga contra uno, sobre la voz real (12 s). No toca el episodio; se integra si Karma y Gerson la aprueban.
   - Prevista: — · Real: 2026-12-07
