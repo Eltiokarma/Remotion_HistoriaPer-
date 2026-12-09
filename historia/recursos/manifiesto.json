@@ -7176,9 +7176,74 @@
       "bytes": 1649608,
       "subido": "2026-11-29"
     },
+    "public/videos/001-el-hombre/imagenes/higgsfield/s04/lima-1955-2000.mp4": {
+      "sha256": "c7a4dae4a25d1bfa0ec518bf96f17e66f9f5e665d1d28723876111ed636844e9",
+      "bytes": 18487206,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/s04/lima-1955.png": {
+      "sha256": "72b52b97eafaf0a9bf1292d5fb983a51d12d86d0fe7a9a46a266cda02d2cdb09",
+      "bytes": 8490471,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/s04/lima-1968.png": {
+      "sha256": "d8f9fa969b0f4f07fa667ba4e5a76120d02e780b919920536988446302f426b5",
+      "bytes": 8704513,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/s04/lima-1980.png": {
+      "sha256": "001c23034723a881d876af2a2b7e78d68c070d1b73634cdfa64526fb0e0af593",
+      "bytes": 9446550,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/s04/lima-1992.png": {
+      "sha256": "c276b9184cd6eec4382facd739900964c1df91518e38860b43069af1c6ed6263",
+      "bytes": 8409439,
+      "subido": "2026-12-09"
+    },
     "public/videos/001-el-hombre/imagenes/higgsfield/v10/archivo-lima.png": {
       "sha256": "7c82f6faa549afab9a6a8cc32ac494633fdab1dd57d8a1bbe3cef10f2ab86a13",
       "bytes": 7794507,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/estudio-clip1-escritorio.mp4": {
+      "sha256": "c02bd382c7652e40fc13ff61bfff27ce25b50cea9c9a9951003c220a33273c8d",
+      "bytes": 36255019,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/estudio-clip2-ventana.mp4": {
+      "sha256": "dca40a1ef0df16544b8938827637751e39cf09ceee966c48afae50d9a691451d",
+      "bytes": 32463851,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/estudio-clip3-amanecer.mp4": {
+      "sha256": "93ccb5b4484454b24c5c737870edff6a17f3dfe40acedbf2de88004b2459ffcf",
+      "bytes": 15687671,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/estudio-k1-escritorio.png": {
+      "sha256": "9b6aae7967469ed20a296e49c93417a1b7b2f0eb82bc3f555dec460bc3f20cc7",
+      "bytes": 9009824,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/estudio-k2-mira.png": {
+      "sha256": "5d1bf0ca3bde45919212cb5814f4d63273ab684fa6cda494d6c208bb8ff7a04c",
+      "bytes": 6724385,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/estudio-k3-ventana.png": {
+      "sha256": "a737c5b6e0a2cba4fba0daccc4e3689c53dee1cb7604144d19ed62d36848b245",
+      "bytes": 6709383,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/estudio-k4-amanecer.png": {
+      "sha256": "36cf7057d672fbafb01de8889b2db1a21911ad069a831dfec6bb16bd48faa457",
+      "bytes": 5967251,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/estudio-quiroz.mp4": {
+      "sha256": "df1b09597f2f04b9246b615373f3fe28b0c3b5c029118cbc2307a58f483a165f",
+      "bytes": 19024731,
       "subido": "2026-12-09"
     },
     "public/videos/001-el-hombre/imagenes/higgsfield/v10/lima-1956.png": {
@@ -7204,6 +7269,36 @@
     "public/videos/001-el-hombre/imagenes/higgsfield/v10/puente-piscina-archivo.png": {
       "sha256": "1df6d92c854055434418d1afc4637babde23d5f454491a7eb2b889f92b1332eb",
       "bytes": 6042054,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/s03-1-pucp.png": {
+      "sha256": "d1a535a66a3136c32433bc3a614493ca9efa63bd5f94cb3481abc2765daeab67",
+      "bytes": 9816823,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/s03-2-casona.png": {
+      "sha256": "94b49effe7ccefc571d3edce2b33fd573ea403ace322641fe83eef2da63ded31",
+      "bytes": 11616998,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/s03-3-reforma.png": {
+      "sha256": "c2eb0288912bba3eeebacb2703297fce33f9a872e200802cdd713f28c1594c5c",
+      "bytes": 12826263,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/s03-4-talara.png": {
+      "sha256": "527fe156d5228301fe667a2c4d2951c6d7009f9a61911434e48878cc5bd20635",
+      "bytes": 10990949,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/s03-5-tanquetas.png": {
+      "sha256": "c92c3690d13bdd671595d804dafec706c0e4afef7f3c460ffe4e796b3907681c",
+      "bytes": 10521047,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/s03-6-palacio.png": {
+      "sha256": "e819d5dd3fabb01574de9a905907d9f632fbb496d8c30ffb19f0840685e0c207",
+      "bytes": 10675875,
       "subido": "2026-12-09"
     },
     "public/videos/001-el-hombre/imagenes/higgsfield/v9/lima-2000-transicion.mp4": {

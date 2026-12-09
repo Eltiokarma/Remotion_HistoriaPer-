@@ -1,5 +1,5 @@
 {
-"nota": "Inicio y fin de cada palabra en la toma de voz (voz/sNN.mp3), medidos con faster-whisper (modelo small, int8, CPU) el 2026-12-01 para la revisión P7. Las cifras vienen en dígitos porque así las transcribe whisper; los nombres propios pueden venir mal escritos (Brodell = Braudel).",
+"nota": "Inicio y fin de cada palabra en la toma de voz (voz/sNN.mp3), medidos con faster-whisper (modelo small, int8, CPU) el 2026-12-01 para la revisión P7. Las cifras vienen en dígitos porque así las transcribe whisper; los nombres propios pueden venir mal escritos (Brodell = Braudel). s03 se midió igual el 2026-12-09 (punto 7 de la revisión de Gerson).",
 "s00": [
 {
 "p": "Desde",
@@ -1002,6 +1002,433 @@
 "p": "serie.",
 "desde": 52.26,
 "hasta": 52.54
+}
+],
+"s03": [
+{
+"p": "En",
+"desde": 0.0,
+"hasta": 0.38
+},
+{
+"p": "1974",
+"desde": 0.38,
+"hasta": 1.32
+},
+{
+"p": "ingresa",
+"desde": 1.32,
+"hasta": 2.6
+},
+{
+"p": "a",
+"desde": 2.6,
+"hasta": 2.7
+},
+{
+"p": "la",
+"desde": 2.7,
+"hasta": 2.76
+},
+{
+"p": "Universidad",
+"desde": 2.76,
+"hasta": 3.3
+},
+{
+"p": "Católica,",
+"desde": 3.3,
+"hasta": 3.84
+},
+{
+"p": "entre",
+"desde": 4.22,
+"hasta": 4.42
+},
+{
+"p": "los",
+"desde": 4.42,
+"hasta": 4.58
+},
+{
+"p": "primeros",
+"desde": 4.58,
+"hasta": 5.04
+},
+{
+"p": "puestos.",
+"desde": 5.04,
+"hasta": 5.54
+},
+{
+"p": "Lo",
+"desde": 5.96,
+"hasta": 6.2
+},
+{
+"p": "hace",
+"desde": 6.2,
+"hasta": 6.46
+},
+{
+"p": "en",
+"desde": 6.46,
+"hasta": 6.76
+},
+{
+"p": "pleno",
+"desde": 6.76,
+"hasta": 7.16
+},
+{
+"p": "gobierno",
+"desde": 7.16,
+"hasta": 7.42
+},
+{
+"p": "militar",
+"desde": 7.42,
+"hasta": 8.02
+},
+{
+"p": "y",
+"desde": 8.02,
+"hasta": 8.64
+},
+{
+"p": "en",
+"desde": 8.64,
+"hasta": 8.8
+},
+{
+"p": "contra",
+"desde": 8.8,
+"hasta": 9.14
+},
+{
+"p": "de",
+"desde": 9.14,
+"hasta": 9.4
+},
+{
+"p": "él.",
+"desde": 9.4,
+"hasta": 9.58
+},
+{
+"p": "El",
+"desde": 10.68,
+"hasta": 10.84
+},
+{
+"p": "régimen",
+"desde": 10.84,
+"hasta": 11.18
+},
+{
+"p": "de",
+"desde": 11.18,
+"hasta": 11.36
+},
+{
+"p": "Velasco",
+"desde": 11.36,
+"hasta": 11.76
+},
+{
+"p": "prometía",
+"desde": 11.76,
+"hasta": 12.28
+},
+{
+"p": "un",
+"desde": 12.28,
+"hasta": 12.42
+},
+{
+"p": "país",
+"desde": 12.42,
+"hasta": 12.62
+},
+{
+"p": "nuevo,",
+"desde": 12.62,
+"hasta": 13.02
+},
+{
+"p": "reforma",
+"desde": 13.4,
+"hasta": 13.88
+},
+{
+"p": "agraria,",
+"desde": 13.88,
+"hasta": 14.34
+},
+{
+"p": "empresas",
+"desde": 14.6,
+"hasta": 14.9
+},
+{
+"p": "extranjeras",
+"desde": 14.9,
+"hasta": 15.5
+},
+{
+"p": "nacionalizadas,",
+"desde": 15.5,
+"hasta": 16.38
+},
+{
+"p": "el",
+"desde": 16.86,
+"hasta": 16.94
+},
+{
+"p": "fin",
+"desde": 16.94,
+"hasta": 17.22
+},
+{
+"p": "del",
+"desde": 17.22,
+"hasta": 17.42
+},
+{
+"p": "pasado",
+"desde": 17.42,
+"hasta": 17.74
+},
+{
+"p": "oligárquico.",
+"desde": 17.74,
+"hasta": 18.5
+},
+{
+"p": "Quiroz",
+"desde": 18.96,
+"hasta": 19.24
+},
+{
+"p": "militó",
+"desde": 19.24,
+"hasta": 19.58
+},
+{
+"p": "un",
+"desde": 19.58,
+"hasta": 19.7
+},
+{
+"p": "tiempo",
+"desde": 19.7,
+"hasta": 19.98
+},
+{
+"p": "en",
+"desde": 19.98,
+"hasta": 20.1
+},
+{
+"p": "un",
+"desde": 20.1,
+"hasta": 20.22
+},
+{
+"p": "pequeño",
+"desde": 20.22,
+"hasta": 20.46
+},
+{
+"p": "partido",
+"desde": 20.46,
+"hasta": 20.86
+},
+{
+"p": "trotsquista",
+"desde": 20.86,
+"hasta": 21.6
+},
+{
+"p": "que",
+"desde": 21.6,
+"hasta": 21.78
+},
+{
+"p": "lo",
+"desde": 21.78,
+"hasta": 21.9
+},
+{
+"p": "criticaba",
+"desde": 21.9,
+"hasta": 22.38
+},
+{
+"p": "con",
+"desde": 22.38,
+"hasta": 22.6
+},
+{
+"p": "dureza.",
+"desde": 22.6,
+"hasta": 23.0
+},
+{
+"p": "Para",
+"desde": 23.86,
+"hasta": 24.38
+},
+{
+"p": "un",
+"desde": 24.38,
+"hasta": 24.52
+},
+{
+"p": "estudiante",
+"desde": 24.52,
+"hasta": 25.02
+},
+{
+"p": "de",
+"desde": 25.02,
+"hasta": 25.2
+},
+{
+"p": "esa",
+"desde": 25.2,
+"hasta": 25.4
+},
+{
+"p": "época,",
+"desde": 25.4,
+"hasta": 25.72
+},
+{
+"p": "la",
+"desde": 26.12,
+"hasta": 26.18
+},
+{
+"p": "historia",
+"desde": 26.18,
+"hasta": 26.48
+},
+{
+"p": "no",
+"desde": 26.48,
+"hasta": 26.74
+},
+{
+"p": "era",
+"desde": 26.74,
+"hasta": 26.92
+},
+{
+"p": "un",
+"desde": 26.92,
+"hasta": 27.04
+},
+{
+"p": "curso",
+"desde": 27.04,
+"hasta": 27.26
+},
+{
+"p": "más,",
+"desde": 27.26,
+"hasta": 27.58
+},
+{
+"p": "era",
+"desde": 28.02,
+"hasta": 28.2
+},
+{
+"p": "la",
+"desde": 28.2,
+"hasta": 28.34
+},
+{
+"p": "manera",
+"desde": 28.34,
+"hasta": 28.62
+},
+{
+"p": "de",
+"desde": 28.62,
+"hasta": 28.82
+},
+{
+"p": "responder",
+"desde": 28.82,
+"hasta": 29.24
+},
+{
+"p": "una",
+"desde": 29.24,
+"hasta": 29.5
+},
+{
+"p": "pregunta.",
+"desde": 29.5,
+"hasta": 29.96
+},
+{
+"p": "¿El",
+"desde": 30.44,
+"hasta": 30.58
+},
+{
+"p": "país",
+"desde": 30.58,
+"hasta": 30.8
+},
+{
+"p": "estaba",
+"desde": 30.8,
+"hasta": 31.14
+},
+{
+"p": "cambiando",
+"desde": 31.14,
+"hasta": 31.68
+},
+{
+"p": "de",
+"desde": 31.68,
+"hasta": 31.84
+},
+{
+"p": "verdad",
+"desde": 31.84,
+"hasta": 32.08
+},
+{
+"p": "o",
+"desde": 32.08,
+"hasta": 32.66
+},
+{
+"p": "repetía",
+"desde": 32.66,
+"hasta": 33.2
+},
+{
+"p": "lo",
+"desde": 33.2,
+"hasta": 33.32
+},
+{
+"p": "de",
+"desde": 33.32,
+"hasta": 33.44
+},
+{
+"p": "siempre?",
+"desde": 33.44,
+"hasta": 33.8
 }
 ]
 }

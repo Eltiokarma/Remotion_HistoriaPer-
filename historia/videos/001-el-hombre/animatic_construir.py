@@ -190,30 +190,45 @@ s00["riel"] = riel(1820, en=0.3, sale=W(s, 4, "libro") - 0.3,
 riel_comprueba(s, s00["riel"])
 
 # ───────── s01 · Nueva York: las pruebas, el tiempo que queda, la muerte, el libro ─────────
+# Gerson, 2026-12-09 (revision_gerson_2026-12-09.md, punto 2): de 0 a «Murió» la escena es un solo video a cuadro completo.
+# Quiroz corrige las pruebas de noche, con una manta sobre la espalda y a la luz de la lámpara, sin que se le vea el rostro;
+# levanta la cabeza y la cámara va a la ventana: la ciudad a oscuras, las estrellas a la izquierda y el amanecer que gana el
+# cielo desde la derecha. El reflejo de su rostro en el vidrio lo quitó Gerson ese mismo día (el rostro no mantenía la
+# consistencia del personaje): el vidrio queda limpio y él nunca muestra la cara. Son tres clips encadenados por
+# su último cuadro (14 + 5 s) y un tercero de 6 s al que se llega con un fundido de 1 s (`estudio_video.py` los une y les
+# da el grado de la Mesa). La cámara de la Mesa no se
+# mueve: la del video ya tiene su motivo (va a donde él mira). El paso a la ventana cae en «para que pudiera terminar el
+# trabajo» y el amanecer, en «celebra el nacimiento de su hijo».
+# En pantalla, solo rótulos chicos en los carriles de abajo, cada uno con su palabra: el objeto de las pruebas y los
+# zapatitos salieron, para que nada compita con el video. Desde «Murió»: la mesa y el riel (punto 3), la fecha y el libro.
 s = "s01"
 mur = W(s, 6, "murió")
 sal = W(s, 7, "libro")
-g1 = [*vivo(H + "capas/estudio-sala.png", apaga=[{"en": 0, "nivel": 0.85, "dura": 0.01}, {"en": W(s, 3, "tiempo"), "nivel": 0.55, "dura": 4.0}], z=-0.4,
+V10 = H + "v10/"  # el video del estudio (Gerson, 2026-12-09)
+DUR_ESTUDIO = 25.21  # lo que mide estudio-quiroz.mp4 (ffprobe)
+g1 = [*vivo(H + "capas/estudio-sala.png", apaga=[{"en": 0, "nivel": 0.55, "dura": 0.01}], z=-0.4,
            luces=[(1450, 250, 90, "#ffd27a"), (1600, 330, 70, "#ffd27a"), (1530, 420, 80, "#ffd27a")],
-           extras=[img(H + "capas/estudio-escritorio.png", 1180, 800, 1250, 0, sombra=False, z=0.12,
-                       apaga=[{"en": 0, "nivel": 0.85, "dura": 0.01}, {"en": W(s, 3, "tiempo"), "nivel": 0.55, "dura": 4.0}]),
+           extras=[img(H + "capas/estudio-escritorio.png", 1180, 800, 1250, 0, sombra=False, z=0.12, apaga=[{"en": 0, "nivel": 0.55, "dura": 0.01}]),
                    {"tipo": "luz", "x": 1095, "y": 510, "w": 300, "color": "#ffe3a0", "en": 0, "entra": "corte", "opacidad": 0.5, "z": 0.12}]),
-      img(H + "obj-pruebas-imprenta.png", 640, 700, 620, W(s, 1, "pruebas"), entra="abajo", peso="pesado",
-          etiqueta=eti(["PRUEBAS DE IMPRENTA", "LA TRADUCCIÓN AL ESPAÑOL"], W(s, 2, "traducción"), "arriba", hasta=mur - 0.4)),
-      txt(["AGRADECIMIENTOS", "A SUS MÉDICOS"], 1250, 330, 460, W(s, 4, "médicos"), 30, "papel", "imprenta", sale=mur - 0.4, respaldo=True),
-      img(H + "obj-zapatitos.png", 1250, 560, 220, W(s, 5, "hijo"), entra="aparece", dura=1.0, sale=mur - 0.4, etiqueta=eti("EL NACIMIENTO DE SU HIJO", W(s, 5, "hijo") + 0.3, hasta=mur - 0.4)),
-      # cierre de s01 (revisión 2026-12-09, punto 3): con la muerte se vuelve a la mesa de madera y al riel de la serie; lo de
-      # antes (el estudio de Nueva York, 0:26–0:50) es el video de la otra conversación. La mesa entra encima, despacio
+      # el video tapa el estudio dibujado hasta que la mesa de «Murió» ya entró; se va debajo de ella
+      {"tipo": "video", "src": V10 + "estudio-quiroz.mp4", "x": 960, "y": 540, "w": 1920, "h": 1080, "bucle": DUR_ESTUDIO, "ritmo": 1,
+       "en": 0, "entra": "corte", "sombra": False, "sale": round(mur + 1.1, 2)},
+      # cierre de s01 (revisión 2026-12-09, punto 3): con «Murió» se vuelve a la mesa de madera y al riel de la serie (antes,
+      # un velo negro). La mesa entra encima del video, despacio, y el video se va debajo de ella
       img(G3 + "fondo-mesa-expediente.png", 960, 540, 2040, mur - 0.2, entra="aparece", dura=0.8, peso="solemne", sombra=False,
           apaga=[{"en": 0, "nivel": 0.5, "dura": 0.01}]),
       txt("ENERO DE 2013", 960, 540, 900, mur + 1.0, 44, "papel", "maquina", sale=sal - 0.6, respaldo=True),
       libro("historia", 960, 560, 380, sal, ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], "ALFONSO W. QUIROZ", entra="aparece", peso="solemne", dura=1.2,
           etiqueta=eti(["IEP · IDL · LIMA", "MAYO DE 2013"], sal + 0.6)),
       medallon(QUIROZ_B, 1450, 520, 260, W(s, 8, "hombre"), etiqueta=eti("ESE HOMBRE", W(s, 8, "hombre") + 0.2))]
-s01 = {"capas": g1, "camara": [{"en": 0.2, "dura": 9.0, "x": 900, "y": 600, "escala": 1.14, "peso": "solemne"},
-                               {"en": mur + 0.7, "dura": 0.01, "x": 960, "y": 540, "escala": 1, "peso": "natural"}],
+assert mur + 1.1 < DUR_ESTUDIO, "el video del estudio tiene que durar hasta que la mesa de «Murió» haya entrado"
+s01 = {"capas": g1, "camara": [{"en": sal - 0.6, "dura": 0.01, "x": 960, "y": 540, "escala": 1, "peso": "natural"}],
        "sfx": [{"en": W(s, 1, "pruebas") + 0.2, "nombre": "hoja", "volumen": 0.3}, {"en": sal + 0.6, "nombre": "golpe", "volumen": 0.2}],
-       "rotulos": [rot(W(s, 0, "nueva"), "ficha", "NUEVA YORK · 2012", 110, 110, hasta=W(s, 3) - 0.2)]}
+       "rotulos": [rot(W(s, 0, "nueva"), "ficha", "NUEVA YORK · 2012", 110, 110, hasta=W(s, 3) - 0.2),
+                   rot(W(s, 1, "pruebas"), "tira", ["PRUEBAS DE IMPRENTA", "LA TRADUCCIÓN AL ESPAÑOL"], 110, 110, hasta=W(s, 4) - 0.6),
+                   rot(W(s, 4, "médicos"), "tira", ["AGRADECIMIENTOS:", "A SUS MÉDICOS"], 110, 110, hasta=W(s, 5) - 0.3),
+                   # entra con «celebra» (no con «hijo», 1,3 s después): si no, queda 1,5 s en pantalla y no se alcanza a leer
+                   rot(W(s, 5, "celebra"), "tira", "EL NACIMIENTO DE SU HIJO", 110, 110, hasta=mur - 0.4)]}
 # el riel vuelve con la mesa, en 2012 (Nueva York), y el cursor llega a 2013 con «enero de dos mil trece»; s02 lo recibe ahí
 s01["riel"] = riel(2012, en=mur, mueve=[(W(s, 6, "enero") - 0.1, 1.2, 2013)])
 riel_comprueba(s, s01["riel"])
@@ -294,16 +309,24 @@ riel_comprueba(s, s02["riel"])
 s = "s03"
 afi = W(s, 3, "régimen")
 # Gerson, 2026-12-08: primero la Católica con los postulantes buscando su nombre en las listas (de espaldas, sin rostros); después
-# la cámara sube por un carrusel vertical sin cielo (cada imagen termina donde empieza la siguiente): reforma agraria, la
-# refinería nacionalizada, el oleoducto, las tanquetas, la casona de la oligarquía cerrada, y se asienta en el Palacio con la
-# silueta de Velasco en el balcón. Dos columnas de 2160×3840 mostradas a 1920 de ancho (3413 de alto); B pisa 120 px a A.
-HC = 1920 * 3840 / 2160
-YA = 1080 - HC / 2                 # A: su borde de abajo en el borde de abajo del cuadro
-YB = 1080 - HC + 120 - HC / 2      # B: encima de A
-g3 = [img(V9 + "s03-columna-a.png", 960, round(YA, 1), 1920, 0, sombra=False, entra="corte"),
-      img(V9 + "s03-columna-b.png", 960, round(YB, 1), 1920, 0, sombra=False, entra="corte")]
+# la cámara sube por un carrusel vertical sin cielo (cada imagen termina donde empieza la siguiente) y se asienta en el Palacio con
+# la silueta de Velasco en el balcón.
+# Gerson, 2026-12-09 (punto 7): «más lenta, con los cuadros necesarios para que no se sienta rígida», y las dos columnas collage
+# «parecen AI slop». Ahora son seis tramos 16:9, uno por suceso, recreados de fotos reales de la época (fuentes.md), de abajo
+# arriba como una cronología hacia atrás que termina en el golpe: las listas de la PUCP (1974), la casona de la oligarquía
+# cerrada, la asamblea de la reforma agraria (La Huaca, 1968–70), la toma de La Brea y Pariñas (9-X-1968), las tanquetas ante
+# las rejas de Palacio (3-X-1968) y el Palacio. Cada tramo pisa al de abajo 270 px y se funde en él (su borde de abajo ya viene
+# difuminado en el PNG). La cámara sale de la PUCP con «Católica» y hace cinco tramos de 1,4 s que se encadenan (cada uno dura
+# 1,65 s: frena en cada suceso sin detenerse en seco), unos 580 px/s, contra los 1450 px/s del carrusel anterior.
+V10 = H + "v10/"
+TRAMOS = ["s03-1-pucp", "s03-2-casona", "s03-3-reforma", "s03-4-talara", "s03-5-tanquetas", "s03-6-palacio"]
+PISA = 270
+PASO = 1080 - PISA
+YT = [540 - PASO * k for k in range(len(TRAMOS))]  # centro de cada tramo
+g3 = [img(V10 + f + ".png", 960, YT[k], 1920, 0, sombra=False, entra="corte") for k, f in enumerate(TRAMOS)]
 # los afiches, en pantalla (fijos), en escalón sobre la pared blanca a la derecha del balcón
-AF = [(1440, 330, "REFORMA AGRARIA", W(s, 3, "reforma")), (1440, 480, "NACIONALIZACIÓN", W(s, 3, "empresas")), (1440, 630, "UN PAÍS NUEVO", W(s, 3, "país"))]
+# cada afiche cae con su palabra, medida en la toma (palabras_P7.json), 0,12 s antes
+AF = [(1440, 330, "REFORMA AGRARIA", P(s, "reforma") - 0.12), (1440, 480, "NACIONALIZACIÓN", P(s, "empresas") - 0.12), (1440, 630, "UN PAÍS NUEVO", P(s, "país") - 0.12)]
 for x, y, t3, en in AF:
     g3.append({"tipo": "caja", "x": x, "y": y, "w": 380, "h": 120, "color": "#a3322a", "en": en, "entra": "cae", "dura": 0.35, "fija": True,
                "hijos": [txt(t3, 190, 60, 360, en, 34, "papel", "afiche", negrita=True)]})
@@ -311,13 +334,20 @@ g3 += [img(H + "obj-volantes.png", 1440, 860, 380, W(s, 4, "trotskista"), entra=
        {"tipo": "velo", "color": "#0e0c0a", "w": 2400, "en": W(s, 6) - 0.3, "dura": 0.6, "opacidad": 0.96, "fija": True},
        {**txt("¿El país estaba cambiando de verdad?", 1040, 517, 1300, W(s, 6), 56, "papel", "libro"), "fija": True},
        {**txt("¿O repetía lo de siempre?", 1040, 612, 1300, W(s, 7), 56, "papel", "libro"), "fija": True}]
-# la silueta (765, 465 del original) queda en el punto fuerte (640, 400) a escala 1,3: el viaje frena en Velasco antes de nombrarlo
-SIL_X, SIL_Y = 765 * 1920 / 2160, (YB - HC / 2) + 465 * 1920 / 2160
-s03 = {"capas": g3, "camara": [{"en": W(s, 0), "dura": 5.0, "x": 1000, "y": 580, "escala": 1.08, "peso": "solemne"},
-                                {"en": W(s, 1) - 0.1, "dura": 4.7, "x": round(SIL_X - (640 - 960) / 1.3), "y": round(SIL_Y - (400 - 540) / 1.3), "escala": 1.3, "peso": "solemne"}],
+# la silueta (618, 548 del tramo a 1920 de ancho) queda en el punto fuerte (640, 400) a escala 1,4 (a 1,3 asomaba, al pie del
+# cuadro, la reja del tramo de las tanquetas por el difuminado del Palacio: dos rejas): el viaje frena en Velasco
+# antes de nombrarlo («Velasco», 11,36 s medido en la toma: palabras_P7.json)
+SIL_X, SIL_Y = 618, YT[-1] - 540 + 548
+sale = P(s, "católica") + 0.1
+PASO_T = 1.4
+viaje = [cam(sale + PASO_T * (k - 1), 0, 1.65, 960, YT[k], 1.08, "natural") for k in range(1, len(TRAMOS) - 1)]
+llega = sale + PASO_T * (len(TRAMOS) - 2)
+assert llega + 1.9 < P(s, "velasco") - 0.2, "la cámara tiene que asentarse en Velasco antes de que lo nombren"
+s03 = {"capas": g3, "camara": [cam(W(s, 0), 0, sale - W(s, 0), 980, 560, 1.08, "solemne"), *viaje,
+                                cam(llega, 0, 1.9, round(SIL_X - (640 - 960) / 1.4), round(SIL_Y - (400 - 540) / 1.4), 1.4, "solemne")],
        "sfx": [{"en": en + 0.5, "nombre": "afiche", "volumen": 0.35} for _, _, _, en in AF] + [{"en": W(s, 4, "trotskista") + 0.5, "nombre": "hoja", "volumen": 0.3}],
-       "rotulos": [rot(W(s, 0, "universidad"), "ficha", ["PUCP · INGRESO 1974", "ENTRE LOS PRIMEROS PUESTOS"], 110, 110, hasta=afi - 0.3),
-                   rot(W(s, 1, "gobierno"), "tira", "GOBIERNO MILITAR · 1968–1980", 1810, 110, alinea="derecha", hasta=min(en for _, _, _, en in AF) - 0.2),  # sale antes del primer afiche: quedan 4 piezas con texto, no 5
+       "rotulos": [rot(W(s, 0, "universidad"), "ficha", ["PUCP · INGRESO 1974", "ENTRE LOS PRIMEROS PUESTOS"], 110, 110, hasta=P(s, "puestos") + 0.5),  # sale al cerrar su frase: no queda sobre la refinería ni las tanquetas
+                   rot(W(s, 1, "gobierno"), "tira", "GOBIERNO MILITAR · 1968–1980", 1810, 110, alinea="derecha", hasta=afi - 0.1),  # sale cuando entra la ficha de Velasco: él queda en el carril izquierdo, bajo su balcón, y con los afiches son 4 piezas con texto
                    rot(afi, "ficha", "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO", 110, 110, hasta=W(s, 4) - 0.2, size=22)]}
 
 # ───────── s04 · Braudel: tres velocidades, una sobre otra ─────────
@@ -338,9 +368,10 @@ FIN4 = V.dur(s) + 3.5  # hasta dónde dura un movimiento lento: toda la escena c
 M5 = "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/"
 
 
-def franja(y, en, nombre, hijos, extra_apaga=()):
+def franja(y, en, nombre, hijos, extra_apaga=(), antes=0.45, despues=0.6):
     """Una franja del P6: una caja que recorta su mundo; apagada desde el comienzo, se enciende cuando la voz la nombra."""
-    ap = [{"en": 0, "nivel": 0.45, "dura": 0.01}, {"en": en, "nivel": 1, "dura": 0.6}, {"en": en + 4.2, "nivel": 0.6, "dura": 0.8}, *extra_apaga]
+    ap = sorted([{"en": 0, "nivel": antes, "dura": 0.01}, {"en": en, "nivel": 1, "dura": 0.6}, {"en": en + 4.2, "nivel": despues, "dura": 0.8}, *extra_apaga],
+                key=lambda a: a["en"])  # la Mesa los aplica en orden: van por tiempo
     return {"tipo": "caja", "x": 960, "y": y, "w": BW, "h": BH, "color": "#14110e", "en": 0.4, "entra": "aparece", "dura": 0.8, "sombra": True,
             "recorta": True, "apaga": ap, "hijos": hijos, "etiqueta": eti(nombre, en + 0.0, "der", hasta=pal - 0.4, size=28, margen=-1680)}
 
@@ -355,20 +386,18 @@ def cruza(src, w, y, x0, x1, en, dura, **kw):
 mar = [img(H + "bg-mar-panoramico.png", BW / 2, BH / 2, BW, 0, h=BH, encuadre="50% 100%", sombra=False, entra="corte"),
        {"tipo": "video", "src": H + "mar-olas-bucle.mp4", "x": BW / 2, "y": BH / 2, "w": BW, "h": BH, "encuadre": "50% 100%", "bucle": 5.0, "ritmo": 1.5,
         "en": round(c1 - 0.2, 2), "entra": "aparece", "dura": 0.7, "sombra": False}]
-# 2 · la calle de Lima (lento): el cielo y las nubes detrás corren despacio; la gente y las mulas cruzan a paso de calle;
-#     la luz baja y vuelve, apenas, como si pasara una nube. Las figuras van a unos 18 px/s: a paso de procesión, no de calle
-lima = [{"tipo": "imagen", "src": H + "capas/cielo-lima.png", "x": 1200, "y": 160, "w": 2400, "en": 0, "entra": "corte", "sombra": False,
-         "mueve": [{"en": c2, "dura": FIN4 - c2, "x": 1200 - 9 * (FIN4 - c2), "peso": "natural"}]},  # sus nubes pintadas pasan (las «nubes sueltas» se descartaron por caricatura)
-        {"tipo": "imagen", "src": H + "capas/lima-calles.png", "x": BW / 2, "y": -19, "w": BW, "en": 0, "entra": "corte", "sombra": False,
-         "apaga": [{"en": c2 + 9, "nivel": 0.92, "dura": 5}, {"en": c2 + 17, "nivel": 1, "dura": 6}]},
-        # la economía y la sociedad cambian lento: la misma calle pasa de casonas a las fachadas pintadas de la Lima del 2000
-        # (Gerson, 2026-12-08). Un clip de 10 s que empieza en la calle de siempre y termina en la imagen pintada, que queda.
-        # A media velocidad (segunda opinión, 2026-12-08): a ritmo 1 casi todo el color cambiaba en 2 s y contradecía el rótulo
-        # «lento»; a 0,5 el cambio ocupa la frase entera («la economía y la sociedad, a un paso más lento», 21,6–24,4 s)
-        {"tipo": "video", "src": V9 + "lima-2000-transicion.mp4", "x": BW / 2, "y": -19, "w": BW, "h": round(BW * 1080 / 1920), "bucle": 10.0, "ritmo": 0.5,
-         "en": round(c2 + 0.6, 2), "entra": "corte", "sombra": False},
-        img(V9 + "lima-2000.png", BW / 2, -19, BW, round(c2 + 0.6 + 20.0, 2), entra="aparece", dura=0.3, sombra=False),
-        ]  # sin cargadores ni mulas (Gerson, 2026-12-08)
+# 2 · la calle de Lima (lento). Revisión de Gerson del 2026-12-09, punto 8: «un video de casi 1 minuto, lento», con gente que
+#     camina despacio, la fachada que cambia despacio y los vehículos que cambian en movimiento. Es un solo clip de 56,5 s que
+#     dura toda la escena: la misma calle de lima-calles.png, con la cámara quieta, pasa por cinco estados (hacia 1955, 1968,
+#     1980, 1992 y 2000; cuadros clave de Higgsfield) encadenados por cuatro clips de 14 s, unidos sin costura y corregidos de
+#     color (fuentes.md). Empieza con la escena, apagado como su franja, para que al encenderse con «economía» (20,4 s) ya
+#     esté en marcha y el cambio ocupe el minuto entero. El encuadre baja a la calle (del 60 al 92 % del alto del cuadro, en
+#     vez del 52–83 % de antes): entran la calzada, los autos y la gente, que son lo que cambia; las casonas se leen por sus
+#     portadas y balcones bajos. Reemplaza al cielo, a lima-calles.png, al clip de 10 s y a lima-2000.png.
+LIMA_H = round(BW * 1080 / 1920)  # 956: el clip a lo ancho de la franja
+LIMA_Y = round(BH / 2 + LIMA_H * (0.5 - 0.76))  # el centro de la franja cae en el 76 % del alto del cuadro
+lima = [{"tipo": "video", "src": H + "s04/lima-1955-2000.mp4", "x": BW / 2, "y": LIMA_Y, "w": BW, "h": LIMA_H, "bucle": 60.0, "ritmo": 1.0,
+         "en": 0, "entra": "corte", "sombra": False}]  # `bucle` mayor que el clip: no se repite
 # 3 · los andenes (casi no se mueve): la pintura quieta; solo pasan sombras de nubes, muy lento, y brilla el río
 SOMBRA = "radial-gradient(ellipse at center, rgba(22,15,8,0.5) 0%, rgba(22,15,8,0.28) 42%, rgba(22,15,8,0) 70%)"
 andes = [{**img(H + "bg-andes.png", BW / 2, BH / 2, BW, 0, h=BH, encuadre="50% 55%", sombra=False, entra="corte"),
@@ -379,7 +408,13 @@ andes = [{**img(H + "bg-andes.png", BW / 2, BH / 2, BW, 0, h=BH, encuadre="50% 5
 g4 = [velo("#1a1612"),
       txt("FERNAND BRAUDEL · LA HISTORIA CORRE A TRES VELOCIDADES", 960, 38, 1700, vel_en, 30, "papel", "imprenta", opacidad=0.9),
       franja(220, c1, "LOS ACONTECIMIENTOS · RÁPIDO", mar),
-      franja(540, c2, "ECONOMÍA Y SOCIEDAD · LENTO", lima),
+      # la calle corre el minuto entero (punto 8, 2026-12-09): a 0,45 casi todo el cambio se vería apagado. A 0,7 le ganaba al mar
+      # cuando habla (13 s): queda en 0,6 y 0,8, más alta que las
+      # otras dos, pero sin ganarle a la que se nombra (segunda opinión, 2026-12-09)
+      # Hacia los 6,5–7,2 s el clip provisional (Seedance 2.5) disuelve 1955 en 1968 y la gente se ve translúcida unos 0,7 s:
+      # la franja baja a 0,38, como si pasara una nube, y vuelve (atenuado sin generar, hasta rehacerlo con Happy Wan)
+      franja(540, c2, "ECONOMÍA Y SOCIEDAD · LENTO", lima, [{"en": 5.6, "nivel": 0.38, "dura": 0.8}, {"en": 7.3, "nivel": 0.6, "dura": 1.6}],
+             antes=0.6, despues=0.8),
       franja(860, c3, "LA TIERRA, EL CLIMA · CASI NO SE MUEVE", andes, [{"en": pal - 0.2, "nivel": 1.0, "dura": 0.8}])]
 # el rótulo de cada franja entra con su palabra (P7: «acontecimientos», «economía», «tierra»), no con la de la franja
 for cap, e_ in zip(g4[2:5], (e1, e2, e3)):

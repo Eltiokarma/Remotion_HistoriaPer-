@@ -89,6 +89,125 @@ Los tiempos son los del montaje del 2026-12-08 (vista `prologo-p3`), que reparte
 
 (Lo completa cada conversación al terminar su punto: qué se hizo, con qué trabajo y cómo se midió.)
 
+### Punto 8 · s04, la calle de Lima en un minuto (2026-12-09)
+
+**Qué se hizo.** La franja del medio («economía y sociedad · lento») es ahora un solo video de 56,5 s, que dura toda la
+escena: la misma calle de `lima-calles.png`, con la cámara quieta, pasa por cinco estados. Hacia 1955 hay un tranvía,
+sedanes americanos y sombreros. Hacia 1968 el tranvía ya no está, y entran escarabajos, un micro, postes y cables. Hacia 1980
+llegan los sedanes japoneses y las fachadas se destiñen. Hacia 1992, la crisis: fachadas descascaradas, cortinas metálicas,
+ambulantes y combis. Hacia 2000, las fachadas pintadas y el Tico. La gente camina despacio, los vehículos entran y salen
+andando, y las fachadas cambian de a poco (en el último tramo se pintan pared por pared). El video empieza con la escena,
+apagado como su franja, y ya está en marcha cuando la voz dice «economía».
+- Encuadre (`alineacion-visual`): bajó del 52–83 % al 60–92 % del alto del cuadro, para que entren la calzada, los autos y la
+  gente. Antes, los autos del 2000 quedaban cortados. El rótulo de la franja no se movió.
+- Color (`teoria-del-color`): un solo grado fijo para todo el clip (saturación × 0,86), sin normalizar cuadro por cuadro. Así se
+  conserva el gris de 1992, que cuenta la crisis. Medido en la banda visible: mediana de luminancia 0,49–0,59, contra 0,54 de
+  los Andes; saturación media 0,26–0,38, contra 0,34.
+- Ritmo (`diseno-y-animacion`, `estructura-visual-motion`): cuatro tramos iguales de 14 s, sin acentos. La franja es lo que cambia
+  lento, así que no compite con los gobiernos que pasan rápido sobre el mar.
+
+**Con qué trabajo.** Cuatro cuadros clave nuevos, editados sobre la misma calle (Higgsfield, `gpt_image_2_6`). El del 2000 es
+`v9/lima-2000.png`. Además, cuatro clips de cuadro inicial a cuadro final (`seedance_2_5`, 14 s, 1080p), unidos con ffmpeg con
+fundidos de 0,5 s entre cuadros casi idénticos y recodificados a 1920 px y crf 22. Los trabajos, las fotos de referencia y lo
+que queda por verificar están en `fuentes.md`.
+
+**Cómo se midió.** Duración: 56,46 s (ffprobe). Uniones: sin fundido, la diferencia media entre el último cuadro de un clip y el
+primero del siguiente era de 5,8 a 8,4 niveles, contra 1,4 entre cuadros seguidos. Por eso van los fundidos. Además, s04 se
+renderizó entera a media escala (214 s, 1681 cuadros), se sacaron cuadros cada 5 s y se revisaron. `validar` no da errores;
+typecheck y reglas, en verde.
+
+**Lo que queda, para la segunda opinión.**
+1. Hacia el 6–7 s del clip, durante algo más de un segundo, las figuras del primer tramo se vuelven translúcidas: es la
+   disolvencia del modelo de video. Cae con la franja apagada (al 45 %) y mientras están los rótulos de Pease y de Braudel. Una
+   segunda toma la tuvo peor, sobre el tranvía.
+2. Hacia el 35 s, el paso de 1980 a 1992 queda tapado por un ómnibus que cruza en primer plano y llena la mitad de la franja.
+   Es un cambio físico, pero rápido, y coincide con el rótulo de la tierra.
+   Para corregir los dos hay que rehacer esos clips (el 1 y el 3).
+
+**Provisional.** Gerson eligió Happy Wan (`happy_wan`) como modelo de video el 2026-12-09, después de que se hicieran estos
+clips con Seedance 2.5. Los cuatro se rehacen con Happy Wan desde los mismos cinco cuadros clave: en el 1, la gente camina sin
+disolverse; en el 3, ningún vehículo cruza en primer plano. Higgsfield no aceptó más generaciones en esta sesión (tampoco con
+Happy Wan), así que el video actual queda como provisional.
+
+**Ajuste de la segunda opinión.** La franja de la calle, apagada, pasa de 0,45 a 0,6 antes de su palabra, y de 0,6 a 0,8
+después. Así el minuto se ve entero. A 0,7 le ganaba al mar cuando habla (lo comprobé en el cuadro del 13 s); a 0,6, no.
+
+**Sin generar más** (Gerson pidió no lanzar generaciones hasta que él lo diga): la disolvencia del 6,5–7,2 s queda atenuada,
+no corregida. La franja baja a 0,38 entre los 5,6 y los 7,3 s, como si pasara una nube, y vuelve a 0,6 en 1,6 s. Las figuras
+translúcidas siguen ahí, pero grises y oscuras; lo comprobé en cuadros a los 5,5, 6,6, 7,2 y 9 s. El ómnibus del 35 s no se
+puede atenuar sin tapar el cambio, así que queda como está. Los dos se corrigen al rehacer los clips 1 y 3 con Happy Wan.
+
+### Punto 7 · s03, la Católica y Velasco (1:28–2:04) — hecho el 2026-12-09, sin aprobar por Gerson
+
+- **Imágenes.** Las dos columnas collage (`v9/s03-columna-a/b.png`) se reemplazan por **seis tramos 16:9, uno por suceso**, en
+  `imagenes/higgsfield/v10/` (y en R2). Cada uno está recreado con Higgsfield (`gpt_image_2_6`) a partir de fotos reales de
+  Wikimedia Commons, que fijan la composición, los vehículos, la ropa y la arquitectura. De abajo arriba: los postulantes de espaldas
+  ante las listas de ingreso en Pando (1974); la casona de la oligarquía cerrada (Osambela); la asamblea de la reforma agraria ante
+  la casa hacienda (La Huaca, 1968–70); los soldados que entran a La Brea y Pariñas (9-X-1968); los blindados ante las rejas de
+  Palacio (3-X-1968); y el Palacio de 1938 con Velasco en silueta sin rasgos. Leído de abajo arriba, es una cronología hacia atrás
+  que termina en el golpe. Las tanquetas quedan justo debajo de Palacio, como en la Plaza de Armas. Fotos, trabajos y licencias en
+  `fuentes.md`.
+- **Lo que delataba a la IA y se corrigió con edición sobre la misma imagen:** el mismo peinado en todos los postulantes; tres
+  blindados idénticos con un emblema inventado (ahora son un blindado tipo M8, un tanque ligero tipo AMX-13 y un jeep); un arco
+  con dos discos sin sentido sobre la puerta de la refinería.
+- **Ritmo.** La cámara sale de la PUCP con «Católica» (3,4 s; antes, 6,0 s). Hace cinco tramos de 1,4 s encadenados, cada uno
+  de 1,65 s: frena en cada suceso sin detenerse en seco. Va a unos 580 px/s; el carrusel anterior iba a unos 1450. Se asienta en
+  Velasco a los 10,9 s, y «Velasco» suena a los 11,36 s. Los afiches caen con su palabra. Los segundos de las palabras de s03
+  se midieron con faster-whisper (`diseno/palabras_P7.json`); la estimación por letras erraba hasta 0,4 s.
+- **Rótulos.** La ficha de la PUCP sale al cerrar su frase (5,5 s) y ya no queda sobre la refinería. La tira «GOBIERNO MILITAR»
+  sale cuando entra la ficha de Velasco, que queda en el carril izquierdo, bajo su balcón. En el cuadro más cargado hay cuatro
+  piezas con texto (la ficha y los tres afiches).
+- **Encuadre final a ×1,4** (antes ×1,3), con el Palacio difuminado solo en sus 100 px de abajo: a ×1,3 asomaba al pie del
+  cuadro la reja del tramo de las tanquetas, debajo de la del Palacio (dos rejas).
+- **Cómo se midió:** cuadros fijos de s03 cada 0,5 s, tres pasadas de 73 cuadros (hoja en `diseno/s03-viaje-2026-12-09.jpg`);
+  `validar`, `typecheck` y `reglas` sin errores; `composicion_comprueba.py --solo s03` sin avisos. Esquema A, como antes. El
+  trabajo de la conversación (minutos y tokens) no se midió.
+
+### Punto 2 · el video del estudio (s01, 0:26,5–0:51) — hecho el 2026-12-09
+
+**Qué se hizo.** De 0 a «Murió» (23,1 s de s01) la escena es un solo video a cuadro completo, `imagenes/higgsfield/v10/estudio-quiroz.mp4`
+(25,2 s), puesto como capa `video` de la Mesa en `animatic_construir.py`:
+
+| En s01 | En el video | Qué se ve | Qué dice la voz |
+|---|---|---|---|
+| 0–14 s | 0:26,5–0:40,5 | El escritorio de noche. Quiroz de espaldas, con la manta, a la luz de la lámpara: lee, marca con lápiz rojo, pasa una hoja a la pila. Al final levanta la cabeza | «…revisa con minuciosidad las pruebas de imprenta… No le queda mucho tiempo… a sus médicos» |
+| 14–19 s | 0:40,5–0:45,5 | La cámara va por encima de su hombro hasta la ventana: la ciudad a oscuras y las estrellas | «…que alargaron esos días para que pudiera terminar el trabajo» |
+| 19–24 s | 0:45,5–0:50,5 | La ventana quieta: el amanecer gana el cielo desde la derecha; las estrellas quedan a la izquierda | «…celebra el nacimiento de su hijo» |
+| 22,8–24 s | 0:49,3–0:50,5 | El velo negro de «Murió» cierra sobre el amanecer | «Murió en enero de dos mil trece» |
+
+- **El rostro.** No se le ve en ningún momento. El reflejo de su rostro en el vidrio se generó (sacado de `medallon-quiroz-b.png`) y
+  **Gerson lo quitó ese mismo día**, al verlo: el rostro no mantenía la consistencia del personaje. El vidrio queda limpio.
+- **Modelo de video:** Happy Wan, indicado por Gerson durante el trabajo. Cuadros clave con el modelo de imagen por defecto de
+  Higgsfield y ediciones encadenadas. Trabajos, modelos y referencias en `fuentes.md`.
+- **Lo que la voz nombra.** Salieron de la imagen el objeto de las pruebas y los zapatitos: competían con el video. Quedan cuatro
+  rótulos chicos en los carriles de abajo, de a uno o dos, cada uno con su palabra: `NUEVA YORK · 2012`, `PRUEBAS DE IMPRENTA · LA
+  TRADUCCIÓN AL ESPAÑOL`, `AGRADECIMIENTOS: A SUS MÉDICOS` y `EL NACIMIENTO DE SU HIJO` (este entra con «celebra» para que alcance a
+  leerse: 2,8 s).
+- **Cámara de la Mesa:** quieta. La del video tiene su motivo: va a donde él mira.
+- **Color:** `estudio_video.py` une los clips y lleva los negros a la tinta y los blancos al papel de la paleta, con la saturación
+  a 0,9; la Mesa aplica encima su grado. Medido con `--mide`: en el escritorio, el negro pasa de `#241802` a `#362e18`, el blanco
+  de `#fad195` a `#e3c08a` y la saturación media de 0,63 a 0,50.
+- **Desde «Murió» en adelante** (el velo, `ENERO DE 2013`, el libro, el medallón) no se tocó nada: es del punto 3, de la
+  conversación «Timeline, Lima y archivo». Debajo del video sigue el estudio dibujado de antes, apagado, que es lo que se ve
+  detrás del libro; si esa conversación lo cambia por la mesa de madera, el video no depende de él.
+
+**Cómo se revisó.** Cada cuadro clave, con recortes a resolución completa (manos, hojas, ventana). Cada clip, con una hoja de un
+cuadro por segundo y, en los movimientos, seis cuadros por segundo. Contra «Lo que delata a la IA»: manos con cinco dedos y sin
+cambios; ningún objeto aparece ni desaparece (la hoja que pasa va a la pila de la izquierda); el texto de las pruebas son líneas
+ilegibles; la época es coherente (lámpara de banquero, tazón, resaltador, lápiz). Cuadros fijos de s01 con `scripts/cuadros_episodio.mjs`
+(cada 2 s). `npm run validar`, `typecheck` y `reglas`, sin errores.
+
+**Lo que queda a la vista, para que Gerson decida.**
+1. **El paso del acercamiento al amanecer es un fundido de 1 s** (18,0–19,0 s de s01), no un plano continuo: el acercamiento
+   termina en una vista de la ventana y el amanecer se hizo sobre otra (la torre no cae en el mismo sitio). Durante ese segundo
+   se ven las dos. Se lee como tiempo que pasa, pero no es la continuidad perfecta que se buscaba. Para dejarlo continuo hay que
+   generar de nuevo el clip del amanecer (6 s) a partir del último cuadro del acercamiento.
+2. **Tres generaciones no se usan** y quedaron en Higgsfield: dos clips hechos con otro modelo antes de que Gerson indicara
+   Happy Wan, y los clips con el reflejo. No están en R2.
+3. El último tramo del amanecer (lo más claro) queda debajo del velo de «Murió»: lo que se alcanza a ver es el cielo a medio
+   ganar. Si se quiere ver más amanecer, hay que correr el paso a la ventana uno o dos segundos antes.
+4. Video sin render: se revisó con cuadros fijos. El render lo hace la conversación de la segunda opinión.
+
 ### Puntos 1, 3, 4, 5 y 6 · timeline, Lima y archivo (s00, cierre de s01, s02) — hecho el 2026-12-09
 
 - **1 · El timeline de la serie (0:00–0:26).** La escena `Mesa` dibuja ahora el mismo riel de cuadro de los episodios

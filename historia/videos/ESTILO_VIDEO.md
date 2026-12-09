@@ -72,6 +72,48 @@ Se sube a R2 en la misma sesión (historia/CLAUDE.md §1.1·5).
 - **2026-12-09 · Prólogo 0:00–3:00 (Gerson).** La calle de Lima, el fondo del archivo y el carrusel de s03 todavía
   «parecen IA». Desde ahora, los lugares y sucesos reales parten de fotos reales de la época. La transición de 1:08 necesita
   dos o tres imágenes intermedias más.
+- **2026-12-09 · Prólogo, s04 (la calle de Lima en un minuto).** Un cambio lento de época se arma con cuadros clave editados
+  sobre **la misma imagen** (así no se mueve la arquitectura) y clips de cuadro inicial a cuadro final, de 14 s cada uno.
+  - Cuando dos cuadros difieren mucho (un tranvía que está y luego no), el modelo de video tiende a resolverlo con una
+    disolvencia de un segundo, con gente translúcida, o tapándolo con un vehículo que cruza en primer plano. Se revisa cada clip
+    con hojas de cuadros a 2–3 por segundo, no a 1.
+  - Ayuda que de un estado al siguiente cambie poco. Si un objeto grande desaparece, más vale un estado intermedio que lo saque
+    del cuadro.
+  - El último cuadro de un clip y el primero del siguiente no son idénticos aunque partan del mismo cuadro clave (diferencia
+    media de 6–8 niveles, contra 1,4 entre cuadros seguidos). Un fundido de 0,5 s entre ellos no deja fantasmas, porque los dos
+    muestran lo mismo.
+  - El color se corrige con un solo grado para todo el clip, medido en la banda que se ve en pantalla, no en el cuadro entero.
+  - Dentro de una franja angosta, se encuadra lo que cambia: aquí, la calzada y la gente, no los balcones.
+- **2026-12-09 · Prólogo, s03 (punto 7, el carrusel vertical).** Un collage con varios sucesos en una sola imagen alta delata a
+  la IA: todo se mezcla y nada se ve de época. Mejor **un suceso por imagen 16:9**, recreado de su foto real, y los tramos
+  apilados que se pisan un cuarto de alto, con el borde de abajo difuminado en el PNG (`diseno/s03_tramos.py`). Para buscar
+  fotos: **Wikimedia Commons** (las categorías «1970 in Lima», «Land reform in Peru» y las fotos de los artículos del golpe y de
+  la IPC). Desde el contenedor, la API de Wikimedia responde 429/403: se leen las páginas con un agente de lectura web y las
+  fotos se importan directo a Higgsfield por URL (`media_import_url`), que sí las baja. Lo que delató a la IA esta vez, y se
+  corrigió con edición sobre la misma imagen: **el mismo peinado** en todos los postulantes (clon por el pelo aunque la ropa
+  varíe), **tres blindados idénticos con un emblema inventado** (se pide cada vehículo por modelo: tipo M8, tipo AMX-13, jeep)
+  y **un arco con dos discos sin sentido** sobre una puerta. El ritmo de un viaje vertical: tramos de 1,4 s que se encadenan
+  (cada uno dura 1,65 s), unos 580 px/s, para que frene en cada suceso sin detenerse en seco. Las palabras de la voz se miden con
+  `scripts/marcas_voz.py` (faster-whisper) antes de atar la cámara y los afiches; la estimación por letras erraba hasta 0,4 s.
+
+- **2026-12-09 · Prólogo, el video del estudio (s01, 0:26–0:51).** Lo que funcionó y lo que costó:
+  - **Los cuadros clave se hacen en cadena, por edición.** Se genera uno (el escritorio) y los siguientes salen de editar
+    el anterior («cambia solo la postura», «cambia solo el cielo»). Así la mesa, la lámpara, las pilas de papel y la ventana
+    son los mismos en todos y el modelo de video no tiene que inventar nada entre dos cuadros.
+  - **Cuadro inicial y final solo entre dos vistas del mismo encuadre.** Con cámara quieta (escribe → levanta la cabeza; la
+    ventana de noche → la ventana al amanecer) el clip sale limpio. Entre dos encuadres distintos (del escritorio a la
+    ventana), el modelo no mueve la cámara: **funde** una vista en la otra, y durante medio segundo se ven dos torres y una
+    cabeza transparente. Pedirle «sin fundido» en el pedido no lo arregla. Un movimiento de cámara se genera **solo con el
+    cuadro inicial**, y lo que sigue parte de su último cuadro.
+  - **Se revisa el movimiento cuadro por cuadro**, no solo la hoja de un cuadro por segundo: el defecto de arriba dura diez
+    cuadros y en la hoja no aparece. Receta: `ffmpeg -ss <t> -i clip.mp4 -vf "fps=6,scale=960:-1,tile=2x3"`.
+  - **Rostros en video: no.** El reflejo del rostro salía bien en el cuadro fijo (sacado del medallón) y Gerson lo quitó al
+    verlo: en movimiento el rostro no mantiene al personaje. Una persona real, en un clip generado, va de espaldas, en
+    silueta o fuera de cuadro; el rostro queda para el medallón.
+  - **El color se corrige al unir, con una curva medida**, no a ojo: negro → tinta de la paleta, blanco → papel,
+    saturación ×0,9 y grano (`001-el-hombre/estudio_video.py`, con `--mide`). La Mesa aplica encima su grado.
+  - **Antes de generar video se confirma el modelo con Gerson.** No se lanzan dos tomas de lo mismo ni se prueba «mientras
+    tanto» en otro modelo. Primero una toma corta, se mira de cerca, y recién entonces lo demás.
 - **2026-12-09 · Prólogo 0:00–1:27 (timeline, Lima de 1956, puentes y archivo).**
   - **Foto real primero, después la recreación.** La Plaza San Martín sale de una foto de c. 1951 (Commons, dominio público):
     el modelo de imagen con la foto y una ilustración del episodio como referencias conserva la composición, el edificio del
