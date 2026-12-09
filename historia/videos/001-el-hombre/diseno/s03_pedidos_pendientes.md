@@ -35,7 +35,7 @@ Si Gerson prefiere el carrusel de cinco tramos como quedó, este pedido sobra.
   `s03-2-casona.png` en la carpeta de origen de `s03_tramos.py`, devolverla a `TRAMOS` (en `s03_tramos.py` y en
   `animatic_construir.py`, con su `ALTOS`/`PISAS` de 1080/150), regenerar, sacar cuadros cada 0,5 s y subir a R2.
   El viaje sigue siendo de 6,3 s (4,4 → 10,7 s): con un tramo más, las metas de la cámara se reparten solas y la velocidad
-  de crucero sube a unos 780 px/s.
+  de crucero sube de ~650 a ~840 px/s (+930 px); si se siente rápido, alargar el viaje antes de tocar los afiches.
 
 ## Lo que no hace falta pedir
 
