@@ -312,18 +312,25 @@ afi = W(s, 3, "régimen")
 # la cámara sube por un carrusel vertical sin cielo (cada imagen termina donde empieza la siguiente) y se asienta en el Palacio con
 # la silueta de Velasco en el balcón.
 # Gerson, 2026-12-09 (punto 7): «más lenta, con los cuadros necesarios para que no se sienta rígida», y las dos columnas collage
-# «parecen AI slop». Ahora son seis tramos 16:9, uno por suceso, recreados de fotos reales de la época (fuentes.md), de abajo
-# arriba como una cronología hacia atrás que termina en el golpe: las listas de la PUCP (1974), la casona de la oligarquía
-# cerrada, la asamblea de la reforma agraria (La Huaca, 1968–70), la toma de La Brea y Pariñas (9-X-1968), las tanquetas ante
-# las rejas de Palacio (3-X-1968) y el Palacio. Cada tramo pisa al de abajo 270 px y se funde en él (su borde de abajo ya viene
-# difuminado en el PNG). La cámara sale de la PUCP con «Católica» y hace cinco tramos de 1,4 s que se encadenan (cada uno dura
-# 1,65 s: frena en cada suceso sin detenerse en seco), unos 580 px/s, contra los 1450 px/s del carrusel anterior.
+# «parecen AI slop». Ahora son cinco tramos 16:9, uno por suceso, recreados de fotos reales de la época (fuentes.md), de abajo
+# arriba como una cronología hacia atrás que termina en el golpe: las listas de ingreso (1974), la asamblea de la reforma agraria
+# (inspirada en La Huaca, 1968–70), la toma de La Brea y Pariñas (9-X-1968), las tanquetas ante las rejas de Palacio (3-X-1968)
+# y el Palacio. La casona de la oligarquía (`s03-2-casona.png`) quedó fuera: copiaba la Casa de Osambela, un edificio real y
+# reconocible que la imagen acusaría sin fuente (segunda opinión, 2026-12-09); sin generaciones nuevas, el carrusel se acorta.
+# Cada tramo pisa al de abajo y se funde en él (su borde de abajo ya viene difuminado en el PNG; ALTOS y PISAS, abajo). La cámara deja ver las
+# listas y leer la ficha, sale hacia 4,4 s y sube en un solo viaje `solemne` continuo hasta Velasco (segunda opinión: cinco
+# frenadas en ocho segundos se sienten rígidas; la voz no nombra cada suceso en ese tramo): ~3250 px en 6,3 s, unos 520 px/s de
+# media, contra los 1450 px/s del carrusel anterior.
 V10 = H + "v10/"
-TRAMOS = ["s03-1-pucp", "s03-2-casona", "s03-3-reforma", "s03-4-talara", "s03-5-tanquetas", "s03-6-palacio"]
-PISA = 270
-PASO = 1080 - PISA
-YT = [540 - PASO * k for k in range(len(TRAMOS))]  # centro de cada tramo
-g3 = [img(V10 + f + ".png", 960, YT[k], 1920, 0, sombra=False, entra="corte") for k, f in enumerate(TRAMOS)]
+TRAMOS = ["s03-1-pucp", "s03-3-reforma", "s03-4-talara", "s03-5-tanquetas", "s03-6-palacio"]
+ALTOS = [1080, 1080, 1080, round(1080 * 0.6), 1080]  # las tanquetas, sin su 40 % de arriba (diseno/s03_tramos.py, RECORTA)
+PISAS = [0, 150, 150, 150, 100]  # lo que cada tramo pisa al de abajo = su borde difuminado (con 270 la gente del borde quedaba translúcida); el Palacio, 100
+YT, borde = [], 1080  # centro de cada tramo; `borde`, el borde de abajo del tramo que sigue
+for alto_, pisa_ in zip(ALTOS, PISAS):
+    borde += pisa_
+    YT.append(borde - alto_ / 2)
+    borde -= alto_
+g3 = [img(V10 + f + ".png", 960, round(YT[k], 1), 1920, 0, sombra=False, entra="corte") for k, f in enumerate(TRAMOS)]
 # los afiches, en pantalla (fijos), en escalón sobre la pared blanca a la derecha del balcón
 # cada afiche cae con su palabra, medida en la toma (palabras_P7.json), 0,12 s antes
 AF = [(1440, 330, "REFORMA AGRARIA", P(s, "reforma") - 0.12), (1440, 480, "NACIONALIZACIÓN", P(s, "empresas") - 0.12), (1440, 630, "UN PAÍS NUEVO", P(s, "país") - 0.12)]
@@ -338,16 +345,19 @@ g3 += [img(H + "obj-volantes.png", 1440, 860, 380, W(s, 4, "trotskista"), entra=
 # cuadro, la reja del tramo de las tanquetas por el difuminado del Palacio: dos rejas): el viaje frena en Velasco
 # antes de nombrarlo («Velasco», 11,36 s medido en la toma: palabras_P7.json)
 SIL_X, SIL_Y = 618, YT[-1] - 540 + 548
-sale = P(s, "católica") + 0.1
-PASO_T = 1.4
-viaje = [cam(sale + PASO_T * (k - 1), 0, 1.65, 960, YT[k], 1.08, "natural") for k in range(1, len(TRAMOS) - 1)]
-llega = sale + PASO_T * (len(TRAMOS) - 2)
-assert llega + 1.9 < P(s, "velasco") - 0.2, "la cámara tiene que asentarse en Velasco antes de que lo nombren"
-s03 = {"capas": g3, "camara": [cam(W(s, 0), 0, sale - W(s, 0), 980, 560, 1.08, "solemne"), *viaje,
-                                cam(llega, 0, 1.9, round(SIL_X - (640 - 960) / 1.4), round(SIL_Y - (400 - 540) / 1.4), 1.4, "solemne")],
+sale, llega = 4.4, 10.7  # sale cuando la ficha de la PUCP ya se leyó (entra en 2,82); llega antes de la ficha de Velasco (10,82)
+assert llega < P(s, "velasco") - 0.2 and llega < afi, "la cámara tiene que asentarse en Velasco antes de que lo nombren"
+FX, FY = round(SIL_X - (640 - 960) / 1.4), round(SIL_Y - (400 - 540) / 1.4)
+# un solo viaje continuo: cinco tirones `natural` de 3,5 s que se pisan (cada 0,8 s, a metas parejas) y uno `solemne` que lo
+# asienta. Un `solemne` solo de 6,3 s pasaba por ~1430 px/s a mitad de camino (la velocidad del carrusel anterior); así arranca
+# despacio, va parejo a ~650 px/s (pico ~860, simulado con las mismas curvas de easings.ts) y frena en Velasco sin paradas.
+METAS = [round(560 + (FY - 560) * (i + 1) / 6) for i in range(5)]
+viaje = [cam(sale + 0.8 * i, 0, 3.5, 960, METAS[i], 1.08, "natural") for i in range(5)]
+s03 = {"capas": g3, "camara": [cam(W(s, 0), 0, round(sale - W(s, 0), 2), 980, 560, 1.08, "solemne"), *viaje,
+                                cam(sale + 4.0, 0, round(llega - sale - 4.0, 2), FX, FY, 1.4, "solemne")],
        "sfx": [{"en": en + 0.5, "nombre": "afiche", "volumen": 0.35} for _, _, _, en in AF] + [{"en": W(s, 4, "trotskista") + 0.5, "nombre": "hoja", "volumen": 0.3}],
        "rotulos": [rot(W(s, 0, "universidad"), "ficha", ["PUCP · INGRESO 1974", "ENTRE LOS PRIMEROS PUESTOS"], 110, 110, hasta=P(s, "puestos") + 0.5),  # sale al cerrar su frase: no queda sobre la refinería ni las tanquetas
-                   rot(W(s, 1, "gobierno"), "tira", "GOBIERNO MILITAR · 1968–1980", 1810, 110, alinea="derecha", hasta=afi - 0.1),  # sale cuando entra la ficha de Velasco: él queda en el carril izquierdo, bajo su balcón, y con los afiches son 4 piezas con texto
+                   rot(W(s, 1, "gobierno"), "tira", "GOBIERNO MILITAR · 1968–1980", 1810, 110, alinea="derecha", hasta=min(en for _, _, _, en in AF) - 0.2, carril="der"),  # sale antes del primer afiche (quedan 4 piezas con texto, no 5); a la derecha, para que Velasco quede a la izquierda, bajo su balcón
                    rot(afi, "ficha", "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO", 110, 110, hasta=W(s, 4) - 0.2, size=22)]}
 
 # ───────── s04 · Braudel: tres velocidades, una sobre otra ─────────
@@ -722,7 +732,7 @@ def a_carriles(rotulos, fin):
         if r["forma"] not in ("ficha", "tira", "pie"):
             continue
         hasta = r.get("hasta", fin)
-        carril = "izq" if all(h <= r["en"] for (_, h) in ocupado["izq"]) else "der"
+        carril = r.pop("carril", None) or ("izq" if all(h <= r["en"] for (_, h) in ocupado["izq"]) else "der")
         ocupado[carril].append((r["en"], hasta))
         n = len(r["texto"]) if isinstance(r["texto"], list) else 1
         # anclado por abajo: el borde inferior de la caja en y 996 deja el texto dentro de 984 (zona de texto) sea cual sea el
