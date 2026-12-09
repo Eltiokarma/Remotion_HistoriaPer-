@@ -151,31 +151,6 @@
       }
      },
      {
-      "tipo": "regla",
-      "x": 960,
-      "y": 170,
-      "w": 1400,
-      "h": 100,
-      "anios": [
-       1820,
-       2000
-      ],
-      "en": 0.3,
-      "dura": 3.0,
-      "sale": 17.3,
-      "marcas": [
-       {
-        "anio": 1820,
-        "texto": "DESDE",
-        "en": 0.5
-       },
-       {
-        "anio": 2000,
-        "en": 3.0
-       }
-      ]
-     },
-     {
       "tipo": "barra",
       "x": 960,
       "y": 420,
@@ -882,6 +857,196 @@
       "alinea": "izquierda"
      }
     ],
+    "riel": {
+     "linea": {
+      "desde": 1740,
+      "hasta": 2015,
+      "px_por_ano": 100,
+      "tramos": [
+       {
+        "id": "t1",
+        "desde": 1750,
+        "hasta": 1820,
+        "titulo": "I · La plata y el mercurio"
+       },
+       {
+        "id": "t2",
+        "desde": 1821,
+        "hasta": 1849,
+        "titulo": "II · El botín de la independencia"
+       },
+       {
+        "id": "t3",
+        "desde": 1849,
+        "hasta": 1859,
+        "titulo": "III · El guano"
+       },
+       {
+        "id": "t4",
+        "desde": 1860,
+        "hasta": 1879,
+        "titulo": "IV · El guano monopolizado y las obras"
+       },
+       {
+        "id": "t5",
+        "desde": 1879,
+        "hasta": 1884,
+        "titulo": "V · La guerra perdida"
+       },
+       {
+        "id": "t6",
+        "desde": 1884,
+        "hasta": 1895,
+        "titulo": "VI · Los ferrocarriles por la deuda"
+       },
+       {
+        "id": "t7",
+        "desde": 1895,
+        "hasta": 1931,
+        "titulo": "VII · Los empréstitos de la modernización"
+       },
+       {
+        "id": "t8",
+        "desde": 1931,
+        "hasta": 1963,
+        "titulo": "VIII · Los pactos secretos"
+       },
+       {
+        "id": "t9",
+        "desde": 1963,
+        "hasta": 1990,
+        "titulo": "IX · El contrabando y las empresas del Estado"
+       },
+       {
+        "id": "t10",
+        "desde": 1990,
+        "hasta": 2000,
+        "titulo": "X · El Estado capturado"
+       },
+       {
+        "id": "ep",
+        "desde": 2000,
+        "hasta": 2012,
+        "titulo": "Epílogo"
+       }
+      ],
+      "hitos": [
+       {
+        "id": "h-cuenta",
+        "fecha": "1820",
+        "hasta": 2000,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "Desde mil ochocientos veinte",
+        "fuente": "Q., apéndice, p. 554",
+        "rotulo": "LA CUENTA · 1820–2000"
+       },
+       {
+        "id": "h-colonia",
+        "fecha": "1750",
+        "hasta": 1820,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "viene desde la colonia",
+        "fuente": "Q., cap. 1",
+        "rotulo": "COLONIA"
+       },
+       {
+        "id": "h-ny",
+        "fecha": "2012",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nueva York",
+        "fuente": "Q., prólogo, p. 21; nota de los editores",
+        "rotulo": "NUEVA YORK"
+       },
+       {
+        "id": "h-muere",
+        "fecha": "2013-01",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Murió en enero de dos mil trece",
+        "fuente": "Histórica XXXVII.1, p. 158",
+        "rotulo": "ENERO DE 2013"
+       },
+       {
+        "id": "h-libro",
+        "fecha": "2013-05",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "El libro salió en mayo",
+        "fuente": "créditos: «Primera edición: Lima, mayo de 2013»",
+        "rotulo": "MAYO DE 2013"
+       },
+       {
+        "id": "h-nace",
+        "fecha": "1956",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nació en Lima, en mil novecientos cincuenta y seis",
+        "fuente": "Q., prólogo, p. 15",
+        "rotulo": "LIMA · 1956"
+       }
+      ]
+     },
+     "en": 0.3,
+     "cursor": {
+      "ano": 1820,
+      "mueve": [
+       {
+        "en": 2.2,
+        "dura": 4.6,
+        "ano": 2000,
+        "peso": "solemne"
+       },
+       {
+        "en": 18.76,
+        "dura": 2.2,
+        "ano": 1750,
+        "peso": "solemne"
+       }
+      ]
+     },
+     "rotulos": [
+      {
+       "desde": 0,
+       "hasta": 2.2,
+       "texto": "DESDE 1820"
+      },
+      {
+       "desde": 6.9,
+       "hasta": 18.76,
+       "texto": "1820–2000"
+      },
+      {
+       "desde": 20.96,
+       "hasta": 99,
+       "texto": "COLONIA"
+      }
+     ],
+     "memoria": {
+      "marcas": [
+       {
+        "ano": 1820,
+        "texto": "1820",
+        "en": 2.6
+       }
+      ],
+      "cuentas": []
+     },
+     "tenue": [
+      [
+       21.4,
+       99
+      ]
+     ],
+     "oculto": [],
+     "sale": 23.57
+    },
     "fondo": "#1c1b19"
    },
    "audio": {
@@ -1080,13 +1245,30 @@
       }
      },
      {
-      "tipo": "velo",
-      "color": "#000000",
-      "w": 2400,
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
       "en": 22.82,
-      "dura": 1.2,
+      "entra": "aparece",
+      "dura": 0.8,
       "peso": "solemne",
-      "sale": 25.79
+      "sombra": false,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.5,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "texto",
@@ -1098,7 +1280,8 @@
       "size": 44,
       "color": "papel",
       "fuente": "maquina",
-      "sale": 25.79
+      "sale": 25.79,
+      "respaldo": true
      },
      {
       "tipo": "imagen",
@@ -1180,7 +1363,7 @@
       "peso": "solemne"
      },
      {
-      "en": 25.79,
+      "en": 23.72,
       "dura": 0.01,
       "x": 960,
       "y": 540,
@@ -1213,6 +1396,162 @@
       "alinea": "izquierda"
      }
     ],
+    "riel": {
+     "linea": {
+      "desde": 1740,
+      "hasta": 2015,
+      "px_por_ano": 100,
+      "tramos": [
+       {
+        "id": "t1",
+        "desde": 1750,
+        "hasta": 1820,
+        "titulo": "I · La plata y el mercurio"
+       },
+       {
+        "id": "t2",
+        "desde": 1821,
+        "hasta": 1849,
+        "titulo": "II · El botín de la independencia"
+       },
+       {
+        "id": "t3",
+        "desde": 1849,
+        "hasta": 1859,
+        "titulo": "III · El guano"
+       },
+       {
+        "id": "t4",
+        "desde": 1860,
+        "hasta": 1879,
+        "titulo": "IV · El guano monopolizado y las obras"
+       },
+       {
+        "id": "t5",
+        "desde": 1879,
+        "hasta": 1884,
+        "titulo": "V · La guerra perdida"
+       },
+       {
+        "id": "t6",
+        "desde": 1884,
+        "hasta": 1895,
+        "titulo": "VI · Los ferrocarriles por la deuda"
+       },
+       {
+        "id": "t7",
+        "desde": 1895,
+        "hasta": 1931,
+        "titulo": "VII · Los empréstitos de la modernización"
+       },
+       {
+        "id": "t8",
+        "desde": 1931,
+        "hasta": 1963,
+        "titulo": "VIII · Los pactos secretos"
+       },
+       {
+        "id": "t9",
+        "desde": 1963,
+        "hasta": 1990,
+        "titulo": "IX · El contrabando y las empresas del Estado"
+       },
+       {
+        "id": "t10",
+        "desde": 1990,
+        "hasta": 2000,
+        "titulo": "X · El Estado capturado"
+       },
+       {
+        "id": "ep",
+        "desde": 2000,
+        "hasta": 2012,
+        "titulo": "Epílogo"
+       }
+      ],
+      "hitos": [
+       {
+        "id": "h-cuenta",
+        "fecha": "1820",
+        "hasta": 2000,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "Desde mil ochocientos veinte",
+        "fuente": "Q., apéndice, p. 554",
+        "rotulo": "LA CUENTA · 1820–2000"
+       },
+       {
+        "id": "h-colonia",
+        "fecha": "1750",
+        "hasta": 1820,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "viene desde la colonia",
+        "fuente": "Q., cap. 1",
+        "rotulo": "COLONIA"
+       },
+       {
+        "id": "h-ny",
+        "fecha": "2012",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nueva York",
+        "fuente": "Q., prólogo, p. 21; nota de los editores",
+        "rotulo": "NUEVA YORK"
+       },
+       {
+        "id": "h-muere",
+        "fecha": "2013-01",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Murió en enero de dos mil trece",
+        "fuente": "Histórica XXXVII.1, p. 158",
+        "rotulo": "ENERO DE 2013"
+       },
+       {
+        "id": "h-libro",
+        "fecha": "2013-05",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "El libro salió en mayo",
+        "fuente": "créditos: «Primera edición: Lima, mayo de 2013»",
+        "rotulo": "MAYO DE 2013"
+       },
+       {
+        "id": "h-nace",
+        "fecha": "1956",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nació en Lima, en mil novecientos cincuenta y seis",
+        "fuente": "Q., prólogo, p. 15",
+        "rotulo": "LIMA · 1956"
+       }
+      ]
+     },
+     "en": 23.02,
+     "cursor": {
+      "ano": 2012,
+      "mueve": [
+       {
+        "en": 23.37,
+        "dura": 1.2,
+        "ano": 2013,
+        "peso": "solemne"
+       }
+      ]
+     },
+     "rotulos": [],
+     "memoria": {
+      "marcas": [],
+      "cuentas": []
+     },
+     "tenue": [],
+     "oculto": []
+    },
     "fondo": "#1c1b19"
    },
    "audio": {
@@ -1270,56 +1609,40 @@
     "capas": [
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/capas/cielo-lima.png",
-      "x": 960,
-      "y": 540,
-      "w": 2700,
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 344.6,
+      "y": 424.6,
+      "w": 3923,
       "en": 0,
       "id": "fondo",
       "sombra": false,
       "entra": "corte",
-      "z": -1.2,
       "apaga": [
        {
-        "en": 0,
-        "nivel": 0.8,
+        "en": -1,
+        "nivel": 0.5,
         "dura": 0.01
        }
       ],
-      "mueve": [
-       {
-        "en": 0,
-        "dura": 70,
-        "x": 610,
-        "peso": "natural"
-       }
-      ]
-     },
-     {
-      "tipo": "aves",
-      "id": "fondo",
-      "x": 960,
-      "y": 150,
-      "w": 1920,
-      "h": 160,
-      "n": 5,
-      "vel": 22,
-      "size": 12,
-      "en": 0,
-      "entra": "corte",
-      "semilla": 155,
-      "z": -0.7749999999999999
+      "sale": 6.01,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/capas/lima-calles.png",
+      "src": "imagenes/higgsfield/v10/lima-1956.png",
       "x": 960,
       "y": 540,
       "w": 2040,
-      "en": 0,
+      "en": 3.36,
       "id": "fondo",
-      "sombra": false,
-      "entra": "aparece",
+      "sombra": true,
+      "entra": "cae",
       "apaga": [
        {
         "en": 0,
@@ -1327,57 +1650,29 @@
         "dura": 0.01
        }
       ],
-      "z": -0.35,
-      "dura": 0.8
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/capas/lima-auto.png",
-      "x": 1700,
-      "y": 930,
-      "w": 520,
-      "en": 0,
-      "sombra": false,
-      "z": 0.15,
-      "piso": true,
-      "mueve": [
-       {
-        "en": 0.5,
-        "dura": 22,
-        "x": 1420,
-        "y": 960,
-        "escala": 1.12,
-        "peso": "natural"
-       }
-      ],
-      "id": "fondo",
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.8,
-        "dura": 0.01
-       }
-      ]
+      "z": 0,
+      "dura": 0.6
      },
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/medallon-quiroz-a.png",
-      "x": 960,
-      "y": 470,
-      "w": 420,
+      "x": 344.6,
+      "y": 290.0,
+      "w": 808,
       "en": 0.2,
       "entra": "crece",
       "peso": "ligero",
       "dura": 0.45,
       "mueve": [
        {
-        "en": 3.4099999999999997,
+        "en": 3.0599999999999996,
         "dura": 0.8,
-        "x": 1552,
-        "y": 300,
-        "escala": 0.5
+        "x": -732.3,
+        "y": 540.0,
+        "escala": 0.62
        }
       ],
+      "sale": 4.909999999999999,
       "etiqueta": {
        "texto": [
         "ALFONSO W. QUIROZ NORRIS",
@@ -1385,15 +1680,15 @@
        ],
        "en": 0.6,
        "lado": "abajo",
-       "size": 24,
-       "margen": 14,
-       "hasta": 3.31
+       "size": 46,
+       "margen": 27,
+       "hasta": 3.01
       }
      },
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/capas/cielo-lima.png",
-      "x": 4960,
+      "x": 6960,
       "y": 540,
       "w": 2700,
       "en": 0,
@@ -1412,7 +1707,7 @@
        {
         "en": 0,
         "dura": 70,
-        "x": 4610,
+        "x": 6610,
         "peso": "natural"
        }
       ]
@@ -1420,7 +1715,7 @@
      {
       "tipo": "aves",
       "id": "fondo",
-      "x": 4960,
+      "x": 6960,
       "y": 120,
       "w": 1920,
       "h": 120,
@@ -1435,7 +1730,7 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/capas/piscina-recinto.png",
-      "x": 4960,
+      "x": 6960,
       "y": 540,
       "w": 2040,
       "en": 0,
@@ -1457,10 +1752,10 @@
        "NADADOR DE COMPETENCIA",
        "PERÚ · INFANTIL Y JUVENIL"
       ],
-      "x": 5350,
+      "x": 7350,
       "y": 300,
       "w": 640,
-      "en": 7.26,
+      "en": 10.459999999999999,
       "size": 30,
       "color": "papel",
       "fuente": "mono",
@@ -1468,8 +1763,8 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-archivo.png",
-      "x": 8960,
+      "src": "imagenes/higgsfield/v10/archivo-lima.png",
+      "x": 10960,
       "y": 540,
       "w": 2040,
       "en": 0,
@@ -1479,23 +1774,16 @@
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.5,
+        "nivel": 0.72,
         "dura": 0.01
        }
-      ],
-      "ajuste": {
-       "brillo": 1.0,
-       "contraste": 0.97,
-       "saturacion": 0.86,
-       "tono": -4,
-       "sepia": 0.14
-      }
+      ]
      },
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/v9/medallon-cueto.png",
-      "x": 8300,
-      "y": 600,
+      "x": 10400,
+      "y": 540,
       "w": 260,
       "en": 14.63,
       "entra": "crece",
@@ -1507,7 +1795,7 @@
         "HISTORIADOR · AMIGO DESDE LOS 15"
        ],
        "en": 15.13,
-       "lado": "arriba",
+       "lado": "abajo",
        "size": 24,
        "margen": 14
       }
@@ -1515,8 +1803,8 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/libros/libro-historia-corrupcion.png",
-      "x": 8780,
-      "y": 560,
+      "x": 10900,
+      "y": 540,
       "w": 300,
       "en": 14.530000000000001,
       "hijos": [
@@ -1553,9 +1841,9 @@
      {
       "tipo": "texto",
       "texto": "inagotable",
-      "x": 9260,
-      "y": 560,
-      "w": 760,
+      "x": 11460,
+      "y": 540,
+      "w": 700,
       "en": 24.78,
       "size": 110,
       "color": "papel",
@@ -1566,9 +1854,9 @@
      },
      {
       "tipo": "texto",
-      "texto": "M. CUETO, PRÓLOGO, P. 15",
-      "x": 9260,
-      "y": 670,
+      "texto": "M. CUETO, PRÓLOGO, P. 15",
+      "x": 11460,
+      "y": 650,
       "w": 700,
       "en": 25.48,
       "size": 24,
@@ -1578,58 +1866,116 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v9/puente-lima-piscina.png",
-      "x": 2960,
+      "src": "imagenes/higgsfield/v10/puente-lima-avenida.png",
+      "x": 2320,
       "y": 540,
       "w": 2600,
-      "en": 6.21,
+      "en": 5.81,
       "sombra": false,
       "entra": "aparece",
-      "dura": 0.35,
-      "sale": 8.06
+      "dura": 0.7,
+      "sale": 11.26,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ]
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v9/puente-piscina-archivo.png",
-      "x": 6960,
+      "src": "imagenes/higgsfield/v10/puente-miraflores.png",
+      "x": 3960,
       "y": 540,
       "w": 2600,
-      "en": 11.49,
+      "en": 6.26,
       "sombra": false,
       "entra": "aparece",
       "dura": 0.35,
-      "sale": 13.54
+      "sale": 11.26,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v10/puente-costa-verde.png",
+      "x": 5600,
+      "y": 540,
+      "w": 2600,
+      "en": 6.26,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.35,
+      "sale": 10.76,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v10/puente-piscina-archivo.png",
+      "x": 8960,
+      "y": 540,
+      "w": 2600,
+      "en": 12.58,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.35,
+      "sale": 14.63,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.76,
+        "dura": 0.01
+       }
+      ]
      }
     ],
+    "inicio": {
+     "x": 344.6,
+     "y": 424.6,
+     "escala": 0.52
+    },
     "camara": [
      {
-      "en": 0.3,
-      "dura": 6.51,
-      "x": 900,
-      "y": 560,
-      "escala": 1.18,
-      "peso": "solemne"
+      "en": 4.11,
+      "dura": 1.9,
+      "x": 960,
+      "y": 540,
+      "escala": 1,
+      "peso": "solemne",
+      "log": true
      },
      {
       "en": 6.26,
-      "dura": 1.8,
-      "x": 4960,
+      "dura": 5.0,
+      "x": 6960,
       "y": 540,
       "escala": 1,
-      "peso": "pesado"
-     },
-     {
-      "en": 8.16,
-      "dura": 4.3,
-      "x": 5000,
-      "y": 600,
-      "escala": 1.15,
       "peso": "solemne"
      },
      {
-      "en": 11.54,
+      "en": 11.36,
+      "dura": 1.07,
+      "x": 7000,
+      "y": 600,
+      "escala": 1.06,
+      "peso": "natural"
+     },
+     {
+      "en": 12.63,
       "dura": 2.0,
-      "x": 8960,
+      "x": 10960,
       "y": 540,
       "escala": 1,
       "peso": "pesado"
@@ -1637,7 +1983,7 @@
     ],
     "sfx": [
      {
-      "en": 7.56,
+      "en": 7.46,
       "nombre": "soplo",
       "volumen": 0.2
      }
@@ -1649,7 +1995,7 @@
       "texto": "LIMA · 1956",
       "x": 110,
       "y": 952,
-      "hasta": 6.56,
+      "hasta": 6.26,
       "caja": true,
       "abajo": 996,
       "alinea": "izquierda"
@@ -1666,6 +2012,175 @@
       "alinea": "izquierda"
      }
     ],
+    "riel": {
+     "linea": {
+      "desde": 1740,
+      "hasta": 2015,
+      "px_por_ano": 100,
+      "tramos": [
+       {
+        "id": "t1",
+        "desde": 1750,
+        "hasta": 1820,
+        "titulo": "I · La plata y el mercurio"
+       },
+       {
+        "id": "t2",
+        "desde": 1821,
+        "hasta": 1849,
+        "titulo": "II · El botín de la independencia"
+       },
+       {
+        "id": "t3",
+        "desde": 1849,
+        "hasta": 1859,
+        "titulo": "III · El guano"
+       },
+       {
+        "id": "t4",
+        "desde": 1860,
+        "hasta": 1879,
+        "titulo": "IV · El guano monopolizado y las obras"
+       },
+       {
+        "id": "t5",
+        "desde": 1879,
+        "hasta": 1884,
+        "titulo": "V · La guerra perdida"
+       },
+       {
+        "id": "t6",
+        "desde": 1884,
+        "hasta": 1895,
+        "titulo": "VI · Los ferrocarriles por la deuda"
+       },
+       {
+        "id": "t7",
+        "desde": 1895,
+        "hasta": 1931,
+        "titulo": "VII · Los empréstitos de la modernización"
+       },
+       {
+        "id": "t8",
+        "desde": 1931,
+        "hasta": 1963,
+        "titulo": "VIII · Los pactos secretos"
+       },
+       {
+        "id": "t9",
+        "desde": 1963,
+        "hasta": 1990,
+        "titulo": "IX · El contrabando y las empresas del Estado"
+       },
+       {
+        "id": "t10",
+        "desde": 1990,
+        "hasta": 2000,
+        "titulo": "X · El Estado capturado"
+       },
+       {
+        "id": "ep",
+        "desde": 2000,
+        "hasta": 2012,
+        "titulo": "Epílogo"
+       }
+      ],
+      "hitos": [
+       {
+        "id": "h-cuenta",
+        "fecha": "1820",
+        "hasta": 2000,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "Desde mil ochocientos veinte",
+        "fuente": "Q., apéndice, p. 554",
+        "rotulo": "LA CUENTA · 1820–2000"
+       },
+       {
+        "id": "h-colonia",
+        "fecha": "1750",
+        "hasta": 1820,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "viene desde la colonia",
+        "fuente": "Q., cap. 1",
+        "rotulo": "COLONIA"
+       },
+       {
+        "id": "h-ny",
+        "fecha": "2012",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nueva York",
+        "fuente": "Q., prólogo, p. 21; nota de los editores",
+        "rotulo": "NUEVA YORK"
+       },
+       {
+        "id": "h-muere",
+        "fecha": "2013-01",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Murió en enero de dos mil trece",
+        "fuente": "Histórica XXXVII.1, p. 158",
+        "rotulo": "ENERO DE 2013"
+       },
+       {
+        "id": "h-libro",
+        "fecha": "2013-05",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "El libro salió en mayo",
+        "fuente": "créditos: «Primera edición: Lima, mayo de 2013»",
+        "rotulo": "MAYO DE 2013"
+       },
+       {
+        "id": "h-nace",
+        "fecha": "1956",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nació en Lima, en mil novecientos cincuenta y seis",
+        "fuente": "Q., prólogo, p. 15",
+        "rotulo": "LIMA · 1956"
+       }
+      ]
+     },
+     "en": -1,
+     "cursor": {
+      "ano": 2013,
+      "mueve": [
+       {
+        "en": 3.31,
+        "dura": 2.0,
+        "ano": 1956,
+        "peso": "solemne"
+       }
+      ]
+     },
+     "rotulos": [],
+     "memoria": {
+      "marcas": [
+       {
+        "ano": 2013,
+        "texto": "2013",
+        "en": -1,
+        "sale": 6.26
+       }
+      ],
+      "cuentas": []
+     },
+     "tenue": [
+      [
+       4.11,
+       99
+      ]
+     ],
+     "oculto": [],
+     "sale": 6.26
+    },
     "fondo": "#1c1b19"
    },
    "audio": {

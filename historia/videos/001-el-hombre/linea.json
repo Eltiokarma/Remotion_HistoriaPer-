@@ -1,0 +1,30 @@
+{
+ "episodio": "001-el-hombre",
+ "version": "2026-12-09 · el riel de la serie en el Prólogo (revisión de Gerson, punto 1)",
+ "esquema": "DIRECCION_EXPEDIENTE.md §17.2, el mismo de los episodios (lo lee expediente_lib.leer_linea). Los tramos son los de la serie, de videos/mapa-serie.md; en el Prólogo la tira va arriba del cuadro (RielCuadro) y no hay corcho.",
+ "desde": 1740,
+ "hasta": 2015,
+ "px_por_ano": 100,
+ "tramos": [
+  {"id": "t1", "desde": 1750, "hasta": 1820, "titulo": "I · La plata y el mercurio"},
+  {"id": "t2", "desde": 1821, "hasta": 1849, "titulo": "II · El botín de la independencia"},
+  {"id": "t3", "desde": 1849, "hasta": 1859, "titulo": "III · El guano"},
+  {"id": "t4", "desde": 1860, "hasta": 1879, "titulo": "IV · El guano monopolizado y las obras"},
+  {"id": "t5", "desde": 1879, "hasta": 1884, "titulo": "V · La guerra perdida"},
+  {"id": "t6", "desde": 1884, "hasta": 1895, "titulo": "VI · Los ferrocarriles por la deuda"},
+  {"id": "t7", "desde": 1895, "hasta": 1931, "titulo": "VII · Los empréstitos de la modernización"},
+  {"id": "t8", "desde": 1931, "hasta": 1963, "titulo": "VIII · Los pactos secretos"},
+  {"id": "t9", "desde": 1963, "hasta": 1990, "titulo": "IX · El contrabando y las empresas del Estado"},
+  {"id": "t10", "desde": 1990, "hasta": 2000, "titulo": "X · El Estado capturado"},
+  {"id": "ep", "desde": 2000, "hasta": 2012, "titulo": "Epílogo"}
+ ],
+ "nota_tramos": "En mapa-serie.md el tramo III empieza en 1840 (se monta sobre el II, 1821–1849); en la tira se corta en 1849 para que dos tramos no se pisen. Los años de cada tramo son del índice del libro (Quiroz, caps. 1–7).",
+ "hitos": [
+  {"id": "h-cuenta", "fecha": "1820", "hasta": 2000, "carril": "arriba", "piezas": [], "ancla_voz": "Desde mil ochocientos veinte", "fuente": "Q., apéndice, p. 554", "rotulo": "LA CUENTA · 1820–2000"},
+  {"id": "h-colonia", "fecha": "1750", "hasta": 1820, "carril": "arriba", "piezas": [], "ancla_voz": "viene desde la colonia", "fuente": "Q., cap. 1", "rotulo": "COLONIA"},
+  {"id": "h-ny", "fecha": "2012", "hasta": null, "carril": "abajo", "piezas": [], "ancla_voz": "Nueva York", "fuente": "Q., prólogo, p. 21; nota de los editores", "rotulo": "NUEVA YORK"},
+  {"id": "h-muere", "fecha": "2013-01", "hasta": null, "carril": "abajo", "piezas": [], "ancla_voz": "Murió en enero de dos mil trece", "fuente": "Histórica XXXVII.1, p. 158", "rotulo": "ENERO DE 2013"},
+  {"id": "h-libro", "fecha": "2013-05", "hasta": null, "carril": "abajo", "piezas": [], "ancla_voz": "El libro salió en mayo", "fuente": "créditos: «Primera edición: Lima, mayo de 2013»", "rotulo": "MAYO DE 2013"},
+  {"id": "h-nace", "fecha": "1956", "hasta": null, "carril": "abajo", "piezas": [], "ancla_voz": "Nació en Lima, en mil novecientos cincuenta y seis", "fuente": "Q., prólogo, p. 15", "rotulo": "LIMA · 1956"}
+ ]
+}

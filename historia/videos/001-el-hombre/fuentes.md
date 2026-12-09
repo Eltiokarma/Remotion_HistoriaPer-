@@ -184,6 +184,28 @@ Las cuatro dudosas de verdad (sin WAV que las explique): `s02-nadador` (001 y 00
 
 **Medallón de Marcos Cueto.** Redibujo con Higgsfield, en el estilo de `medallon-quiroz-b.png`, de la foto *Marcos Cueto ICHST 2025 MRD.jpg* de **Mike Dickison**, licencia **CC BY 4.0**, vía Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Marcos_Cueto_ICHST_2025_MRD.jpg). Crédito: «Foto: Mike Dickison, CC BY 4.0, vía Wikimedia Commons», que va en la descripción del video. La licencia permite obras derivadas con atribución. Se cotejó con la foto: el pelo, la barba, la bufanda y la sonrisa coinciden, y el rostro sale algo más delgado. Es una ilustración basada en la foto, no la foto.
 
+**Revisión de Gerson del 2026-12-09, puntos 1 y 3–6: Lima de 1956, los tres puentes a la piscina y el archivo.** Todo en
+`imagenes/higgsfield/v10/` y en R2. Generadas con Higgsfield (`gpt_image_2_6`, calidad alta, 2K) desde **fotos reales** como
+referencia de composición, arquitectura, vehículos y ropa, y con las ilustraciones del episodio como referencia de estilo
+(`capas/lima-calles.png` y `capas/piscina-recinto.png`, aplanadas con `capas/cielo-lima.png`). Son **recreaciones ilustradas,
+no fotografías ni documentos de época**. Licencia de uso de las salidas: plan de Higgsfield, **[VERIFICAR]** términos vigentes.
+Ninguna lleva texto legible ni rostro. Se revisaron con recortes a resolución completa contra «Lo que delata a la IA»
+(`../ESTILO_VIDEO.md` §2); dos se corrigieron con edición sobre la misma imagen.
+
+| Archivo | Trabajo | Fotos de referencia | Qué es |
+|---|---|---|---|
+| `lima-1956.png` | `d8912282-1e08-4a55-a85b-64f54ea9677b` (edición de `1e0eead4-ea07-4207-8867-54fca28404a9`: la placa del pedestal y los toldos tenían letras falsas; quedan lisos) | *Plaza San Martín, c. 1951* (autor desconocido, PD-Peru-photo, vía Commons: https://commons.wikimedia.org/wiki/File:Plaza_San_Mart%C3%ADn,_c._1951.png) | s02: la Plaza San Martín hacia 1956 desde lo alto, como la foto: el monumento, el edificio del cine Metro con su torre, los portales, un tranvía crema y verde con su trole, autos de 1948–1955 y gente con sombrero y faldas a media pierna, cada figura distinta |
+| `puente-lima-avenida.png` | `ac3387a6-2fcd-4de6-bd8a-a9eead052deb` | la misma foto y `lima-1956.png` | s02, puente 1: los portales de la plaza siguen en una avenida con palmeras, rieles y tranvía, autos y un ómnibus de los años cincuenta |
+| `puente-miraflores.png` | `a751a500-a266-4920-ae91-b030d7533c1b` | `lima-1956.png` y `piscina-recinto.png` | s02, puente 2: una calle de casas de Miraflores de los años cuarenta y cincuenta que termina en el malecón y el mar |
+| `puente-costa-verde.png` | `6d785a89-f545-4275-9956-0eb900058f4f` | `piscina-recinto.png` y `lima-1956.png` | s02, puente 3: el acantilado de la Costa Verde, la playa de piedras y la tribuna de la piscina, que sigue en `piscina-recinto.png` |
+| `puente-piscina-archivo.png` (v10; reemplaza al de v9) | `73fc3d27-a0b1-40a6-be61-416d1faf7184` (edición de `5c743382-c835-43c0-bb01-bd39397152e6`, que repetía la sala entera junto a la sala: su tercio derecho queda en el estante de rejilla) | `piscina-recinto.png` y `archivo-lima.png` | s02: el borde de la piscina, una puerta y un pasillo de baldosas, y el estante de rejilla con que empieza la sala; bordes fundidos con el mismo perfil del puente de v9 |
+| `archivo-lima.png` | `bbed5f74-1ae1-422b-b497-bf481e332699` (edición de `e0af908c-ba5c-4e9e-b7cf-2998e2fc5f15`: los legajos estaban atados con moños de regalo y la pared del fondo tenía un escudo con letras inventadas y retratos con rostros inventados; quedan nudos planos, un mapa del Perú sin letras y un reloj sin números) | *N° 39. Lima. Sala de lectura de la Biblioteca Nacional* y *N° 40. Lima. Sala de los libros BN* (Commons, categoría «Gran Biblioteca Pública de Lima»: https://commons.wikimedia.org/wiki/File:N%C2%B0_39._Lima._Sala_de_lectura_de_la_Biblioteca_Nacional.png y https://commons.wikimedia.org/wiki/File:N%C2%B0_40._Lima._Sala_de_los_libros_BN.png; fecha y licencia **[VERIFICAR]** en su página, solo se usaron como referencia) | s02, el fondo de Cueto y «inagotable»: una sala de lectura de Lima con estantes de rejilla, volúmenes y legajos, mesas largas, ventanas altas con la luz gris de Lima y, en la mesa de adelante, un volumen manuscrito abierto, un lápiz y fichas. Reemplaza a `fondo-archivo.png` del Ep. 3 (que «parecía AI slop») |
+
+Los tres puentes de Lima se solapan 960 px con su vecino y llevan un borde transparente gradual (smoothstep) de 260 px pegado al
+borde del vecino; el de la Costa Verde, además, se vuelve transparente antes de su propia tribuna, para que quede solo la de la
+piscina. Hecho con un script en la sesión sobre el PNG generado.
+`capas/lima-calles.png` no se toca: la sigue usando s04 (la otra conversación).
+
 **Retratos que no se pudieron conseguir (2026-12-08).** No hay foto libre de **Félix Denegri Luna** (1919–1998, según Wikidata), **Herbert S. Klein** ni **Franklin Pease**. La única de **Fernand Braudel** en Commons (Jerry Bauer, 1988, solapa de un libro, 434 × 563 px) tiene un pedido de borrado. Siguen como silueta sin rasgos (lección I2) hasta que Gerson dé una foto para redibujar.
 
 **Segunda opinión antes del render de revisión (2026-12-08).** Decisiones tomadas con cuadros fijos antes y después, por encargo de Gerson:
