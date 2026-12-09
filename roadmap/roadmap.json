@@ -4279,6 +4279,35 @@
         "maquina": "contenedor de la sesión en la nube (cuadros fijos: 88 a escala 0,5, del 0:00 al 1:27, medidos con date; las tandas de prueba anteriores no se cuentan)"
       },
       "nota": "El video del estudio (0:26–0:50) es de otra conversación; el cierre de s01 empieza en «murió». Entrada a Lima sin corte (la foto es el lugar y la cámara empieza a 0,52): un primer intento con corte dejaba un salto de nitidez medido (diferencia media 10,3 en el cuadro del corte). Dos imágenes corregidas con edición (letras falsas; moños y retratos con rostros inventados). Validar, typecheck y reglas sin errores. Los [VERIFICAR] de licencias siguen pendientes para la publicación. Falta que Gerson lo vea. Ajustes de la segunda opinión: riel atenuado bajo la regla de los botines, cámara quieta en la piscina (paneo de 4,6 s), archivo a 0,62 y sin afirmar que sea la Biblioteca Nacional, estudio dibujado quitado bajo el video. Sin generaciones después del aviso de saldo de Higgsfield."
+    },
+    {
+      "id": "p-prologo-rev-gerson-vista-2026-12-09",
+      "fase": "e1",
+      "titulo": "Prólogo 0:00–3:00: segunda opinión de la revisión de Gerson del 2026-12-09 y vista de revisión",
+      "entregable": "vista de 0:00–3:00 a 720p (historia/out/prologo-rev1209/prologo-0a3min-rev1209-720p.mp4, fuera de git); rótulo de Velasco en tira opaca",
+      "estado": "hecho",
+      "depende_de": [
+        "p-prologo-rev-gerson-timeline-lima-2026-12-09",
+        "p-prologo-video-estudio-2026-12-09",
+        "p-prologo-s03-carrusel-real-2026-12-09",
+        "p-prologo-s04-lima-minuto-2026-12-09"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-09",
+        "fin": "2026-12-09"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/001-el-hombre/revision_gerson_2026-12-09.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 676,
+        "maquina": "contenedor de la sesión en la nube (4 núcleos, 15 GB)"
+      },
+      "nota": "Revisado con 91 cuadros fijos (uno cada 2 s). Render medido: 5414 cuadros a 1440 × 810 en 3 tramos, 676 s; recodificado a 1280 × 720, 49,7 MB, 3:00 (ffprobe; el recodificado tiene 5413 cuadros). Sale con lo provisional marcado: la calle de s04 (hecha con Seedance 2.5, pendiente de rehacer con Happy Wan), el fundido de 1 s entre las dos ventanas del estudio y la casona de s03. No aprobado por Gerson todavía."
     }
   ]
 }

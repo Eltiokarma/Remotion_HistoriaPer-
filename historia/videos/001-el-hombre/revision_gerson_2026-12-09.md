@@ -269,3 +269,13 @@ ilegibles; la época es coherente (lámpara de banquero, tazón, resaltador, lá
   de saldo de Higgsfield (22:22 UTC) no se generó nada: todas las imágenes de este punto ya estaban hechas (la última, 22:22:12).
 - **Pendiente:** que Gerson lo vea; los `[VERIFICAR]` de licencias (Higgsfield y las dos fotos de la Biblioteca Nacional, usadas
   solo como referencia).
+
+## Segunda opinión y vista de revisión (2026-12-09)
+
+Decidido por la segunda opinión, **no aprobado por Gerson todavía**. Revisado con 91 cuadros fijos (uno cada 2 s, del 0:00 al 3:00).
+
+- **Corregido aquí:** en s03, el rótulo «JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO» pasó de ficha a tira opaca; sobre la reja de Palacio la caja translúcida no se leía.
+- **Sale provisional en la vista:** la calle de s04 (hecha con Seedance 2.5; pendiente de rehacer con Happy Wan desde los mismos cuadros clave; figuras translúcidas hacia el 6–7 s de la escena y el ómnibus que tapa el paso de 1980 a 1992 hacia el 35 s); el fundido de 1 s entre las dos vistas de la ventana del estudio (18–19 s de s01); la casona de s03, que quedó fuera.
+- **Para que Gerson lo decida viendo el video:** el rótulo del nadador entra a los 10,9 s de s02 y la voz dice «nadador» a los 7,0 s, porque el paneo de Lima a la piscina ahora dura 4,6 s; en los solapes de los puentes hay una doble imagen breve en pleno paneo.
+- **Vista:** `historia/out/prologo-rev1209/prologo-0a3min-rev1209-720p.mp4` (fuera de git), 1280 × 720, 3:00, 49,7 MB; render medido de 676 s.
+

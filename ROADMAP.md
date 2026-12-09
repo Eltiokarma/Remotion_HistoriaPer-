@@ -12,7 +12,7 @@ Actualizado: **2026-12-09**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **119** · 🔄 en curso: **13** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **2**
+✅ hecho: **120** · 🔄 en curso: **13** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **2**
 
 **Bloqueos y condiciones abiertas**
 
@@ -115,6 +115,7 @@ gantt
   Prólogo, revisión de Gerson del 2026-12-09, punto 7 el carrusel de s03 (1 28–2 04) más lento y recreado de fotos reales (con los ajustes de la segunda opinión) :done, pprologos03carruselreal20261209, 2026-12-09, 1d
   Prólogo video del estudio de Quiroz en s01 (0 26–0 51), punto 2 de la revisión de Gerson del 2026-12-09 :done, pprologovideoestudio20261209, 2026-12-09, 1d
   Prólogo 0 00–1 27 (revisión de Gerson del 2026-12-09, puntos 1 y 3–6) riel de la serie, vuelta a la mesa, Lima de 1956 desde una foto real, tres puentes a la piscina y el archivo nuevo :done, pprologorevgersontimelinelima20261209, 2026-12-09, 1d
+  Prólogo 0 00–3 00 segunda opinión de la revisión de Gerson del 2026-12-09 y vista de revisión :done, pprologorevgersonvista20261209, 2026-12-09, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -733,6 +734,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 128 s en contenedor de la sesión en la nube (cuadros fijos: 88 a escala 0,5, del 0:00 al 1:27, medidos con date; las tandas de prueba anteriores no se cuentan) · tokens ¿?
   - Nota: El video del estudio (0:26–0:50) es de otra conversación; el cierre de s01 empieza en «murió». Entrada a Lima sin corte (la foto es el lugar y la cámara empieza a 0,52): un primer intento con corte dejaba un salto de nitidez medido (diferencia media 10,3 en el cuadro del corte). Dos imágenes corregidas con edición (letras falsas; moños y retratos con rostros inventados). Validar, typecheck y reglas sin errores. Los [VERIFICAR] de licencias siguen pendientes para la publicación. Falta que Gerson lo vea. Ajustes de la segunda opinión: riel atenuado bajo la regla de los botines, cámara quieta en la piscina (paneo de 4,6 s), archivo a 0,62 y sin afirmar que sea la Biblioteca Nacional, estudio dibujado quitado bajo el video. Sin generaciones después del aviso de saldo de Higgsfield.
   - Evidencia: [001-el-hombre/revision_gerson_2026-12-09.md](historia/videos/001-el-hombre/revision_gerson_2026-12-09.md) · [001-el-hombre/fuentes.md](historia/videos/001-el-hombre/fuentes.md) · [001-el-hombre/linea.json](historia/videos/001-el-hombre/linea.json) · [Mesa/esquema.ts](historia/src/escenas/Mesa/esquema.ts)
+- [x] **Prólogo 0:00–3:00: segunda opinión de la revisión de Gerson del 2026-12-09 y vista de revisión** `p-prologo-rev-gerson-vista-2026-12-09` — ✅ hecho
+  - Entregable: vista de 0:00–3:00 a 720p (historia/out/prologo-rev1209/prologo-0a3min-rev1209-720p.mp4, fuera de git); rótulo de Velasco en tira opaca
+  - Depende de: `p-prologo-rev-gerson-timeline-lima-2026-12-09`, `p-prologo-video-estudio-2026-12-09`, `p-prologo-s03-carrusel-real-2026-12-09`, `p-prologo-s04-lima-minuto-2026-12-09`
+  - Prevista: — · Real: 2026-12-09
+  - Tiempo: H ¿? · A ¿? · R 676 s en contenedor de la sesión en la nube (4 núcleos, 15 GB) · tokens ¿?
+  - Nota: Revisado con 91 cuadros fijos (uno cada 2 s). Render medido: 5414 cuadros a 1440 × 810 en 3 tramos, 676 s; recodificado a 1280 × 720, 49,7 MB, 3:00 (ffprobe; el recodificado tiene 5413 cuadros). Sale con lo provisional marcado: la calle de s04 (hecha con Seedance 2.5, pendiente de rehacer con Happy Wan), el fundido de 1 s entre las dos ventanas del estudio y la casona de s03. No aprobado por Gerson todavía.
+  - Evidencia: [001-el-hombre/revision_gerson_2026-12-09.md](historia/videos/001-el-hombre/revision_gerson_2026-12-09.md)
 
 ### Episodio 0·3 · La deuda defraudada
 
