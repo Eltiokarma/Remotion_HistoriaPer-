@@ -88,3 +88,29 @@ Los tiempos son los del montaje del 2026-12-08 (vista `prologo-p3`), que reparte
 ## Estado de la revisión
 
 (Lo completa cada conversación al terminar su punto: qué se hizo, con qué trabajo y cómo se midió.)
+
+### Punto 7 · s03, la Católica y Velasco (1:28–2:04) — hecho el 2026-12-09, sin aprobar por Gerson
+
+- **Imágenes.** Las dos columnas collage (`v9/s03-columna-a/b.png`) se reemplazan por **seis tramos 16:9, uno por suceso**, en
+  `imagenes/higgsfield/v10/` (y en R2). Cada uno está recreado con Higgsfield (`gpt_image_2_6`) a partir de fotos reales de
+  Wikimedia Commons, que fijan la composición, los vehículos, la ropa y la arquitectura. De abajo arriba: los postulantes de espaldas
+  ante las listas de ingreso en Pando (1974); la casona de la oligarquía cerrada (Osambela); la asamblea de la reforma agraria ante
+  la casa hacienda (La Huaca, 1968–70); los soldados que entran a La Brea y Pariñas (9-X-1968); los blindados ante las rejas de
+  Palacio (3-X-1968); y el Palacio de 1938 con Velasco en silueta sin rasgos. Leído de abajo arriba, es una cronología hacia atrás
+  que termina en el golpe. Las tanquetas quedan justo debajo de Palacio, como en la Plaza de Armas. Fotos, trabajos y licencias en
+  `fuentes.md`.
+- **Lo que delataba a la IA y se corrigió con edición sobre la misma imagen:** el mismo peinado en todos los postulantes; tres
+  blindados idénticos con un emblema inventado (ahora son un blindado tipo M8, un tanque ligero tipo AMX-13 y un jeep); un arco
+  con dos discos sin sentido sobre la puerta de la refinería.
+- **Ritmo.** La cámara sale de la PUCP con «Católica» (3,4 s; antes, 6,0 s). Hace cinco tramos de 1,4 s encadenados, cada uno
+  de 1,65 s: frena en cada suceso sin detenerse en seco. Va a unos 580 px/s; el carrusel anterior iba a unos 1450. Se asienta en
+  Velasco a los 10,9 s, y «Velasco» suena a los 11,36 s. Los afiches caen con su palabra. Los segundos de las palabras de s03
+  se midieron con faster-whisper (`diseno/palabras_P7.json`); la estimación por letras erraba hasta 0,4 s.
+- **Rótulos.** La ficha de la PUCP sale al cerrar su frase (5,5 s) y ya no queda sobre la refinería. La tira «GOBIERNO MILITAR»
+  sale cuando entra la ficha de Velasco, que queda en el carril izquierdo, bajo su balcón. En el cuadro más cargado hay cuatro
+  piezas con texto (la ficha y los tres afiches).
+- **Encuadre final a ×1,4** (antes ×1,3), con el Palacio difuminado solo en sus 100 px de abajo: a ×1,3 asomaba al pie del
+  cuadro la reja del tramo de las tanquetas, debajo de la del Palacio (dos rejas).
+- **Cómo se midió:** cuadros fijos de s03 cada 0,5 s, tres pasadas de 73 cuadros (hoja en `diseno/s03-viaje-2026-12-09.jpg`);
+  `validar`, `typecheck` y `reglas` sin errores; `composicion_comprueba.py --solo s03` sin avisos. Esquema A, como antes. El
+  trabajo de la conversación (minutos y tokens) no se midió.

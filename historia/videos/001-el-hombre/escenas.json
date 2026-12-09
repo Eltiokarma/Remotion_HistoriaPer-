@@ -1705,9 +1705,9 @@
     "capas": [
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v9/s03-columna-a.png",
+      "src": "imagenes/higgsfield/v10/s03-1-pucp.png",
       "x": 960,
-      "y": -626.7,
+      "y": 540,
       "w": 1920,
       "en": 0,
       "sombra": false,
@@ -1715,9 +1715,49 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v9/s03-columna-b.png",
+      "src": "imagenes/higgsfield/v10/s03-2-casona.png",
       "x": 960,
-      "y": -3920.0,
+      "y": -270,
+      "w": 1920,
+      "en": 0,
+      "sombra": false,
+      "entra": "corte"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v10/s03-3-reforma.png",
+      "x": 960,
+      "y": -1080,
+      "w": 1920,
+      "en": 0,
+      "sombra": false,
+      "entra": "corte"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v10/s03-4-talara.png",
+      "x": 960,
+      "y": -1890,
+      "w": 1920,
+      "en": 0,
+      "sombra": false,
+      "entra": "corte"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v10/s03-5-tanquetas.png",
+      "x": 960,
+      "y": -2700,
+      "w": 1920,
+      "en": 0,
+      "sombra": false,
+      "entra": "corte"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v10/s03-6-palacio.png",
+      "x": 960,
+      "y": -3510,
       "w": 1920,
       "en": 0,
       "sombra": false,
@@ -1730,7 +1770,7 @@
       "w": 380,
       "h": 120,
       "color": "#a3322a",
-      "en": 13.39,
+      "en": 13.280000000000001,
       "entra": "cae",
       "dura": 0.35,
       "fija": true,
@@ -1741,7 +1781,7 @@
         "x": 190,
         "y": 60,
         "w": 360,
-        "en": 13.39,
+        "en": 13.280000000000001,
         "size": 34,
         "color": "papel",
         "fuente": "afiche",
@@ -1756,7 +1796,7 @@
       "w": 380,
       "h": 120,
       "color": "#a3322a",
-      "en": 14.4,
+      "en": 14.48,
       "entra": "cae",
       "dura": 0.35,
       "fija": true,
@@ -1767,7 +1807,7 @@
         "x": 190,
         "y": 60,
         "w": 360,
-        "en": 14.4,
+        "en": 14.48,
         "size": 34,
         "color": "papel",
         "fuente": "afiche",
@@ -1782,7 +1822,7 @@
       "w": 380,
       "h": 120,
       "color": "#a3322a",
-      "en": 12.67,
+      "en": 12.3,
       "entra": "cae",
       "dura": 0.35,
       "fija": true,
@@ -1793,7 +1833,7 @@
         "x": 190,
         "y": 60,
         "w": 360,
-        "en": 12.67,
+        "en": 12.3,
         "size": 34,
         "color": "papel",
         "fuente": "afiche",
@@ -1858,34 +1898,66 @@
     "camara": [
      {
       "en": 0.3,
-      "dura": 5.0,
-      "x": 1000,
-      "y": 580,
+      "dura": 3.1,
+      "x": 980,
+      "y": 560,
       "escala": 1.08,
       "peso": "solemne"
      },
      {
-      "en": 6.0,
-      "dura": 4.7,
-      "x": 926,
-      "y": -5106,
-      "escala": 1.3,
+      "en": 3.4,
+      "dura": 1.65,
+      "x": 960,
+      "y": -270,
+      "escala": 1.08,
+      "peso": "natural"
+     },
+     {
+      "en": 4.8,
+      "dura": 1.65,
+      "x": 960,
+      "y": -1080,
+      "escala": 1.08,
+      "peso": "natural"
+     },
+     {
+      "en": 6.2,
+      "dura": 1.65,
+      "x": 960,
+      "y": -1890,
+      "escala": 1.08,
+      "peso": "natural"
+     },
+     {
+      "en": 7.6,
+      "dura": 1.65,
+      "x": 960,
+      "y": -2700,
+      "escala": 1.08,
+      "peso": "natural"
+     },
+     {
+      "en": 9.0,
+      "dura": 1.9,
+      "x": 847,
+      "y": -3402,
+      "escala": 1.4,
       "peso": "solemne"
      }
     ],
     "sfx": [
      {
-      "en": 13.89,
+      "en": 13.780000000000001,
       "nombre": "afiche",
       "volumen": 0.35
      },
      {
-      "en": 14.9,
+      "en": 14.98,
       "nombre": "afiche",
       "volumen": 0.35
      },
      {
-      "en": 13.17,
+      "en": 12.8,
       "nombre": "afiche",
       "volumen": 0.35
      },
@@ -1905,7 +1977,7 @@
       ],
       "x": 110,
       "y": 908,
-      "hasta": 10.52,
+      "hasta": 5.54,
       "caja": true,
       "abajo": 996,
       "alinea": "izquierda"
@@ -1914,10 +1986,10 @@
       "en": 6.99,
       "forma": "tira",
       "texto": "GOBIERNO MILITAR · 1968–1980",
-      "x": 1810,
+      "x": 110,
       "y": 952,
-      "alinea": "derecha",
-      "hasta": 12.47,
+      "alinea": "izquierda",
+      "hasta": 10.72,
       "caja": false,
       "abajo": 996
      },
