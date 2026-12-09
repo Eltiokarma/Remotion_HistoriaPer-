@@ -182,6 +182,30 @@ Las cuatro dudosas de verdad (sin WAV que las explique): `s02-nadador` (001 y 00
 | `s03-columna-b.png` | `0a841f17-90d7-4cda-b312-a28fd780ea76` (edición de `ffe3eeb7…`) | s03: oleoducto en el desierto, tanquetas en desfile, la casona de la oligarquía cerrada con cadena, el Palacio con la silueta sin rasgos de Velasco en el balcón |
 | `medallon-cueto.png` | `9ce50d7d-c48d-4840-8320-17f861bc30a4` | s02: redibujo de una foto de Marcos Cueto (abajo) |
 
+**Revisión de Gerson del 2026-12-09, punto 7: el carrusel de s03 recreado de fotos reales.** Las dos columnas `s03-columna-a/b.png`
+«parecen AI slop» (Gerson) y dejan de usarse. Las reemplazan seis tramos 16:9 en `imagenes/higgsfield/v10/` (y en R2), uno por
+suceso, generados el 2026-12-09 con Higgsfield (`gpt_image_2_6`, calidad alta, 4k, 16:9), con `v9/ny-1980.png` como referencia de
+estilo y **fotos reales de la época como referencia de composición, vehículos, ropa y arquitectura**. Son **recreaciones ilustradas,
+no fotografías ni documentos de época**. Licencia de uso de las salidas: plan de Higgsfield, **[VERIFICAR]** términos vigentes. Las
+fotos de referencia no salen en pantalla; las licencias que figuran en Commons van anotadas por si alguna se usa después. Ninguna
+imagen lleva texto legible ni rostros reconocibles; Velasco es una silueta sin rasgos (lección I2). Se revisaron de cerca contra
+«Lo que delata a la IA» (`../ESTILO_VIDEO.md` §2) y se corrigieron tres editando la misma imagen. Bajadas a 2880 × 1620 y con el
+borde de abajo difuminado (los cinco de arriba) por `diseno/s03_tramos.py`.
+
+| Archivo | Trabajo | Qué es | Fotos de referencia |
+|---|---|---|---|
+| `s03-1-pucp.png` | `91cff19f-9128-4ca0-b45a-5393afdf795a` (edición de `f2cd619c…`: los peinados se repetían) | Postulantes de espaldas ante las listas de ingreso, campus de Pando, 1974 | No se halló foto libre del ingreso a la PUCP en los setenta (el repositorio PUCP cita una de 1983, *Postulantes al examen de admisión entrando a la Universidad*, que no se pudo abrir). Ropa de época tomada de [1971-07-13 – Inauguración del Monumento de los Próceres](https://commons.wikimedia.org/wiki/File:1971-07-13_-_Inauguraci%C3%B3n_del_Monumento_de_los_Pr%C3%B3ceres.png) (Lima, 1971) |
+| `s03-2-casona.png` | `3bd7a528-1467-4481-9c7e-aded3982c2ac` | La casona de la oligarquía cerrada, centro de Lima hacia 1970, con un sedán de los sesenta | [Casa de Osambela, fines del siglo XIX](https://commons.wikimedia.org/wiki/File:Casa_de_Osambela_late_19th_century.jpg) y [Plaza San Martín, 1970](https://commons.wikimedia.org/wiki/File:Plaza_San_Mart%C3%ADn_1970.jpg) (postal de Swiss-Foto, PD-Peru-photo) |
+| `s03-3-reforma.png` | `ab6a714d-bff6-4822-ba3c-9f54c6d06eec` | Asamblea campesina ante la casa hacienda: la entrega de las tierras a la cooperativa | [Reunión de campesinos (agraria) 1968-1970](https://commons.wikimedia.org/wiki/File:Reuni%C3%B3n_de_campesinos_(agraria)_1968-1970.jpg) y [Reunión de cooperativa agraria de la Huaca 1968-70](https://commons.wikimedia.org/wiki/File:Reuni%C3%B3n_de_cooperativa_agraria_de_la_Huaca_1968-70.jpg) (La Huaca, Piura; CC BY-SA 4.0; colección del Museo Polivalente Elba Aranda de Sarango) |
+| `s03-4-talara.png` | `bf30d719-e0cc-4477-819c-734e7e91c978` (edición de `b121f233…`: un arco con dos discos sin sentido sobre la puerta) | Soldados entran a la refinería de La Brea y Pariñas, 9 de octubre de 1968 | [Toma de La Brea y Pariñas, 9 de octubre de 1968](https://commons.wikimedia.org/wiki/File:Toma_de_La_Brea_y_Pari%C3%B1as,_9_de_octubre_de_1968.jpg) (archivo del diario *UNO*, autor desconocido, PD-Peru-anonymous) |
+| `s03-5-tanquetas.png` | `d326fc9a-92e7-40d2-b6b0-e7aedb91d2f2` (edición de `1336a32b…`: tres blindados clonados con un emblema inventado) | Blindados ante las rejas de Palacio la mañana del 3 de octubre de 1968: un blindado de seis ruedas tipo M8, un tanque ligero tipo AMX-13, un jeep | [Golpe estado 68 (Perù) 2](https://commons.wikimedia.org/wiki/File:Golpe_estado_68_(Per%C3%B9)_2.jpg) (tanquetas entrando a Palacio) y [Golpe estado 68 (Perù) 1](https://commons.wikimedia.org/wiki/File:Golpe_estado_68_(Per%C3%B9)_1.jpg) (un soldado cierra las rejas); «Nando M . G», Flickr, CC BY 2.0. El primer intento (`aa5a9202…`) falló en Higgsfield sin imagen |
+| `s03-6-palacio.png` | `a488f41b-9bb8-40c7-800c-a6d9d552bdf7` | La fachada de 1938 del Palacio de Gobierno con la silueta sin rasgos de Velasco en el balcón | [Palacio de Gobierno.JPG](https://commons.wikimedia.org/wiki/File:Palacio_de_Gobierno.JPG) (Manuel González Olaechea, 2007, CC BY-SA 3.0); no se halló una foto libre de la fachada hacia 1970 |
+
+Las fechas de los sucesos: el golpe, 3 de octubre de 1968 (Wikipedia, «1968 Peruvian coup d'état»); la toma de La Brea y Pariñas
+por la Primera Región Militar, 9 de octubre de 1968 (Wikipedia, «Expropriation of La Brea y Pariñas»); la ley de reforma agraria
+(D. L. 17716), 24 de junio de 1969 (Wikipedia, «Peruvian Agrarian Reform»). Consultadas el 2026-12-09; fuente general, como las
+fechas de Velasco de la fila de s03 de arriba. Ningún rótulo nuevo las pone en pantalla.
+
 **Medallón de Marcos Cueto.** Redibujo con Higgsfield, en el estilo de `medallon-quiroz-b.png`, de la foto *Marcos Cueto ICHST 2025 MRD.jpg* de **Mike Dickison**, licencia **CC BY 4.0**, vía Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Marcos_Cueto_ICHST_2025_MRD.jpg). Crédito: «Foto: Mike Dickison, CC BY 4.0, vía Wikimedia Commons», que va en la descripción del video. La licencia permite obras derivadas con atribución. Se cotejó con la foto: el pelo, la barba, la bufanda y la sonrisa coinciden, y el rostro sale algo más delgado. Es una ilustración basada en la foto, no la foto.
 
 **Retratos que no se pudieron conseguir (2026-12-08).** No hay foto libre de **Félix Denegri Luna** (1919–1998, según Wikidata), **Herbert S. Klein** ni **Franklin Pease**. La única de **Fernand Braudel** en Commons (Jerry Bauer, 1988, solapa de un libro, 434 × 563 px) tiene un pedido de borrado. Siguen como silueta sin rasgos (lección I2) hasta que Gerson dé una foto para redibujar.

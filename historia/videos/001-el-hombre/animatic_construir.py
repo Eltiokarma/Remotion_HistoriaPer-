@@ -196,16 +196,24 @@ s02 = {"capas": celdas_puente([g2a, g2b, g2c], [("puente-lima-piscina.png", pis 
 s = "s03"
 afi = W(s, 3, "régimen")
 # Gerson, 2026-12-08: primero la Católica con los postulantes buscando su nombre en las listas (de espaldas, sin rostros); después
-# la cámara sube por un carrusel vertical sin cielo (cada imagen termina donde empieza la siguiente): reforma agraria, la
-# refinería nacionalizada, el oleoducto, las tanquetas, la casona de la oligarquía cerrada, y se asienta en el Palacio con la
-# silueta de Velasco en el balcón. Dos columnas de 2160×3840 mostradas a 1920 de ancho (3413 de alto); B pisa 120 px a A.
-HC = 1920 * 3840 / 2160
-YA = 1080 - HC / 2                 # A: su borde de abajo en el borde de abajo del cuadro
-YB = 1080 - HC + 120 - HC / 2      # B: encima de A
-g3 = [img(V9 + "s03-columna-a.png", 960, round(YA, 1), 1920, 0, sombra=False, entra="corte"),
-      img(V9 + "s03-columna-b.png", 960, round(YB, 1), 1920, 0, sombra=False, entra="corte")]
+# la cámara sube por un carrusel vertical sin cielo (cada imagen termina donde empieza la siguiente) y se asienta en el Palacio con
+# la silueta de Velasco en el balcón.
+# Gerson, 2026-12-09 (punto 7): «más lenta, con los cuadros necesarios para que no se sienta rígida», y las dos columnas collage
+# «parecen AI slop». Ahora son seis tramos 16:9, uno por suceso, recreados de fotos reales de la época (fuentes.md), de abajo
+# arriba como una cronología hacia atrás que termina en el golpe: las listas de la PUCP (1974), la casona de la oligarquía
+# cerrada, la asamblea de la reforma agraria (La Huaca, 1968–70), la toma de La Brea y Pariñas (9-X-1968), las tanquetas ante
+# las rejas de Palacio (3-X-1968) y el Palacio. Cada tramo pisa al de abajo 270 px y se funde en él (su borde de abajo ya viene
+# difuminado en el PNG). La cámara sale de la PUCP con «Católica» y hace cinco tramos de 1,4 s que se encadenan (cada uno dura
+# 1,65 s: frena en cada suceso sin detenerse en seco), unos 580 px/s, contra los 1450 px/s del carrusel anterior.
+V10 = H + "v10/"
+TRAMOS = ["s03-1-pucp", "s03-2-casona", "s03-3-reforma", "s03-4-talara", "s03-5-tanquetas", "s03-6-palacio"]
+PISA = 270
+PASO = 1080 - PISA
+YT = [540 - PASO * k for k in range(len(TRAMOS))]  # centro de cada tramo
+g3 = [img(V10 + f + ".png", 960, YT[k], 1920, 0, sombra=False, entra="corte") for k, f in enumerate(TRAMOS)]
 # los afiches, en pantalla (fijos), en escalón sobre la pared blanca a la derecha del balcón
-AF = [(1440, 330, "REFORMA AGRARIA", W(s, 3, "reforma")), (1440, 480, "NACIONALIZACIÓN", W(s, 3, "empresas")), (1440, 630, "UN PAÍS NUEVO", W(s, 3, "país"))]
+# cada afiche cae con su palabra, medida en la toma (palabras_P7.json), 0,12 s antes
+AF = [(1440, 330, "REFORMA AGRARIA", P(s, "reforma") - 0.12), (1440, 480, "NACIONALIZACIÓN", P(s, "empresas") - 0.12), (1440, 630, "UN PAÍS NUEVO", P(s, "país") - 0.12)]
 for x, y, t3, en in AF:
     g3.append({"tipo": "caja", "x": x, "y": y, "w": 380, "h": 120, "color": "#a3322a", "en": en, "entra": "cae", "dura": 0.35, "fija": True,
                "hijos": [txt(t3, 190, 60, 360, en, 34, "papel", "afiche", negrita=True)]})
@@ -213,13 +221,20 @@ g3 += [img(H + "obj-volantes.png", 1440, 860, 380, W(s, 4, "trotskista"), entra=
        {"tipo": "velo", "color": "#0e0c0a", "w": 2400, "en": W(s, 6) - 0.3, "dura": 0.6, "opacidad": 0.96, "fija": True},
        {**txt("¿El país estaba cambiando de verdad?", 1040, 517, 1300, W(s, 6), 56, "papel", "libro"), "fija": True},
        {**txt("¿O repetía lo de siempre?", 1040, 612, 1300, W(s, 7), 56, "papel", "libro"), "fija": True}]
-# la silueta (765, 465 del original) queda en el punto fuerte (640, 400) a escala 1,3: el viaje frena en Velasco antes de nombrarlo
-SIL_X, SIL_Y = 765 * 1920 / 2160, (YB - HC / 2) + 465 * 1920 / 2160
-s03 = {"capas": g3, "camara": [{"en": W(s, 0), "dura": 5.0, "x": 1000, "y": 580, "escala": 1.08, "peso": "solemne"},
-                                {"en": W(s, 1) - 0.1, "dura": 4.7, "x": round(SIL_X - (640 - 960) / 1.3), "y": round(SIL_Y - (400 - 540) / 1.3), "escala": 1.3, "peso": "solemne"}],
+# la silueta (618, 548 del tramo a 1920 de ancho) queda en el punto fuerte (640, 400) a escala 1,4 (a 1,3 asomaba, al pie del
+# cuadro, la reja del tramo de las tanquetas por el difuminado del Palacio: dos rejas): el viaje frena en Velasco
+# antes de nombrarlo («Velasco», 11,36 s medido en la toma: palabras_P7.json)
+SIL_X, SIL_Y = 618, YT[-1] - 540 + 548
+sale = P(s, "católica") + 0.1
+PASO_T = 1.4
+viaje = [cam(sale + PASO_T * (k - 1), 0, 1.65, 960, YT[k], 1.08, "natural") for k in range(1, len(TRAMOS) - 1)]
+llega = sale + PASO_T * (len(TRAMOS) - 2)
+assert llega + 1.9 < P(s, "velasco") - 0.2, "la cámara tiene que asentarse en Velasco antes de que lo nombren"
+s03 = {"capas": g3, "camara": [cam(W(s, 0), 0, sale - W(s, 0), 980, 560, 1.08, "solemne"), *viaje,
+                                cam(llega, 0, 1.9, round(SIL_X - (640 - 960) / 1.4), round(SIL_Y - (400 - 540) / 1.4), 1.4, "solemne")],
        "sfx": [{"en": en + 0.5, "nombre": "afiche", "volumen": 0.35} for _, _, _, en in AF] + [{"en": W(s, 4, "trotskista") + 0.5, "nombre": "hoja", "volumen": 0.3}],
-       "rotulos": [rot(W(s, 0, "universidad"), "ficha", ["PUCP · INGRESO 1974", "ENTRE LOS PRIMEROS PUESTOS"], 110, 110, hasta=afi - 0.3),
-                   rot(W(s, 1, "gobierno"), "tira", "GOBIERNO MILITAR · 1968–1980", 1810, 110, alinea="derecha", hasta=min(en for _, _, _, en in AF) - 0.2),  # sale antes del primer afiche: quedan 4 piezas con texto, no 5
+       "rotulos": [rot(W(s, 0, "universidad"), "ficha", ["PUCP · INGRESO 1974", "ENTRE LOS PRIMEROS PUESTOS"], 110, 110, hasta=P(s, "puestos") + 0.5),  # sale al cerrar su frase: no queda sobre la refinería ni las tanquetas
+                   rot(W(s, 1, "gobierno"), "tira", "GOBIERNO MILITAR · 1968–1980", 1810, 110, alinea="derecha", hasta=afi - 0.1),  # sale cuando entra la ficha de Velasco: él queda en el carril izquierdo, bajo su balcón, y con los afiches son 4 piezas con texto
                    rot(afi, "ficha", "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO", 110, 110, hasta=W(s, 4) - 0.2, size=22)]}
 
 # ───────── s04 · Braudel: tres velocidades, una sobre otra ─────────

@@ -12,7 +12,7 @@ Actualizado: **2026-12-09**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **116** · 🔄 en curso: **13** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **2**
+✅ hecho: **117** · 🔄 en curso: **13** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **2**
 
 **Bloqueos y condiciones abiertas**
 
@@ -112,6 +112,7 @@ gantt
   Prólogo aplicar la prioridad 1 del arbitraje (zona segura, s08, s09, música sin quena ni bombo, tema completo, tope de +5 dB, ducking) :done, pprologoarbitrajep120261208, 2026-12-08, 1d
   Prólogo quitar las cinco preguntas y aplicar las prioridades 2 y 3 del arbitraje :done, pprologoarbitrajep2p320261208, 2026-12-08, 1d
   Prólogo ronda estética de Gerson (puentes entre lugares, carrusel vertical de s03, París y Nueva York de 1980, Lima del 2000, medallón de Cueto) :done, pprologoestetica20261208, 2026-12-08, 1d
+  Prólogo, revisión de Gerson del 2026-12-09, punto 7 el carrusel de s03 (1 28–2 04) más lento y recreado de fotos reales :done, pprologos03carruselreal20261209, 2026-12-09, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -709,6 +710,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Bloqueo: Gerson eligió Happy Wan como modelo de video (2026-12-09). Hay que rehacer los cuatro clips con los mismos cinco cuadros clave, y Higgsfield no aceptó más generaciones en esta sesión. El video actual (Seedance 2.5) queda como provisional.
   - Nota: Cinco estados (hacia 1955, 1968, 1980, 1992 y 2000), cuatro clips de 14 s de cuadro a cuadro, unidos en un MP4 de 56,46 s (ffprobe), 1920 × 1080, crf 22, 18,5 MB. Encuadre bajado a la calle (60–92 % del alto). Render medido: s04 entera, 1681 cuadros a media escala, 214 s. Quedan dos defectos que no se rehicieron en esta sesión: una disolvencia de ~1 s con figuras translúcidas hacia el 6–7 s (con la franja apagada) y el paso de 1980 a 1992 tapado por un ómnibus que llena la franja hacia el 35 s. validar sin errores, typecheck y reglas en verde. Niveles de la franja apagada: de 0,45 y 0,6 a 0,6 y 0,8 (a 0,7 le ganaba al mar cuando habla). Sin aprobación de Gerson todavía.
   - Evidencia: [001-el-hombre/revision_gerson_2026-12-09.md](historia/videos/001-el-hombre/revision_gerson_2026-12-09.md) · [001-el-hombre/fuentes.md](historia/videos/001-el-hombre/fuentes.md)
+- [x] **Prólogo, revisión de Gerson del 2026-12-09, punto 7: el carrusel de s03 (1:28–2:04) más lento y recreado de fotos reales** `p-prologo-s03-carrusel-real-2026-12-09` — ✅ hecho
+  - Entregable: historia/videos/001-el-hombre/animatic_construir.py (s03), escenas.json, diseno/s03_tramos.py, diseno/palabras_P7.json (s03 medido), fuentes.md, 6 tramos en R2 (imagenes/higgsfield/v10/s03-*.png)
+  - Depende de: `p-prologo-estetica-2026-12-08`
+  - Prevista: — · Real: 2026-12-09
+  - Tiempo: H ¿? · A ¿? · R 267 s en contenedor de la sesión en la nube (cuadros fijos de s03 cada 0,5 s a escala 0,5: tres pasadas de 73 cuadros, 104 + 81 + 82 s) · tokens ¿?
+  - Nota: Las dos columnas collage se reemplazan por seis tramos 16:9 (PUCP 1974, casona cerrada, reforma agraria en La Huaca, toma de La Brea y Pariñas, tanquetas ante Palacio, Palacio con Velasco en silueta), recreados con Higgsfield de fotos de Wikimedia Commons; tres corregidos por edición (peinados repetidos, blindados clonados, arco sin sentido). Viaje: sale con «Católica» (3,4 s), cinco tramos de 1,4 s encadenados (~580 px/s, antes ~1450) y se asienta en Velasco a los 10,9 s; «Velasco» suena a los 11,36 s (medido con faster-whisper). Los afiches caen con su palabra medida. validar, typecheck y reglas sin errores; composicion_comprueba sin avisos en s03. Sin aprobar por Gerson.
+  - Evidencia: [diseno/s03-viaje-2026-12-09.jpg](historia/videos/001-el-hombre/diseno/s03-viaje-2026-12-09.jpg) · [001-el-hombre/revision_gerson_2026-12-09.md](historia/videos/001-el-hombre/revision_gerson_2026-12-09.md) · [001-el-hombre/fuentes.md](historia/videos/001-el-hombre/fuentes.md)
 
 ### Episodio 0·3 · La deuda defraudada
 

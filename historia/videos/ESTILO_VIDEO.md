@@ -84,4 +84,14 @@ Se sube a R2 en la misma sesión (historia/CLAUDE.md §1.1·5).
     muestran lo mismo.
   - El color se corrige con un solo grado para todo el clip, medido en la banda que se ve en pantalla, no en el cuadro entero.
   - Dentro de una franja angosta, se encuadra lo que cambia: aquí, la calzada y la gente, no los balcones.
-
+- **2026-12-09 · Prólogo, s03 (punto 7, el carrusel vertical).** Un collage con varios sucesos en una sola imagen alta delata a
+  la IA: todo se mezcla y nada se ve de época. Mejor **un suceso por imagen 16:9**, recreado de su foto real, y los tramos
+  apilados que se pisan un cuarto de alto, con el borde de abajo difuminado en el PNG (`diseno/s03_tramos.py`). Para buscar
+  fotos: **Wikimedia Commons** (las categorías «1970 in Lima», «Land reform in Peru» y las fotos de los artículos del golpe y de
+  la IPC). Desde el contenedor, la API de Wikimedia responde 429/403: se leen las páginas con un agente de lectura web y las
+  fotos se importan directo a Higgsfield por URL (`media_import_url`), que sí las baja. Lo que delató a la IA esta vez, y se
+  corrigió con edición sobre la misma imagen: **el mismo peinado** en todos los postulantes (clon por el pelo aunque la ropa
+  varíe), **tres blindados idénticos con un emblema inventado** (se pide cada vehículo por modelo: tipo M8, tipo AMX-13, jeep)
+  y **un arco con dos discos sin sentido** sobre una puerta. El ritmo de un viaje vertical: tramos de 1,4 s que se encadenan
+  (cada uno dura 1,65 s), unos 580 px/s, para que frene en cada suceso sin detenerse en seco. Las palabras de la voz se miden con
+  `scripts/marcas_voz.py` (faster-whisper) antes de atar la cámara y los afiches; la estimación por letras erraba hasta 0,4 s.
