@@ -7176,6 +7176,46 @@
       "bytes": 1649608,
       "subido": "2026-11-29"
     },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/estudio-clip1-escritorio.mp4": {
+      "sha256": "c02bd382c7652e40fc13ff61bfff27ce25b50cea9c9a9951003c220a33273c8d",
+      "bytes": 36255019,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/estudio-clip2-ventana.mp4": {
+      "sha256": "dca40a1ef0df16544b8938827637751e39cf09ceee966c48afae50d9a691451d",
+      "bytes": 32463851,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/estudio-clip3-amanecer.mp4": {
+      "sha256": "93ccb5b4484454b24c5c737870edff6a17f3dfe40acedbf2de88004b2459ffcf",
+      "bytes": 15687671,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/estudio-k1-escritorio.png": {
+      "sha256": "9b6aae7967469ed20a296e49c93417a1b7b2f0eb82bc3f555dec460bc3f20cc7",
+      "bytes": 9009824,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/estudio-k2-mira.png": {
+      "sha256": "5d1bf0ca3bde45919212cb5814f4d63273ab684fa6cda494d6c208bb8ff7a04c",
+      "bytes": 6724385,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/estudio-k3-ventana.png": {
+      "sha256": "a737c5b6e0a2cba4fba0daccc4e3689c53dee1cb7604144d19ed62d36848b245",
+      "bytes": 6709383,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/estudio-k4-amanecer.png": {
+      "sha256": "36cf7057d672fbafb01de8889b2db1a21911ad069a831dfec6bb16bd48faa457",
+      "bytes": 5967251,
+      "subido": "2026-12-09"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v10/estudio-quiroz.mp4": {
+      "sha256": "df1b09597f2f04b9246b615373f3fe28b0c3b5c029118cbc2307a58f483a165f",
+      "bytes": 19024731,
+      "subido": "2026-12-09"
+    },
     "public/videos/001-el-hombre/imagenes/higgsfield/v9/lima-2000-transicion.mp4": {
       "sha256": "f7e9177e724f6f2bb3dddcf104e3e2bbe7a2eb556a539836473771070262f5fe",
       "bytes": 6675449,

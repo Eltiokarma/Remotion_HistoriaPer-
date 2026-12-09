@@ -4166,6 +4166,35 @@
         "maquina": "contenedor de la sesión en la nube (4 núcleos, 15 GB)"
       },
       "nota": "Seis auditorías en paralelo (alineación, gancho, color, tipografía, imágenes, rigor) y arbitraje. 8 puentes entre lugares; 6 imágenes corregidas por edición; [VERIFICAR] de fuentes.md de 51 a 10 (las 10 son la licencia de Higgsfield, para Gerson); corcho bajo el riel de 281,0 a 110,5 segundos-pieza (riel_bajo_mide.py). Render medido: 32 427 cuadros a 960 × 540 en 13 tramos, 2948 s; vista recodificada con crf 32: 36,7 MB, 18:00,9 (ffprobe), en historia/out/ep2-saqueo-patriota-2026-12-08-vista.mp4 (fuera de git). La bandeja de revisión no se pudo leer desde esta sesión."
+    },
+    {
+      "id": "p-prologo-video-estudio-2026-12-09",
+      "fase": "e1",
+      "titulo": "Prólogo: video del estudio de Quiroz en s01 (0:26–0:51), punto 2 de la revisión de Gerson del 2026-12-09",
+      "entregable": "historia/videos/001-el-hombre/animatic_construir.py (s01), estudio_video.py, escenas.json, fuentes.md; 8 recursos nuevos en R2 (imagenes/higgsfield/v10/: cuatro cuadros clave, tres clips y estudio-quiroz.mp4)",
+      "estado": "hecho",
+      "depende_de": [
+        "p-prologo-estetica-2026-12-08"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-09",
+        "fin": "2026-12-09"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/001-el-hombre/revision_gerson_2026-12-09.md",
+        "historia/videos/001-el-hombre/fuentes.md",
+        "historia/videos/001-el-hombre/estudio_video.py",
+        "historia/videos/ESTILO_VIDEO.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor de la sesión en la nube"
+      },
+      "nota": "Video de 25,2 s (ffprobe) hecho de tres clips de Happy Wan (14 + 5 + 6 s), el modelo que indicó Gerson. Él quitó el reflejo del rostro durante el trabajo. Queda un fundido de 1 s entre el acercamiento y el amanecer (no es un plano continuo) y no hay render: se revisó con cuadros fijos. Validar, typecheck y reglas sin errores. Tiempos no medidos."
     }
   ]
 }
