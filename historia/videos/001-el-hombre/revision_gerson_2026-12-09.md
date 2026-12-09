@@ -242,24 +242,30 @@ ilegibles; la época es coherente (lámpara de banquero, tazón, resaltador, lá
   (`RielCuadro` de `src/components/expediente/Linea.tsx`, el del motor `scripts/riel_motor.py`), con `props.riel`. Su línea es
   [`linea.json`](linea.json): 1740–2015 con los diez tramos de la serie y el epílogo (`../mapa-serie.md`), leída con el lector del
   motor (`expediente_lib.leer_linea`). En s00 el cursor está en 1820 con «Desde mil ochocientos veinte», cuenta hasta 2000
-  («1820–2000», la marca de 1820 queda) y vuelve a 1750 («COLONIA») con «desde la colonia». Reemplaza la regla de arriba
-  (1820–2000), que decía lo mismo; **la regla secundaria del 0:17 (1740–2000, los cuatro botines) se mantiene**. El constructor
+  («1820–2000») y vuelve a 1750 («COLONIA») con «desde la colonia». Reemplaza la regla de arriba
+  (1820–2000), que decía lo mismo; **la regla secundaria del 0:17 (1740–2000, los cuatro botines) se mantiene** y es la
+  protagonista: cuando entra, el riel baja a 75 % y la marca de 1820 se va (dos niveles; tope de piezas con texto encendidas). El constructor
   falla si el cursor llega a un año antes de que la voz lo diga (`riel_comprueba`).
 - **3 · De vuelta a la mesa y al timeline (0:51–0:59).** Con «Murió» entra la mesa de madera, el riel en 2012 llega a 2013 con
   «enero de dos mil trece», y siguen «ENERO DE 2013», el libro (mayo de 2013) y «ESE HOMBRE». Lo anterior es el video del estudio
   (otra conversación); empalma en ese segundo.
-- **4 · La foto de Lima (0:59).** `v10/lima-1956.png`: la Plaza San Martín recreada desde una foto real de c. 1951 (Commons,
+- **4 · La foto de Lima (0:59).** `v10/lima-1956.png`: la Plaza San Martín hacia 1956, recreada desde una foto real de c. 1951 (Commons,
   dominio público): el cine Metro, los portales, el tranvía, autos y ropa de la época. Cae a la mesa bajo el riel cuando el cursor
   va de 2013 a 1956, y la cámara entra en ella hasta que llena el cuadro, sin corte (la foto es el lugar; la cámara parte de 0,52).
 - **5 · La transición Lima → piscina (1:08).** Tres puentes nuevos en vez de uno: la avenida con tranvía, Miraflores y el
-  malecón, el acantilado de la Costa Verde que llega a las tribunas. El paneo pasó de 4000 px en 1,8 s a 6000 px en 5,0 s.
-- **6 · El fondo del archivo (1:25).** `v10/archivo-lima.png`: la sala de lectura de la Biblioteca Nacional del Perú, desde sus
-  fotos de Commons, y un puente nuevo piscina → archivo que termina en su estante. Cueto, el libro e «inagotable» se recompusieron
+  malecón, el acantilado de la Costa Verde que llega a las tribunas: un tránsito, sin rótulo de lugar (no sabemos dónde quedaba
+  la piscina). El paneo pasó de 4000 px en 1,8 s a 6000 px en 4,6 s; en la piscina la cámara queda quieta y el rótulo del
+  nadador entra con ella asentada.
+- **6 · El fondo del archivo (1:25).** `v10/archivo-lima.png`: una sala de archivo de la época, compuesta con fotos de la sala de
+  lectura de la Biblioteca Nacional (Commons) como referencia, sin afirmar que sea esa biblioteca, y un puente nuevo piscina → archivo que termina en su estante. Cueto, el libro e «inagotable» se recompusieron
   sobre el fondo nuevo (la etiqueta de Cueto salía del margen).
 - **Cómo se midió.** Cuadros fijos del 0:00 al 1:27 (uno por segundo, y cada 0,5 s en s02) en `historia/out/cuadros/rev1209/`
   (fuera de git), con la rejilla de `COMPOSICION_PANTALLA.md`. Cada imagen se miró con recortes a resolución completa: dos se
   corrigieron con edición (letras falsas en la placa y los toldos; moños, un escudo con letras y retratos con rostros inventados
   en el archivo) y un puente se rehízo porque repetía la sala. Validar, typecheck y reglas sin errores. Trabajos, modelo y fotos
   de referencia en [`fuentes.md`](fuentes.md); lo aprendido, en [`../ESTILO_VIDEO.md`](../ESTILO_VIDEO.md).
+- **Ajustes de la segunda opinión** (2026-12-09, después del primer empujón): los de arriba sobre el riel, la piscina y el
+  archivo (nivel 0,62, para que el texto se lea encima); y el estudio dibujado que quedaba bajo el video se quitó. Desde el aviso
+  de saldo de Higgsfield (22:22 UTC) no se generó nada: todas las imágenes de este punto ya estaban hechas (la última, 22:22:12).
 - **Pendiente:** que Gerson lo vea; los `[VERIFICAR]` de licencias (Higgsfield y las dos fotos de la Biblioteca Nacional, usadas
   solo como referencia).

@@ -186,7 +186,9 @@ col = W(s, 2, "colonia")
 s00["riel"] = riel(1820, en=0.3, sale=W(s, 4, "libro") - 0.3,
                    mueve=[(2.2, 4.6, 2000), (col - 0.2, 2.2, 1750)],
                    rotulos=[(0, 2.2, "DESDE 1820"), (6.9, col - 0.2, "1820–2000"), (col + 2.0, 99, "COLONIA")],
-                   marcas=[(1820, "1820", 2.6, None)], tenue=[(his_en - 0.2, 99)])
+                   marcas=[(1820, "1820", 2.6, sis_en - 0.2)], tenue=[(sis_en - 0.2, 99)])
+# segunda opinión (2026-12-09): cuando entra la regla secundaria hay dos líneas de tiempo; el riel queda atenuado arriba y la
+# regla de los botines es la protagonista. Encendidos a la vez: los cuatro botines y el rótulo del cursor (la marca de 1820 sale)
 riel_comprueba(s, s00["riel"])
 
 # ───────── s01 · Nueva York: las pruebas, el tiempo que queda, la muerte, el libro ─────────
@@ -206,11 +208,10 @@ mur = W(s, 6, "murió")
 sal = W(s, 7, "libro")
 V10 = H + "v10/"  # el video del estudio (Gerson, 2026-12-09)
 DUR_ESTUDIO = 25.21  # lo que mide estudio-quiroz.mp4 (ffprobe)
-g1 = [*vivo(H + "capas/estudio-sala.png", apaga=[{"en": 0, "nivel": 0.55, "dura": 0.01}], z=-0.4,
-           luces=[(1450, 250, 90, "#ffd27a"), (1600, 330, 70, "#ffd27a"), (1530, 420, 80, "#ffd27a")],
-           extras=[img(H + "capas/estudio-escritorio.png", 1180, 800, 1250, 0, sombra=False, z=0.12, apaga=[{"en": 0, "nivel": 0.55, "dura": 0.01}]),
-                   {"tipo": "luz", "x": 1095, "y": 510, "w": 300, "color": "#ffe3a0", "en": 0, "entra": "corte", "opacidad": 0.5, "z": 0.12}]),
-      # el video tapa el estudio dibujado hasta que la mesa de «Murió» ya entró; se va debajo de ella
+# el estudio dibujado que quedaba debajo del video se quitó (lo propuso la conversación del estudio): el video va de 0 a
+# mur + 1,1 y la mesa lo cubre desde mur − 0,2, así que nunca se veía
+g1 = [mesa(0.5),
+      # el video, a cuadro completo, hasta que la mesa de «Murió» ya entró; se va debajo de ella
       {"tipo": "video", "src": V10 + "estudio-quiroz.mp4", "x": 960, "y": 540, "w": 1920, "h": 1080, "bucle": DUR_ESTUDIO, "ritmo": 1,
        "en": 0, "entra": "corte", "sombra": False, "sale": round(mur + 1.1, 2)},
       # cierre de s01 (revisión 2026-12-09, punto 3): con «Murió» se vuelve a la mesa de madera y al riel de la serie (antes,
@@ -242,7 +243,7 @@ riel_comprueba(s, s01["riel"])
 #   un corte a 1,92 dejaba un salto de nitidez medido: diferencia media 10,3 en el cuadro del corte, contra 0 y 1,2 al lado).
 # - Lima → piscina: tres puentes encadenados (la avenida con tranvía; Miraflores y el malecón; el acantilado de la Costa Verde,
 #   que llega a las tribunas). Cada uno se solapa 960 px con su vecino y se funde en los 260 px de su borde (PNG); el paneo
-#   recorre 6000 px en 5,0 s (antes, 4000 px en 1,8 s con un solo puente).
+#   recorre 6000 px en 4,6 s (antes, 4000 px en 1,8 s con un solo puente).
 # - El archivo: la sala de lectura de la Biblioteca Nacional del Perú (fotos de Commons) recreada en el estilo.
 s = "s02"
 lima, cue = W(s, 1, "lima"), W(s, 3, "cueto")
@@ -254,7 +255,7 @@ CX0, CY0 = 960 - (FX - 960) / E0, 540 - (FY - 540) / E0   # el centro de la cám
 mundo = lambda x, y: (round(CX0 + (x - 960) / E0, 1), round(CY0 + (y - 540) / E0, 1))   # de pantalla (a 0,52) al mundo
 Z0, ZD = lima + 0.6, 1.9                 # el acercamiento: empieza cuando la foto ya se asentó y el cursor va llegando a 1956
 J = Z0 + ZD                              # la cámara llega a 1: desde aquí es el lugar
-P0, PD = J + 0.25, 5.0                   # el paneo largo a la piscina
+P0, PD = J + 0.25, 4.6                   # el paneo largo a la piscina
 P1 = P0 + PD
 PIS_X = 3 * CELDA                        # la piscina, a 6000 px de Lima; el archivo, 4000 px más allá
 ARC_X = PIS_X + 2 * CELDA
@@ -267,10 +268,12 @@ g2a = [fondo(G3 + "fondo-mesa-expediente.png", x=round(CX0, 1), y=round(CY0, 1),
                 etiqueta=eti(["ALFONSO W. QUIROZ NORRIS", "HISTORIADOR · 1956–2013"], 0.6, hasta=lima - 0.5, size=round(24 / E0), margen=round(14 / E0))),
        ]
 g2b = [*vivo(H + "capas/piscina-recinto.png", cielo=H + "capas/cielo-lima.png", aves=(3, 120, 120, 30, 11)),
-       txt(["NADADOR DE COMPETENCIA", "PERÚ · INFANTIL Y JUVENIL"], 1350, 300, 640, P1 - 0.8, 30, "papel", "mono", respaldo=True),
+       txt(["NADADOR DE COMPETENCIA", "PERÚ · INFANTIL Y JUVENIL"], 1350, 300, 640, P1 + 0.05, 30, "papel", "mono", respaldo=True),
        ]
-# el archivo a 0,72 (el de antes iba a 0,5): con 0,5 la sala nueva quedaba gris junto al puente; los textos llevan su caja
-g2c = [fondo(V10 + "archivo-lima.png", apaga=[{"en": 0, "nivel": 0.72, "dura": 0.01}]),
+# el archivo a 0,62 (el de antes iba a 0,5, que dejaba gris la sala nueva junto al puente): bajo, para que Cueto, el libro
+# e «inagotable» se lean encima (segunda opinión); los textos llevan su caja. Es una sala de archivo de la época compuesta desde
+# fotos de la Biblioteca Nacional; nada en pantalla dice que sea esa biblioteca
+g2c = [fondo(V10 + "archivo-lima.png", apaga=[{"en": 0, "nivel": 0.62, "dura": 0.01}]),
        # Marcos Cueto con su rostro: redibujo de su foto libre (Mike Dickison, CC BY 4.0; fuentes.md), junto a su prólogo
        # composición sobre el fondo nuevo (esquema C, alineacion-visual): la etiqueta de Cueto va debajo (arriba salía del margen
        # izquierdo, x ≈ 4) y empieza en la banda de 96; el libro, 56 px a la derecha de la etiqueta; «inagotable», a 60 px del
@@ -285,17 +288,17 @@ cx1 = 1980 - SOL + PW / 2
 PUENTES = [("puente-lima-avenida.png", cx1, J - 0.2, 0.7, P1), ("puente-miraflores.png", cx1 + PW - SOL, P0, 0.35, P1),
            ("puente-costa-verde.png", cx1 + 2 * (PW - SOL), P0, 0.35, P1 - 0.5)]
 assert abs(cx1 + 2 * (PW - SOL) + PW / 2 - SOL - (PIS_X + 960 - 1020)) < 1, "los puentes no llegan a la piscina"
-ARC0, ARCD = cue - 2.1, 2.0              # el paneo al archivo: llega con Cueto
+ARC0, ARCD = cue - 1.75, 1.75             # el paneo al archivo: llega con Cueto
 capas2 = (mover(g2a, 0) + mover(g2b, PIS_X) + mover(g2c, ARC_X)
           + [img(V10 + f, round(x), 540, PW, round(en, 2), sombra=False, entra="aparece", dura=d, sale=round(sa, 2), apaga=NIVEL_LIMA) for f, x, en, d, sa in PUENTES]
           + [img(V10 + "puente-piscina-archivo.png", 960 + PIS_X + CELDA, 540, 2600, round(ARC0 - 0.05, 2), sombra=False, entra="aparece", dura=0.35,
-                 sale=round(ARC0 + ARCD, 2), apaga=[{"en": 0, "nivel": 0.76, "dura": 0.01}])])
+                 sale=round(ARC0 + ARCD, 2), apaga=[{"en": 0, "nivel": 0.68, "dura": 0.01}])])
 assert ARC0 - P1 - 0.3 > 0.4, f"no queda respiro en la piscina: {ARC0 - P1:.2f} s"
 s02 = {"capas": capas2,
        "inicio": {"x": round(CX0, 1), "y": round(CY0, 1), "escala": E0},
        "camara": [dict(cam(Z0, 0, ZD, peso="solemne"), log=True),
                   cam(P0, 3, PD, peso="solemne"),
-                  cam(P1 + 0.1, 3, round(ARC0 - P1 - 0.3, 2), 1000, 600, 1.06, "natural"),
+                  # en la piscina la cámara queda quieta: el rótulo del nadador entra con ella asentada (segunda opinión)
                   cam(ARC0, 5, ARCD)],
        "sfx": [{"en": round(P0 + 1.2, 2), "nombre": "soplo", "volumen": 0.2}],
        "rotulos": [rot(lima, "ficha", "LIMA · 1956", 110, 110, hasta=P0),
