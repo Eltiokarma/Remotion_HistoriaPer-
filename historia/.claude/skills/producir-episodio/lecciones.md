@@ -564,6 +564,18 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
 
 ---
 
+### Video generado: el saldo se fue en una tarde (Prólogo, 2026-12-09) **[Gerson]**
+
+- **Qué pasó.** El encargo de cuatro conversaciones decía «el modelo de video lo dirá Gerson; mientras no lo diga, elige el
+  mejor que encuentres, sin bloquearte». Dos eligieron Seedance 2.5 a 1080p (16 créditos por segundo) y lanzaron siete
+  clips, varios en lote, antes de leer que Gerson había elegido Happy Wan (4 por segundo). El aviso estaba en la cola de
+  mensajes desde antes del primer video. Después se sumaron clips de 5 s, reintentos y tomas duplicadas. El saldo quedó
+  en 10 créditos y la producción, parada.
+- **Regla.** `SKILL.md`, Fase 3, «Video generado»: ficha con modelo, resolución, segundos y costo cotizado, aprobada por
+  Gerson antes de cualquier trabajo de video; un plano, un clip; de a uno; leer los mensajes pendientes antes de generar.
+- **Para el orquestador:** un encargo nunca dice «elige tú el modelo» ni «sin bloquearte» sobre algo que gasta. Lo que
+  gasta, bloquea.
+
 ## Lo que más se repitió
 
 Las diez que más correcciones costaron, de más a menos veces corregidas (cuenta de notas de Gerson y hallazgos de

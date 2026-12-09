@@ -44,8 +44,10 @@ reflejo, el rostro (cuando se ve) sale de su medallón ya aprobado.
   todavía salta, se agregan más intermedias (dos o tres) antes que acortar el viaje.
 - **Viajes verticales:** carrusel sin cielo, donde cada imagen empieza donde termina la otra (s03 del Prólogo). Tiene que
   durar lo suficiente para leerse y no sentirse rígido.
-- **Video generado:** cámara casi quieta y cambios graduales (la luz, las fachadas, la gente que camina). Un clip largo se
-  arma encadenando clips cortos por su último cuadro, sin costuras visibles.
+- **Video generado:** cámara casi quieta y cambios graduales (la luz, las fachadas, la gente que camina). **Un plano se
+  pide entero, en un solo clip** (Gerson, 2026-12-09): Happy Wan hace hasta 45 s con transiciones naturales. No se arma un
+  plano pegando clips de 5 s: no sirven y cada unión es una costura. Antes de generar, la ficha de video aprobada por
+  Gerson (modelo, resolución, segundos y costo cotizado): skill `producir-episodio`, Fase 3.
 - **Dirección y montaje:** `diseno-y-animacion` y `estructura-visual-motion`. Toda cámara con motivo (historia/CLAUDE.md §4).
 
 ## 5. La composición
@@ -127,6 +129,11 @@ Se sube a R2 en la misma sesión (historia/CLAUDE.md §1.1·5).
     saturación ×0,9 y grano (`001-el-hombre/estudio_video.py`, con `--mide`). La Mesa aplica encima su grado.
   - **Antes de generar video se confirma el modelo con Gerson.** No se lanzan dos tomas de lo mismo ni se prueba «mientras
     tanto» en otro modelo. Primero una toma corta, se mira de cerca, y recién entonces lo demás.
+  - **El plano se pide entero.** El video del estudio se armó con tres clips (14 + 5 + 6 s) y quedó con una costura. Gerson,
+    al verlo: los clips de 5 s no sirven; con Happy Wan el plano completo (hasta 45 s) sale en un solo trabajo y las
+    transiciones son naturales. Lo de arriba sobre encadenar clips vale solo como registro de lo que se hizo, no como método.
+  - **Ningún video sin ficha aprobada por Gerson:** modelo, resolución, segundos y costo cotizado, antes de lanzar. Sin
+    lotes, sin tomas duplicadas y sin otro modelo «mientras tanto» (skill `producir-episodio`, Fase 3).
 - **2026-12-09 · Prólogo 0:00–1:27 (timeline, Lima de 1956, puentes y archivo).**
   - **Foto real primero, después la recreación.** La Plaza San Martín sale de una foto de c. 1951 (Commons, dominio público):
     el modelo de imagen con la foto y una ilustración del episodio como referencias conserva la composición, el edificio del
