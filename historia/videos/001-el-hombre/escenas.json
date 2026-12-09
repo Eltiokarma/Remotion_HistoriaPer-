@@ -2173,67 +2173,16 @@
       ],
       "hijos": [
        {
-        "tipo": "imagen",
-        "src": "imagenes/higgsfield/capas/cielo-lima.png",
-        "x": 1200,
-        "y": 160,
-        "w": 2400,
-        "en": 0,
-        "entra": "corte",
-        "sombra": false,
-        "mueve": [
-         {
-          "en": 20.4,
-          "dura": 36.11,
-          "x": 875.01,
-          "peso": "natural"
-         }
-        ]
-       },
-       {
-        "tipo": "imagen",
-        "src": "imagenes/higgsfield/capas/lima-calles.png",
-        "x": 850.0,
-        "y": -19,
-        "w": 1700,
-        "en": 0,
-        "entra": "corte",
-        "sombra": false,
-        "apaga": [
-         {
-          "en": 29.4,
-          "nivel": 0.92,
-          "dura": 5
-         },
-         {
-          "en": 37.4,
-          "nivel": 1,
-          "dura": 6
-         }
-        ]
-       },
-       {
         "tipo": "video",
-        "src": "imagenes/higgsfield/v9/lima-2000-transicion.mp4",
+        "src": "imagenes/higgsfield/s04/lima-1955-2000.mp4",
         "x": 850.0,
-        "y": -19,
+        "y": -99,
         "w": 1700,
         "h": 956,
-        "bucle": 10.0,
-        "ritmo": 0.5,
-        "en": 21.0,
+        "bucle": 60.0,
+        "ritmo": 1.0,
+        "en": 0,
         "entra": "corte",
-        "sombra": false
-       },
-       {
-        "tipo": "imagen",
-        "src": "imagenes/higgsfield/v9/lima-2000.png",
-        "x": 850.0,
-        "y": -19,
-        "w": 1700,
-        "en": 41.0,
-        "entra": "aparece",
-        "dura": 0.3,
         "sombra": false
        }
       ],

@@ -221,3 +221,24 @@ fechas de Velasco de la fila de s03 de arriba. Ningún rótulo nuevo las pone en
 | s07, la cita del prefacio | 8,6 s | Entra 0,25 s antes y sale 0,3 s después; la ficha «1995» entra 0,3 s después de su palabra. El validador ya no avisa |
 | `[VERIFICAR]` de licencias y música | Sin tocar | No bloquean un render de revisión; siguen pendientes para la publicación |
 
+
+**s04, la calle de Lima en un minuto (revisión de Gerson del 2026-12-09, punto 8).** La franja «economía y sociedad · lento» es un solo clip de 56,5 s, `imagenes/higgsfield/s04/lima-1955-2000.mp4`, y está en R2. Es la misma calle de `capas/lima-calles.png`, con la cámara quieta, en cinco estados: hacia 1955, 1968, 1980, 1992 y 2000. Es una **recreación ilustrada, no una fotografía ni un documento de época**. Ningún estado reproduce una cuadra precisa: es una calle del Centro de Lima con la Catedral al fondo. Licencia de uso de las salidas: plan de Higgsfield, **[VERIFICAR]** términos vigentes. No hay texto legible: la primera versión del estado de 1992 traía letras inventadas en la combi y se corrigió con una edición sobre la misma imagen.
+
+| Archivo | Trabajo | Qué es |
+|---|---|---|
+| `s04/lima-1955.png` | `8331bc21-6511-4d49-bc68-e3374c224599` (`gpt_image_2_6`, edición de `lima-calles.png` sobre `cielo-lima.png`) | Tranvía crema y verde con su cable, sedanes americanos de fines de los 40 y comienzos de los 50, gente con sombrero |
+| `s04/lima-1968.png` | `22dad571-1b8a-4123-a849-7de0e62fad21` (ídem) | Sin tranvía (dejó de circular en octubre de 1965), rieles bajo el asfalto, un Volkswagen escarabajo, un sedán con aletas, un micro de dos colores, postes y cables |
+| `s04/lima-1980.png` | `f9c9acfd-f573-4295-b590-7a84b2cb4937` (ídem) | Sedanes japoneses de los 70, un escarabajo, un ómnibus viejo; fachadas desteñidas y las primeras cortinas metálicas |
+| `s04/lima-1992.png` | `54e942ec-ee16-4b43-a9c8-77b5a6b8b2b1` (edición de `58f6c7f3…`, sin las letras inventadas) | La crisis: fachadas sucias y descascaradas, cortinas metálicas, ambulantes con toldos azules, una combi, un escarabajo y un Tico taxi |
+| (2000) | `v9/lima-2000.png` (`21640e70…`, ya anotada arriba) | Fachadas pintadas, un auto chico rojo, una camioneta rural; sin ambulantes |
+| `s04/lima-1955-2000.mp4` | Clips de Higgsfield (`seedance_2_5`, 14 s, 1080p, sin audio, cuadro inicial y final): `3182a035-4cfd-4798-b09c-580c1eeb1456` (1955→1968), `21e29c19-c85a-43f5-92bf-6708617a5295` (1968→1980), `4460314e-e681-42c0-93fa-0427f6191304` (1980→1992) y `24d333f2-7e59-42c2-abd7-89731e5a1004` (1992→2000) | Unidos con ffmpeg: fundido de 0,5 s en cada unión, entre cuadros casi idénticos; ralentizados ×1,035 hasta 56 s, más 0,5 s del último cuadro; saturación ×0,86 en todo el clip; 1920 × 1080, 24 cps, crf 22 |
+
+Se descartó una segunda versión del primer clip (`2bd13570-b487-490e-897c-415d324fe552`), porque su disolvencia caía sobre el tranvía, en el centro del cuadro.
+
+Fotos de referencia, consultadas el 2026-12-09 para la época, los vehículos y la ropa (no se copia ninguna):
+- Gestión, «Así ha cambiado el histórico Jirón de la Unión a través de los años» (27-1-2021): fotos de 1913 (tranvía), 1962, 1971, 1982, 1985 («cuando aún transitaban autos»), 1999 y 2002–2004 (ambulantes). https://gestion.pe/peru/fotos-asi-ha-cambiado-el-historico-jiron-de-la-union-a-traves-de-los-anos-centro-de-lima-nndc-noticia/
+- El Comercio, «Tranvías de Lima: historia, fotos e impacto 61 años después de su último viaje»: fotos de 1955 (La Colmena), 1961, 1964 y 1965. Cita la nota del 19 de octubre de 1965: «No volverán a circular más los tranvías en Lima»; después se cubrieron los rieles con asfalto. https://elcomercio.pe/archivo-elcomercio/tranvias-de-lima-historia-fotos-e-impacto-61-anos-despues-de-su-ultimo-viaje-nnsp-noticia/
+- RPP, «Jirón de la Unión, entre la nostalgia de su pasado y su caótico presente»: el tránsito de vehículos antes de 1980. https://rpp.pe/cultura/mas-cultura/aniversario-de-lima-jiron-de-la-union-y-el-pasado-y-presente-de-esta-importante-via-noticia-1527761
+- Líbero, «¿Qué pasó con los famosos ticos…?» (26-5-2024): el Tico amarillo como taxi de los noventa y los dos mil. https://libero.pe/autos/2024/05/26/paso-famosos-ticos-fueron-boom-en-decada-90-2000-1621375
+
+Ninguna de esas páginas describe el color de las fachadas. Las fachadas pintadas del 2000 y la salida de los ambulantes vienen del cuadro ya aprobado (`lima-2000.png`); **[VERIFICAR]** con una foto fechada del Centro hacia 2000 antes de publicar.

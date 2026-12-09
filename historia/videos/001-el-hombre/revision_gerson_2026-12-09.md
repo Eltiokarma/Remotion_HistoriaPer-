@@ -89,6 +89,42 @@ Los tiempos son los del montaje del 2026-12-08 (vista `prologo-p3`), que reparte
 
 (Lo completa cada conversación al terminar su punto: qué se hizo, con qué trabajo y cómo se midió.)
 
+### Punto 8 · s04, la calle de Lima en un minuto (2026-12-09)
+
+**Qué se hizo.** La franja del medio («economía y sociedad · lento») es ahora un solo video de 56,5 s, que dura toda la
+escena: la misma calle de `lima-calles.png`, con la cámara quieta, pasa por cinco estados. Hacia 1955 hay un tranvía,
+sedanes americanos y sombreros. Hacia 1968 el tranvía ya no está, y entran escarabajos, un micro, postes y cables. Hacia 1980
+llegan los sedanes japoneses y las fachadas se destiñen. Hacia 1992, la crisis: fachadas descascaradas, cortinas metálicas,
+ambulantes y combis. Hacia 2000, las fachadas pintadas y el Tico. La gente camina despacio, los vehículos entran y salen
+andando, y las fachadas cambian de a poco (en el último tramo se pintan pared por pared). El video empieza con la escena,
+apagado como su franja, y ya está en marcha cuando la voz dice «economía».
+- Encuadre (`alineacion-visual`): bajó del 52–83 % al 60–92 % del alto del cuadro, para que entren la calzada, los autos y la
+  gente. Antes, los autos del 2000 quedaban cortados. El rótulo de la franja no se movió.
+- Color (`teoria-del-color`): un solo grado fijo para todo el clip (saturación × 0,86), sin normalizar cuadro por cuadro. Así se
+  conserva el gris de 1992, que cuenta la crisis. Medido en la banda visible: mediana de luminancia 0,49–0,59, contra 0,54 de
+  los Andes; saturación media 0,26–0,38, contra 0,34.
+- Ritmo (`diseno-y-animacion`, `estructura-visual-motion`): cuatro tramos iguales de 14 s, sin acentos. La franja es lo que cambia
+  lento, así que no compite con los gobiernos que pasan rápido sobre el mar.
+
+**Con qué trabajo.** Cuatro cuadros clave nuevos, editados sobre la misma calle (Higgsfield, `gpt_image_2_6`). El del 2000 es
+`v9/lima-2000.png`. Además, cuatro clips de cuadro inicial a cuadro final (`seedance_2_5`, 14 s, 1080p), unidos con ffmpeg con
+fundidos de 0,5 s entre cuadros casi idénticos y recodificados a 1920 px y crf 22. Los trabajos, las fotos de referencia y lo
+que queda por verificar están en `fuentes.md`.
+
+**Cómo se midió.** Duración: 56,46 s (ffprobe). Uniones: sin fundido, la diferencia media entre el último cuadro de un clip y el
+primero del siguiente era de 5,8 a 8,4 niveles, contra 1,4 entre cuadros seguidos. Por eso van los fundidos. Además, s04 se
+renderizó entera a media escala (214 s, 1681 cuadros), se sacaron cuadros cada 5 s y se revisaron. `validar` no da errores;
+typecheck y reglas, en verde.
+
+**Lo que queda, para la segunda opinión.**
+1. Hacia el 6–7 s del clip, durante algo más de un segundo, las figuras del primer tramo se vuelven translúcidas: es la
+   disolvencia del modelo de video. Cae con la franja apagada (al 45 %) y mientras están los rótulos de Pease y de Braudel. Una
+   segunda toma la tuvo peor, sobre el tranvía.
+2. Hacia el 35 s, el paso de 1980 a 1992 queda tapado por un ómnibus que cruza en primer plano y llena la mitad de la franja.
+   Es un cambio físico, pero rápido, y coincide con el rótulo de la tierra.
+   Para corregir los dos hay que rehacer esos clips (el 1 y el 3), y Higgsfield no aceptó más generaciones en esta sesión.
+   El modelo de video lo decide Gerson.
+
 ### Punto 7 · s03, la Católica y Velasco (1:28–2:04) — hecho el 2026-12-09, sin aprobar por Gerson
 
 - **Imágenes.** Las dos columnas collage (`v9/s03-columna-a/b.png`) se reemplazan por **seis tramos 16:9, uno por suceso**, en
