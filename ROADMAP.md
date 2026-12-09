@@ -2,7 +2,7 @@
 
 <!-- GENERADO por roadmap/generar.mjs a partir de roadmap/roadmap.json. No editar a mano: editar el JSON y regenerar. -->
 
-Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
+Actualizado: **2026-12-09**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
 
 - Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.
 - Tiempo humano y tokens: null = desconocido (no medido). No se estiman.
@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **116** · 🔄 en curso: **13** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **2**
+✅ hecho: **117** · 🔄 en curso: **13** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **2**
 
 **Bloqueos y condiciones abiertas**
 
@@ -111,6 +111,7 @@ gantt
   Prólogo aplicar la prioridad 1 del arbitraje (zona segura, s08, s09, música sin quena ni bombo, tema completo, tope de +5 dB, ducking) :done, pprologoarbitrajep120261208, 2026-12-08, 1d
   Prólogo quitar las cinco preguntas y aplicar las prioridades 2 y 3 del arbitraje :done, pprologoarbitrajep2p320261208, 2026-12-08, 1d
   Prólogo ronda estética de Gerson (puentes entre lugares, carrusel vertical de s03, París y Nueva York de 1980, Lima del 2000, medallón de Cueto) :done, pprologoestetica20261208, 2026-12-08, 1d
+  Prólogo, revisión de Gerson del 2026-12-09, punto 8 s04, la franja «economía y sociedad · lento» como un video de un minuto (la misma calle de Lima de 1955 a 2000) :done, pprologos04limaminuto20261209, 2026-12-09, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -700,6 +701,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 1725 s en contenedor de la sesión en la nube (4 núcleos, 15 GB) · tokens ¿?
   - Nota: Cada imagen se revisó de cerca por coherencia; cuatro se corrigieron. El render final (~50 MB) lo hace una sesión aparte, a pedido de Gerson. Segunda opinión y render el 2026-12-08: puente París–Nueva York recortado (sin Torre Eiffel ni Manhattan repetidos), Lima a ritmo 0,5, s03 con cuatro piezas con texto, cita de s07 a 8,6 s; decisiones en fuentes.md. Render medido: 14 341 cuadros a 1440 × 810 en 6 tramos, 1725 s; recodificado a 1280 × 720, 50,6 MB, 7:58 (ffprobe). Los [VERIFICAR] de licencias y música siguen pendientes para la publicación.
   - Evidencia: [001-el-hombre/fuentes.md](historia/videos/001-el-hombre/fuentes.md) · [001-el-hombre/animatic_construir.py](historia/videos/001-el-hombre/animatic_construir.py) · [auditoria_2026-12-08/decisiones_gerson.html](historia/videos/001-el-hombre/auditoria_2026-12-08/decisiones_gerson.html)
+- [x] **Prólogo, revisión de Gerson del 2026-12-09, punto 8: s04, la franja «economía y sociedad · lento» como un video de un minuto (la misma calle de Lima de 1955 a 2000)** `p-prologo-s04-lima-minuto-2026-12-09` — ✅ hecho
+  - Entregable: historia/videos/001-el-hombre/animatic_construir.py, escenas.json, fuentes.md; 5 recursos nuevos en R2 (imagenes/higgsfield/s04/: lima-1955-2000.mp4 y cuatro cuadros clave)
+  - Depende de: `p-prologo-estetica-2026-12-08`
+  - Prevista: — · Real: 2026-12-09
+  - Tiempo: H ¿? · A ¿? · R 214 s en contenedor de la sesión en la nube (4 núcleos, 15 GB) · tokens ¿?
+  - Nota: Cinco estados (hacia 1955, 1968, 1980, 1992 y 2000), cuatro clips de 14 s de cuadro a cuadro, unidos en un MP4 de 56,46 s (ffprobe), 1920 × 1080, crf 22, 18,5 MB. Encuadre bajado a la calle (60–92 % del alto). Render medido: s04 entera, 1681 cuadros a media escala, 214 s. Quedan dos defectos que no se rehicieron en esta sesión: una disolvencia de ~1 s con figuras translúcidas hacia el 6–7 s (con la franja apagada) y el paso de 1980 a 1992 tapado por un ómnibus que llena la franja hacia el 35 s. validar sin errores, typecheck y reglas en verde. Sin aprobación de Gerson todavía.
+  - Evidencia: [001-el-hombre/revision_gerson_2026-12-09.md](historia/videos/001-el-hombre/revision_gerson_2026-12-09.md) · [001-el-hombre/fuentes.md](historia/videos/001-el-hombre/fuentes.md)
 
 ### Episodio 0·3 · La deuda defraudada
 

@@ -72,3 +72,16 @@ Se sube a R2 en la misma sesión (historia/CLAUDE.md §1.1·5).
 - **2026-12-09 · Prólogo 0:00–3:00 (Gerson).** La calle de Lima, el fondo del archivo y el carrusel de s03 todavía
   «parecen IA». Desde ahora, los lugares y sucesos reales parten de fotos reales de la época. La transición de 1:08 necesita
   dos o tres imágenes intermedias más.
+- **2026-12-09 · Prólogo, s04 (la calle de Lima en un minuto).** Un cambio lento de época se arma con cuadros clave editados
+  sobre **la misma imagen** (así no se mueve la arquitectura) y clips de cuadro inicial a cuadro final, de 14 s cada uno.
+  - Cuando dos cuadros difieren mucho (un tranvía que está y luego no), el modelo de video tiende a resolverlo con una
+    disolvencia de un segundo, con gente translúcida, o tapándolo con un vehículo que cruza en primer plano. Se revisa cada clip
+    con hojas de cuadros a 2–3 por segundo, no a 1.
+  - Ayuda que de un estado al siguiente cambie poco. Si un objeto grande desaparece, más vale un estado intermedio que lo saque
+    del cuadro.
+  - El último cuadro de un clip y el primero del siguiente no son idénticos aunque partan del mismo cuadro clave (diferencia
+    media de 6–8 niveles, contra 1,4 entre cuadros seguidos). Un fundido de 0,5 s entre ellos no deja fantasmas, porque los dos
+    muestran lo mismo.
+  - El color se corrige con un solo grado para todo el clip, medido en la banda que se ve en pantalla, no en el cuadro entero.
+  - Dentro de una franja angosta, se encuadra lo que cambia: aquí, la calzada y la gente, no los balcones.
+

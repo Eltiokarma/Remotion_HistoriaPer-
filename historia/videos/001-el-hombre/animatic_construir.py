@@ -257,20 +257,18 @@ def cruza(src, w, y, x0, x1, en, dura, **kw):
 mar = [img(H + "bg-mar-panoramico.png", BW / 2, BH / 2, BW, 0, h=BH, encuadre="50% 100%", sombra=False, entra="corte"),
        {"tipo": "video", "src": H + "mar-olas-bucle.mp4", "x": BW / 2, "y": BH / 2, "w": BW, "h": BH, "encuadre": "50% 100%", "bucle": 5.0, "ritmo": 1.5,
         "en": round(c1 - 0.2, 2), "entra": "aparece", "dura": 0.7, "sombra": False}]
-# 2 · la calle de Lima (lento): el cielo y las nubes detrás corren despacio; la gente y las mulas cruzan a paso de calle;
-#     la luz baja y vuelve, apenas, como si pasara una nube. Las figuras van a unos 18 px/s: a paso de procesión, no de calle
-lima = [{"tipo": "imagen", "src": H + "capas/cielo-lima.png", "x": 1200, "y": 160, "w": 2400, "en": 0, "entra": "corte", "sombra": False,
-         "mueve": [{"en": c2, "dura": FIN4 - c2, "x": 1200 - 9 * (FIN4 - c2), "peso": "natural"}]},  # sus nubes pintadas pasan (las «nubes sueltas» se descartaron por caricatura)
-        {"tipo": "imagen", "src": H + "capas/lima-calles.png", "x": BW / 2, "y": -19, "w": BW, "en": 0, "entra": "corte", "sombra": False,
-         "apaga": [{"en": c2 + 9, "nivel": 0.92, "dura": 5}, {"en": c2 + 17, "nivel": 1, "dura": 6}]},
-        # la economía y la sociedad cambian lento: la misma calle pasa de casonas a las fachadas pintadas de la Lima del 2000
-        # (Gerson, 2026-12-08). Un clip de 10 s que empieza en la calle de siempre y termina en la imagen pintada, que queda.
-        # A media velocidad (segunda opinión, 2026-12-08): a ritmo 1 casi todo el color cambiaba en 2 s y contradecía el rótulo
-        # «lento»; a 0,5 el cambio ocupa la frase entera («la economía y la sociedad, a un paso más lento», 21,6–24,4 s)
-        {"tipo": "video", "src": V9 + "lima-2000-transicion.mp4", "x": BW / 2, "y": -19, "w": BW, "h": round(BW * 1080 / 1920), "bucle": 10.0, "ritmo": 0.5,
-         "en": round(c2 + 0.6, 2), "entra": "corte", "sombra": False},
-        img(V9 + "lima-2000.png", BW / 2, -19, BW, round(c2 + 0.6 + 20.0, 2), entra="aparece", dura=0.3, sombra=False),
-        ]  # sin cargadores ni mulas (Gerson, 2026-12-08)
+# 2 · la calle de Lima (lento). Revisión de Gerson del 2026-12-09, punto 8: «un video de casi 1 minuto, lento», con gente que
+#     camina despacio, la fachada que cambia despacio y los vehículos que cambian en movimiento. Es un solo clip de 56,5 s que
+#     dura toda la escena: la misma calle de lima-calles.png, con la cámara quieta, pasa por cinco estados (hacia 1955, 1968,
+#     1980, 1992 y 2000; cuadros clave de Higgsfield) encadenados por cuatro clips de 14 s, unidos sin costura y corregidos de
+#     color (fuentes.md). Empieza con la escena, apagado como su franja, para que al encenderse con «economía» (20,4 s) ya
+#     esté en marcha y el cambio ocupe el minuto entero. El encuadre baja a la calle (del 60 al 92 % del alto del cuadro, en
+#     vez del 52–83 % de antes): entran la calzada, los autos y la gente, que son lo que cambia; las casonas se leen por sus
+#     portadas y balcones bajos. Reemplaza al cielo, a lima-calles.png, al clip de 10 s y a lima-2000.png.
+LIMA_H = round(BW * 1080 / 1920)  # 956: el clip a lo ancho de la franja
+LIMA_Y = round(BH / 2 + LIMA_H * (0.5 - 0.76))  # el centro de la franja cae en el 76 % del alto del cuadro
+lima = [{"tipo": "video", "src": H + "s04/lima-1955-2000.mp4", "x": BW / 2, "y": LIMA_Y, "w": BW, "h": LIMA_H, "bucle": 60.0, "ritmo": 1.0,
+         "en": 0, "entra": "corte", "sombra": False}]  # `bucle` mayor que el clip: no se repite
 # 3 · los andenes (casi no se mueve): la pintura quieta; solo pasan sombras de nubes, muy lento, y brilla el río
 SOMBRA = "radial-gradient(ellipse at center, rgba(22,15,8,0.5) 0%, rgba(22,15,8,0.28) 42%, rgba(22,15,8,0) 70%)"
 andes = [{**img(H + "bg-andes.png", BW / 2, BH / 2, BW, 0, h=BH, encuadre="50% 55%", sombra=False, entra="corte"),
