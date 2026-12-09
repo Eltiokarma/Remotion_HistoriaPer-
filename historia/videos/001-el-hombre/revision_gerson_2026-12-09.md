@@ -156,7 +156,8 @@ Con los ajustes de la segunda opinión del mismo día, que decide por Gerson.
   Osambela, un edificio real y reconocible, y queda fuera. No hay generaciones nuevas hasta que Gerson lo diga, así que el
   carrusel se acortó a cinco tramos en vez de usar una imagen inventada. El afiche «fin del pasado oligárquico» no existe (los
   afiches son tres), y la casa hacienda de la reforma ya muestra el fin del latifundio. Si Gerson quiere la casona, hace falta
-  una casona limeña genérica, generada de nuevo.
+  una casona limeña genérica, generada de nuevo: el pedido está escrito, con sus fotos de referencia, en
+  `diseno/s03_pedidos_pendientes.md`, para lanzarlo cuando Gerson recargue Higgsfield y dé la señal.
 - **Lo que delataba a la IA, corregido con edición sobre la misma imagen:**
   - el mismo peinado en todos los postulantes;
   - tres blindados idénticos con un emblema inventado (ahora un blindado tipo M8, un tanque ligero tipo AMX-13 y un jeep);
