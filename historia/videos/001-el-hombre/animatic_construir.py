@@ -257,7 +257,8 @@ M5 = "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/"
 
 def franja(y, en, nombre, hijos, extra_apaga=(), antes=0.45, despues=0.6):
     """Una franja del P6: una caja que recorta su mundo; apagada desde el comienzo, se enciende cuando la voz la nombra."""
-    ap = [{"en": 0, "nivel": antes, "dura": 0.01}, {"en": en, "nivel": 1, "dura": 0.6}, {"en": en + 4.2, "nivel": despues, "dura": 0.8}, *extra_apaga]
+    ap = sorted([{"en": 0, "nivel": antes, "dura": 0.01}, {"en": en, "nivel": 1, "dura": 0.6}, {"en": en + 4.2, "nivel": despues, "dura": 0.8}, *extra_apaga],
+                key=lambda a: a["en"])  # la Mesa los aplica en orden: van por tiempo
     return {"tipo": "caja", "x": 960, "y": y, "w": BW, "h": BH, "color": "#14110e", "en": 0.4, "entra": "aparece", "dura": 0.8, "sombra": True,
             "recorta": True, "apaga": ap, "hijos": hijos, "etiqueta": eti(nombre, en + 0.0, "der", hasta=pal - 0.4, size=28, margen=-1680)}
 
@@ -297,7 +298,10 @@ g4 = [velo("#1a1612"),
       # la calle corre el minuto entero (punto 8, 2026-12-09): a 0,45 casi todo el cambio se vería apagado. A 0,7 le ganaba al mar
       # cuando habla (13 s): queda en 0,6 y 0,8, más alta que las
       # otras dos, pero sin ganarle a la que se nombra (segunda opinión, 2026-12-09)
-      franja(540, c2, "ECONOMÍA Y SOCIEDAD · LENTO", lima, antes=0.6, despues=0.8),
+      # Hacia los 6,5–7,2 s el clip provisional (Seedance 2.5) disuelve 1955 en 1968 y la gente se ve translúcida unos 0,7 s:
+      # la franja baja a 0,38, como si pasara una nube, y vuelve (atenuado sin generar, hasta rehacerlo con Happy Wan)
+      franja(540, c2, "ECONOMÍA Y SOCIEDAD · LENTO", lima, [{"en": 5.6, "nivel": 0.38, "dura": 0.8}, {"en": 7.3, "nivel": 0.6, "dura": 1.6}],
+             antes=0.6, despues=0.8),
       franja(860, c3, "LA TIERRA, EL CLIMA · CASI NO SE MUEVE", andes, [{"en": pal - 0.2, "nivel": 1.0, "dura": 0.8}])]
 # el rótulo de cada franja entra con su palabra (P7: «acontecimientos», «economía», «tierra»), no con la de la franja
 for cap, e_ in zip(g4[2:5], (e1, e2, e3)):

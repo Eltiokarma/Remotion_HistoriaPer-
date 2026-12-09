@@ -132,6 +132,11 @@ Happy Wan), así que el video actual queda como provisional.
 **Ajuste de la segunda opinión.** La franja de la calle, apagada, pasa de 0,45 a 0,6 antes de su palabra, y de 0,6 a 0,8
 después. Así el minuto se ve entero. A 0,7 le ganaba al mar cuando habla (lo comprobé en el cuadro del 13 s); a 0,6, no.
 
+**Sin generar más** (Gerson pidió no lanzar generaciones hasta que él lo diga): la disolvencia del 6,5–7,2 s queda atenuada,
+no corregida. La franja baja a 0,38 entre los 5,6 y los 7,3 s, como si pasara una nube, y vuelve a 0,6 en 1,6 s. Las figuras
+translúcidas siguen ahí, pero grises y oscuras; lo comprobé en cuadros a los 5,5, 6,6, 7,2 y 9 s. El ómnibus del 35 s no se
+puede atenuar sin tapar el cambio, así que queda como está. Los dos se corrigen al rehacer los clips 1 y 3 con Happy Wan.
+
 ### Punto 7 · s03, la Católica y Velasco (1:28–2:04) — hecho el 2026-12-09, sin aprobar por Gerson
 
 - **Imágenes.** Las dos columnas collage (`v9/s03-columna-a/b.png`) se reemplazan por **seis tramos 16:9, uno por suceso**, en
