@@ -240,9 +240,9 @@ FIN4 = V.dur(s) + 3.5  # hasta dónde dura un movimiento lento: toda la escena c
 M5 = "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/"
 
 
-def franja(y, en, nombre, hijos, extra_apaga=()):
+def franja(y, en, nombre, hijos, extra_apaga=(), antes=0.45, despues=0.6):
     """Una franja del P6: una caja que recorta su mundo; apagada desde el comienzo, se enciende cuando la voz la nombra."""
-    ap = [{"en": 0, "nivel": 0.45, "dura": 0.01}, {"en": en, "nivel": 1, "dura": 0.6}, {"en": en + 4.2, "nivel": 0.6, "dura": 0.8}, *extra_apaga]
+    ap = [{"en": 0, "nivel": antes, "dura": 0.01}, {"en": en, "nivel": 1, "dura": 0.6}, {"en": en + 4.2, "nivel": despues, "dura": 0.8}, *extra_apaga]
     return {"tipo": "caja", "x": 960, "y": y, "w": BW, "h": BH, "color": "#14110e", "en": 0.4, "entra": "aparece", "dura": 0.8, "sombra": True,
             "recorta": True, "apaga": ap, "hijos": hijos, "etiqueta": eti(nombre, en + 0.0, "der", hasta=pal - 0.4, size=28, margen=-1680)}
 
@@ -279,7 +279,10 @@ andes = [{**img(H + "bg-andes.png", BW / 2, BH / 2, BW, 0, h=BH, encuadre="50% 5
 g4 = [velo("#1a1612"),
       txt("FERNAND BRAUDEL · LA HISTORIA CORRE A TRES VELOCIDADES", 960, 38, 1700, vel_en, 30, "papel", "imprenta", opacidad=0.9),
       franja(220, c1, "LOS ACONTECIMIENTOS · RÁPIDO", mar),
-      franja(540, c2, "ECONOMÍA Y SOCIEDAD · LENTO", lima),
+      # la calle corre el minuto entero (punto 8, 2026-12-09): a 0,45 casi todo el cambio se vería apagado. A 0,7 le ganaba al mar
+      # cuando habla (13 s): queda en 0,6 y 0,8, más alta que las
+      # otras dos, pero sin ganarle a la que se nombra (segunda opinión, 2026-12-09)
+      franja(540, c2, "ECONOMÍA Y SOCIEDAD · LENTO", lima, antes=0.6, despues=0.8),
       franja(860, c3, "LA TIERRA, EL CLIMA · CASI NO SE MUEVE", andes, [{"en": pal - 0.2, "nivel": 1.0, "dura": 0.8}])]
 # el rótulo de cada franja entra con su palabra (P7: «acontecimientos», «economía», «tierra»), no con la de la franja
 for cap, e_ in zip(g4[2:5], (e1, e2, e3)):

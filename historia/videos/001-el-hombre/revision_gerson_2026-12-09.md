@@ -122,5 +122,12 @@ typecheck y reglas, en verde.
    segunda toma la tuvo peor, sobre el tranvía.
 2. Hacia el 35 s, el paso de 1980 a 1992 queda tapado por un ómnibus que cruza en primer plano y llena la mitad de la franja.
    Es un cambio físico, pero rápido, y coincide con el rótulo de la tierra.
-   Para corregir los dos hay que rehacer esos clips (el 1 y el 3), y Higgsfield no aceptó más generaciones en esta sesión.
-   El modelo de video lo decide Gerson.
+   Para corregir los dos hay que rehacer esos clips (el 1 y el 3).
+
+**Provisional.** Gerson eligió Happy Wan (`happy_wan`) como modelo de video el 2026-12-09, después de que se hicieran estos
+clips con Seedance 2.5. Los cuatro se rehacen con Happy Wan desde los mismos cinco cuadros clave: en el 1, la gente camina sin
+disolverse; en el 3, ningún vehículo cruza en primer plano. Higgsfield no aceptó más generaciones en esta sesión (tampoco con
+Happy Wan), así que el video actual queda como provisional.
+
+**Ajuste de la segunda opinión.** La franja de la calle, apagada, pasa de 0,45 a 0,6 antes de su palabra, y de 0,6 a 0,8
+después. Así el minuto se ve entero. A 0,7 le ganaba al mar cuando habla (lo comprobé en el cuadro del 13 s); a 0,6, no.
