@@ -85,13 +85,27 @@ Se sube a R2 en la misma sesión (historia/CLAUDE.md §1.1·5).
   - El color se corrige con un solo grado para todo el clip, medido en la banda que se ve en pantalla, no en el cuadro entero.
   - Dentro de una franja angosta, se encuadra lo que cambia: aquí, la calzada y la gente, no los balcones.
 - **2026-12-09 · Prólogo, s03 (punto 7, el carrusel vertical).** Un collage con varios sucesos en una sola imagen alta delata a
-  la IA: todo se mezcla y nada se ve de época. Mejor **un suceso por imagen 16:9**, recreado de su foto real, y los tramos
-  apilados que se pisan un cuarto de alto, con el borde de abajo difuminado en el PNG (`diseno/s03_tramos.py`). Para buscar
-  fotos: **Wikimedia Commons** (las categorías «1970 in Lima», «Land reform in Peru» y las fotos de los artículos del golpe y de
-  la IPC). Desde el contenedor, la API de Wikimedia responde 429/403: se leen las páginas con un agente de lectura web y las
-  fotos se importan directo a Higgsfield por URL (`media_import_url`), que sí las baja. Lo que delató a la IA esta vez, y se
-  corrigió con edición sobre la misma imagen: **el mismo peinado** en todos los postulantes (clon por el pelo aunque la ropa
-  varíe), **tres blindados idénticos con un emblema inventado** (se pide cada vehículo por modelo: tipo M8, tipo AMX-13, jeep)
-  y **un arco con dos discos sin sentido** sobre una puerta. El ritmo de un viaje vertical: tramos de 1,4 s que se encadenan
-  (cada uno dura 1,65 s), unos 580 px/s, para que frene en cada suceso sin detenerse en seco. Las palabras de la voz se miden con
-  `scripts/marcas_voz.py` (faster-whisper) antes de atar la cámara y los afiches; la estimación por letras erraba hasta 0,4 s.
+  la IA: todo se mezcla y nada se ve de época. Va mejor **un suceso por imagen 16:9**, recreado de su foto real, con los
+  tramos apilados.
+  - **Fotos.** Salen de **Wikimedia Commons**: las categorías «1970 in Lima» y «Land reform in Peru», y las fotos de los
+    artículos del golpe y de la IPC. Desde el contenedor, la API de Wikimedia responde 429 y 403. Las páginas se leen con un
+    agente de lectura web, y las fotos se importan a Higgsfield por URL (`media_import_url`).
+  - **Lo que delató a la IA:**
+    - **el mismo peinado** en todos los postulantes: es un clon por el pelo aunque la ropa varíe;
+    - **tres blindados idénticos con un emblema inventado**: se pide cada vehículo por su modelo;
+    - **un arco con dos discos sin sentido**.
+
+    Se corrigió con edición sobre la misma imagen.
+  - **Edificios reales.** Lo que copia un edificio real y reconocible (la Casa de Osambela) afirma algo sobre ese edificio. Si no
+    hay fuente, se pide una fachada genérica de la época.
+  - **Uniones.**
+    - Que se pisen **150 px** con el borde difuminado. Con 270 px, la gente del borde quedaba translúcida sobre el tramo de abajo.
+    - Si dos tramos repiten lo mismo en el borde (dos rejas), se recorta uno en vez de fundirlo.
+    - Se revisan a tamaño real, no en la hoja de contactos.
+  - **Viaje vertical.** Mejor un solo viaje continuo que frenadas en cada suceso, que se sienten rígidas. Pero un `solemne`
+    único de 6 s pasa por el doble de la velocidad media a mitad de camino. Unos tirones `natural` que se pisan (cada 0,8 s,
+    de 3,5 s, a metas parejas), más un `solemne` que asienta, dan una velocidad pareja. Se simula antes con las curvas de
+    `easings.ts`.
+  - **Voz.** Sus palabras se miden con `scripts/marcas_voz.py` (faster-whisper) antes de atar la cámara y los afiches. La
+    estimación por letras erraba hasta 0,4 s.
+  - **Color.** Si la escena tiene un acento rojo (los afiches), los tramos bajan su saturación a 0,85 para quedar en sepia y ocre.

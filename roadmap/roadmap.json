@@ -4197,8 +4197,8 @@
     {
       "id": "p-prologo-s03-carrusel-real-2026-12-09",
       "fase": "e1",
-      "titulo": "Prólogo, revisión de Gerson del 2026-12-09, punto 7: el carrusel de s03 (1:28–2:04) más lento y recreado de fotos reales",
-      "entregable": "historia/videos/001-el-hombre/animatic_construir.py (s03), escenas.json, diseno/s03_tramos.py, diseno/palabras_P7.json (s03 medido), fuentes.md, 6 tramos en R2 (imagenes/higgsfield/v10/s03-*.png)",
+      "titulo": "Prólogo, revisión de Gerson del 2026-12-09, punto 7: el carrusel de s03 (1:28–2:04) más lento y recreado de fotos reales (con los ajustes de la segunda opinión)",
+      "entregable": "historia/videos/001-el-hombre/animatic_construir.py (s03), escenas.json, diseno/s03_tramos.py, diseno/palabras_P7.json (s03 medido), fuentes.md, 5 tramos en R2 (imagenes/higgsfield/v10/s03-*.png; la casona generada no se usa)",
       "estado": "hecho",
       "depende_de": [
         "p-prologo-estetica-2026-12-08"
@@ -4217,10 +4217,10 @@
       "tiempo": {
         "humano_min": null,
         "agente": null,
-        "render_s": 267,
-        "maquina": "contenedor de la sesión en la nube (cuadros fijos de s03 cada 0,5 s a escala 0,5: tres pasadas de 73 cuadros, 104 + 81 + 82 s)"
+        "render_s": 663,
+        "maquina": "contenedor de la sesión en la nube (cuadros fijos de s03 cada 0,5 s, 73 por pasada: tres a escala 0,5 de 104, 81 y 82 s y cuatro a escala 1 de 80, 79, 78 y 77 s; más una a escala 0,5 de 82 s)"
       },
-      "nota": "Las dos columnas collage se reemplazan por seis tramos 16:9 (PUCP 1974, casona cerrada, reforma agraria en La Huaca, toma de La Brea y Pariñas, tanquetas ante Palacio, Palacio con Velasco en silueta), recreados con Higgsfield de fotos de Wikimedia Commons; tres corregidos por edición (peinados repetidos, blindados clonados, arco sin sentido). Viaje: sale con «Católica» (3,4 s), cinco tramos de 1,4 s encadenados (~580 px/s, antes ~1450) y se asienta en Velasco a los 10,9 s; «Velasco» suena a los 11,36 s (medido con faster-whisper). Los afiches caen con su palabra medida. validar, typecheck y reglas sin errores; composicion_comprueba sin avisos en s03. Sin aprobar por Gerson."
+      "nota": "Las dos columnas collage se reemplazan por cinco tramos 16:9 (listas de ingreso 1974, asamblea de la reforma agraria, toma de La Brea y Pariñas, blindados ante Palacio, Palacio con Velasco en silueta), recreados con Higgsfield de fotos de Wikimedia Commons; tres corregidos por edición (peinados repetidos, blindados clonados, arco sin sentido). La casona generada copiaba la Casa de Osambela y quedó fuera (pendiente si Gerson la quiere: hay que generarla de nuevo, y las generaciones están detenidas). Ajustes de la segunda opinión: sale de la PUCP a los 4,4 s y sube en un solo viaje continuo (~3250 px en 6,3 s, crucero ~650 px/s, pico ~860; antes ~1450 px/s de media) hasta asentarse en Velasco a los 10,7 s (su ficha entra a los 10,82; «Velasco» suena a los 11,36, medido con faster-whisper); la tira del gobierno militar sale 0,2 s antes del primer afiche; uniones de 150 px y las tanquetas sin su 40 % de arriba (no hay dos rejas); saturación de los tramos a 0,85. validar, typecheck y reglas sin errores; composicion_comprueba sin avisos en s03. Sin aprobar por Gerson."
     }
   ]
 }

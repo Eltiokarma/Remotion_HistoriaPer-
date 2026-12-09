@@ -127,26 +127,53 @@ typecheck y reglas, en verde.
 
 ### Punto 7 · s03, la Católica y Velasco (1:28–2:04) — hecho el 2026-12-09, sin aprobar por Gerson
 
-- **Imágenes.** Las dos columnas collage (`v9/s03-columna-a/b.png`) se reemplazan por **seis tramos 16:9, uno por suceso**, en
+Con los ajustes de la segunda opinión del mismo día, que decide por Gerson.
+
+- **Imágenes.** Las dos columnas collage (`v9/s03-columna-a/b.png`) se reemplazan por **cinco tramos 16:9, uno por suceso**, en
   `imagenes/higgsfield/v10/` (y en R2). Cada uno está recreado con Higgsfield (`gpt_image_2_6`) a partir de fotos reales de
-  Wikimedia Commons, que fijan la composición, los vehículos, la ropa y la arquitectura. De abajo arriba: los postulantes de espaldas
-  ante las listas de ingreso en Pando (1974); la casona de la oligarquía cerrada (Osambela); la asamblea de la reforma agraria ante
-  la casa hacienda (La Huaca, 1968–70); los soldados que entran a La Brea y Pariñas (9-X-1968); los blindados ante las rejas de
-  Palacio (3-X-1968); y el Palacio de 1938 con Velasco en silueta sin rasgos. Leído de abajo arriba, es una cronología hacia atrás
-  que termina en el golpe. Las tanquetas quedan justo debajo de Palacio, como en la Plaza de Armas. Fotos, trabajos y licencias en
-  `fuentes.md`.
-- **Lo que delataba a la IA y se corrigió con edición sobre la misma imagen:** el mismo peinado en todos los postulantes; tres
-  blindados idénticos con un emblema inventado (ahora son un blindado tipo M8, un tanque ligero tipo AMX-13 y un jeep); un arco
-  con dos discos sin sentido sobre la puerta de la refinería.
-- **Ritmo.** La cámara sale de la PUCP con «Católica» (3,4 s; antes, 6,0 s). Hace cinco tramos de 1,4 s encadenados, cada uno
-  de 1,65 s: frena en cada suceso sin detenerse en seco. Va a unos 580 px/s; el carrusel anterior iba a unos 1450. Se asienta en
-  Velasco a los 10,9 s, y «Velasco» suena a los 11,36 s. Los afiches caen con su palabra. Los segundos de las palabras de s03
-  se midieron con faster-whisper (`diseno/palabras_P7.json`); la estimación por letras erraba hasta 0,4 s.
-- **Rótulos.** La ficha de la PUCP sale al cerrar su frase (5,5 s) y ya no queda sobre la refinería. La tira «GOBIERNO MILITAR»
-  sale cuando entra la ficha de Velasco, que queda en el carril izquierdo, bajo su balcón. En el cuadro más cargado hay cuatro
-  piezas con texto (la ficha y los tres afiches).
-- **Encuadre final a ×1,4** (antes ×1,3), con el Palacio difuminado solo en sus 100 px de abajo: a ×1,3 asomaba al pie del
-  cuadro la reja del tramo de las tanquetas, debajo de la del Palacio (dos rejas).
-- **Cómo se midió:** cuadros fijos de s03 cada 0,5 s, tres pasadas de 73 cuadros (hoja en `diseno/s03-viaje-2026-12-09.jpg`);
-  `validar`, `typecheck` y `reglas` sin errores; `composicion_comprueba.py --solo s03` sin avisos. Esquema A, como antes. El
-  trabajo de la conversación (minutos y tokens) no se midió.
+  Wikimedia Commons, que fijan la composición, los vehículos, la ropa y la arquitectura. De abajo arriba:
+  1. los postulantes de espaldas ante las listas de ingreso (1974), en una universidad sin edificio reconocible;
+  2. una asamblea de la reforma agraria ante una casa hacienda de la costa norte, inspirada en La Huaca, 1968–70;
+  3. los soldados que entran a La Brea y Pariñas (9-X-1968);
+  4. los blindados ante las rejas de Palacio (3-X-1968);
+  5. el Palacio de 1938 con Velasco en silueta sin rasgos.
+
+  Es una cronología hacia atrás que termina en el golpe, con las tanquetas justo debajo de Palacio. Fotos, trabajos, licencias,
+  fechas y lo que queda en [VERIFICAR] están en `fuentes.md`.
+- **Pendiente:** la casona de la oligarquía. Se generó (`s03-2-casona.png`, en R2), pero copiaba la fachada de la Casa de
+  Osambela, un edificio real y reconocible, y queda fuera. No hay generaciones nuevas hasta que Gerson lo diga, así que el
+  carrusel se acortó a cinco tramos en vez de usar una imagen inventada. El afiche «fin del pasado oligárquico» no existe (los
+  afiches son tres), y la casa hacienda de la reforma ya muestra el fin del latifundio. Si Gerson quiere la casona, hace falta
+  una casona limeña genérica, generada de nuevo.
+- **Lo que delataba a la IA, corregido con edición sobre la misma imagen:**
+  - el mismo peinado en todos los postulantes;
+  - tres blindados idénticos con un emblema inventado (ahora un blindado tipo M8, un tanque ligero tipo AMX-13 y un jeep);
+  - un arco con dos discos sin sentido sobre la puerta de la refinería.
+- **Ritmo.** La cámara deja ver las listas y leer la ficha de la PUCP, que entra a los 2,82 s; sale a los 4,4 s (antes, 6,0 s).
+  Sube en un solo viaje continuo, sin paradas, hecho de cinco tirones `natural` de 3,5 s que se pisan, más uno `solemne` que lo
+  asienta. Arranca despacio, va parejo a ~650 px/s (pico ~860) y frena en Velasco. Las cifras son de una simulación con las
+  mismas curvas de `easings.ts`. Son ~3250 px en 6,3 s, unos 520 px/s de media, contra los ~1450 px/s del carrusel anterior.
+  - Se descartó un `solemne` único de 6,3 s: a mitad de camino pasaba por ~1430 px/s.
+  - Se descartaron cinco frenadas, una por suceso: se sentían rígidas.
+- **Tiempos finales** (segundos de la escena, voz medida con faster-whisper en `diseno/palabras_P7.json`; la estimación por letras
+  erraba hasta 0,4 s):
+  - la cámara se asienta en Velasco a los 10,7 s, a ×1,4, con la silueta en el punto fuerte (640, 400);
+  - la ficha de Velasco entra a los 10,82 s y «Velasco» suena a los 11,36 s;
+  - los afiches caen con su palabra: «país» 12,42 s, «reforma» 13,40 s, «empresas» 14,60 s, cada uno 0,12 s antes;
+  - la ficha de la PUCP sale a los 5,54 s, al cerrar su frase;
+  - la tira «GOBIERNO MILITAR · 1968–1980» sale 0,2 s antes del primer afiche, como ayer. Va en el carril derecho para que
+    Velasco quede en el izquierdo, bajo su balcón. El tope en pantalla es de cuatro piezas con texto.
+- **Uniones** (revisadas en cuadros a tamaño real): los tramos se pisan 150 px, con el borde de abajo difuminado. Con 270 px,
+  la gente del borde de cada tramo quedaba translúcida sobre el de abajo. El Palacio pisa 100 px, y al tramo de las tanquetas
+  se le recortó su 40 % de arriba, que repetía la reja y la base de la fachada. Así, al pasar y al asentarse, no se ven dos
+  rejas. No quedan franjas lavadas ni dos horizontes. Queda un resto menor: los pies de algunas figuras del borde se funden
+  unos 0,3 s al pasar.
+- **Color:** la saturación de los tramos baja a 0,85, y el rojo de los afiches (`#a3322a`, saturación HSV 0,74) es el único
+  acento. Rojo saturado (tono ±20°, saturación > 0,5) por tramo: 0,6 %, 0,5 %, 1,4 % (la bandera y las fajas de Talara), 0 % y
+  0,2 %.
+- **Cómo se midió:**
+  - cuadros fijos de s03 cada 0,5 s (73 por pasada), revisados en hojas y a tamaño real en las uniones; la hoja está en
+    `diseno/s03-viaje-2026-12-09.jpg`;
+  - `validar`, `typecheck` y `reglas` sin errores, y `composicion_comprueba.py --solo s03` sin avisos;
+  - esquema A, como antes;
+  - el trabajo de la conversación (minutos y tokens) no se midió.
