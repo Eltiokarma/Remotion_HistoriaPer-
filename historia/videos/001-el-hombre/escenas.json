@@ -1033,14 +1033,15 @@
        {
         "ano": 1820,
         "texto": "1820",
-        "en": 2.6
+        "en": 2.6,
+        "sale": 17.4
        }
       ],
       "cuentas": []
      },
      "tenue": [
       [
-       21.4,
+       17.4,
        99
       ]
      ],
@@ -1088,7 +1089,7 @@
     "capas": [
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/capas/estudio-sala.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
       "x": 960,
       "y": 540,
       "w": 2040,
@@ -1099,84 +1100,17 @@
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.55,
+        "nivel": 0.5,
         "dura": 0.01
        }
       ],
-      "z": -0.4
-     },
-     {
-      "tipo": "luz",
-      "id": "fondo",
-      "x": 1450,
-      "y": 250,
-      "w": 90,
-      "color": "#ffd27a",
-      "en": 0,
-      "entra": "corte",
-      "opacidad": 0.5,
-      "z": -0.4
-     },
-     {
-      "tipo": "luz",
-      "id": "fondo",
-      "x": 1600,
-      "y": 330,
-      "w": 70,
-      "color": "#ffd27a",
-      "en": 0,
-      "entra": "corte",
-      "opacidad": 0.5,
-      "z": -0.4
-     },
-     {
-      "tipo": "luz",
-      "id": "fondo",
-      "x": 1530,
-      "y": 420,
-      "w": 80,
-      "color": "#ffd27a",
-      "en": 0,
-      "entra": "corte",
-      "opacidad": 0.5,
-      "z": -0.4
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/capas/estudio-escritorio.png",
-      "x": 1180,
-      "y": 800,
-      "w": 1250,
-      "en": 0,
-      "sombra": false,
-      "z": 0.12,
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.55,
-        "dura": 0.01
-       }
-      ],
-      "id": "fondo"
-     },
-     {
-      "tipo": "luz",
-      "x": 1095,
-      "y": 510,
-      "w": 300,
-      "color": "#ffe3a0",
-      "en": 0,
-      "entra": "corte",
-      "opacidad": 0.5,
-      "z": 0.12,
-      "id": "fondo",
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.8,
-        "dura": 0.01
-       }
-      ]
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "video",
@@ -1734,7 +1668,7 @@
       "x": 7350,
       "y": 300,
       "w": 640,
-      "en": 10.459999999999999,
+      "en": 10.91,
       "size": 30,
       "color": "papel",
       "fuente": "mono",
@@ -1753,7 +1687,7 @@
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.72,
+        "nivel": 0.62,
         "dura": 0.01
        }
       ]
@@ -1853,7 +1787,7 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 0.7,
-      "sale": 11.26,
+      "sale": 10.86,
       "apaga": [
        {
         "en": 0,
@@ -1872,7 +1806,7 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 0.35,
-      "sale": 11.26,
+      "sale": 10.86,
       "apaga": [
        {
         "en": 0,
@@ -1891,7 +1825,7 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 0.35,
-      "sale": 10.76,
+      "sale": 10.36,
       "apaga": [
        {
         "en": 0,
@@ -1906,15 +1840,15 @@
       "x": 8960,
       "y": 540,
       "w": 2600,
-      "en": 12.58,
+      "en": 12.93,
       "sombra": false,
       "entra": "aparece",
       "dura": 0.35,
-      "sale": 14.63,
+      "sale": 14.73,
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.76,
+        "nivel": 0.68,
         "dura": 0.01
        }
       ]
@@ -1937,23 +1871,15 @@
      },
      {
       "en": 6.26,
-      "dura": 5.0,
+      "dura": 4.6,
       "x": 6960,
       "y": 540,
       "escala": 1,
       "peso": "solemne"
      },
      {
-      "en": 11.36,
-      "dura": 1.07,
-      "x": 7000,
-      "y": 600,
-      "escala": 1.06,
-      "peso": "natural"
-     },
-     {
-      "en": 12.63,
-      "dura": 2.0,
+      "en": 12.98,
+      "dura": 1.75,
       "x": 10960,
       "y": 540,
       "escala": 1,
