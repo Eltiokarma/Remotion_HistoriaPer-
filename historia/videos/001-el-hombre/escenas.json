@@ -2487,13 +2487,12 @@
      },
      {
       "en": 10.82,
-      "forma": "ficha",
+      "forma": "tira",
       "texto": "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO",
       "x": 110,
       "y": 952,
-      "size": 22,
       "hasta": 18.76,
-      "caja": true,
+      "caja": false,
       "abajo": 996,
       "alinea": "izquierda"
      }

@@ -358,7 +358,8 @@ s03 = {"capas": g3, "camara": [cam(W(s, 0), 0, round(sale - W(s, 0), 2), 980, 56
        "sfx": [{"en": en + 0.5, "nombre": "afiche", "volumen": 0.35} for _, _, _, en in AF] + [{"en": W(s, 4, "trotskista") + 0.5, "nombre": "hoja", "volumen": 0.3}],
        "rotulos": [rot(W(s, 0, "universidad"), "ficha", ["PUCP · INGRESO 1974", "ENTRE LOS PRIMEROS PUESTOS"], 110, 110, hasta=P(s, "puestos") + 0.5),  # sale al cerrar su frase: no queda sobre la refinería ni las tanquetas
                    rot(W(s, 1, "gobierno"), "tira", "GOBIERNO MILITAR · 1968–1980", 1810, 110, alinea="derecha", hasta=min(en for _, _, _, en in AF) - 0.2, carril="der"),  # sale antes del primer afiche (quedan 4 piezas con texto, no 5); a la derecha, para que Velasco quede a la izquierda, bajo su balcón
-                   rot(afi, "ficha", "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO", 110, 110, hasta=W(s, 4) - 0.2, size=22)]}
+                   # tira (cartón opaco) y no ficha: sobre la reja de Palacio la caja translúcida de la ficha no se leía (segunda opinión, 2026-12-09)
+                   rot(afi, "tira", "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO", 110, 110, hasta=W(s, 4) - 0.2)]}
 
 # ───────── s04 · Braudel: tres velocidades, una sobre otra ─────────
 # P8 (Gerson, 1 dic. 2026: «Yo nunca dije que lo de Braudel iba a ser un corte del mar. Tiene que mantenerse como lo que
