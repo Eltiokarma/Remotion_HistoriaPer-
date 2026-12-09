@@ -12,7 +12,7 @@ Actualizado: **2026-12-09**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **118** · 🔄 en curso: **13** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **2**
+✅ hecho: **119** · 🔄 en curso: **13** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **2**
 
 **Bloqueos y condiciones abiertas**
 
@@ -114,6 +114,7 @@ gantt
   Prólogo ronda estética de Gerson (puentes entre lugares, carrusel vertical de s03, París y Nueva York de 1980, Lima del 2000, medallón de Cueto) :done, pprologoestetica20261208, 2026-12-08, 1d
   Prólogo, revisión de Gerson del 2026-12-09, punto 7 el carrusel de s03 (1 28–2 04) más lento y recreado de fotos reales (con los ajustes de la segunda opinión) :done, pprologos03carruselreal20261209, 2026-12-09, 1d
   Prólogo video del estudio de Quiroz en s01 (0 26–0 51), punto 2 de la revisión de Gerson del 2026-12-09 :done, pprologovideoestudio20261209, 2026-12-09, 1d
+  Prólogo 0 00–1 27 (revisión de Gerson del 2026-12-09, puntos 1 y 3–6) riel de la serie, vuelta a la mesa, Lima de 1956 desde una foto real, tres puentes a la piscina y el archivo nuevo :done, pprologorevgersontimelinelima20261209, 2026-12-09, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -725,6 +726,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Video de 25,2 s (ffprobe) hecho de tres clips de Happy Wan (14 + 5 + 6 s), el modelo que indicó Gerson. Él quitó el reflejo del rostro durante el trabajo. Queda un fundido de 1 s entre el acercamiento y el amanecer (no es un plano continuo) y no hay render: se revisó con cuadros fijos. Validar, typecheck y reglas sin errores. Tiempos no medidos.
   - Evidencia: [001-el-hombre/revision_gerson_2026-12-09.md](historia/videos/001-el-hombre/revision_gerson_2026-12-09.md) · [001-el-hombre/fuentes.md](historia/videos/001-el-hombre/fuentes.md) · [001-el-hombre/estudio_video.py](historia/videos/001-el-hombre/estudio_video.py) · [videos/ESTILO_VIDEO.md](historia/videos/ESTILO_VIDEO.md)
+- [x] **Prólogo 0:00–1:27 (revisión de Gerson del 2026-12-09, puntos 1 y 3–6): riel de la serie, vuelta a la mesa, Lima de 1956 desde una foto real, tres puentes a la piscina y el archivo nuevo** `p-prologo-rev-gerson-timeline-lima-2026-12-09` — ✅ hecho
+  - Entregable: escena Mesa con `props.riel` (RielCuadro de los episodios) y `salida: corte`; videos/001-el-hombre/linea.json; animatic_construir.py y escenas.json (s00, cierre de s01, s02); 6 recursos nuevos en R2 (imagenes/higgsfield/v10/); fuentes.md; ESTILO_VIDEO.md; cuadros en historia/out/cuadros/rev1209/ (fuera de git)
+  - Depende de: `p-prologo-estetica-2026-12-08`
+  - Prevista: — · Real: 2026-12-09
+  - Tiempo: H ¿? · A ¿? · R 128 s en contenedor de la sesión en la nube (cuadros fijos: 88 a escala 0,5, del 0:00 al 1:27, medidos con date; las tandas de prueba anteriores no se cuentan) · tokens ¿?
+  - Nota: El video del estudio (0:26–0:50) es de otra conversación; el cierre de s01 empieza en «murió». Entrada a Lima sin corte (la foto es el lugar y la cámara empieza a 0,52): un primer intento con corte dejaba un salto de nitidez medido (diferencia media 10,3 en el cuadro del corte). Dos imágenes corregidas con edición (letras falsas; moños y retratos con rostros inventados). Validar, typecheck y reglas sin errores. Los [VERIFICAR] de licencias siguen pendientes para la publicación. Falta que Gerson lo vea.
+  - Evidencia: [001-el-hombre/revision_gerson_2026-12-09.md](historia/videos/001-el-hombre/revision_gerson_2026-12-09.md) · [001-el-hombre/fuentes.md](historia/videos/001-el-hombre/fuentes.md) · [001-el-hombre/linea.json](historia/videos/001-el-hombre/linea.json) · [Mesa/esquema.ts](historia/src/escenas/Mesa/esquema.ts)
 
 ### Episodio 0·3 · La deuda defraudada
 

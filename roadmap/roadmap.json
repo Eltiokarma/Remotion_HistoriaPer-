@@ -4250,6 +4250,35 @@
         "maquina": "contenedor de la sesión en la nube"
       },
       "nota": "Video de 25,2 s (ffprobe) hecho de tres clips de Happy Wan (14 + 5 + 6 s), el modelo que indicó Gerson. Él quitó el reflejo del rostro durante el trabajo. Queda un fundido de 1 s entre el acercamiento y el amanecer (no es un plano continuo) y no hay render: se revisó con cuadros fijos. Validar, typecheck y reglas sin errores. Tiempos no medidos."
+    },
+    {
+      "id": "p-prologo-rev-gerson-timeline-lima-2026-12-09",
+      "fase": "e1",
+      "titulo": "Prólogo 0:00–1:27 (revisión de Gerson del 2026-12-09, puntos 1 y 3–6): riel de la serie, vuelta a la mesa, Lima de 1956 desde una foto real, tres puentes a la piscina y el archivo nuevo",
+      "entregable": "escena Mesa con `props.riel` (RielCuadro de los episodios) y `salida: corte`; videos/001-el-hombre/linea.json; animatic_construir.py y escenas.json (s00, cierre de s01, s02); 6 recursos nuevos en R2 (imagenes/higgsfield/v10/); fuentes.md; ESTILO_VIDEO.md; cuadros en historia/out/cuadros/rev1209/ (fuera de git)",
+      "estado": "hecho",
+      "depende_de": [
+        "p-prologo-estetica-2026-12-08"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-09",
+        "fin": "2026-12-09"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/001-el-hombre/revision_gerson_2026-12-09.md",
+        "historia/videos/001-el-hombre/fuentes.md",
+        "historia/videos/001-el-hombre/linea.json",
+        "historia/src/escenas/Mesa/esquema.ts"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 128,
+        "maquina": "contenedor de la sesión en la nube (cuadros fijos: 88 a escala 0,5, del 0:00 al 1:27, medidos con date; las tandas de prueba anteriores no se cuentan)"
+      },
+      "nota": "El video del estudio (0:26–0:50) es de otra conversación; el cierre de s01 empieza en «murió». Entrada a Lima sin corte (la foto es el lugar y la cámara empieza a 0,52): un primer intento con corte dejaba un salto de nitidez medido (diferencia media 10,3 en el cuadro del corte). Dos imágenes corregidas con edición (letras falsas; moños y retratos con rostros inventados). Validar, typecheck y reglas sin errores. Los [VERIFICAR] de licencias siguen pendientes para la publicación. Falta que Gerson lo vea."
     }
   ]
 }

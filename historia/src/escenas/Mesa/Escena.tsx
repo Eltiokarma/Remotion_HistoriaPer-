@@ -18,6 +18,8 @@ import { CapaExpediente, esExpediente } from './expediente';
 import { MarcaRecreacion } from '../../components/expediente/Recreacion';
 import { MascotaCiclo } from '../../components/expediente/Mascota';
 import { MapaPapel } from '../../components/expediente/MapaPapel';
+import { RielCuadro } from '../../components/expediente/Linea';
+import { encendido } from '../../components/expediente/Foco';
 import { Caida, Equis, Fuego, LluviaMonedas, Muro, Nubes, Reflejo, Viento } from '../../components/expediente/Vivo';
 
 type P = z.infer<typeof esquema>;
@@ -593,6 +595,28 @@ const camaraDe = (c: C, cx: number, cy: number, ce: number): string => {
   return `translate(${ax}px, ${ay}px) scale(${sc})`;
 };
 
+/** El riel de cuadro de la serie sobre la mesa (esquema.ts, `riel`): baja desde el borde de arriba, sube cuando se va. */
+const RielDeCuadro: React.FC<{ r: NonNullable<P['riel']>; t: number }> = ({ r, t }) => {
+  const kMem = (en: number, sale?: number) => (en < 0 ? 1 : tramo(t, en, 0.45, 'natural')) * (sale === undefined ? 1 : 1 - tramo(t, sale, 0.45, 'natural'));
+  const oculto = r.oculto.reduce((m, [a, b]) => Math.max(m, tramo(t, a, 0.5, 'natural') * (1 - tramo(t, b, 0.6, 'pesado'))), 0);
+  const k = kMem(r.en, r.sale) * (1 - oculto);
+  if (k <= 0.001) return null;
+  let cursor = r.cursor.ano;
+  for (const m of r.cursor.mueve) cursor = mix(cursor, m.ano, tramo(t, m.en, m.dura, m.peso));
+  const memoria = {
+    marcas: r.memoria.marcas.map((m) => ({ ano: m.ano, texto: m.texto, k: kMem(m.en, m.sale) })),
+    cuentas: r.memoria.cuentas.map((c) => ({ de: c.de, a: c.a, texto: c.texto, k: kMem(c.en, c.sale) })),
+  };
+  const abajo = r.abajo.map((a) => ({ ano: a.ano, texto: a.texto, iconos: a.iconos, fila: a.fila, ancla: a.ancla, k: kMem(a.en, a.sale) })).filter((a) => a.k > 0);
+  const rotulo = r.rotulos.find((x) => t >= x.desde && t < x.hasta)?.texto;
+  const tenue = 1 - 0.25 * encendido(t, r.tenue);
+  return (
+    <AbsoluteFill style={{ opacity: tenue, pointerEvents: 'none' }}>
+      <RielCuadro linea={r.linea} arriba cursor={cursor} k={k} rotulo={rotulo} memoria={memoria} abajo={abajo} />
+    </AbsoluteFill>
+  );
+};
+
 /** La mesa de capas (ver esquema.ts). */
 export const Mesa: React.FC<EscenaProps<P>> = ({ props, video }) => {
   const fps = video.fps;
@@ -629,6 +653,7 @@ export const Mesa: React.FC<EscenaProps<P>> = ({ props, video }) => {
       <AbsoluteFill style={{ background: pal.ocre, mixBlendMode: 'soft-light', opacity: g.calidez, pointerEvents: 'none' }} />
       <AbsoluteFill style={{ background: '#2a2018', mixBlendMode: 'lighten', opacity: g.negros, pointerEvents: 'none' }} />
       {fijas.map((c: C, i: number) => <Capa key={c.id ?? `f${i}`} c={c} t={t} pal={pal} videoId={video.id} fps={fps} ruta={`f${i}`} />)}
+      {props.riel ? <RielDeCuadro r={props.riel} t={t} /> : null}
       {props.sfx.map((s, i) => <Sfx key={i} nombre={s.nombre} en={s.en} fps={fps} volumen={s.volumen} dura={s.dura} />)}
     </AbsoluteFill>
   );

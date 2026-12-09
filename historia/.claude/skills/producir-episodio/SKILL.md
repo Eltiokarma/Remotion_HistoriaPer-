@@ -33,8 +33,10 @@ Reglas del reparto:
 2. **El encargo es lo único que el agente sabe.** Cada encargo lleva: objetivo, archivos a leer (rutas exactas), skill a
    cargar, la sección de `lecciones.md` de su fase, qué no tocar, entregables con ruta, cómo se verifica y el formato del
    informe final (breve: veredicto, cifras, rutas).
-3. **Créditos.** Higgsfield se gasta sin pedir permiso cuando Gerson lo autorizó para el episodio, pero siempre: una prueba,
-   revisarla, y luego el lote. **No se habla de créditos con Gerson** (pedido suyo).
+3. **Créditos.** Las imágenes y el sonido de Higgsfield se gastan sin pedir permiso cuando Gerson lo autorizó para el
+   episodio, pero siempre: una prueba, revisarla, y luego el lote. **El video generado no entra en ese permiso:** ningún
+   trabajo de video se lanza sin su ficha aprobada por Gerson (§2, Fase 3, «Video generado»). Fuera de esa ficha, no se
+   habla de créditos con Gerson (pedido suyo).
 4. **Si Gerson habla mientras trabajan**, el orquestador reenvía la indicación al agente que corresponde (SendMessage) en vez
    de esperar a que termine.
 
@@ -98,6 +100,33 @@ paralelo.
 - Agente **secuencia propia** (§1.1·4 de `historia/CLAUDE.md`), cuando el episodio tiene un documento de época que pide vida
   (el modelo: los gallinazos del Ep. 3, `gallinazos_2026-12-04.md`): original → readaptación en nuestro estilo (8 s) →
   animación de 10–20 s, con Higgsfield.
+- **Video generado** (regla de Gerson del 2026-12-09, después de que dos conversaciones gastaran el saldo de la cuenta en
+  un modelo que él no había pedido). Antes de lanzar **cualquier** trabajo de video, también una prueba o un reintento:
+  1. **Ficha de video, aprobada por Gerson.** Una fila por plano, con las cuatro cosas definidas:
+
+     | Plano (escena y segundos) | Modelo | Resolución | Segundos | Costo cotizado |
+     |---|---|---|---|---|
+
+     El costo sale de `estimate_video_cost` (cotiza sin generar). La ficha la aprueba **Gerson**, con su respuesta en la
+     conversación: no la aprueba otra conversación, ni la segunda opinión, ni el orquestador. Sin ficha aprobada no se
+     genera, aunque el encargo diga «sin bloquearte»: se sigue con lo que no depende del video (cuadros clave, integración
+     con un cuadro fijo, rótulos) y se espera.
+  2. **El modelo lo dice Gerson.** Hoy es **Happy Wan** (2026-12-09). Nunca «el mejor que encuentres» ni otro «mientras
+     tanto». Un encargo no puede delegar la elección del modelo.
+  3. **Un plano, un clip, con su largo completo.** Happy Wan hace clips de hasta 45 s con transiciones naturales: el plano
+     se pide entero, en un solo trabajo, con su cuadro inicial (y el final, si es el mismo encuadre). **No se generan clips
+     de 5 s para pegarlos:** no sirven, y cada unión es una costura. Solo si el plano pasa de 45 s se continúa con
+     `video_extend`.
+  4. **De a uno.** Nada de lotes ni de dos tomas de lo mismo en paralelo. Se lanza un trabajo, se revisa cuadro por
+     cuadro (`videos/ESTILO_VIDEO.md` §2) y recién entonces el siguiente. Un reintento es una fila nueva de la ficha y pide
+     aprobación otra vez.
+  5. **Antes de generar se leen los mensajes pendientes** de Gerson y de las otras conversaciones: una decisión suya puede
+     estar en la cola.
+  6. **Tope.** La ficha aprobada es el tope del plano. Si el resultado no sirve, se informa y se para; no se gasta más por
+     cuenta propia.
+
+  Tarifas cotizadas el 2026-12-09, en créditos por segundo (volver a cotizar antes de cada ficha): Happy Wan 1 a 480p, 2 a
+  720p y 4 a 1080p; Seedance 2.5, 16 a 1080p.
 - **Puerta:** hojas de contacto junto a la referencia del Ep. 1, revisadas a ojo por el orquestador.
 
 ### Fase 4 · Animatic en el motor (orquestador, o 1 agente con encargo de motor)
@@ -137,6 +166,7 @@ Skill que mandas: <ruta del skill>. Léelo de verdad y aplícalo.
 Lee: <rutas exactas>.
 Lecciones de tu fase (obligatorias): <pegar la sección de lecciones.md>.
 No toques: roadmap/, historia/src/, historia/scripts/ (salvo encargo de motor), archivos de otros agentes: <lista>. Sin commits, sin recursos:subir.
+Video generado: ninguno sin la ficha aprobada por Gerson (modelo, resolución, segundos y costo cotizado; SKILL.md, Fase 3). El modelo no lo eliges tú.
 Entregables: <rutas>.
 Verificación: <medidas y umbrales>.
 Informe final breve: veredicto, cifras, rutas, lo que no salió.

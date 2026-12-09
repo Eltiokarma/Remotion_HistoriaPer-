@@ -236,3 +236,30 @@ ilegibles; la época es coherente (lámpara de banquero, tazón, resaltador, lá
    ganar. Si se quiere ver más amanecer, hay que correr el paso a la ventana uno o dos segundos antes.
 4. Video sin render: se revisó con cuadros fijos. El render lo hace la conversación de la segunda opinión.
 
+### Puntos 1, 3, 4, 5 y 6 · timeline, Lima y archivo (s00, cierre de s01, s02) — hecho el 2026-12-09
+
+- **1 · El timeline de la serie (0:00–0:26).** La escena `Mesa` dibuja ahora el mismo riel de cuadro de los episodios
+  (`RielCuadro` de `src/components/expediente/Linea.tsx`, el del motor `scripts/riel_motor.py`), con `props.riel`. Su línea es
+  [`linea.json`](linea.json): 1740–2015 con los diez tramos de la serie y el epílogo (`../mapa-serie.md`), leída con el lector del
+  motor (`expediente_lib.leer_linea`). En s00 el cursor está en 1820 con «Desde mil ochocientos veinte», cuenta hasta 2000
+  («1820–2000», la marca de 1820 queda) y vuelve a 1750 («COLONIA») con «desde la colonia». Reemplaza la regla de arriba
+  (1820–2000), que decía lo mismo; **la regla secundaria del 0:17 (1740–2000, los cuatro botines) se mantiene**. El constructor
+  falla si el cursor llega a un año antes de que la voz lo diga (`riel_comprueba`).
+- **3 · De vuelta a la mesa y al timeline (0:51–0:59).** Con «Murió» entra la mesa de madera, el riel en 2012 llega a 2013 con
+  «enero de dos mil trece», y siguen «ENERO DE 2013», el libro (mayo de 2013) y «ESE HOMBRE». Lo anterior es el video del estudio
+  (otra conversación); empalma en ese segundo.
+- **4 · La foto de Lima (0:59).** `v10/lima-1956.png`: la Plaza San Martín recreada desde una foto real de c. 1951 (Commons,
+  dominio público): el cine Metro, los portales, el tranvía, autos y ropa de la época. Cae a la mesa bajo el riel cuando el cursor
+  va de 2013 a 1956, y la cámara entra en ella hasta que llena el cuadro, sin corte (la foto es el lugar; la cámara parte de 0,52).
+- **5 · La transición Lima → piscina (1:08).** Tres puentes nuevos en vez de uno: la avenida con tranvía, Miraflores y el
+  malecón, el acantilado de la Costa Verde que llega a las tribunas. El paneo pasó de 4000 px en 1,8 s a 6000 px en 5,0 s.
+- **6 · El fondo del archivo (1:25).** `v10/archivo-lima.png`: la sala de lectura de la Biblioteca Nacional del Perú, desde sus
+  fotos de Commons, y un puente nuevo piscina → archivo que termina en su estante. Cueto, el libro e «inagotable» se recompusieron
+  sobre el fondo nuevo (la etiqueta de Cueto salía del margen).
+- **Cómo se midió.** Cuadros fijos del 0:00 al 1:27 (uno por segundo, y cada 0,5 s en s02) en `historia/out/cuadros/rev1209/`
+  (fuera de git), con la rejilla de `COMPOSICION_PANTALLA.md`. Cada imagen se miró con recortes a resolución completa: dos se
+  corrigieron con edición (letras falsas en la placa y los toldos; moños, un escudo con letras y retratos con rostros inventados
+  en el archivo) y un puente se rehízo porque repetía la sala. Validar, typecheck y reglas sin errores. Trabajos, modelo y fotos
+  de referencia en [`fuentes.md`](fuentes.md); lo aprendido, en [`../ESTILO_VIDEO.md`](../ESTILO_VIDEO.md).
+- **Pendiente:** que Gerson lo vea; los `[VERIFICAR]` de licencias (Higgsfield y las dos fotos de la Biblioteca Nacional, usadas
+  solo como referencia).

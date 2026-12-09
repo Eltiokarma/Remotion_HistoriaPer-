@@ -23,6 +23,8 @@ from mesa_lib import CELDA, Voz, ajustar_fuentes, cam, celdas, eti, fondo, img, 
 
 V = Voz(AQUI)
 W, FIN = V.W, V.FIN
+import expediente_lib as XL  # noqa: E402  (el lector de linea.json del motor del riel)
+import math  # noqa: E402
 H = "imagenes/higgsfield/"
 G3 = "videos/003-la-deuda-defraudada/imagenes/chatgpt/"
 H3 = "videos/003-la-deuda-defraudada/imagenes/higgsfield/"
@@ -76,6 +78,39 @@ def celdas_puente(grupos, puentes):
     return out
 
 
+# ───────── el riel de la serie (revisión de Gerson del 2026-12-09, punto 1) ─────────
+# La misma tira de los episodios (RielCuadro, la de riel_motor y la escena Riel), arriba del cuadro y fija: la escena Mesa la
+# dibuja con `props.riel`. La línea es `linea.json` (los tramos de la serie, de mapa-serie.md), leída con el lector del motor.
+# El cursor nunca llega a un año antes de que la voz lo diga (el `ancla_voz` de cada hito; se comprueba abajo).
+LINEA = XL.leer_linea(AQUI / "linea.json")
+LINEA_R = {k: LINEA[k] for k in ("desde", "hasta", "px_por_ano", "tramos", "hitos")}
+ANO_HITO = {h["id"]: XL.ano_de(h["fecha"]) for h in LINEA["hitos"]}
+
+
+def riel(cursor, mueve=(), en=-1, sale=None, rotulos=(), marcas=(), tenue=(), oculto=()):
+    """Props del riel de cuadro. mueve = [(en, dura, año)]; rotulos = [(desde, hasta, texto)]; marcas = [(año, texto, en, sale)]."""
+    r = {"linea": LINEA_R, "en": round(en, 2), "cursor": {"ano": cursor, "mueve": [{"en": round(a, 2), "dura": d, "ano": an, "peso": "solemne"} for a, d, an in mueve]},
+         "rotulos": [{"desde": round(a, 2), "hasta": round(b, 2), "texto": t_} for a, b, t_ in rotulos],
+         "memoria": {"marcas": [dict({"ano": an, "texto": t_, "en": round(a, 2)}, **({"sale": round(b, 2)} if b is not None else {})) for an, t_, a, b in marcas], "cuentas": []},
+         "tenue": [[round(a, 2), round(b, 2)] for a, b in tenue], "oculto": [[round(a, 2), round(b, 2)] for a, b in oculto]}
+    if sale is not None:
+        r["sale"] = round(sale, 2)
+    return r
+
+
+def riel_comprueba(s_, r):
+    """Ningún movimiento del cursor llega al año de un hito antes de que la voz lo nombre (±0,5 s; §17.3 del expediente)."""
+    fr = V.T[s_]["frases"]
+    for m in r["cursor"]["mueve"]:
+        for h in LINEA["hitos"]:
+            if abs(ANO_HITO[h["id"]] - m["ano"]) < 0.01:
+                if not any(h["ancla_voz"].lower() in f["texto"].lower() for f in fr):
+                    continue
+                t_, _, _ = XL.tiempo_de_ancla(h["ancla_voz"], fr, None)
+                if m["en"] < t_ - 0.5:
+                    raise SystemExit(f"{s_}: el cursor va a {m['ano']} a los {m['en']} s, antes de «{h['ancla_voz']}» ({t_:.2f} s)")
+
+
 def velo(color="#14110e", **kw):
     return {"tipo": "velo", "id": "fondo", "w": 2040, "color": color, "en": kw.pop("en", 0), "entra": kw.pop("entra", "corte"), **kw}
 
@@ -112,9 +147,9 @@ for k in range(10):
         monedas.append({"tipo": "caja", "x": x, "y": 572, "w": 120, "h": 9, "color": ROJO_SUBRAYA, "en": fig2 + 0.1 * k, "entra": "izq", "dura": 0.3,
                         "opacidad": 1 if k < 3 else 0.45})
 cadena = [("obj-barras-plata.png", "COLONIA", H), ("obj-02-saco-guano-cerrado.png", "GUANO", G3), ("obj-riel.png", "FERROCARRILES", H), ("obj-vhs.png", "2000", H)]
+# la regla de arriba (1820–2000) la reemplaza el riel de la serie (Gerson, 2026-12-09, punto 1); la de abajo, 1740–2000 con
+# los cuatro botines, se queda: explica su segmento
 g0 = [mesa(),
-      {"tipo": "regla", "x": 960, "y": 170, "w": 1400, "h": 100, "anios": [1820, 2000], "en": 0.3, "dura": 3.0, "sale": sis_en - 0.3,
-       "marcas": [{"anio": 1820, "texto": "DESDE", "en": 0.5}, {"anio": 2000, "en": 3.0}]},
       # base 1: todo lo que producía el país (el PBI), una barra entera; la cifra es su rebanada
       {"tipo": "barra", "x": 960, "y": 420, "w": 1400, "h": 80, "valor": 3.5, "llena": fig1 - 0.1, "en": 2.0, "color": AMBAR, "fondo": "#5a4636", "sale": medida,
        "hijos": [txt("TODO LO QUE PRODUCÍA EL PAÍS (PBI)", 700, -50, 1300, 2.2, 36, "papel", "imprenta")]},
@@ -144,6 +179,15 @@ s00 = {"capas": g0, "sfx": [{"en": pres + 0.06 * k, "nombre": "monedas", "volume
        + [{"en": sis_en + 0.25 * k + 0.3, "nombre": n_, "volumen": 0.2} for k, n_ in enumerate(["metal", "saco", "metal", "carpeta"])],
        # la fuente, sin cifra (las cifras ya están con su base): una sola tira para las dos
        "rotulos": [rot(fig1 + 0.6, "tira", "QUIROZ, APÉNDICE, PP. 548–554", 110, 110, hasta=sis_en - 0.2)]}
+# el riel: baja con la primera palabra; «Desde 1820» pone el cursor en 1820 y la cuenta lo lleva hasta 2000 (el contador del gancho
+# aprobado el 31/10/2026); «desde la colonia» lo devuelve a 1750, mientras abajo la regla secundaria reparte los botines. Se
+# retira cuando llega el libro: la escena siguiente es el estudio de Nueva York
+col = W(s, 2, "colonia")
+s00["riel"] = riel(1820, en=0.3, sale=W(s, 4, "libro") - 0.3,
+                   mueve=[(2.2, 4.6, 2000), (col - 0.2, 2.2, 1750)],
+                   rotulos=[(0, 2.2, "DESDE 1820"), (6.9, col - 0.2, "1820–2000"), (col + 2.0, 99, "COLONIA")],
+                   marcas=[(1820, "1820", 2.6, None)], tenue=[(his_en - 0.2, 99)])
+riel_comprueba(s, s00["riel"])
 
 # ───────── s01 · Nueva York: las pruebas, el tiempo que queda, la muerte, el libro ─────────
 # Gerson, 2026-12-09 (revision_gerson_2026-12-09.md, punto 2): de 0 a «Murió» la escena es un solo video a cuadro completo.
@@ -156,7 +200,7 @@ s00 = {"capas": g0, "sfx": [{"en": pres + 0.06 * k, "nombre": "monedas", "volume
 # mueve: la del video ya tiene su motivo (va a donde él mira). El paso a la ventana cae en «para que pudiera terminar el
 # trabajo» y el amanecer, en «celebra el nacimiento de su hijo».
 # En pantalla, solo rótulos chicos en los carriles de abajo, cada uno con su palabra: el objeto de las pruebas y los
-# zapatitos salieron, para que nada compita con el video. Desde «Murió» sigue lo de antes (el velo, la fecha, el libro).
+# zapatitos salieron, para que nada compita con el video. Desde «Murió»: la mesa y el riel (punto 3), la fecha y el libro.
 s = "s01"
 mur = W(s, 6, "murió")
 sal = W(s, 7, "libro")
@@ -166,15 +210,18 @@ g1 = [*vivo(H + "capas/estudio-sala.png", apaga=[{"en": 0, "nivel": 0.55, "dura"
            luces=[(1450, 250, 90, "#ffd27a"), (1600, 330, 70, "#ffd27a"), (1530, 420, 80, "#ffd27a")],
            extras=[img(H + "capas/estudio-escritorio.png", 1180, 800, 1250, 0, sombra=False, z=0.12, apaga=[{"en": 0, "nivel": 0.55, "dura": 0.01}]),
                    {"tipo": "luz", "x": 1095, "y": 510, "w": 300, "color": "#ffe3a0", "en": 0, "entra": "corte", "opacidad": 0.5, "z": 0.12}]),
-      # el video tapa el estudio dibujado hasta que el velo de «Murió» ya cerró (1,2 s); se va debajo del negro
+      # el video tapa el estudio dibujado hasta que la mesa de «Murió» ya entró; se va debajo de ella
       {"tipo": "video", "src": V10 + "estudio-quiroz.mp4", "x": 960, "y": 540, "w": 1920, "h": 1080, "bucle": DUR_ESTUDIO, "ritmo": 1,
        "en": 0, "entra": "corte", "sombra": False, "sale": round(mur + 1.1, 2)},
-      {"tipo": "velo", "color": "#000000", "w": 2400, "en": mur - 0.2, "dura": 1.2, "peso": "solemne", "sale": sal - 0.6},
-      txt("ENERO DE 2013", 960, 540, 900, mur + 1.0, 44, "papel", "maquina", sale=sal - 0.6),
+      # cierre de s01 (revisión 2026-12-09, punto 3): con «Murió» se vuelve a la mesa de madera y al riel de la serie (antes,
+      # un velo negro). La mesa entra encima del video, despacio, y el video se va debajo de ella
+      img(G3 + "fondo-mesa-expediente.png", 960, 540, 2040, mur - 0.2, entra="aparece", dura=0.8, peso="solemne", sombra=False,
+          apaga=[{"en": 0, "nivel": 0.5, "dura": 0.01}]),
+      txt("ENERO DE 2013", 960, 540, 900, mur + 1.0, 44, "papel", "maquina", sale=sal - 0.6, respaldo=True),
       libro("historia", 960, 560, 380, sal, ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], "ALFONSO W. QUIROZ", entra="aparece", peso="solemne", dura=1.2,
           etiqueta=eti(["IEP · IDL · LIMA", "MAYO DE 2013"], sal + 0.6)),
       medallon(QUIROZ_B, 1450, 520, 260, W(s, 8, "hombre"), etiqueta=eti("ESE HOMBRE", W(s, 8, "hombre") + 0.2))]
-assert mur + 1.1 < DUR_ESTUDIO, "el video del estudio tiene que durar hasta que el velo de «Murió» cierre"
+assert mur + 1.1 < DUR_ESTUDIO, "el video del estudio tiene que durar hasta que la mesa de «Murió» haya entrado"
 s01 = {"capas": g1, "camara": [{"en": sal - 0.6, "dura": 0.01, "x": 960, "y": 540, "escala": 1, "peso": "natural"}],
        "sfx": [{"en": W(s, 1, "pruebas") + 0.2, "nombre": "hoja", "volumen": 0.3}, {"en": sal + 0.6, "nombre": "golpe", "volumen": 0.2}],
        "rotulos": [rot(W(s, 0, "nueva"), "ficha", "NUEVA YORK · 2012", 110, 110, hasta=W(s, 3) - 0.2),
@@ -182,30 +229,81 @@ s01 = {"capas": g1, "camara": [{"en": sal - 0.6, "dura": 0.01, "x": 960, "y": 54
                    rot(W(s, 4, "médicos"), "tira", ["AGRADECIMIENTOS:", "A SUS MÉDICOS"], 110, 110, hasta=W(s, 5) - 0.3),
                    # entra con «celebra» (no con «hijo», 1,3 s después): si no, queda 1,5 s en pantalla y no se alcanza a leer
                    rot(W(s, 5, "celebra"), "tira", "EL NACIMIENTO DE SU HIJO", 110, 110, hasta=mur - 0.4)]}
+# el riel vuelve con la mesa, en 2012 (Nueva York), y el cursor llega a 2013 con «enero de dos mil trece»; s02 lo recibe ahí
+s01["riel"] = riel(2012, en=mur, mueve=[(W(s, 6, "enero") - 0.1, 1.2, 2013)])
+riel_comprueba(s, s01["riel"])
 
 # ───────── s02 · quién era: Lima 1956, la piscina, Cueto, «inagotable» ─────────
+# Revisión de Gerson del 2026-12-09 (puntos 4, 5 y 6):
+# - Lima: la Plaza San Martín recreada desde una foto real (c. 1951, Commons, dominio público) cae a la mesa bajo el riel cuando
+#   el cursor va a 1956, y la cámara entra en ella. Sin corte: la foto ya es el lugar (2040 px en el centro del mundo) y la
+#   cámara empieza alejada a 0,52 sobre una mesa ampliada en la misma proporción, que se ve igual que la de s01. Al final del
+#   acercamiento la cámara está en 1: la foto llena el cuadro a resolución completa (un primer intento con una foto chica y
+#   un corte a 1,92 dejaba un salto de nitidez medido: diferencia media 10,3 en el cuadro del corte, contra 0 y 1,2 al lado).
+# - Lima → piscina: tres puentes encadenados (la avenida con tranvía; Miraflores y el malecón; el acantilado de la Costa Verde,
+#   que llega a las tribunas). Cada uno se solapa 960 px con su vecino y se funde en los 260 px de su borde (PNG); el paneo
+#   recorre 6000 px en 5,0 s (antes, 4000 px en 1,8 s con un solo puente).
+# - El archivo: la sala de lectura de la Biblioteca Nacional del Perú (fotos de Commons) recreada en el estilo.
 s = "s02"
-lima, pis, cue = W(s, 1, "lima"), W(s, 2, "nadador"), W(s, 3, "cueto")
-g2a = [*vivo(H + "capas/lima-calles.png", cielo=H + "capas/cielo-lima.png", aves=(5, 150, 160, 22, 12), entra="aparece", dura=0.8,
-             extras=[img(H + "capas/lima-auto.png", 1700, 930, 520, 0, sombra=False, z=0.15, piso=True,
-                         mueve=[{"en": 0.5, "dura": 22, "x": 1420, "y": 960, "escala": 1.12, "peso": "natural"}])]),
-       medallon(QUIROZ, 960, 470, 420, 0.2, mueve=[{"en": lima - 0.1, "dura": 0.8, "x": 1552, "y": 300, "escala": 0.5}],
-                etiqueta=eti(["ALFONSO W. QUIROZ NORRIS", "HISTORIADOR · 1956–2013"], 0.6, hasta=lima - 0.2)),
+lima, cue = W(s, 1, "lima"), W(s, 3, "cueto")
+V10 = H + "v10/"
+FPS = 30
+E0 = 0.52                                # la escala de la cámara sobre la mesa: la foto se ve de 1062 px
+FX, FY = 1280, 600                       # dónde se ve la foto en la pantalla, sobre la mesa (punto fuerte de la derecha)
+CX0, CY0 = 960 - (FX - 960) / E0, 540 - (FY - 540) / E0   # el centro de la cámara que pone la foto ahí
+mundo = lambda x, y: (round(CX0 + (x - 960) / E0, 1), round(CY0 + (y - 540) / E0, 1))   # de pantalla (a 0,52) al mundo
+Z0, ZD = lima + 0.6, 1.9                 # el acercamiento: empieza cuando la foto ya se asentó y el cursor va llegando a 1956
+J = Z0 + ZD                              # la cámara llega a 1: desde aquí es el lugar
+P0, PD = J + 0.25, 5.0                   # el paneo largo a la piscina
+P1 = P0 + PD
+PIS_X = 3 * CELDA                        # la piscina, a 6000 px de Lima; el archivo, 4000 px más allá
+ARC_X = PIS_X + 2 * CELDA
+NIVEL_LIMA = [{"en": 0, "nivel": 0.8, "dura": 0.01}]
+MX, MY = mundo(960, 470)
+MX2, MY2 = mundo(400, 600)
+g2a = [fondo(G3 + "fondo-mesa-expediente.png", x=round(CX0, 1), y=round(CY0, 1), w=round(2040 / E0), apaga=[{"en": -1, "nivel": 0.5, "dura": 0.01}], sale=J),  # 0,5 como la mesa al final de s01, desde el primer cuadro
+       *vivo(V10 + "lima-1956.png", en=lima - 0.15, nivel=0.8, z=0, entra="cae", dura=0.6, sombra=True),
+       medallon(QUIROZ, MX, MY, round(420 / E0), 0.2, mueve=[{"en": lima - 0.45, "dura": 0.8, "x": MX2, "y": MY2, "escala": 0.62}], sale=Z0 + 0.8,
+                etiqueta=eti(["ALFONSO W. QUIROZ NORRIS", "HISTORIADOR · 1956–2013"], 0.6, hasta=lima - 0.5, size=round(24 / E0), margen=round(14 / E0))),
        ]
 g2b = [*vivo(H + "capas/piscina-recinto.png", cielo=H + "capas/cielo-lima.png", aves=(3, 120, 120, 30, 11)),
-       txt(["NADADOR DE COMPETENCIA", "PERÚ · INFANTIL Y JUVENIL"], 1350, 300, 640, pis + 0.3, 30, "papel", "mono", respaldo=True),
+       txt(["NADADOR DE COMPETENCIA", "PERÚ · INFANTIL Y JUVENIL"], 1350, 300, 640, P1 - 0.8, 30, "papel", "mono", respaldo=True),
        ]
-g2c = [fondo(G3 + "fondo-archivo.png", apaga=[{"en": 0, "nivel": 0.5, "dura": 0.01}]),
+# el archivo a 0,72 (el de antes iba a 0,5): con 0,5 la sala nueva quedaba gris junto al puente; los textos llevan su caja
+g2c = [fondo(V10 + "archivo-lima.png", apaga=[{"en": 0, "nivel": 0.72, "dura": 0.01}]),
        # Marcos Cueto con su rostro: redibujo de su foto libre (Mike Dickison, CC BY 4.0; fuentes.md), junto a su prólogo
-       medallon(V9 + "medallon-cueto.png", 300, 600, 260, cue - 0.1, etiqueta=eti(["MARCOS CUETO", "HISTORIADOR · AMIGO DESDE LOS 15"], cue + 0.4, "arriba")),
-       libro("historia", 780, 560, 300, cue - 0.2, ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], "PRÓLOGO DE M. CUETO"),
-       txt("inagotable", 1260, 560, 760, W(s, 6, "inagotable"), 110, "papel", "libro", peso="solemne", dura=0.9, respaldo=True),
-       txt("M. CUETO, PRÓLOGO, P. 15", 1260, 670, 700, W(s, 6, "inagotable") + 0.7, 24, "papel", "mono", respaldo=True)]
-s02 = {"capas": celdas_puente([g2a, g2b, g2c], [("puente-lima-piscina.png", pis - 0.75, pis + 1.1), ("puente-piscina-archivo.png", W(s, 3) - 1.05, W(s, 3) + 1.0)]),
-       "camara": [cam(0.3, 0, lima + 3.0, 900, 560, 1.18, "solemne"), cam(pis - 0.7, 2, 1.8), cam(pis + 1.2, 2, 4.3, 1000, 600, 1.15, "solemne"), cam(W(s, 3) - 1.0, 4, 2.0)],
-       "sfx": [{"en": pis + 0.6, "nombre": "soplo", "volumen": 0.2}],
-       "rotulos": [rot(lima, "ficha", "LIMA · 1956", 110, 110, hasta=pis - 0.4),
+       # composición sobre el fondo nuevo (esquema C, alineacion-visual): la etiqueta de Cueto va debajo (arriba salía del margen
+       # izquierdo, x ≈ 4) y empieza en la banda de 96; el libro, 56 px a la derecha de la etiqueta; «inagotable», a 60 px del
+       # libro y con su borde derecho en la banda de 1824
+       medallon(V9 + "medallon-cueto.png", 400, 540, 260, cue - 0.1, etiqueta=eti(["MARCOS CUETO", "HISTORIADOR · AMIGO DESDE LOS 15"], cue + 0.4)),
+       libro("historia", 900, 540, 300, cue - 0.2, ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], "PRÓLOGO DE M. CUETO"),
+       txt("inagotable", 1460, 540, 700, W(s, 6, "inagotable"), 110, "papel", "libro", peso="solemne", dura=0.9, respaldo=True),
+       txt("M. CUETO, PRÓLOGO, P. 15", 1460, 650, 700, W(s, 6, "inagotable") + 0.7, 24, "papel", "mono", respaldo=True)]
+# los tres puentes, con 960 px de solape con el vecino (Lima termina en 1980; la piscina empieza en PIS_X + 960 − 1020)
+PW, SOL = 2600, 960
+cx1 = 1980 - SOL + PW / 2
+PUENTES = [("puente-lima-avenida.png", cx1, J - 0.2, 0.7, P1), ("puente-miraflores.png", cx1 + PW - SOL, P0, 0.35, P1),
+           ("puente-costa-verde.png", cx1 + 2 * (PW - SOL), P0, 0.35, P1 - 0.5)]
+assert abs(cx1 + 2 * (PW - SOL) + PW / 2 - SOL - (PIS_X + 960 - 1020)) < 1, "los puentes no llegan a la piscina"
+ARC0, ARCD = cue - 2.1, 2.0              # el paneo al archivo: llega con Cueto
+capas2 = (mover(g2a, 0) + mover(g2b, PIS_X) + mover(g2c, ARC_X)
+          + [img(V10 + f, round(x), 540, PW, round(en, 2), sombra=False, entra="aparece", dura=d, sale=round(sa, 2), apaga=NIVEL_LIMA) for f, x, en, d, sa in PUENTES]
+          + [img(V10 + "puente-piscina-archivo.png", 960 + PIS_X + CELDA, 540, 2600, round(ARC0 - 0.05, 2), sombra=False, entra="aparece", dura=0.35,
+                 sale=round(ARC0 + ARCD, 2), apaga=[{"en": 0, "nivel": 0.76, "dura": 0.01}])])
+assert ARC0 - P1 - 0.3 > 0.4, f"no queda respiro en la piscina: {ARC0 - P1:.2f} s"
+s02 = {"capas": capas2,
+       "inicio": {"x": round(CX0, 1), "y": round(CY0, 1), "escala": E0},
+       "camara": [dict(cam(Z0, 0, ZD, peso="solemne"), log=True),
+                  cam(P0, 3, PD, peso="solemne"),
+                  cam(P1 + 0.1, 3, round(ARC0 - P1 - 0.3, 2), 1000, 600, 1.06, "natural"),
+                  cam(ARC0, 5, ARCD)],
+       "sfx": [{"en": round(P0 + 1.2, 2), "nombre": "soplo", "volumen": 0.2}],
+       "rotulos": [rot(lima, "ficha", "LIMA · 1956", 110, 110, hasta=P0),
                    rot(W(s, 4, "piscina"), "tira", "LA DISCIPLINA DE LA PISCINA, A LOS ARCHIVOS", 110, 900, hasta=W(s, 5) + 2.1)]}
+# el riel: el cursor deja 2013 con «Lima» y llega a 1956 con el año; queda tenue mientras la cámara entra en la foto, y sube
+# cuando arranca el paneo (el viaje a la piscina es de lugar, no de tiempo)
+s02["riel"] = riel(2013, mueve=[(lima - 0.2, 2.0, 1956)], sale=P0, marcas=[(2013, "2013", -1, P0)], tenue=[(Z0, 99)])
+riel_comprueba(s, s02["riel"])
 
 # ───────── s03 · 1974: la Católica, el gobierno militar, la pregunta ─────────
 s = "s03"

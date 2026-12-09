@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import { esquemaCiclo } from './ciclo';
 import type { Ejemplo } from '../ejemplo';
+import { esquemaLinea } from '../../components/expediente/Linea';
 
 /**
  * La mesa de capas: una escena que se arma solo con datos. Sirve para los episodios que cuentan con papeles,
@@ -258,6 +259,30 @@ export const esquema = z.object({
   }).default({ contraste: 1.06, saturacion: 0.86, brillo: 0.97, calidez: 0.14, negros: 0.06 }),
   /** Efectos de sonido, cada uno en su segundo. */
   sfx: z.array(z.object({ en: z.number(), nombre: z.string(), volumen: z.number().default(0.5), dura: z.number().optional() })).default([]),
+  /**
+   * El riel de cuadro de la serie (Gerson, 2026-12-09): la misma tira de los episodios (`RielCuadro` de
+   * components/expediente/Linea.tsx), arriba del cuadro y fija en pantalla, con su cursor de latón, la memoria de las fechas
+   * ya dichas y los rótulos de abajo. Lo arma el constructor desde un `linea.json` (mismo esquema que el del motor del riel).
+   */
+  riel: z.object({
+    linea: esquemaLinea,
+    /** Entra (se baja desde el borde de arriba) en este segundo; −1: ya estaba (viene de la escena anterior). */
+    en: z.number().default(-1),
+    sale: z.number().optional(),
+    cursor: z.object({ ano: z.number(), mueve: z.array(z.object({ en: z.number(), dura: z.number().positive(), ano: z.number(), peso: peso.default('solemne') })).default([]) }),
+    /** Lo que dice el rótulo del cursor en cada ventana (sin rótulo: el año del cursor). */
+    rotulos: z.array(z.object({ desde: z.number(), hasta: z.number(), texto: z.string() })).default([]),
+    memoria: z.object({
+      marcas: z.array(z.object({ ano: z.number(), texto: z.string(), en: z.number(), sale: z.number().optional() })).default([]),
+      cuentas: z.array(z.object({ de: z.number(), a: z.number(), texto: z.string(), en: z.number(), sale: z.number().optional() })).default([]),
+    }).default({ marcas: [], cuentas: [] }),
+    abajo: z.array(z.object({ ano: z.number(), texto: z.string(), en: z.number(), sale: z.number().optional(), iconos: z.array(z.string()).default([]), fila: z.number().int().min(0).max(1).default(0),
+      ancla: z.enum(['izq', 'der', 'centro']).default('centro') })).default([]),
+    /** Baja a 75 % en esas ventanas: una imagen le llega al borde (§20.2 del expediente). */
+    tenue: z.array(z.tuple([z.number(), z.number()])).default([]),
+    /** No va en esas ventanas (se sube y vuelve a bajar). */
+    oculto: z.array(z.tuple([z.number(), z.number()])).default([]),
+  }).optional(),
   /** Rótulos comunes (los dibuja VideoLargo encima). */
   rotulos: z.array(z.unknown()).optional(),
 });
