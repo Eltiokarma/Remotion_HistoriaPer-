@@ -122,8 +122,20 @@ typecheck y reglas, en verde.
    segunda toma la tuvo peor, sobre el tranvía.
 2. Hacia el 35 s, el paso de 1980 a 1992 queda tapado por un ómnibus que cruza en primer plano y llena la mitad de la franja.
    Es un cambio físico, pero rápido, y coincide con el rótulo de la tierra.
-   Para corregir los dos hay que rehacer esos clips (el 1 y el 3), y Higgsfield no aceptó más generaciones en esta sesión.
-   El modelo de video lo decide Gerson.
+   Para corregir los dos hay que rehacer esos clips (el 1 y el 3).
+
+**Provisional.** Gerson eligió Happy Wan (`happy_wan`) como modelo de video el 2026-12-09, después de que se hicieran estos
+clips con Seedance 2.5. Los cuatro se rehacen con Happy Wan desde los mismos cinco cuadros clave: en el 1, la gente camina sin
+disolverse; en el 3, ningún vehículo cruza en primer plano. Higgsfield no aceptó más generaciones en esta sesión (tampoco con
+Happy Wan), así que el video actual queda como provisional.
+
+**Ajuste de la segunda opinión.** La franja de la calle, apagada, pasa de 0,45 a 0,6 antes de su palabra, y de 0,6 a 0,8
+después. Así el minuto se ve entero. A 0,7 le ganaba al mar cuando habla (lo comprobé en el cuadro del 13 s); a 0,6, no.
+
+**Sin generar más** (Gerson pidió no lanzar generaciones hasta que él lo diga): la disolvencia del 6,5–7,2 s queda atenuada,
+no corregida. La franja baja a 0,38 entre los 5,6 y los 7,3 s, como si pasara una nube, y vuelve a 0,6 en 1,6 s. Las figuras
+translúcidas siguen ahí, pero grises y oscuras; lo comprobé en cuadros a los 5,5, 6,6, 7,2 y 9 s. El ómnibus del 35 s no se
+puede atenuar sin tapar el cambio, así que queda como está. Los dos se corrigen al rehacer los clips 1 y 3 con Happy Wan.
 
 ### Punto 7 · s03, la Católica y Velasco (1:28–2:04) — hecho el 2026-12-09, sin aprobar por Gerson
 
@@ -177,3 +189,49 @@ Con los ajustes de la segunda opinión del mismo día, que decide por Gerson.
   - `validar`, `typecheck` y `reglas` sin errores, y `composicion_comprueba.py --solo s03` sin avisos;
   - esquema A, como antes;
   - el trabajo de la conversación (minutos y tokens) no se midió.
+
+### Punto 2 · el video del estudio (s01, 0:26,5–0:51) — hecho el 2026-12-09
+
+**Qué se hizo.** De 0 a «Murió» (23,1 s de s01) la escena es un solo video a cuadro completo, `imagenes/higgsfield/v10/estudio-quiroz.mp4`
+(25,2 s), puesto como capa `video` de la Mesa en `animatic_construir.py`:
+
+| En s01 | En el video | Qué se ve | Qué dice la voz |
+|---|---|---|---|
+| 0–14 s | 0:26,5–0:40,5 | El escritorio de noche. Quiroz de espaldas, con la manta, a la luz de la lámpara: lee, marca con lápiz rojo, pasa una hoja a la pila. Al final levanta la cabeza | «…revisa con minuciosidad las pruebas de imprenta… No le queda mucho tiempo… a sus médicos» |
+| 14–19 s | 0:40,5–0:45,5 | La cámara va por encima de su hombro hasta la ventana: la ciudad a oscuras y las estrellas | «…que alargaron esos días para que pudiera terminar el trabajo» |
+| 19–24 s | 0:45,5–0:50,5 | La ventana quieta: el amanecer gana el cielo desde la derecha; las estrellas quedan a la izquierda | «…celebra el nacimiento de su hijo» |
+| 22,8–24 s | 0:49,3–0:50,5 | El velo negro de «Murió» cierra sobre el amanecer | «Murió en enero de dos mil trece» |
+
+- **El rostro.** No se le ve en ningún momento. El reflejo de su rostro en el vidrio se generó (sacado de `medallon-quiroz-b.png`) y
+  **Gerson lo quitó ese mismo día**, al verlo: el rostro no mantenía la consistencia del personaje. El vidrio queda limpio.
+- **Modelo de video:** Happy Wan, indicado por Gerson durante el trabajo. Cuadros clave con el modelo de imagen por defecto de
+  Higgsfield y ediciones encadenadas. Trabajos, modelos y referencias en `fuentes.md`.
+- **Lo que la voz nombra.** Salieron de la imagen el objeto de las pruebas y los zapatitos: competían con el video. Quedan cuatro
+  rótulos chicos en los carriles de abajo, de a uno o dos, cada uno con su palabra: `NUEVA YORK · 2012`, `PRUEBAS DE IMPRENTA · LA
+  TRADUCCIÓN AL ESPAÑOL`, `AGRADECIMIENTOS: A SUS MÉDICOS` y `EL NACIMIENTO DE SU HIJO` (este entra con «celebra» para que alcance a
+  leerse: 2,8 s).
+- **Cámara de la Mesa:** quieta. La del video tiene su motivo: va a donde él mira.
+- **Color:** `estudio_video.py` une los clips y lleva los negros a la tinta y los blancos al papel de la paleta, con la saturación
+  a 0,9; la Mesa aplica encima su grado. Medido con `--mide`: en el escritorio, el negro pasa de `#241802` a `#362e18`, el blanco
+  de `#fad195` a `#e3c08a` y la saturación media de 0,63 a 0,50.
+- **Desde «Murió» en adelante** (el velo, `ENERO DE 2013`, el libro, el medallón) no se tocó nada: es del punto 3, de la
+  conversación «Timeline, Lima y archivo». Debajo del video sigue el estudio dibujado de antes, apagado, que es lo que se ve
+  detrás del libro; si esa conversación lo cambia por la mesa de madera, el video no depende de él.
+
+**Cómo se revisó.** Cada cuadro clave, con recortes a resolución completa (manos, hojas, ventana). Cada clip, con una hoja de un
+cuadro por segundo y, en los movimientos, seis cuadros por segundo. Contra «Lo que delata a la IA»: manos con cinco dedos y sin
+cambios; ningún objeto aparece ni desaparece (la hoja que pasa va a la pila de la izquierda); el texto de las pruebas son líneas
+ilegibles; la época es coherente (lámpara de banquero, tazón, resaltador, lápiz). Cuadros fijos de s01 con `scripts/cuadros_episodio.mjs`
+(cada 2 s). `npm run validar`, `typecheck` y `reglas`, sin errores.
+
+**Lo que queda a la vista, para que Gerson decida.**
+1. **El paso del acercamiento al amanecer es un fundido de 1 s** (18,0–19,0 s de s01), no un plano continuo: el acercamiento
+   termina en una vista de la ventana y el amanecer se hizo sobre otra (la torre no cae en el mismo sitio). Durante ese segundo
+   se ven las dos. Se lee como tiempo que pasa, pero no es la continuidad perfecta que se buscaba. Para dejarlo continuo hay que
+   generar de nuevo el clip del amanecer (6 s) a partir del último cuadro del acercamiento.
+2. **Tres generaciones no se usan** y quedaron en Higgsfield: dos clips hechos con otro modelo antes de que Gerson indicara
+   Happy Wan, y los clips con el reflejo. No están en R2.
+3. El último tramo del amanecer (lo más claro) queda debajo del velo de «Murió»: lo que se alcanza a ver es el cielo a medio
+   ganar. Si se quiere ver más amanecer, hay que correr el paso a la ventana uno o dos segundos antes.
+4. Video sin render: se revisó con cuadros fijos. El render lo hace la conversación de la segunda opinión.
+

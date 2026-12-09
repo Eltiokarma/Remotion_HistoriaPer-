@@ -146,27 +146,42 @@ s00 = {"capas": g0, "sfx": [{"en": pres + 0.06 * k, "nombre": "monedas", "volume
        "rotulos": [rot(fig1 + 0.6, "tira", "QUIROZ, APÉNDICE, PP. 548–554", 110, 110, hasta=sis_en - 0.2)]}
 
 # ───────── s01 · Nueva York: las pruebas, el tiempo que queda, la muerte, el libro ─────────
+# Gerson, 2026-12-09 (revision_gerson_2026-12-09.md, punto 2): de 0 a «Murió» la escena es un solo video a cuadro completo.
+# Quiroz corrige las pruebas de noche, con una manta sobre la espalda y a la luz de la lámpara, sin que se le vea el rostro;
+# levanta la cabeza y la cámara va a la ventana: la ciudad a oscuras, las estrellas a la izquierda y el amanecer que gana el
+# cielo desde la derecha. El reflejo de su rostro en el vidrio lo quitó Gerson ese mismo día (el rostro no mantenía la
+# consistencia del personaje): el vidrio queda limpio y él nunca muestra la cara. Son tres clips encadenados por
+# su último cuadro (14 + 5 s) y un tercero de 6 s al que se llega con un fundido de 1 s (`estudio_video.py` los une y les
+# da el grado de la Mesa). La cámara de la Mesa no se
+# mueve: la del video ya tiene su motivo (va a donde él mira). El paso a la ventana cae en «para que pudiera terminar el
+# trabajo» y el amanecer, en «celebra el nacimiento de su hijo».
+# En pantalla, solo rótulos chicos en los carriles de abajo, cada uno con su palabra: el objeto de las pruebas y los
+# zapatitos salieron, para que nada compita con el video. Desde «Murió» sigue lo de antes (el velo, la fecha, el libro).
 s = "s01"
 mur = W(s, 6, "murió")
 sal = W(s, 7, "libro")
-g1 = [*vivo(H + "capas/estudio-sala.png", apaga=[{"en": 0, "nivel": 0.85, "dura": 0.01}, {"en": W(s, 3, "tiempo"), "nivel": 0.55, "dura": 4.0}], z=-0.4,
+V10 = H + "v10/"  # el video del estudio (Gerson, 2026-12-09)
+DUR_ESTUDIO = 25.21  # lo que mide estudio-quiroz.mp4 (ffprobe)
+g1 = [*vivo(H + "capas/estudio-sala.png", apaga=[{"en": 0, "nivel": 0.55, "dura": 0.01}], z=-0.4,
            luces=[(1450, 250, 90, "#ffd27a"), (1600, 330, 70, "#ffd27a"), (1530, 420, 80, "#ffd27a")],
-           extras=[img(H + "capas/estudio-escritorio.png", 1180, 800, 1250, 0, sombra=False, z=0.12,
-                       apaga=[{"en": 0, "nivel": 0.85, "dura": 0.01}, {"en": W(s, 3, "tiempo"), "nivel": 0.55, "dura": 4.0}]),
+           extras=[img(H + "capas/estudio-escritorio.png", 1180, 800, 1250, 0, sombra=False, z=0.12, apaga=[{"en": 0, "nivel": 0.55, "dura": 0.01}]),
                    {"tipo": "luz", "x": 1095, "y": 510, "w": 300, "color": "#ffe3a0", "en": 0, "entra": "corte", "opacidad": 0.5, "z": 0.12}]),
-      img(H + "obj-pruebas-imprenta.png", 640, 700, 620, W(s, 1, "pruebas"), entra="abajo", peso="pesado",
-          etiqueta=eti(["PRUEBAS DE IMPRENTA", "LA TRADUCCIÓN AL ESPAÑOL"], W(s, 2, "traducción"), "arriba", hasta=mur - 0.4)),
-      txt(["AGRADECIMIENTOS", "A SUS MÉDICOS"], 1250, 330, 460, W(s, 4, "médicos"), 30, "papel", "imprenta", sale=mur - 0.4, respaldo=True),
-      img(H + "obj-zapatitos.png", 1250, 560, 220, W(s, 5, "hijo"), entra="aparece", dura=1.0, sale=mur - 0.4, etiqueta=eti("EL NACIMIENTO DE SU HIJO", W(s, 5, "hijo") + 0.3, hasta=mur - 0.4)),
+      # el video tapa el estudio dibujado hasta que el velo de «Murió» ya cerró (1,2 s); se va debajo del negro
+      {"tipo": "video", "src": V10 + "estudio-quiroz.mp4", "x": 960, "y": 540, "w": 1920, "h": 1080, "bucle": DUR_ESTUDIO, "ritmo": 1,
+       "en": 0, "entra": "corte", "sombra": False, "sale": round(mur + 1.1, 2)},
       {"tipo": "velo", "color": "#000000", "w": 2400, "en": mur - 0.2, "dura": 1.2, "peso": "solemne", "sale": sal - 0.6},
       txt("ENERO DE 2013", 960, 540, 900, mur + 1.0, 44, "papel", "maquina", sale=sal - 0.6),
       libro("historia", 960, 560, 380, sal, ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], "ALFONSO W. QUIROZ", entra="aparece", peso="solemne", dura=1.2,
           etiqueta=eti(["IEP · IDL · LIMA", "MAYO DE 2013"], sal + 0.6)),
       medallon(QUIROZ_B, 1450, 520, 260, W(s, 8, "hombre"), etiqueta=eti("ESE HOMBRE", W(s, 8, "hombre") + 0.2))]
-s01 = {"capas": g1, "camara": [{"en": 0.2, "dura": 9.0, "x": 900, "y": 600, "escala": 1.14, "peso": "solemne"},
-                               {"en": sal - 0.6, "dura": 0.01, "x": 960, "y": 540, "escala": 1, "peso": "natural"}],
+assert mur + 1.1 < DUR_ESTUDIO, "el video del estudio tiene que durar hasta que el velo de «Murió» cierre"
+s01 = {"capas": g1, "camara": [{"en": sal - 0.6, "dura": 0.01, "x": 960, "y": 540, "escala": 1, "peso": "natural"}],
        "sfx": [{"en": W(s, 1, "pruebas") + 0.2, "nombre": "hoja", "volumen": 0.3}, {"en": sal + 0.6, "nombre": "golpe", "volumen": 0.2}],
-       "rotulos": [rot(W(s, 0, "nueva"), "ficha", "NUEVA YORK · 2012", 110, 110, hasta=W(s, 3) - 0.2)]}
+       "rotulos": [rot(W(s, 0, "nueva"), "ficha", "NUEVA YORK · 2012", 110, 110, hasta=W(s, 3) - 0.2),
+                   rot(W(s, 1, "pruebas"), "tira", ["PRUEBAS DE IMPRENTA", "LA TRADUCCIÓN AL ESPAÑOL"], 110, 110, hasta=W(s, 4) - 0.6),
+                   rot(W(s, 4, "médicos"), "tira", ["AGRADECIMIENTOS:", "A SUS MÉDICOS"], 110, 110, hasta=W(s, 5) - 0.3),
+                   # entra con «celebra» (no con «hijo», 1,3 s después): si no, queda 1,5 s en pantalla y no se alcanza a leer
+                   rot(W(s, 5, "celebra"), "tira", "EL NACIMIENTO DE SU HIJO", 110, 110, hasta=mur - 0.4)]}
 
 # ───────── s02 · quién era: Lima 1956, la piscina, Cueto, «inagotable» ─────────
 s = "s02"
@@ -265,9 +280,10 @@ FIN4 = V.dur(s) + 3.5  # hasta dónde dura un movimiento lento: toda la escena c
 M5 = "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/"
 
 
-def franja(y, en, nombre, hijos, extra_apaga=()):
+def franja(y, en, nombre, hijos, extra_apaga=(), antes=0.45, despues=0.6):
     """Una franja del P6: una caja que recorta su mundo; apagada desde el comienzo, se enciende cuando la voz la nombra."""
-    ap = [{"en": 0, "nivel": 0.45, "dura": 0.01}, {"en": en, "nivel": 1, "dura": 0.6}, {"en": en + 4.2, "nivel": 0.6, "dura": 0.8}, *extra_apaga]
+    ap = sorted([{"en": 0, "nivel": antes, "dura": 0.01}, {"en": en, "nivel": 1, "dura": 0.6}, {"en": en + 4.2, "nivel": despues, "dura": 0.8}, *extra_apaga],
+                key=lambda a: a["en"])  # la Mesa los aplica en orden: van por tiempo
     return {"tipo": "caja", "x": 960, "y": y, "w": BW, "h": BH, "color": "#14110e", "en": 0.4, "entra": "aparece", "dura": 0.8, "sombra": True,
             "recorta": True, "apaga": ap, "hijos": hijos, "etiqueta": eti(nombre, en + 0.0, "der", hasta=pal - 0.4, size=28, margen=-1680)}
 
@@ -304,7 +320,13 @@ andes = [{**img(H + "bg-andes.png", BW / 2, BH / 2, BW, 0, h=BH, encuadre="50% 5
 g4 = [velo("#1a1612"),
       txt("FERNAND BRAUDEL · LA HISTORIA CORRE A TRES VELOCIDADES", 960, 38, 1700, vel_en, 30, "papel", "imprenta", opacidad=0.9),
       franja(220, c1, "LOS ACONTECIMIENTOS · RÁPIDO", mar),
-      franja(540, c2, "ECONOMÍA Y SOCIEDAD · LENTO", lima),
+      # la calle corre el minuto entero (punto 8, 2026-12-09): a 0,45 casi todo el cambio se vería apagado. A 0,7 le ganaba al mar
+      # cuando habla (13 s): queda en 0,6 y 0,8, más alta que las
+      # otras dos, pero sin ganarle a la que se nombra (segunda opinión, 2026-12-09)
+      # Hacia los 6,5–7,2 s el clip provisional (Seedance 2.5) disuelve 1955 en 1968 y la gente se ve translúcida unos 0,7 s:
+      # la franja baja a 0,38, como si pasara una nube, y vuelve (atenuado sin generar, hasta rehacerlo con Happy Wan)
+      franja(540, c2, "ECONOMÍA Y SOCIEDAD · LENTO", lima, [{"en": 5.6, "nivel": 0.38, "dura": 0.8}, {"en": 7.3, "nivel": 0.6, "dura": 1.6}],
+             antes=0.6, despues=0.8),
       franja(860, c3, "LA TIERRA, EL CLIMA · CASI NO SE MUEVE", andes, [{"en": pal - 0.2, "nivel": 1.0, "dura": 0.8}])]
 # el rótulo de cada franja entra con su palabra (P7: «acontecimientos», «economía», «tierra»), no con la de la franja
 for cap, e_ in zip(g4[2:5], (e1, e2, e3)):
