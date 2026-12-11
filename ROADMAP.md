@@ -12,7 +12,7 @@ Actualizado: **2026-12-11**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **114** · 🔄 en curso: **16** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **114** · 🔄 en curso: **17** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -174,7 +174,7 @@ gantt
   Motor vertical 1080×1920 (Short.tsx, 17 piezas, subtítulos palabra por palabra, constructor) :done, shmotor, 2026-12-11, 1d
 ```
 
-Sin fecha (32): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `sh-construir` (🔄 en curso).
+Sin fecha (33): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `sh-construir` (🔄 en curso), `sh-ep1` (🔄 en curso).
 
 ## Tareas
 
@@ -1167,6 +1167,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 770 s en contenedor · tokens ¿?
   - Bloqueo: Revisión de Gerson (silencio en sh04–sh09, rojo de sh09, etc.)
   - Evidencia: [shorts/arbitraje_visual_2026-12-11.md](historia/videos/shorts/arbitraje_visual_2026-12-11.md) · [shorts/auditoria_visual_imagen_2026-12-11.md](historia/videos/shorts/auditoria_visual_imagen_2026-12-11.md) · [shorts/auditoria_visual_ensenar_2026-12-11.md](historia/videos/shorts/auditoria_visual_ensenar_2026-12-11.md) · [shorts/auditoria_visual_sonido_2026-12-11.md](historia/videos/shorts/auditoria_visual_sonido_2026-12-11.md)
+- [ ] **Rehacer los shorts del Ep. 1 (1–2 min): dirección con la mesa de skills, guiones, un short de muestra** `sh-ep1` — 🔄 en curso
+  - Entregable: Pedido de Karma (2026-12-11): animación con código, flechas, imágenes de R2, dibujos SVG supervisados, sin audio nuevo; los skills se revisan en dos rondas cruzadas (PROTOCOLO_MESA.md). Dirección v2 arbitrada; falta la aprobación de Dirección y Diseño y animación, los guiones y el short de muestra.
+  - Depende de: `sh-construir`
+  - Prevista: — · Real: 2026-12-11 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [ep1/PROTOCOLO_MESA.md](historia/videos/shorts/ep1/PROTOCOLO_MESA.md) · [ep1/mapa_contenido.md](historia/videos/shorts/ep1/mapa_contenido.md) · [ep1/direccion_v2.md](historia/videos/shorts/ep1/direccion_v2.md) · [mesa/](historia/videos/shorts/ep1/mesa/)
 
 ## Máquinas
 
