@@ -6,15 +6,15 @@ Revisado contra `direccion_v2.md`, los 11 guiones y los archivos de R2 en disco.
 
 | Short | Veredicto | Motivo principal |
 |---|---|---|
-| S1 | APROBADO | Construible tal cual. Recomiendo sacar la gota (IMAGEN-12) |
+| S1 | APROBADO | Construible; sacar la gota (IMAGEN-12) |
 | S2 | CON CAMBIOS | Cita de 84 px no cabe en 3 líneas (IMAGEN-5); caja del manuscrito |
 | S3 | CON CAMBIOS | Ficha de 30 caracteres no cabe (IMAGEN-1) |
-| S4 | CON CAMBIOS | Rostro de Felipe V ausente en disco; «burdel» pasa el margen; fragata (IMAGEN-2, 4, 6) |
+| S4 | CON CAMBIOS | Felipe V ausente; «burdel» pasa el margen; fragata |
 | S5 | CON CAMBIOS | Ficha de 34 caracteres (IMAGEN-1) |
-| S6 | CON CAMBIOS | Paño inconstruible, QUINTO REAL choca con «y la alcabala», textos de 28 px, ficha de 42 caracteres |
+| S6 | CON CAMBIOS | Paño inconstruible; QUINTO REAL choca; 28 px; ficha |
 | S7 | CON CAMBIOS | Textos α 0,5 (falla contraste); renglones sin ancla de x |
 | S8 | CON CAMBIOS | Cambio de foco a α 0,35 (2,04:1); 28 px; color `castigo` fuera de §5 |
-| S9 | CON CAMBIOS | Rostro de Quiroz ausente en disco; `copia-con-nota` choca con su cita; ficha de 39 caracteres |
+| S9 | CON CAMBIOS | Rostro de Quiroz ausente; `copia-con-nota` choca con su cita; ficha |
 | S10 | CON CAMBIOS | Ficha de 53 caracteres (1412 px) imposible |
 | S11 | CON CAMBIOS | `la-serna-04-frio` ausente; tres cajas con proporción falsa; abre con cifra como S10 |
 
@@ -28,7 +28,7 @@ Ninguno es NO APROBADO: todos se construyen con v2 una vez corregidas cajas y te
 - **Fichas.** `Ficha.tsx` es mono con 0,14 em de tracking: a 36 px cada carácter mide ≈ 26,6 px, y con el cuadrito quedan ≈ 767 px útiles, o sea ≤ 28 caracteres. Además escribe a 18 caracteres/s: no está «entera en el cuadro 0».
 - **Variedad del cuadro 0** (§11·7): S7-S8 abren con las mismas dos actas, S8-S9 con acta, S10-S11 con cifra de 100 px. Propuesta en IMAGEN-11.
 - **Láminas y tinta.** S3, S7 y S10 no llevan lámina; S6, S8 y S11 llevan varias. Balance razonable. `pina-esponjosa` (S6, S11) y `copia-con-nota` (S8, S9) se repiten con el mismo sentido: aceptable.
-- **Contraste.** Tinta sobre papel con α 0,5 baja a ≈ 3:1, con α 0,35 a 2,04:1 (cálculo); §5 ya marca α 0,6 como ✗ en texto. Hay α 0,5 y 0,35 en S6, S7, S8.
+- **Contraste.** Tinta con α 0,35 sobre papel da 2,04:1 y con α 0,5 ≈ 3:1 (cálculo); §5 ya marca α 0,6 como ✗. Hay α 0,5 y 0,35 en S6, S7, S8.
 
 ## 3. Cambios
 
@@ -40,7 +40,7 @@ Ninguno es NO APROBADO: todos se construyen con v2 una vez corregidas cajas y te
 - S11 `f5`: `arca-caja-real` (1,47) 260×177, y 400–577; `fig-acreedores-lima` (1,78) 330×186, x 96–426, y 880–1066 (hoy «260 de alto» da 462 de ancho).
 - S11 `f10`: `libro-londres-1826` (0,75) 194×260, x 96–290, y 640–900; sus rótulos a x 303 (hoy 300 de ancho dan 402 de alto y pisan el rótulo de y 876).
 - S9 `f3`: `copia-con-nota` (0,80) 240×301, x 630–870, y 760–1061 (hoy 600 vs 630 del acta de Areche es un «casi»); la cita, 670 px de texto, en x 303–900, y 1076–1162, dos líneas.
-- S2 `f0`: `libro-manuscrito` (0,75) 522×700, x 378–900. S8 `f5`: `carta-lacrada` 335×240.
+- S2 `f0`: `libro-manuscrito` 522×700, x 378–900. S8 `f5`: `carta-lacrada` 335×240.
 - `comerciante-lima` (0,57): 124 de ancho en S4, 147 en S11.
 Afecta: Alineación, Dirección, Texto (posición de rótulos).
 
@@ -61,13 +61,13 @@ Afecta: Texto, Alineación, Enseñar.
 
 **IMAGEN-8 · Alfa y contraste del texto.** S8 `f20`: Alasta, cárcel y copia a α 0,35 dan 2,04:1 y §3.6 pide ≥ 0,75 en el cambio de foco; además `f22` subraya en rojo «fiador de Ulloa» sobre un elemento a α 0,35. Cambiar a α 0,75 (5,98:1). Lo mismo con α 0,5 en S6 `f25`, S7 `f6` y S8 `f12`/`f23`: subir a 0,75 o sacar la pieza. Afecta: Dirección, Enseñar.
 
-**IMAGEN-9 · Color `castigo` #43474f (S8) fuera de §5.** Pasa 7,39:1 sobre papel y 6,66:1 sobre el grano, así que es válido; falta declararlo en la tabla de §5 y en la excepción `paleta`, con la regla de daltonismo: rótulo «castigo» y forma de cadena obligatorios, no se junta con #5f666c (gota) en el mismo plano. Afecta: Dirección, Dibujo.
+**IMAGEN-9 · Color `castigo` #43474f (S8) fuera de §5.** Pasa 7,39:1 sobre papel y 6,66:1 sobre el grano, así que es válido; falta declararlo en la tabla de §5 y en la excepción `paleta`, con rótulo «castigo» obligatorio y sin juntarlo con #5f666c en el mismo plano. Afecta: Dirección, Dibujo.
 
 **IMAGEN-10 · S7 saturación (`f6–f8`).** Con 4 renglones, 2 actas, 2 nombres y la cola hay 8 piezas visibles (tope 6). Los renglones 1 y 2 salen en `corto` cuando entra el 4, en lugar de bajar a α 0,5, y todos nacen con borde izquierdo en x 96. Afecta: Texto, Enseñar.
 
 **IMAGEN-11 · Variedad del cuadro 0.** S8: la carta como pieza principal a 335 px centrada en 540, con las actas a 183 px a cada lado, para que no repita el cuadro de S7. S11: abrir con el acta de Pezuela sola (270 px) y la ruta de fondo; `300 000` entra en `f2` con «trescientos mil pesos». Así S9 (acta) / S10 (cifra) / S11 (acta) alternan. Afecta: Dirección (pregunta del cuadro 0), Texto, Enseñar.
 
-**IMAGEN-12 · S1, gota opcional: quitarla.** La gota es la firma de S6 (SF1 es su estreno con la caída de 430 px y el aplastamiento 0,12); si cae antes en S1 pierde peso y S1 + S6 la repiten. En S1 la excepción es la cuenta de discos. Afecta: Sonido (sale `23-mercurio` de S1), Texto, Dirección.
+**IMAGEN-12 · S1, gota opcional: quitarla.** La gota es la firma de S6; si cae antes en S1 pierde peso y S1 + S6 la repiten. En S1 la excepción es la cuenta de discos. Afecta: Sonido (sale `23-mercurio` de S1), Texto, Dirección.
 
 ## 4. Respuestas a «lo que decide Gerson» (silla imagen)
 
