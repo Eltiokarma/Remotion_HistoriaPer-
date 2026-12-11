@@ -1,6 +1,6 @@
 # Flujo de trabajo de los shorts (TikTok, Shorts, Reels)
 
-**v2, diseñado por la mesa de skills, 2026-12-11, pendiente de aprobación de Karma.** Reemplaza al v1, que era lineal. Las
+**v2, diseñado por la mesa de skills, 2026-12-11. Aprobado por Karma el 2026-12-11 con las decisiones del §7.** Reemplaza al v1, que era lineal. Las
 propuestas de las nueve sillas están en `flujo/r1_*.md` y `flujo/r2_*.md`; la síntesis es de Dirección. Los skills de cada
 silla están en [`SKILLS_SHORTS.md`](SKILLS_SHORTS.md).
 
@@ -100,13 +100,13 @@ Cada vuelta cierra con una **revisión conjunta sobre la misma versión**:
 - Sonido hace el **AV-2** (el spotting sobre la imagen, con temp sacado del maestro de la biblioteca) y los hit points.
 - Mairena aplica sus cuatro pruebas. El Escribano revisa al oído las escalas 2 a 6 en las filas que cambiaron. Plataforma lo
   ve en el celular y lo compara con su predicción.
-- **Prueba con 3 personas sin contexto.** Las consigue Karma; un agente no cuenta. Se hace en el celular y con sonido:
+- **Prueba de Karma** (decisión del 2026-12-11: la hace él, que es el único de este lado; un agente no cuenta). En el celular y con sonido:
   1. Antes del play y sin sonido: «¿qué esperas?».
   2. Se pausa antes de la última frase: «¿cómo crees que termina?».
   3. Al final: qué pasó, en qué segundo te perdiste o lo habrías pasado, si hubo una frase que no entendiste, el caso nuevo y
      qué más recuerdas.
   4. Nunca «¿te gustó?».
-- **Puerta:** ¿la curva medida coincide con la declarada? ¿Al menos 2 de 3 resuelven el caso nuevo?
+- **Puerta:** ¿la curva medida coincide con la declarada? ¿Karma resuelve el caso nuevo? Si no, Enseñar dice qué silla corrige.
 - Decide Dirección; después, Karma.
 - Hasta 3 vueltas V2′. Si no pasa, se vuelve a V0.
 - **Se congela el guion.** Desde aquí se pueden hacer la voz y la música **definitivas**.
@@ -130,7 +130,7 @@ Cada vuelta cierra con una **revisión conjunta sobre la misma versión**:
 - El constructor pone las piezas finales en `src/shorts/`. Carga sus skills y los de Dibujo.
 - Sonido aplica el **AV-4** (mezcla): voz a −16 LUFS, música 20–24 dB por debajo, fundidos de 6 cuadros o más, y escucha en el
   celular sin mirar.
-- Las auditorías van en paralelo. La prueba se repite con **otras** 3 personas.
+- Las auditorías van en paralelo. Karma repite la prueba sobre la muestra.
 - **Puerta:** pasa el pase final §7, el acta dice «doy fe» y la curva medida cumple.
 - Decide Dirección; después, Karma. Recién entonces se hace el render final.
 
@@ -172,14 +172,14 @@ Karma no recibe guiones sueltos ni auditorías por silla, salvo que los pida.
      - una nota de rigor;
      - un «no doy fe» por verdad;
      - un golpe que no es el pico de la curva (Estructura);
-     - menos de 2 de 3 personas que resuelven el caso nuevo (Enseñar).
+     - Karma no resuelve el caso nuevo en la prueba (Enseñar).
    - Dibujo puede devolver la pieza a V1 si la imagen afirma otra cosa que el guion.
    - Una apelación que cita su regla va al árbitro de `producir-episodio`.
    - La mesa en dos rondas (`PROTOCOLO_MESA.md`) queda para las decisiones de serie y las apelaciones.
 4. **La voz.** Desde V1 se usan el mismo motor y la misma voz que se publicarán, como toma de trabajo, una por tramo, y se
    regenera cuando cambia el texto. El banco solo sirve si la frase existe tal cual. Nada definitivo antes de V2.
-5. **Render.** El animatic se renderiza a 540 × 960 desde V2 solo si Karma lo autoriza; si no, se revisa en el Studio y en la
-   hoja. El render final espera a V4.
+5. **Render.** El animatic se renderiza **siempre** a 540 × 960 o menos (Karma, 2026-12-11: «para que la aprobación sea
+   rápida»), uno por short. El render final a 1080 × 1920 espera a V4.
 6. Siguen valiendo el rigor, R2 como única fuente (los animatics van en `out/`) y el roadmap en cada puerta de Karma
    (`historia/CLAUDE.md` §1.1).
 
@@ -190,18 +190,18 @@ Karma no recibe guiones sueltos ni auditorías por silla, salvo que los pida.
 3. La voz de trabajo entra en V1. Antes no había audio antes de B.
 4. Una biblia y un tablero compartidos reemplazan los informes por silla.
 5. La intensidad lleva cifras y se mide en cada animatic.
-6. Se agrega una prueba con 3 personas sin contexto en V2 y en V4.
+6. Se agrega la prueba de Karma sin contexto en V2 y en V4.
 7. El estilo de tinta se aprueba una vez por serie.
 8. Si una puerta falla, se retrocede una vuelta y no al inicio. V5 cierra el círculo.
 
-## 7. Lo que decide Karma
+## 7. Decisiones de Karma (2026-12-11)
 
-1. **La voz.** `historia/CLAUDE.md` §1.1·1 manda «Joder Jolines» (`sku3dGbfu1taqEDqvHsQ`, `eleven_v4`), pero
-   `docs/RUTINA_ELEVENLABS.md` dice «Narrador Historia Puno». La mesa propone la primera y corregir la rutina. Hasta que Karma
-   decida, no se hace ninguna toma definitiva.
-2. **El render del animatic a 540 × 960** desde V2. Es una excepción a `historia/CLAUDE.md` §14.
-3. **Las 3 personas de prueba**, y otras 3 para V4: quién las consigue y cómo ven el animatic.
-4. **Si «2 de 3» bloquea** o, por ahora, solo avisa.
-5. **En la serie**, después de la muestra: un animatic por short o uno por tanda.
-6. **Si comparte los datos** de los 7 días (V5).
-7. **Si aprueba este flujo**, que reemplaza las aprobaciones A–D del v1.
+1. **La voz:** «Joder Jolines» (`sku3dGbfu1taqEDqvHsQ`, la de los videos largos) y «Narrador Historia Puno»
+   (`docs/RUTINA_ELEVENLABS.md`) son buenas las dos. Se hacen **prototipos con las dos** sobre las mismas frases y Karma
+   elige. Hasta entonces, ninguna toma definitiva.
+2. **El animatic** se renderiza siempre a 540 × 960 o menos, para que la aprobación sea rápida. Es una excepción declarada a
+   `historia/CLAUDE.md` §14 (render solo con pedido): el pedido es este.
+3. **La prueba** la hace Karma, que es el único de este lado. Reemplaza a las 3 personas.
+4. **Un animatic por short.**
+5. **Los datos tras publicar (V5)** se quedan como están por ahora.
+6. **El flujo queda aprobado.** Se arranca con el Ep. 1 siguiendo las vueltas y sus puertas.
