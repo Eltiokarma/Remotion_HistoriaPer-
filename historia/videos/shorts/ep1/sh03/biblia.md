@@ -50,12 +50,12 @@ Sistema de la serie (`../mesa/solo_arbitraje.md` §1-2): la voz abre con lugar y
 
 - **Gancho elegido:** «En 1696, un comerciante, el conde de Cañete, pagó 250 000 pesos por ser virrey del Perú.»
 - **Otros:**
-- Paradoja: «El que compraba un cargo también iba a cobrar.» (con el «también» de la p. 103, sin comillas en pantalla)
+- Paradoja: «El que compraba un cargo también iba a cobrar.» (paráfrasis nuestra, sin comillas en pantalla; la p. 103 dice «vendía»)
 
 ## Enseñar
 
 - **Objetivo:** Predecir qué hace quien pagó por un cargo: recuperar lo pagado cobrando a otros.
-- **Pregunta de transferencia (se contesta en frío):** «Si un cargo costara el doble (hipotético), ¿qué esperas que pase con lo que se cobra a los de abajo? ¿Por qué?»
+- **Pregunta de transferencia (se contesta en frío; cambiada en la puerta V1):** «Si un corregidor declarara a todos los indios que cobró, ¿qué perdería él? ¿Por qué?»
 - **Prerrequisitos:** Ninguno de otro short. Define corregidor y tributo dentro del avance; cargo y venta de cargos son el tema.
 
 ## Plataforma (hipótesis, sin línea base)
@@ -92,3 +92,4 @@ V1: el gancho sobre Cañete y la escena sostenida en el libro del corregidor; vi
 - 2026-12-11 · Fe del Escribano (escribano_fe.md), reparo M aplicado y conservado en cautelas («los obligaban a comprar»).
 - 2026-12-11 · Regla de Karma (mesa solo): gancho de Mairena con lugar y año; remate sobre Cañete (Mairena) en lugar de solo 1812; sale el reparto de la voz (Enseñar).
 - 2026-12-11 · Abre la serie y la tanda 1; muestra recomendada.
+- 2026-12-11 · **Puerta V1: pasa con cambios** (`../v1_puerta.md`). Se baja a 12 miniaturas (M1+M2, M7b dentro de M7, M11a+M11b). M7c se queda: la regla vuelve una vez, en valor medio y solo con el tramo de 1720 (excepción declarada por rigor sobre el árbitro). El contexto termina a los 14,14 s (excepción declarada; «adulto» es un reparo del Escribano). 1678 sale de la voz y queda en el rótulo de M6. M12 se queda con 3 rótulos. El rótulo de M3 es solo «el conde de Cañete» y vuelve igual a los 47,12 s. M9 se aclara a un gris de unos 150. M7b, con una figura adulta. Cambia la pregunta de transferencia. Sale la marca de la p. 103 del gancho alternativo.
