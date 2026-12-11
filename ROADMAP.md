@@ -1132,7 +1132,7 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Depende de: `expediente-manuscritos`
   - Prevista: — · Real: 2026-12-11
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Falta el visto bueno de Gerson a la tabla «Cambios v2 → v3» (sobre todo las filas 4, 8 y 9, en observación por tocar la manumisión), la pasada del Escribano y la prueba de comprensión antes de grabar. La bandeja de notas (db_query, colección notas) respondió «not found» en esta sesión.
+  - Nota: Gerson aprobó las 12 filas de «Cambios v2 → v3», incluidas la 4, la 8 y la 9 (2026-12-11, mensaje desde otra sesión); la v3 queda como está y no se fusiona a main todavía. Falta la pasada del Escribano y la prueba de comprensión antes de grabar. La bandeja de notas (db_query, colección notas) respondió «not found» en esta sesión.
   - Evidencia: [004-el-lavado/guion-v3.md](historia/videos/004-el-lavado/guion-v3.md)
 
 ## Máquinas
