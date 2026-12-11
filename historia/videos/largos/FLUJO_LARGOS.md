@@ -43,7 +43,7 @@ hace **por acto**: la voz, el animatic y la medida. Un acto es una sección del 
 | Sonido | `audiovision` + `audiovision-2` | La voz, la música de la biblioteca, el silencio, los efectos y la mezcla | intermedio |
 | Constructor | `canal-historia` (+ `remotion-best-practices`) | El motor Riel, `escenas.json`, los cuadros, las comprobaciones y R2 | intermedio |
 
-Qué skill está en el repo y cuál solo en una cuenta, y qué hacer si falta: [`SKILLS_LARGOS.md`](SKILLS_LARGOS.md).
+Dónde está cada skill y qué hacer si falta: [`SKILLS_LARGOS.md`](SKILLS_LARGOS.md).
 
 **Dirección es el orquestador.** Lo es el modelo principal de la sesión, con sus dos skills cargados. No produce ninguna
 columna. Encarga, mira la pieza, decide, hace los commits, sube a R2, escribe en el buzón y actualiza el roadmap. El
@@ -481,8 +481,8 @@ Los umbrales de actividad (px/s) son hipótesis hasta calibrarlos contra el Ep. 
 4. **Las personas de prueba:** quién las consigue, 3 para el piloto y otras 3 para V4. Mientras tanto, «sin personas».
 5. **El orden de prioridad:** si «se entiende» sube por encima de «emoción». La mesa lo dejó como estaba en
    `direccion-historia` §0.
-6. **Los skills de la cuenta:** si `alineacion-visual` y `skill-tipografico` (de esta cuenta) se copian al repo para que la otra
-   cuenta los tenga. Son material de su cuaderno.
+6. **Los skills de la cuenta:** resuelto el 2026-12-11. `alineacion-visual`, `skill-tipografico` y `design-interface-animation`
+   se copiaron a `.claude/skills/` por su pedido, y las dos cuentas los tienen.
 7. **Los datos de YouTube:** si los comparte a las 48 h, 7 días y 28 días (V6).
 
 ## 12. Cómo entra el Ep. 3 (va por el guion v7)

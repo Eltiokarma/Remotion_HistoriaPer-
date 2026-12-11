@@ -1,0 +1,154 @@
+[
+ {
+  "familia": "EB Garamond",
+  "archivo": "EBGaramond-400.woff2",
+  "peso": 400,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿĂıŒœʻʼˆ˚˜̣̩̀́̃̄̈̉  ​–—‘’‚“”„•…′″‹›⁄€™↑↓−∕﻿�",
+  "cifras_tabulares": true
+ },
+ {
+  "familia": "Libre Baskerville",
+  "archivo": "LibreBaskerville-400.woff2",
+  "peso": 400,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿĂıŒœʼˆ˚˜̣̀́̃̄̈–—‘’‚“”„•…‹›⁄€™−∕",
+  "cifras_tabulares": false
+ },
+ {
+  "familia": "Bodoni Moda",
+  "archivo": "BodoniModa-400.woff2",
+  "peso": 400,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿĂıŒœˆ˚˜̣̀́̃̄̈  ​–—‘’‚“”„•…‹›⁄€™−∕",
+  "cifras_tabulares": true
+ },
+ {
+  "familia": "Bitter",
+  "archivo": "Bitter-400.woff2",
+  "peso": 400,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿĂıŒœʻʼˆ˚˜̣̀́̃̄̈̉ ​–—‘’‚“”„•…′″‹›⁄€™↑↓−∕",
+  "cifras_tabulares": true
+ },
+ {
+  "familia": "Source Sans 3",
+  "archivo": "SourceSans3-400.woff2",
+  "peso": 400,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿıŒœʻʼˆ˚˜̣̩̀́̃̄̈̉ ​–—‘’‚“”„•…′″‹›⁄€™↑↓−∕﻿",
+  "cifras_tabulares": false
+ },
+ {
+  "familia": "Archivo",
+  "archivo": "Archivo-400.woff2",
+  "peso": 400,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿĂıŒœʼˆ˚˜̣̀́̃̄̈̉ –—‘’‚“”„•…′″‹›⁄€™↑↓−∕﻿",
+  "cifras_tabulares": true
+ },
+ {
+  "familia": "Montserrat",
+  "archivo": "Montserrat-400.woff2",
+  "peso": 400,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿĂıŒœʻʼˆ˚˜̣̩̀́̃̄̈̉ ​–—‘’‚“”„•…′″‹›⁄€™↑↓−∕",
+  "cifras_tabulares": true
+ },
+ {
+  "familia": "Barlow Condensed",
+  "archivo": "BarlowCondensed-400.woff2",
+  "peso": 400,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿıŒœʻʼˆ˚˜̣̀́̃̄̈̉–—‘’‚“”„•…′″‹›⁄€™−∕",
+  "cifras_tabulares": true
+ },
+ {
+  "familia": "IBM Plex Mono",
+  "archivo": "IBMPlexMono-400.woff2",
+  "peso": 400,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿıŒœʻʼˆ˚˜̣̀́̃̄̈̉–—‘’‚“”„•…′″‹›⁄€™↑↓−∕",
+  "cifras_tabulares": false
+ },
+ {
+  "familia": "Allura",
+  "archivo": "Allura-400.woff2",
+  "peso": 400,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿıŒœʼˆ˚˜̣̀́̃̄̈̉–—‘’‚“”„•…′″‹›⁄€™−∕",
+  "cifras_tabulares": false
+ },
+ {
+  "familia": "Bungee",
+  "archivo": "Bungee-400.woff2",
+  "peso": 400,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿıŒœʻʼˆ˚˜̣̀́̃̄̈̉ –—‘’‚“”„•…′″‹›⁄€™↑↓−∕",
+  "cifras_tabulares": false
+ },
+ {
+  "familia": "Atkinson Hyperlegible",
+  "archivo": "AtkinsonHyperlegible-400.woff2",
+  "peso": 400,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿıŒœˆ˚˜̀́̃̄̈–—‘’‚“”„•…‹›⁄€™−∕",
+  "cifras_tabulares": true
+ },
+ {
+  "familia": "EB Garamond",
+  "archivo": "EBGaramond-400-italic.woff2",
+  "peso": 400,
+  "estilo": "italic",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬­®¯°±´µ¶·¸º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿĂıŒœʻʼˆ˚˜̣̩̀́̃̄̈̉  ​–—‘’‚“”„•…′″‹›⁄€™↑↓−∕﻿�",
+  "cifras_tabulares": true
+ },
+ {
+  "familia": "Source Sans 3",
+  "archivo": "SourceSans3-600.woff2",
+  "peso": 600,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿıŒœʻʼˆ˚˜̣̩̀́̃̄̈̉ ​–—‘’‚“”„•…′″‹›⁄€™↑↓−∕﻿",
+  "cifras_tabulares": false
+ },
+ {
+  "familia": "Archivo",
+  "archivo": "Archivo-700.woff2",
+  "peso": 700,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿĂıŒœʼˆ˚˜̣̀́̃̄̈̉ –—‘’‚“”„•…′″‹›⁄€™↑↓−∕﻿",
+  "cifras_tabulares": true
+ },
+ {
+  "familia": "Montserrat",
+  "archivo": "Montserrat-600.woff2",
+  "peso": 600,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿĂıŒœʻʼˆ˚˜̣̩̀́̃̄̈̉ ​–—‘’‚“”„•…′″‹›⁄€™↑↓−∕",
+  "cifras_tabulares": true
+ },
+ {
+  "familia": "Barlow Condensed",
+  "archivo": "BarlowCondensed-700.woff2",
+  "peso": 700,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿıŒœʻʼˆ˚˜̣̀́̃̄̈̉–—‘’‚“”„•…′″‹›⁄€™−∕",
+  "cifras_tabulares": true
+ },
+ {
+  "familia": "Atkinson Hyperlegible",
+  "archivo": "AtkinsonHyperlegible-700.woff2",
+  "peso": 700,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿıŒœˆ˚˜̀́̃̄̈–—‘’‚“”„•…‹›⁄€™−∕",
+  "cifras_tabulares": true
+ },
+ {
+  "familia": "Alegreya Sans",
+  "archivo": "AlegreyaSans-400.woff2",
+  "peso": 400,
+  "estilo": "normal",
+  "cobertura": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿıŒœʻʼˆ˚˜̣̀́̃̄̈̉ ​–—‘’‚“”„•…′″‹›⁄€™↑↓−∕",
+  "cifras_tabulares": true
+ }
+]
