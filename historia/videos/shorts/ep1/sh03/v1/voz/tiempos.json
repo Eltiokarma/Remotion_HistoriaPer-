@@ -1,215 +1,237 @@
 {
- "duracion_s": 53.58,
+ "version": "V1 puerta (2026-12-11): T1 regenerado sin «desde 1678»; golpe g085 y T3 sin cambio",
+ "duracion_s": 53.26,
  "frases": [
   {
    "frase": "Perú, mil seiscientos noventa y seis.",
-   "ini": 0.1,
-   "fin": 2.5,
-   "dur": 2.4,
-   "palabras_dichas": 6,
-   "pal_s": 2.5,
-   "primera": 0,
-   "ultima": 1,
-   "pausa_despues": 0.5,
-   "sil_s": 4.17
+   "ini": 0.12,
+   "fin": 2.54,
+   "dur": 2.42,
+   "palabras": 6,
+   "sil": 11,
+   "sil_s": 4.55,
+   "pal_s": 2.48,
+   "pausa_despues": 0.66
   },
   {
    "frase": "Un comerciante paga doscientos cincuenta mil pesos por ser virrey.",
-   "ini": 3.0,
-   "fin": 6.38,
+   "ini": 3.2,
+   "fin": 6.58,
    "dur": 3.38,
-   "palabras_dichas": 10,
+   "palabras": 10,
+   "sil": 20,
+   "sil_s": 5.92,
    "pal_s": 2.96,
-   "primera": 2,
-   "ultima": 10,
-   "pausa_despues": 0.56,
-   "sil_s": 5.92
+   "pausa_despues": 0.64
   },
   {
    "frase": "Debajo, el corregidor cobraba el tributo en su provincia.",
-   "ini": 6.94,
-   "fin": 9.88,
-   "dur": 2.94,
-   "palabras_dichas": 9,
-   "pal_s": 3.06,
-   "primera": 11,
-   "ultima": 19,
-   "pausa_despues": 0.4,
-   "sil_s": 6.8
+   "ini": 7.22,
+   "fin": 10.32,
+   "dur": 3.1,
+   "palabras": 9,
+   "sil": 20,
+   "sil_s": 6.45,
+   "pal_s": 2.9,
+   "pausa_despues": 0.62
   },
   {
    "frase": "Cada indio varón adulto debía pagar de cuatro a nueve pesos al año.",
-   "ini": 10.28,
-   "fin": 14.14,
-   "dur": 3.86,
-   "palabras_dichas": 13,
-   "pal_s": 3.37,
-   "primera": 20,
-   "ultima": 32,
-   "pausa_despues": 0.38,
-   "sil_s": 6.22
+   "ini": 10.94,
+   "fin": 14.74,
+   "dur": 3.8,
+   "palabras": 13,
+   "sil": 24,
+   "sil_s": 6.32,
+   "pal_s": 3.42,
+   "pausa_despues": 0.5
   },
   {
-   "frase": "Y ese cargo también se vendía, desde mil seiscientos setenta y ocho.",
-   "ini": 14.52,
-   "fin": 18.16,
-   "dur": 3.64,
-   "palabras_dichas": 12,
-   "pal_s": 3.3,
-   "primera": 33,
-   "ultima": 40,
-   "pausa_despues": 0.34,
-   "sil_s": 5.49
+   "frase": "Y ese cargo también se vendía.",
+   "ini": 15.24,
+   "fin": 16.82,
+   "dur": 1.58,
+   "palabras": 6,
+   "sil": 10,
+   "sil_s": 6.33,
+   "pal_s": 3.8,
+   "pausa_despues": 0.48
   },
   {
    "frase": "Cobraba incluso a los que la ley eximía.",
-   "ini": 18.5,
-   "fin": 20.42,
-   "dur": 1.92,
-   "palabras_dichas": 8,
-   "pal_s": 4.17,
-   "primera": 41,
-   "ultima": 48,
-   "pausa_despues": 0.42,
-   "sil_s": 7.29
+   "ini": 17.3,
+   "fin": 19.2,
+   "dur": 1.9,
+   "palabras": 8,
+   "sil": 14,
+   "sil_s": 7.37,
+   "pal_s": 4.21,
+   "pausa_despues": 0.56
   },
   {
    "frase": "Al que no podía pagar, se lo sacaban a la fuerza.",
-   "ini": 20.84,
-   "fin": 23.3,
-   "dur": 2.46,
-   "palabras_dichas": 11,
-   "pal_s": 4.47,
-   "primera": 49,
-   "ultima": 59,
-   "pausa_despues": 0.42,
-   "sil_s": 6.5
+   "ini": 19.76,
+   "fin": 22.16,
+   "dur": 2.4,
+   "palabras": 11,
+   "sil": 16,
+   "sil_s": 6.67,
+   "pal_s": 4.58,
+   "pausa_despues": 0.9
   },
   {
    "frase": "Una revisión de fines de la década de mil setecientos veinte lo descubrió:",
-   "ini": 23.72,
-   "fin": 27.28,
-   "dur": 3.56,
-   "palabras_dichas": 13,
-   "pal_s": 3.65,
-   "primera": 60,
-   "ultima": 70,
-   "pausa_despues": 0.32,
-   "sil_s": 7.02
+   "ini": 23.06,
+   "fin": 26.52,
+   "dur": 3.46,
+   "palabras": 13,
+   "sil": 25,
+   "sil_s": 7.23,
+   "pal_s": 3.76,
+   "pausa_despues": 0.54
   },
   {
    "frase": "para ganar más, los corregidores llevaban dos cuentas.",
-   "ini": 27.6,
-   "fin": 30.58,
-   "dur": 2.98,
-   "palabras_dichas": 8,
-   "pal_s": 2.68,
-   "primera": 71,
-   "ultima": 78,
-   "pausa_despues": 0.34,
-   "sil_s": 5.7
+   "ini": 27.06,
+   "fin": 30.0,
+   "dur": 2.94,
+   "palabras": 8,
+   "sil": 17,
+   "sil_s": 5.78,
+   "pal_s": 2.72,
+   "pausa_despues": 0.46
   },
   {
    "frase": "En una anotaban a los indios que cobraban.",
-   "ini": 30.92,
-   "fin": 33.0,
-   "dur": 2.08,
-   "palabras_dichas": 8,
-   "pal_s": 3.85,
-   "primera": 79,
-   "ultima": 86,
-   "pausa_despues": 0.32,
-   "sil_s": 7.21
+   "ini": 30.46,
+   "fin": 32.5,
+   "dur": 2.04,
+   "palabras": 8,
+   "sil": 15,
+   "sil_s": 7.35,
+   "pal_s": 3.92,
+   "pausa_despues": 0.42
   },
   {
    "frase": "En la otra, a los que declaraban.",
-   "ini": 33.32,
-   "fin": 35.02,
-   "dur": 1.7,
-   "palabras_dichas": 7,
-   "pal_s": 4.12,
-   "primera": 87,
-   "ultima": 93,
-   "pausa_despues": 0.36,
-   "sil_s": 6.47
+   "ini": 32.92,
+   "fin": 34.6,
+   "dur": 1.68,
+   "palabras": 7,
+   "sil": 11,
+   "sil_s": 6.55,
+   "pal_s": 4.17,
+   "pausa_despues": 0.46
   },
   {
    "frase": "La segunda era más corta.",
-   "ini": 35.38,
-   "fin": 36.46,
-   "dur": 1.08,
-   "palabras_dichas": 5,
-   "pal_s": 4.63,
-   "primera": 94,
-   "ultima": 98,
-   "pausa_despues": 1.6,
-   "sil_s": 8.33
+   "ini": 35.06,
+   "fin": 36.12,
+   "dur": 1.06,
+   "palabras": 5,
+   "sil": 9,
+   "sil_s": 8.49,
+   "pal_s": 4.72,
+   "pausa_despues": 1.62
   },
   {
    "frase": "La diferencia se la quedaba el corregidor.",
-   "ini": 38.06,
-   "fin": 40.24,
+   "ini": 37.74,
+   "fin": 39.92,
    "dur": 2.18,
-   "palabras_dichas": 7,
+   "palabras": 7,
+   "sil": 15,
+   "sil_s": 6.88,
    "pal_s": 3.21,
-   "primera": 99,
-   "ultima": 105,
-   "pausa_despues": 1.16,
-   "sil_s": 6.88
+   "pausa_despues": 1.16
   },
   {
    "frase": "La venta de cargos duró hasta mil ochocientos doce.",
-   "ini": 41.4,
-   "fin": 44.02,
+   "ini": 41.08,
+   "fin": 43.7,
    "dur": 2.62,
-   "palabras_dichas": 9,
+   "palabras": 9,
+   "sil": 17,
+   "sil_s": 6.49,
    "pal_s": 3.44,
-   "primera": 106,
-   "ultima": 112,
-   "pausa_despues": 0.46,
-   "sil_s": 6.49
+   "pausa_despues": 0.44
   },
   {
    "frase": "Y el comerciante que compró el virreinato?",
-   "ini": 44.48,
-   "fin": 46.18,
-   "dur": 1.7,
-   "palabras_dichas": 7,
-   "pal_s": 4.12,
-   "primera": 113,
-   "ultima": 119,
-   "pausa_despues": 0.42,
-   "sil_s": 7.65
+   "ini": 44.14,
+   "fin": 45.86,
+   "dur": 1.72,
+   "palabras": 7,
+   "sil": 14,
+   "sil_s": 8.14,
+   "pal_s": 4.07,
+   "pausa_despues": 0.42
   },
   {
    "frase": "El conde de Cañete nunca se sentó en el sillón.",
-   "ini": 46.6,
-   "fin": 49.02,
+   "ini": 46.28,
+   "fin": 48.7,
    "dur": 2.42,
-   "palabras_dichas": 10,
+   "palabras": 10,
+   "sil": 16,
+   "sil_s": 6.61,
    "pal_s": 4.13,
-   "primera": 120,
-   "ultima": 129,
-   "pausa_despues": 0.4,
-   "sil_s": 6.61
+   "pausa_despues": 0.38
   },
   {
    "frase": "Murió en el viaje, antes de llegar a Lima.",
-   "ini": 49.42,
-   "fin": 51.52,
+   "ini": 49.08,
+   "fin": 51.18,
    "dur": 2.1,
-   "palabras_dichas": 9,
+   "palabras": 9,
+   "sil": 14,
+   "sil_s": 6.67,
    "pal_s": 4.29,
-   "primera": 130,
-   "ultima": 138,
-   "pausa_despues": 2.06,
-   "sil_s": 6.67
+   "pausa_despues": 2.08
   }
  ],
  "silabas_s": {
   "golpe": 6.88,
-  "resto": 6.39,
-  "aceleracion_golpe_pct": 7.7,
+  "resto": 6.55,
+  "aceleracion_golpe_pct": 5.0,
   "nota": "núcleos vocálicos dichos por segundo de habla (aprox.)"
+ },
+ "cortes": {
+  "C1": {
+   "despues_de": "corta.",
+   "palabra_a_palabra_s": 1.62
+  },
+  "C2": {
+   "despues_de": "corregidor.",
+   "palabra_a_palabra_s": 1.16
+  },
+  "C3": {
+   "despues_de": "1812.",
+   "s": 0.44,
+   "nota": "propia de la toma"
+  },
+  "cola_s": 2.08
+ },
+ "hits": {
+  "H1_diferencia": {
+   "s": 37.84,
+   "cuadro": 1135
+  },
+  "H1_cierra": {
+   "s": 39.92,
+   "cuadro": 1198
+  },
+  "musica_vuelve_en_quedaba": {
+   "s": 38.86,
+   "cuadro": 1166
+  },
+  "H2_sello": {
+   "s": 53.26,
+   "cuadro": 1598
+  },
+  "regla_1696": {
+   "s": 0.96,
+   "cuadro": 29
+  }
  }
 }

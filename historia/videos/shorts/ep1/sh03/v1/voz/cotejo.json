@@ -4,27 +4,27 @@
   []
  ],
  "whisper_small": [
-  0.99,
+  0.976,
   [
    [
-    "delete",
-    "mil",
-    ""
+    "replace",
+    "lo sacaban",
+    "los acaban"
    ],
    [
     "replace",
-    "lo",
-    "los"
+    "virreinato",
+    "virrey nato"
    ]
   ]
  ],
- "whisper_texto": "Perú, 1696. Un comerciante paga 250 .000 pesos por ser virrey. Debajo, el corregidor cobraba el tributo en su provincia. Cada indio varón adulto debía pagar de 4 a 9 pesos al año. Y ese cargo también se vendía, desde 1678. Cobraba incluso a los que la ley eximía. Al que no podía pagar, se los sacaban a la fuerza. Una revisión de fines de la década de 1720 lo descubrió. Para ganar más, los corregidores llevaban dos cuentas. En una anotaban a los indios que cobraban. En la otra, a los que declaraban. La segunda era más corta. La diferencia se la quedaba el corregidor. La venta de cargos duró hasta 1812. Y el comerciante que compró el virreinato, el conde de Cañete nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima.",
- "scribe_texto": "Perú, 1696. Un comerciante paga 250 000 pesos por ser virrey. Debajo, el corregidor cobraba el tributo en su provincia. Cada indio varón adulto debía pagar de 4 a 9 pesos al año. Y ese cargo también se vendía desde 1678. Cobraba incluso a los que la ley eximía. Al que no podía pagar, se lo sacaban a la fuerza. Una revisión de fines de la década de 1720 lo descubrió. Para ganar más, los corregidores llevaban dos cuentas. En una anotaban a los indios que cobraban, en la otra, a los que declaraban. La segunda era más corta. La diferencia se la quedaba el corregidor. La venta de cargos duró hasta 1812. ¿Y el comerciante que compró el virreinato? El conde de Cañete nunca se sentó en el sillón. Murió en el viaje antes de llegar a Lima.",
+ "whisper_texto": "Perú, 1696. Un comerciante paga 250 mil pesos por ser virrey. Debajo, el corregidor cobraba el tributo en su provincia. Cada indio varón adulto debía pagar de 4 a 9 pesos al año. Y ese cargo también se vendía. Cobraba incluso a los que la ley eximía. Al que no podía pagar, se los acaban a la fuerza. Una revisión de fines de la década de 1720 lo descubrió. Para ganar más, los corregidores llevaban dos cuentas. En una anotaban a los indios que cobraban. En la otra, a los que declaraban. La segunda era más corta. La diferencia se la quedaba el corregidor. La venta de cargos duró hasta 1812. Y el comerciante que compró el virrey nato, el conde de Cañete nunca se sentó en el sillón. Murió en el viaje antes de llegar a Lima.",
+ "scribe_texto": "Perú, 1696. Un comerciante paga 250 000 pesos por ser virrey. Debajo, el corregidor cobraba el tributo en su provincia. Cada indio varón adulto debía pagar de 4 a 9 pesos al año, y ese cargo también se vendía. Cobraba incluso a los que la ley eximía. Al que no podía pagar, se lo sacaban a la fuerza. Una revisión de fines de la década de 1720 lo descubrió. Para ganar más, los corregidores llevaban dos cuentas. En una, anotaban a los indios que cobraban. En la otra, a los que declaraban. La segunda era más corta. La diferencia se la quedaba el corregidor. La venta de cargos duró hasta 1812. ¿Y el comerciante que compró el virreinato? El conde de Cañete nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima.",
  "normalizacion": {
-  "entrada_LUFS": -22.2,
-  "ganancia_dB": 7.2,
+  "entrada_LUFS": -22.6,
+  "ganancia_dB": 8.0,
   "LUFS": -16.0,
-  "LRA": 4.0,
-  "pico_dBFS": -2.8
+  "LRA": 4.3,
+  "pico_dBFS": -2.4
  }
 }
