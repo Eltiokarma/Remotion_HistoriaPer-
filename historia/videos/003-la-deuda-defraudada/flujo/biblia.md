@@ -34,8 +34,8 @@ nuevos las escribe Texto en la V0b (ver «Siguiente encargo»).
   volver a poner en pie por ley después de que se encontró el fraude; y el que la denunció también cobró».
 - **Emoción, en una palabra:** bronca (contenida: la voz baja en el dato, no sube).
 - **La persona real que lleva el episodio:** **Domingo Elías.** Es el intermediario sin nombre del gancho (1852), el que cuenta el
-  caso de Novoa (1853), el que va preso, el ministro de Hacienda (1855), el que cobra en la lista de pagos y el que deja el gabinete
-  cuando se restauran los vales (1857). La fusión gana esto: en el Ep. 3 solo era fuente y en el Ep. 4 llegaba sin pasado. Junto a
+  caso de Novoa (1853), el que va preso, el ministro de Hacienda (1855), el que cobra en la lista de pagos y el que ya deja su cargo
+  antes de que se restauren los vales (marzo de 1857; Q, p. 186 y n. 157). La fusión gana esto: en el Ep. 3 solo era fuente y en el Ep. 4 llegaba sin pasado. Junto a
   él, **Echenique** (el presidente que dice «fuera de plazo» y huye) y **Novoa**, la reclamante que recibió una parte chica.
 - **Pregunta central** (antes de los 15 s): **«¿Cómo se infló esa deuda, y cómo se le quitó después la mancha?»** Dos mitades, una
   por mitad del episodio. Junta la pregunta de la v7 («¿cómo se infló la deuda…?») y la de la v3 («¿cómo se le quita la mancha a
@@ -111,7 +111,7 @@ s12  La lista de pagos; Elías en ella. Favores del Estado para un grupo chico.
      → PERO igual se investigó:
 s13  La junta encuentra 12,2 millones irregulares; los acusados huyen.
      → PERO los vales ya tenían quien los defendiera:
-s14  Hegan, diplomáticos, barcos; la ley de tabla rasa. Elías deja el gabinete. Eco de la pregunta.
+s14  Hegan, diplomáticos, barcos; Elías ya se había ido (antes de la ley); la ley de tabla rasa. Eco de la pregunta.
      → POR ESO la costumbre siguió:
 s15  Ninguna condena; la década costó el doble (50 millones); en 1869, el viejo consolidado en la lista de Dreyfus.
 ```
@@ -208,7 +208,7 @@ Escribano (`fe_escribano_v6_2026-12-04.md`) y pasó a la v7; «cotejo v3» = cot
 | Petición de tenedores del 29 de enero de 1857 encabezada por José Hegan | Q, p. 184, n. 150 | cotejo v3 (identidad con Joseph Hegan: «probablemente», E4) | s14 |
 | Huet y Sulivan; Vivanco; barcos de guerra «prestos a intervenir»; «probablemente el único» arreglo | Q, pp. 184–185 | cotejo v3 | s14 |
 | «Tabla rasa»; «absolvía, en efecto»; Ugarte: se mantuvo la responsabilidad penal | Q, p. 185; Ugarte | cotejo v3 · [VERIFICAR] página de Ugarte | s14 |
-| Elías se opone a restituir y deja el gabinete | Q, p. 186 | cotejo v3 | s14 |
+| Elías se opone a restituir y deja su cargo antes de que llegue la noticia de la restitución (marzo de 1857) | Q, p. 186 y n. 157 | Escribano V0b (corrige la biblia V0) | s14, antes de la ley |
 | La prueba histórica «corresponde más al ámbito de la probabilidad que de la certeza absoluta» | Q, p. 43 | cotejo v3 | s15 |
 | Década de 1850: 50 millones, el doble que la de 1840 (25); ≈ 5 millones al año, 63 % del gasto | Q, cuadro A.3, p. 546; pp. 188–189 | cotejo v3 | s15 |
 | La restitución de 1857 «sentó importantes bases» para el soborno de compañías extranjeras | Q, p. 186 | cotejo v3 | s15 |
@@ -361,3 +361,7 @@ Resueltos el 2026-12-11 (ver «Registro de decisiones»). Abiertos:
 | 2026-12-11 | V0 → V0b | **Gerson pasa la puerta V0**: cortes aprobados (con coherencia; prefiere oírlo); palabra *los consolidados*; carpeta 003, 004 como historial, Dreyfus = Ep. 4; muestra «no te preocupes»; da acceso a las notas | Gerson (mensaje desde otra sesión) | — |
 | 2026-12-11 | V0b | *lavar* queda como concepto en tiza (s09), no a pantalla completa | `historia/CLAUDE.md` §1.3 (una palabra por episodio) | — |
 | 2026-12-11 | V0b | «No te preocupes» por la muestra se lee como: no hace falta pedir permiso para la muestra del piloto a 960 × 540; se hace en V2 y se le entrega con la voz | FLUJO §11, n.º 3 | — |
+| 2026-12-11 | V0b | Elías deja su cargo en marzo de 1857, **antes** de la noticia de la restitución: en s14 va antes de la ley (corrige la V0) | Escribano V0b, Q p. 186 y n. 157 | — |
+| 2026-12-11 | V0b | Sale de la voz el pago de Londres con la mitad del guano (no está en Quiroz); la premisa del bono queda solo con el crédito recuperado y la definición | Escribano V0b | — |
+| 2026-12-11 | V0b | 46 % → «cerca de la mitad», sin «dos contratos» (Q pp. 172–173) | Escribano V0b | — |
+| 2026-12-11 | V0b | Imagen: 60 piezas existen, 5 faltan y 5 se rehacen sin generar; los lotes A–D esperan el acto piloto y el visto bueno de Gerson | Imagen V0b | — |
