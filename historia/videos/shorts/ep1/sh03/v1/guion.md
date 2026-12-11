@@ -150,3 +150,13 @@ entera, no la frase sola: una toma por escena (`historia/CLAUDE.md` §1.1·1).
 - Los tiempos reales: llegan con la toma de trabajo. Todo segundo de este archivo es una estimación.
 - El tiempo de trabajo de esta silla no se midió: humano `null`, agente `null`, render `null`.
 - No se hizo commit ni se tocó `videos/00x-*`.
+
+## Reparos del Escribano aplicados (2026-12-11, `escribano_fe_v1.md`)
+
+Cambios en el texto de `voz_trabajo.txt`, que es el que manda para la toma. Las filas de arriba conservan la redacción anterior
+hasta que Mairena las rehaga con los tiempos reales:
+- «Cada indio varón pagaba…» pasa a «Cada indio varón **adulto debía pagar**…» (p. 67).
+- La doble cuenta queda fechada: «Una revisión de fines de la década de 1720 lo descubrió: para ganar más, los corregidores
+  llevaban dos cuentas. En una anotaban… En la otra, a los que declaraban.» (p. 68). Así la voz ya no dice que el corregidor
+  de 1696 hacía eso.
+- Golpe: «La diferencia se la quedaba **el corregidor**.» (p. 68). Con el sujeto en plural, «él» quedaba sin referente.
