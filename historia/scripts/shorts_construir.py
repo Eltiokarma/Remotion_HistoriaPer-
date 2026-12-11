@@ -80,6 +80,13 @@ def vecinas(toma: str) -> tuple[float, float]:
     return max(0.0, min(PAD, antes - 0.02)), max(0.0, min(PAD, despues - 0.02))
 
 
+NUMEROS = set("""cero uno una un dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis
+diecisiete dieciocho diecinueve veinte veinti veintiuno veintidos veintitres veinticuatro veinticinco veintiseis veintisiete
+veintiocho veintinueve treinta cuarenta cincuenta sesenta setenta ochenta noventa cien ciento doscientos trescientos
+cuatrocientos quinientos seiscientos setecientos ochocientos novecientos doscientas trescientas cuatrocientas quinientas
+seiscientas setecientas ochocientas novecientas mil millon millones y coma por ciento""".split())
+
+
 def palabras_clip(toma: str, sub: str | None) -> list[dict]:
     """Palabras de una frase, con tiempos relativos al comienzo de la frase."""
     b = BANCO[toma]
@@ -97,7 +104,8 @@ def palabras_clip(toma: str, sub: str | None) -> list[dict]:
             acc += p
             out.append({"p": w, "d": d, "h": acc / tot * largo})
         return out
-    ws = [w for w in medidas[b["escena"]] if w["h"] > b["desde"] + 0.05 and w["d"] < b["hasta"] - 0.05]
+    # una palabra es de la frase si su centro cae dentro (con solapes, la primera de la frase vecina se colaba)
+    ws = [w for w in medidas[b["escena"]] if b["desde"] - 0.05 <= (w["d"] + w["h"]) / 2 <= b["hasta"] + 0.05]
     a = [norm(w) for w in texto]
     m = [norm(w["p"]) for w in ws]
     out = []
@@ -110,9 +118,21 @@ def palabras_clip(toma: str, sub: str | None) -> list[dict]:
         elif op in ("replace", "insert") and j2 > j1:
             bloque = ws[j1:j2]
             if any(re.search(r"\d", w["p"]) for w in bloque):
-                # cifra: whisper la escribe en dígitos; se queda así (más corta de leer que «mil ochocientos…»)
-                for w in bloque:
-                    out.append({"p": w["p"], "d": w["d"] - b["desde"], "h": w["h"] - b["desde"]})
+                # cifra: whisper la escribe en dígitos y se queda así (más corta de leer que «mil ochocientos…»); las
+                # demás palabras del bloque salen del guion (whisper oye mal los nombres: «Juancavelica»)
+                cifras = [w for w in bloque if re.search(r"[\d%]", w["p"])]
+                otras_w = [w for w in bloque if not re.search(r"[\d%]", w["p"])]
+                otras_g = [texto[k] for k in range(i1, i2) if norm(texto[k]) not in NUMEROS]
+                nuevas = [{"p": w["p"], "d": w["d"] - b["desde"], "h": w["h"] - b["desde"]} for w in cifras]
+                if otras_g:
+                    if len(otras_g) == len(otras_w):
+                        nuevas += [{"p": g, "d": w["d"] - b["desde"], "h": w["h"] - b["desde"]} for g, w in zip(otras_g, otras_w)]
+                    else:
+                        base = otras_w or bloque
+                        d0, h0 = base[0]["d"] - b["desde"], base[-1]["h"] - b["desde"]
+                        n = len(otras_g)
+                        nuevas += [{"p": g, "d": d0 + (h0 - d0) * k / n, "h": d0 + (h0 - d0) * (k + 1) / n} for k, g in enumerate(otras_g)]
+                out.extend(sorted(nuevas, key=lambda x: x["d"]))
             elif op == "replace":
                 d0, h0 = bloque[0]["d"] - b["desde"], bloque[-1]["h"] - b["desde"]
                 n = i2 - i1
@@ -184,9 +204,11 @@ def construir(carpeta: Path) -> dict:
                        **({"peso": p["peso"]} if "peso" in p else {}), "beats": beats, "props": p.get("props", {})})
     planos.sort(key=lambda p: p["desde"])
     # huecos sin plano y solapes largos: se avisan (un plano tapa al anterior desde que entra)
-    for a, b2 in zip(planos, planos[1:]):
-        if b2["desde"] - a["hasta"] > 0.05:
-            avisos.append(f"{carpeta.name}: hueco sin plano de {a['hasta']:.2f} a {b2['desde']:.2f}")
+    cubierto = 0.0  # hasta dónde llega lo ya cubierto (un sello encima no deja hueco si el plano de abajo sigue)
+    for p in planos:
+        if p["desde"] - cubierto > 0.05:
+            avisos.append(f"{carpeta.name}: hueco sin plano de {cubierto:.2f} a {p['desde']:.2f}")
+        cubierto = max(cubierto, p["hasta"])
     for p in planos:
         p["hasta"] = min(p["hasta"], total)
 

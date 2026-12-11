@@ -109,7 +109,7 @@
   {
    "tipo": "sello",
    "desde": "d:quintada-0.2",
-   "hasta": "f-0.1",
+   "hasta": "e:prohibía-0.15",
    "entra": "corte",
    "beats": {
     "cae": "d:quintada"
