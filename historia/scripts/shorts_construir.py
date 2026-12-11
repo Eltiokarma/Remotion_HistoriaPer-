@@ -57,6 +57,19 @@ def duracion_mp3(ruta: Path) -> float:
     return float(r.stdout.strip())
 
 
+def lufs(ruta: Path, desde: float, dura: float) -> float:
+    """Sonoridad integrada (LUFS) de un tramo de un archivo."""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-ss", f"{desde}", "-t", f"{dura}", "-i", str(ruta), "-af", "ebur128", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    m = re.findall(r"I:\s*(-?[0-9.]+) LUFS", r.stderr)
+    return float(m[-1]) if m else -30.0
+
+
+# la voz va a −16 LUFS; la música queda a −26 en las pausas y 10 dB más abajo cuando habla (−36: 20 dB bajo la voz, §6)
+MUSICA_PAUSA_LUFS = -26.0
+MUSICA_DUCK_DB = -10.0
+
+
 def vecinas(toma: str) -> tuple[float, float]:
     """Hasta dónde se puede abrir la toma sin meter la frase anterior o la siguiente de la misma escena."""
     b = BANCO[toma]
@@ -206,8 +219,19 @@ def construir(carpeta: Path) -> dict:
         dispon = duracion_mp3(ruta) - float(m.get("recorte_desde", 0))
         if hasta - en > dispon:
             avisos.append(f"{carpeta.name}: la pista {m['pista']} se acaba {hasta - en - dispon:.1f} s antes del final")
-        musica.append({"src": src, "en": round(en, 3), "hasta": round(hasta, 3), "recorte_desde": float(m.get("recorte_desde", 0)),
-                       "nivel_db": float(m.get("nivel_db", -12)), "duck_db": float(m.get("duck_db", -10))})
+        rd = float(m.get("recorte_desde", 0))
+        # cama propia del short: el tramo recortado y llevado a −26 LUFS (en las pausas), en MP3 chico en git (§1.1·5)
+        largo = min(hasta - en, dispon)
+        destino = HIST / "public" / "videos" / "shorts" / carpeta.name / f"musica-{len(musica)}.mp3"
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        medido = lufs(ruta, rd, largo)
+        ganancia = MUSICA_PAUSA_LUFS - medido if m.get("nivel_db", "auto") == "auto" else float(m["nivel_db"])
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{rd}", "-t", f"{largo + 0.5}", "-i", str(ruta),
+                        "-af", f"volume={ganancia:.2f}dB,alimiter=limit=0.89", "-ac", "2", "-ar", "44100", "-b:a", "160k", str(destino)],
+                       check=True)
+        musica.append({"src": f"videos/shorts/{carpeta.name}/{destino.name}", "en": round(en, 3), "hasta": round(hasta, 3),
+                       "recorte_desde": 0.0, "nivel_db": 0.0, "duck_db": float(m.get("duck_db", MUSICA_DUCK_DB)),
+                       "origen": m["pista"], "origen_desde": rd, "ganancia_db": round(ganancia, 1)})
 
     sfx = [{"nombre": s["nombre"], "en": round(ref(s["en"]), 3), "db": float(s.get("db", -8)),
             **({"dura": float(s["dura"])} if "dura" in s else {})} for s in f.get("sfx", [])]

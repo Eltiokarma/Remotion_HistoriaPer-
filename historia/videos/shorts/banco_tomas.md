@@ -571,3 +571,10 @@ Cada frase: id `ep·sNN·fK`, segundos dentro del MP3 de su escena. Sirve para r
 - `ep2·s09·f31` [181.24–187.48] Un año después, en marzo de mil ochocientos cincuenta, Castilla firmó una ley que abrió el camino para pagarlos.
 - `ep2·s09·f32` [187.48–194.12] Entre los beneficiados estuvo José Rufino Echenique: le concedieron trece mil ochocientos pesos en vales.
 - `ep2·s09·f33` [199.12–202.44] Próximo episodio: La deuda defraudada.
+
+## Frases nuevas de los shorts (`public/videos/shorts/voz/shNN.mp3`, ElevenLabs eleven_v4, voz «Joder Jolines», 2026-12-11)
+
+- `nueva·sh01` [0.00–2.73] ¿Cuántas épocas de corrupción baja tuvo el Perú?
+- `nueva·sh05` [0.00–4.85] Esta plata en forma de cono se llama piña. ¿Por qué todavía no era legal?
+- `nueva·sh06` [0.00–4.79] ¿Cuánta plata se desviaba por corrupción cada año en el Perú de mil setecientos cincuenta?
+- `nueva·sh08` [0.00–3.55] ¿Cómo salía una parte de la plata del Perú sin pagar impuesto?

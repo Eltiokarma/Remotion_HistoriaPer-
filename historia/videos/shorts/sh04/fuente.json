@@ -1,0 +1,38 @@
+{
+ "id": "sh04",
+ "titulo": "Hasta el cargo de virrey se vendía",
+ "episodio": "Ep. 1 · La plata y el mercurio",
+ "inicio": 0.3,
+ "cola": 1.62,
+ "clips": [
+  {"id": "a", "toma": "ep1·s02·f6", "pausa": 0},
+  {"id": "b", "toma": "ep1·s02·f7", "pausa": 1.23},
+  {"id": "c", "toma": "ep1·s02·f4", "pausa": 0},
+  {"id": "d", "toma": "ep1·s02·f5", "pausa": 0.2},
+  {"id": "e", "toma": "ep1·s02·f10", "pausa": 1.2},
+  {"id": "f", "toma": "ep1·s02·f11"}
+ ],
+ "claves": ["Cañete", "venal", "premio", "Corona"],
+ "planos": [
+  {"tipo": "cifra", "desde": 0, "hasta": "b-0.2", "entra": "corte", "beats": {"etiqueta": 0, "cuenta": "a:250-0.3", "cuenta_dura": 1.2, "sub": "a:Cañete"},
+   "props": {"de": 200000, "a": 250000, "decimales": 0, "etiqueta": "pesos · virrey del Perú", "sub": "el conde de Cañete compró el cargo", "color": "ocre", "fuente": "Quiroz, p. 71 n. 25"}},
+  {"tipo": "cruz", "desde": "b-0.2", "hasta": "c-0.1", "entra": "funde", "peso": "solemne", "beats": {"lugar": "b.fin"},
+   "props": {"lugar": "antes de llegar a Lima"}},
+  {"tipo": "ficha", "desde": "c-0.1", "hasta": "d-0.05", "entra": "empuje", "beats": {"l0": "c", "nota": "c:pagaba"},
+   "props": {"lineas": ["CARGO VENAL"], "nota": "se pagaba para obtenerlo"}},
+  {"tipo": "cadena", "desde": "d-0.05", "hasta": "e:premio-0.1", "entra": "corte", "beats": {"p0": "d:vendía", "p1": "d:guerras", "p2": "d:sin"},
+   "props": {"titulo": "según Quiroz · por qué se vendían", "pasos": ["La Corona vende cargos", "para pagar guerras en Europa", "sin cobrar más a las élites de aquí"]}},
+  {"tipo": "palabra", "desde": "e:premio-0.1", "hasta": "f-0.1", "entra": "iris", "peso": "solemne",
+   "props": {"texto": "premio", "sub": "la palabra de Quiroz (p. 122)", "color": "ocre"}},
+  {"tipo": "cadena", "desde": "f-0.1", "hasta": "fin-1.5", "entra": "corte", "beats": {"p0": "f:cargos", "p1": "f:pagaba", "p2": "f:sacar"},
+   "props": {"titulo": "entonces", "pasos": ["La Corona vende el cargo", "el que paga por uno", "lo saca del cargo"], "ultimo_rojo": true}},
+  {"tipo": "final", "desde": "fin-1.5", "hasta": "fin", "entra": "iris",
+   "props": {"serie": "Historia de la corrupción en el Perú", "episodio": "Ep. 1 · La plata y el mercurio", "titulo": "Cargos en venta", "minuto": "en el minuto 3:19"}}
+ ],
+ "sfx": [
+  {"nombre": "soplo", "en": "b.fin+0.1", "db": -18, "dura": 1.2},
+  {"nombre": "nota-final", "en": "fin-1.5", "db": -10, "dura": 1.5}
+ ],
+ "ambientes": [{"nombre": "cuarto", "desde": "b-0.2", "hasta": "c", "db": -34}],
+ "musica": [{"pista": "005-la-plata-y-el-mercurio/musica/s08-m3a.mp3", "recorte_desde": 40.5, "desde": 0, "hasta": "fin"}]
+}

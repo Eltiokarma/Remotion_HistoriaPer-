@@ -3267,5 +3267,33 @@
   "desde": 199.12,
   "hasta": 202.44,
   "texto": "Próximo episodio: La deuda defraudada."
+ },
+ "nueva·sh01": {
+  "video": "shorts",
+  "escena": "sh01",
+  "desde": 0,
+  "hasta": 2.73,
+  "texto": "¿Cuántas épocas de corrupción baja tuvo el Perú?"
+ },
+ "nueva·sh05": {
+  "video": "shorts",
+  "escena": "sh05",
+  "desde": 0,
+  "hasta": 4.85,
+  "texto": "Esta plata en forma de cono se llama piña. ¿Por qué todavía no era legal?"
+ },
+ "nueva·sh06": {
+  "video": "shorts",
+  "escena": "sh06",
+  "desde": 0,
+  "hasta": 4.79,
+  "texto": "¿Cuánta plata se desviaba por corrupción cada año en el Perú de mil setecientos cincuenta?"
+ },
+ "nueva·sh08": {
+  "video": "shorts",
+  "escena": "sh08",
+  "desde": 0,
+  "hasta": 3.55,
+  "texto": "¿Cómo salía una parte de la plata del Perú sin pagar impuesto?"
  }
 }

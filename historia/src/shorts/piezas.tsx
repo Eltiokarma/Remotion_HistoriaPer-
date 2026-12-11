@@ -26,7 +26,7 @@ const tinta = (p: PaletaShort, nombre: unknown, d: keyof PaletaShort = 'papel') 
 /** Número a la peruana: coma decimal, miles con espacio fino; un año (`anio`) no se agrupa. */
 const formato = (v: number, dec: number, anio = false): string => {
   const [ent, fr] = Math.abs(v).toFixed(dec).split('.');
-  const miles = anio || ent.length <= 4 ? ent : ent.replace(/\B(?=(\d{3})+(?!\d))/g, '\u2009');
+  const miles = anio || ent.length <= 4 ? ent : ent.replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0');
   return (v < 0 ? '−' : '') + miles + (fr ? ',' + fr : '');
 };
 const sombra = (a = 0.6) => `0 18px 50px ${alfa('#000000', a)}`;
@@ -491,6 +491,12 @@ export const Cadena: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) 
           </div>
         );
       })}
+      {props.vacio ? (
+        <div style={{ height: alto, opacity: tramo(t, b(beats, 'vacio', 99), 0.5) }}>
+          <div style={{ width: 6, height: 34, background: alfa(paleta.papel, 0.5), marginLeft: 40, marginBottom: 6 }} />
+          <div style={{ display: 'inline-block', padding: '18px 30px', border: `3px dashed ${alfa(paleta.papel, 0.6)}`, fontFamily: fuente.libro, fontSize: 48, lineHeight: 1.15, color: alfa(paleta.papel, 0.6) }}>{str(props.vacio)}</div>
+        </div>
+      ) : null}
     </div>
   );
 };
@@ -684,8 +690,36 @@ export const Camino: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) 
   );
 };
 
+// ---------------------------------------------------------------- cruz (una muerte)
+/**
+ * Una muerte se dice con respeto (DIRECCION_DE_VIDEO §2.8): el fondo se apaga, una cruz chica, la frase completa y recién
+ * al final la fecha o el lugar, quietos. Sin contador, sin sello, sin movimiento de cámara.
+ * props: fecha, lugar · beats: lugar (cuándo aparece el texto)
+ */
+export const Cruz: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) => {
+  const apaga = tramo(t, 0, 0.6, 'solemne');
+  const cruz = tramo(t, 0.3, 0.8, 'solemne');
+  const texto = tramo(t, b(beats, 'lugar', 1.2), 0.8, 'solemne');
+  const sale = tramo(t, dura - 0.4, 0.4);
+  return (
+    <div style={{ position: 'absolute', inset: 0, opacity: 1 - sale }}>
+      <div style={{ position: 'absolute', inset: 0, background: '#000000', opacity: 0.82 * apaga }} />
+      <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0, opacity: cruz }}>
+        <g transform={`translate(${ZONA.cx}, 640)`} stroke={alfa(paleta.papel, 0.85)} strokeWidth={6} strokeLinecap="square">
+          <line x1={0} x2={0} y1={-70} y2={70} />
+          <line x1={-40} x2={40} y1={-30} y2={-30} />
+        </g>
+      </svg>
+      <div style={{ position: 'absolute', left: ZONA.x0, width: ZONA.x1 - ZONA.x0, top: 790, textAlign: 'center', opacity: texto }}>
+        {props.fecha ? <div style={{ fontFamily: fuente.mono, fontSize: 40, letterSpacing: '0.14em', color: paleta.papel }}>{str(props.fecha)}</div> : null}
+        {props.lugar ? <div style={{ fontFamily: fuente.mono, fontSize: 32, letterSpacing: '0.14em', color: alfa(paleta.papel, 0.7), marginTop: 18 }}>{str(props.lugar)}</div> : null}
+      </div>
+    </div>
+  );
+};
+
 /** El catálogo de piezas de short, por nombre de `tipo`. */
 export const PIEZAS: Record<string, React.FC<PropsPieza>> = {
   portada: Portada, ficha: Ficha, cifra: Cifra, unidades: Unidades, linea: Linea, ruta: Ruta,
-  persona: Persona, cita: Cita, palabra: Palabra, barras: Barras, cadena: Cadena, lamina: Lamina, final: Final, serie: Serie, sello: SelloShort, camino: Camino,
+  persona: Persona, cita: Cita, palabra: Palabra, barras: Barras, cadena: Cadena, lamina: Lamina, final: Final, serie: Serie, sello: SelloShort, camino: Camino, cruz: Cruz,
 };

@@ -10,6 +10,8 @@ import { ZONA, type PlanoShort, type ShortData } from './tipos';
 const FADE_VOZ = 4; // cuadros: la toma se corta en el aire entre frases, el fundido solo evita el chasquido
 const RAMPA_DUCK = 0.22; // s: la música baja un poco antes de la palabra y vuelve despacio
 const SUELTA_DUCK = 0.6;
+/** Piezas que ya dibujan su `fuente` en su lugar. */
+const CON_FUENTE = new Set(['cifra', 'cita', 'serie']);
 const db = (v: number) => Math.pow(10, v / 20);
 
 /** Fondo: la tinta del canal con grano que cambia a 12 cuadros por segundo y una viñeta que deja el centro alto. */
@@ -36,6 +38,12 @@ const Plano: React.FC<{ plano: PlanoShort; t: number; data: ShortData; i: number
   return (
     <AbsoluteFill style={estilo}>
       <Pieza t={tl} dura={dura} beats={plano.beats} props={plano.props} paleta={data.paleta} id={`${data.id}-p${i}`} />
+      {/* la referencia chica (P12): en las piezas que no la dibujan, abajo a la izquierda de la zona útil */}
+      {plano.props.fuente && !CON_FUENTE.has(plano.tipo) ? (
+        <div style={{ position: 'absolute', left: ZONA.x0, top: ZONA.y1 - 10, fontFamily: fuente.mono, fontSize: 22, letterSpacing: '0.14em', textTransform: 'uppercase', color: alfa(data.paleta.papel, 0.5), opacity: tramo(tl, 0.6, 0.5) }}>
+          {String(plano.props.fuente)}
+        </div>
+      ) : null}
     </AbsoluteFill>
   );
 };
