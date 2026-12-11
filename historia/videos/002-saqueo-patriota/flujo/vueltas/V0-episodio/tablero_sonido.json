@@ -1,0 +1,434 @@
+{
+ "columna": "sonido",
+ "nota": "Una fila por párrafo de la voz de guion-v7.md (61 filas; el encargo decía 63). musica = pista(s) según los empalmes de musica_v4_2026-12-05.md + estado declarado (razonado: asignación del plan v4 a los párrafos, ±1 párrafo en los empalmes) + nivel RMS medido de la música (sNN-m4*.mp3) en la ventana del párrafo (incluye la atenuación bajo la voz; no es LUFS ni mezcla final). silencio = [SILENCIO 2s] (solo s03.p4, 2,08 s medidos). hit = golpe de música del plan o efecto pesado (sello, carpeta, monedas) de props.sfx dentro del párrafo o en su pausa; '' si no hay. Nada se oyó.",
+ "filas": {
+  "s00.p1": {
+   "sonido": {
+    "musica": "tensión · bajo · -44.5 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s00.p2": {
+   "sonido": {
+    "musica": "tensión · presente · -40.2 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s00.p3": {
+   "sonido": {
+    "musica": "tensión · presente · -39.7 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s00.p4": {
+   "sonido": {
+    "musica": "tensión · presente · -41.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s01.p1": {
+   "sonido": {
+    "musica": "tensión · bajo · -41.3 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s01.p2": {
+   "sonido": {
+    "musica": "tensión · bajo · -41.2 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s01.p3": {
+   "sonido": {
+    "musica": "tensión · bajo · -42.4 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s01.p4": {
+   "sonido": {
+    "musica": "chacona · bajo · -41.8 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s01.p5": {
+   "sonido": {
+    "musica": "chacona · presente · -41.2 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s01.p6": {
+   "sonido": {
+    "musica": "chacona · presente · -41.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s01.p7": {
+   "sonido": {
+    "musica": "chacona · bajo · -44.1 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s01.p8": {
+   "sonido": {
+    "musica": "chacona · presente · -42.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s02.p1": {
+   "sonido": {
+    "musica": "chacona · presente · -44.6 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s02.p2": {
+   "sonido": {
+    "musica": "chacona · bajo · -42.3 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: carpeta 0.45 a 33.2 s de la escena; sello 0.45 a 40.0 s de la escena"
+   }
+  },
+  "s02.p3": {
+   "sonido": {
+    "musica": "chacona · presente · -44.8 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: carpeta 0.4 a 46.4 s de la escena"
+   }
+  },
+  "s02.p4": {
+   "sonido": {
+    "musica": "chacona · bajo · -42.3 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s02.p5": {
+   "sonido": {
+    "musica": "chacona · bajo · -44.1 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s02.p6": {
+   "sonido": {
+    "musica": "chacona · presente · -42.4 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s02.p7": {
+   "sonido": {
+    "musica": "chacona · bajo · -41.6 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s02.p8": {
+   "sonido": {
+    "musica": "tensión · presente · -46.1 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s03.p1": {
+   "sonido": {
+    "musica": "tensión · presente · -40.3 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s03.p2": {
+   "sonido": {
+    "musica": "tensión → golpe · presente · -41.4 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: carpeta 0.45 a 38.5 s de la escena"
+   }
+  },
+  "s03.p3": {
+   "sonido": {
+    "musica": "golpe · presente · -40.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: sello 0.45 a 47.2 s de la escena; carpeta 0.4 a 54.9 s de la escena"
+   }
+  },
+  "s03.p4": {
+   "sonido": {
+    "musica": "golpe · presente · -40.7 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": true,
+    "hit": "corte de la música en seco antes del silencio (la pista m4a termina en 77,42 s; fundido de ~0,15 s)",
+    "silencio_s": 2.08
+   }
+  },
+  "s03.p5": {
+   "sonido": {
+    "musica": "ep2-recorrido · bajo · -47.2 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s04.p1": {
+   "sonido": {
+    "musica": "ep2-recorrido · bajo → presente · -41.4 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s04.p2": {
+   "sonido": {
+    "musica": "ep2-recorrido · bajo · -42.8 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s04.p3": {
+   "sonido": {
+    "musica": "ep2-recorrido → respiro · presente · -40.2 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s04.p4": {
+   "sonido": {
+    "musica": "respiro · presente · -41.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s04.p5": {
+   "sonido": {
+    "musica": "respiro · bajo · -41.7 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s05.p1": {
+   "sonido": {
+    "musica": "respiro · bajo · -41.3 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s05.p2": {
+   "sonido": {
+    "musica": "respiro → golpe · presente · -43.0 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s05.p3": {
+   "sonido": {
+    "musica": "golpe · pico · -37.7 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "pico de la música (golpe, tramo alto de la pista) en «se desplomó la bolsa»"
+   }
+  },
+  "s05.p4": {
+   "sonido": {
+    "musica": "golpe · presente · -41.7 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s05.p5": {
+   "sonido": {
+    "musica": "golpe → ep2-recorrido · nota grave · -46.5 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "nota grave (cola del golpe) bajo la cifra de la deuda de Londres"
+   }
+  },
+  "s05.p6": {
+   "sonido": {
+    "musica": "ep2-recorrido · bajo · -46.6 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s06.p1": {
+   "sonido": {
+    "musica": "ep2-recorrido · bajo → presente · -42.2 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s06.p2": {
+   "sonido": {
+    "musica": "ep2-recorrido → cierre · presente · -41.5 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s06.p3": {
+   "sonido": {
+    "musica": "cierre · bajo → presente · -41.5 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s06.p4": {
+   "sonido": {
+    "musica": "cierre · bajo → presente · -41.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: sello 0.35 a 96.6 s de la escena; monedas 0.2 a 97.7 s de la escena"
+   }
+  },
+  "s06.p5": {
+   "sonido": {
+    "musica": "cierre · presente · -43.1 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: sello 0.4 a 108.0 s de la escena"
+   }
+  },
+  "s07.p1": {
+   "sonido": {
+    "musica": "cierre → rebelión · bajo → presente · -41.6 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s07.p2": {
+   "sonido": {
+    "musica": "rebelión · protagonista · -37.8 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s07.p3": {
+   "sonido": {
+    "musica": "rebelión · presente · -43.1 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s07.p4": {
+   "sonido": {
+    "musica": "rebelión → ep2-recorrido · bajo → presente · -41.4 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "golpe grave de la rebelión hacia «el mayor millonario de la república» (ep. 746,4 s)"
+   }
+  },
+  "s07.p5": {
+   "sonido": {
+    "musica": "ep2-recorrido · protagonista · -40.4 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: carpeta 0.45 a 90.2 s de la escena"
+   }
+  },
+  "s08.p1": {
+   "sonido": {
+    "musica": "ep2-recorrido → respiro · presente → bajo · -41.6 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s08.p2": {
+   "sonido": {
+    "musica": "respiro · presente · -42.1 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s08.p3": {
+   "sonido": {
+    "musica": "respiro → golpe · bajo · -43.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s08.p4": {
+   "sonido": {
+    "musica": "golpe · presente · -42.7 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s08.p5": {
+   "sonido": {
+    "musica": "golpe · presente · -39.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "golpe (su comienzo) sobre «papel que valía unos cinco»"
+   }
+  },
+  "s08.p6": {
+   "sonido": {
+    "musica": "la deuda · presente · -41.0 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s09.p1": {
+   "sonido": {
+    "musica": "la deuda · presente · -38.6 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s09.p2": {
+   "sonido": {
+    "musica": "la deuda → aprender a medir · bajo · -42.0 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s09.p3": {
+   "sonido": {
+    "musica": "aprender a medir · presente · -42.5 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s09.p4": {
+   "sonido": {
+    "musica": "aprender a medir → rebelión · bajo · -41.5 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   }
+  },
+  "s09.p5": {
+   "sonido": {
+    "musica": "rebelión · presente · -45.0 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: sello 0.45 a 114.9 s de la escena"
+   }
+  },
+  "s09.p6": {
+   "sonido": {
+    "musica": "rebelión · bajo · -41.7 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: sello 0.45 a 120.5 s de la escena; sello 0.45 a 130.2 s de la escena; sello 0.45 a 135.2 s de la escena"
+   }
+  },
+  "s09.p7": {
+   "sonido": {
+    "musica": "rebelión → cierre · presente · -39.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: sello 0.4 a 151.2 s de la escena"
+   }
+  },
+  "s09.p8": {
+   "sonido": {
+    "musica": "cierre · presente · -42.1 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "chacona cansada: entra en el eco «¿cuán endeudado nace…?»"
+   }
+  },
+  "s09.p9": {
+   "sonido": {
+    "musica": "tema · protagonista · -41.3 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "bordón grave del cierre junto a «Próximo episodio»; el tema del canal llena la tarjeta (ep. 1065,1 s)"
+   }
+  }
+ }
+}

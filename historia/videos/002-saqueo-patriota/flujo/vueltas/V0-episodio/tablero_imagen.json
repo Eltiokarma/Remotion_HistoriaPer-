@@ -1,0 +1,310 @@
+{
+ "columna": "imagen",
+ "filas": {
+  "s00.p1": {
+   "afirma": "Londres 1822: contrato, monedas y casa bancaria; la voz da fecha y 75 por cada 100 (ficha, sin cara inventada).",
+   "estado": "existe",
+   "pieza": "casa-bancaria-noche; obj-22-contrato-emprestito; obj-12-monedas; gato-sigilo"
+  },
+  "s00.p2": {
+   "afirma": "La pregunta central se queda con el mapa de apertura y la mascota, sin dato nuevo en imagen.",
+   "estado": "existe",
+   "pieza": "apertura_mapa Natural Earth; mascota chistera-moneda"
+  },
+  "s00.p3": {
+   "afirma": "Lima: el Estado se queda con haciendas de realistas; solo recortes genéricos, sin retrato de persona real.",
+   "estado": "existe",
+   "pieza": "valle-costa-central; hacienda-portada-capilla; medallon-garcia-del-rio-v2; medallon-san-martin"
+  },
+  "s00.p4": {
+   "afirma": "Mitad llega, 1826 deja de pagar: monedas y contrato; Quiroz (Ep. 1) solo como medallón de autor.",
+   "estado": "existe",
+   "pieza": "obj-12-monedas; medallon-quiroz-b (Ep. 1)"
+  },
+  "s01.p1": {
+   "afirma": "Transición a 1820: papeles de deuda y mascota, nada nuevo que explicar.",
+   "estado": "existe",
+   "pieza": "papeles-deuda; mascota galleta"
+  },
+  "s01.p2": {
+   "afirma": "San Martín desembarca en 1820 con ejército de Chile: bahía desierta, transporte de tropas y medallón; bandera chilena 1817 es dudosa.",
+   "estado": "rehacer",
+   "pieza": "bahia-desierta-costa-sur; transporte-tropas-1820; medallon-san-martin; chilena-1817"
+  },
+  "s01.p3": {
+   "afirma": "Pezuela depuesto por La Serna en 1821: piezas del Ep. 1; el cartel dice más que la imagen, sin cara nueva.",
+   "estado": "existe",
+   "pieza": "EP1/PEZUELA; EP1/LASERNA; lima-desde-rimac"
+  },
+  "s01.p4": {
+   "afirma": "Erario en ruinas y préstamos del virreinato: papeles de deuda, sin imagen propia del erario.",
+   "estado": "existe",
+   "pieza": "papeles-deuda; lima-desde-rimac"
+  },
+  "s01.p5": {
+   "afirma": "Dos deudas, adentro y afuera: flechas y fichas programadas; imagen de apoyo existente.",
+   "estado": "existe",
+   "pieza": "papeles-deuda; bandera chilena/británica programada"
+  },
+  "s01.p6": {
+   "afirma": "Deuda heredada de la colonia: pieza de texto con cifra; sin imagen nueva que sustentar.",
+   "estado": "existe",
+   "pieza": "papeles-deuda"
+  },
+  "s01.p7": {
+   "afirma": "Siete millones más de reclamos: texto y papeles; sin imagen propia.",
+   "estado": "existe",
+   "pieza": "papeles-deuda"
+  },
+  "s01.p8": {
+   "afirma": "Cierre de escena con las dos deudas: tablero acumulado de flechas; imagen existente.",
+   "estado": "existe",
+   "pieza": "papeles-deuda; flechas programadas"
+  },
+  "s02.p1": {
+   "afirma": "Tres preguntas por jefe (qué hizo, cuánto, qué le pasó): fichas; sin cara nueva.",
+   "estado": "existe",
+   "pieza": "sello-lacre; barras-plata-apiladas"
+  },
+  "s02.p2": {
+   "afirma": "San Martín y Monteagudo expropian: busto de Monteagudo sale de retrato póstumo y discutido; vecinos de espaldas (sin cara).",
+   "estado": "rehacer",
+   "pieza": "medallon-monteagudo + busto v7; vecino-protesta-1822; medallon-san-martin"
+  },
+  "s02.p3": {
+   "afirma": "Secuestro de haciendas y casas, unos dos millones de pesos: cinco recortes genéricos de hacienda.",
+   "estado": "existe",
+   "pieza": "hacienda-cana-trapiche; hacienda-vina-lagar; huerta-acequia-tapial; casona-lima-balcon-cajon; obj-61-letrero-se-vende"
+  },
+  "s02.p4": {
+   "afirma": "Venta difícil de lo secuestrado: letrero y haciendas; sin imagen del resultado que dice la voz.",
+   "estado": "existe",
+   "pieza": "obj-61-letrero-se-vende; casona-lima-balcon-cajon"
+  },
+  "s02.p5": {
+   "afirma": "Cuenta final: dueño pierde, Estado no cobra, oficial se queda: recortes y oficial de espaldas.",
+   "estado": "existe",
+   "pieza": "oficial-reclama; hacienda-portada-capilla"
+  },
+  "s02.p6": {
+   "afirma": "Echenique premiado con hacienda: el busto muestra al hombre maduro de 1851, no al oficial de 1821.",
+   "estado": "rehacer",
+   "pieza": "medallon-echenique + busto v7; hacienda-portada-capilla"
+  },
+  "s02.p7": {
+   "afirma": "Cochrane se cobra con la plata del Estado: silueta sin cara (retrato sin licencia) y fragata con bandera chilena dudosa.",
+   "estado": "rehacer",
+   "pieza": "medallon-silueta-cochrane; fragata-escuadra-chilena; barras-plata-apiladas; chilena-1817"
+  },
+  "s02.p8": {
+   "afirma": "Palabra clave saqueo patriota: sin imagen nueva.",
+   "estado": "existe",
+   "pieza": "sello-lacre"
+  },
+  "s03.p1": {
+   "afirma": "Cónsul de EE. UU. 1824 llama invasores a los libertadores: bandera española 1785 y Real Felipe; sin retrato del cónsul.",
+   "estado": "existe",
+   "pieza": "real-felipe-desde-mar; espanola-guerra-1785; obj-49-caliz-candelero"
+  },
+  "s03.p2": {
+   "afirma": "Bolívar confisca igual: busto con gestos; el reloj del gesto ansioso es de la imagen, no del libro.",
+   "estado": "existe",
+   "pieza": "medallon-bolivar + busto v7; mano-cierra-cofre"
+  },
+  "s03.p3": {
+   "afirma": "Reclamo convertido en billete del gobierno o recibo: tres piezas de expediente existentes.",
+   "estado": "existe",
+   "pieza": "billete-gobierno; recibo-prestamo-forzoso; papeles-deuda"
+  },
+  "s03.p4": {
+   "afirma": "Tapar el saqueo con deuda pública: Tudor como testigo con retrato póstumo (Sully, PD); bien sustentado.",
+   "estado": "existe",
+   "pieza": "medallon-tudor + busto v7; papeles-deuda"
+  },
+  "s03.p5": {
+   "afirma": "Cierre: lo tomado se volvió deuda: papeles de deuda y billete.",
+   "estado": "existe",
+   "pieza": "papeles-deuda; billete-gobierno"
+  },
+  "s04.p1": {
+   "afirma": "Londres 1822, Paroissien y La Fuente envian a Kinder: calle con lluvia, Támesis, retratos de licencia no cotejada.",
+   "estado": "rehacer",
+   "pieza": "city-calle-lluvia; city-tamesis-1822; medallon-paroissien-v2; medallon-la-fuente-1825; silueta-civil-chistera (Kinder)"
+  },
+  "s04.p2": {
+   "afirma": "Bono, precio sobre cien: bono viejo 1822 y paquebote; Kinder como silueta.",
+   "estado": "existe",
+   "pieza": "bono-viejo-1822; paquebote-1822; caballero-compra-bono"
+  },
+  "s04.p3": {
+   "afirma": "Abogado de la Corona británica: se usa placeholder de periódico; faltan montar las siluetas v8 del abogado.",
+   "estado": "rehacer",
+   "pieza": "obj-11-pagina-periodico (placeholder); v8/medallon-silueta-abogado-corona-*"
+  },
+  "s04.p4": {
+   "afirma": "Paroissien negocia a la vez con Kinder: puros como utilería; tratos impropios solo por la voz (Quiroz).",
+   "estado": "existe",
+   "pieza": "medallon-paroissien-v2 + busto v7; silueta Kinder; puros"
+  },
+  "s04.p5": {
+   "afirma": "Riva-Agüero y los cien mil pesos: retrato PD; recorte Lincoln's Sun v8 existe sin montar.",
+   "estado": "existe",
+   "pieza": "medallon-riva-aguero; v8/recorte-lincolns-sun-1823 (sin montar)"
+  },
+  "s05.p1": {
+   "afirma": "Segundo préstamo 1825 con Robertson y comisión del 2 %: silueta sin cara y monedas.",
+   "estado": "existe",
+   "pieza": "silueta-robertson; obj-12-monedas; casa-bancaria-noche"
+  },
+  "s05.p2": {
+   "afirma": "Kinder no entregó el dinero: texto del acta sin ver en la animatic; imagen de monedas existente.",
+   "estado": "existe",
+   "pieza": "obj-12-monedas; libro-londres-1826 (sustituto en R2, sin montar)"
+  },
+  "s05.p3": {
+   "afirma": "Caída de la bolsa de Londres 1825 y bonos a 30: no hay imagen de bolsa; falta fuente.",
+   "estado": "falta",
+   "pieza": "lista-de-precios-bolsa; royal-exchange (sin fuente)"
+  },
+  "s05.p4": {
+   "afirma": "Diplomáticos sin sueldo, acreedores del Estado: corredor y patio; Olmedo solo como ficha sin foto.",
+   "estado": "existe",
+   "pieza": "corredor-desplome; city-patio-corredores; v8/olmedo-escribe (sin montar)"
+  },
+  "s05.p5": {
+   "afirma": "Deuda de 1,8 millones de libras: texto y monedas; sin imagen nueva.",
+   "estado": "existe",
+   "pieza": "obj-12-monedas"
+  },
+  "s05.p6": {
+   "afirma": "Pregunta de enlace: casa bancaria y mascota; sin dato nuevo.",
+   "estado": "existe",
+   "pieza": "casa-bancaria-noche; mascota sorprendido"
+  },
+  "s06.p1": {
+   "afirma": "Cónsul británico cuenta la plata que sale por mar: fragata de popa de noche y barcos británicos sin pabellón (falta fuente del pabellón).",
+   "estado": "existe",
+   "pieza": "fragata-de-popa-noche; mar-franja-mosaico; bergantin/corbeta/fragata-guerra-britanica"
+  },
+  "s06.p2": {
+   "afirma": "Contrabando de plata piña sin sellar: recortes de plata y recua; ciclos con 1-IoU 0,16 y 0,18.",
+   "estado": "existe",
+   "pieza": "plata-pina-cono; arriero-camina; recua-plata-pina; mano-recibe-monedas"
+  },
+  "s06.p3": {
+   "afirma": "Witt y el despacho de 60 000 dólares para Gibbs: ficha sin foto; siluetas v8 de Witt sin montar.",
+   "estado": "existe",
+   "pieza": "obj-53-bote-remos; fondo-callao-noche; silueta Witt v7 (sin montar)"
+  },
+  "s06.p4": {
+   "afirma": "La Fuente prefecto protege contrabando: medallón 1825 y utilería (cadena, lentes, reloj) con página Q 142-143.",
+   "estado": "existe",
+   "pieza": "medallon-la-fuente-1825; la-fuente-manoso; red-pescado-sin-nudo; arequipa-volcan-camino"
+  },
+  "s06.p5": {
+   "afirma": "Cierre: plata sale por mar protegida: banderas EE. UU. 1822-36 y Francia blanca respaldadas.",
+   "estado": "existe",
+   "pieza": "estados-unidos 24 estrellas; francesa-blanca; mercante-tres-palos"
+  },
+  "s07.p1": {
+   "afirma": "Guano, abono de aves marinas: islas y aves existentes; saco-de-guano y obj-60 sin montar.",
+   "estado": "existe",
+   "pieza": "islas-guaneras; piquero/pelicano/guanay; obj-54-frasco-laboratorio; saco-guano (sin montar)"
+  },
+  "s07.p2": {
+   "afirma": "Contrato de 1840 con Gamarra y Castilla: bustos PD (Gamarra, Castilla) con gestos; sin cara inventada.",
+   "estado": "existe",
+   "pieza": "medallon-gamarra; medallon-castilla; sobre-apreton"
+  },
+  "s07.p3": {
+   "afirma": "Ganancia neta de al menos 50 % en Inglaterra: ficha del diplomático; barco guanero.",
+   "estado": "existe",
+   "pieza": "barco-guanero-1840; mano-recibe-monedas"
+  },
+  "s07.p4": {
+   "afirma": "Sobornos: Vidal, Fonseca y Pickett; fajo de billetes verdes dice billetes donde la fuente dice generosas ofertas de dinero.",
+   "estado": "rehacer",
+   "pieza": "medallon-vidal; silueta-fonseca; silueta-pickett; obj-51-fajo-billetes"
+  },
+  "s07.p5": {
+   "afirma": "Cierre: primer contrato a un antiguo socio del banquero: sobre y mascota sorprendida.",
+   "estado": "existe",
+   "pieza": "sobre-apreton; mascota M7 sorpresa"
+  },
+  "s08.p1": {
+   "afirma": "Consignatarias venden guano afuera: barco guanero y papeles; mesa de expediente.",
+   "estado": "existe",
+   "pieza": "barco-guanero-1840; fondo-mesa-expediente; papeles-deuda"
+  },
+  "s08.p2": {
+   "afirma": "Adelantos al 1 % mensual, 12 % anual: texto y mascota; imagen existente.",
+   "estado": "existe",
+   "pieza": "papeles-deuda; mascota moneda"
+  },
+  "s08.p3": {
+   "afirma": "Gibbs el consignatario mayor desde 1842: ficha de la casa, sin imagen propia.",
+   "estado": "existe",
+   "pieza": "papeles-deuda; islas-guaneras"
+  },
+  "s08.p4": {
+   "afirma": "Quien vende lleva cuentas y presta: mascota con papel; sin imagen nueva.",
+   "estado": "existe",
+   "pieza": "mesa-expediente; mascota mira-papel"
+  },
+  "s08.p5": {
+   "afirma": "Una cuarta parte pagada con papeles de deuda: los dos sombreros son tiras de texto; piezas v8 de sombreros existen sin montar.",
+   "estado": "existe",
+   "pieza": "v8/sombrero-papel-grande/chico (sin montar); medallon-clay"
+  },
+  "s08.p6": {
+   "afirma": "Cierre: guano gastado antes de venderse: papeles y mascotas.",
+   "estado": "existe",
+   "pieza": "papeles-deuda; mascota papel-pico"
+  },
+  "s09.p1": {
+   "afirma": "Dos comisionados arreglan en 1849: Osma y Barreda, con identidad de Osma sin verificar; Rivero queda sin imagen.",
+   "estado": "rehacer",
+   "pieza": "medallon-osma; silueta-barreda; casa-bancaria-vacia; silueta-rivero (sin montar)"
+  },
+  "s09.p2": {
+   "afirma": "Canje de bonos viejos por nuevos: bono 1822, 1825 y nuevo 1849 existentes.",
+   "estado": "existe",
+   "pieza": "bono-viejo-1822; bono-viejo-1825; bono-nuevo-1849"
+  },
+  "s09.p3": {
+   "afirma": "Comisión del medio por ciento con Gibbs: texto y papeles; sin cara.",
+   "estado": "existe",
+   "pieza": "papeles-deuda; billete-gobierno"
+  },
+  "s09.p4": {
+   "afirma": "Costo de la corrupción frente al gasto: gráfico programado; sin imagen propia.",
+   "estado": "existe",
+   "pieza": "fondo-mesa-historiador; papeles-deuda"
+  },
+  "s09.p5": {
+   "afirma": "Juicio contra Kinder, un mal mayor: papeles de deuda; sin imagen nueva.",
+   "estado": "existe",
+   "pieza": "papeles-deuda; moneda-plata"
+  },
+  "s09.p6": {
+   "afirma": "La Fuente destituido en 1831 y sospecha de 23 000 dólares en 1843: se usa foto de anciano; debe usar medallón de 1825.",
+   "estado": "rehacer",
+   "pieza": "medallon-la-fuente (foto vejez, Courret); alternativa medallon-la-fuente-1825"
+  },
+  "s09.p7": {
+   "afirma": "La Mar devuelve su hacienda: retrato por foto 2012 CC BY-SA y viña estándar en lugar de Ocucaje.",
+   "estado": "rehacer",
+   "pieza": "medallon-la-mar; hacienda-vina-lagar (sustituto)"
+  },
+  "s09.p8": {
+   "afirma": "Cierre con ley de 1850 y tarjeta Echenique 13 800 pesos en vales (Q p. 176): documento v9 genérico, encabezado sin verificar.",
+   "estado": "rehacer",
+   "pieza": "v9/ley-1850-documento; gato y cuervo v9 (ciclos sin probar en episodio)"
+  },
+  "s09.p9": {
+   "afirma": "Aviso del próximo episodio: sin imagen propia.",
+   "estado": "existe",
+   "pieza": "mascota vuela; casa-bancaria-vacia"
+  }
+ }
+}
