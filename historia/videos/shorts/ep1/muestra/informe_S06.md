@@ -75,13 +75,13 @@ límite ±15).
 
 | Qué | Valor | Tipo |
 |---|---|---|
-| Duración del MP4 (ffprobe) | DURACION | medido |
+| Duración del MP4 (ffprobe) | 105,045 s (formato); vídeo 3151 cuadros a 30/1, h264 1080 × 1920; audio AAC | medido |
 | Cuadros / fps | 3151 / 30 | medido (composición) |
-| Sonoridad integrada (ebur128) | LUFS_I | medido |
-| Pico verdadero | TP | medido |
-| LRA | LRA | medido |
-| Tiempo de render (4 hilos, `date +%s`) | RENDER | medido (contenedor de la nube, no la laptop) |
-| Peso del MP4 | PESO | medido |
+| Sonoridad integrada (ebur128) | −16,0 LUFS (la meta de la dirección §7, −14 ± 1, está en [VERIFICAR]; la voz manda a −16, CLAUDE §6) | medido |
+| Pico verdadero | −2,8 dBFS (pico de muestra de `ebur128=peak=true`; ≤ −1) | medido |
+| 5,3 LU | LRA | medido |
+| Tiempo de render (4 hilos, `date +%s`) | 191 s (render completo, `npx remotion render`, 4 hilos de `remotion.config.ts`); un primer intento cayó a los 182 s (ver abajo) | medido (contenedor de la nube, no la laptop) |
+| Peso del MP4 | 19,5 MB | medido |
 | Voz | 84,50 s de frases (80,5 % de 105,03 s); 92,07 s con los aires de cada toma | medido (banco) |
 | Beats atados a palabra vs. whisper | desvío máx. 0,6 cuadros | medido |
 | Pan (2523 px, 180 cuadros, `solemne`) | media 420 px/s · **pico 1201 px/s** (40 px/cuadro) · 22 cuadros sobre 1000 px/s | medido (curva exacta del peso) |
@@ -92,7 +92,13 @@ límite ±15).
 | Ambientes 07, 08, 13 | −30,4 / −30,3 / −30,4 LUFS → 0, 0 y −12 dB (tono a −42) | medido |
 | Efectos (LUFS medido → ganancia) | mercurio −22,2 → −9,8 · punzón −17,0 → −17 · traba −18,3 → −15,7 · tachón −16,0 → −18 · lápiz −19,3 → −16,7 | medido |
 | Música: nivel de las piezas | −38 a −40 LUFS (primeros 20 s) | medido |
+| Tramos del MP4 (ebur128 por tramo) | pausa de la piña (36,6–38,9 s) −29,9 LUFS · voz (70–76 s) −16,0 · empalme de la música (72–74 s) −17,0 · rúbrica (103–104,9 s) −31,9 | medido |
 | Contraste, daltonismo, teléfono | — | desconocido (no medido) |
+
+**El primer render falló** en la mezcla de audio: Remotion escribe la curva de volumen de cada pista como un `if(between(t…))`
+anidado por cada valor distinto, y ffmpeg rechazó la expresión de una de las rampas largas («Missing ')' or too many args»).
+`Banda.tsx` escalona ahora las curvas de música y ambientes a 1 dB (y < −50 dB = silencio); el segundo render salió limpio. Sirve
+para los otros diez shorts: una curva de nivel larga y continua no se puede pasar tal cual.
 
 ## 4. La música: `ep2-recorrido_v1`
 

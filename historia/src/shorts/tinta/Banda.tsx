@@ -4,6 +4,12 @@ import { ambiente as rutaAmbiente, sfx as rutaSfx } from '../../estilo/recursos'
 import type { FojaData, PuntoNivel } from './tipos';
 
 const db = (v: number) => (v <= -90 ? 0 : Math.pow(10, v / 20));
+/**
+ * Remotion pasa la curva de volumen a ffmpeg como un `if(between(t…))` anidado por cada valor distinto, y ffmpeg no lo
+ * acepta pasado cierto anidamiento (falló el primer render de S6 con las rampas de ambiente y música). Las curvas largas se
+ * escalonan a 1 dB (inaudible en rampas de ≥ 6 cuadros) y lo que queda bajo −50 dB es silencio.
+ */
+const escalon = (v: number) => (v < 0.00316 ? 0 : Math.pow(10, Math.round(20 * Math.log10(v)) / 20));
 const FADE_VOZ = 4; // la toma se corta en el aire entre frases: el fundido solo evita el chasquido
 const FADE_VOZ_SALE = 6; // §6: nada termina en seco
 
@@ -54,7 +60,7 @@ export const Banda: React.FC<{ data: FojaData }> = ({ data }) => {
               volume={(f) => {
                 const c = m.en_c + f;
                 const bordes = Math.min(1, m.entra_c ? f / m.entra_c : 1, m.sale_c ? (largo - f) / m.sale_c : 1);
-                return Math.max(0, db(m.ganancia_db + nivel(data.nivel_musica, c)) * bordes);
+                return escalon(Math.max(0, db(m.ganancia_db + nivel(data.nivel_musica, c)) * bordes));
               }} />
           </Sequence>
         );
@@ -76,7 +82,7 @@ export const Banda: React.FC<{ data: FojaData }> = ({ data }) => {
           <Sequence key={a.nombre} from={desde} durationInFrames={Math.max(1, hasta - desde)} layout="none" name={`ambiente ${a.nombre}`}>
             <Audio src={rutaAmbiente(a.nombre)} loop volume={(f) => {
               const c = desde + f;
-              return Math.max(0, db(nivel(a.puntos, c)) * (1 - (1 - db(a.duck_db)) * habla(c)));
+              return escalon(Math.max(0, db(nivel(a.puntos, c)) * (1 - (1 - db(a.duck_db)) * habla(c))));
             }} />
           </Sequence>
         );

@@ -32,6 +32,7 @@ Actualizado: **2026-12-11**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 - `e2-arco-guiones` Guiones del Prólogo (puente) y de los episodios 1 a 4, escritos con escribidor-escribano y diseno-y-animacion y revisados por el Escribano: Espera las decisiones de Gerson: recortes propuestos por el Escribano en cada episodio (el Ep. 3 tiene fe; los Ep. 1, 2 y 4 la tienen al aplicar los recortes) y las frases que son inferencia nuestra. Después: adaptar narracion_construir.py y storyboard a los guiones v2 y regenerar la voz.
 - `serie-biblioteca-referencias-r2-20261204` Biblioteca R2 completa para la nueva tanda de recursos: La descarga íntegra requiere una conexión de nube con acceso de lectura a historia-recursos.
 - `sh-construir` Construir, renderizar y auditar los 9 shorts: Revisión de Gerson (silencio en sh04–sh09, rojo de sh09, etc.)
+- `sh-ep1` Rehacer los shorts del Ep. 1 (1–2 min): dirección con la mesa de skills, guiones, un short de muestra: Revisión de la muestra S6 por Karma/Gerson
 
 ## Vista temporal
 
@@ -1168,11 +1169,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Bloqueo: Revisión de Gerson (silencio en sh04–sh09, rojo de sh09, etc.)
   - Evidencia: [shorts/arbitraje_visual_2026-12-11.md](historia/videos/shorts/arbitraje_visual_2026-12-11.md) · [shorts/auditoria_visual_imagen_2026-12-11.md](historia/videos/shorts/auditoria_visual_imagen_2026-12-11.md) · [shorts/auditoria_visual_ensenar_2026-12-11.md](historia/videos/shorts/auditoria_visual_ensenar_2026-12-11.md) · [shorts/auditoria_visual_sonido_2026-12-11.md](historia/videos/shorts/auditoria_visual_sonido_2026-12-11.md)
 - [ ] **Rehacer los shorts del Ep. 1 (1–2 min): dirección con la mesa de skills, guiones, un short de muestra** `sh-ep1` — 🔄 en curso
-  - Entregable: Pedido de Karma (2026-12-11): animación con código, flechas, imágenes de R2, dibujos SVG supervisados, sin audio nuevo; los skills se revisan en dos rondas cruzadas (PROTOCOLO_MESA.md). Dirección v2 arbitrada; falta la aprobación de Dirección y Diseño y animación, los guiones y el short de muestra.
+  - Entregable: Pedido de Karma (2026-12-11): animación con código, flechas, imágenes de R2, dibujos SVG supervisados, sin audio nuevo; los skills se revisan en dos rondas cruzadas (PROTOCOLO_MESA.md). Dirección v2 aprobada; guiones v2 arbitrados (76 cambios); muestra S6 renderizada (105 s, −16,0 LUFS), esperando la revisión de Karma antes de construir los otros diez.
   - Depende de: `sh-construir`
   - Prevista: — · Real: 2026-12-11 → …
-  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Evidencia: [ep1/PROTOCOLO_MESA.md](historia/videos/shorts/ep1/PROTOCOLO_MESA.md) · [ep1/mapa_contenido.md](historia/videos/shorts/ep1/mapa_contenido.md) · [ep1/direccion_v2.md](historia/videos/shorts/ep1/direccion_v2.md) · [mesa/](historia/videos/shorts/ep1/mesa/)
+  - Tiempo: H ¿? · A ¿? · R 191 s en contenedor · tokens ¿?
+  - Bloqueo: Revisión de la muestra S6 por Karma/Gerson
+  - Evidencia: [ep1/PROTOCOLO_MESA.md](historia/videos/shorts/ep1/PROTOCOLO_MESA.md) · [ep1/mapa_contenido.md](historia/videos/shorts/ep1/mapa_contenido.md) · [ep1/direccion_v2.md](historia/videos/shorts/ep1/direccion_v2.md) · [mesa/](historia/videos/shorts/ep1/mesa/) · [mesa/guion_arbitraje.md](historia/videos/shorts/ep1/mesa/guion_arbitraje.md) · [v2/](historia/videos/shorts/ep1/guiones/v2/) · [muestra/informe_S06.md](historia/videos/shorts/ep1/muestra/informe_S06.md) · [tinta/](historia/src/shorts/tinta/)
 
 ## Máquinas
 

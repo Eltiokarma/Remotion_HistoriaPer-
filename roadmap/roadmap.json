@@ -4165,7 +4165,7 @@
       "id": "sh-ep1",
       "fase": "sh",
       "titulo": "Rehacer los shorts del Ep. 1 (1–2 min): dirección con la mesa de skills, guiones, un short de muestra",
-      "entregable": "Pedido de Karma (2026-12-11): animación con código, flechas, imágenes de R2, dibujos SVG supervisados, sin audio nuevo; los skills se revisan en dos rondas cruzadas (PROTOCOLO_MESA.md). Dirección v2 arbitrada; falta la aprobación de Dirección y Diseño y animación, los guiones y el short de muestra.",
+      "entregable": "Pedido de Karma (2026-12-11): animación con código, flechas, imágenes de R2, dibujos SVG supervisados, sin audio nuevo; los skills se revisan en dos rondas cruzadas (PROTOCOLO_MESA.md). Dirección v2 aprobada; guiones v2 arbitrados (76 cambios); muestra S6 renderizada (105 s, −16,0 LUFS), esperando la revisión de Karma antes de construir los otros diez.",
       "estado": "en_curso",
       "depende_de": [
         "sh-construir"
@@ -4175,17 +4175,21 @@
         "inicio": "2026-12-11",
         "fin": null
       },
-      "bloqueo": null,
+      "bloqueo": "Revisión de la muestra S6 por Karma/Gerson",
       "evidencia": [
         "historia/videos/shorts/ep1/PROTOCOLO_MESA.md",
         "historia/videos/shorts/ep1/mapa_contenido.md",
         "historia/videos/shorts/ep1/direccion_v2.md",
-        "historia/videos/shorts/ep1/mesa/"
+        "historia/videos/shorts/ep1/mesa/",
+        "historia/videos/shorts/ep1/mesa/guion_arbitraje.md",
+        "historia/videos/shorts/ep1/guiones/v2/",
+        "historia/videos/shorts/ep1/muestra/informe_S06.md",
+        "historia/src/shorts/tinta/"
       ],
       "tiempo": {
         "humano_min": null,
         "agente": null,
-        "render_s": null,
+        "render_s": 191,
         "maquina": "contenedor"
       }
     }
