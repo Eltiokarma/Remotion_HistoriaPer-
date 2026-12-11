@@ -22,7 +22,7 @@
    no se paga en la voz) y **s06** (el dato no se pesa). Detalle en §3.
 3. **El cierre:** responde la pregunta **a medias**. Estructura del eco: bien. Contenido: la base de «casi el doble de lo que le prestaron» se confunde
    con «la mitad» del gancho (G5), «la otra pila» es palabra de producción (G19) y la respuesta de adentro no lleva cifra. Detalle en §4.
-4. **Propuesta v8:** 7 cambios de frase y 3 preguntas para Gerson (`propuesta_v8.md`). Suman ≈ +20 s (17:35 → ≈ 17:55 de voz medida). Nada borra una línea aprobada.
+4. **Propuesta v8:** 7 cambios de frase y 3 preguntas para Gerson (`propuesta_v8.md`). Suman ≈ +19 s (17:35 → ≈ 17:54 de voz medida). Nada borra una línea aprobada.
 
 ## 2. Notas (formato de la plantilla)
 

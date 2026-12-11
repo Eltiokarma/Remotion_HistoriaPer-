@@ -1,0 +1,495 @@
+{
+ "columna": "texto_taller",
+ "episodio": "002-saqueo-patriota",
+ "vuelta": "V0-episodio",
+ "filas": {
+  "s00.p1": {
+   "acto": 1,
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Hecho duro con dato que se pesa (75 de 100) antes del marco; Q, p. 138, n. 25."
+   }
+  },
+  "s00.p2": {
+   "acto": 1,
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Pregunta central a 12,5–15,6 s de voz; margen de 2,5 s sobre los 15 s. Gerson 4-dic."
+   }
+  },
+  "s00.p3": {
+   "acto": 1,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Lado de adentro, con la cita textual en pantalla; paráfrasis sin comillas (Q, p. 130)."
+   }
+  },
+  "s00.p4": {
+   "acto": 1,
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Cierra el gancho con «la mitad» (Q, p. 139) y el impago; deja pendiente el cómo, que pagan s04 y s05."
+   }
+  },
+  "s01.p1": {
+   "acto": 1,
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Retorno hacia atrás: «empieza dos años antes» promete la historia del contrato."
+   }
+  },
+  "s01.p2": {
+   "acto": 1,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": true,
+    "por_que": "Frase de manual de independencia; sirve para otro país; la voz no deja ver nada (falla folleto e imagen)."
+   }
+  },
+  "s01.p3": {
+   "acto": 1,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": true,
+    "por_que": "60 palabras de cronología (inventario) y primera remisión al Ep. 1 (G15)."
+   }
+  },
+  "s01.p4": {
+   "acto": 1,
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": false,
+    "por_que": "Giro del acto 1: la caja ya estaba en ruinas antes de San Martín (Q, p. 129); «Y una guerra hay que pagarla» es la única frase mudable."
+   }
+  },
+  "s01.p5": {
+   "acto": 1,
+   "texto_taller": {
+    "funcion": "sentido",
+    "debil": true,
+    "por_que": "«De ahí salen las dos deudas» afirma una causa que el libro no da (G9); las definiciones son abstractas. Cambio 1."
+   }
+  },
+  "s01.p6": {
+   "acto": 1,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": true,
+    "por_que": "Cifra de 14 millones sin pesar y segunda remisión al Ep. 1 (G15)."
+   }
+  },
+  "s01.p7": {
+   "acto": 1,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Segunda cifra, corta, con 2 s de aire para leer los cuatro reclamos (Q, p. 135)."
+   }
+  },
+  "s01.p8": {
+   "acto": 1,
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": true,
+    "por_que": "Cierre del acto 1 no ganado: repite p5 y promete método (cierre tapado). Cambio 1; el cierre A aprobado no se toca."
+   }
+  },
+  "s02.p1": {
+   "acto": 2,
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Promete tres preguntas por acusado; ángulo del acto: tomar, no vender, premiar."
+   }
+  },
+  "s02.p2": {
+   "acto": 2,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Escena concreta (tesoros de iglesias, espías, obras inútiles; Q, p. 131)."
+   }
+  },
+  "s02.p3": {
+   "acto": 2,
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Nombra el mecanismo (secuestro) y da los dos millones (Q, p. 131); el dato se pesa en s03 (pregunta 3)."
+   }
+  },
+  "s02.p4": {
+   "acto": 2,
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": false,
+    "por_que": "Giro del acto 2: el secuestro hundió lo que quería vender (Q, p. 131)."
+   }
+  },
+  "s02.p5": {
+   "acto": 2,
+   "texto_taller": {
+    "funcion": "sentido",
+    "debil": false,
+    "por_que": "Tres pasos quietos (tomar, no vender, premiar); recapitula (G13)."
+   }
+  },
+  "s02.p6": {
+   "acto": 2,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Retorno con cambio: el premio del virrey pasa a hacienda; planta a Echenique para s09."
+   }
+  },
+  "s02.p7": {
+   "acto": 2,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": true,
+    "por_que": "La promesa de «¿cuánto dinero se llevó?» queda sin respuesta en la voz (Cochrane, sin monto, Q, p. 132). Cambio 2."
+   }
+  },
+  "s02.p8": {
+   "acto": 2,
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Cierre ganado: «el método tenía nombre» (p3) vuelve como título de Quiroz (Q, p. 130)."
+   }
+  },
+  "s03.p1": {
+   "acto": 2,
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Cita de Tudor (Q, p. 135): la voz de época que abre el acto."
+   }
+  },
+  "s03.p2": {
+   "acto": 2,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Enumeración con rumbo que termina en la ironía de la recompensa (Q, p. 133); el «millón» se puede pesar (pregunta 3)."
+   }
+  },
+  "s03.p3": {
+   "acto": 2,
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": false,
+    "por_que": "Giro: lo tomado se vuelve reclamo y billete sin respaldo (Q, p. 135)."
+   }
+  },
+  "s03.p4": {
+   "acto": 2,
+   "texto_taller": {
+    "funcion": "sentido",
+    "debil": false,
+    "por_que": "El único sentido grande del acto: tapar el saqueo con más deuda (Q, p. 136); silencio de 2 s."
+   }
+  },
+  "s03.p5": {
+   "acto": 2,
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Cierre ganado por lo que precede: «se volvió deuda»."
+   }
+  },
+  "s04.p1": {
+   "acto": 3,
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Puente «por eso» y vuelta a 1822 por el riel (Q, p. 136)."
+   }
+  },
+  "s04.p2": {
+   "acto": 3,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Define «bono» antes de usarlo (G2)."
+   }
+  },
+  "s04.p3": {
+   "acto": 3,
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": false,
+    "por_que": "El mecanismo: llegan 75, se deben 100 (Q, p. 138, n. 25); dato pesado con barras."
+   }
+  },
+  "s04.p4": {
+   "acto": 3,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Paroissien con negocios propios; «impropios e incompatibles con su misión» (Q, p. 137)."
+   }
+  },
+  "s04.p5": {
+   "acto": 3,
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Planta a La Fuente, acusador de Riva-Agüero, que se paga en s06 (Q, p. 138, n. 27)."
+   }
+  },
+  "s05.p1": {
+   "acto": 3,
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Segundo préstamo y la comisión del 2 % de Robertson (Q, p. 139)."
+   }
+  },
+  "s05.p2": {
+   "acto": 3,
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": false,
+    "por_que": "Giro del acto 3: «la mitad que vimos al principio» (Q, p. 139); retorno con cambio del gancho."
+   }
+  },
+  "s05.p3": {
+   "acto": 3,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Bolsa de Londres y bonos a treinta (Q, p. 136; p. 140, n. 30)."
+   }
+  },
+  "s05.p4": {
+   "acto": 3,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "«Esos diplomáticos… se enriquecieron» generaliza lo que Q dice de «los diplomáticos peruanos» (Q, p. 140; G10): lo decide el Escribano."
+   }
+  },
+  "s05.p5": {
+   "acto": 3,
+   "texto_taller": {
+    "funcion": "sentido",
+    "debil": false,
+    "por_que": "Recapitulación con cifra: ≈ 1,8 millones de libras sin pagar."
+   }
+  },
+  "s05.p6": {
+   "acto": 3,
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Cierre del acto 3 con la pregunta doble que pagan s07 y s09 (Q, p. 136: bolsa cerrada hasta fines de los cuarenta)."
+   }
+  },
+  "s06.p1": {
+   "acto": 4,
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": true,
+    "por_que": "Los 27 millones de dólares no se pesan y «una parte» no dice cuánta (Q, p. 142, n. 33)."
+   }
+  },
+  "s06.p2": {
+   "acto": 4,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Mecanismo en frases cortas; el paso del barco de guerra no tiene página propia (Escribano)."
+   }
+  },
+  "s06.p3": {
+   "acto": 4,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "La escena del episodio: Witt, 4 de julio de 1825, de noche (Q, p. 142, n. 33), con 6 s de silencio."
+   }
+  },
+  "s06.p4": {
+   "acto": 4,
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": false,
+    "por_que": "Retorno con cambio: La Fuente acusa a Riva-Agüero y protege el contrabando (Q, pp. 142–143)."
+   }
+  },
+  "s06.p5": {
+   "acto": 4,
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Recap sostenido por Q, p. 143 (prefectos en las redes)."
+   }
+  },
+  "s07.p1": {
+   "acto": 4,
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Respuesta aplazada de s05: lo que iba a pagar estaba en las islas (Q, p. 165)."
+   }
+  },
+  "s07.p2": {
+   "acto": 4,
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": true,
+    "por_que": "Giro del episodio (el socio de Kinder, Q, p. 154, n. 69; p. 165) y dato sin pesar: 90 000 pesos = 18 000 libras = 1/100 de la deuda. Cambio 3."
+   }
+  },
+  "s07.p3": {
+   "acto": 4,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Ganancia neta de al menos 50 % (Q, p. 165, n. 99); contrasta con los 90 000 pesos."
+   }
+  },
+  "s07.p4": {
+   "acto": 4,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Vidal y «el mayor millonario» (Q, p. 165, n. 102), con atribución."
+   }
+  },
+  "s07.p5": {
+   "acto": 4,
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Cierre ganado: «por fin con qué pagar» y el contrato va al socio de Kinder."
+   }
+  },
+  "s08.p1": {
+   "acto": 5,
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Mecanismo en cuatro frases: consignatario, comisión, gastos, adelantos (Q, p. 166)."
+   }
+  },
+  "s08.p2": {
+   "acto": 5,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Hasta 1 % mensual = 12 % anual, el doble del bono de Londres (Q, p. 166)."
+   }
+  },
+  "s08.p3": {
+   "acto": 5,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Retorno: la casa Gibbs, la de Witt (Q, p. 167; p. 142)."
+   }
+  },
+  "s08.p4": {
+   "acto": 5,
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": false,
+    "por_que": "Giro: el que vende lleva las cuentas y presta (Q, pp. 166–167)."
+   }
+  },
+  "s08.p5": {
+   "acto": 5,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "El dato pesado del episodio: de 100 pesos de guano, 25 en papel que vale unos 5 (Q, p. 167, n. 105)."
+   }
+  },
+  "s08.p6": {
+   "acto": 5,
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Cierre ganado: se gasta antes de venderse y el vendedor es el prestamista."
+   }
+  },
+  "s09.p1": {
+   "acto": 5,
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Planteo del último tramo; ya no afirma que arreglar fuera la condición para prestar (Q, p. 178)."
+   }
+  },
+  "s09.p2": {
+   "acto": 5,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": true,
+    "por_que": "«Casi el doble de lo prestado»: la base se oye como lo recibido (G5). Cambio 4."
+   }
+  },
+  "s09.p3": {
+   "acto": 5,
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": true,
+    "por_que": "Giro del acto 5 (Q, pp. 178–179) sin «entonces» que recapitule: la pregunta de s05.p6 no se paga en voz (G13). Cambio 5."
+   }
+  },
+  "s09.p4": {
+   "acto": 5,
+   "texto_taller": {
+    "funcion": "sentido",
+    "debil": false,
+    "por_que": "Balance del costo de la corrupción: 41 % y 139 % sobre el gasto (Q, p. 551, cuadro A.7); una sola base, con el aviso de los costos indirectos."
+   }
+  },
+  "s09.p5": {
+   "acto": 5,
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": true,
+    "por_que": "«¿Alguien pagó?» solo la responden los sellos de pantalla (G13). Cambio 6."
+   }
+  },
+  "s09.p6": {
+   "acto": 5,
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "La Fuente: sacado en 1831, vuelve y huye con 23 000 dólares (Q, p. 153; p. 158)."
+   }
+  },
+  "s09.p7": {
+   "acto": 5,
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": false,
+    "por_que": "«Hubo excepciones, pero pocas»: La Mar devuelve Ocucaje (Q, p. 146, n. 48)."
+   }
+  },
+  "s09.p8": {
+   "acto": 5,
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": true,
+    "por_que": "El eco: forma buena; base de «el doble» ambigua, «la otra pila» (G19) y respuesta y puente en un solo párrafo de 101 palabras. Preguntas 1 y 2; cambio 7."
+   }
+  },
+  "s09.p9": {
+   "acto": 5,
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Tarjeta del próximo episodio."
+   }
+  }
+ }
+}
