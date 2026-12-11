@@ -285,5 +285,161 @@
    155.3
   ],
   "f0_golpe_menos_resto_semitonos": -0.38
+ },
+ "jolines_narrador_a": {
+  "normalizacion": {
+   "entrada_LUFS": -25.1,
+   "ganancia_dB": 11.1,
+   "limitador": "alimiter techo -2,5 dBFS (solo picos)"
+  },
+  "dur_s": 28.53,
+  "LUFS": -16.1,
+  "LRA": 2.6,
+  "TP_dBFS": -2.5,
+  "habla_s": 28.32,
+  "inicio_s": 0.0,
+  "cola_s": 0.21,
+  "palabras_s": 2.75,
+  "palabras_s_golpe": 3.18,
+  "rms_golpe_menos_resto_db": -1.2000000476837158,
+  "pausas": [
+   [
+    2.62,
+    0.74,
+    "mina."
+   ],
+   [
+    5.28,
+    0.64,
+    "corona."
+   ],
+   [
+    7.18,
+    0.36,
+    "Ulloa,"
+   ],
+   [
+    10.0,
+    0.9,
+    "cuenta."
+   ],
+   [
+    12.42,
+    0.34,
+    "desviado,"
+   ],
+   [
+    13.44,
+    0.46,
+    "Quiroz,"
+   ],
+   [
+    17.76,
+    0.64,
+    "quinto."
+   ],
+   [
+    22.34,
+    0.64,
+    "contrabando."
+   ],
+   [
+    23.3,
+    0.32,
+    "Así,"
+   ],
+   [
+    24.92,
+    0.54,
+    "veces,"
+   ]
+  ],
+  "transcripcion": "El rey perdía dos veces en su propia mina. El mercurio era un monopolio de la corona. Pero, según Ulloa, los mineros de Huancavelica lo vendían por su cuenta. Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto. Y esa piña sin quintar era el medio preferido para pagar el contrabando. Así, el rey perdía dos veces, el quinto de la plata y el impuesto de la mercancía.",
+  "diferencias": [],
+  "coincidencia": 1.0,
+  "f0_mediana_hz": 108.1,
+  "f0_p10_p90_hz": [
+   83.3,
+   137.9
+  ],
+  "f0_golpe_menos_resto_semitonos": -1.69
+ },
+ "jolines_narrador_b": {
+  "normalizacion": {
+   "entrada_LUFS": -25.0,
+   "ganancia_dB": 10.8,
+   "limitador": "alimiter techo -2,5 dBFS (solo picos)"
+  },
+  "dur_s": 28.84,
+  "LUFS": -16.1,
+  "LRA": 3.0,
+  "TP_dBFS": -2.5,
+  "habla_s": 28.6,
+  "inicio_s": 0.0,
+  "cola_s": 0.24,
+  "palabras_s": 2.73,
+  "palabras_s_golpe": 3.09,
+  "rms_golpe_menos_resto_db": -1.2000000476837158,
+  "pausas": [
+   [
+    2.58,
+    0.76,
+    "mina."
+   ],
+   [
+    5.5,
+    0.7,
+    "corona."
+   ],
+   [
+    7.48,
+    0.34,
+    "Ulloa,"
+   ],
+   [
+    10.32,
+    0.7,
+    "cuenta."
+   ],
+   [
+    12.46,
+    0.3,
+    "desviado,"
+   ],
+   [
+    13.44,
+    0.46,
+    "Quiroz,"
+   ],
+   [
+    17.76,
+    0.64,
+    "quinto."
+   ],
+   [
+    22.38,
+    0.72,
+    "contrabando."
+   ],
+   [
+    23.42,
+    0.36,
+    "Así,"
+   ],
+   [
+    25.12,
+    0.54,
+    "veces."
+   ]
+  ],
+  "transcripcion": "El rey perdía dos veces en su propia mina. El mercurio era un monopolio de la corona. Pero, según Ulloa, los mineros de Huancavelica lo vendían por su cuenta. Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto. Y esa piña sin quintar era el medio preferido para pagar el contrabando. Así, el rey perdía dos veces. El quinto de la plata y el impuesto de la mercancía.",
+  "diferencias": [],
+  "coincidencia": 1.0,
+  "f0_mediana_hz": 107.4,
+  "f0_p10_p90_hz": [
+   85.1,
+   140.4
+  ],
+  "f0_golpe_menos_resto_semitonos": -1.37
  }
 }
