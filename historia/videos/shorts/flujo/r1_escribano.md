@@ -1,9 +1,7 @@
 # Flujo de los shorts · ronda 1 · silla del Escribano (revisión del texto)
 
-2026-12-11. Skill cargado: `escribidor-escribano` (secciones 5, 6, 9.5, 11, 13, 14 y 18). Leí `FLUJO_SHORTS.md`,
-`SKILLS_SHORTS.md`, `ep1/PROTOCOLO_MESA.md`, `ep1/muestra/informe_S06_v3.md`, `ep1/mesa/muestra2_arbitraje.md`,
-`ep1/auditoria/S06v3_estructura_motion.md`, `ep1/inventario/INVENTARIO.md` y mi auditoría anterior
-(`auditoria_guion_escribano_2026-12-11.md`).
+2026-12-11. Skill cargado: `escribidor-escribano` (secciones 5, 6, 9.5, 11, 13, 14 y 18). Leí los documentos del flujo, el informe y
+el arbitraje del S6 v3, las auditorías, el inventario y mi auditoría del guion v1.
 
 ## 1. Cómo trabaja de verdad este oficio
 
@@ -57,7 +55,8 @@ Entre vueltas no espero mi turno. Cuando el texto cambia, reviso solo las filas 
 
 **Sobre la voz provisional.** Desde mi silla, la condición es una: que se pueda reescribir. El banco congela las palabras
 y obliga a parchear con rótulos, que fue lo que falló. Sirve una TTS de la misma voz que la definitiva, para que el oído
-juzgue el compás real. El costo y la elección los decide sonido.
+juzgue el compás real; el canal ya lo prevé (`voz_provisional.txt`, CLAUDE §14: «primero la voz provisional y la
+escaleta; después las escenas»). El costo y la elección los decide sonido.
 
 ## 6. Cuándo debe ver Karma algo
 

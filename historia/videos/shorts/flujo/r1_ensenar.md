@@ -12,8 +12,8 @@ que falta sin notarlo». Se prueba un storyboard con 3–5 personas antes de pro
 
 ## 2. Por qué el flujo lineal falla en mi parte
 
-- **Me consultan sobre palabras, y lo que enseña es la relación palabra-imagen en el tiempo.** Contigüidad temporal (1,31,
-  8/8) y señalización solo se pueden juzgar con imagen y tiempos reales. En la fase 3 aprobé el S6 «sin ver una sola imagen»
+- **Me consultan sobre palabras; lo que enseña es palabra e imagen en el tiempo.** Contigüidad y señalización solo se juzgan
+  con imagen y tiempos reales. En la fase 3 aprobé el S6 «sin ver una sola imagen»
   (`guion_r1_ensenar.md`: «S6 APROBADO, el tablero que acumula es el modelo»); el tablero real salió fijo, chico y gris.
 - **Se mide al final.** La prueba de los «tres no expertos» (§11·13) existe, pero no hay qué mostrarles hasta el render.
 - **Mi auditoría llega como lista de defectos, no como diagnóstico.** «No se entiende» puede ser vocabulario, relación
@@ -44,7 +44,7 @@ Una **biblia por short**, un archivo con tres partes:
    Una fila = una idea (segmentación: «corta en fronteras de idea, no por duración»).
 3. **Bitácora de vueltas**: qué se probó, qué falló, quién lo arregla, decisión de Dirección.
 
-El animatic se genera **desde el tablero**, así que nadie puede cambiar una frase sin que se mueva su fila y lo vean todos.
+El animatic sale **del tablero**: cambiar una frase mueve su fila a la vista de todos.
 
 ## 5. Ciclos, puertas y dónde intervengo
 
@@ -53,7 +53,7 @@ El animatic se genera **desde el tablero**, así que nadie puede cambiar una fra
 | 0 | Palabras: intención, hecho, objetivo | Escribo objetivo, pregunta de transferencia y prerrequisitos | ¿La relación del golpe es una sola y se puede mostrar? |
 | 1 | Miniaturas + texto por fila | Marco qué debe estar visible a la vez, qué etiqueta va junto a qué referente, dónde va la pausa de predicción | ¿Cada fila hace inspeccionable la relación, no solo el tema? |
 | 2 | Animatic con voz y tiempos reales | **Prueba con 3 no expertos**: sin contexto, una vez, luego la pregunta de transferencia. Diagnóstico con §3 | ¿2 de 3 responden el caso nuevo? Si no, otra vuelta 1–2 |
-| 3 | Cuadros de estilo sobre el animatic | Contraste y tamaño del texto que carga dato (el rojo y el gris ya fallaron: T3, T4) | ¿El acabado cae sobre el contenido o lo tapa? |
+| 3 | Cuadros de estilo | Contraste y tamaño del texto que carga dato | ¿El acabado cae sobre el contenido? |
 | 4 | Muestra | Repito la prueba con otros 3; comparo con la vuelta 2 | Karma |
 
 Cada vuelta cierra con **todas las sillas mirando la misma pieza**, no cada una su capa.
@@ -73,5 +73,5 @@ frase ya existe tal cual.
 - **Cuadros de estilo** (vuelta 3) y **muestra** (vuelta 4), como hoy.
 - En la serie, un animatic por tanda, no un render.
 
-Evidencia frente a hipótesis: objetivo observable, prueba con principiantes, contigüidad y segmentación vienen del skill;
-el número de vueltas, «2 de 3» como umbral y la voz definitiva en la vuelta 2 son propuestas nuestras por medir.
+Del skill: objetivo observable, prueba con principiantes, contigüidad, segmentación. Hipótesis nuestras: el umbral «2 de 3» y
+la voz definitiva en la vuelta 2.

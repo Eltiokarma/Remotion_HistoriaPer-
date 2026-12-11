@@ -27,15 +27,15 @@
 | Intención del short en tres frases | Dirección | vuelta 0 | biblia |
 | Borrador del guion por beats | Texto | vuelta 0 y siguientes | tablero, columna «se dice» |
 | Duraciones reales por frase | Sonido | vuelta 1 | `palabras.json` de la voz temporal |
-| Qué hay en R2 y a qué tamaño sirve en 9:16 | Inventario | vuelta 0 | hoja de contactos |
+| Qué hay en R2 y si aguanta 9:16 | Inventario | vuelta 0 | hoja de contactos |
 | Qué debe entenderse en cada beat | Enseñar | vuelta 0 | tablero, columna «se entiende» |
 
 | Entrego | Cuándo |
 |---|---|
 | Tres frases de cambio, **curva de intensidad con su transformación**, constantes, 1–2 progresiones y la excepción reservada | vuelta 0 |
-| Seis miniaturas del momento difícil y 1 por beat, con un **verbo** debajo (presentar, revelar…) y tres cifras: escala del protagonista, % de tinta, plano | vuelta 0–1 |
+| Miniaturas por beat (seis del momento difícil), cada una con un **verbo** y tres cifras: escala del protagonista, % de tinta, plano | vuelta 0–1 |
 | Lectura del animatic en grises a 128 px | vuelta 1 |
-| Color script del short (masas, no detalle) y la lista de los style frames que hacen falta | vuelta 2 |
+| Color script (masas) y qué style frames hacen falta | vuelta 2 |
 | Auditoría de la muestra (cronología + una pasada por componente) | vuelta 4 |
 
 ## 4. El artefacto compartido
@@ -52,7 +52,7 @@ El **animatic** es el tablero puesto en tiempo: la pieza que todos revisan a la 
 
 ## 5. Ciclos y puertas
 
-Una escalera de fidelidad: cada peldaño responde una duda y se puede retroceder sin perder lo de abajo.
+Escalera de fidelidad: cada peldaño responde una duda.
 
 | Vuelta | Duda que resuelve | Pieza | Mi trabajo | Puerta |
 |---|---|---|---|---|
@@ -65,8 +65,8 @@ Una escalera de fidelidad: cada peldaño responde una duda y se puede retroceder
 Al cerrar cada vuelta, todas las sillas miran la **misma** pieza, cada hallazgo cambia una variable y Dirección decide. Si una vuelta toca la intención, se vuelve a la 0. Si solo toca el ritmo, a la 1.
 
 **Voz temporal.** El animatic necesita duraciones reales, no estimadas. La voz del banco sirve solo si el texto coincide; para un
-guion nuevo, recomiendo **ElevenLabs con la voz elegida en modo borrador desde la vuelta 1**: cuesta poco, da tiempos casi
-definitivos, y la toma final se graba en la vuelta 3. Esto contradice la regla 4 del flujo actual («no se genera audio antes de B»):
+guion nuevo, propongo **ElevenLabs con la voz elegida, en borrador, desde la vuelta 1**: da tiempos casi definitivos, y la toma
+final se graba en la vuelta 3. Esto contradice la regla 4 del flujo actual («no se genera audio antes de B»):
 propongo cambiarla por «no se genera la voz **definitiva** antes de la puerta 3». Afecta a Sonido.
 
 ## 6. Cuándo ve Karma qué
@@ -77,8 +77,7 @@ propongo cambiarla por «no se genera la voz **definitiva** antes de la puerta 3
 3. **Vuelta 2**: los style frames a tamaño real del celular.
 4. **Vuelta 4**: la muestra.
 
-Ninguna vuelta pasa a Karma sin la prueba de control a 128 px en grises y, desde la vuelta 1, sin la pregunta a otra persona: «¿qué
-pasó?, ¿cuándo lo entendiste?».
+Antes de Karma, cada pieza pasa la prueba a 128 px en grises y, desde la vuelta 1, la pregunta a otra persona: «¿qué pasó?».
 
 **Declaro impactos:** Texto (el guion queda abierto hasta la vuelta 3), Sonido (voz borrador en la vuelta 1), Dirección (decide al
 cierre de cada vuelta), Plataforma y Enseñar (revisan el animatic de la vuelta 1, no el texto suelto).

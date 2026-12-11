@@ -69,9 +69,10 @@ decido. Una nota de rigor bloquea; las demás se ordenan de arriba abajo según 
 
 Texto y guion no se congelan en V1: la frase se corrige en V2, cuando se oye contra la imagen.
 
-**Voz temporal.** Desde V1 va ElevenLabs con la voz candidata a definitiva. El §3 del skill dice que la TTS provisional mide
-tiempos y que la cadencia cambia con la voz. Si el animatic se hace con otra voz, los tiempos mienten. Las tomas del banco no:
-obligan a montar extractos. Regenerar una línea cuesta poco. En V4 se graban las tomas finales con su cotejo (AV-3).
+**Voz temporal.** Desde V1 va la voz definitiva: el clon de ElevenLabs de `historia/CLAUDE.md` §1.1·1, con una toma por párrafo.
+La voz es la que fija los tiempos (§3 del skill; «el tiempo lo manda la voz», CLAUDE §15). Si el animatic se hace con otra voz, los
+tiempos mienten. Tampoco sirven las tomas del banco: obligan a montar extractos. Regenerar una toma cuesta poco. En V4 se generan
+las tomas finales y se cotejan con el guion (AV-3).
 
 **Cambio de regla que pido.** Permitir el render del animatic a 540 × 960 desde V2. Es el ensayo y no el render final, que sigue
 esperando la puerta V4.
