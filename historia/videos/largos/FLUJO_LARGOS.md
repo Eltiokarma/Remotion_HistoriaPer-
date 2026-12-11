@@ -37,7 +37,7 @@ hace **por acto**: la voz, el animatic y la medida. Un acto es una sección del 
 | Enseñar | `multimedia-learning` | Que se pueda decir después: el mapa de conceptos, la cadena, el párrafo audiovisual y la prueba con personas | intermedio |
 | Plataforma | `experto-youtube` | La promesa (título, miniatura y gancho), el mapa de bucles, la publicación y los datos | intermedio |
 | Estructura | `estructura-visual-motion` | La curva medida contra la declarada, el color script por acto, las constantes y lo reservado | intermedio |
-| Animación | `diseno-y-animacion` (+ `design-interface-animation`) | Qué se mueve y qué se congela, los pesos, la cámara con motivo y el presupuesto de carteles | intermedio |
+| Animación | `diseno-y-animacion` (+ `design-interface-animation`) | **Diseña** el movimiento plano por plano, atado a la voz (el plan de animación), y cuida el ritmo visual: qué se mueve y qué se congela, los pesos, la cámara con motivo y el presupuesto de carteles. No solo mide | intermedio |
 | Imagen | `arte-generativo-svg` + `arte-vectorial` | Que cada imagen afirme lo que dice el guion, el inventario de R2 y el estilo medido contra el Ep. 1 | intermedio |
 | Pantalla | `teoria-del-color` (+ `alineacion-visual`, `skill-tipografico`) | La rejilla, la saturación, la paleta, el rojo, el contraste, la letra y los subtítulos | intermedio |
 | Sonido | `audiovision` + `audiovision-2` | La voz, la música de la biblioteca, el silencio, los efectos y la mezcla | intermedio |
@@ -59,6 +59,7 @@ en [`plantilla/`](plantilla/).
 | `biblia.md` | La intención del episodio y de cada acto, el estado vivo y el registro de decisiones. Ver abajo | Cada silla escribe su apartado. **Solo Dirección cambia lo decidido** |
 | `tablero.json` | Una fila por párrafo audiovisual y una columna por silla. No repite lo que ya está en `escenas.json`, `linea.json` ni `voz_palabras.json`: tiempos, piezas y beats salen de ahí | Cada silla, solo su columna |
 | `vueltas/<vuelta>/encargo.md` | Lo que Dirección encarga en la vuelta: unidad, fidelidad, quién trabaja y la pregunta de puerta | Dirección |
+| `vueltas/<vuelta>/plan_animacion.md` | El plan de animación plano por plano del acto, atado a los segundos de la voz (§4, «El ritmo visual») | Animación, **antes** de que el Constructor monte |
 | `vueltas/<vuelta>/pieza.md` | Qué versión se revisa: el commit, las hojas de cuadros, las medidas y la voz | Constructor |
 | `vueltas/<vuelta>/notas_<silla>.md` | Las notas de cada silla sobre la pieza | Cada silla, en su propio archivo |
 | `vueltas/<vuelta>/decision.md` | La decisión de Dirección: qué se aplica, qué se rechaza y con qué regla, y si pasa la puerta | Dirección |
@@ -151,7 +152,8 @@ Trabajan en paralelo y cada uno escribe su apartado de la biblia:
 - **Plataforma:** 10 títulos, de los que quedan 3, y 3 miniaturas en palabras. Escribe la **predicción** antes de ver nada. Hace
   la prueba de promesa con 3 personas sobre los títulos: «¿qué esperas aprender?» (es barata y no necesita video).
 - **Estructura:** la curva declarada por escena, las constantes, lo que se reserva y un color script por acto en palabras.
-- **Animación:** qué se anima y qué se congela, y la escena clímax.
+- **Animación:** qué se anima y qué se congela, la escena clímax y **las quietudes declaradas** del episodio (§4, «El ritmo
+  visual»): dónde la pantalla se queda quieta a propósito y por qué.
 - **Pantalla:** la paleta del episodio con sus pares críticos medidos, el reparto del rojo y la ficha de subtítulos. Cierra con
   Dirección las contradicciones de pantalla que estén abiertas.
 - **Sonido:** lee el guion en voz alta (una lectura de agente es una estimación y se marca así), escribe la curva de estados de
@@ -191,28 +193,79 @@ Cada acto sube igual. El piloto va primero y lo que se aprende en él pasa a la 
 2. **Sonido** genera la **voz de trabajo** con el mismo clon y motor que la definitiva (`producir-episodio` Fase 2), **una toma
    por escena**. Coteja la toma contra el guion y mide los saltos de tono en las costuras con los actos que ya tienen voz (menos
    de 2 semitonos). Después corre `beats_a_la_voz` / `narracion_tiempos.json`.
-3. **Constructor** monta el acto en el motor: `animatic_escenas.py` → `animatic_construir.py` → `escenas.json`. Saca los cuadros
-   del acto (`cuadros_episodio.mjs --solo`), la hoja de contactos y la rejilla, y corre `composicion_comprueba.py`. Escribe
-   `pieza.md` con el commit exacto que se revisa.
-4. **Sonido** hace el spotting con temporales de la biblioteca común (`musica/BIBLIOTECA.md`) y fija los hit points:
+3. **Animación** escribe el **plan de animación** del acto (`plan_animacion.md`), plano por plano y atado a los segundos de la
+   voz de trabajo, **antes** de que el Constructor monte (ver «El ritmo visual», abajo). Sin plan, el Constructor no monta.
+4. **Constructor** monta el acto en el motor **desde el plan**: `animatic_escenas.py` → `animatic_construir.py` →
+   `escenas.json`. Lo que el motor no puede hacer del plan lo anota en `pieza.md` y se lo devuelve a Animación; no lo cambia por
+   su cuenta. Saca los cuadros del acto (`cuadros_episodio.mjs --solo`), la hoja de contactos y la rejilla, y corre
+   `composicion_comprueba.py`. Escribe `pieza.md` con el commit exacto que se revisa.
+5. **Sonido** hace el spotting con temporales de la biblioteca común (`musica/BIBLIOTECA.md`) y fija los hit points:
    `musica_construir.py` → `sonido_construir.py`. Los efectos que deben oírse van en las pausas de la voz.
-5. **Imagen**, solo para el piloto o cuando haya un estilo nuevo: **una** hoja de prueba en Higgsfield junto a su pariente del
+6. **Imagen**, solo para el piloto o cuando haya un estilo nuevo: **una** hoja de prueba en Higgsfield junto a su pariente del
    Ep. 1, medida (detalle de trazo ≥ 55, sombras con b* ≥ 10, ciclos con 1−IoU entre 0,15 y 0,25). Si pasa, va el lote. Antes de
    generar, avisa en el buzón que hay un **lote en curso**. Las imágenes se suben a R2 en la misma sesión.
-6. **La revisión conjunta** (§5): todas las sillas sobre la misma pieza.
-7. **Prueba con personas, solo en el piloto:** 3 personas sin contexto, con sonido, sobre el acto (2 a 4 min). Antes del play:
+7. **La revisión conjunta** (§5): todas las sillas sobre la misma pieza.
+8. **Prueba con personas, solo en el piloto:** 3 personas sin contexto, con sonido, sobre el acto (2 a 4 min). Antes del play:
    «¿qué esperas?». Antes del cierre: «¿cómo crees que termina?». Al final: qué pasó, en qué segundo te perdiste, qué frase no
    entendiste, el caso nuevo y qué recuerdas. Nunca «¿te gustó?». Las personas las consigue Gerson y lo que ven depende de que
    autorice una muestra (§11).
 
 **Puerta (Dirección):** ¿la escena clímax del acto es el pico **medido**? ¿Coincide la curva medida con la declarada (1 punto de
-desvío como máximo por escena)? ¿Se entiende sin contexto? ¿Respeta los bloqueos (§6)? En V3 se pregunta también si el acto empalma
+desvío como máximo por escena)? ¿Se entiende sin contexto? ¿Cumple el ritmo visual: ningún hueco de más de 3 s sin un cambio en pantalla fuera de las quietudes
+declaradas, y lo montado coincide con el plan de animación? ¿Respeta los bloqueos (§6)? En V3 se pregunta también si el acto empalma
 con sus vecinos: términos, música, tono de voz y lo que queda a la vista.
 → **Gerson**, solo en el piloto: la hoja de cuadros del acto con la voz, o la muestra si la autorizó. Se le entrega con el
 resultado de la prueba, las notas que Dirección rechazó y una línea del Escribano.
 
 **Con la puerta pasada, el texto del acto se congela.** Desde ahí la voz de ese acto es la definitiva y no se regraba salvo que
 cambie el texto por una nota de verdad.
+
+### El ritmo visual y el plan de animación
+
+**Por qué existe esto.** El animatic del sh03 de los shorts salió como diapositivas: doce miniaturas quietas con cortes, y la
+pantalla «se dibuja y se sigue dibujando» sin decir dónde poner el ojo (rechazo de Karma; la respuesta está en
+`historia/videos/shorts/ep1/sh03/v2/plan_animacion.md`, rama de los shorts). La causa no fue la herramienta: la silla de
+Animación **solo medía** lo que montaba el Constructor y nadie comprobó que hubiera cargado su skill. Aquí la silla de Animación
+**diseña** el movimiento antes del montaje, y Dirección comprueba que cargó `diseno-y-animacion` (§9, regla 1) antes de leer
+su plan.
+
+**La regla del ritmo visual.** Mientras la voz habla, **algo cambia en pantalla cada 3 s como máximo**: casi una animación por
+frase. Un cambio es un evento que se ve: algo que entra, se dibuja, se enciende, se tacha, se mueve con su peso, o un movimiento
+de cámara con motivo. Un temblor de papel o una partícula de fondo no cuentan. Esta regla es del **cuadro**; la de
+`direccion-historia` §4.2 («algo cambia cada 6–20 segundos»: información, emoción, estado visual o lo que está en juego) es del
+**plano o la idea**, y las dos valen a la vez.
+
+Excepciones, solo si están **declaradas** en el plan con su motivo (si no, son huecos):
+
+- el **respiro** del párrafo audiovisual (`historia/CLAUDE.md` §8): 1,5–3 s sin voz con la imagen terminada a la vista;
+- el **silencio deliberado** (`historia/CLAUDE.md` §6) y la quietud justo antes del golpe;
+- la **palabra clave** a pantalla completa, que es quieta por gramática de la serie (`historia/CLAUDE.md` §1.3);
+- el **sentido** del párrafo, donde la imagen se queda quieta (`historia/CLAUDE.md` §8), hasta 6 s.
+
+Lo que no es excepción: una imagen entera que se dibuja durante 10 s sin que nada señale el dato que dice la voz. Más
+movimiento tampoco es la respuesta: vale «si todo se exagera, nada pesa» (`historia/CLAUDE.md` §4, principio 10) y «si la cámara se mueve, los
+elementos quietos». El cambio cada 3 s es casi siempre algo **chico y dirigido**: el rótulo que entra con su palabra, el
+subrayado rojo, la flecha que nace, la pieza que se enciende en el tablero que acumula.
+
+**El plan de animación** (`vueltas/<vuelta>/plan_animacion.md`, plantilla en [`plantilla/plan_animacion.md`](plantilla/plan_animacion.md)).
+Lo escribe Animación sobre la voz de trabajo ya cotejada, con los segundos de `voz_palabras.json` (`scripts/marcas_voz.py`), no
+con tiempos estimados. Por cada plano:
+
+| Campo | Qué dice |
+|---|---|
+| Plano y tiempo | `s04.p2` · 12,4–21,0 s de la toma |
+| Palabra ancla | la palabra de la voz que dispara el evento y su segundo (`«pesos» 14,2 s`) |
+| Qué se dibuja o se mueve | el evento, de dónde a dónde |
+| Peso | `solemne`, `pesado`, `natural`, `ligero` o `tenso` (`historia/CLAUDE.md` §4) |
+| Cámara y motivo | o «quieta» |
+| Qué queda quieto | lo que no se mueve mientras tanto, para que el ojo sepa dónde ir |
+| Dónde mira el ojo | un solo punto por evento |
+| Quietud declarada | si la hay: cuál de las cuatro de arriba y cuánto dura |
+
+Al final del plan, la **cuenta**: eventos por minuto del acto, el hueco más largo fuera de quietudes declaradas (debe ser ≤ 3 s)
+y el porcentaje de tiempo con cámara quieta (≥ 20 %, `historia/CLAUDE.md` §4). Enseñar lee el plan para la regla de imagen y
+palabra a ±0,5 s, y Sonido para poner los efectos en los eventos. El Constructor monta desde el plan; si el montaje se aparta,
+gana el plan hasta que Animación lo cambie.
 
 ### V4 · Episodio entero
 
@@ -286,6 +339,7 @@ Bloquea poco y solo cuando se puede comprobar. Todo lo demás es un aviso que Di
 | Enseñar | Un eslabón de la cadena que solo está en la voz | V1, V2, V3 |
 | Estructura y Animación | El pico declarado no es el pico medido, o la curva se desvía más de 1 punto en una escena | V2, V3, V4 |
 | Animación | Más de 2 rótulos nuevos a la vez o más de 4 piezas con texto encendidas (`historia/CLAUDE.md` §5), o un corte que salta (lecciones M11–M13). Bloquea cuando hay cómo comprobarlo; si no, avisa | V2, V3, V4 |
+| Animación | Un acto sin plan de animación, o un hueco de más de 3 s sin un cambio en pantalla mientras habla la voz, fuera de las quietudes declaradas (§4, «El ritmo visual») | V2, V3, V4 |
 | Imagen | Una imagen que afirma más o algo distinto que la fuente: una cara inventada de una persona real o un anacronismo | V1 en adelante |
 | Imagen | Un estilo fuera de las medidas del Ep. 1, o una pieza usada que no está en R2 ni en el manifiesto | V2 en adelante |
 | Pantalla | Texto entregado con contraste menor a 4,5:1 (también atenuado), una señal que solo existe en color, o el rojo fuera del reparto declarado | V2 en adelante |
@@ -376,6 +430,7 @@ El flujo corre sin esto. Cada pieza acelera una medida que hoy se hace a mano. A
 | Hoja «antes y después» del mismo tramo (`cuadros_episodio.mjs` con `vN/` y `vN-1/`) | Revisar el cambio sin render (`APRENDIZAJES_PRODUCCION.md` §4) | Constructor |
 | Hoja generada con el peldaño de cada escena | La cabecera de la biblia sin contarlo a mano | Constructor |
 | Cuadros en cada beat y en cada rótulo, no solo «cada N s» | Que la revisión no se salte el golpe | Constructor |
+| Huecos sin evento: lista de los tramos de más de 3 s sin un cambio en pantalla, contra las quietudes del plan de animación | La puerta del ritmo visual sin contarlo a mano | Animación |
 | Curva medida: la escala del dominante, la tinta y la actividad por ventana de 10 s, contra la `intensidad` | Las puertas de V2 a V4 | Estructura y Animación |
 | `color_comprueba.py`: contraste entregado de cada rótulo | El bloqueo de Pantalla | Pantalla |
 | Vista del tablero: `tablero.json` junto con los tiempos y las piezas medidos | Leer una fila con todo | Constructor |
@@ -443,3 +498,6 @@ El Ep. 4 (`004-el-lavado`) y los que siguen entran por V0 completa.
 8. Una biblia y un tablero compartidos reemplazan los informes por silla.
 9. Si una puerta falla, se vuelve a la vuelta más baja que lo resuelve, nunca al inicio.
 10. Las dos cuentas se hablan por un buzón en el repo y cada archivo tiene un dueño.
+11. La silla de Animación **diseña** el movimiento antes del montaje: un plan plano por plano atado a la voz, con la regla de un
+    cambio en pantalla cada 3 s como máximo y sus quietudes declaradas. Viene del sh03 de los shorts, que salió como
+    diapositivas porque Animación solo medía.
