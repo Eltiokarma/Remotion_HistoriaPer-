@@ -3240,7 +3240,7 @@
       "id": "e5-guion-v2",
       "fase": "e2",
       "titulo": "Ep. 5 · Guion v2: más gancho y las nueve decisiones de Gerson (A–I)",
-      "entregable": "guion-v2.md: pregunta a los ≈ 13 s; Pardo con Huancané; «abierta»; sin linchamiento ni Talismán; 8 contra 6 solo en pantalla; un rótulo peso→sol; Juliaca; Lima confirmada.",
+      "entregable": "guion-v2.md: pregunta a los ≈ 13 s; Pardo con Huancané; «abierta»; sin linchamiento ni Talismán; 8 contra 6 solo en pantalla; un rótulo peso→sol; la vía del altiplano como imagen de Higgsfield (sin grabación propia); Lima confirmada.",
       "estado": "hecho",
       "depende_de": [
         "e5-manuscrito-tramo-iv"
@@ -3899,7 +3899,7 @@
         "render_s": null,
         "maquina": null
       },
-      "nota": "Voz ≈ 79 % de la escena (medida sobre la toma B de la v6): respiros de montaje de 60,5 a 147 s, episodio ≈ 14:18. Cinco frases cambian en la voz (n.º 9): hay que regrabar esos párrafos. Música a 12–18 dB bajo la voz, en choque con CLAUDE §6 (20–24 dB): avisado a Gerson. Sin merge a main."
+      "nota": "Voz ≈ 79 % de la escena (medida sobre la toma B de la v6): respiros de montaje de 60,5 a 147 s, episodio ≈ 14:18. Cinco frases cambian en la voz (n.º 9): hay que regrabar esos párrafos. Música sin cambio: rige CLAUDE §6 (20–24 dB) y la mezcla de 21–23 dB ya cumple. Sin merge a main."
     },
     {
       "id": "e1-revision-gerson-2026-12-05",

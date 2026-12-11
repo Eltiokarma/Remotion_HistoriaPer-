@@ -19,7 +19,7 @@ Numerados como en `pendientes_2026-12-05.md` §1.
 | 3 | **La nota de honestidad va a 18 px** (`* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO`): excepción a P12, aceptada. | ESC 3, fila «entre quinientos mil y seiscientos mil». Se declara también en `escenas.json` al montar. |
 | 4 | **Las 16 casillas y la barra del 65 % van en tinta; el rojo, solo en el filete** (el borde). Ya no serían las manchas rojas más grandes del episodio. | ESC 5 (regla de cien) y ESC 6 (barras 100/65). |
 | 5 | **Elías en la ESC 3: medallón sin banda**, para que no se lea como presidente. En el gancho sigue como silueta sin nombre ni banda. | ESC 3, fila «El intermediario era Domingo Elías». Los gestos de Elías con banda (`pendientes` §4) ya no entran en esta escena. |
-| 6 | **Música a 12–18 dB bajo la voz** (hoy está a 21–23 dB). | «Sonido» de cada escena: vale para todo el episodio; se aplica en `musica_v6.json` / `duck_db` al volver a mezclar. **Ojo:** `historia/CLAUDE.md` §6 dice hoy **20–24 dB** (cambio de Gerson del 5 de diciembre, que dejaba la mezcla del Ep. 3 en regla). Se aplica lo que pidió Gerson ahora y queda avisado el choque (ver «Para Gerson»). |
+| 6 | **La música se queda como está: 21–23 dB bajo la voz.** Rige `historia/CLAUDE.md` §6 (20–24 dB, cambio de Gerson del 5 de diciembre) y la mezcla ya cumple. No se toca la regla ni la mezcla (Gerson, 11 dic., corrigiendo la primera instrucción de subirla a 12–18 dB). | Sin cambio en `musica_v6.json` ni en `duck_db`. |
 | 7 | **Se alargan los respiros de montaje hasta quedar en 80 % o menos.** | Respiros en la voz de cada escena y línea «Aire (v7)». De 60,5 s a 147 s; el episodio pasa de ≈ 12:52 a ≈ 14:18. Ninguna voz se acelera ni se recorta. |
 | 9 | **Detalles de redacción del escribano** (los cinco, de gravedad baja). | Ver abajo. |
 | 10 | **ESC 7, Mendiburu: no se cambia** («el otro tenía que ver con estos mismos vales»), para no adelantar el gancho del Ep. 4. | ESC 7, sin cambio de voz. |
@@ -38,7 +38,7 @@ Numerados como en `pendientes_2026-12-05.md` §1.
 
 - **Voz:** las cinco frases del n.º 9 (ESC 1, 3, 4, 5 y 7) piden regrabar esos párrafos con la toma B, o la escena entera si el corte no queda limpio (regla de una toma por escena). Después, `marcas_voz.py` y `voz_palabras.json`.
 - **`linea.json`:** las anclas de «el toque de Midas», «el gobierno aprobó el expediente», «Hubo más», «Así se infló la deuda» y «el título de este episodio» ya no están literales en la voz.
-- **Montaje:** los respiros nuevos se agregan en `escenas.json` (beats y `cola_s`), y la música se vuelve a montar con el nuevo `duck_db`.
+- **Montaje:** los respiros nuevos se agregan en `escenas.json` (beats y `cola_s`), y la música se vuelve a montar para cubrirlos, con el mismo nivel de hoy (21–23 dB bajo la voz).
 
 ## Para Gerson: el n.º 8 (arbitraje del guion, seis puntos)
 
@@ -52,8 +52,6 @@ Lo que el árbitro del 4 de diciembre dejó para ti (`arbitraje_guion_2026-12-04
 | **Voz de autor (Mairena H12)** | Narrador en tercera persona; una sola frase en plural («Lo sabemos por Elías»). | Primera persona de autor en todo el episodio. | **Dejarla como está.** Cambiaría el modo de narrar de toda la serie; si lo quieres, mejor decidirlo para la serie entera y no solo para el Ep. 3. |
 | **Personajes en el mecanismo (YouTube H7)** | Las cuatro manos de la ESC 2 son anónimas («alguien lo vendía barato…»). | Ponerles nombre (Elías, Torrico…) ya en la ESC 1–2: ≈ 30 palabras más. | **Dejarlas anónimas.** Los nombres llegan con el caso de Novoa en la ESC 3, que es donde pagan; antes, adelantarían el caso y alargarían la escena más cargada. |
 | **Coz** | Sin Coz en voz ni en pantalla (sus 731 200, el quinto monto, quedan en la fuente). | Volver a poner a Coz, al menos en pantalla en la ESC 4. | **Solo en pantalla**, como ficha en el corcho de la ESC 4 con su monto y `Q, N. 122`, sin voz: es el monto más grande de los que nombra la escena (n.º 5 de la lista de Quiroz) y no cuesta tiempo de voz. |
-
-Además, para confirmar: **la música (n.º 6)**. Pediste 12–18 dB «manteniendo la regla», pero la regla de `historia/CLAUDE.md` §6 hoy dice 20–24 dB desde tu cambio del 5 de diciembre. La v7 aplica 12–18 dB. Si quieres que la regla vuelva a 12–18 dB para toda la serie, hay que cambiar `CLAUDE.md` §6 (y eso afecta las mezclas del Ep. 1); si no, el Ep. 3 lo declara como excepción `ducking` en `escenas.json`.
 
 ## Formato para los scripts y para la voz
 
