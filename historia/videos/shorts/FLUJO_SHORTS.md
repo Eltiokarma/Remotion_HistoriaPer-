@@ -1,86 +1,207 @@
 # Flujo de trabajo de los shorts (TikTok, Shorts, Reels)
 
-Pedido de Karma, 2026-12-11: «ya deberíamos de plantear un flujo de trabajo para que todo esto se haga de una forma
-ordenada». Este archivo es ese flujo. Lo completan dos documentos más:
+**v2, diseñado por la mesa de skills, 2026-12-11, pendiente de aprobación de Karma.** Reemplaza al v1, que era lineal. Las
+propuestas de las nueve sillas están en `flujo/r1_*.md` y `flujo/r2_*.md`; la síntesis es de Dirección. Los skills de cada
+silla están en [`SKILLS_SHORTS.md`](SKILLS_SHORTS.md).
 
-- [`SKILLS_SHORTS.md`](SKILLS_SHORTS.md): qué skill hace qué.
-- [`ep1/PROTOCOLO_MESA.md`](ep1/PROTOCOLO_MESA.md): cómo conversan las sillas en dos rondas y cómo decide el árbitro.
+## La idea rectora
 
-**Estado:** propuesta, a la espera de la aprobación de Karma.
+El trabajo avanza por **vueltas sobre una sola pieza**, no por fases.
 
-## Reglas que valen en todas las fases
+- **La biblia** fija la intención del short, y todos trabajan para ella.
+- **El tablero** pone a todas las sillas sobre la misma línea de tiempo, cada una en su columna.
+- **El animatic** sale del tablero, sube de fidelidad en cada vuelta y es lo único que se revisa.
+- **Dirección** cierra cada vuelta con una pregunta de puerta.
+- **Karma** aprueba mientras corregir todavía es barato.
 
-1. **Cada agente carga su skill antes de trabajar.**
-   - Lo invoca con la herramienta Skill y lo nombra en su informe.
-   - El orquestador lo comprueba en el registro del agente. Si un skill no se cargó, la entrega no cuenta y se rehace.
-   - Así se descubrió que el constructor del S6 v3 solo había cargado `canal-historia`.
-2. **Mesa en dos rondas para cada decisión de fondo.**
-   - Ronda 1: cada silla propone y declara qué otras sillas toca su cambio.
-   - Ronda 2: cada silla responde a las propuestas de las otras.
-   - Después decide el árbitro, que cierra con un pase de equilibrio para que ninguna silla gane de más.
-3. **Cuatro aprobaciones de Karma, nunca más tarde:** A, B, C y D, abajo. Sin su aprobación no se pasa a la fase siguiente.
-4. **Lo que no se hace sin pedido:** no se genera audio antes de la aprobación B y no se renderiza un video antes de la D.
-   - Para revisar sirven cuadros fijos, hojas de contactos y la escaleta.
-   - Un render a medio camino solo se hace si Karma lo pide.
-5. **Rigor.**
-   - Cada cifra, fecha y nombre lleva su fuente con página.
-   - Las comillas van solo para citas textuales.
-   - Lo que no se pudo verificar se marca `[VERIFICAR]` y no sale en el render final.
-6. **Archivos pesados.** R2 es la única fuente.
-   - Lo que se genera se sube a R2 en la misma sesión, con su manifiesto.
-   - Lo que se usa se baja de R2 antes de medir.
-7. **Roadmap.** Se actualiza `roadmap/roadmap.json` en cada aprobación.
-   - Los tiempos que no se midieron quedan en `null`.
+## 1. Los artefactos
 
-## Taller de Mairena y Escribidor Escribano: van los dos, en ese orden
+Todo vive en `historia/videos/shorts/<serie>/<short>/`, por ejemplo `shorts/ep1/sh06/`.
 
-Los dos skills se citan entre sí y se reparten el trabajo:
+| Archivo | Qué es | Quién escribe |
+|---|---|---|
+| `biblia.md` | La intención del short, en una página | Cada silla escribe su apartado; **solo Dirección la cambia** |
+| `tablero.json` | Una fila por beat y una columna por silla. Fuente única de texto, tiempos, imagen y sonido; de aquí sale el animatic | Cada silla escribe solo su columna |
+| `voz-provisional/` y `voz_palabras.json` | Las tomas de trabajo, una por tramo, con los tiempos de whisper | Sonido |
+| `miniaturas/` | Siluetas en grises a 360 px | Dibujo |
+| Animatic `vN` y su hoja | Composición Remotion que lee el tablero, más una tira en grises a 128 px y la curva de actividad medida contra la declarada | Constructor y Animación |
+| `notas_vN.md` | Las notas de la revisión conjunta | Todas las sillas |
+| `acta_texto_vN.md` | La revisión del texto, que cierra con «doy fe» o «no doy fe» | Escribano |
+| `bitacora.md` | La prueba con personas y su diagnóstico | Enseñar y Plataforma |
 
-- **El taller de Mairena inventa.** Decide el ángulo, la escena, el dato que se pesa, el giro y el cierre antes de redactar.
-- **El Escribidor Escribano revisa lo ya escrito.** Lo pasa por sus seis escalas: verdad, norma y ritmo, y la verdad manda.
-- **El orden es fijo:** primero el taller y al final el Escribano.
+**Qué lleva la biblia:**
 
-El taller lo dice así: «Un texto puede salir limpio de las seis escalas y no decir nada. Para eso está este taller». El
-Escribano dice que él «no inventa el ángulo, la escena ni la imagen de un texto: eso es del `taller-de-mairena`».
+- intención en una frase, emoción en una palabra, el golpe y dónde calla la voz (Dirección);
+- el dato que incomoda, con su página (Rigor);
+- la **tarjeta de cinco líneas** (ángulo, escena, dato que se pesa, giro y cierre) y tres ganchos (Mairena, con firma de Dirección);
+- el objetivo observable, la pregunta de transferencia y los prerrequisitos (Enseñar);
+- la promesa del cuadro 0, el bucle, la duración y la predicción (Plataforma);
+- las frases de cambio, constantes, progresiones y la excepción (Estructura);
+- el encargo de cada vuelta y el **registro de decisiones**, cada una con su regla (Dirección).
 
-Por eso en la fase 2 el taller escribe y en la fase 3 el Escribano revisa. Si se usara uno solo, el guion saldría correcto
-pero plano, o con gancho pero con errores.
+**`tablero.json`, ejemplo mínimo** (una fila; las demás columnas siguen el mismo patrón):
 
-## Audiovisión 1 y 2: puntos de control obligatorios
+```json
+{ "short": "sh06", "filas": [ { "id": "b07", "v": 2, "tiempo": { "entra": 70.2, "sale": 72.4 },
+  "texto": { "dice": "Y el rey la perdía otra vez.", "pantalla": "QUINTO, SIN PAGAR", "fuente": "Quiroz, p. 122", "estado": "verificado" },
+  "ensenar": { "se_entiende": "el rey pierde dos veces", "senal": "casilla roja" },
+  "estructura": { "verbo": "vaciarse", "escala_pct": 40, "tinta_pct": 30, "plano": "detalle", "intensidad": 5 },
+  "dibujo": { "afirma": "el mapa se vacía donde se pierde", "dominante_px": 520, "fidelidad": "miniatura" },
+  "movimiento": { "peso": "solemne", "px_s": 0, "si_se_quita": "se pierde el foco" },
+  "sonido": { "musica": "silencio", "hit": "otra", "motivo": "expectativa antes del golpe" } } ] }
+```
 
-`audiovision` (Chion: relación entre sonido e imagen) y `audiovision-2` (Davis: música para imagen) son controles de
-cumplimiento, no consejos. Cada control se escribe como una lista de chequeo en `mesa/` y la firma la silla de sonido.
+Quien cambia una columna sube la versión `v` de la fila y avisa a las sillas afectadas (tabla de impactos de
+[`ep1/PROTOCOLO_MESA.md`](ep1/PROTOCOLO_MESA.md)).
 
-| Control | Fase | Skill | Qué se comprueba antes de seguir |
-|---|---|---|---|
-| **AV-1 guion sonoro** | 3 | `audiovision` | Dónde calla la voz. El silencio, con un motivo. Puntos de síncresis (qué golpe visual coincide con qué sonido). Qué queda fuera de campo. Que el texto en pantalla no compita con la voz. Valor añadido de cada efecto |
-| **AV-2 spotting musical** | 3 | `audiovision-2` | Dónde entra la música, dónde sale y por qué. Su estado en cada tramo. El pico alineado al golpe. Que la pista exista y tenga licencia. Que no se repita de más en la serie |
-| **AV-3 voz** | 4 | `audiovision` | Una toma por escena. Ningún salto de distancia ni de registro. Respiros. Cotejo de la toma con el guion, palabra por palabra |
-| **AV-4 mezcla** | 6 | los dos | Voz a −16 LUFS. Música 20–24 dB debajo. Fundidos de al menos 6 cuadros. Ninguna entrada en seco sin motivo. El silencio se oye. Que se oiga en un celular |
+## 2. Vuelta S, una vez por serie
 
-## Las fases
+- **Dibujo**, con Color y Alineación, hace la hoja de estilo de tinta:
+  - 3 grosores y 3 valores;
+  - la luz y la sombra de contacto;
+  - `TINTA` y `REJILLA` 9:16;
+  - una pieza de tinta puesta junto a su lámina de R2.
+- **Rigor** e **Inventario** entregan los hechos con página y las hojas de R2.
+- **Karma** decide si parece del mismo libro y responde la lista del §6.
 
-| # | Fase | Skills que se cargan | Qué sale | Aprobación |
-|---|---|---|---|---|
-| 0 | **Material** | `canal-historia`, `producir-episodio`, `dataviz` y `remotion-maps` para mapas | Mapa del contenido del episodio (qué unidades caben en shorts). Inventario de R2 con hojas de contactos. Huecos reales (p. ej. el mapa del Perú de 1750) | — |
-| 1 | **Ángulo y dirección de la serie** | `taller-de-mairena` (ángulo), `experto-youtube`, `direccion-historia`, `estructura-visual-motion`, `diseno-y-animacion`, `teoria-del-color`, `skill-tipografico` | `direccion.md`: ángulo de la serie, lenguaje gráfico, paleta, letra, rejilla 9:16, lista de shorts con su gancho y su golpe | **A. Karma aprueba la dirección antes de que se escriba un guion** |
-| 2 | **Guion: invención** | `taller-de-mairena`, `experto-youtube` (gancho, retención, bucle), `entrada-pisa` (el choque de los primeros 2 s), `multimedia-learning`, `direccion-historia` | Guion por short escrito para el oído y para la imagen: cada frase con lo que se ve, el dato que se pesa, el giro y el cierre | — |
-| 3 | **Guion: mesa** | Escribano (`escribidor-escribano`), rigor (`direccion-historia`), enseñar (`multimedia-learning`), plataforma (`experto-youtube`), sonido (**AV-1** y **AV-2**), estructura visual (`estructura-visual-motion`) y dibujo (`arte-generativo-svg`: ¿se puede dibujar?) | Dos rondas, árbitro, pase de equilibrio y guiones aprobados por la mesa | **B. Karma aprueba el guion terminado antes de generar el audio** |
-| 4 | **Voz** | `audiovision` (**AV-3**), `direccion-historia` (cómo se dice), `docs/RUTINA_ELEVENLABS.md` | Tomas nuevas en ElevenLabs (o del banco), cotejadas, a −16 LUFS, subidas a R2. Tiempos de palabra con whisper | — |
-| 5 | **Style frames** | `estructura-visual-motion`, `arte-generativo-svg`, `arte-vectorial`, `alineacion-visual`, `teoria-del-color`, `skill-tipografico`, `dataviz` | 2 o 3 cuadros fijos a tamaño real del short de muestra, dibujados con el acabado mínimo (ver `ep1/auditoria/S06v3_svg.md`). Los audita la mesa visual (estructura, dibujo, alineación, color) | **C. Karma aprueba 2 o 3 cuadros de estilo antes de construir** |
-| 6 | **Construcción de la muestra** | `canal-historia`, `remotion-best-practices`, `diseno-y-animacion`, `design-interface-animation`, `arte-generativo-svg`, `arte-vectorial`, `alineacion-visual`, `audiovision` y `audiovision-2` (**AV-4**), `remotion-captions` | Un short de la mitad de la serie, construido y verificado con cuadros fijos y hojas. Las piezas nuevas quedan reutilizables en `src/shorts/` | — |
-| 7 | **Auditoría de la muestra** | Todas las sillas en paralelo, cada una con su skill. Después el árbitro | Auditorías en `auditoria/` y lista de arreglos. Se corrige y se vuelve a medir. Recién entonces se renderiza **un** video | **D. Karma aprueba la muestra antes de renderizar el resto** |
-| 8 | **La serie** | Los mismos de 6 y 7. `experto-youtube` y `skill-tipografico` para títulos y portadas | Los demás shorts por tandas, cada uno con su auditoría corta y su verificación (tsc, reglas, cuadros, LUFS). Orden de publicación, títulos y portadas | Karma revisa cada tanda |
+## 3. Las vueltas de cada short
 
-## Dónde estamos con el Ep. 1 (2026-12-11)
+Cada vuelta cierra con una **revisión conjunta sobre la misma versión**:
 
-- **Fases 0–3:** ya se hicieron, pero sin este flujo.
-  - Las aprobaciones B y C no se pidieron.
-  - La muestra S6 se construyó dos veces. Karma la rechazó las dos: se ve «verde», como boceto, y el guion suena a extracto.
-- **Paso siguiente con este flujo:**
-  1. Volver a la fase 1 con las cuatro auditorías: SVG, alineación y color, estructura visual y motion, inventario de R2.
-  2. Pedir la aprobación A.
-  3. Reescribir el guion desde cero (fases 2 y 3), ahora con voz nueva de ElevenLabs permitida.
-  4. Pedir la aprobación B.
-  5. Hacer los style frames y pedir la aprobación C.
-  6. Recién entonces construir.
+1. Dirección ve la pieza sola y anota dónde se cae.
+2. Lee las notas. Cada nota dice el segundo, a quién afecta y su prioridad (rigor > emoción > historia > ritmo > ojo).
+3. Decide en la biblia.
+
+**V0 · Intención (palabras)**
+
+- En paralelo, cada silla llena su apartado de la biblia: Mairena con la tarjeta y tres ganchos (escena, dato y paradoja),
+  Animación con qué se anima y qué se congela, y Sonido leyendo en voz alta dónde calla la voz. El Escribano revisa **solo la
+  verdad**.
+- **Puerta:** ¿cabe en una frase? ¿Pasa la prueba de fuego (`direccion-historia` §7)? ¿El golpe es una sola relación que se
+  puede mostrar?
+- Decide Dirección; después, Karma.
+- **Se congela la tarjeta**, con el cierre.
+
+**V1 · Guion y miniaturas**
+
+- Dibujo hace de 8 a 12 miniaturas, más 6 conceptos para el cuadro 0, el proceso y el golpe. Cada una lleva su afirmación.
+- Mairena escribe la voz mirando las miniaturas. Si una frase no tiene miniatura, sobra la frase o falta la escena.
+- Estructura escribe el verbo y las tres cifras: escala, tinta y plano.
+- Enseñar escribe «se entiende» y «señal».
+- Sonido genera la **toma de trabajo** apenas llega el texto. Entrega el **AV-1** (guion sonoro): dónde calla la voz, el
+  silencio y su motivo, la síncresis y lo que queda fuera de campo.
+- **Puerta:** ¿cada beat tiene un sustantivo y un verbo visibles? En grises, ¿es el golpe el cuadro más oscuro y más grande?
+- Decide Dirección.
+
+**V2 · Animatic (la puerta grande)**
+
+- El constructor monta las miniaturas sobre la toma de trabajo.
+- Animación mide px/s y la curva. Ninguna transición puede tener más actividad que el golpe.
+- Sonido hace el **AV-2** (el spotting sobre la imagen, con temp sacado del maestro de la biblioteca) y los hit points.
+- Mairena aplica sus cuatro pruebas. El Escribano revisa al oído las escalas 2 a 6 en las filas que cambiaron. Plataforma lo
+  ve en el celular y lo compara con su predicción.
+- **Prueba con 3 personas sin contexto.** Las consigue Karma; un agente no cuenta. Se hace en el celular y con sonido:
+  1. Antes del play y sin sonido: «¿qué esperas?».
+  2. Se pausa antes de la última frase: «¿cómo crees que termina?».
+  3. Al final: qué pasó, en qué segundo te perdiste o lo habrías pasado, si hubo una frase que no entendiste, el caso nuevo y
+     qué más recuerdas.
+  4. Nunca «¿te gustó?».
+- **Puerta:** ¿la curva medida coincide con la declarada? ¿Al menos 2 de 3 resuelven el caso nuevo?
+- Decide Dirección; después, Karma.
+- Hasta 3 vueltas V2′. Si no pasa, se vuelve a V0.
+- **Se congela el guion.** Desde aquí se pueden hacer la voz y la música **definitivas**.
+
+**V3 · Cuadros de estilo**
+
+- Dibujo, Color, Alineación y Tipografía hacen 3 cuadros: el ancla, el proceso y el golpe. Usan los tiempos del animatic y se
+  revisan a 360 px y en grises.
+- Estructura entrega el color script.
+- Animación entrega la tira del golpe (4 a 6 instantes, con el cuadro 0).
+- El Escribano revisa la norma de los rótulos.
+- **Puerta:** ¿cumplen la hoja de la serie? ¿El cuadro 0 cumple la promesa?
+- Decide Dirección; después, Karma.
+- Si un cuadro rompe un giro, se reabre solo esa fila.
+
+**V4 · Muestra**
+
+- Sonido genera las tomas definitivas y aplica el **AV-3** (voz). El Escribano coteja palabra por palabra la toma, la fila y el
+  subtítulo.
+- Un beat que se corre más de 8 cuadros se vuelve a medir.
+- El constructor pone las piezas finales en `src/shorts/`. Carga sus skills y los de Dibujo.
+- Sonido aplica el **AV-4** (mezcla): voz a −16 LUFS, música 20–24 dB por debajo, fundidos de 6 cuadros o más, y escucha en el
+  celular sin mirar.
+- Las auditorías van en paralelo. La prueba se repite con **otras** 3 personas.
+- **Puerta:** pasa el pase final §7, el acta dice «doy fe» y la curva medida cumple.
+- Decide Dirección; después, Karma. Recién entonces se hace el render final.
+
+**V5 · Datos (7 días después de publicar)**
+
+- Karma entrega los datos de retención.
+- Plataforma los lee contra la línea base y propone **un solo cambio**, que entra en la V0 del short siguiente.
+
+**Si una puerta falla**, se vuelve a la vuelta más baja que lo resuelve, nunca al inicio:
+
+| Falla | Se vuelve a |
+|---|---|
+| La intención | V0 |
+| La pertinencia de una imagen o de una etiqueta | V1 |
+| La escala o el ritmo | V2 |
+| El acabado | V3 |
+
+## 4. Cuándo ve o escucha algo Karma
+
+| Momento | Qué y en qué formato |
+|---|---|
+| S | Una pieza de tinta junto a su lámina, en el celular, y las decisiones de serie |
+| V0 | La biblia y 3 miniaturas en grises: una página por tanda, unos 2 minutos. «¿Es un ángulo o un tema?» |
+| **V2** | El animatic en MP4 de 540 × 960, **en su celular y con sonido**, más el resultado de la prueba, las notas que Dirección rechazó y una línea del Escribano |
+| V3 | Los 3 cuadros a tamaño real, en el celular, junto al cuadro del animatic que reemplazan |
+| V4 | La muestra en el celular y en altavoz, separando lo medido, lo observado y lo que falta aprobar |
+| V5 | Una página de datos y un solo cambio, después de los primeros 2 a 4 shorts publicados |
+
+Karma no recibe guiones sueltos ni auditorías por silla, salvo que los pida.
+
+## 5. Reglas de orquestación
+
+1. **Cada agente invoca sus skills con la herramienta Skill** y los nombra en su entrega. El orquestador lo comprueba en el
+   registro. Si un skill no se cargó, la entrega no cuenta y se rehace.
+2. **Las sillas se hablan por archivo**: su columna del tablero y `notas_vN.md`. Ninguna silla edita la columna de otra.
+3. **Quién decide.**
+   - Dirección cierra cada puerta.
+   - Cuatro cosas bloquean:
+     - una nota de rigor;
+     - un «no doy fe» por verdad;
+     - un golpe que no es el pico de la curva (Estructura);
+     - menos de 2 de 3 personas que resuelven el caso nuevo (Enseñar).
+   - Dibujo puede devolver la pieza a V1 si la imagen afirma otra cosa que el guion.
+   - Una apelación que cita su regla va al árbitro de `producir-episodio`.
+   - La mesa en dos rondas (`PROTOCOLO_MESA.md`) queda para las decisiones de serie y las apelaciones.
+4. **La voz.** Desde V1 se usan el mismo motor y la misma voz que se publicarán, como toma de trabajo, una por tramo, y se
+   regenera cuando cambia el texto. El banco solo sirve si la frase existe tal cual. Nada definitivo antes de V2.
+5. **Render.** El animatic se renderiza a 540 × 960 desde V2 solo si Karma lo autoriza; si no, se revisa en el Studio y en la
+   hoja. El render final espera a V4.
+6. Siguen valiendo el rigor, R2 como única fuente (los animatics van en `out/`) y el roadmap en cada puerta de Karma
+   (`historia/CLAUDE.md` §1.1).
+
+## 6. Qué cambió respecto del flujo v1
+
+1. Las fases lineales pasan a ser vueltas sobre una pieza que sube de fidelidad.
+2. Ya no se aprueba un guion sin imagen: la aprobación B y el congelado del guion pasan al animatic.
+3. La voz de trabajo entra en V1. Antes no había audio antes de B.
+4. Una biblia y un tablero compartidos reemplazan los informes por silla.
+5. La intensidad lleva cifras y se mide en cada animatic.
+6. Se agrega una prueba con 3 personas sin contexto en V2 y en V4.
+7. El estilo de tinta se aprueba una vez por serie.
+8. Si una puerta falla, se retrocede una vuelta y no al inicio. V5 cierra el círculo.
+
+## 7. Lo que decide Karma
+
+1. **La voz.** `historia/CLAUDE.md` §1.1·1 manda «Joder Jolines» (`sku3dGbfu1taqEDqvHsQ`, `eleven_v4`), pero
+   `docs/RUTINA_ELEVENLABS.md` dice «Narrador Historia Puno». La mesa propone la primera y corregir la rutina. Hasta que Karma
+   decida, no se hace ninguna toma definitiva.
+2. **El render del animatic a 540 × 960** desde V2. Es una excepción a `historia/CLAUDE.md` §14.
+3. **Las 3 personas de prueba**, y otras 3 para V4: quién las consigue y cómo ven el animatic.
+4. **Si «2 de 3» bloquea** o, por ahora, solo avisa.
+5. **En la serie**, después de la muestra: un animatic por short o uno por tanda.
+6. **Si comparte los datos** de los 7 días (V5).
+7. **Si aprueba este flujo**, que reemplaza las aprobaciones A–D del v1.
