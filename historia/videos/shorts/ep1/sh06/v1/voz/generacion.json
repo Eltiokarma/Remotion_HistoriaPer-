@@ -15,7 +15,21 @@
    "corte": "A",
    "despues_de": "libres.",
    "hueco_original_s": 0.38,
-   "hueco_nuevo_s": 1.0
+   "hueco_nuevo_s": 1.54
+  },
+  {
+   "corte": "pagarlo",
+   "despues_de": "pagarlo.",
+   "hueco_original_s": 0.36,
+   "sumado_s": 0.1,
+   "partido_en_s": 23.35
+  },
+  {
+   "corte": "denunciado",
+   "despues_de": "denunciado.",
+   "hueco_original_s": -0.01,
+   "sumado_s": 0.1,
+   "partido_en_s": 36.22
   },
   {
    "corte": "B",
@@ -35,5 +49,6 @@
    "hueco_nuevo_s": 1.5,
    "nota": "cola: imagen quieta, después el sello"
   }
- ]
+ ],
+ "nota_montaje": "Puerta V1 (2026-12-11): la toma no cambió; solo los huecos. A pasa a 1,54 s de aire (1,80 s de palabra a palabra); tras «pagarlo» y «denunciado» se suman 0,10 s de aire en el punto más quieto de la pausa, antes de la inhalación."
 }

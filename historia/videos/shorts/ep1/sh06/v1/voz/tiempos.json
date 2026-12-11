@@ -1,5 +1,7 @@
 {
- "duracion_s": 52.77,
+ "version": "V1 puerta (2026-12-11): A a 1,8 s; +0,1 s tras «pagarlo» y «denunciado»; misma toma",
+ "duracion_s": 53.52,
+ "duracion_con_sello_y_empalme_s_aprox": 54.19,
  "frases": [
   {
    "frase": "Huancavelica, mil setecientos sesenta.",
@@ -43,12 +45,12 @@
    "sil": 16,
    "sil_s": 6.2,
    "pal_s": 3.88,
-   "pausa_despues": 1.26
+   "pausa_despues": 1.8
   },
   {
    "frase": "Según Ulloa, el cargo de gobernador llevaba un soborno de costumbre:",
-   "ini": 16.4,
-   "fin": 19.94,
+   "ini": 16.94,
+   "fin": 20.48,
    "dur": 3.54,
    "palabras": 11,
    "sil": 23,
@@ -58,8 +60,8 @@
   },
   {
    "frase": "diez mil pesos para el virrey.",
-   "ini": 20.36,
-   "fin": 21.96,
+   "ini": 20.9,
+   "fin": 22.5,
    "dur": 1.6,
    "palabras": 6,
    "sil": 9,
@@ -69,19 +71,19 @@
   },
   {
    "frase": "Él se negó a pagarlo.",
-   "ini": 22.62,
-   "fin": 23.86,
+   "ini": 23.16,
+   "fin": 24.4,
    "dur": 1.24,
    "palabras": 5,
    "sil": 8,
    "sil_s": 6.45,
    "pal_s": 4.03,
-   "pausa_despues": 0.66
+   "pausa_despues": 0.76
   },
   {
    "frase": "La red de sus enemigos subía más alto:",
-   "ini": 24.52,
-   "fin": 26.48,
+   "ini": 25.16,
+   "fin": 27.12,
    "dur": 1.96,
    "palabras": 8,
    "sil": 13,
@@ -91,8 +93,8 @@
   },
   {
    "frase": "hasta varios jueces de Lima y el virrey.",
-   "ini": 26.8,
-   "fin": 28.96,
+   "ini": 27.44,
+   "fin": 29.6,
    "dur": 2.16,
    "palabras": 8,
    "sil": 13,
@@ -102,30 +104,30 @@
   },
   {
    "frase": "Los primeros fallos le dieron la razón a Ulloa.",
-   "ini": 29.58,
-   "fin": 31.68,
+   "ini": 30.22,
+   "fin": 32.32,
    "dur": 2.1,
    "palabras": 9,
    "sil": 15,
    "sil_s": 7.14,
    "pal_s": 4.29,
-   "pausa_despues": 0.56
+   "pausa_despues": 0.58
   },
   {
    "frase": "Pero el virrey y un fiscal lo acusaron a él de los mismos delitos que había denunciado.",
-   "ini": 32.24,
-   "fin": 36.7,
-   "dur": 4.46,
+   "ini": 32.9,
+   "fin": 37.34,
+   "dur": 4.44,
    "palabras": 17,
    "sil": 30,
-   "sil_s": 6.73,
-   "pal_s": 3.81,
-   "pausa_despues": 0.56
+   "sil_s": 6.76,
+   "pal_s": 3.83,
+   "pausa_despues": 0.66
   },
   {
    "frase": "Abrieron una investigación tras otra, hasta dejarlo sin ninguna autoridad en la mina.",
-   "ini": 37.26,
-   "fin": 41.74,
+   "ini": 38.0,
+   "fin": 42.48,
    "dur": 4.48,
    "palabras": 13,
    "sil": 30,
@@ -135,8 +137,8 @@
   },
   {
    "frase": "Ulloa se enfrentó a esa red…",
-   "ini": 42.34,
-   "fin": 43.88,
+   "ini": 43.08,
+   "fin": 44.62,
    "dur": 1.54,
    "palabras": 6,
    "sil": 10,
@@ -146,34 +148,77 @@
   },
   {
    "frase": "y perdió.",
-   "ini": 45.44,
-   "fin": 45.9,
-   "dur": 0.46,
+   "ini": 46.18,
+   "fin": 46.66,
+   "dur": 0.48,
    "palabras": 2,
    "sil": 3,
-   "sil_s": 6.52,
-   "pal_s": 4.35,
-   "pausa_despues": 2.3
+   "sil_s": 6.25,
+   "pal_s": 4.17,
+   "pausa_despues": 2.28
   },
   {
    "frase": "Tuvo que dejar el Perú en mil setecientos sesenta y cuatro.",
-   "ini": 48.2,
-   "fin": 51.22,
+   "ini": 48.94,
+   "fin": 51.96,
    "dur": 3.02,
    "palabras": 11,
    "sil": 20,
    "sil_s": 6.62,
    "pal_s": 3.64,
-   "pausa_despues": 1.55
+   "pausa_despues": 1.56
   }
  ],
  "golpe": {
-  "golpe_sil_s": 6.52,
+  "golpe_sil_s": 6.25,
   "resto_sil_s": 6.44,
-  "acel_sil_pct": 1.3,
-  "golpe_pal_s": 4.35,
+  "acel_sil_pct": -3.0,
+  "golpe_pal_s": 4.17,
   "resto_pal_s": 3.45,
-  "acel_pal_pct": 26.1
+  "acel_pal_pct": 20.8
+ },
+ "cortes": {
+  "A": 1.8,
+  "pagarlo": 0.76,
+  "denunciado": 0.66,
+  "B": 1.56,
+  "C": 2.28,
+  "D_cola": 1.56
+ },
+ "hits": {
+  "regla_1760": {
+   "s": 1.3,
+   "cuadro": 39
+  },
+  "cerrojo_cierra_presos": {
+   "s": 6.92,
+   "cuadro": 208
+  },
+  "cerrojo_abre_libres": {
+   "s": 14.72,
+   "cuadro": 442
+  },
+  "flecha_pero": {
+   "s": 32.9,
+   "cuadro": 987,
+   "sonido": null
+  },
+  "H1_perdio": {
+   "s": 46.3,
+   "cuadro": 1389
+  },
+  "musica_corta": {
+   "s": 46.66,
+   "cuadro": 1400
+  },
+  "musica_vuelve_tuvo": {
+   "s": 48.94,
+   "cuadro": 1468
+  },
+  "H2_sello": {
+   "s": 53.52,
+   "cuadro": 1606
+  }
  },
  "nota": "tiempos de ElevenLabs Scribe (±0,05 s); sílabas = núcleos vocálicos dichos"
 }
