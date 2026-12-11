@@ -54,7 +54,7 @@ fue «sin haber podido cambiar esa red», y también en la imagen, porque al vol
 
 ## 3. Medidas
 
-- **Palabras:** 133 escritas (140 dichas, con los años en letras). Sin contar el golpe, la frase más larga tiene 17 palabras
+- **Palabras:** 134 escritas (140 dichas, con los años en letras). Sin contar el golpe, la frase más larga tiene 17 palabras
   escritas y la más corta, 2.
 - **Duración estimada:** **≈ 58 s** (57,9 s), con 46,9 s de voz a 3,0 palabras por segundo, 2 s de silencio, 1,5 s de
   quietud, 1,5 s de imagen quieta y las pausas de la tabla. Queda dentro de 55–70 s. Si la toma sale a 3,2 palabras por
