@@ -2,10 +2,10 @@
 
 **Serie:** Historia de la corrupción en el Perú (basada en Alfonso W. Quiroz, *Historia de la corrupción en el Perú*, IEP/IDL, 2013) · episodio 3, 1850–1869 (el caso, 1850–1857)
 **Formato:** 100 % Remotion · 1920×1080 · 30 fps
-**Estado:** v1 de la fusión, 2026-12-11, sin fe del Escribano. Silla Texto, vuelta V0b. Funde [`guion-v7.md`](guion-v7.md) (Ep. 3, *La deuda defraudada*) y `004-el-lavado/guion-v3.md` (rama `claude/optimistic-newton-y8tdsx`; Ep. 4, *El lavado*) según [`flujo/biblia.md`](flujo/biblia.md), que manda. Ninguno de los dos guiones de origen se tocó.
+**Estado:** v1 de la fusión, 2026-12-11, sin fe del Escribano; con las tres notas de Dirección aplicadas (la tercera, el cotejo del Escribano, manda). Silla Texto, vuelta V0b. Funde [`guion-v7.md`](guion-v7.md) (Ep. 3, *La deuda defraudada*) y `004-el-lavado/guion-v3.md` (rama `claude/optimistic-newton-y8tdsx`; Ep. 4, *El lavado*) según [`flujo/biblia.md`](flujo/biblia.md), que manda. Ninguno de los dos guiones de origen se tocó.
 **Pregunta central** (en dos tiempos, decisión de Dirección del 2026-12-11 sobre una nota de Plataforma): primera mitad, la de la v7, «¿Cómo se infló la deuda justo cuando, gracias al guano, por fin había con qué pagarla?», justo después de las dos frases del caso (en la toma B de la v6 empezaba hacia el s. 14,7: cabe antes de los 15 s; si en la toma nueva pasa de 15 s, se cambia por la forma corta de la biblia, «¿Cómo se infló esa deuda?»). Segunda mitad, la de la v3, «¿Cómo se le quita la mancha a una deuda?», después de la junta y de las dos leyes (≈ 0:40). **Se paga en:** ESC 6 («Así se infló la deuda») y ESC 9 (*lavado*); el eco exacto, en la ESC 14.
 **Palabra del episodio:** *los consolidados* (Q, p. 174), quieta y a pantalla completa en la ESC 6. *Lavar* queda como concepto en tiza en la ESC 9 (biblia, registro de decisiones).
-**Duración estimada:** **2441 palabras de voz × 0,478 s ≈ 1167 s ≈ 19 min 27 s** con los respiros de montaje (razón medida de la v7). Techo de la biblia: 2500; meta: 2320 (ver «Palabras por escena»). La cifra buena la da la toma.
+**Duración estimada:** **2412 palabras de voz × 0,478 s ≈ 1153 s ≈ 19 min 13 s** con los respiros de montaje (razón medida de la v7). Techo de la biblia: 2500; meta: 2320 (ver «Palabras por escena»). La cifra buena la da la toma.
 **Silencios:** dos, de 2 s: ESC 4 (sobre los 948 500; queda el ambiente del corcho) y ESC 14 (después de «se beneficiaron»; calla también el ambiente). **Cameos:** el cuervo después de *lavado* (ESC 9) y la sorpresa del gato después de la tabla rasa (ESC 14).
 
 **Criterio de escritura** (skills cargados con la herramienta Skill en esta sesión):
@@ -23,16 +23,16 @@ ESC 2  Papeles viejos; el guano les pone precio; ley, expediente, plazo, vale; u
        → PERO la ley dejó dos huecos:
 ESC 3  Especulador; (cuatro manos, en pantalla); corrupción. Entonces…
        → POR ESO, de vuelta al reclamo del comienzo, con nombres:
-ESC 4  Novoa, Elías, 948 500, Torrico; Novoa recibió una parte chica. (Elías lo contará en una carta.)
+ESC 4  Novoa, Elías, 948 500, Torrico; Novoa recibió una parte chica. (Elías lo contará en una carta.) El gobierno no hizo nada.
        → PERO el de Novoa no fue el único:
 ESC 5  La Fuente le pide a Mendiburu «de preferencia»; el grabado de los gallinazos.
        → POR ESO la deuda creció como creció:
 ESC 6  Plazos, 16 de cada 100, pocas manos, los consolidados, su cabecilla. Así se infló. «Y los vales no se quedaron en Lima.»
        → (pausa de anuncios ≈ 8:00, con el bucle abierto) PERO ¿adónde?:
-ESC 7  Murrieta y Mendiburu; dos encargos; qué es un bono.
+ESC 7  Murrieta y Mendiburu; dos encargos; crédito en Londres desde 1849; qué es un bono.
        → POR ESO un vale podía cambiarse por algo que valía más:
 ESC 8  Un vale de mil pesos; el contrato de Hegan.
-       → POR ESO el negocio estaba en tener los vales antes del cambio:
+       → POR ESO el negocio estaba en tener los vales antes del canje:
 ESC 9  Las casas del guano juntaron vales antes de firmar; la mitad de la deuda se volvió externa; lavado.
        → PERO alguien habló:
 ESC 10 Elías denuncia; lo meten preso; revolución. Le falta la lista de pagos.
@@ -43,7 +43,7 @@ ESC 12 La lista de pagos; Elías en ella. Entonces…
        → PERO aun así se investigó:
 ESC 13 La junta encuentra doce millones; la ley suspende; los acusados huyen.
        → PERO los vales ya tenían quien los defendiera:
-ESC 14 Petición con Hegan; diplomáticos; barcos; tabla rasa [SILENCIO]; Elías deja el gabinete; eco de la pregunta.
+ESC 14 Petición con Hegan; diplomáticos; barcos; Elías deja el gabinete; tabla rasa [SILENCIO]; eco de la pregunta.
        → POR ESO la costumbre siguió:
 ESC 15 Ninguna condena registrada; la prueba del historiador; la década costó el doble; 1857 sentó bases; el viejo consolidado con Dreyfus.
 ```
@@ -81,7 +81,7 @@ Años después, una junta del Estado revisó esa deuda: más de la mitad salió 
 ¿Cómo se le quita la mancha a una deuda? [PAUSA 1,2s]
 
 <!-- {tono: la promesa, en voz baja | etiquetas: [calm]} -->
-Y al hombre que la había denunciado en un periódico lo metieron preso. [PAUSA 0,6s] Poco después, su nombre aparece en una lista de pagos del propio Estado. [PAUSA 1,5s] <!-- respiro de montaje +1,5 s: la foto clavada del revés y el renglón encerrado en rojo, sin nombre -->
+Y a ese intermediario, cuando denunció el negocio en un periódico, lo metieron preso. [PAUSA 0,6s] Poco después, su nombre aparece en una lista de pagos del propio Estado. [PAUSA 1,5s] <!-- NUEVA: «a ese intermediario, cuando denunció el negocio» por «al hombre que la había denunciado» (v3): que se oiga que el intermediario del caso y el que denuncia son la misma persona, sin nombrarla todavía (Escribano R2; tercera nota de Dirección, n.º 8) · Q, pp. 171–172 --> <!-- respiro de montaje +1,5 s: la foto clavada del revés y el renglón encerrado en rojo, sin nombre -->
 
 **Piezas y anclas:**
 
@@ -144,7 +144,7 @@ En mil ochocientos cincuenta y uno asumió la presidencia José Rufino Echenique
 | «Imagina que» | El ganado sale; queda un papel `RECLAMO`, `EJEMPLO` | Bonilla, pp. 20–21 |
 | «las islas de Chincha» | Mapa Pisco–Chincha; `ISLAS DE CHINCHA · FRENTE A PISCO` | Cancino |
 | «muchos brazos» | Pala, carga y traslado al barco; ningún rótulo sobre una figura | Bonilla, pp. 10–11; Méndez |
-| «los acreedores de Londres.» | Hito `1849 · ARREGLO DE LA DEUDA EXTERNA` (aquí se cuenta; en la ESC 7 la voz solo recuerda que se pagaba con la mitad del guano, nota de Dirección n.º 2) | Q, pp. 178–179 |
+| «los acreedores de Londres.» | Hito `1849 · ARREGLO DE LA DEUDA EXTERNA` (aquí se cuenta; en la ESC 7 la voz solo recuerda que desde entonces había crédito en Londres) | Q, pp. 178–179 |
 | «la deuda interna» | Tiza `DEUDA INTERNA: LA QUE EL ESTADO TENÍA CON GENTE DEL PAÍS` | — |
 | «ordenar la deuda interna.» | `16 DE MARZO DE 1850 · LEY DE CONSOLIDACIÓN`; `GOBIERNA RAMÓN CASTILLA (1845–1851)` | Q, p. 170, n. 111 |
 | «consolidación» / «plazo oficial» / «un vale» | Tiza de consolidar; reloj `PLAZO OFICIAL`; vale `OBLIGACIÓN DEL ESTADO · GANA INTERESES · RECREACIÓN` | Q, pp. 169–171, 180 |
@@ -220,7 +220,10 @@ Echenique le dijo en persona a Elías que ese reclamo no había cumplido el plaz
 Lo sabemos por Elías, que más tarde lo contó en una carta a Echenique. [PAUSA 1s] <!-- NUEVA: anuncia las cartas sin fecha ni periódico (la biblia deja el hecho para la ESC 10); sale de la frase de la v7 «Lo sabemos por Elías, que en agosto de 1853 publicó dos cartas a Echenique. En la segunda contó el caso de Novoa.» · Q, p. 171, n. 112; p. 172, n. 114 --> <!-- respiro de montaje +2 s: una carta doblada, sin fecha, junto al acta -->
 
 <!-- {tono: bajo, sin énfasis | etiquetas: [calm] [slowly] [serious]} -->
-¿Y cuánto le llegó a Novoa? [PAUSA 0,5s] Según Quiroz, ella probablemente recibió alrededor de ciento ochenta mil pesos, también en vales. [PAUSA 1,5s] <!-- respiro de montaje +3,5 s: pedido, aprobado y recibido en la misma mesa; sello CONTINÚA sobre el acta -->
+¿Y cuánto le llegó a Novoa? [PAUSA 0,5s] Según Quiroz, ella probablemente recibió alrededor de ciento ochenta mil pesos, también en vales. [PAUSA 1,5s] <!-- respiro de montaje +3 s: pedido, aprobado y recibido en la misma mesa -->
+
+<!-- {tono: cierre seco | etiquetas: [calm] [serious]} -->
+Según Quiroz, el gobierno no hizo nada para llevar a juicio a los involucrados en la trama que denunció Elías. [PAUSA 1,5s] <!-- NUEVA (ajuste mínimo): en la v7 era «Sí dice que el gobierno no hizo nada…», detrás de una frase que salió; se dice una sola vez en el episodio, aquí (Escribano 3.9; tercera nota de Dirección, n.º 7) · Q, p. 172, n. 115 --> <!-- respiro de montaje +3 s: sello CONTINÚA sobre el acta -->
 
 **Piezas y anclas** (las de la v7, ESC 3; Coz sigue solo en pantalla, n.º 8 de la v7):
 
@@ -234,9 +237,10 @@ Lo sabemos por Elías, que más tarde lo contó en una carta a Echenique. [PAUSA
 | «novecientos cuarenta y ocho mil quinientos» | La cifra llena el hueco del sello; sola durante el silencio. Después, sin voz: `1,58 VECES 600 000 · 1,90 VECES 500 000 · CÁLCULO NUESTRO` (la frase «entre una vez y media y casi el doble» sale de la voz, nota de Dirección n.º 7) | Q, p. 171 |
 | «Juan Crisóstomo Torrico» | Foto y ficha `MINISTRO DE GUERRA`; flecha de favor | Q, pp. 171, 174 |
 | «lo contó en una carta» | Carta doblada, sin fecha ni cabecera (la fecha y *El Comercio* llegan en la ESC 10) | Q, n. 112 |
-| «ciento ochenta mil» | `NOVOA · PROBABLEMENTE ≈ 180 000 EN VALES`; sello `CONTINÚA` | Q, n. 113 |
+| «ciento ochenta mil» | `NOVOA · PROBABLEMENTE ≈ 180 000 EN VALES` | Q, n. 113 |
+| «no hizo nada para llevar a juicio» | Sello `CONTINÚA` sobre el acta de Novoa | Q, p. 172, n. 115 |
 
-**Fuente:** Q, p. 171 y nn. 112–113 (todo el caso; «probablemente recibió alrededor de 180.000 pesos en vales»); Q, p. 172, n. 114 (las cartas); Q, p. 181 y decreto de Huancayo (la abolición). Cálculos nuestros: 948 500 ÷ 600 000 = 1,58; ÷ 500 000 = 1,90.
+**Fuente:** Q, p. 171 y nn. 112–113 (todo el caso; «probablemente recibió alrededor de 180.000 pesos en vales»); Q, p. 172, nn. 114–115 (las cartas; «el gobierno no hizo nada para procesar a los involucrados»); Q, p. 181 y decreto de Huancayo (la abolición). Cálculos nuestros: 948 500 ÷ 600 000 = 1,58; ÷ 500 000 = 1,90.
 
 ---
 
@@ -338,19 +342,19 @@ Echenique le escribió en septiembre de mil ochocientos cincuenta y dos a la cas
 Echenique lo envió a Londres en mil ochocientos cincuenta y tres, con dos encargos. [PAUSA 0,4s] Uno era renegociar el arreglo con los acreedores de Londres. [PAUSA 0,4s] El otro es el que importa aquí. [PAUSA 0,4s] Tenía que ver con los vales: cambiar parte de la deuda de adentro, la interna, por deuda nueva de afuera, la externa. [PAUSA 1,2s] <!-- respiro de montaje +2 s: los dos sobres en la ruta Lima–Londres; el segundo, subrayado -->
 
 <!-- {tono: explicativo, la premisa del bono | etiquetas: [calm]} -->
-Desde mil ochocientos cuarenta y nueve, el Perú pagaba su vieja deuda de Londres con la mitad de lo que dejaba el guano vendido allá. [PAUSA 0,4s] Así había vuelto a tener crédito afuera. [PAUSA 0,6s] Ese crédito tomaba la forma de bonos. [PAUSA 0,4s] Un bono es una promesa de pago, como el vale, pero de la deuda externa, y se cobraba en Londres. [PAUSA 1,5s] <!-- respiro de montaje +2,5 s: en el Atlántico, el vale y el bono, quietos, uno junto al otro -->
+Desde mil ochocientos cuarenta y nueve, el Perú había vuelto a tener crédito en Londres. [PAUSA 0,6s] Un bono era una promesa de pago, como el vale, pero de la deuda externa, y se cobraba en Londres. [PAUSA 1,5s] <!-- NUEVA: la premisa del bono sin el pago con la mitad del guano, que no está en Quiroz (tercera nota de Dirección, n.º 1); junta «Así había vuelto a tener crédito afuera» (v3) con el año del arreglo; «es» pasa a «era» para concordar con «se cobraba» (Escribano 1.15) · Q, pp. 178–179; n. 141 --> <!-- respiro de montaje +2,5 s: en el Atlántico, el vale y el bono, quietos, uno junto al otro -->
 
-**Piezas y anclas** (de la v7, ESC 7, y de la v3, ESC 1; sale de la voz «Esa casa había intervenido en el arreglo de 1849». Por la nota de Dirección n.º 2, que prevalece sobre la tabla «Lo que se repite», la voz recuerda el pago de 1849 con la mitad del guano para que el bono tenga por qué valer; el arreglo se **cuenta** una vez, en la ESC 2):
+**Piezas y anclas** (de la v7, ESC 7, y de la v3, ESC 1; sale de la voz «Esa casa había intervenido en el arreglo de 1849». Por la nota de Dirección n.º 2, que prevalece sobre la tabla «Lo que se repite», la voz recuerda que desde 1849 el Perú había vuelto a tener crédito en Londres, para que el bono tenga por qué valer (el pago con la mitad del guano salió por la tercera nota, n.º 1); el arreglo se **cuenta** una vez, en la ESC 2):
 
 | Al oír | Pieza | Fuente |
 |---|---|---|
 | «la casa de comercio Murrieta» | `LIMA · 10 DE SEPTIEMBRE DE 1852`; carta con `RECREACIÓN`; flecha `favor` `RECOMIENDA A MENDIBURU` | Q, n. 139 |
 | «el ministro al que La Fuente le pidió firmar» | La foto de Mendiburu se ilumina; las cartas de enero y junio, tenues | Q, n. 121 |
 | «con dos encargos» | Ruta Lima–Londres; tiras `1 · RENEGOCIAR EL ARREGLO DE 1849` y `2 · CAMBIAR DEUDA INTERNA POR EXTERNA`, la segunda subrayada en rojo; vuelve el hito de 1849, sin voz | Q, p. 179 |
-| «Desde mil ochocientos cuarenta y nueve» | La postal del Támesis se vuelve mapa: el saco de guano viaja a Gran Bretaña; `50 % → BONISTAS DE LONDRES (VIZCARRA, P. 26)` | V, p. 26; Q, p. 178 |
-| «Un bono es» | En el Atlántico, `VALE · DEUDA INTERNA · LIMA` y `BONO · DEUDA EXTERNA · LONDRES` | Q, pp. 178, 180 |
+| «Desde mil ochocientos cuarenta y nueve» | La postal del Támesis se vuelve mapa; vuelve el hito `1849 · ARREGLO DE LA DEUDA EXTERNA`. El dato de Vizcarra (la mitad del guano) no entra; si Dirección lo quiere en pantalla, va con `NO ESTÁ EN QUIROZ` | Q, pp. 178–179 |
+| «Un bono era» | En el Atlántico, `VALE · DEUDA INTERNA · LIMA` y `BONO · DEUDA EXTERNA · LONDRES` | Q, pp. 178, 180 |
 
-**Fuente:** V, p. 26 (la mitad del guano vendido en Gran Bretaña, contratos de enero de 1849); «había vuelto a tener crédito afuera», texto aprobado de `004-el-lavado/guion.md`, ESC 1; Q, pp. 178–179 y n. 139 (carta a Murrieta; Mendiburu en Londres en 1853 con dos encargos); Q, n. 121 (Mendiburu, ministro de Hacienda en 1852); Q, pp. 178 y 180 (bonos de la deuda externa en Londres).
+**Fuente:** Q, pp. 178–179 (el arreglo de 1849); Q, n. 141 (los documentos de Osma «elevaron el crédito peruano en el exterior»); «había vuelto a tener crédito afuera», texto aprobado de `004-el-lavado/guion.md`, ESC 1; Q, pp. 178–179 y n. 139 (carta a Murrieta; Mendiburu en Londres en 1853 con dos encargos); Q, n. 121 (Mendiburu, ministro de Hacienda en 1852); Q, pp. 178 y 180 (bonos de la deuda externa en Londres).
 
 ---
 
@@ -366,7 +370,7 @@ Desde mil ochocientos cuarenta y nueve, el Perú pagaba su vieja deuda de Londre
 Pongamos un vale de mil pesos. [PAUSA 0,6s] En el mercado, ese vale se vendía por unos cuatrocientos. [PAUSA 0,6s] Un bono de mil pesos, en cambio, pronto llegó a venderse por casi mil. [PAUSA 0,8s] Ahora imagina que el Estado te recibe el vale y te entrega un bono por la misma suma escrita. [PAUSA 0,6s] Tus cuatrocientos pesos se vuelven casi mil. [PAUSA 1,5s] <!-- respiro de montaje +2 s: las dos balanzas, 400 y 1000, quietas; `CÁLCULO NUESTRO` -->
 
 <!-- {tono: del ejemplo al documento, seco | etiquetas: [calm] [serious]} -->
-Un cambio así se firmó de verdad. [PAUSA 0,6s] En agosto de mil ochocientos cincuenta y dos, el Estado contrató con Joseph Hegan dos millones en vales por dos millones en bonos. [PAUSA 0,8s] Quiroz llama a ese negocio una especulación muy rentable. [PAUSA 3s]
+Un canje así, de vales por bonos, ya se había firmado antes de ese viaje. [PAUSA 0,6s] En agosto de mil ochocientos cincuenta y dos, el Estado contrató con Joseph Hegan dos millones en vales por dos millones en bonos. [PAUSA 0,8s] Quiroz llama a ese negocio una especulación muy rentable. [PAUSA 3s] <!-- NUEVA: «Un canje así, de vales por bonos, ya se había firmado antes de ese viaje» por «Un cambio así se firmó de verdad» (v3): avisa el salto atrás, del viaje de Mendiburu en 1853 al contrato de Hegan de 1852, sin atribuirle a Mendiburu un contrato que no fue suyo (Escribano 2.6 y R4); presenta «canje» (tercera nota, n.º 9) · Q, p. 180, n. 143 («había sido contratada antes») -->
 
 **Piezas y anclas** (las de la v3, ESC 2):
 
@@ -391,13 +395,13 @@ Un cambio así se firmó de verdad. [PAUSA 0,6s] En agosto de mil ochocientos ci
 
 **VO:**
 <!-- {tono: la consecuencia, dicha en llano | etiquetas: [calm] [serious]} -->
-Con esa diferencia, el negocio estaba en tener los vales antes del cambio. [PAUSA 0,8s] Después llegaron los contratos grandes, con dos casas que vendían el guano del Estado. [PAUSA 0,6s] Esas casas habían juntado vales antes de firmar, y ganaron con la subida. [PAUSA 0,6s] Según Quiroz, con esos dos contratos, cerca de la mitad de toda la deuda de la consolidación se volvió deuda externa, en silencio. [PAUSA 1,2s] <!-- NUEVA: la primera frase es el puente «por eso» entre la ESC 8 y la 9 (ver «Frases nuevas»); generaliza lo que Quiroz dice de Uribarren y Montané, que acumularon vales antes de la firma y «en consecuencia» ganaron con el alza · Q, p. 180 y n. 143 --> <!-- respiro de montaje +2 s: la línea FIRMA DEL CONTRATO separa los vales que ya tenían de los que cambiaron; el corrector rodea en ocre la mitad de la pila -->
+Con esa diferencia, el negocio estaba en tener los vales antes del canje. [PAUSA 0,8s] Después llegaron los contratos grandes, con dos casas que vendían el guano del Estado. [PAUSA 0,6s] Esas casas habían juntado vales antes de firmar, y ganaron con la subida. [PAUSA 0,6s] Según Quiroz, con esos contratos, cerca de la mitad de toda la deuda de la consolidación se volvió deuda externa, en silencio. [PAUSA 1,2s] <!-- NUEVA: la primera frase es el puente «por eso» entre la ESC 8 y la 9 (ver «Frases nuevas»); generaliza lo que Quiroz dice de Uribarren y Montané, que acumularon vales antes de la firma y «en consecuencia» ganaron con el alza · Q, p. 180 y n. 143 --> <!-- respiro de montaje +2 s: la línea FIRMA DEL CONTRATO separa los vales que ya tenían de los que cambiaron; el corrector rodea en ocre la mitad de la pila -->
 
 <!-- {tono: explicativo, el precio para el país | etiquetas: [calm]} -->
-En el papel, el Estado pagaba menos interés, porque el bono rendía menos que el vale. [PAUSA 0,6s] Pero, según Quiroz, comprometía su crédito afuera para pagar una deuda creada en gran parte con deshonestidad en su propia administración. [PAUSA 0,5s] Y esos cambios hacían más difícil investigarla y anularla después. [PAUSA 1,2s] <!-- respiro de montaje +2 s: la carpeta INVESTIGACIÓN cerrada sobre el vale -->
+En el papel, el Estado pagaba menos interés, porque el bono rendía menos que el vale. [PAUSA 0,6s] Pero, según Quiroz, comprometía su crédito afuera para pagar una deuda creada en gran parte con deshonestidad en su propia administración. [PAUSA 0,5s] Y esos canjes hacían más difícil investigarla y anularla después. [PAUSA 1,2s] <!-- NUEVA (ajustes de palabra en el acto III): «canje» por «cambio» para el paso de vale a bono (tercera nota, n.º 9); sale «dos» de «esos dos contratos», porque el 46 % de Quiroz no se reparte entre dos contratos (Escribano 2.13; tercera nota, n.º 4); «Quiroz» por «El historiador Alfonso Quiroz», ya presentado en la ESC 2 · Q, pp. 172–173, 180–181 --> <!-- respiro de montaje +2 s: la carpeta INVESTIGACIÓN cerrada sobre el vale -->
 
 <!-- {tono: cierre del acto; la palabra, despacio | etiquetas: [calm] [slowly]} -->
-Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el Estado debía pagar enteros. [PAUSA 0,6s] El historiador Alfonso Quiroz llama a esos cambios un lavado: se diseñaron para que los vales manchados por su origen salieran limpios, como bonos. [PAUSA 2,5s] <!-- respiro de montaje +4 s, sin voz: la franja del canje completa; el cuervo se posa, ladea la cabeza y se lleva una moneda de la bolsa (cameo 1) -->
+Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el Estado debía pagar enteros. [PAUSA 0,6s] Quiroz llama a esos canjes un lavado: se diseñaron para que los vales manchados por su origen salieran limpios, como bonos. [PAUSA 2,5s] <!-- respiro de montaje +4 s, sin voz: la franja del canje completa; el cuervo se posa, ladea la cabeza y se lleva una moneda de la bolsa (cameo 1) -->
 
 **Piezas y anclas** (las de la v3, ESC 2):
 
@@ -426,7 +430,7 @@ Entonces, por un lado entraban vales que valían poco, y por el otro salían bon
 Pero alguien habló. [PAUSA 0,6s] En agosto de mil ochocientos cincuenta y tres, Domingo Elías publicó dos cartas en El Comercio contra la consolidación. [PAUSA 0,6s] Era el mismo que movió el reclamo de Novoa, y conocía el negocio por dentro. [PAUSA 1s] <!-- NUEVA: «Era el mismo que movió el reclamo de Novoa» reemplaza la frase de la v3 que volvía a presentar a Elías y a contar el caso (dicho una vez, en la ESC 4); conserva su cláusula «y conocía el negocio por dentro» · Q, p. 171 -->
 
 <!-- {tono: explicativo, sin tomar partido | etiquetas: [calm]} -->
-Elías sostenía que la consolidación no beneficiaba a los reclamantes originales, sino a los que especulaban con los vales. [PAUSA 0,8s] El gobierno no procesó a ninguno de los acusados. [PAUSA 0,4s] A quien apresó fue a Elías, que al salir encabezó una revolución contra Echenique. [PAUSA 1s] Según Quiroz, la documentación oficial confirma hoy el grueso de esas denuncias. [PAUSA 1,2s] <!-- NUEVA (recorte dentro de la frase): sale «los agiotistas:», que la voz no presenta; queda «los que especulaban con los vales» de la v3 (nota de Dirección n.º 6) · Q, p. 171 --> <!-- respiro de montaje +3 s: `SE SOSPECHABA QUE ECHENIQUE RECIBIÓ HASTA 2 MILLONES (CASÓS Y ELÍAS · Q, N. 126)`, sin voz -->
+Elías sostenía que la consolidación no beneficiaba a los reclamantes originales, sino a los que especulaban con los vales. [PAUSA 0,8s] Y el gobierno apresó a Elías, que al salir encabezó una revolución contra Echenique. [PAUSA 1s] Según Quiroz, el estudio de la documentación oficial confirmó el grueso de las denuncias de Elías. [PAUSA 1,2s] <!-- NUEVA: sale «los agiotistas:», que la voz no presenta (segunda nota, n.º 6); sale «El gobierno no procesó a ninguno de los acusados», dicho ya en la ESC 4 con las palabras de Quiroz (tercera nota, n.º 7); «Y el gobierno apresó a Elías» por «A quien apresó fue a Elías», que perdía el sujeto (Escribano R6); «el estudio de la documentación oficial confirmó el grueso de las denuncias de Elías» por «la documentación oficial confirma hoy el grueso de esas denuncias» (Escribano 3.11) · Q, pp. 171–172 --> <!-- respiro de montaje +3 s: `SE SOSPECHABA QUE ECHENIQUE RECIBIÓ HASTA 2 MILLONES (CASÓS Y ELÍAS · Q, N. 126)`, sin voz -->
 
 <!-- {tono: matiza, sin ironía | etiquetas: [calm] [thoughtful]} -->
 Elías no denunciaba desde afuera. [PAUSA 0,4s] Él mismo movía expedientes por comisión, y Echenique le había quitado el contrato para cargar el guano. [PAUSA 0,6s] Su denuncia traía información y también defendía sus intereses. [PAUSA 1,2s] <!-- respiro de montaje +2 s: bajo su foto, las dos notas, la comisión y el carguío tachado -->
@@ -442,9 +446,9 @@ Y a Elías todavía le faltaba aparecer en esa lista de pagos. [PAUSA 1,5s]
 | «dos cartas en El Comercio» | Se completa el recorte: `EL COMERCIO · 12 Y 16 DE AGOSTO DE 1853 · RECREACIÓN`; flecha `denuncia` | Q, pp. 171–172, n. 114 |
 | «el reclamo de Novoa» | Brillan la silueta de Novoa y las flechas de la ESC 4; nada se redibuja | Q, p. 171 |
 | «los que especulaban con los vales» | Flecha `denuncia` de Elías a los consolidados; `AGIOTISTAS` solo en pantalla, con su definición | Q, p. 171 |
-| «no procesó» | Flecha `castigo` `NO LOS PROCESA`, tachada; en el respiro, la carpeta de Bolívar sin voz | Q, p. 172 |
-| «A quien apresó fue a Elías» | `PRESO` pasa a `LO APRESA`; flecha `cargo` `ENCABEZA LA REVOLUCIÓN` | Q, p. 172 |
-| «confirma hoy el grueso» | `«CONFIRMAN EL GRUESO DE LAS DENUNCIAS HECHAS POR ELÍAS» · Q, P. 172` | Q, p. 172 |
+| (sin voz) | Flecha `castigo` `NO LOS PROCESA`, tachada; en el respiro, la carpeta de Bolívar sin voz | Q, p. 172 |
+| «el gobierno apresó a Elías» | `PRESO` pasa a `LO APRESA`; flecha `cargo` `ENCABEZA LA REVOLUCIÓN` | Q, p. 172 |
+| «confirmó el grueso» | `«CONFIRMAN EL GRUESO DE LAS DENUNCIAS HECHAS POR ELÍAS» · Q, P. 172` | Q, p. 172 |
 | «el contrato para cargar el guano» | Contrato con flecha `LE QUITA EL CARGUÍO`, tachada; `CON TRABAJADORES CHINOS ENDEUDADOS, PERSONAS ESCLAVIZADAS Y PRESOS` | Q, pp. 162, 170 |
 | «esa lista de pagos» | Vuelve el borde del libro de cuentas, sin nombre legible | Q, p. 182 |
 
@@ -464,7 +468,7 @@ Y a Elías todavía le faltaba aparecer en esa lista de pagos. [PAUSA 1,5s]
 Pero el que denunció llegó al poder. [PAUSA 1s] La revolución se volvió una guerra civil en casi todo el país. [PAUSA 0,5s] En mil ochocientos cincuenta y cinco cayó Echenique, volvió Castilla, y Elías, el que había estado preso, fue su ministro de Hacienda. [PAUSA 1,2s] <!-- respiro de montaje +2 s: de la cárcel al ministerio, las dos flechas a la misma altura -->
 
 <!-- {tono: sobrio, expone la defensa sin burla | etiquetas: [calm]} -->
-Echenique contó esa historia de otra manera. [PAUSA 0,4s] Ese mismo año publicó su defensa. [PAUSA 0,5s] Según Quiroz, sostenía que miles de familias se habían beneficiado con la consolidación. [PAUSA 0,5s] El libro lo llama una cínica pretensión. [PAUSA 1,2s] <!-- NUEVA: «Echenique contó esa historia de otra manera» y «Ese mismo año publicó su defensa» adaptan «Pero Echenique lo contó de otra manera» y «En mil ochocientos cincuenta y cinco publicó su defensa» (v7): el «lo» perdía su antecedente y el año ya se acababa de decir · Q, p. 173, n. 117 (*Vindicación*, Nueva York, 1855) --> <!-- respiro de montaje +2,5 s: el libro de 1855; vuelven los vales en el grupo chico de la ESC 6; acta de Echenique con sus 13 800 y su juramento, sin voz -->
+Echenique defendió la consolidación en un libro de mil ochocientos cincuenta y cinco: según Quiroz, sostenía que miles de familias se habían beneficiado con ella. [PAUSA 0,5s] Quiroz lo llama una cínica pretensión. [PAUSA 1,2s] <!-- NUEVA: reescritura del Escribano (R8), que junta «Pero Echenique lo contó de otra manera», «En mil ochocientos cincuenta y cinco publicó su defensa» y «Según Quiroz, sostenía…» (v7): el «lo» apuntaba a la guerra civil y no a la consolidación (tercera nota, n.º 8). «Quiroz lo llama» por «El libro lo llama», porque ahora se oyen dos libros · Q, p. 173, n. 117 (*Vindicación*, Nueva York, 1855) --> <!-- respiro de montaje +2,5 s: el libro de 1855; vuelven los vales en el grupo chico de la ESC 6; acta de Echenique con sus 13 800 y su juramento, sin voz -->
 
 <!-- {tono: grave, contenido | etiquetas: [calm] [serious]} -->
 En plena guerra, Castilla había decretado la libertad de las personas esclavizadas. [PAUSA 0,5s] Según Quiroz, lo hizo para ganar respaldo popular y para reclutar soldados. [PAUSA 1,2s] <!-- respiro de montaje +2 s: la hoja del decreto de Huancayo, quieta -->
@@ -495,7 +499,7 @@ En plena guerra, Castilla había decretado la libertad de las personas esclaviza
 Ya en el poder, el nuevo gobierno indemnizó a los antiguos dueños, con trescientos pesos por cada persona liberada. [PAUSA 0,6s] En total les entregó casi ocho millones de pesos, la mayor parte en vales. [PAUSA 0,8s] En esa lista de pagos hay un renglón con el nombre del ministro de Hacienda. [PAUSA 0,6s] Domingo Elías, el tercer antiguo dueño más importante, recibió ciento once mil pesos en vales. [PAUSA 1,5s] <!-- respiro de montaje +3 s: el renglón de Elías encerrado en rojo, ahora legible; la foto de Elías al margen -->
 
 <!-- {tono: explicativo, seco | etiquetas: [calm] [serious]} -->
-Algunos antiguos dueños pusieron en sus listas a personas que ya habían muerto, o inflaron las cifras. [PAUSA 0,6s] Y esos vales se pagaron puntualmente: hacia mil ochocientos sesenta, ya se pagaban casi por su valor escrito. [PAUSA 0,8s] Según Quiroz, Castilla y Elías pagaban así favores políticos, para asegurar el respaldo de la élite al nuevo gobierno, a costa del Estado. [PAUSA 1,2s] <!-- respiro de montaje +2 s: el vale de manumisión junto al vale de 400 de la ESC 8 -->
+Algunos antiguos dueños contaron a personas que ya habían muerto, o inflaron las cifras. [PAUSA 0,6s] Y esos vales se pagaron puntualmente: hacia mil ochocientos sesenta, ya se pagaban casi por su valor escrito. [PAUSA 0,8s] Según Quiroz, Castilla y Elías pagaban así favores políticos, para asegurar el respaldo de la élite al nuevo gobierno, a costa del Estado. [PAUSA 1,2s] <!-- NUEVA: «contaron a personas» por «pusieron en sus listas a personas» (v3): «lista» queda para la lista de pagos y la de Dreyfus (Escribano; tercera nota, n.º 6) · Q, p. 182 --> <!-- respiro de montaje +2 s: el vale de manumisión junto al vale de 400 de la ESC 8 -->
 
 <!-- {tono: cierre del acto, bajo y firme | etiquetas: [calm] [slowly]} -->
 Entonces, para Quiroz, el nuevo gobierno repetía, en otra forma, lo que Elías había denunciado en sus cartas: favores del Estado para un grupo pequeño. [PAUSA 2s] <!-- respiro de montaje +3 s: la yuxtaposición del episodio, el recorte de El Comercio de 1853 y el libro cerrado de 1855 con la foto de Elías entre los dos -->
@@ -527,7 +531,7 @@ Entonces, para Quiroz, el nuevo gobierno repetía, en otra forma, lo que Elías 
 Aun así, se investigó. [PAUSA 0,5s] Según Quiroz, la junta de mil ochocientos cincuenta y cinco hizo una investigación exhaustiva, y al principio la respaldaron el gobierno y el Congreso. [PAUSA 0,6s] Encontró unos doce millones de pesos en expedientes irregulares o ilegales. [PAUSA 1,2s] <!-- NUEVA: el hallazgo de la junta, con su cifra; en la v3 era el arranque del gancho («Doce millones de pesos»), que en la fusión dice solo «más de la mitad» · Q, p. 183, n. 147 --> <!-- respiro de montaje +2,5 s: la marca roja vuelve entera sobre la pila; cuatro huecos punteados, `4 EXPEDIENTES ROBADOS` -->
 
 <!-- {tono: seco, los hechos | etiquetas: [calm] [serious]} -->
-A fines de mil ochocientos cincuenta y seis, una ley suspendió el pago de los vales fraudulentos. [PAUSA 0,4s] También detuvo, por un tiempo, los cambios por bonos. [PAUSA 0,6s] Algunas personas fueron llevadas a juicio, pero muchas ya habían huido del país, entre ellas Torrico, Echenique y Mendiburu. [PAUSA 1,5s] <!-- respiro de montaje +2,5 s: las tres fotos ya fuera de cuadro; sus chinches y el contorno claro; tres flechas `castigo` tachadas -->
+A fines de mil ochocientos cincuenta y seis, una ley suspendió el pago de los vales fraudulentos. [PAUSA 0,4s] También detuvo, por un tiempo, los canjes por bonos. [PAUSA 0,6s] Algunas personas fueron llevadas a juicio, pero muchas ya habían huido del país, entre ellas Torrico, Echenique y Mendiburu. [PAUSA 1,5s] <!-- respiro de montaje +2,5 s: las tres fotos ya fuera de cuadro; sus chinches y el contorno claro; tres flechas `castigo` tachadas -->
 
 **Piezas y anclas** (las de la v3, ESC 5):
 
@@ -551,16 +555,13 @@ A fines de mil ochocientos cincuenta y seis, una ley suspendió el pago de los v
 
 **VO:**
 <!-- {tono: tenso sin acelerar | etiquetas: [calm] [serious]} -->
-Los que tenían vales y bonos protestaron: decían que un vale era como un billete, y que quien lo compró no tenía por qué perder. [PAUSA 0,6s] Una de esas peticiones llegó al gobierno en enero de mil ochocientos cincuenta y siete. [PAUSA 0,4s] La encabezaban tres de ellos, y el primero de la lista era Hegan, probablemente el mismo del primer contrato. [PAUSA 1,2s] <!-- NUEVA: «tres de ellos» en lugar de «tres tenedores», que la voz no presenta (biblia, términos fijos); «del primer contrato» en lugar de «del primer cambio», para que no se confunda con otro cambio (nota de Dirección n.º 4) · Q, p. 184, n. 150; p. 180, n. 143 --> <!-- respiro de montaje +3 s: `ENCABEZAN: JOSÉ HEGAN, ANGEL RICHON Y JOSÉ VICENTE OYAGUE (Q, N. 150)` -->
+Los que tenían vales y bonos protestaron: decían que un vale era como un billete, y que quien lo compró no tenía por qué perder. [PAUSA 0,6s] Una de esas peticiones llegó al gobierno en enero de mil ochocientos cincuenta y siete. [PAUSA 0,4s] La encabezaban tres de ellos, y el primer nombre era Hegan, probablemente el mismo del canje de los dos millones. [PAUSA 1,2s] <!-- NUEVA: «tres de ellos» por «tres tenedores», que la voz no presenta; «el primer nombre» por «el primero de la lista», porque «lista» queda para la de pagos y la de Dreyfus; «del canje de los dos millones» por «del primer cambio», que la ESC 8 nunca llamó «primero» (Escribano R9; segunda nota, n.º 4; tercera nota, n.º 6) · Q, p. 184, n. 150; p. 180, n. 143 --> <!-- respiro de montaje +3 s: `ENCABEZAN: JOSÉ HEGAN, ANGEL RICHON Y JOSÉ VICENTE OYAGUE (Q, N. 150)` -->
 
 <!-- {tono: la presión, sin alzar la voz | etiquetas: [calm] [serious]} -->
-Los diplomáticos de Gran Bretaña y de Francia respaldaron a los que tenían vales y bonos. [PAUSA 0,5s] Barcos de guerra ingleses y franceses estaban listos para intervenir. [PAUSA 0,8s] Según Quiroz, aceptar lo que pedían los extranjeros era probablemente lo único que Castilla podía hacer para seguir en el poder. [PAUSA 1,2s] <!-- respiro de montaje +2 s: la foto de Castilla, sola, con la luz de la lámpara -->
+Los diplomáticos de Gran Bretaña y de Francia respaldaron a los que tenían vales y bonos. [PAUSA 0,5s] Barcos de guerra ingleses y franceses estaban listos para intervenir. [PAUSA 0,8s] Según Quiroz, aceptar lo que pedían los extranjeros era probablemente lo único que Castilla podía hacer para seguir en el poder. [PAUSA 1s] Elías se oponía a restituir los vales, y la presión lo sacó del gabinete. [PAUSA 1,2s] <!-- NUEVA: la salida de Elías va antes de la ley de marzo, con la frase del Escribano: dejó el gabinete antes de la restitución, y la v3 («Después se opuso…»), montada tras la ley, enseñaba una cronología falsa (tercera nota, n.º 3) · Q, p. 186, n. 157 --> <!-- respiro de montaje +2 s: la foto de Castilla, sola, con la luz de la lámpara; la flecha `cargo` de Elías se tacha -->
 
 <!-- {tono: el golpe; más bajo, no más alto | etiquetas: [calm] [slowly] [serious]} -->
-En marzo de mil ochocientos cincuenta y siete, Castilla y el Congreso dieron otra ley. [PAUSA 0,5s] Restauró todos los acuerdos sobre bonos y cambios que se habían suspendido. [PAUSA 0,6s] Quiroz la llama una ley de tabla rasa, porque en los hechos absolvía a los especuladores y funcionarios que se beneficiaron. [SILENCIO 2s]
-
-<!-- {tono: después del silencio, plano | etiquetas: [calm]} -->
-Elías se opuso a restituir los vales y tuvo que dejar el gabinete. [PAUSA 1,2s] <!-- NUEVA: sujeto explícito; en la v3 (E4·7) la frase empezaba «Después se opuso…», con Elías dicho antes · Q, p. 186 -->
+En marzo de mil ochocientos cincuenta y siete, Castilla y el Congreso dieron otra ley. [PAUSA 0,5s] Restauró todos los acuerdos sobre bonos y canjes que se habían suspendido. [PAUSA 0,6s] Quiroz la llama una ley de tabla rasa, porque en los hechos absolvía a los especuladores y funcionarios que se beneficiaron. [SILENCIO 2s]
 
 <!-- {tono: el eco, sin subrayar; la respuesta en frases cortas | etiquetas: [calm] [slowly] [thoughtful]} -->
 Entonces, ¿cómo se le quita la mancha a una deuda? [PAUSA 1s] La junta encontró el fraude. [PAUSA 0,4s] Pero los vales ya habían cambiado de manos. [PAUSA 0,4s] Buena parte ya eran bonos de Londres. [PAUSA 0,5s] Y detrás tenían diplomáticos y barcos de guerra. [PAUSA 0,6s] Una ley los volvió a poner en circulación. [PAUSA 2,5s] <!-- respiro de montaje +3 s, sin voz: la sorpresa del gato sobre ocre plano (cameo 2), corte seco de ida y vuelta -->
@@ -575,10 +576,11 @@ Entonces, ¿cómo se le quita la mancha a una deuda? [PAUSA 1s] La junta encontr
 | «Barcos de guerra» | Las islas con barcos en el horizonte; en el respiro, `VIVANCO · ALZADO EN ARMAS`, sin voz | Q, p. 184 |
 | «probablemente lo único» | `«PROBABLEMENTE EL ÚNICO» ARREGLO PARA MANTENERSE EN EL PODER (Q, P. 185)` | Q, p. 185 |
 | «tabla rasa» | El corrector intenta tachar y **el rojo se borra**; sello `ABSUELTO` con `«ABSOLVÍA, EN EFECTO» · Q, P. 185`. Silencio sin música ni ambiente sobre la imagen quieta | Q, p. 185 |
-| «dejar el gabinete» | La flecha `cargo` `MINISTRO DE HACIENDA` se tacha; nota `UGARTE (1926): SE MANTUVO LA RESPONSABILIDAD PENAL` [VERIFICAR página], sin voz | Q, p. 186; Ugarte |
+| «lo sacó del gabinete» (antes de la ley) | La flecha `cargo` `MINISTRO DE HACIENDA` se tacha | Q, p. 186, n. 157 |
+| (después del silencio, sin voz) | Nota `UGARTE (1926): SE MANTUVO LA RESPONSABILIDAD PENAL` [VERIFICAR página] | Ugarte |
 | «Entonces, ¿cómo se le quita la mancha» | La nota amarilla del gancho brilla; con cada frase, brilla una pieza ya escrita | — |
 
-**Fuente:** Q, pp. 183–184 (el argumento del billete; la junta); Q, p. 184, n. 150 (petición del 29 de enero de 1857 encabezada por José Hegan; la identidad con Joseph Hegan, «probablemente», E4); Q, pp. 184–185 (Huet y Sulivan; barcos «prestos a intervenir»; «probablemente el único»); Q, p. 185 (ley del 11 de marzo de 1857, «tabla rasa», «absolvía, en efecto»); Q, p. 186 (Elías se opone a la restitución y deja el gabinete).
+**Fuente:** Q, pp. 183–184 (el argumento del billete; la junta); Q, p. 184, n. 150 (petición del 29 de enero de 1857 encabezada por José Hegan; la identidad con Joseph Hegan, «probablemente», E4); Q, pp. 184–185 (Huet y Sulivan; barcos «prestos a intervenir»; «probablemente el único»); Q, p. 185 (ley del 11 de marzo de 1857, «tabla rasa», «absolvía, en efecto»); Q, p. 186, n. 157 (Elías se opone a la restitución y deja el gabinete antes de la ley de marzo).
 
 ---
 
@@ -591,13 +593,13 @@ Entonces, ¿cómo se le quita la mancha a una deuda? [PAUSA 1s] La junta encontr
 
 **VO:**
 <!-- {tono: sobrio, con respeto por el oficio | etiquetas: [calm] [thoughtful]} -->
-Tras la tabla rasa, el libro no registra ninguna condena. [PAUSA 0,8s] Para Alfonso Quiroz, eso no cierra el caso: la prueba del historiador no es la del juez. [PAUSA 0,5s] Trabaja con probabilidades, y la falta de una sentencia no quiere decir que no hubo corrupción. [PAUSA 1,5s] <!-- NUEVA: la primera frase reemplaza «Ninguna de las dos actas registra una condena» (v3), porque las actas de Mendiburu y Elías salen de la voz; [INF] sobre Q, pp. 183–185 (juicios y fugas; «absolvía, en efecto»): lo coteja el Escribano · Q, p. 43 para la prueba del historiador --> <!-- respiro de montaje +2,5 s: las dos actas con sus sellos SIN PENA REGISTRADA y ASCENDIDO, y la pizarra de la p. 43 -->
+Nadie de esta historia tiene una condena registrada. [PAUSA 0,8s] Para Quiroz, eso no cierra el caso: la prueba del historiador no es la del juez. [PAUSA 0,5s] La del historiador trabaja con probabilidades, y la falta de una sentencia no quiere decir que no haya habido corrupción. [PAUSA 1,5s] <!-- NUEVA: «Nadie de esta historia tiene una condena registrada» (propuesta del Escribano) reemplaza «Ninguna de las dos actas registra una condena» (v3), porque las actas salen de la voz; [INF] sobre Q, pp. 183–185. «Para Quiroz»: ya presentado. «La del historiador trabaja…» y «no haya habido» (Escribano: sujeto explícito y subjuntivo) · Q, p. 43 --> <!-- respiro de montaje +2,5 s: las dos actas con sus sellos SIN PENA REGISTRADA y ASCENDIDO, y la pizarra de la p. 43 -->
 
 <!-- {tono: la cuenta, despacio | etiquetas: [calm] [slowly]} -->
 ¿Cuánto costó la corrupción de esos años? [PAUSA 0,5s] Según la estimación de Quiroz, en la década de mil ochocientos cincuenta costó el doble que en la de mil ochocientos cuarenta. [PAUSA 1,5s] <!-- respiro de montaje +3 s: las dos pilas a la misma escala, 25 y 50 millones, quietas -->
 
 <!-- {tono: explicativo, la costumbre | etiquetas: [calm] [serious]} -->
-Esa cuenta se puede sacar, en parte, porque este caso dejó papeles. [PAUSA 0,6s] Y esos papeles muestran que la ley de mil ochocientos cincuenta y siete no cerró nada. [PAUSA 0,5s] Según Quiroz, al restituir esa deuda, reforzó una costumbre: compañías extranjeras que compraban a funcionarios para ganar contratos del guano cada vez mayores. [PAUSA 1,2s] <!-- respiro de montaje +2 s: el hilo de tinta sale de la ley de 1857 hacia la derecha; el riel se estira a 1869 -->
+La ley de mil ochocientos cincuenta y siete tampoco cerró el asunto. [PAUSA 0,5s] Según Quiroz, al restituir esa deuda, reforzó una costumbre: compañías extranjeras que compraban a funcionarios para ganar contratos del guano cada vez mayores. [PAUSA 1,2s] <!-- NUEVA: «La ley de mil ochocientos cincuenta y siete tampoco cerró el asunto» (Escribano) por «Esa cuenta se puede sacar… Y esos papeles muestran que la ley… no cerró nada» (v3): salen los papeles, que no tenían antecedente, y «no cerró nada» decía más que Quiroz · Q, p. 186 --> <!-- respiro de montaje +2 s: el hilo de tinta sale de la ley de 1857 hacia la derecha; el riel se estira a 1869 -->
 
 <!-- {tono: narrativo, el último hallazgo | etiquetas: [calm] [serious]} -->
 En mil ochocientos sesenta y nueve, el Perú firmó uno de esos contratos con la casa Dreyfus. [PAUSA 0,5s] Para que se ratificara, Dreyfus hizo entrar como accionistas a peruanos interesados en defenderlo. [PAUSA 0,6s] Entre ellos estaba un hermano de Torrico. [PAUSA 0,4s] Y estaba Nicanor González, al que Quiroz cuenta entre los que facilitaron el desvío de fondos públicos en los años cincuenta. [PAUSA 0,8s] En su libro, lo llama el viejo consolidado. [PAUSA 2,5s] <!-- respiro de montaje +1,5 s: CONTINÚA cae sobre la cartulina de González; un hilo rojo la une a «los consolidados» de la ESC 6 -->
@@ -612,8 +614,7 @@ Con ese contrato y sus socios de París, Dreyfus llegó a controlar casi como un
 | «ninguna condena» | Las dos actas clavadas, `SIN PENA REGISTRADA` (Mendiburu) y `ASCENDIDO` (Elías), y ninguna de condena; se cierran aquí | Q, pp. 172, 179–183, 186–187 |
 | «la prueba del historiador» | Pizarra, textual: «La falta de sentencias condenatorias no implica que no haya habido corrupción» (Q, p. 43) | Q, p. 43 |
 | «costó el doble» | Pila `1840–1849 · 25 MILLONES` y `1850–1859 · 50 MILLONES`, misma escala; `ESTIMADO · INCLUYE LA INVERSIÓN QUE NO LLEGÓ · CUADRO A.3, P. 546` (la pila que hereda el Ep. 4) | Q, cuadro A.3, p. 546; pp. 188–189 |
-| «este caso dejó papeles» | Brillan de a uno los papeles del corcho | — |
-| «no cerró nada» | La ley de 1857 brilla; `«LA RESTITUCIÓN EN 1857… SENTÓ IMPORTANTES BASES» · Q, P. 186` | Q, p. 186 |
+| «tampoco cerró el asunto» | La ley de 1857 brilla; `«LA RESTITUCIÓN EN 1857… SENTÓ IMPORTANTES BASES» · Q, P. 186` | Q, p. 186 |
 | «la casa Dreyfus» | `PARÍS · 5 DE JULIO DE 1869 · CONTRATO DREYFUS · RATIFICADO EN LIMA EL 17 DE AGOSTO` | Q, pp. 207–208 |
 | «como accionistas» | **Lista de acciones** `RECREACIÓN`, renglón por renglón: Casós 95 000; coronel Joaquín Torrico 47 500; Juan Martín Echenique 100 000; Nicanor González 156 750; `ACCIONES DEL NEGOCIO DREYFUS · Q, PP. 207–208`. La lista se cierra en pantalla | Q, p. 208 |
 | «el viejo consolidado» | El corrector subraya a González; hilo rojo a *los consolidados*; `CONTINÚA` | Q, p. 208 |
@@ -626,53 +627,77 @@ Con ese contrato y sus socios de París, Dreyfus llegó a controlar casi como un
 
 ## Palabras por escena
 
-Cuenta real con `/tmp/claude-0/s/494919041999/scratchpad/contar.py`: toma el bloque **VO** de cada escena, quita comentarios `<!-- -->` y marcas entre corchetes, y cuenta palabras (las cifras están escritas en letras). Biblia = presupuesto de `flujo/biblia.md`.
+Cuenta real con `/tmp/claude-0/s/494919041999/scratchpad/contar.py`: toma el bloque **VO** de cada escena, quita comentarios `<!-- -->` y marcas entre corchetes, y cuenta palabras (las cifras están escritas en letras). Biblia = presupuesto de `flujo/biblia.md`. Ninguna frase pasa de 25 palabras (el mismo script lo comprueba).
 
 | Escena | Acto | Palabras | Biblia | Diferencia | ≈ s (× 0,478) |
 |---|---|---|---|---|---|
-| ESC 1 Fuera de plazo | I | 147 | 115 | +32 | 70 |
-| ESC 2 Papeles viejos | I | 306 | 250 | +56 | 146 |
-| ESC 3 Los dos huecos | I | 171 | 130 | +41 | 82 |
-| ESC 4 El expediente de Novoa | II | 209 | 215 | −6 | 100 |
-| ESC 5 «Me los firmara de preferencia» | II | 128 | 140 | −12 | 61 |
-| ESC 6 Los consolidados | II | 155 | 150 | +5 | 74 |
-| ESC 7 Hacia Londres | III | 107 | 110 | −3 | 51 |
-| ESC 8 Un vale de mil pesos | III | 114 | 120 | −6 | 54 |
-| ESC 9 El lavado | III | 156 | 170 | −14 | 75 |
-| ESC 10 La denuncia | IV | 151 | 180 | −29 | 72 |
-| ESC 11 Cae Echenique | IV | 97 | 110 | −13 | 46 |
-| ESC 12 La lista de pagos | IV | 145 | 140 | +5 | 69 |
-| ESC 13 La junta | V | 81 | 105 | −24 | 39 |
-| ESC 14 Tabla rasa | V | 205 | 185 | +20 | 98 |
-| ESC 15 El viejo consolidado | V | 229 | 200 | +29 | 109 |
-| **Total** | | **2441** | **2320** | **+121** | **≈ 1167 s (19:27)** |
+| ESC 1 Fuera de plazo | I | 150 | 115 | +35 | 72 |
+| ESC 2 Papeles viejos | I | 328 | 250 | +78 | 157 |
+| ESC 3 Los dos huecos | I | 152 | 130 | +22 | 73 |
+| ESC 4 El expediente de Novoa | II | 215 | 215 | 0 | 103 |
+| ESC 5 «Me los firmara de preferencia» | II | 153 | 140 | +13 | 73 |
+| ESC 6 Los consolidados | II | 164 | 150 | +14 | 78 |
+| ESC 7 Hacia Londres | III | 125 | 110 | +15 | 60 |
+| ESC 8 Un vale de mil pesos | III | 103 | 120 | −17 | 49 |
+| ESC 9 El lavado | III | 151 | 170 | −19 | 72 |
+| ESC 10 La denuncia | IV | 129 | 180 | −51 | 62 |
+| ESC 11 Cae Echenique | IV | 96 | 110 | −14 | 46 |
+| ESC 12 La lista de pagos | IV | 143 | 140 | +3 | 68 |
+| ESC 13 La junta | V | 84 | 105 | −21 | 40 |
+| ESC 14 Tabla rasa | V | 215 | 185 | +30 | 103 |
+| ESC 15 El viejo consolidado | V | 204 | 200 | +4 | 98 |
+| **Total** | | **2412** | **2320** | **+92** | **≈ 1153 s (19:13)** |
 
-Más la tarjeta (≈ 10 s): ≈ 19:37. Por acto: I 624 · II 492 · III 377 · IV 393 · V 515.
+Más la tarjeta (≈ 10 s): ≈ 19:23. Por acto: I 630 · II 532 · III 379 · IV 368 · V 503.
 
-## Frases nuevas
+## Frases nuevas y decisiones
 
-| # | Esc. | Frase | Por qué | Página |
-|---|---|---|---|---|
-| 1 | 1 | «Años después, una junta del Estado revisó esa deuda: más de la mitad salió de expedientes irregulares o ilegales.» | Ajuste de la frase de la v3 («Una junta del Estado revisó una deuda…»): ata la junta a la deuda recién nombrada y marca el salto de tiempo | Q, p. 183, n. 147 |
-| 2 | 1 | (orden) La segunda mitad de la pregunta, «¿Cómo se le quita la mancha a una deuda?», va después de la junta y las dos leyes | Decisión de Dirección (2026-12-11, nota de Plataforma): primero el hecho, después la pregunta. Frase de la v3, textual | — |
-| 3 | 4 | «Lo sabemos por Elías, que más tarde lo contó en una carta a Echenique.» | La biblia deja las cartas como anuncio en la ESC 4, sin fecha ni periódico; el hecho va en la ESC 10. Sale de la frase de la v7 | Q, p. 171, n. 112; p. 172, n. 114 |
-| 4 | 6 | (lugar) «Y los vales no se quedaron en Lima.» (v7, textual) cierra la ESC 6 | Decisión de Dirección: el bucle de Londres queda abierto en la pausa de anuncios de ≈ 8:00 | Q, pp. 172–173 |
-| 5 | 9 | «Con esa diferencia, el negocio estaba en tener los vales antes del cambio.» | Conector s08 → s09 (ver abajo) | Q, p. 180 y n. 143 |
-| 6 | 10 | «Era el mismo que movió el reclamo de Novoa, y conocía el negocio por dentro.» | El caso de Novoa se dice una vez (ESC 4); aquí basta la cláusula que propone la biblia. Conserva «y conocía el negocio por dentro» de la v3 | Q, p. 171 |
-| 7 | 11 | «Echenique contó esa historia de otra manera.» | Adapta «Pero Echenique lo contó de otra manera» (v7): el «lo» se quedaba sin antecedente después de «fue su ministro de Hacienda», y la escena ya tenía un «Pero» | Q, p. 173, n. 117 |
-| 8 | 11 | «Ese mismo año publicó su defensa.» | Adapta «En mil ochocientos cincuenta y cinco publicó su defensa» (v7): el año se acababa de decir | Q, p. 173, n. 117 (Nueva York, 1855) |
-| 9 | 13 | «Encontró unos doce millones de pesos en expedientes irregulares o ilegales.» | El hallazgo de la junta con su cifra; en la v3 abría el gancho, que en la fusión dice solo «más de la mitad» | Q, p. 183, n. 147 |
-| 10 | 14 | «La encabezaban tres de ellos, y el primero de la lista era Hegan, probablemente el mismo del primer contrato.» | «tres de ellos» por «tres tenedores»: la voz no presenta «tenedores» (biblia, términos fijos) | Q, p. 184, n. 150 |
-| 11 | 14 | «Elías se opuso a restituir los vales y tuvo que dejar el gabinete.» | Sujeto explícito; en la v3 empezaba «Después se opuso…», con Elías dicho en la frase anterior | Q, p. 186 |
-| 12 | 15 | «Tras la tabla rasa, el libro no registra ninguna condena.» | Las actas de Mendiburu y Elías salen de la voz, y «Ninguna de las dos actas…» (v3) quedaba sin referente al oído. [INF]: lo coteja el Escribano | Q, pp. 183–185 |
+Toda frase que no está textual en la v7 o en la v3. La columna «Nota» dice qué la pidió: D1 = primera nota de Dirección (pregunta en dos tiempos, Londres antes de la pausa); D2 = segunda nota (hallazgos de Enseñar); D3 = tercera nota (cotejo del Escribano, `flujo/vueltas/V0b-episodio/escribano.md`), que manda sobre las otras dos.
 
-**El conector s08 → s09.** La biblia lo dejaba en «y además». Quedó como **«por eso»** con la frase nueva n.º 5, al abrir la ESC 9: «Con esa diferencia, el negocio estaba en tener los vales antes del cambio». La diferencia es la del vale de 400 y el bono de casi 1000 de la ESC 8. Así, la frase de la v3 que sigue, «Esas casas habían juntado vales antes de firmar, y ganaron con la subida», ya no suma otro caso: es la consecuencia del ejemplo. La lógica es de Quiroz (p. 180: Uribarren y Montané «habían acumulado vales antes de la firma de sus contratos y, en consecuencia, se beneficiaron con el alza repentina»). La frase nueva no dice que las casas *sabían* que habría canje, como sugería la pista de la biblia: el libro no lo dice, solo que juntaron vales antes y ganaron por eso.
+| # | Esc. | Frase | Por qué | Nota | Página |
+|---|---|---|---|---|---|
+| 1 | 1 | «Años después, una junta del Estado revisó esa deuda: más de la mitad salió de expedientes irregulares o ilegales.» | Ata la junta a la deuda recién nombrada y marca el salto de tiempo; la cifra pasa a la ESC 13 | — | Q, p. 183, n. 147 |
+| 2 | 1 | (orden) «¿Cómo se le quita la mancha a una deuda?» (v3, textual) va después de la junta y de las dos leyes; el eco de la ESC 14 la repite igual, con «Entonces,» delante | Primero el hecho, después la pregunta; una sola forma en las dos escenas | D1, D3 n.º 5 | — |
+| 3 | 1 | «Y a ese intermediario, cuando denunció el negocio en un periódico, lo metieron preso.» | Que el intermediario del caso y el que denuncia se oigan como la misma persona (antes: «al hombre que la había denunciado») | D3 n.º 8 (R2) | Q, pp. 171–172 |
+| 4 | 4 | «Lo sabemos por Elías, que más tarde lo contó en una carta a Echenique.» | Anuncia las cartas sin fecha ni periódico; el hecho va en la ESC 10 | — | Q, p. 171, n. 112; p. 172, n. 114 |
+| 5 | 4 | «Según Quiroz, el gobierno no hizo nada para llevar a juicio a los involucrados en la trama que denunció Elías.» | Vuelve la frase de la v7 sin «Sí dice que»; es la única vez que se dice (sale de la ESC 10) | D3 n.º 7 | Q, p. 172, n. 115 |
+| 6 | 6 | (lugar) «Y los vales no se quedaron en Lima.» (v7, textual) cierra la ESC 6 | El bucle de Londres queda abierto en la pausa de anuncios de ≈ 8:00 | D1 | Q, pp. 172–173 |
+| 7 | 7 | «Desde mil ochocientos cuarenta y nueve, el Perú había vuelto a tener crédito en Londres.» | Premisa del bono. Sale «el Perú pagaba… con la mitad de lo que dejaba el guano» (D2), que es de Vizcarra y no está en Quiroz, y sale «Ese crédito tomaba la forma de bonos» | D2 n.º 2, D3 n.º 1 | Q, pp. 178–179; n. 141 |
+| 8 | 7 | «Un bono era una promesa de pago, como el vale, pero de la deuda externa, y se cobraba en Londres.» | Frase de la v3 con «era» por «es», para concordar con «se cobraba» | D2 n.º 2, D3 | Q, pp. 178, 180 |
+| 9 | 8 | «Un canje así, de vales por bonos, ya se había firmado antes de ese viaje.» | Avisa el salto atrás (de 1853 a agosto de 1852) sin atribuirle el contrato de Hegan a Mendiburu, y presenta «canje» | D3 n.º 8 (R4), n.º 9 | Q, p. 180, n. 143 |
+| 10 | 9 | «Con esa diferencia, el negocio estaba en tener los vales antes del canje.» | Conector s08 → s09 (ver abajo) | biblia | Q, p. 180 y n. 143 |
+| 11 | 9 | «con esos contratos» (sin «dos»), «esos canjes» (dos veces) y «Quiroz llama…» (sin «El historiador Alfonso») | El 46 % no se reparte entre dos contratos; «canje» para vale → bono; Quiroz ya está presentado | D3 n.º 4, n.º 9 | Q, pp. 172–173, 180–181 |
+| 12 | 10 | «Era el mismo que movió el reclamo de Novoa, y conocía el negocio por dentro.» | El caso de Novoa se dice una vez (ESC 4); da el antecedente de la denuncia | — | Q, p. 171 |
+| 13 | 10 | «Elías sostenía que la consolidación no beneficiaba a los reclamantes originales, sino a los que especulaban con los vales.» | Sale «los agiotistas:» | D2 n.º 6 | Q, p. 171 |
+| 14 | 10 | «Y el gobierno apresó a Elías, que al salir encabezó una revolución contra Echenique.» | Reemplaza «El gobierno no procesó a ninguno…» (dicho en la ESC 4) y «A quien apresó fue a Elías», que perdía el sujeto | D3 n.º 7, n.º 8 (R6) | Q, p. 172 |
+| 15 | 10 | «Según Quiroz, el estudio de la documentación oficial confirmó el grueso de las denuncias de Elías.» | Las palabras de Quiroz («el estudio de la documentación oficial confirma»), sin «hoy» | D3 n.º 7 | Q, p. 172 |
+| 16 | 11 | «Echenique defendió la consolidación en un libro de mil ochocientos cincuenta y cinco: según Quiroz, sostenía que miles de familias se habían beneficiado con ella.» | Reescritura del Escribano: la defensa apunta a la consolidación, no a la guerra. Reemplaza las dos frases nuevas de la v1 anterior | D3 n.º 8 (R8) | Q, p. 173, n. 117 |
+| 17 | 11 | «Quiroz lo llama una cínica pretensión.» | «El libro» era ambiguo con dos libros en la escena | D3 | Q, p. 173, n. 117 |
+| 18 | 12 | «Algunos antiguos dueños contaron a personas que ya habían muerto, o inflaron las cifras.» | «lista» queda para la de pagos y la de Dreyfus | D3 n.º 6 | Q, p. 182 |
+| 19 | 13 | «Encontró unos doce millones de pesos en expedientes irregulares o ilegales.» | El hallazgo de la junta con su cifra | — | Q, p. 183, n. 147 |
+| 20 | 13, 14 | «los canjes por bonos», «bonos y canjes» | «canje» para vale → bono | D3 n.º 9 | Q, pp. 183, 185 |
+| 21 | 14 | «La encabezaban tres de ellos, y el primer nombre era Hegan, probablemente el mismo del canje de los dos millones.» | Sin «tenedores» ni «lista»; el referente es el contrato de la ESC 8, que nunca se llamó «primero» | D2 n.º 4, n.º 6; D3 n.º 6 (R9) | Q, p. 184, n. 150; p. 180, n. 143 |
+| 22 | 14 | «Elías se oponía a restituir los vales, y la presión lo sacó del gabinete.» | Va **antes** de la ley de marzo de 1857: Elías dejó el cargo antes de la restitución. Reemplaza «Elías se opuso… y tuvo que dejar el gabinete», que iba después del silencio | D3 n.º 3 | Q, p. 186, n. 157 |
+| 23 | 15 | «Nadie de esta historia tiene una condena registrada.» | Propuesta del Escribano; las actas salen de la voz. [INF] sobre los juicios y las fugas | D3 | Q, pp. 183–185 |
+| 24 | 15 | «Para Quiroz, eso no cierra el caso…» / «La del historiador trabaja con probabilidades, y la falta de una sentencia no quiere decir que no haya habido corrupción.» | Sin «Alfonso» (ya presentado); sujeto explícito y subjuntivo | D3 | Q, p. 43 |
+| 25 | 15 | «La ley de mil ochocientos cincuenta y siete tampoco cerró el asunto.» | Reemplaza «Esa cuenta se puede sacar… porque este caso dejó papeles. Y esos papeles muestran que la ley… no cerró nada»: los papeles no tenían antecedente y «no cerró nada» decía más que Quiroz | D3 | Q, p. 186 |
+
+**Otras decisiones de las notas, sin frase nueva:**
+- D2 n.º 1: «deuda externa» se presenta en la ESC 7 con la frase de la v3 («cambiar parte de la deuda de adentro, la interna, por deuda nueva de afuera, la externa»).
+- D2 n.º 3 y D3: 400 → casi 1000 no es «casi el doble»; queda la frase de la v3, «Tus cuatrocientos pesos se vuelven casi mil», y el campo **Cambio** de la ESC 8 lo dice igual.
+- D2 n.º 5: «ministro de Hacienda» siempre con su nombre cerca (Mendiburu en la ESC 5, Elías en las ESC 11 y 12).
+- D2 n.º 7: quedan tres proporciones (16 de cada 100, más de la mitad irregular, cerca de la mitad externa). La de 948 500 frente al pedido y el 63 % del gasto pasan a pantalla.
+- D3 n.º 2: «Esta deuda empezó en 1850» no está en la voz.
+- D3 n.º 9: cuatro párrafos cierran con «Entonces» (ESC 3, 9, 12 y el eco de la ESC 14), bajo el tope de cinco.
+- Escribano R5 («Según Quiroz, el choque por el reclamo de Novoa lo llevó a denunciar») no entró: «ese choque» ya había salido de la ESC 10, y la frase n.º 12 da el antecedente.
+
+**El conector s08 → s09.** La biblia lo dejaba en «y además». Quedó como **«por eso»**, con la frase nueva n.º 10 al abrir la ESC 9: «Con esa diferencia, el negocio estaba en tener los vales antes del canje». La diferencia es la del vale de 400 y el bono de casi 1000 de la ESC 8, y «canje» ya se presentó con el contrato de Hegan. Así, la frase de la v3 que sigue, «Esas casas habían juntado vales antes de firmar, y ganaron con la subida», ya no suma otro caso: es la consecuencia del ejemplo. La lógica es de Quiroz (p. 180: Uribarren y Montané «habían acumulado vales antes de la firma de sus contratos y, en consecuencia, se beneficiaron con el alza repentina»). La frase no dice que las casas *sabían* que habría canje, como sugería la pista de la biblia: el libro no lo dice.
 
 ## Lo que la biblia pedía y no se cumplió del todo
 
-- **Presupuesto.** 2441 palabras: bajo el techo de 2500, pero 121 sobre la meta. El acto I pasa a 624 palabras (biblia: 495), porque se quedaron el ejemplo del ganado (ESC 2, que sostiene el del especulador en la ESC 3) y el párrafo de quienes sacaban el guano (respeto en lo humano). Para bajar a 2320 se pueden cortar, de a una, sin romper nada: «Sacar el guano exigía muchos brazos…» (23), «Así, un reclamo podía pasar por cuatro manos…» (25), «El historiador Alfonso Quiroz cuenta esta historia…» (16; Quiroz ya está en el medallón), «Esa cuenta se puede sacar, en parte…» (12) y «Barcos de guerra ingleses y franceses…» (10). Decide Dirección.
-- **El cierre del acto II.** «Así se infló la deuda» ya no es la última frase de la ESC 6: después va «Y los vales no se quedaron en Lima», por decisión de Dirección (pausa de anuncios con el bucle abierto).
-- **Conceptos antes de usarse.** La ESC 1 dice «expedientes irregulares o ilegales» (es la palabra de Quiroz, n. 147) antes de que la ESC 2 presente el expediente. Se entiende como palabra de todos los días; si Enseñar lo marca, se cambia en pantalla, no en la voz.
+- **Presupuesto.** 2412 palabras: bajo el techo de 2500, pero 92 sobre la meta. El acto I tiene 630 palabras (biblia: 495), porque se quedaron el ejemplo del ganado (ESC 2, que sostiene el del especulador en la ESC 3) y el párrafo de quienes sacaban el guano (respeto en lo humano). Para bajar a 2320 se pueden cortar, de a una, sin romper nada: «Sacar el guano exigía muchos brazos…» (23), «El historiador Alfonso Quiroz cuenta esta historia…» (16; Quiroz ya está en el medallón; si sale, «Para Quiroz» de la ESC 15 necesita otro antecedente) y «Barcos de guerra ingleses y franceses…» (10). Decide Dirección.
+- **El cierre del acto II.** «Así se infló la deuda» ya no es la última frase de la ESC 6: después va «Y los vales no se quedaron en Lima» (D1).
+- **Conceptos antes de usarse.** La ESC 1 dice «expedientes irregulares o ilegales» (la palabra de Quiroz, n. 147) antes de que la ESC 2 presente el expediente. Se entiende como palabra de todos los días; si Enseñar lo marca, se cambia en pantalla, no en la voz.
 - **La pregunta, primera mitad.** Va la frase de la v7, que en la toma B empezaba hacia el s. 14,7. Si la toma nueva la pasa de 15 s, entra la forma corta.
-- **El 63 % del gasto** (v3, ESC 8) salió de la voz, igual que el 65 % del A.7: la serie compara por décadas (A.3), y otro porcentaje de otra base confundiría.
-- **Sin pasada del Escribano.** Los actos III a V salen de la v3, que no tiene fe; las frases nuevas n.º 9 y 12 se apoyan en el texto por página de Quiroz y esperan su cotejo.
+- **El 63 % del gasto** (v3, ESC 8) salió de la voz (D2 n.º 7); queda en pantalla, en la pausa de la ESC 15, si Dirección lo quiere.
+- **Sin fe del Escribano.** Esta v1 aplica su cotejo, pero no tiene su firma. Las frases n.º 3, 5, 9, 14–16, 21–25 son suyas o salen de sus notas; las n.º 19 y 23 se apoyan en el texto de Quiroz por página y esperan su cotejo.

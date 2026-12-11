@@ -365,3 +365,5 @@ Resueltos el 2026-12-11 (ver «Registro de decisiones»). Abiertos:
 | 2026-12-11 | V0b | Sale de la voz el pago de Londres con la mitad del guano (no está en Quiroz); la premisa del bono queda solo con el crédito recuperado y la definición | Escribano V0b | — |
 | 2026-12-11 | V0b | 46 % → «cerca de la mitad», sin «dos contratos» (Q pp. 172–173) | Escribano V0b | — |
 | 2026-12-11 | V0b | Imagen: 60 piezas existen, 5 faltan y 5 se rehacen sin generar; los lotes A–D esperan el acto piloto y el visto bueno de Gerson | Imagen V0b | — |
+| 2026-12-11 | V0b | Guion fusión v1: 2412 palabras (≈ 19:13 + tarjeta). Se aceptan las 92 sobre la meta: queda bajo el techo de 2500 y cerca de los 20 min que pidió Gerson; los cortes del acto I se deciden en V1 con la lectura de Sonido | Texto V0b; FLUJO §3 (techo) | — |
+| 2026-12-11 | V0b | La salida de Elías («la presión lo sacó del gabinete») va antes de la ley en s14 | Escribano V0b | — |
