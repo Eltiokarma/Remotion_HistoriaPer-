@@ -1,6 +1,6 @@
 # Ep. 1 · La serie de shorts · V0 para Karma
 
-Dirección, 2026-12-11. **Todo está pendiente de Karma.** Q = Quiroz 2013, con página. Cada short tiene su detalle en
+Dirección, 2026-12-11. **Gate V0 aprobado por Karma el 2026-12-11** («Sobre las 4 decisiones vamos con tus recomendaciones. Sin embargo, para la muestra también quisiera los 2 videos que me propones, el sh3 y el sh6»). Tarjetas congeladas. Q = Quiroz 2013, con página. Cada short tiene su detalle en
 `shNN/biblia.md`, y el árbitro de la mesa está en `mesa/solo_arbitraje.md`. Lo marcado **[NUEVO-ESCRIBANO]** era un dato nuevo:
 el Escribano ya les dio fe (`v0/escribano_fe_2.md`). sh04, sh05, sh06 y sh08 pasaron sin reparos; sh01, sh02, sh03 y sh10
 tuvieron reparos, ya aplicados.
@@ -126,3 +126,8 @@ Escribano: doy fe (2026-12-11), dos veces, con reparos aplicados (`v0/escribano_
 - **Orden:** cronológico («Que sea cronológico, rey»).
 - **Voz:** Joder Jolines con el ajuste B.
 - **Regla:** cada short es un chisme aparte y se sostiene solo (`FLUJO_SHORTS.md`).
+- **Gate V0 (2026-12-11):** las cuatro recomendaciones aprobadas.
+  - **Muestras:** sh03 y sh06, las dos.
+  - **Reserva:** sh09 y sh07.
+  - **Ángulos:** sh04 con Amat y sh02 sin el mar.
+  - **Apertura y cierre:** como están. Siguiente paso: V1 de sh03 y sh06.

@@ -4165,7 +4165,7 @@
       "id": "sh-ep1",
       "fase": "sh",
       "titulo": "Rehacer los shorts del Ep. 1 (1–2 min): dirección con la mesa de skills, guiones, un short de muestra",
-      "entregable": "Pedido de Karma (2026-12-11): animación con código, flechas, imágenes de R2, dibujos SVG supervisados, sin audio nuevo; los skills se revisan en dos rondas cruzadas (PROTOCOLO_MESA.md). Dirección v2 aprobada; guiones v2 arbitrados (76 cambios); muestra S6 renderizada (105 s, −16,0 LUFS), esperando la revisión de Karma antes de construir los otros diez.",
+      "entregable": "Pedido de Karma (2026-12-11): shorts del Ep. 1 rehechos con el flujo v2 (FLUJO_SHORTS.md) y la mesa de skills. Muestras S6 v2 y v3 rechazadas; flujo v2 aprobado; vuelta S (hoja de estilo de tinta) aprobada; voz Joder Jolines B elegida; regla «cada short es un chisme aparte»; gate V0 aprobado el 2026-12-11: 8 shorts cronológicos en tres tandas (sh09 y sh07 de reserva), doble fe del Escribano. Muestras: sh03 y sh06, en V1.",
       "estado": "en_curso",
       "depende_de": [
         "sh-construir"
@@ -4175,7 +4175,7 @@
         "inicio": "2026-12-11",
         "fin": null
       },
-      "bloqueo": "Revisión de la muestra S6 por Karma/Gerson",
+      "bloqueo": null,
       "evidencia": [
         "historia/videos/shorts/ep1/PROTOCOLO_MESA.md",
         "historia/videos/shorts/ep1/mapa_contenido.md",
@@ -4184,7 +4184,13 @@
         "historia/videos/shorts/ep1/mesa/guion_arbitraje.md",
         "historia/videos/shorts/ep1/guiones/v2/",
         "historia/videos/shorts/ep1/muestra/informe_S06.md",
-        "historia/src/shorts/tinta/"
+        "historia/src/shorts/tinta/",
+        "historia/videos/shorts/FLUJO_SHORTS.md",
+        "historia/videos/shorts/SKILLS_SHORTS.md",
+        "historia/videos/shorts/ep1/S/README.md",
+        "historia/videos/shorts/ep1/prototipos_voz/README.md",
+        "historia/videos/shorts/ep1/SERIE_V0.md",
+        "historia/videos/shorts/ep1/v0/escribano_fe_2.md"
       ],
       "tiempo": {
         "humano_min": null,
