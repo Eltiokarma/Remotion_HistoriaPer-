@@ -15,7 +15,7 @@ todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013
 
 ## Rigor
 
-- **El dato que incomoda:** El corregidor (cargo vendido desde 1678, p. 70) cobraba el tributo, de 4 a 9 pesos al año, también a los exentos, y con caciques y curas reportaba menos contribuyentes y «se apropiaba de la diferencia» (pp. 67-68) [Q→Ulloa y Juan].
+- **El dato que incomoda:** El corregidor (cargo vendido desde 1678, p. 70) cobraba el tributo, de 4 a 9 pesos al año, también a los exentos, y con caciques y curas reportaba menos contribuyentes y «se apropiaban de la diferencia» (pp. 67-68) [Q→Ulloa y Juan].
 - **Cautelas:**
 - El que compraba también vendía: paráfrasis de Quiroz (p. 103), **sin comillas**.
 - No suponer virreyes que compraron y cobraron: el libro no los da (A.1·11). El giro vale para el corregidor.
