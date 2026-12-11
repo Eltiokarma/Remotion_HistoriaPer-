@@ -50,8 +50,13 @@ Después, el cuerpo: qué pasa, qué se necesita y para cuándo. Corto. Si es un
 | `DECISIÓN` | Copia literal de una decisión de Gerson, con fecha y de dónde sale (página de revisión, chat) | No |
 | `PROPUESTA-FLUJO` | Un cambio al flujo que pide la experiencia de un episodio (ver `FLUJO_LARGOS.md` §9) | Sí |
 
-**Estado:** `abierto` o `cerrado`. Un mensaje queda abierto hasta que una `RESPUESTA` diga `Estado: cerrado`. Un `AVISO` y
-una `DECISIÓN` nacen cerrados.
+**Estado:** `abierto` o `cerrado`. Una `PREGUNTA` o un `PEDIDO` quedan abiertos hasta que una `RESPUESTA` que los nombra en
+`Responde a:` diga `Estado: cerrado`; el original no se edita. Un `AVISO` y una `DECISIÓN` nacen cerrados: no esperan
+respuesta, pero hay que leerlos.
+
+**Leídos:** cada cuenta lleva su propio archivo `leidos_<cuenta>.txt` en esta carpeta (lo escribe solo ella, así que nunca
+choca). `leer.sh <cuenta>` esconde lo que ya está ahí y los hilos cerrados por una respuesta; `--marcar` agrega lo que acaba de
+mostrar, y `--todos` muestra todo. El archivo se sube en el siguiente commit de esa cuenta.
 
 **Bloquea:** `sí` solo si quien escribe no puede seguir sin la respuesta. Lo que no bloquea se sigue trabajando y se anota
 como pendiente en la biblia del episodio.
@@ -60,7 +65,8 @@ como pendiente en la biblia del episodio.
 
 - **Se lee al empezar cada sesión** y **antes de cerrar cada puerta** de vuelta: `bash historia/videos/largos/buzon/leer.sh largos`
   (o `flujo`). El script hace `git fetch` y busca mensajes en **todas** las ramas del remoto, porque cada cuenta puede estar
-  trabajando en su propia rama. Para abrir uno: `git show <rama>:historia/videos/largos/buzon/<archivo>`.
+  trabajando en su propia rama. Para abrir uno: `git show <rama>:historia/videos/largos/buzon/<archivo>`. Después de leerlos:
+  `leer.sh largos --marcar`. Funciona con bash 3 y 5.
 - **Se escribe:**
   1. al **cerrar cada puerta** de una vuelta (`AVISO`, con el resumen de la decisión de Dirección y lo que sigue);
   2. antes de tocar algo **común** (motor `historia/src/` o `historia/scripts/`, `historia/CLAUDE.md`, skills, catálogo,
