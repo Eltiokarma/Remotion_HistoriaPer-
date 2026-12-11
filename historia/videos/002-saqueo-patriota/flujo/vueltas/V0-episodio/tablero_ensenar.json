@@ -1,6 +1,6 @@
 {
  "columna": "ensenar",
- "nota": "Columna Enseñar de la V0 del Ep. 2 (escribe: silla Enseñar, 2026-12-11). se_entiende = lo que el espectador debe poder decir al terminar el párrafo; concepto = qué se presenta (PRESENTA), qué se usa antes de presentarse (USA ANTES DE PRESENTAR) y los hallazgos Hnn definidos en notas_ensenar.md; senal = lo que, en la voz o en la pantalla (según guion-v7.md «Imagen y aire» y animatic_escenas.py leídos, sin ver cuadros), lleva la idea. No se incluyen s00.p5 y s00.p6 del esqueleto: no son voz, son la tabla «Línea» y una nota del guion mal separadas como párrafos.",
+ "nota": "Columna Enseñar de la V0 del Ep. 2 (escribe: silla Enseñar, 2026-12-11). se_entiende = lo que el espectador debe poder decir al terminar el párrafo; concepto = qué se presenta (PRESENTA), qué se usa antes de presentarse (USA ANTES DE PRESENTAR) y los hallazgos Hnn definidos en notas_ensenar.md; senal = lo que, en la voz o en la pantalla (según guion-v7.md «Imagen y aire» y animatic_escenas.py leídos, sin ver cuadros), lleva la idea.",
  "filas": {
   "s00.p1": {
    "se_entiende": "Un país todavía en guerra firma en Londres su primer préstamo extranjero: promete devolver 100 libras y recibe 75.",
