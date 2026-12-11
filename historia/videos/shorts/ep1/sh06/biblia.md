@@ -1,64 +1,78 @@
 # sh06 · «Y perdió» · biblia
 
-Ep. 1 «La plata y el mercurio» · unidad U6 · publicación n.º 4 (tanda 1) · intensidad en la serie: 5.
-**Estado:** V0 cerrada por Dirección el 2026-12-11. **Tarjeta: pendiente de Karma** (se congela con su aprobación). El Escribano
-da fe el 2026-12-11 (`../v0/escribano_fe.md`), con reparos aplicados. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
+Ep. 1 «La plata y el mercurio» · unidad U6 · hechos: 1760-1764 · publicación n.º 6 de 8 (tanda 2, orden cronológico) · intensidad: 5.
+**Estado:** reescrita por Dirección el 2026-12-11 con la regla de Karma («cada short es un chisme aparte»; árbitro en
+`../mesa/solo_arbitraje.md`). **Tarjeta: pendiente de Karma** (se congela con su aprobación). El Escribano dio fe de la V0 con
+reparos (`../v0/escribano_fe.md`), que se conservan; lo marcado **[NUEVO-ESCRIBANO]** es nuevo y espera su fe. Q = Quiroz 2013, con página.
+
+## Anclaje y cierre (se sostiene solo)
+
+Sistema de la serie (`../mesa/solo_arbitraje.md` §1-2): la voz abre con lugar y año (≤ 6 palabras) pegados al conflicto; la **regla de tinta** 1696–1784 entra entre 0,5 y 1,2 s con el rótulo en letra de ficha a máquina, queda quieta hasta 4,0 s y sale del todo a 4,6 s; contexto ≤ 2 conceptos y terminado antes de 12 s. Cierre: remate sobre el protagonista → imagen quieta ≥ 1,5 s → la regla vuelve y el anillo se cierra (0,4 s) → bucle. Nada de «continuará» ni número de short.
+
+- **Voz de entrada:** 0,1 s: «Huancavelica, 1760. El marino Antonio de Ulloa gobierna la mina de mercurio del rey, y mete presos a los inspectores de la mina. Al año siguiente estaban libres.»
+- **Regla de tinta:** tramo 1760–1764; rótulo `1760 · Huancavelica`.
+- **Contexto (≤ 2 conceptos, terminado antes de 12 s):**
+- 3–5 s · ficha de Ulloa, 1,5 s: «el marino Antonio de Ulloa · gobernador de Huancavelica» (p. 88). **Ulloa en la mina** es el concepto 1.
+- 5–11 s · **los veedores** (concepto 2): «los inspectores de la mina», que se habían coludido con los mineros para desobedecer sus órdenes (p. 85) [INF: glosa nuestra] [NUEVO-ESCRIBANO]. El virrey se dice «el virrey» y «Amat» va en rótulo; el oidor, «un juez de Lima»; el resto, siluetas sin nombre.
+- **Cierre:** Remate: «…y perdió» (pp. 83-84), 2 s de silencio y casi negro. Después la regla vuelve en valor luz y una frase de hecho: «Dejó el Perú en 1764» (p. 84) [NUEVO-ESCRIBANO]. El anillo se cierra; bucle.
 
 ## Dirección
 
 - **Intención:** Un hombre que denunció el abuso con la ley de su lado contra una red que llegaba más alto, y la red ganó.
 - **Emoción:** impotencia.
 - **Golpe:** «…y perdió», con 2 s de silencio y el casi negro, el único de la serie.
-- **Dónde calla la voz** (Dirección, a falta del apartado de Sonido):
-- 1 s después de que salen los veedores (fines de 1761).
-- **1,5 s de quietud antes de «y perdió»** (no 0,5 s: los prototipos aceleran aquí; el guion lo escribe con `//`).
-- **[SILENCIO 2s]** después de «y perdió»: sin voz ni música. Es el silencio deliberado de la serie (CLAUDE §6).
+- **Dónde calla la voz:**
+- 1 s después de que salen los presos (fines de 1761).
+- **1,5 s de quietud antes de «y perdió»** (los prototipos aceleran aquí; el guion lo escribe con `//`).
+- **[SILENCIO 2s]** después de «y perdió»: sin voz ni música (CLAUDE §6). Después, «Dejó el Perú en 1764» y el sello.
 
 ## Rigor
 
 - **El dato que incomoda:** Según Ulloa, el puesto de gobernador de Huancavelica cargaba «el soborno acostumbrado de 10.000 pesos» para el virrey, y él se rehusó a entregarlo (p. 88 y n. 68) [Q→Ulloa].
 - **Cautelas:**
-- Los 10 000 pesos van con «según Ulloa» (Escribano, la única M).
-- El orden es el de Quiroz (p. 88): Mesía suelta a los presos y después Holgado abre la residencia. Navarro Abrines (1997) [EXT] lo ordena distinto; la voz sigue a Quiroz.
-- Ulloa no estuvo preso: no va tras rejas (Estructura).
-- Sin sentencia: «el libro no registra cómo terminó su residencia».
+- Los 10 000 pesos van con «según Ulloa».
+- El orden es el de Quiroz (p. 88): el oidor suelta a los presos y después se abre la residencia. Navarro Abrines (1997) [EXT] lo ordena distinto; la voz sigue a Quiroz.
+- Ulloa no estuvo preso: no va tras rejas.
+- Sin sentencia: el libro no registra cómo terminó su residencia.
+- Sale el término «residencia» (Enseñar): «lo acusaron de los mismos delitos» (p. 88).
+- Se descarta «Las redes siguieron» (Mairena): fiel a p. 84, pero moraleja después del golpe.
 - **[VERIFICAR]:**
-- Ninguna.
+- La glosa «inspectores» para «veedores»: [INF], el Escribano decide si basta o pide el DLE.
 
 ## Tarjeta (Mairena; corregida y firmada por Dirección) · pendiente de Karma
 
 | | |
 |---|---|
 | Ángulo | Ulloa terminó acusado de lo mismo que denunciaba. |
-| Escena | Huancavelica, octubre de 1760: Ulloa encarcela a los veedores Campuzano y Afino y a su asistente Gordillo (p. 87). A fines de 1761, la visita de un oidor de Lima los suelta y corta su proceso (pp. 87-88). |
+| Escena | Huancavelica, octubre de 1760: Ulloa encarcela a los veedores principales y a su asistente (p. 87). A fines de 1761, la visita de un juez de Lima los suelta y corta su proceso (pp. 87-88). |
 | Dato que se pesa | Según Ulloa, el cargo cargaba un soborno «acostumbrado» de 10 000 pesos para el virrey, y él no lo pagó (p. 88). |
-| Giro | Amat y Holgado lo acusan «de haber cometido los mismos delitos de corrupción que él había denunciado» (p. 88). |
-| Cierre | «Ulloa se enfrentó a un bastión de intereses corruptos, coludidos con las más altas autoridades coloniales, y perdió» (pp. 83-84). Silencio. |
+| Giro | El virrey Amat y el fiscal lo acusan «de haber cometido los mismos delitos de corrupción que él había denunciado» (p. 88). |
+| Cierre | «Ulloa se enfrentó a un bastión de intereses corruptos, coludidos con las más altas autoridades coloniales, y perdió» (pp. 83-84). Silencio. «Dejó el Perú en 1764» (p. 84) [NUEVO-ESCRIBANO]. |
 
-- **Gancho elegido:** «Metió presos a los veedores de la mina. Al año siguiente, los presos estaban libres.»
+- **Gancho elegido:** «Huancavelica, 1760. El marino Antonio de Ulloa mete presos a los inspectores de la mina. Al año siguiente, estaban libres.»
 - **Otros:**
 - Dato: «Gobernar Huancavelica tenía un precio, según Ulloa: 10 000 pesos para el virrey.»
-- Paradoja: «Lo mandaron a limpiar la mina, y lo acusaron de lo mismo que denunciaba.»
 
 ## Enseñar
 
-- **Objetivo:** Explicar por qué Ulloa perdió teniendo la ley de su lado: la red llegaba más alto que él (el oidor de Lima, el fiscal, el virrey) y la residencia se volvió contra él.
-- **Pregunta de transferencia (para la prueba de Karma):** «Un auditor nuevo descubre fraude entre sus subordinados, y los acusados tienen amigos en la oficina que evalúa al auditor (hipotético). ¿Qué predices y por qué?»
-- **Prerrequisitos:** Los veedores; la residencia (C6); Amat como virrey. Ulloa y la mina, con una línea.
+- **Objetivo:** Explicar por qué Ulloa perdió teniendo la ley de su lado: la red llegaba más alto que él (el juez de Lima, el virrey).
+- **Pregunta de transferencia (se contesta en frío):** «Un auditor nuevo descubre fraude entre sus subordinados, y los acusados tienen amigos en la oficina que evalúa al auditor (hipotético). ¿Qué predices y por qué?»
+- **Prerrequisitos:** Ninguno de otro short. Presenta a Ulloa en la mina y a los veedores; lo que denunciaba (la colusión con los mineros) se dice dentro.
 
 ## Plataforma (hipótesis, sin línea base)
 
 - **Promesa del cuadro 0:** Ulloa frente a la red de hilos rojos que sube hasta el virrey. Pregunta: «¿Se podía limpiar la mina?»
-- **Bucle:** Después de «y perdió» y el silencio, corte al cuadro 0: la pregunta queda respondida.
-- **Duración objetivo:** 55–70 s (la manda la voz).
-- **Predicción para V5:** Una caída justo antes del silencio y repetición tras el bucle. Si en la curva hay un pico después del silencio, funcionó.
+- **Bucle:** Después de «Dejó el Perú en 1764» y el sello, corte al cuadro 0: la pregunta queda respondida.
+- **Duración objetivo:** 60–75 s (sube por el contexto) (la manda la voz).
+- **Predicción para V5:** El short más caro en contexto. Si en la prueba suelta de V2 no se entiende, la salida es fundir sh01 como su primer acto (Plataforma).
+- **Serie sin dependencia:** el guiño va en el enlace de video relacionado y en la lista de reproducción, no en el video.
 
 ## Estructura visual
 
-- **Cambio:** Ulloa a un lado de la mesa y los veedores presos → los papeles de la acusación cambian de lado → la pila frente a Ulloa.
+- **Cambio:** Ulloa y los veedores presos → los papeles de la acusación cambian de lado → la pila frente a Ulloa.
 - **Constantes y progresiones:** El espacio de Ulloa baja del 50 al 15 % del cuadro; el fondo, hasta L ≈ 20.
-- **Excepción:** El casi negro de la serie, junto con el silencio.
-- **Curva (0–100, a medir en V2):** gancho 55 · presos 50 · libres al año 65 · 10 000 que no pagó 70 · acusado de lo mismo 85 · «y perdió» 100 (golpe) · bucle 30. El golpe es el pico de intensidad, tinta y escala; la transición del bucle queda al menos 20 puntos debajo.
+- **Excepción:** El casi negro y la regla en valor luz después del silencio (la única inversión).
+- **Curva (0–100, a medir en V2):** gancho 55 · libres al año 65 · 10 000 que no pagó 70 · acusado de lo mismo 85 · «y perdió» 100 (golpe) · silencio · 1764, 25. El golpe es el pico; el cierre queda quieto ≥ 1,5 s.
 
 ## Animación
 
@@ -68,14 +82,14 @@ da fe el 2026-12-11 (`../v0/escribano_fe.md`), con reparos aplicados. Fuentes de
 
 ## Sonido
 
-**Toma de trabajo: pendiente** de que Karma elija la voz entre los prototipos («Joder Jolines» o «Narrador Historia Puno», FLUJO §7·1). Hallazgo de Sonido en los prototipos: las cuatro tomas **aceleran en el golpe** y dejan solo 0,5 s antes. Por eso el guion escribe el aire con `//` y `[PAUSA n]` antes del golpe, y la toma se regenera si no lo respeta. Los controles AV-1 (guion sonoro) y AV-2 (spotting) los firma Sonido en V1 y V2.
+Voz: **Joder Jolines con el ajuste B**, elegida por Karma el 2026-12-11 (SERIE_V0). Hallazgo de los prototipos: las tomas **aceleran en el golpe** y dejan solo 0,5 s antes; el guion escribe el aire con `//` y `[PAUSA n]`, y la toma se regenera si no lo respeta. El sello de la regla de tinta (entrada y cierre) puede llevar un tic de pluma: lo decide Sonido. AV-1 y AV-2 los firma Sonido en V1 y V2.
 
 ## Encargo de la vuelta siguiente
 
-V1: es la **muestra recomendada**. Miniaturas del golpe primero (el casi negro y el silencio), y desde ahí hacia atrás.
+V1: miniaturas del golpe primero (casi negro y silencio) y desde ahí hacia atrás; probar el contexto de 10 s en voz.
 
 ## Registro de decisiones
 
-- 2026-12-11 · Fe del Escribano (escribano_fe.md): sin reparos.
-- 2026-12-11 · Muestra recomendada por Dirección y apoyada por Animación; la elige Karma.
-- 2026-12-11 · El gancho de escena, con «al año siguiente» (oct. 1760 → fines de 1761).
+- 2026-12-11 · Fe del Escribano: sin reparos.
+- 2026-12-11 · Regla de Karma: gancho con lugar, año y Ulloa presentado; dos conceptos (Ulloa en la mina, veedores) y siluetas sin nombre (Enseñar); final con «Dejó el Perú en 1764» después del silencio (Mairena, sin la moraleja).
+- 2026-12-11 · Deja de ser la muestra recomendada (ahora sh03): en orden cronológico es el 6.º y el que más contexto paga.

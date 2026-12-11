@@ -1,80 +1,94 @@
 # sh03 · El sillón de 250 000 pesos · biblia
 
-Ep. 1 «La plata y el mercurio» · unidad U3-A (+ el corregidor de U3-B) · publicación n.º 1 (tanda 1) · intensidad en la serie: 3.
-**Estado:** V0 cerrada por Dirección el 2026-12-11. **Tarjeta: pendiente de Karma** (se congela con su aprobación). El Escribano
-da fe el 2026-12-11 (`../v0/escribano_fe.md`), con reparos aplicados. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
+Ep. 1 «La plata y el mercurio» · unidad U3-A (+ el corregidor de U3-B) · hechos: 1696-1697 · publicación n.º 1 de 8 (tanda 1, orden cronológico) · intensidad: 3.
+**Estado:** reescrita por Dirección el 2026-12-11 con la regla de Karma («cada short es un chisme aparte»; árbitro en
+`../mesa/solo_arbitraje.md`). **Tarjeta: pendiente de Karma** (se congela con su aprobación). El Escribano dio fe de la V0 con
+reparos (`../v0/escribano_fe.md`), que se conservan; lo marcado **[NUEVO-ESCRIBANO]** es nuevo y espera su fe. Q = Quiroz 2013, con página.
+
+## Anclaje y cierre (se sostiene solo)
+
+Sistema de la serie (`../mesa/solo_arbitraje.md` §1-2): la voz abre con lugar y año (≤ 6 palabras) pegados al conflicto; la **regla de tinta** 1696–1784 entra entre 0,5 y 1,2 s con el rótulo en letra de ficha a máquina, queda quieta hasta 4,0 s y sale del todo a 4,6 s; contexto ≤ 2 conceptos y terminado antes de 12 s. Cierre: remate sobre el protagonista → imagen quieta ≥ 1,5 s → la regla vuelve y el anillo se cierra (0,4 s) → bucle. Nada de «continuará» ni número de short.
+
+- **Voz de entrada:** 0,1 s: «En 1696, un comerciante, el conde de Cañete, pagó 250 000 pesos por ser virrey del Perú.»
+- **Regla de tinta:** disco en 1696 (el primer punto de la línea); rótulo `1696 · Perú, virreinato`.
+- **Contexto (≤ 2 conceptos, terminado antes de 12 s):**
+- 4–8 s · **corregidor** (concepto 1): «el corregidor, el que gobernaba una provincia y cobraba el tributo», rotulado sobre su figura con el libro (pp. 67-68).
+- 8–11 s · **tributo** (concepto 2): la cifra «4 a 9 pesos al año» junto a la columna (p. 67). Cargo y venta de cargos son el tema del short, no contexto.
+- **Cierre:** Remate: Cañete nunca se sentó: murió en Acapulco en 1697, esperando el barco; los cargos se siguieron vendiendo hasta 1812 (p. 72). Imagen quieta: el sillón vacío con su precio y, debajo, la base cargada con la doble cuenta. Sello y bucle.
 
 ## Dirección
 
 - **Intención:** El que compraba un cargo también iba a cobrar, y lo cobraba abajo.
 - **Emoción:** incredulidad.
 - **Golpe:** El libro de doble cuenta del corregidor: lo cobrado y lo declarado, y la diferencia marcada en rojo.
-- **Dónde calla la voz** (Dirección, a falta del apartado de Sonido):
-- 1 s después de «murió antes de llegar a Lima», sobre el sillón vacío.
+- **Dónde calla la voz:**
 - 1,5 s antes de la diferencia de la doble cuenta (quietud antes del golpe).
+- ≥ 1,5 s sobre la imagen final quieta, antes del sello.
 
 ## Rigor
 
-- **El dato que incomoda:** El corregidor (cargo vendido desde 1678, p. 70) cobraba el tributo, de 4 a 9 pesos al año, también a los exentos, y con caciques y curas reportaba menos contribuyentes y «se apropiaban de la diferencia» (pp. 67-68) [Q: Quiroz lo da como hecho, confirmado por una revisita de Castelfuerte; no hace falta «según Ulloa y Juan»].
+- **El dato que incomoda:** El corregidor (cargo vendido desde 1678, p. 70) cobraba el tributo, de 4 a 9 pesos al año, también a los exentos; reportaba oficialmente menos indios contribuyentes y los corregidores «se apropiaban de la diferencia» (pp. 67-68) [Q: Quiroz lo da como hecho, confirmado por una revisita de Castelfuerte].
 - **Cautelas:**
 - El que compraba también vendía: paráfrasis de Quiroz (p. 103), **sin comillas**.
-- No suponer virreyes que compraron y cobraron: el libro no los da (A.1·11). El giro vale para el corregidor.
+- No suponer que Cañete habría cobrado: el remate cierra en su muerte, sin especular (A.1·11).
 - Fuera «el único comprador que no cobró».
-- **Verificado (2026-12-11, fuera del libro):** el conde de Cañete del Pinar (Francisco José Núñez de Villavicencio) ofreció
-  los 250 000 pesos en **1696** y murió en Acapulco el 20 de abril de **1697**, esperando el barco al Callao. Fuente:
-  Domínguez Ortiz, «Un virreinato en venta» (1965), la que cita la n. 25 de Quiroz, y artículos que la siguen. En el short
-  no se cita, porque Karma decidió que un dato menor no lleva cita en pantalla; la fuente queda aquí.
+- Sacado de la voz (Enseñar, tope de 2 conceptos): el reparto. Si vuelve, con la redacción del Escribano: «además los obligaban a comprar mercancías y mulas "a precios exorbitantes" (p. 68)».
+- **Verificado (2026-12-11, fuera del libro):** el conde de Cañete del Pinar (Francisco José Núñez de Villavicencio) ofreció los 250 000 pesos en **1696** y murió en Acapulco el 20 de abril de **1697**, esperando el barco al Callao. Fuente: Domínguez Ortiz, «Un virreinato en venta» (1965), la que cita la n. 25 de Quiroz, y artículos que la siguen. En el short no se cita (Karma: dato menor sin cita en pantalla).
+- «Un comerciante»: la n. 25 dice «El comerciante Francisco de Villavicencio, conde de Cañete» (p. 71) [NUEVO-ESCRIBANO].
+- **[VERIFICAR]:**
+- Ninguno.
 
 ## Tarjeta (Mairena; corregida y firmada por Dirección) · pendiente de Karma
 
 | | |
 |---|---|
 | Ángulo | El que compraba un cargo también iba a cobrar. |
-| Escena | El libro de cuentas de un corregidor: en una columna, los indios a los que cobró; en la otra, los que declaró (p. 68). En el cuadro 0 y en el bucle, el sillón vacío del conde de Cañete, que «compró el cargo de virrey del Perú en 250.000 pesos, pero falleció antes de llegar a Lima» (p. 71). |
+| Escena | En 1696 un comerciante, el conde de Cañete, paga 250 000 pesos por ser virrey del Perú (p. 71). Debajo, el libro de cuentas de un corregidor: en una columna, los indios a los que cobró; en la otra, los que declaró (p. 68). |
 | Dato que se pesa | Desde 1678 se vendía el cargo de corregidor (p. 70). El tributo era de 4 a 9 pesos al año y lo cobraban también a los exentos (pp. 67-68). |
-| Giro | Con caciques y curas, declaraban menos contribuyentes y se quedaban con la diferencia; además los obligaban a comprar mercancías y mulas «a precios exorbitantes» (p. 68). |
-| Cierre | La venta de cargos «sería abolida solo en 1812» (p. 72). Vuelve el sillón vacío, con su precio. |
+| Giro | Declaraban menos contribuyentes y se quedaban con la diferencia (p. 68). |
+| Cierre | Cañete nunca se sentó en el sillón: murió en Acapulco en 1697, esperando el barco [EXT, verificado]. La venta de cargos «sería abolida solo en 1812» (p. 72). |
 
-- **Gancho elegido:** «Pagó 250 000 pesos por gobernar el Perú, y murió antes de llegar a Lima.»
+- **Gancho elegido:** «En 1696, un comerciante, el conde de Cañete, pagó 250 000 pesos por ser virrey del Perú.»
 - **Otros:**
-- Paradoja: «El que compraba un cargo también iba a cobrar.» (con el «también» de la p. 103)
+- Paradoja: «El que compraba un cargo también iba a cobrar.» (con el «también» de la p. 103, sin comillas en pantalla)
 
 ## Enseñar
 
 - **Objetivo:** Predecir qué hace quien pagó por un cargo: recuperar lo pagado cobrando a otros.
-- **Pregunta de transferencia (para la prueba de Karma):** «Si un cargo costara el doble (hipotético), ¿qué esperas que pase con lo que se cobra a los de abajo? ¿Por qué?»
-- **Prerrequisitos:** Cargo (C2) y venta de cargos (C3) se enseñan aquí; corregidor y reparto (C5), con su imagen. Tope: tres conceptos.
+- **Pregunta de transferencia (se contesta en frío):** «Si un cargo costara el doble (hipotético), ¿qué esperas que pase con lo que se cobra a los de abajo? ¿Por qué?»
+- **Prerrequisitos:** Ninguno de otro short. Define corregidor y tributo dentro del avance; cargo y venta de cargos son el tema.
 
 ## Plataforma (hipótesis, sin línea base)
 
-- **Promesa del cuadro 0:** Un sillón de virrey con la etiqueta «250 000 pesos». Pregunta: «¿Quién compraba un virreinato?»
-- **Bucle:** Cierra en el sillón vacío con su precio, que es el cuadro 0.
+- **Promesa del cuadro 0:** El sillón de virrey con la etiqueta «250 000 pesos». Pregunta: «¿Quién compraba un virreinato?»
+- **Bucle:** Después del sello, el sillón vacío con su precio empalma con el cuadro 0.
 - **Duración objetivo:** 45–60 s (la manda la voz).
-- **Predicción para V5:** La mejor tasa de vistos contra deslizados de la tanda 1: objeto, precio y paradoja en 1 s. Riesgo: abrir con «la Corona vendía cargos».
+- **Predicción para V5:** La mejor puerta de la serie: objeto, precio y paradoja en 1 s. Es la muestra recomendada.
+- **Serie sin dependencia:** el guiño va en el enlace de video relacionado y en la lista de reproducción, no en el video.
 
 ## Estructura visual
 
 - **Cambio:** el sillón y su precio arriba → el precio se reparte hacia abajo → la base cargada bajo el sillón vacío.
 - **Constantes y progresiones:** La masa pasa de arriba a abajo; la base, del 5 al 50 % del alto. Un eje vertical: arriba el cargo, abajo el tributo.
 - **Excepción:** La inversión de la masa.
-- **Curva (0–100, a medir en V2):** gancho 50 · murió en el camino 55 · corregidor que compra 45 · tributo 60 · doble cuenta 80 (golpe) · 1812, 50 · bucle 40. El golpe es el pico de intensidad, tinta y escala; la transición del bucle queda al menos 20 puntos debajo.
+- **Curva (0–100, a medir en V2):** gancho 50 · corregidor 45 · tributo 60 · doble cuenta 80 (golpe) · Acapulco y 1812, 50 · imagen quieta 30 · sello 35. El golpe es el pico; el cierre queda quieto ≥ 1,5 s.
 
 ## Animación
 
-- **Se anima:** La línea del viaje de Cañete se corta, `tenso`; la doble cuenta se escribe en dos columnas.
-- **Se congela:** El sillón vacío con su precio.
-- **No se anima:** Monedas que caen; una pirámide que se arma sola.
+- **Se anima:** La doble cuenta se escribe en dos columnas; la diferencia se subraya en rojo, `solemne`.
+- **Se congela:** El sillón vacío con su precio, al cierre.
+- **No se anima:** Monedas que caen; una pirámide que se arma sola; el viaje de Cañete como mapa.
 
 ## Sonido
 
-**Toma de trabajo: pendiente** de que Karma elija la voz entre los prototipos («Joder Jolines» o «Narrador Historia Puno», FLUJO §7·1). Hallazgo de Sonido en los prototipos: las cuatro tomas **aceleran en el golpe** y dejan solo 0,5 s antes. Por eso el guion escribe el aire con `//` y `[PAUSA n]` antes del golpe, y la toma se regenera si no lo respeta. Los controles AV-1 (guion sonoro) y AV-2 (spotting) los firma Sonido en V1 y V2.
+Voz: **Joder Jolines con el ajuste B**, elegida por Karma el 2026-12-11 (SERIE_V0). Hallazgo de los prototipos: las tomas **aceleran en el golpe** y dejan solo 0,5 s antes; el guion escribe el aire con `//` y `[PAUSA n]`, y la toma se regenera si no lo respeta. El sello de la regla de tinta (entrada y cierre) puede llevar un tic de pluma: lo decide Sonido. AV-1 y AV-2 los firma Sonido en V1 y V2.
 
 ## Encargo de la vuelta siguiente
 
-V1: escena sostenida en el libro del corregidor (Animación); Cañete solo en el cuadro 0 y en el bucle. Virrey y corregidor tienen que leerse como un solo eje (Estructura).
+V1: el gancho sobre Cañete y la escena sostenida en el libro del corregidor; virrey y corregidor se leen como un solo eje (Estructura). Prueba opcional en V2: riel que se queda contra regla que sale (Estructura).
 
 ## Registro de decisiones
 
-- 2026-12-11 · Fe del Escribano (escribano_fe.md), reparos M aplicados: «los obligaban a comprar»; la doble cuenta, como hecho de Quiroz.
-- 2026-12-11 · Abre la publicación (Plataforma): se entiende en frío.
-- 2026-12-11 · El golpe pasa de «1812» (Estructura) a la doble cuenta: es donde se ve el cobro, y es culpa, así que lleva el rojo. 1812 queda como cierre.
+- 2026-12-11 · Fe del Escribano (escribano_fe.md), reparo M aplicado y conservado en cautelas («los obligaban a comprar»).
+- 2026-12-11 · Regla de Karma (mesa solo): gancho de Mairena con lugar y año; remate sobre Cañete (Mairena) en lugar de solo 1812; sale el reparto de la voz (Enseñar).
+- 2026-12-11 · Abre la serie y la tanda 1; muestra recomendada.
