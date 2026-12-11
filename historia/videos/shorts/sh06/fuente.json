@@ -134,7 +134,7 @@
    "hasta": "i",
    "entra": "barrido",
    "beats": {
-    "b0": "g:grande-0.2",
+    "b0": "g+0.3",
     "b1": "h:2",
     "nota": "h:4"
    },

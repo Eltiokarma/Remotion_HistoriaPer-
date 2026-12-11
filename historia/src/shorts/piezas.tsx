@@ -188,7 +188,7 @@ export const Unidades: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura, 
           const y = y0 + f * paso + lado / 2 + (1 - entra) * -40 + caida * (1100 - (y0 + f * paso));
           const fill = tiñe > 0 ? mezclar(color, rojo, tiñe) : color;
           return (
-            <g key={i} transform={`translate(${x}, ${y}) rotate(${caida * r.rango(-90, 90)})`} opacity={entra * (1 - caida * 0.9)}>
+            <g key={i} transform={`translate(${x}, ${y}) rotate(${caida * r.rango(-90, 90)})`} opacity={entra * (1 - caida)}>
               <circle r={lado / 2 - 3} fill={alfa(fill, 0.92)} stroke={mezclar(fill, '#000000', 0.35)} strokeWidth={3} />
               <circle r={lado / 2 - 13} fill="none" stroke={alfa(mezclar(fill, '#ffffff', 0.4), 0.6)} strokeWidth={2} />
               {props.simbolo ? <text y={9} textAnchor="middle" fontFamily={fuente.titulo} fontWeight={800} fontSize={26} fill={mezclar(fill, '#000000', 0.45)}>{str(props.simbolo)}</text> : null}
