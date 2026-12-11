@@ -13,6 +13,10 @@ referencias a la voz:
     "a:setenta"    la palabra «setenta» dentro del clip a   "a:de#2"      la segunda «de»
     "a.fin+0.4"    con desplazamiento en segundos           "fin"         el final del short    "0", "1.5"  segundos
 
+Campos opcionales por clip: `recorte_desde` (segundo de la escena donde empieza el recorte, medido a mano: reemplaza la
+corrección automática del inicio), `mas_cola` (segundos de más al final del recorte) y `ganancia_db` (la toma más fuerte o
+más suave en el short).
+
 Salida: `videos/shorts/shNN/short.json` (resuelto, en segundos; no se edita a mano) y `src/shorts/registro.ts`.
 Los subtítulos salen de las palabras medidas de cada episodio (`voz_palabras.json`, whisper) alineadas con el texto del
 guion; las cifras se quedan en dígitos («1822»), el resto toma la grafía del guion. Si un episodio no tiene palabras
@@ -159,7 +163,12 @@ def palabras_clip(toma: str, sub: str | None) -> list[dict]:
                         d0, h0 = base[0]["d"] - b["desde"], base[-1]["h"] - b["desde"]
                         n = len(otras_g)
                         nuevas += [{"p": g, "d": d0 + (h0 - d0) * k / n, "h": d0 + (h0 - d0) * (k + 1) / n} for k, g in enumerate(otras_g)]
-                out.extend(sorted(nuevas, key=lambda x: x["d"]))
+                nuevas.sort(key=lambda x: x["d"])
+                # la puntuación del guion que cierra el bloque se queda en la cifra («1758.»): corta el grupo y se lee
+                punto = re.search(r"[.,;:?!»]+$", texto[i2 - 1])
+                if nuevas and punto and not re.search(r"[.,;:?!»%]$", nuevas[-1]["p"]):
+                    nuevas[-1]["p"] += punto.group(0)
+                out.extend(nuevas)
             elif op == "replace":
                 d0, h0 = bloque[0]["d"] - b["desde"], bloque[-1]["h"] - b["desde"]
                 n = i2 - i1
@@ -185,7 +194,11 @@ def construir(carpeta: Path) -> dict:
         pa, pd = vecinas(toma)
         corrido = 0.0               # cuánto empieza después la frase real que lo que dice el banco
         lm = limites_medidos(toma)
-        if lm:
+        if "recorte_desde" in c:
+            # recorte medido a mano (RMS de la toma): manda sobre la corrección automática
+            pa = b["desde"] - float(c["recorte_desde"])
+            corrido = max(0.0, -pa, (lm[0] - b["desde"]) if lm else 0.0)
+        elif lm:
             d_real, h_real, tope_a, tope_d = lm
             # si el recorte mete una palabra de la frase vecina, se cierra justo después (o antes) de ella
             # solo una palabra vecina que entra claramente (≥ 0,15 s): los bordes de whisper bailan unas décimas
@@ -196,10 +209,12 @@ def construir(carpeta: Path) -> dict:
             # el final no se corrige: whisper alarga cada palabra hasta la siguiente, y cortaría la última sílaba
         en = t                      # comienzo del recorte en el short
         habla = en + pa             # comienzo de la frase
+        pd += float(c.get("mas_cola", 0))
         largo = (b["hasta"] - b["desde"]) + pa + pd
         src = f"videos/{b['video']}/voz/{b['escena']}.mp3"
         voz.append({"src": src, "en": round(en, 3), "recorte_desde": round(b["desde"] - pa, 3),
-                    "recorte_hasta": round(b["hasta"] + pd, 3), "id": c["id"]})
+                    "recorte_hasta": round(b["hasta"] + pd, 3), "id": c["id"],
+                    **({"ganancia_db": float(c["ganancia_db"])} if "ganancia_db" in c else {})})
         ps = palabras_clip(toma, c.get("sub"))
         clips[c["id"]] = {"d": habla + corrido, "h": habla + (b["hasta"] - b["desde"]),
                           "palabras": [{**w, "d": w["d"] + habla, "h": w["h"] + habla} for w in ps]}
@@ -241,6 +256,11 @@ def construir(carpeta: Path) -> dict:
                        **({"oculta_subtitulos": p["oculta_subtitulos"]} if "oculta_subtitulos" in p else {}),
                        **({"peso": p["peso"]} if "peso" in p else {}), "beats": beats, "props": p.get("props", {})})
     planos.sort(key=lambda p: p["desde"])
+    for p in planos:
+        # una cifra que cuenta desde un valor que no es ni 0 ni el final muestra un número que no existe (arbitraje C1)
+        pr = p["props"]
+        if p["tipo"] == "cifra" and "de" in pr and pr["de"] not in (0, pr.get("a")):
+            avisos.append(f"{carpeta.name}: la cifra cuenta desde {pr['de']}, que no es 0 ni {pr.get('a')}: ese número no existe")
     # huecos sin plano y solapes largos: se avisan (un plano tapa al anterior desde que entra)
     cubierto = 0.0  # hasta dónde llega lo ya cubierto (un sello encima no deja hueco si el plano de abajo sigue)
     for p in planos:

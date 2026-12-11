@@ -26,7 +26,8 @@ export const Subtitulos: React.FC<{ t: number; palabras: PalabraShort[]; paleta:
   const sale = tramo(t, fin - 0.2, 0.2, 'natural');
   return (
     <div style={{
-      position: 'absolute', left: ZONA.x0, width: ZONA.x1 - ZONA.x0, top: ZONA.subY - 70, height: 200,
+      // 140–940: fuera de la columna de botones (arbitraje C7)
+      position: 'absolute', left: 140, width: 800, top: ZONA.subY - 70, height: 200,
       display: 'flex', alignItems: 'center', justifyContent: 'center', flexWrap: 'wrap', gap: '0 22px',
       transform: `translateY(${(1 - entra) * 14}px)`, opacity: entra * (1 - sale),
       fontFamily: fuente.afiche, fontWeight: 600, fontSize: 74, lineHeight: 1.08, textTransform: 'uppercase',
@@ -37,7 +38,7 @@ export const Subtitulos: React.FC<{ t: number; palabras: PalabraShort[]; paleta:
         const color = w.clave ? paleta.ocre : paleta.papel;
         return (
           <span key={i} style={{
-            color: dicha ? color : alfa(paleta.papel, 0.38),
+            color: dicha ? color : alfa(paleta.papel, 0.5),
             textShadow: `0 4px 18px ${alfa('#000000', 0.85)}, 0 0 2px ${alfa('#000000', 0.9)}`,
             borderBottom: w.clave && dicha ? `5px solid ${alfa(paleta.ocre, 0.9)}` : '5px solid transparent',
           }}>{w.p}</span>

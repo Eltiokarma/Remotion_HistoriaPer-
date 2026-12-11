@@ -2,8 +2,8 @@
  "id": "sh05",
  "titulo": "La plata que no pagaba al rey",
  "episodio": "Ep. 1 · La plata y el mercurio",
- "inicio": 0.3,
- "cola": 1.6,
+ "inicio": 0.1,
+ "cola": 2.6,
  "clips": [
   {
    "id": "a",
@@ -88,7 +88,8 @@
     ],
     "salta": "VENTA",
     "objeto": "barra",
-    "fuente": "p. 129 n. 2"
+    "fuente": "p. 129 n. 2",
+    "miniatura": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/obj-plata-pina.png"
    }
   },
   {
@@ -102,7 +103,7 @@
    "props": {
     "texto": "QUINTO REAL",
     "color": "tinta",
-    "y": 1160,
+    "y": 1000,
     "size": 44
    }
   },
@@ -117,7 +118,7 @@
    "props": {
     "texto": "QUINTADA",
     "color": "tinta",
-    "y": 1160,
+    "y": 1000,
     "size": 44
    }
   },
@@ -156,7 +157,7 @@
   {
    "tipo": "cadena",
    "desde": "h:veces-0.1",
-   "hasta": "fin-1.5",
+   "hasta": "fin-2.5",
    "entra": "corte",
    "beats": {
     "p0": "h:quinto",
@@ -172,7 +173,7 @@
   },
   {
    "tipo": "final",
-   "desde": "fin-1.5",
+   "desde": "fin-2.5",
    "hasta": "fin",
    "entra": "iris",
    "props": {
@@ -187,12 +188,12 @@
   {
    "nombre": "higgsfield/37-sello-d-seco",
    "en": "d:quintada",
-   "db": -14,
+   "db": -8,
    "dura": 0.6
   },
   {
    "nombre": "nota-final",
-   "en": "fin-1.5",
+   "en": "fin-2.5",
    "db": -10,
    "dura": 1.5
   }

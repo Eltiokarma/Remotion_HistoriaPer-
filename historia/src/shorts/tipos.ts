@@ -8,7 +8,7 @@ import type { Peso } from '../direction/easings';
 export type PaletaShort = { fondo: string; papel: string; ocre: string; rojo: string; verde: string };
 
 /** Un tramo de una toma de voz ya grabada (MP3 de la escena de un episodio), puesto en el segundo `en` del short. */
-export type VozShort = { src: string; en: number; recorte_desde: number; recorte_hasta: number; id: string };
+export type VozShort = { src: string; en: number; recorte_desde: number; recorte_hasta: number; id: string; ganancia_db?: number };
 /** Cama de música: un archivo de la biblioteca, desde su segundo `recorte_desde`, de `en` a `hasta` del short. */
 export type MusicaShort = { src: string; en: number; hasta: number; recorte_desde: number; nivel_db: number; duck_db: number };
 /** Efecto: entra con 2 cuadros de fundido y, si tiene `dura`, sale con 6 (ningún sonido termina en seco, §6). */
@@ -25,7 +25,7 @@ export type PlanoShort = {
   desde: number;
   hasta: number;
   entra?: Entrada;
-  /** Peso del movimiento de entrada (por defecto, `natural`). */
+  /** Peso del movimiento de entrada (por defecto: `pesado` en el empuje, `solemne` en el iris, `natural` en el fundido). */
   peso?: Peso;
   /** Segundos relativos al comienzo del plano. */
   beats: Record<string, number>;

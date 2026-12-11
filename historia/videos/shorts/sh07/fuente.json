@@ -2,8 +2,8 @@
  "id": "sh07",
  "titulo": "Prometió devolver 100 y recibió 75",
  "episodio": "Ep. 2 · Saqueo patriota",
- "inicio": 0.3,
- "cola": 2.33,
+ "inicio": 0.1,
+ "cola": 3.33,
  "clips": [
   {
    "id": "a",
@@ -28,7 +28,7 @@
   {
    "id": "e",
    "toma": "ep2·s04·f6",
-   "pausa": 0
+   "pausa": 1.0
   },
   {
    "id": "f",
@@ -51,7 +51,7 @@
    "hasta": "b",
    "entra": "corte",
    "beats": {
-    "llega": "a:100",
+    "llega": -1,
     "marca": "a:75"
    },
    "props": {
@@ -151,7 +151,7 @@
   {
    "tipo": "ficha",
    "desde": "g:Por-0.1",
-   "hasta": "fin-1.5",
+   "hasta": "fin-2.5",
    "entra": "corte",
    "beats": {
     "l0": "g:eso",
@@ -159,8 +159,8 @@
    },
    "props": {
     "lineas": [
-     "ABOGADO DE LA",
-     "CORONA BRITÁNICA"
+     "PROCURADOR GENERAL",
+     "DE LONDRES"
     ],
     "nota": null,
     "fuente": "Quiroz, p. 138"
@@ -169,7 +169,7 @@
   {
    "tipo": "sello",
    "desde": "g:nulo-0.1",
-   "hasta": "fin-1.5",
+   "hasta": "fin-2.5",
    "entra": "corte",
    "beats": {
     "cae": "g:nulo"
@@ -183,7 +183,7 @@
   },
   {
    "tipo": "final",
-   "desde": "fin-1.5",
+   "desde": "fin-2.5",
    "hasta": "fin",
    "entra": "iris",
    "props": {
@@ -204,7 +204,7 @@
   },
   {
    "nombre": "nota-final",
-   "en": "fin-1.5",
+   "en": "fin-2.5",
    "db": -10,
    "dura": 1.5
   }

@@ -2,8 +2,8 @@
  "id": "sh03",
  "titulo": "El que denunció el fraude fue el acusado",
  "episodio": "Ep. 1 · La plata y el mercurio",
- "inicio": 0.3,
- "cola": 1.6,
+ "inicio": 0.1,
+ "cola": 2.6,
  "clips": [
   {"id": "a", "toma": "ep1·s00·f2", "pausa": 0},
   {"id": "b", "toma": "ep1·s00·f0", "pausa": 0},
@@ -15,13 +15,13 @@
  ],
  "claves": ["Ulloa", "fraude", "acusado", "perdió"],
  "planos": [
-  {"tipo": "portada", "desde": 0, "hasta": "b-0.1", "entra": "corte",
+  {"tipo": "portada", "desde": 0, "hasta": "b-0.1", "entra": "corte", "oculta_subtitulos": false,
    "props": {"sobre": "HUANCAVELICA", "texto": "EL QUE DENUNCIÓ EL FRAUDE"}},
   {"tipo": "sello", "desde": "a:acusado-0.2", "hasta": "b-0.1", "entra": "corte", "beats": {"cae": "a:acusado"},
    "props": {"texto": "ACUSADO", "color": "tinta", "y": 1090}},
   {"tipo": "ficha", "desde": "b-0.1", "hasta": "c-0.1", "entra": "corte", "beats": {"l0": "b+0.1", "l1": "b:1758"},
    "props": {"lineas": ["HUANCAVELICA", "1758"]}},
-  {"tipo": "persona", "desde": "c-0.1", "hasta": "d-0.1", "entra": "empuje", "beats": {"datos": "c:Ulloa", "nota": "c:fraudes"},
+  {"tipo": "persona", "desde": "c-0.1", "hasta": "d-0.1", "entra": "corte", "beats": {"datos": "c:Ulloa", "nota": "c:fraudes"},
    "props": {"nombre": "Antonio de Ulloa", "cargo": "Gobernador de Huancavelica", "rotulo": "1758", "nota": "fraudes en las rentas del rey"}},
   {"tipo": "cadena", "desde": "d-0.1", "hasta": "e-0.1", "entra": "corte", "beats": {"p0": "d", "p1": "d:Amat,", "p2": "d:mismos"},
    "props": {"titulo": "LA CONTRADENUNCIA", "pasos": ["ULLOA DENUNCIA", "EL VIRREY AMAT Y HOLGADO INVESTIGAN", "LO ACUSAN DE LOS MISMOS DELITOS"], "ultimo_rojo": true}},
@@ -29,13 +29,13 @@
    "props": {"texto": "Ulloa se enfrentó a un bastión de intereses corruptos,", "resto": "coludidos con las más altas autoridades coloniales,", "fuente": "Quiroz, pp. 83–84", "subrayado": "intereses corruptos"}},
   {"tipo": "palabra", "desde": "f-0.1", "hasta": "g-0.1", "entra": "corte", "peso": "solemne",
    "props": {"texto": "PERDIÓ", "sub": "Quiroz, pp. 83–84", "color": "tinta"}},
-  {"tipo": "portada", "desde": "g-0.1", "hasta": "fin-1.5", "entra": "funde", "beats": {"acento": "g:nivel"},
+  {"tipo": "portada", "desde": "g-0.1", "hasta": "fin-2.5", "entra": "funde", "beats": {"acento": "g:nivel"},
    "props": {"sobre": "EPISODIO 1", "texto": "¿Hasta qué nivel llegó la corrupción?", "acento": "nivel"}},
-  {"tipo": "final", "desde": "fin-1.5", "hasta": "fin", "entra": "iris",
+  {"tipo": "final", "desde": "fin-2.5", "hasta": "fin", "entra": "iris",
    "props": {"serie": "Historia de la corrupción en el Perú", "episodio": "Ep. 1 · La plata y el mercurio", "titulo": "Ulloa contra la red", "minuto": "en el minuto 10:56"}}
  ],
  "sfx": [
-  {"nombre": "nota-final", "en": "fin-1.5", "db": -10, "dura": 1.5}
+  {"nombre": "nota-final", "en": "fin-2.5", "db": -10, "dura": 1.5}
  ],
  "ambientes": [{"nombre": "viento", "desde": "f.fin", "hasta": "g", "db": -38, "en_silencio": true}],
  "silencios": [{"desde": "f.fin", "hasta": "g-0.2"}],

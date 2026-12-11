@@ -29,6 +29,8 @@ const formato = (v: number, dec: number, anio = false): string => {
   const miles = anio || ent.length <= 4 ? ent : ent.replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0');
   return (v < 0 ? '−' : '') + miles + (fr ? ',' + fr : '');
 };
+/** El bloque centrado en la zona de gráficos (y 300–1160): Ficha, Cita, Cadena, Barras y Portada (arbitraje A3). */
+const CENTRADO: React.CSSProperties = { position: 'absolute', top: ZONA.y0, height: ZONA.y1 - ZONA.y0, display: 'flex', flexDirection: 'column', justifyContent: 'center' };
 const sombra = (a = 0.6) => `0 18px 50px ${alfa('#000000', a)}`;
 
 /** Una hoja de papel con su textura, como tarjeta del expediente. */
@@ -41,7 +43,7 @@ const Hoja: React.FC<{ paleta: PaletaShort; style?: React.CSSProperties; childre
 );
 
 /** Rótulo chico de mono, en versalitas espaciadas: es el dato que la pantalla aporta (la fuente, la página). */
-const Rotulo: React.FC<{ texto: string; color: string; size?: number; style?: React.CSSProperties }> = ({ texto, color, size = 30, style }) => (
+const Rotulo: React.FC<{ texto: string; color: string; size?: number; style?: React.CSSProperties }> = ({ texto, color, size = 36, style }) => (
   <div style={{ fontFamily: fuente.mono, fontSize: size, letterSpacing: '0.16em', textTransform: 'uppercase', color, ...style }}>{texto}</div>
 );
 
@@ -58,7 +60,8 @@ export const Portada: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura })
   const partes = acento && texto.includes(acento) ? texto.split(acento) : [texto];
   return (
     <div style={{ position: 'absolute', inset: 0, opacity: 1 - sale }}>
-      <div style={{ position: 'absolute', left: ZONA.x0, width: ZONA.x1 - ZONA.x0, top: 520, textAlign: 'left' }}>
+      <div style={{ ...CENTRADO, left: ZONA.x0, width: ZONA.x1 - ZONA.x0, textAlign: 'left' }}>
+        <div>
         {props.sobre ? <Rotulo texto={str(props.sobre)} color={paleta.ocre} style={{ marginBottom: 34 }} /> : null}
         <div style={{ fontFamily: fuente.titulo, fontWeight: 800, fontSize: 104, lineHeight: 1.04, color: paleta.papel, textShadow: sombra(0.7) }}>
           {partes[0]}
@@ -69,6 +72,7 @@ export const Portada: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura })
             </span>
           ) : null}
           {partes[1] ?? ''}
+        </div>
         </div>
       </div>
     </div>
@@ -84,63 +88,89 @@ export const Ficha: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =
   // cada línea cabe en el ancho útil (860 px): la monoespaciada ocupa ≈ 0,6 em por letra más el espaciado y el cuadrito
   const cabe = (texto: string, base: number) => Math.min(base, Math.floor(780 / ((texto.length + 1) * 0.74)));
   return (
-    <div style={{ position: 'absolute', left: ZONA.x0, top: 560, display: 'flex', flexDirection: 'column', gap: 46, opacity: 1 - sale }}>
+    <div style={{ ...CENTRADO, left: ZONA.x0, width: ZONA.x1 - ZONA.x0, gap: 46, opacity: 1 - sale }}>
       {lineas.map((l, i) => {
         // con beats `l0`, `l1`…, cada línea se escribe cuando la voz la nombra (la ficha acumula en un solo plano)
         const desde = typeof beats[`l${i}`] === 'number' ? beats[`l${i}`] : acumulado;
         acumulado = desde + l.length / 18 + 0.25;
-        return <FichaMaquina key={i} texto={l} t={t - desde} color={paleta.papel} acento={paleta.rojo} size={cabe(l, i === 0 ? 62 : 46)} cps={18} />;
+        const size = cabe(l, i === 0 ? 62 : 46);
+        // cada línea reserva su lugar desde el cuadro 0: el bloque centrado no salta cuando se escribe la siguiente
+        return (
+          <div key={i} style={{ height: Math.round(size * 1.3) }}>
+            <FichaMaquina texto={l} t={t - desde} color={paleta.papel} acento={paleta.rojo} size={size} cps={18} />
+          </div>
+        );
       })}
       {props.nota ? (
         <div style={{ opacity: tramo(t, b(beats, 'nota', acumulado), 0.5), marginLeft: 62, maxWidth: 780 }}>
-          <Rotulo texto={str(props.nota)} color={alfa(paleta.papel, 0.6)} size={28} />
+          <Rotulo texto={str(props.nota)} color={alfa(paleta.papel, 0.7)} size={32} />
         </div>
       ) : null}
     </div>
   );
 };
 
-// ---------------------------------------------------------------- cifra que cuenta
+// ---------------------------------------------------------------- cifra
 /**
- * Un número grande que cuenta hasta su valor cuando la voz lo dice (beat `cuenta`), frena con peso y se queda quieto.
+ * Un número grande que entra cuando la voz lo dice (beat `cuenta`): sube 60 px con peso `pesado` y se asienta. Solo
+ * cuenta si `de` es distinto de `a` (por defecto son iguales: una cifra que no existe no se muestra, arbitraje C1).
+ * Beats: `etiqueta` (≤ 0: todo entero desde el cuadro 0), `cuenta`, `cuenta_dura`, `sub`, `marca` (subrayado rojo de
+ * corrector) y `sube` (el número pasa a encabezado del tablero, arriba, a escala 0,45).
  * props: de, a, decimales, prefijo, sufijo, etiqueta (arriba), sub (abajo, la traducción a algo que se imagina), color, fuente
  */
 export const Cifra: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) => {
   const a = num(props.a, 100);
-  // la cifra no cuenta desde cero (P14): por defecto llega desde el 80 % y se asienta
-  const de = num(props.de, a * 0.8);
+  const de = num(props.de, a);
   const anio = props.anio === true;
   const dec = num(props.decimales, 0);
   const cuenta = b(beats, 'cuenta', 0.2);
-  const largo = b(beats, 'cuenta_dura', 1.4);
-  const k = tramo(t, cuenta, largo, 'pesado');
-  const v = mix(de, a, k);
-  const texto = formato(v, dec, anio);
-  // nada entra antes de que la voz lo nombre (P1): número y etiqueta aparecen en su beat
-  const aparece = tramo(t, b(beats, 'etiqueta', cuenta - 0.15), 0.3, 'natural');
+  const cuenta_dura = de === a ? 0 : b(beats, 'cuenta_dura', 1.4);
+  const quieta = b(beats, 'etiqueta', cuenta - 0.15) <= 0;
+  const k = quieta ? 1 : tramo(t, cuenta, Math.max(cuenta_dura, 1e-3), 'pesado');
+  const texto = formato(de === a ? a : mix(de, a, k), dec, anio);
+  // nada entra antes de que la voz lo nombre (P1); con `etiqueta` ≤ 0 el cuadro 0 ya lo muestra entero (portada)
+  const aparece = quieta ? 1 : tramo(t, b(beats, 'etiqueta', cuenta - 0.15), 0.3, 'natural');
+  const entra = quieta ? 1 : tramo(t, cuenta, 0.5, 'pesado');
+  const llega = quieta ? 0 : asienta(t, cuenta + Math.max(0.5, cuenta_dura), 10, 9, 5);
   const largoTexto = (str(props.prefijo) + formato(a, dec, anio) + str(props.sufijo)).length;
   const size = Math.min(num(props.size, 300), Math.floor(860 / (Math.max(2, largoTexto) * 0.62)));
   const color = tinta(paleta, props.color, 'ocre');
-  const llega = asienta(t, cuenta + largo, 10, 9, 5);
-  const sub = tramo(t, b(beats, 'sub', cuenta + largo + 0.2), 0.5, 'natural');
+  const sub = quieta && b(beats, 'sub', 0) <= 0 ? 1 : tramo(t, b(beats, 'sub', cuenta + Math.max(0.5, cuenta_dura) + 0.2), 0.5, 'natural');
+  const marca = tramo(t, b(beats, 'marca', 99), 0.4, 'natural');
+  // `sube`: el número se vuelve el encabezado del tablero (top 330, escala 0,45); lo demás se retira
+  const sube = tramo(t, b(beats, 'sube', 99), 0.8, 'pesado');
+  const escalaSube = mix(1, 0.45, sube);
+  const dySube = sube * (330 + (size * 0.45) / 2 - ZONA.cy);
   const sale = tramo(t, dura - 0.25, 0.25);
+  const ancho = ZONA.x1 - ZONA.x0;
   return (
-    <div style={{ position: 'absolute', left: ZONA.x0, width: ZONA.x1 - ZONA.x0, top: 430, opacity: (1 - sale) * aparece }}>
-      {props.etiqueta ? <Rotulo texto={str(props.etiqueta)} color={alfa(paleta.papel, 0.75)} /> : null}
-      <div style={{
-        fontFamily: fuente.titulo, fontWeight: 800, fontSize: size, lineHeight: 1, color,
-        fontVariantNumeric: 'tabular-nums', marginTop: 20, transform: `translateY(${-llega}px)`, textShadow: sombra(0.6), whiteSpace: 'nowrap',
-      }}>
-        <span style={{ fontSize: '0.5em', verticalAlign: '0.55em', marginRight: 10 }}>{str(props.prefijo)}</span>
-        {texto}
-        <span style={{ fontSize: '0.42em', marginLeft: 14 }}>{str(props.sufijo)}</span>
-      </div>
-      {props.sub ? (
-        <div style={{ fontFamily: fuente.libro, fontSize: 54, lineHeight: 1.2, color: paleta.papel, marginTop: 30, opacity: sub, transform: `translateY(${(1 - sub) * 16}px)` }}>
-          {str(props.sub)}
-        </div>
+    <div style={{ position: 'absolute', inset: 0, opacity: (1 - sale) * aparece }}>
+      {props.etiqueta ? (
+        <Rotulo texto={str(props.etiqueta)} color={alfa(paleta.papel, 0.75)}
+          style={{ position: 'absolute', left: ZONA.x0, width: ancho, top: ZONA.cy - size / 2 - 70, textAlign: 'center', opacity: 1 - sube }} />
       ) : null}
-      {props.fuente ? <Rotulo texto={str(props.fuente)} color={alfa(paleta.papel, 0.5)} size={24} style={{ marginTop: 34, opacity: sub }} /> : null}
+      <div style={{
+        position: 'absolute', left: ZONA.x0, width: ancho, top: ZONA.cy - size / 2, height: size, display: 'flex', justifyContent: 'center',
+        transform: `translateY(${(1 - entra) * 60 - llega + dySube}px) scale(${escalaSube})`, opacity: entra,
+      }}>
+        <div style={{
+          position: 'relative', fontFamily: fuente.titulo, fontWeight: 800, fontSize: size, lineHeight: 1, color,
+          fontVariantNumeric: 'tabular-nums', textShadow: sombra(0.6), whiteSpace: 'nowrap',
+        }}>
+          <span style={{ fontSize: '0.5em', verticalAlign: '0.55em', marginRight: 10 }}>{str(props.prefijo)}</span>
+          {texto}
+          <span style={{ fontSize: '0.42em', marginLeft: 14 }}>{str(props.sufijo)}</span>
+          <div style={{ position: 'absolute', left: 0, bottom: -14, height: 10, width: `${marca * 100}%`, background: paleta.rojo }} />
+        </div>
+      </div>
+      <div style={{ position: 'absolute', left: ZONA.x0, width: ancho, top: ZONA.cy + size / 2 + 34, textAlign: 'center', opacity: 1 - sube }}>
+        {props.sub ? (
+          <div style={{ fontFamily: fuente.libro, fontSize: 54, lineHeight: 1.2, color: paleta.papel, opacity: sub, transform: `translateY(${(1 - sub) * 16}px)` }}>
+            {str(props.sub)}
+          </div>
+        ) : null}
+        {props.fuente ? <Rotulo texto={str(props.fuente)} color={alfa(paleta.papel, 0.75)} size={32} style={{ marginTop: 30, opacity: sub }} /> : null}
+      </div>
     </div>
   );
 };
@@ -157,23 +187,25 @@ export const Unidades: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura, 
   const quitadas = num(props.quitadas, 25);
   const modo = str(props.modo, 'caen');
   const filas = Math.ceil(total / cols);
-  // 10 filas de 68 px desde y = 400 terminan en 1080: la franja de subtítulos (1180–1440) queda libre
-  const lado = 62;
-  const paso = 68;
+  // la cuadrícula centrada en y = 720: con 10 filas, de 360 a 1080; la franja de subtítulos (1240–1420) queda libre
+  const paso = Math.min(130, Math.floor(720 / cols));
+  const lado = paso - 6;
   const ancho = cols * paso;
   const x0 = ZONA.cx - ancho / 2;
-  const y0 = 400;
+  const y0 = ZONA.cy - (filas * paso) / 2;
+  // `llega` < 0: la cuadrícula ya está entera en el cuadro 0 (abre el short)
   const llega = b(beats, 'llega', 0.1);
+  const completa = llega < 0;
   const marca = b(beats, 'marca', 1.6);
   const color = tinta(paleta, props.color, 'ocre');
   const rojo = paleta.rojo;
   const r = azar(semillaDe(id));
   const sale = tramo(t, dura - 0.25, 0.25);
-  const leyenda = tramo(t, marca + 0.6, 0.5);
+  const leyenda = tramo(t, marca + 1.1, 0.5);
   return (
     <div style={{ position: 'absolute', inset: 0, opacity: 1 - sale }}>
       {props.etiqueta ? (
-        <Rotulo texto={str(props.etiqueta)} color={alfa(paleta.papel, 0.8)} style={{ position: 'absolute', left: x0, top: y0 - 80, opacity: tramo(t, 0, 0.4) }} />
+        <Rotulo texto={str(props.etiqueta)} color={alfa(paleta.papel, 0.8)} style={{ position: 'absolute', left: ZONA.x0, width: ZONA.x1 - ZONA.x0, textAlign: 'center', bottom: 1920 - (y0 - 14), opacity: completa ? 1 : tramo(t, 0, 0.4) }} />
       ) : null}
       <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
         {Array.from({ length: total }, (_, i) => {
@@ -181,24 +213,25 @@ export const Unidades: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura, 
           const f = Math.floor(i / cols);
           // las quitadas son las últimas de la cuadrícula: se lee como «lo que falta del final»
           const esQuitada = i >= total - quitadas;
-          const entra = tramo(t, llega + (f * cols + c) * 0.008, 0.35, 'ligero');
+          const entra = completa ? 1 : tramo(t, llega + (f * cols + c) * 0.008, 0.35, 'ligero');
           const caida = esQuitada && modo === 'caen' ? tramo(t, marca + (i - (total - quitadas)) * 0.012 + r.rango(0, 0.05), 0.7, 'tenso') : 0;
           const tiñe = esQuitada && modo !== 'caen' ? tramo(t, marca + (i - (total - quitadas)) * 0.01, 0.35, 'natural') : 0;
           const x = x0 + c * paso + lado / 2 + caida * r.rango(-30, 30);
-          const y = y0 + f * paso + lado / 2 + (1 - entra) * -40 + caida * (1100 - (y0 + f * paso));
+          // cae 260 px y se apaga antes de terminar: no llega a la franja de subtítulos
+          const y = y0 + f * paso + lado / 2 + (1 - entra) * -40 + caida * 260;
           const fill = tiñe > 0 ? mezclar(color, rojo, tiñe) : color;
           return (
-            <g key={i} transform={`translate(${x}, ${y}) rotate(${caida * r.rango(-90, 90)})`} opacity={entra * (1 - caida)}>
+            <g key={i} transform={`translate(${x}, ${y}) rotate(${caida * r.rango(-90, 90)})`} opacity={entra * (1 - Math.min(1, caida / 0.6))}>
               <circle r={lado / 2 - 3} fill={alfa(fill, 0.92)} stroke={mezclar(fill, '#000000', 0.35)} strokeWidth={3} />
               <circle r={lado / 2 - 13} fill="none" stroke={alfa(mezclar(fill, '#ffffff', 0.4), 0.6)} strokeWidth={2} />
-              {props.simbolo ? <text y={9} textAnchor="middle" fontFamily={fuente.titulo} fontWeight={800} fontSize={26} fill={mezclar(fill, '#000000', 0.45)}>{str(props.simbolo)}</text> : null}
+              {props.simbolo ? <text y={lado * 0.15} textAnchor="middle" fontFamily={fuente.titulo} fontWeight={800} fontSize={Math.round(lado * 0.42)} fill={mezclar(fill, '#000000', 0.45)}>{str(props.simbolo)}</text> : null}
             </g>
           );
         })}
       </svg>
-      <div style={{ position: 'absolute', left: x0, top: y0 + filas * paso + 16, width: ancho, display: 'flex', justifyContent: 'space-between', opacity: leyenda }}>
-        {props.etiqueta_quedan ? <Rotulo texto={str(props.etiqueta_quedan)} color={color} size={32} /> : <span />}
-        {props.etiqueta_quitadas ? <Rotulo texto={str(props.etiqueta_quitadas)} color={rojo} size={32} /> : null}
+      <div style={{ position: 'absolute', left: ZONA.x0, top: y0 + filas * paso + 16, width: ZONA.x1 - ZONA.x0, display: 'flex', justifyContent: 'center', gap: 60, opacity: leyenda }}>
+        {props.etiqueta_quedan ? <Rotulo texto={str(props.etiqueta_quedan)} color={color} size={36} /> : null}
+        {props.etiqueta_quitadas ? <Rotulo texto={str(props.etiqueta_quitadas)} color={rojo} size={36} /> : null}
       </div>
     </div>
   );
@@ -229,8 +262,10 @@ export const Linea: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =
   const sale = tramo(t, dura - 0.25, 0.25);
   const largo = ys[ys.length - 1];
   const recorrido = yBase + desplaza; // la línea encendida llega hasta el hito actual
+  // el carril se desvanece arriba y abajo (no se corta en seco): el año que sube se va apagando
+  const mascara = 'linear-gradient(transparent 280px, black 420px, black 1100px, transparent 1170px)';
   return (
-    <div style={{ position: 'absolute', inset: 0, opacity: (1 - sale) * tramo(t, 0, 0.3), clipPath: `inset(${ZONA.y0 - 20}px 0 ${1920 - ZONA.y1 - 10}px 0)` }}>
+    <div style={{ position: 'absolute', inset: 0, opacity: (1 - sale) * tramo(t, 0, 0.3), maskImage: mascara, WebkitMaskImage: mascara }}>
       <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
         <line x1={xLinea} x2={xLinea} y1={yBase - 400} y2={yBase + largo + 400} stroke={alfa(paleta.papel, 0.25)} strokeWidth={4} strokeDasharray="4 14" />
         <line x1={xLinea} x2={xLinea} y1={yBase - 400} y2={recorrido} stroke={paleta.ocre} strokeWidth={6} />
@@ -269,10 +304,10 @@ export const Ruta: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =>
   const A = (props.a ?? {}) as { nombre?: string; sub?: string };
   const B = (props.b ?? {}) as { nombre?: string; sub?: string };
   const sube = str(props.sentido, 'baja') === 'sube';
-  // los dos lugares en el mismo eje (x = 600) y el arco hacia la derecha: en vertical, el viaje se lee de arriba abajo
-  const pa = { x: 600, y: sube ? 1040 : 440 };
-  const pb = { x: 600, y: sube ? 440 : 1040 };
-  const c = { x: 1000, y: 740 };
+  // los dos lugares en el mismo eje (x = 540) y el arco hacia la derecha, sin entrar en la columna de botones (x < 940)
+  const pa = { x: 540, y: sube ? 1040 : 440 };
+  const pb = { x: 540, y: sube ? 440 : 1040 };
+  const c = { x: 900, y: 740 };
   const sale = b(beats, 'sale', 0.5);
   const llega = b(beats, 'llega', sale + 2.2);
   const k = tramo(t, sale, Math.max(0.4, llega - sale), 'solemne');
@@ -290,9 +325,9 @@ export const Ruta: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =>
   const llegado = tramo(t, llega, 0.4);
   const objeto = str(props.objeto, 'barco');
   const lugar = (q: { x: number; y: number }, L: { nombre?: string; sub?: string }, on: number, izq: boolean) => (
-    <div style={{ position: 'absolute', left: izq ? q.x - 40 - 520 : q.x + 40, top: q.y - 46, width: 520, textAlign: izq ? 'right' : 'left', opacity: on }}>
+    <div style={{ position: 'absolute', left: izq ? ZONA.x0 : q.x + 40, top: q.y - 46, width: izq ? q.x - 64 - ZONA.x0 : ZONA.x1 - q.x - 64, textAlign: izq ? 'right' : 'left', opacity: on }}>
       <div style={{ fontFamily: fuente.imprenta, fontSize: 64, color: paleta.papel, lineHeight: 1 }}>{L.nombre}</div>
-      {L.sub ? <Rotulo texto={L.sub} color={alfa(paleta.papel, 0.6)} size={26} style={{ marginTop: 10 }} /> : null}
+      {L.sub ? <Rotulo texto={L.sub} color={alfa(paleta.papel, 0.6)} size={36} style={{ marginTop: 10 }} /> : null}
     </div>
   );
   return (
@@ -306,7 +341,8 @@ export const Ruta: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =>
             <circle r={8} fill={i === 0 || llegado > 0.5 ? color : alfa(paleta.papel, 0.4)} />
           </g>
         ))}
-        {k > 0 && k < 1 ? (
+        {/* el objeto ya espera en A desde el cuadro 0 (no aparece de la nada al salir) */}
+        {(
           <g transform={`translate(${p.x}, ${p.y}) rotate(${objeto === 'barco' ? 0 : ang})`}>
             {objeto === 'barco' ? (
               <g transform="translate(0,-6)">
@@ -317,18 +353,18 @@ export const Ruta: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =>
             ) : objeto === 'gota' ? (
               <g><ellipse rx={20} ry={24} fill="#cfd3d6" stroke="#7d8488" strokeWidth={3} /><ellipse cx={-6} cy={-8} rx={6} ry={8} fill="#ffffff" opacity={0.7} /></g>
             ) : objeto === 'moneda' ? (
-              <circle r={26} fill={color} stroke={mezclar(color, '#000000', 0.4)} strokeWidth={4} />
+              <circle r={40} fill={color} stroke={mezclar(color, '#000000', 0.4)} strokeWidth={4} />
             ) : (
               <rect x={-34} y={-22} width={68} height={44} fill={paleta.papel} stroke={mezclar(paleta.papel, '#000000', 0.3)} strokeWidth={3} />
             )}
           </g>
-        ) : null}
+        )}
       </svg>
-      {lugar(pa, A, tramo(t, 0, 0.5), true)}
+      {lugar(pa, A, b(beats, 'a', 0) <= 0 ? 1 : tramo(t, b(beats, 'a', 0), 0.5), true)}
       {lugar(pb, B, tramo(t, Math.max(0, sale - 0.3), 0.6), true)}
       {props.etiqueta ? (
-        <div style={{ position: 'absolute', left: ZONA.x0, top: 700, width: 440, opacity: tramo(t, b(beats, 'etiqueta', sale + 0.4), 0.4) }}>
-          <Rotulo texto={str(props.etiqueta)} color={color} size={30} />
+        <div style={{ position: 'absolute', left: ZONA.x0, top: 700, width: 400, opacity: tramo(t, b(beats, 'etiqueta', sale + 0.4), 0.4) }}>
+          <Rotulo texto={str(props.etiqueta)} color={color} />
         </div>
       ) : null}
     </div>
@@ -366,7 +402,7 @@ export const Persona: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura, i
           )}
         </div>
         <div style={{ position: 'absolute', left: 390, top: 60, width: 350, opacity: datos }}>
-          <Rotulo texto={str(props.rotulo, 'expediente')} color={alfa('#3a3128', 0.65)} size={24} />
+          <Rotulo texto={str(props.rotulo, 'expediente')} color={alfa('#3a3128', 0.7)} size={30} />
           <div style={{ fontFamily: fuente.titulo, fontWeight: 800, fontSize: 66, lineHeight: 1.02, color: '#2a231c', marginTop: 18 }}>{nombre}</div>
           {props.cargo ? <div style={{ fontFamily: fuente.libro, fontStyle: 'italic', fontSize: 40, lineHeight: 1.15, color: '#3a3128', marginTop: 20 }}>{str(props.cargo)}</div> : null}
           {props.anios ? <div style={{ fontFamily: fuente.mono, fontSize: 34, color: '#3a3128', marginTop: 22, letterSpacing: '0.1em' }}>{str(props.anios)}</div> : null}
@@ -405,7 +441,7 @@ export const Cita: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =>
   const resto = str(props.resto);
   const vResto = tramo(t, b(beats, 'resto', 99), 0.5, 'solemne');
   return (
-    <div style={{ position: 'absolute', left: ZONA.x0, width: ZONA.x1 - ZONA.x0, top: 470, opacity: entra * (1 - sale), transform: `translateY(${(1 - entra) * 20}px)` }}>
+    <div style={{ ...CENTRADO, left: ZONA.x0, width: ZONA.x1 - ZONA.x0, opacity: entra * (1 - sale), transform: `translateY(${(1 - entra) * 20}px)` }}>
       <div style={{ fontFamily: fuente.titulo, fontSize: 200, lineHeight: 0.6, color: paleta.ocre, height: 90 }}>“</div>
       <div style={{ fontFamily: fuente.libro, fontStyle: 'italic', fontSize: 64, lineHeight: 1.22, color: paleta.papel }}>
         {partes[0]}
@@ -415,7 +451,7 @@ export const Cita: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =>
         {partes[1] ?? ''}
         {resto ? <span style={{ opacity: vResto }}> {resto}</span> : null}
       </div>
-      {props.fuente ? <Rotulo texto={str(props.fuente)} color={alfa(paleta.papel, 0.55)} size={26} style={{ marginTop: 40 }} /> : null}
+      {props.fuente ? <Rotulo texto={str(props.fuente)} color={alfa(paleta.papel, 0.75)} size={32} style={{ marginTop: 40 }} /> : null}
     </div>
   );
 };
@@ -447,16 +483,22 @@ export const Barras: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) 
   const sale = tramo(t, dura - 0.25, 0.25);
   const ancho = ZONA.x1 - ZONA.x0;
   return (
-    <div style={{ position: 'absolute', left: ZONA.x0, width: ancho, top: 400, opacity: 1 - sale, display: 'flex', flexDirection: 'column', gap: 44 }}>
+    <div style={{ ...CENTRADO, left: ZONA.x0, width: ancho, opacity: 1 - sale, gap: 44 }}>
       {props.titulo ? <Rotulo texto={str(props.titulo)} color={alfa(paleta.papel, 0.75)} /> : null}
       {barras.map((x, i) => {
-        const k = tramo(t, b(beats, `b${i}`, 0.3 + i * 1.2), 1.1, 'pesado');
+        const bi = b(beats, `b${i}`, 0.3 + i * 1.2);
+        const k = tramo(t, bi, 1.1, 'pesado');
         const col = tinta(paleta, x.color, i === 0 ? 'verde' : 'ocre');
+        // el carril vacío (al ancho de `max`) está desde el cuadro 0; la barra lo llena en su beat (mínimo 12 px visibles)
+        const lleno = k > 0 ? Math.max(12, (ancho * x.valor) / max) * k : 0;
+        const rotulos = tramo(t, bi - 0.2, 0.3);
         return (
-          <div key={i} style={{ opacity: tramo(t, b(beats, `b${i}`, 0.3 + i * 1.2) - 0.2, 0.3) }}>
-            <div style={{ fontFamily: fuente.libro, fontSize: 42, color: paleta.papel, marginBottom: 10 }}>{x.etiqueta}</div>
-            <div style={{ height: 96, width: (ancho * x.valor * k) / max, background: col, boxShadow: sombra(0.4) }} />
-            <div style={{ fontFamily: fuente.titulo, fontWeight: 800, fontSize: 72, color: col, marginTop: 8 }}>{x.texto ?? ''}</div>
+          <div key={i}>
+            <div style={{ fontFamily: fuente.libro, fontSize: 42, color: paleta.papel, marginBottom: 10, opacity: rotulos }}>{x.etiqueta}</div>
+            <div style={{ position: 'relative', height: 96, width: ancho, boxSizing: 'border-box', border: `2px solid ${alfa(paleta.papel, 0.25)}` }}>
+              <div style={{ position: 'absolute', left: -2, top: -2, height: 96, width: lleno, background: col, boxShadow: sombra(0.4) }} />
+            </div>
+            {x.texto ? <div style={{ fontFamily: fuente.titulo, fontWeight: 800, fontSize: 72, lineHeight: 1.1, color: col, marginTop: 8, opacity: rotulos }}>{x.texto}</div> : null}
           </div>
         );
       })}
@@ -472,36 +514,72 @@ export const Barras: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) 
 // ---------------------------------------------------------------- cadena de causas (tablero que acumula)
 /**
  * Pasos apilados que se encadenan con flechas, cada uno en su beat `p0`, `p1`…; lo anterior queda a la vista, atenuado
- * (§8: tableros que acumulan). El último puede ir en rojo (la culpa) con `ultimo_rojo`. props: pasos [texto], titulo
+ * (§8: tableros que acumulan). Con `ultimo_rojo`, el último lleva el borde rojo de corrector (marca, no acusa).
+ * props: pasos [texto], titulo, vacio (caja punteada, beat `vacio`), vacio_pos ('inicio' | 'fin'), conectores (false: sin
+ * flechas, 24 px entre cajas), cierra (true: flecha de vuelta del último al primero por la izquierda, beat `cierra`)
  */
 export const Cadena: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) => {
   const pasos = lista<string>(props.pasos);
   const sale = tramo(t, dura - 0.25, 0.25);
-  const alto = Math.min(190, 680 / Math.max(1, pasos.length));
+  const conectores = props.conectores !== false;
+  const cierra = props.cierra === true;
+  const vacio = props.vacio ? str(props.vacio) : '';
+  const vacioInicio = str(props.vacio_pos, 'fin') === 'inicio';
+  const n = pasos.length + (vacio ? 1 : 0);
+  const alto = Math.min(190, 680 / Math.max(1, n));
+  const conector = conectores ? 40 : 24;
   const activo = pasos.reduce((acc, _, i) => (t >= b(beats, `p${i}`, i * 1.5) ? i : acc), -1);
+  const left = cierra ? 140 : ZONA.x0;
+  // las filas, en orden de arriba abajo: la caja punteada va al comienzo o al final
+  type Fila = { texto: string; i: number; vacia: boolean };
+  const filas: Fila[] = pasos.map((p, i) => ({ texto: p, i, vacia: false }));
+  if (vacio) (vacioInicio ? filas.unshift : filas.push).call(filas, { texto: vacio, i: -1, vacia: true });
+  // dónde queda el centro de la primera línea de cada caja (para la flecha de vuelta)
+  const yCaja = (fila: number) => fila * alto + (fila > 0 ? conector : 0) + 46;
+  const iPrimero = filas.findIndex((f) => !f.vacia && f.i === 0);
+  const iUltimo = filas.findIndex((f) => !f.vacia && f.i === pasos.length - 1);
+  const kCierra = tramo(t, b(beats, 'cierra', 99), 0.8, 'solemne');
+  const y1 = yCaja(iUltimo), y0 = yCaja(iPrimero);
+  const xV = 60 - left; // el tramo vertical va por x = 60
+  const dVuelta = `M ${-4} ${y1} C ${xV + 20} ${y1}, ${xV} ${y1 - 10}, ${xV} ${y1 - 40} L ${xV} ${y0 + 40} C ${xV} ${y0 + 10}, ${xV + 20} ${y0}, ${-24} ${y0}`;
+  const largoVuelta = Math.abs(y1 - y0) + 200;
   return (
-    <div style={{ position: 'absolute', left: ZONA.x0, width: ZONA.x1 - ZONA.x0, top: 360, opacity: 1 - sale }}>
+    <div style={{ ...CENTRADO, left, width: ZONA.x1 - left, opacity: 1 - sale }}>
       {props.titulo ? <Rotulo texto={str(props.titulo)} color={paleta.ocre} style={{ marginBottom: 30 }} /> : null}
-      {pasos.map((p, i) => {
-        const k = tramo(t, b(beats, `p${i}`, i * 1.5), 0.5, 'pesado');
-        const rojo = props.ultimo_rojo && i === pasos.length - 1;
-        const viejo = i < activo ? 0.55 : 1;
-        return (
-          <div key={i} style={{ height: alto, opacity: k * viejo, transform: `translateY(${(1 - k) * 30}px)` }}>
-            {i > 0 ? <div style={{ width: 6, height: 34, background: alfa(paleta.papel, 0.5), marginLeft: 40, marginBottom: 6 }} /> : null}
-            <div style={{
-              display: 'inline-block', padding: '18px 30px', background: rojo ? paleta.rojo : alfa(paleta.papel, 0.08),
-              border: `3px solid ${rojo ? paleta.rojo : alfa(paleta.papel, 0.5)}`, fontFamily: fuente.libro, fontSize: 48, lineHeight: 1.15, color: paleta.papel,
-            }}>{p}</div>
-          </div>
-        );
-      })}
-      {props.vacio ? (
-        <div style={{ height: alto, opacity: tramo(t, b(beats, 'vacio', 99), 0.5) }}>
-          <div style={{ width: 6, height: 34, background: alfa(paleta.papel, 0.5), marginLeft: 40, marginBottom: 6 }} />
-          <div style={{ display: 'inline-block', padding: '18px 30px', border: `3px dashed ${alfa(paleta.papel, 0.6)}`, fontFamily: fuente.libro, fontSize: 48, lineHeight: 1.15, color: alfa(paleta.papel, 0.6) }}>{str(props.vacio)}</div>
-        </div>
-      ) : null}
+      <div style={{ position: 'relative' }}>
+        {cierra && iPrimero >= 0 && iUltimo >= 0 ? (
+          <svg width={left} height={filas.length * alto + 40} style={{ position: 'absolute', left: -left, top: 0, overflow: 'visible' }}>
+            <g transform={`translate(${left}, 0)`}>
+              <path d={dVuelta} fill="none" stroke={paleta.ocre} strokeWidth={6} strokeDasharray={largoVuelta} strokeDashoffset={largoVuelta * (1 - kCierra)} />
+              <path d={`M -24 ${y0 - 14} L -4 ${y0} L -24 ${y0 + 14}`} fill="none" stroke={paleta.ocre} strokeWidth={6} opacity={tramo(t, b(beats, 'cierra', 99) + 0.7, 0.15)} />
+            </g>
+          </svg>
+        ) : null}
+        {filas.map((f, fila) => {
+          const linea = fila > 0 ? (conectores ? <div style={{ width: 6, height: 34, background: alfa(paleta.papel, 0.5), marginLeft: 40, marginBottom: 6 }} /> : <div style={{ height: 24 }} />) : null;
+          if (f.vacia) {
+            return (
+              <div key={`v${fila}`} style={{ height: alto, opacity: tramo(t, b(beats, 'vacio', 99), 0.5) }}>
+                {linea}
+                <div style={{ boxSizing: 'border-box', width: '100%', padding: '18px 30px', border: `3px dashed ${alfa(paleta.papel, 0.6)}`, fontFamily: fuente.libro, fontSize: 48, lineHeight: 1.15, color: alfa(paleta.papel, 0.6) }}>{f.texto}</div>
+              </div>
+            );
+          }
+          const i = f.i;
+          const k = tramo(t, b(beats, `p${i}`, i * 1.5), 0.5, 'pesado');
+          const rojo = props.ultimo_rojo && i === pasos.length - 1;
+          const viejo = i < activo ? 0.55 : 1;
+          return (
+            <div key={fila} style={{ height: alto, opacity: k * viejo, transform: `translateY(${(1 - k) * 30}px)` }}>
+              {linea}
+              <div style={{
+                boxSizing: 'border-box', width: '100%', padding: '18px 30px', background: alfa(paleta.papel, 0.08),
+                border: rojo ? `6px solid ${paleta.rojo}` : `3px solid ${alfa(paleta.papel, 0.5)}`, fontFamily: fuente.libro, fontSize: 48, lineHeight: 1.15, color: paleta.papel,
+              }}>{f.texto}</div>
+            </div>
+          );
+        })}
+      </div>
     </div>
   );
 };
@@ -523,7 +601,7 @@ export const Lamina: React.FC<PropsPieza> = ({ t, props, paleta, dura, beats }) 
       <div style={{ position: 'absolute', left: ZONA.x0, top: 380, width: ZONA.x1 - ZONA.x0, height: 700, overflow: 'hidden', boxShadow: sombra(0.6), border: `10px solid ${paleta.papel}` }}>
         {props.src ? <Img src={staticFile(str(props.src))} style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${z})` }} /> : null}
       </div>
-      {props.pie ? <Rotulo texto={str(props.pie)} color={alfa(paleta.papel, 0.6)} size={24} style={{ position: 'absolute', left: ZONA.x0, top: 1110, opacity: pie }} /> : null}
+      {props.pie ? <Rotulo texto={str(props.pie)} color={alfa(paleta.papel, 0.75)} size={34} style={{ position: 'absolute', left: ZONA.x0, top: 1100, opacity: pie }} /> : null}
     </div>
   );
 };
@@ -537,10 +615,10 @@ export const Lamina: React.FC<PropsPieza> = ({ t, props, paleta, dura, beats }) 
 export const Final: React.FC<PropsPieza> = ({ t, props, paleta }) => {
   const caps = lista<string>(props.capitulos);
   const actual = typeof props.actual === 'string' ? caps.indexOf(props.actual) : num(props.actual, -1);
-  const entra = tramo(t, 0, 0.6, 'solemne');
+  const entra = tramo(t, 0, 0.25, 'natural');
   return (
     <div style={{ position: 'absolute', left: ZONA.x0, width: ZONA.x1 - ZONA.x0, top: 470, opacity: entra }}>
-      <Rotulo texto={str(props.serie, 'Historia de la corrupción en el Perú')} color={alfa(paleta.papel, 0.65)} size={26} />
+      <Rotulo texto={str(props.serie, 'Historia de la corrupción en el Perú')} color={alfa(paleta.papel, 0.7)} size={36} />
       <div style={{ fontFamily: fuente.mono, fontSize: 40, color: paleta.ocre, marginTop: 40, letterSpacing: '0.1em' }}>{str(props.episodio)}</div>
       <div style={{ fontFamily: fuente.titulo, fontWeight: 800, fontSize: 96, lineHeight: 1.02, color: paleta.papel, marginTop: 14 }}>{str(props.titulo)}</div>
       {props.minuto ? <div style={{ fontFamily: fuente.libro, fontStyle: 'italic', fontSize: 46, color: alfa(paleta.papel, 0.8), marginTop: 30 }}>{str(props.minuto)}</div> : null}
@@ -552,7 +630,8 @@ export const Final: React.FC<PropsPieza> = ({ t, props, paleta }) => {
             return (
               <div key={i} style={{ flex: 1, opacity: on }}>
                 <div style={{ height: 10, background: es ? paleta.ocre : alfa(paleta.papel, 0.25) }} />
-                <div style={{ fontFamily: fuente.mono, fontSize: 26, color: es ? paleta.ocre : alfa(paleta.papel, 0.45), marginTop: 10, letterSpacing: '0.08em' }}>{c}</div>
+                {/* solo el capítulo actual lleva rótulo: los demás son la cinta */}
+                {es ? <div style={{ fontFamily: fuente.mono, fontSize: 34, color: paleta.ocre, marginTop: 10, letterSpacing: '0.08em', whiteSpace: 'nowrap' }}>{c}</div> : null}
               </div>
             );
           })}
@@ -575,7 +654,9 @@ export const Serie: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =
   const paso = num(props.paso, 10);
   const max = num(props.max, Math.ceil(Math.max(1, ...puntos)));
   const banda = props.banda as { hasta?: number; etiqueta?: string } | undefined;
-  const x0 = ZONA.x0 + 70, x1 = ZONA.x1 - 10, y0 = 1040, y1 = 520;
+  const bandas = lista<{ desde: number; hasta: number; etiqueta?: string }>(props.bandas);
+  // con bandas, los puntos dejan a la derecha la columna de sus etiquetas (dentro de la banda, sin pisar datos)
+  const x0 = ZONA.x0 + 70, x1 = bandas.length ? ZONA.x1 - 245 : ZONA.x1 - 10, y0 = 1040, y1 = 520;
   const X = (i: number) => x0 + ((x1 - x0) * i) / Math.max(1, puntos.length - 1);
   const Y = (v: number) => y0 - ((y0 - y1) * v) / max;
   const pd = b(beats, 'p_desde', 0.4);
@@ -584,8 +665,13 @@ export const Serie: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =
   const bandaOn = tramo(t, b(beats, 'banda', ph + 0.2), 0.6, 'natural');
   return (
     <div style={{ position: 'absolute', inset: 0, opacity: (1 - sale) * tramo(t, 0, 0.35) }}>
-      {props.titulo ? <Rotulo texto={str(props.titulo)} color={alfa(paleta.papel, 0.8)} size={26} style={{ position: 'absolute', left: ZONA.x0, top: 400, width: ZONA.x1 - ZONA.x0 }} /> : null}
+      {props.titulo ? <Rotulo texto={str(props.titulo)} color={alfa(paleta.papel, 0.8)} size={32} style={{ position: 'absolute', left: ZONA.x0, top: 400, width: ZONA.x1 - ZONA.x0 }} /> : null}
       <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
+        {/* las bandas de nivel: más llenas cuanto más alto el nivel (de α0,05 a α0,12) */}
+        {bandas.map((q, i) => (
+          <rect key={`n${i}`} x={x0 - 20} y={Y(Math.min(q.hasta, max))} width={ZONA.x1 - x0 + 20} height={Y(q.desde) - Y(Math.min(q.hasta, max))}
+            fill={alfa(paleta.papel, mix(0.05, 0.12, i / Math.max(1, bandas.length - 1)))} />
+        ))}
         {banda && typeof banda.hasta === 'number' ? (
           <g opacity={bandaOn}>
             <rect x={x0 - 20} y={Y(banda.hasta)} width={x1 - x0 + 40} height={y0 - Y(banda.hasta)} fill={alfa(paleta.papel, 0.05)} stroke={alfa(paleta.papel, 0.6)} strokeWidth={3} strokeDasharray="10 10" />
@@ -593,7 +679,7 @@ export const Serie: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =
         ) : null}
         <line x1={x0 - 20} x2={x1 + 20} y1={y0} y2={y0} stroke={alfa(paleta.papel, 0.45)} strokeWidth={3} />
         {[0, Math.round(max / 2), max].map((v) => (
-          <text key={v} x={x0 - 34} y={Y(v) + 10} textAnchor="end" fontFamily={fuente.mono} fontSize={26} fill={alfa(paleta.papel, 0.5)}>{v}{str(props.unidad, '')}</text>
+          <text key={v} x={x0 - 24} y={Y(v) + 11} textAnchor="end" fontFamily={fuente.mono} fontSize={32} fill={alfa(paleta.papel, 0.7)}>{v}{str(props.unidad, '')}</text>
         ))}
         {puntos.map((v, i) => {
           const on = tramo(t, mix(pd, ph, i / Math.max(1, puntos.length - 1)), 0.3, 'ligero');
@@ -605,13 +691,17 @@ export const Serie: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =
           );
         })}
         {puntos.map((_, i) => (i % 3 === 0 ? (
-          <text key={`a${i}`} x={X(i)} y={y0 + 44} textAnchor="middle" fontFamily={fuente.mono} fontSize={24} fill={alfa(paleta.papel, 0.55)}>{desde + i * paso}</text>
+          <text key={`a${i}`} x={X(i)} y={y0 + 48} textAnchor="middle" fontFamily={fuente.mono} fontSize={32} fill={alfa(paleta.papel, 0.7)}>{desde + i * paso}</text>
         ) : null))}
       </svg>
       {banda?.etiqueta ? (
         <Rotulo texto={banda.etiqueta} color={paleta.papel} size={30} style={{ position: 'absolute', left: x0, top: (typeof banda.hasta === 'number' ? Y(banda.hasta) : y0) - 48, opacity: bandaOn }} />
       ) : null}
-      {props.fuente ? <Rotulo texto={str(props.fuente)} color={alfa(paleta.papel, 0.45)} size={22} style={{ position: 'absolute', left: ZONA.x0, top: 1100 }} /> : null}
+      {bandas.map((q, i) => (q.etiqueta ? (
+        <Rotulo key={`e${i}`} texto={q.etiqueta} color={alfa(paleta.papel, 0.8)} size={36}
+          style={{ position: 'absolute', right: 1080 - ZONA.x1 + 12, top: (Y(Math.min(q.hasta, max)) + Y(q.desde)) / 2 - 22, textAlign: 'right' }} />
+      ) : null))}
+      {props.fuente ? <Rotulo texto={str(props.fuente)} color={alfa(paleta.papel, 0.75)} size={32} style={{ position: 'absolute', left: ZONA.x0, top: 1110, width: ZONA.x1 - ZONA.x0 }} /> : null}
     </div>
   );
 };
@@ -671,6 +761,12 @@ export const Camino: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) 
   return (
     <div style={{ position: 'absolute', inset: 0, opacity: (1 - sale) * tramo(t, 0, 0.35) }}>
       {props.titulo ? <Rotulo texto={str(props.titulo)} color={paleta.ocre} style={{ position: 'absolute', left: ZONA.x0, top: 380 }} /> : null}
+      {/* `miniatura`: lo que baja por el camino, quieto arriba a la derecha (la piña del plano anterior) */}
+      {props.miniatura ? (
+        <div style={{ position: 'absolute', left: 680, top: 320, width: 220, height: 220, overflow: 'hidden', border: `6px solid ${paleta.papel}`, boxSizing: 'border-box', boxShadow: sombra(0.5) }}>
+          <Img src={staticFile(str(props.miniatura))} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+        </div>
+      ) : null}
       <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
         {pasos.slice(1).map((_, i) => (
           <line key={i} x1={xC} x2={xC} y1={yDe(i) + 40} y2={yDe(i + 1) - 40} stroke={alfa(paleta.papel, 0.35)} strokeWidth={4} />
@@ -688,8 +784,9 @@ export const Camino: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) 
           <div key={i} style={{
             position: 'absolute', left: xC + 60, top: yDe(i) - 34, maxWidth: 560, padding: '10px 22px', opacity: esSalto ? mix(on, 0.85, marca) : on,
             border: `3px ${esSalto && marca > 0 ? 'dashed' : 'solid'} ${esSalto ? mezclar(paleta.papel, paleta.rojo, marca) : alfa(paleta.papel, 0.5)}`,
-            fontFamily: fuente.mono, fontSize: 38, letterSpacing: '0.06em', color: esSalto ? mezclar(paleta.papel, paleta.rojo, marca) : paleta.papel,
-            textDecoration: esSalto && marca > 0.5 ? `line-through ${paleta.rojo}` : 'none',
+            // el paso saltado no se escribe en rojo (no se leía: 1,95:1); queda en papel apagado y el rojo lo tacha
+            fontFamily: fuente.mono, fontSize: 38, letterSpacing: '0.06em', color: esSalto ? alfa(paleta.papel, mix(1, 0.6, marca)) : paleta.papel,
+            textDecoration: esSalto && marca > 0.5 ? `line-through ${paleta.rojo}` : 'none', textDecorationThickness: 6,
           }}>{p}</div>
         );
       })}
@@ -719,7 +816,7 @@ export const Cruz: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =>
       </svg>
       <div style={{ position: 'absolute', left: ZONA.x0, width: ZONA.x1 - ZONA.x0, top: 790, textAlign: 'center', opacity: texto }}>
         {props.fecha ? <div style={{ fontFamily: fuente.mono, fontSize: 40, letterSpacing: '0.14em', color: paleta.papel }}>{str(props.fecha)}</div> : null}
-        {props.lugar ? <div style={{ fontFamily: fuente.mono, fontSize: 32, letterSpacing: '0.14em', color: alfa(paleta.papel, 0.7), marginTop: 18 }}>{str(props.lugar)}</div> : null}
+        {props.lugar ? <div style={{ fontFamily: fuente.mono, fontSize: 36, letterSpacing: '0.14em', color: alfa(paleta.papel, 0.7), marginTop: 18 }}>{str(props.lugar)}</div> : null}
       </div>
     </div>
   );

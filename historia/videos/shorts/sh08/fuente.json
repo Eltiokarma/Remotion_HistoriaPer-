@@ -2,8 +2,8 @@
  "id": "sh08",
  "titulo": "La plata que salía por mar",
  "episodio": "Ep. 2 · Saqueo patriota",
- "inicio": 0.3,
- "cola": 1.9,
+ "inicio": 0.1,
+ "cola": 2.9,
  "clips": [
   {"id": "a", "toma": "nueva·sh08", "pausa": 0.13},
   {"id": "b", "toma": "ep2·s06·f4", "pausa": 0.1},
@@ -12,7 +12,7 @@
   {"id": "e", "toma": "ep2·s06·f8", "pausa": 0},
   {"id": "f", "toma": "ep2·s06·f9", "pausa": 1.2},
   {"id": "g", "toma": "ep2·s06·f10", "pausa": 0},
-  {"id": "h", "toma": "ep2·s06·f12", "pausa": 0.01},
+  {"id": "h", "toma": "ep2·s06·f12", "pausa": 0.01, "recorte_desde": 59.1},
   {"id": "i", "toma": "ep2·s06·f13", "pausa": 0},
   {"id": "j", "toma": "ep2·s06·f14"}
  ],
@@ -24,19 +24,20 @@
    "props": {"lineas": ["SEGÚN QUIROZ", "UNA PARTE: CONTRABANDO"], "nota": null}},
   {"tipo": "camino", "desde": "c", "hasta": "f:nada", "entra": "empuje", "beats": {"p0": "c:plata", "p1": "d:impuesto", "p2": "e:comerciante", "p3": "f:barco", "salto": "f:sin"},
    "props": {"pasos": ["MINERO", "IMPUESTO AL ESTADO", "COMERCIANTE", "BARCO DE GUERRA EXTRANJERO"], "salta": "IMPUESTO AL ESTADO", "objeto": "moneda", "titulo": "PLATA PIÑA"}},
-  {"tipo": "palabra", "desde": "f:nada", "hasta": "g", "entra": "iris", "props": {"texto": "SIN PAGAR NADA", "sub": null, "color": "tinta"}},
-  {"tipo": "persona", "desde": "g", "hasta": "h", "entra": "empuje", "beats": {"datos": "g:Witt"},
+  {"tipo": "palabra", "desde": "f:nada", "hasta": "g", "entra": "iris",
+   "props": {"texto": "SIN PAGAR NADA", "sub": null, "color": "tinta"}},
+  {"tipo": "persona", "desde": "g", "hasta": "h", "entra": "corte", "beats": {"datos": "g:Witt"},
    "props": {"nombre": "Heinrich Witt", "cargo": "Comerciante alemán", "rotulo": "SU DIARIO"}},
-  {"tipo": "ruta", "desde": "h", "hasta": "j", "entra": "corte", "beats": {"sale": "h:Arequipa", "llega": "i:guerra"},
+  {"tipo": "ruta", "desde": "h", "hasta": "j", "entra": "corte", "beats": {"sale": "h:Arequipa", "llega": "i:guerra", "a": "h:Arequipa-0.3"},
    "props": {"a": {"nombre": "AREQUIPA", "sub": "arriero"}, "b": {"nombre": "BARCO DE GUERRA", "sub": "piloto"}, "objeto": "moneda", "etiqueta": null, "sentido": "baja"}},
-  {"tipo": "ficha", "desde": "j", "hasta": "fin-1.5", "entra": "corte", "beats": {"l0": "j:noche", "l1": "j:noche+0.4"},
-   "props": {"lineas": ["NOCHE DEL", "4 DE JULIO DE 1825"], "nota": null, "fuente": "Witt, diario"}},
-  {"tipo": "final", "desde": "fin-1.5", "hasta": "fin", "entra": "iris",
+  {"tipo": "ficha", "desde": "j", "hasta": "fin-2.5", "entra": "corte", "beats": {"l0": "j:noche", "l1": "j:noche+0.4"},
+   "props": {"lineas": ["NOCHE DEL", "4 DE JULIO DE 1825"], "nota": null, "fuente": "Quiroz, p. 142 n. 33"}},
+  {"tipo": "final", "desde": "fin-2.5", "hasta": "fin", "entra": "iris",
    "props": {"serie": "Historia de la corrupción en el Perú", "episodio": "Ep. 2 · Saqueo patriota", "titulo": "La plata que se iba por mar", "minuto": "en el minuto 8:49", "actual": 0}}
  ],
  "sfx": [
-  {"nombre": "metal", "en": "f.fin+0.1", "db": -16, "dura": 1.0},
-  {"nombre": "nota-final", "en": "fin-1.5", "db": -10, "dura": 1.5}
+  {"nombre": "metal", "en": "f.fin+0.32", "db": -16, "dura": 1.0},
+  {"nombre": "nota-final", "en": "fin-2.5", "db": -10, "dura": 1.5}
  ],
  "ambientes": [{"nombre": "mar", "desde": "f:nada", "hasta": "fin", "db": -34, "en_silencio": true}],
  "musica": [{"pista": "001-el-hombre/musica/s04-tres-velocidades.mp3", "recorte_desde": 0, "desde": 0, "hasta": "fin"}]

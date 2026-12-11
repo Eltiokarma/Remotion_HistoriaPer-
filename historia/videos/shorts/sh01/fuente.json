@@ -2,8 +2,8 @@
  "id": "sh01",
  "titulo": "Ninguna época de corrupción baja",
  "episodio": "Prólogo",
- "inicio": 0.3,
- "cola": 1.62,
+ "inicio": 0.1,
+ "cola": 2.62,
  "clips": [
   {
    "id": "a",
@@ -38,12 +38,14 @@
   {
    "id": "g",
    "toma": "prologo·s07·f9",
-   "pausa": 0
+   "pausa": 0,
+   "ganancia_db": 2
   },
   {
    "id": "h",
    "toma": "prologo·s07·f10",
-   "pausa": 1.2
+   "pausa": 1.5,
+   "ganancia_db": 2
   },
   {
    "id": "i",
@@ -80,16 +82,14 @@
    "tipo": "persona",
    "desde": "b-0.1",
    "hasta": "c-0.1",
-   "entra": "empuje",
+   "entra": "corte",
    "beats": {
-    "datos": "b:historiador",
-    "nota": "b:historiador"
+    "datos": "b:historiador"
    },
    "props": {
     "nombre": "Alfonso Quiroz",
     "cargo": "Historiador",
-    "rotulo": "LIMA",
-    "nota": "Historia de la corrupción en el Perú (2013)"
+    "rotulo": "LIMA"
    }
   },
   {
@@ -165,7 +165,9 @@
      "ALTA",
      "MUY ALTA"
     ],
-    "vacio": "BAJA · NO SE DETECTÓ"
+    "vacio": "BAJA · NO SE DETECTÓ",
+    "vacio_pos": "inicio",
+    "conectores": false
    }
   },
   {
@@ -176,7 +178,7 @@
    "peso": "solemne",
    "props": {
     "texto": "0",
-    "sub": "ÉPOCAS BAJAS · p. 554",
+    "sub": "NO SE DETECTARON · p. 554",
     "color": "tinta"
    }
   },
@@ -189,7 +191,7 @@
     "subraya": "i:preliminares,"
    },
    "props": {
-    "texto": "estimados preliminares, obviamente sujetos a revisión",
+    "texto": "estimados preliminares, obviamente sujetos a revisión […]",
     "fuente": "Quiroz, Introducción, p. 57",
     "subrayado": "preliminares"
    }
@@ -197,7 +199,7 @@
   {
    "tipo": "serie",
    "desde": "j-0.1",
-   "hasta": "fin-1.5",
+   "hasta": "fin-2.5",
    "entra": "empuje",
    "beats": {
     "p_desde": "j:gobiernos",
@@ -228,12 +230,29 @@
     "desde": 1820,
     "paso": 10,
     "unidad": "%",
-    "fuente": "Quiroz, cuadros A.4 y A.6, pp. 548 y 550"
+    "fuente": "Quiroz, cuadros A.4 y A.6; niveles, p. 554",
+    "bandas": [
+     {
+      "desde": 1,
+      "hasta": 2,
+      "etiqueta": "MODERADA"
+     },
+     {
+      "desde": 2.1,
+      "hasta": 3.9,
+      "etiqueta": "ALTA"
+     },
+     {
+      "desde": 4,
+      "hasta": 6,
+      "etiqueta": "MUY ALTA"
+     }
+    ]
    }
   },
   {
    "tipo": "final",
-   "desde": "fin-1.5",
+   "desde": "fin-2.5",
    "hasta": "fin",
    "entra": "iris",
    "props": {
@@ -259,7 +278,7 @@
   },
   {
    "nombre": "nota-final",
-   "en": "fin-1.5",
+   "en": "fin-2.5",
    "db": -10,
    "dura": 1.5
   }
@@ -276,7 +295,7 @@
  "silencios": [
   {
    "desde": "h.fin",
-   "hasta": "i-0.2"
+   "hasta": "h.fin+1.6"
   }
  ],
  "musica": [

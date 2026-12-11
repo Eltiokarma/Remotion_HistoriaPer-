@@ -2,8 +2,8 @@
  "id": "sh06",
  "titulo": "Dos millones, dos medidas",
  "episodio": "Ep. 1 · La plata y el mercurio",
- "inicio": 0.3,
- "cola": 1.6,
+ "inicio": 0.1,
+ "cola": 2.6,
  "clips": [
   {
    "id": "a",
@@ -84,10 +84,11 @@
    "beats": {
     "etiqueta": "b:desviado-0.1",
     "cuenta": "b:2",
-    "cuenta_dura": "b+1.2"
+    "cuenta_dura": "b+1.2",
+    "sube": "d:dos"
    },
    "props": {
-    "de": 1.6,
+    "de": 2.0,
     "a": 2.0,
     "decimales": 1,
     "prefijo": "≈ ",
@@ -125,7 +126,8 @@
     ],
     "max": 3.4,
     "fuente": "Quiroz, cuadro 1.2, p. 125",
-    "nota": "≈ 6 DE CADA 10"
+    "nota": "≈ 6 DE CADA 10",
+    "titulo": "≈ 2,0 M AL AÑO"
    }
   },
   {
@@ -155,7 +157,8 @@
     ],
     "max": 48,
     "fuente": "Quiroz, cuadro 1.2, p. 125 · PBI estimado (nota a)",
-    "nota": "4 DE CADA 100"
+    "nota": "4 DE CADA 100",
+    "titulo": "≈ 2,0 M AL AÑO"
    }
   },
   {
@@ -193,7 +196,7 @@
   {
    "tipo": "cita",
    "desde": "j",
-   "hasta": "fin-1.5",
+   "hasta": "fin-2.5",
    "entra": "corte",
    "beats": {
     "subraya": "j:conservador"
@@ -206,7 +209,7 @@
   },
   {
    "tipo": "final",
-   "desde": "fin-1.5",
+   "desde": "fin-2.5",
    "hasta": "fin",
    "entra": "iris",
    "props": {
@@ -221,7 +224,7 @@
  "sfx": [
   {
    "nombre": "nota-final",
-   "en": "fin-1.5",
+   "en": "fin-2.5",
    "db": -10,
    "dura": 1.5
   }
