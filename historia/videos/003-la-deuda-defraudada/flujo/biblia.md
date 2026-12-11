@@ -13,10 +13,11 @@ nuevos las escribe Texto en la V0b (ver «Siguiente encargo»).
 
 ## Estado (lo primero que lee la otra cuenta y Gerson)
 
-- **Vuelta actual:** V0b · episodio (las sillas, sobre la V0 de Dirección que Gerson aprobó).
-- **Siguiente encargo:** V0b en curso: Texto escribe `guion-fusion-v1.md`; Escribano, Enseñar, Plataforma, Imagen, Pantalla y
-  Sonido, sus apartados. Después, la fe por acto (otra pasada) y la puerta V0. Encargo en
-  [`vueltas/V0b-episodio/encargo.md`](vueltas/V0b-episodio/encargo.md).
+- **Vuelta actual:** V0b · episodio, **cerrada por Dirección** el 2026-12-11 (`vueltas/V0b-episodio/decision.md`): las nueve
+  notas, la fe por acto (I–IV fe; V con dos ajustes medios, aplicados en la última pasada de Texto) y el guion
+  [`../guion-fusion-v1.md`](../guion-fusion-v1.md) (≈ 2412 palabras, 18:36–19:13 de voz).
+- **Siguiente encargo:** V1 (tira del episodio) y V2 con el **acto piloto III** (s07–s09) con voz de trabajo, para que Gerson lo
+  oiga: s01 + acto III, y aparte los dos silencios uno tras otro.
 - **Bloqueado por:** —
 - **Última decisión de Gerson:** 2026-12-11 (mensaje desde otra sesión): **la puerta V0 pasa.** Cortes aprobados «mientras el
   episodio mantenga coherencia», y prefiere **escucharlo antes que leerlo**; palabra del episodio, *los consolidados*; el episodio
@@ -367,3 +368,7 @@ Resueltos el 2026-12-11 (ver «Registro de decisiones»). Abiertos:
 | 2026-12-11 | V0b | Imagen: 60 piezas existen, 5 faltan y 5 se rehacen sin generar; los lotes A–D esperan el acto piloto y el visto bueno de Gerson | Imagen V0b | — |
 | 2026-12-11 | V0b | Guion fusión v1: 2412 palabras (≈ 19:13 + tarjeta). Se aceptan las 92 sobre la meta: queda bajo el techo de 2500 y cerca de los 20 min que pidió Gerson; los cortes del acto I se deciden en V1 con la lectura de Sonido | Texto V0b; FLUJO §3 (techo) | — |
 | 2026-12-11 | V0b | La salida de Elías («la presión lo sacó del gabinete») va antes de la ley en s14 | Escribano V0b | — |
+| 2026-12-11 | V0b | **Acto piloto: el III** (s07–s09), por Enseñar en dos rondas: si el III no se entiende, el V tampoco | `vueltas/V0b-episodio/decision.md` | — |
+| 2026-12-11 | V0b | Pantalla aceptada entera: flechas de dinero en ocre, ABSUELTO en tinta, canje en ocre, letras 34/24/18/13 px, rojo con borde de papel de 2 px sobre corcho, 11 apariciones de rojo | Pantalla V0b | — |
+| 2026-12-11 | V0b | Imagen: una sola cara de Elías sin banda desde s04 (silueta solo en s01); la pregunta en nota amarilla del corcho; una hoja de corcho por acto | Imagen V0b | — |
+| 2026-12-11 | V0b | Música solo de la biblioteca común; las pistas `ep3-*` no entran sin Gerson | Sonido V0b; CLAUDE §6 | — |
