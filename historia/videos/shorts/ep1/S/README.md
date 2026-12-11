@@ -134,3 +134,12 @@ npm run reglas       # verde: 213 archivos sin violaciones
 ```
 
 No se renderizó video, no se usó git y no se tocó el roadmap. Los tiempos no se midieron (`null`).
+
+## Gate de la Vuelta S: aprobado por Karma (2026-12-11)
+
+> «Estoy conforme. Sobre la hoja de estilo de tinta. No hay problema sobre la piña. Es un buen dibujo. Se puede alternar
+> como dices, pero el dibujo está muy bien y yo lo apruebo.»
+
+- La hoja de estilo queda congelada para la serie del Ep. 1: carta, piña y mapa de 1750.
+- La piña de tinta y la lámina de R2 se pueden alternar en un mismo short.
+- Los 3 ajustes de la piña que no se probaron quedan descartados: no hace falta otra vuelta.
