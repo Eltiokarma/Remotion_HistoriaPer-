@@ -4,6 +4,8 @@ Pedido de Karma, 2026-12-11: «Tienes que tener bien en cuenta todos los skills 
 Algunos fueron creados para la generación de mesa de estudios, pero son útiles también… lista todos los skills que tenemos y
 deja bien anotados todos los apropiados para hacer los TikToks.»
 
+**El orden de trabajo está en [`FLUJO_SHORTS.md`](FLUJO_SHORTS.md)**: fases, skills por fase, controles de Audiovisión y aprobaciones de Karma.
+
 **Lista obligatoria de la mesa.** Cada agente que escribe, dibuja, compone, anima, mezcla o audita un short **invoca su skill
 con la herramienta Skill antes de trabajar** y lo nombra en su informe. Que el prompt lo mencione no basta: el constructor del
 S6 v3 solo cargó `canal-historia` y por eso los dibujos salieron como boceto (comprobado en su registro, 2026-12-11). El
@@ -18,8 +20,8 @@ Inventario hecho con los skills disponibles en esta sesión (los del repo, `hist
 | `canal-historia` | repo | todas | Reglas del canal, `tramo` y pesos, azar con semilla, trampas de Remotion, verificación e informe | Constructor (siempre) |
 | `direccion-historia` | repo | guion, voz, pase final | Que golpee y no suene a IA; lista negra de frases; intensidad, cambio, intención | Dirección y rigor |
 | `producir-episodio` | repo | orquestación | Agentes en paralelo, auditorías y árbitro; `NIVEL_EP1.md` | Orquestador |
-| `taller-de-mairena` | cuenta | guion | Ángulo, escena, dato, giro y cierre antes de redactar | Texto |
-| `escribidor-escribano` | cuenta (Mesa de Estudios) | guion, rótulos | Norma, puntuación, ritmo y claridad de cada frase y rótulo | Texto |
+| `taller-de-mairena` | cuenta | guion (invención) | Ángulo, escena, dato, giro y cierre antes de redactar; va **antes** del Escribano | Texto |
+| `escribidor-escribano` | cuenta (Mesa de Estudios) | guion (revisión), rótulos | Revisa lo que escribió el taller: verdad, norma, puntuación y ritmo de cada frase y rótulo; va **después** del taller | Texto |
 | `entrada-pisa` | cuenta (Mesa de Estudios) | guion (gancho) | Choque entre lo que se predice y lo que se mide, imagen y pregunta: sirve para el gancho de los primeros 2 s | Texto y plataforma |
 | `redaccion-y-edicion-periodistica` | cuenta | guion | Estructura de noticia y crónica, edición, verificación de datos | Texto (apoyo) |
 | `experto-youtube` | cuenta | guion, título, portada, publicación | Gancho, retención, Shorts, títulos, orden de publicación, Analytics | Plataforma |
@@ -33,8 +35,8 @@ Inventario hecho con los skills disponibles en esta sesión (los del repo, `hist
 | `teoria-del-color` | cuenta | color | Paleta, valores y luminancia, contraste WCAG, daltonismo, rojo con significado | Color |
 | `skill-tipografico` | cuenta | tipografía | Elección y composición de letra, jerarquía, tipografía en pantalla y portadas | Tipografía |
 | `dataviz` | cuenta | gráficos | Cifras, barras, contadores y mapas de datos: forma correcta, color y legibilidad | Enseñar y diseño (cuando hay cifras) |
-| `audiovision` | repo | sonido | Chion: valor añadido, síncresis, silencio, voz, fuera de campo | Sonido |
-| `audiovision-2` | repo | música | Davis: spotting, entrada y salida, música bajo la voz, licencias | Sonido |
+| `audiovision` | repo | sonido (controles AV-1, AV-3, AV-4, obligatorios) | Chion: valor añadido, síncresis, silencio, voz, fuera de campo | Sonido |
+| `audiovision-2` | repo | música (controles AV-2, AV-4, obligatorios) | Davis: spotting, entrada y salida, música bajo la voz, licencias | Sonido |
 | `remotion-best-practices` y `remotion-*` | repo | código, render, subtítulos | Técnica de Remotion; cuando choquen con el canal manda `historia/CLAUDE.md` §15. Útiles: `remotion-render`, `remotion-captions`, `remotion-maps`, `remotion-markup`, `remotion-docs` | Constructor |
 
 Reglas de oficio fuera de los skills que también mandan: `historia/CLAUDE.md`, `videos/COMPOSICION_PANTALLA.md` (rejilla y

@@ -4,7 +4,7 @@ Pedido de Karma (2026-12-11): «lo más importante es que se comuniquen muy bien
 mueve algo, tal vez hay que verlo con el skill de dirección. Tal vez eso impacta en el audio o en el skill de generación de
 imagen». Si cada skill revisa solo, el video sale «jalado para un lado y nada equilibrado».
 
-**Lista obligatoria de skills:** [`../SKILLS_SHORTS.md`](../SKILLS_SHORTS.md). Cada silla y el constructor invocan su skill con la
+**Flujo de trabajo:** [`../FLUJO_SHORTS.md`](../FLUJO_SHORTS.md) (fases y aprobaciones de Karma). **Lista obligatoria de skills:** [`../SKILLS_SHORTS.md`](../SKILLS_SHORTS.md). Cada silla y el constructor invocan su skill con la
 herramienta Skill antes de trabajar y lo nombran en su informe; el orquestador lo comprueba en el registro del agente.
 
 ## Quiénes se sientan
