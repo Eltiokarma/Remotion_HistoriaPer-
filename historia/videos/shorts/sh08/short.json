@@ -1,0 +1,956 @@
+{
+ "id": "sh08",
+ "titulo": "La plata que salía por mar",
+ "serie": "Historia de la corrupción",
+ "episodio": "Ep. 2 · Saqueo patriota",
+ "fps": 30,
+ "ancho": 1080,
+ "alto": 1920,
+ "duracion_s": 43.54,
+ "paleta": {
+  "fondo": "#1c1b19",
+  "papel": "#ede4d3",
+  "ocre": "#c2a878",
+  "rojo": "#b3261e",
+  "verde": "#5e6b4e"
+ },
+ "voz": [
+  {
+   "src": "videos/shorts/voz/sh08.mp3",
+   "en": 0.3,
+   "recorte_desde": 0.0,
+   "recorte_hasta": 3.73,
+   "id": "a"
+  },
+  {
+   "src": "videos/002-saqueo-patriota/voz/s06.mp3",
+   "en": 4.16,
+   "recorte_desde": 21.63,
+   "recorte_hasta": 24.64,
+   "id": "b"
+  },
+  {
+   "src": "videos/002-saqueo-patriota/voz/s06.mp3",
+   "en": 7.27,
+   "recorte_desde": 28.94,
+   "recorte_hasta": 33.9,
+   "id": "c"
+  },
+  {
+   "src": "videos/002-saqueo-patriota/voz/s06.mp3",
+   "en": 12.23,
+   "recorte_desde": 33.94,
+   "recorte_hasta": 37.11,
+   "id": "d"
+  },
+  {
+   "src": "videos/002-saqueo-patriota/voz/s06.mp3",
+   "en": 15.4,
+   "recorte_desde": 37.15,
+   "recorte_hasta": 40.49,
+   "id": "e"
+  },
+  {
+   "src": "videos/002-saqueo-patriota/voz/s06.mp3",
+   "en": 18.74,
+   "recorte_desde": 40.53,
+   "recorte_hasta": 46.12,
+   "id": "f"
+  },
+  {
+   "src": "videos/002-saqueo-patriota/voz/s06.mp3",
+   "en": 25.53,
+   "recorte_desde": 48.22,
+   "recorte_hasta": 52.12,
+   "id": "g"
+  },
+  {
+   "src": "videos/002-saqueo-patriota/voz/s06.mp3",
+   "en": 29.43,
+   "recorte_desde": 58.28,
+   "recorte_hasta": 62.52,
+   "id": "h"
+  },
+  {
+   "src": "videos/002-saqueo-patriota/voz/s06.mp3",
+   "en": 33.68,
+   "recorte_desde": 62.56,
+   "recorte_hasta": 67.91,
+   "id": "i"
+  },
+  {
+   "src": "videos/002-saqueo-patriota/voz/s06.mp3",
+   "en": 39.03,
+   "recorte_desde": 67.95,
+   "recorte_hasta": 70.56,
+   "id": "j"
+  }
+ ],
+ "musica": [
+  {
+   "src": "videos/shorts/sh08/musica-0.mp3",
+   "en": 0.0,
+   "hasta": 43.54,
+   "recorte_desde": 0.0,
+   "nivel_db": 0.0,
+   "duck_db": -10.0,
+   "origen": "001-el-hombre/musica/s04-tres-velocidades.mp3",
+   "origen_desde": 0.0,
+   "ganancia_db": -9.8
+  }
+ ],
+ "sfx": [
+  {
+   "nombre": "metal",
+   "en": 24.23,
+   "db": -16.0,
+   "dura": 1.0
+  },
+  {
+   "nombre": "nota-final",
+   "en": 42.04,
+   "db": -10.0,
+   "dura": 1.5
+  }
+ ],
+ "ambientes": [
+  {
+   "nombre": "mar",
+   "en": 23.67,
+   "hasta": 43.54,
+   "db": -34.0,
+   "en_silencio": true
+  }
+ ],
+ "silencios": [],
+ "subtitulos": [
+  {
+   "p": "¿Cómo",
+   "d": 0.3,
+   "h": 0.54,
+   "g": 0
+  },
+  {
+   "p": "salía",
+   "d": 0.54,
+   "h": 0.96,
+   "g": 0
+  },
+  {
+   "p": "una",
+   "d": 0.96,
+   "h": 1.12,
+   "g": 0
+  },
+  {
+   "p": "parte",
+   "d": 1.12,
+   "h": 1.5,
+   "g": 0
+  },
+  {
+   "p": "de",
+   "d": 1.5,
+   "h": 1.68,
+   "g": 1
+  },
+  {
+   "p": "la",
+   "d": 1.68,
+   "h": 1.8,
+   "g": 1
+  },
+  {
+   "p": "plata",
+   "d": 1.8,
+   "h": 2.1,
+   "g": 1
+  },
+  {
+   "p": "del",
+   "d": 2.1,
+   "h": 2.3,
+   "g": 1
+  },
+  {
+   "p": "Perú",
+   "d": 2.3,
+   "h": 2.72,
+   "g": 2
+  },
+  {
+   "p": "sin",
+   "d": 2.72,
+   "h": 3.02,
+   "g": 2
+  },
+  {
+   "p": "pagar",
+   "d": 3.02,
+   "h": 3.3,
+   "g": 2
+  },
+  {
+   "p": "impuesto?",
+   "d": 3.3,
+   "h": 3.8,
+   "g": 3,
+   "clave": true
+  },
+  {
+   "p": "Según",
+   "d": 4.31,
+   "h": 4.69,
+   "g": 4
+  },
+  {
+   "p": "Quiroz,",
+   "d": 4.69,
+   "h": 5.21,
+   "g": 4
+  },
+  {
+   "p": "una",
+   "d": 5.43,
+   "h": 5.57,
+   "g": 5
+  },
+  {
+   "p": "parte",
+   "d": 5.57,
+   "h": 5.89,
+   "g": 5
+  },
+  {
+   "p": "salía",
+   "d": 5.89,
+   "h": 6.29,
+   "g": 5
+  },
+  {
+   "p": "de",
+   "d": 6.29,
+   "h": 6.43,
+   "g": 5
+  },
+  {
+   "p": "contrabando.",
+   "d": 6.43,
+   "h": 6.99,
+   "g": 6,
+   "clave": true
+  },
+  {
+   "p": "La",
+   "d": 7.27,
+   "h": 7.81,
+   "g": 7
+  },
+  {
+   "p": "plata",
+   "d": 7.81,
+   "h": 8.05,
+   "g": 7
+  },
+  {
+   "p": "piña",
+   "d": 8.05,
+   "h": 8.53,
+   "g": 7
+  },
+  {
+   "p": "era",
+   "d": 8.53,
+   "h": 8.79,
+   "g": 7
+  },
+  {
+   "p": "la",
+   "d": 8.79,
+   "h": 8.93,
+   "g": 8
+  },
+  {
+   "p": "plata",
+   "d": 8.93,
+   "h": 9.21,
+   "g": 8
+  },
+  {
+   "p": "recién",
+   "d": 9.21,
+   "h": 9.73,
+   "g": 8
+  },
+  {
+   "p": "sacada",
+   "d": 9.73,
+   "h": 10.09,
+   "g": 8
+  },
+  {
+   "p": "del",
+   "d": 10.09,
+   "h": 10.31,
+   "g": 9
+  },
+  {
+   "p": "mineral,",
+   "d": 10.31,
+   "h": 10.65,
+   "g": 9
+  },
+  {
+   "p": "todavía",
+   "d": 11.03,
+   "h": 11.37,
+   "g": 10
+  },
+  {
+   "p": "sin",
+   "d": 11.37,
+   "h": 11.67,
+   "g": 10
+  },
+  {
+   "p": "sellar.",
+   "d": 11.67,
+   "h": 12.07,
+   "g": 10
+  },
+  {
+   "p": "Antes",
+   "d": 12.37,
+   "h": 12.63,
+   "g": 11
+  },
+  {
+   "p": "de",
+   "d": 12.63,
+   "h": 12.79,
+   "g": 11
+  },
+  {
+   "p": "venderse,",
+   "d": 12.79,
+   "h": 13.35,
+   "g": 11
+  },
+  {
+   "p": "debía",
+   "d": 13.53,
+   "h": 13.77,
+   "g": 12
+  },
+  {
+   "p": "pagarle",
+   "d": 13.77,
+   "h": 14.27,
+   "g": 12
+  },
+  {
+   "p": "un",
+   "d": 14.27,
+   "h": 14.35,
+   "g": 12
+  },
+  {
+   "p": "impuesto",
+   "d": 14.35,
+   "h": 14.71,
+   "g": 13,
+   "clave": true
+  },
+  {
+   "p": "al",
+   "d": 14.71,
+   "h": 14.89,
+   "g": 13
+  },
+  {
+   "p": "Estado.",
+   "d": 14.89,
+   "h": 15.25,
+   "g": 13
+  },
+  {
+   "p": "Pero",
+   "d": 15.59,
+   "h": 15.79,
+   "g": 14
+  },
+  {
+   "p": "el",
+   "d": 15.79,
+   "h": 15.93,
+   "g": 14
+  },
+  {
+   "p": "minero",
+   "d": 15.93,
+   "h": 16.25,
+   "g": 14
+  },
+  {
+   "p": "podía",
+   "d": 16.25,
+   "h": 16.59,
+   "g": 14
+  },
+  {
+   "p": "vendérsela",
+   "d": 16.59,
+   "h": 17.21,
+   "g": 15
+  },
+  {
+   "p": "antes",
+   "d": 17.21,
+   "h": 17.63,
+   "g": 15
+  },
+  {
+   "p": "a",
+   "d": 17.63,
+   "h": 17.85,
+   "g": 15
+  },
+  {
+   "p": "un",
+   "d": 17.85,
+   "h": 17.95,
+   "g": 15
+  },
+  {
+   "p": "comerciante.",
+   "d": 17.95,
+   "h": 18.55,
+   "g": 16
+  },
+  {
+   "p": "Y",
+   "d": 18.91,
+   "h": 19.01,
+   "g": 17
+  },
+  {
+   "p": "si",
+   "d": 19.01,
+   "h": 19.09,
+   "g": 17
+  },
+  {
+   "p": "el",
+   "d": 19.09,
+   "h": 19.19,
+   "g": 17
+  },
+  {
+   "p": "comerciante",
+   "d": 19.19,
+   "h": 19.69,
+   "g": 17
+  },
+  {
+   "p": "la",
+   "d": 19.69,
+   "h": 19.85,
+   "g": 18
+  },
+  {
+   "p": "subía",
+   "d": 19.85,
+   "h": 20.29,
+   "g": 18
+  },
+  {
+   "p": "a",
+   "d": 20.29,
+   "h": 20.47,
+   "g": 18
+  },
+  {
+   "p": "un",
+   "d": 20.47,
+   "h": 20.59,
+   "g": 18
+  },
+  {
+   "p": "barco",
+   "d": 20.59,
+   "h": 20.87,
+   "g": 19
+  },
+  {
+   "p": "de",
+   "d": 20.87,
+   "h": 21.01,
+   "g": 19
+  },
+  {
+   "p": "guerra",
+   "d": 21.01,
+   "h": 21.21,
+   "g": 19
+  },
+  {
+   "p": "extranjero,",
+   "d": 21.21,
+   "h": 21.85,
+   "g": 20
+  },
+  {
+   "p": "salía",
+   "d": 22.15,
+   "h": 22.51,
+   "g": 21
+  },
+  {
+   "p": "del",
+   "d": 22.51,
+   "h": 22.69,
+   "g": 21
+  },
+  {
+   "p": "país",
+   "d": 22.69,
+   "h": 22.97,
+   "g": 21
+  },
+  {
+   "p": "sin",
+   "d": 22.97,
+   "h": 23.39,
+   "g": 21
+  },
+  {
+   "p": "pagar",
+   "d": 23.39,
+   "h": 23.67,
+   "g": 22
+  },
+  {
+   "p": "nada.",
+   "d": 23.67,
+   "h": 24.13,
+   "g": 22,
+   "clave": true
+  },
+  {
+   "p": "Un",
+   "d": 25.21,
+   "h": 25.85,
+   "g": 23
+  },
+  {
+   "p": "comerciante",
+   "d": 25.85,
+   "h": 26.35,
+   "g": 23
+  },
+  {
+   "p": "alemán,",
+   "d": 26.35,
+   "h": 26.71,
+   "g": 23
+  },
+  {
+   "p": "Heinrich",
+   "d": 26.71,
+   "h": 27.37,
+   "g": 24
+  },
+  {
+   "p": "Witt,",
+   "d": 27.37,
+   "h": 27.69,
+   "g": 24
+  },
+  {
+   "p": "lo",
+   "d": 27.69,
+   "h": 28.05,
+   "g": 25
+  },
+  {
+   "p": "dejó",
+   "d": 28.05,
+   "h": 28.31,
+   "g": 25
+  },
+  {
+   "p": "escrito",
+   "d": 28.31,
+   "h": 28.61,
+   "g": 25
+  },
+  {
+   "p": "en",
+   "d": 28.61,
+   "h": 28.79,
+   "g": 25
+  },
+  {
+   "p": "su",
+   "d": 28.79,
+   "h": 28.89,
+   "g": 26
+  },
+  {
+   "p": "diario.",
+   "d": 28.89,
+   "h": 29.21,
+   "g": 26
+  },
+  {
+   "p": "Habló",
+   "d": 30.51,
+   "h": 30.75,
+   "g": 27
+  },
+  {
+   "p": "con",
+   "d": 30.75,
+   "h": 30.91,
+   "g": 27
+  },
+  {
+   "p": "el",
+   "d": 30.91,
+   "h": 31.03,
+   "g": 27
+  },
+  {
+   "p": "arriero",
+   "d": 31.03,
+   "h": 31.35,
+   "g": 27
+  },
+  {
+   "p": "que",
+   "d": 31.35,
+   "h": 31.53,
+   "g": 28
+  },
+  {
+   "p": "había",
+   "d": 31.53,
+   "h": 31.71,
+   "g": 28
+  },
+  {
+   "p": "traído",
+   "d": 31.71,
+   "h": 32.07,
+   "g": 28
+  },
+  {
+   "p": "plata",
+   "d": 32.07,
+   "h": 32.33,
+   "g": 28
+  },
+  {
+   "p": "piña",
+   "d": 32.33,
+   "h": 32.75,
+   "g": 29
+  },
+  {
+   "p": "desde",
+   "d": 32.75,
+   "h": 32.95,
+   "g": 29
+  },
+  {
+   "p": "Arequipa.",
+   "d": 32.95,
+   "h": 33.53,
+   "g": 29
+  },
+  {
+   "p": "También",
+   "d": 33.78,
+   "h": 34.2,
+   "g": 30
+  },
+  {
+   "p": "conversó",
+   "d": 34.2,
+   "h": 34.76,
+   "g": 30
+  },
+  {
+   "p": "con",
+   "d": 34.76,
+   "h": 34.9,
+   "g": 30
+  },
+  {
+   "p": "un",
+   "d": 34.9,
+   "h": 35.0,
+   "g": 31
+  },
+  {
+   "p": "piloto",
+   "d": 35.0,
+   "h": 35.4,
+   "g": 31
+  },
+  {
+   "p": "que",
+   "d": 35.4,
+   "h": 35.56,
+   "g": 31
+  },
+  {
+   "p": "se",
+   "d": 35.56,
+   "h": 35.68,
+   "g": 31
+  },
+  {
+   "p": "había",
+   "d": 35.68,
+   "h": 35.86,
+   "g": 32
+  },
+  {
+   "p": "comprometido",
+   "d": 35.86,
+   "h": 36.52,
+   "g": 32
+  },
+  {
+   "p": "a",
+   "d": 36.52,
+   "h": 36.62,
+   "g": 32
+  },
+  {
+   "p": "subirla",
+   "d": 36.62,
+   "h": 37.02,
+   "g": 33
+  },
+  {
+   "p": "de",
+   "d": 37.02,
+   "h": 37.16,
+   "g": 33
+  },
+  {
+   "p": "contrabando",
+   "d": 37.16,
+   "h": 37.76,
+   "g": 33,
+   "clave": true
+  },
+  {
+   "p": "a",
+   "d": 37.76,
+   "h": 38.02,
+   "g": 34
+  },
+  {
+   "p": "un",
+   "d": 38.02,
+   "h": 38.16,
+   "g": 34
+  },
+  {
+   "p": "barco",
+   "d": 38.16,
+   "h": 38.46,
+   "g": 34
+  },
+  {
+   "p": "de",
+   "d": 38.46,
+   "h": 38.56,
+   "g": 34
+  },
+  {
+   "p": "guerra.",
+   "d": 38.56,
+   "h": 38.86,
+   "g": 35
+  },
+  {
+   "p": "Se",
+   "d": 39.24,
+   "h": 39.38,
+   "g": 36
+  },
+  {
+   "p": "hizo",
+   "d": 39.38,
+   "h": 39.6,
+   "g": 36
+  },
+  {
+   "p": "esa",
+   "d": 39.6,
+   "h": 39.82,
+   "g": 36
+  },
+  {
+   "p": "noche,",
+   "d": 39.82,
+   "h": 40.1,
+   "g": 36
+  },
+  {
+   "p": "sin",
+   "d": 40.4,
+   "h": 40.64,
+   "g": 37
+  },
+  {
+   "p": "contratiempos.",
+   "d": 40.64,
+   "h": 41.46,
+   "g": 37
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "portada",
+   "desde": 0.0,
+   "hasta": 4.33,
+   "entra": "corte",
+   "oculta_subtitulos": true,
+   "beats": {
+    "acento": 3.3
+   },
+   "props": {
+    "sobre": "EPISODIO 2",
+    "texto": "¿Cómo salía una parte de la plata del Perú sin pagar IMPUESTO?",
+    "acento": "IMPUESTO"
+   }
+  },
+  {
+   "tipo": "ficha",
+   "desde": 4.33,
+   "hasta": 7.27,
+   "entra": "funde",
+   "beats": {
+    "l0": 0.36,
+    "l1": 2.1
+   },
+   "props": {
+    "lineas": [
+     "SEGÚN QUIROZ",
+     "UNA PARTE: CONTRABANDO"
+    ],
+    "nota": null
+   }
+  },
+  {
+   "tipo": "camino",
+   "desde": 7.27,
+   "hasta": 23.67,
+   "entra": "empuje",
+   "beats": {
+    "p0": 0.54,
+    "p1": 7.08,
+    "p2": 10.68,
+    "p3": 13.32,
+    "salto": 15.7
+   },
+   "props": {
+    "pasos": [
+     "MINERO",
+     "IMPUESTO AL ESTADO",
+     "COMERCIANTE",
+     "BARCO DE GUERRA EXTRANJERO"
+    ],
+    "salta": "IMPUESTO AL ESTADO",
+    "objeto": "moneda",
+    "titulo": "PLATA PIÑA"
+   }
+  },
+  {
+   "tipo": "palabra",
+   "desde": 23.67,
+   "hasta": 25.73,
+   "entra": "iris",
+   "beats": {},
+   "props": {
+    "texto": "SIN PAGAR NADA",
+    "sub": null,
+    "color": "tinta"
+   }
+  },
+  {
+   "tipo": "persona",
+   "desde": 25.73,
+   "hasta": 29.61,
+   "entra": "empuje",
+   "beats": {
+    "datos": 1.64
+   },
+   "props": {
+    "nombre": "Heinrich Witt",
+    "cargo": "Comerciante alemán",
+    "rotulo": "SU DIARIO"
+   }
+  },
+  {
+   "tipo": "ruta",
+   "desde": 29.61,
+   "hasta": 39.2,
+   "entra": "corte",
+   "beats": {
+    "sale": 3.34,
+    "llega": 8.95
+   },
+   "props": {
+    "a": {
+     "nombre": "AREQUIPA",
+     "sub": "arriero"
+    },
+    "b": {
+     "nombre": "BARCO DE GUERRA",
+     "sub": "piloto"
+    },
+    "objeto": "moneda",
+    "etiqueta": null,
+    "sentido": "baja"
+   }
+  },
+  {
+   "tipo": "ficha",
+   "desde": 39.2,
+   "hasta": 42.04,
+   "entra": "corte",
+   "beats": {
+    "l0": 0.62,
+    "l1": 1.02
+   },
+   "props": {
+    "lineas": [
+     "NOCHE DEL",
+     "4 DE JULIO DE 1825"
+    ],
+    "nota": null,
+    "fuente": "Witt, diario"
+   }
+  },
+  {
+   "tipo": "final",
+   "desde": 42.04,
+   "hasta": 43.54,
+   "entra": "iris",
+   "beats": {},
+   "props": {
+    "serie": "Historia de la corrupción en el Perú",
+    "episodio": "Ep. 2 · Saqueo patriota",
+    "titulo": "La plata que se iba por mar",
+    "minuto": "en el minuto 8:49",
+    "actual": 0
+   }
+  }
+ ]
+}

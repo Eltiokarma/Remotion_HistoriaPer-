@@ -1,0 +1,41 @@
+{
+ "id": "sh07",
+ "titulo": "Prometió devolver 100 y recibió 75",
+ "episodio": "Ep. 2 · Saqueo patriota",
+ "inicio": 0.3,
+ "cola": 2.33,
+ "clips": [
+  {"id": "a", "toma": "ep2·s00·f2", "pausa": 0.1},
+  {"id": "b", "toma": "ep2·s00·f0", "pausa": 0},
+  {"id": "c", "toma": "ep2·s00·f1", "pausa": 0.15},
+  {"id": "d", "toma": "ep2·s04·f5", "pausa": 0},
+  {"id": "e", "toma": "ep2·s04·f6", "pausa": 0},
+  {"id": "f", "toma": "ep2·s04·f8", "pausa": 1.6},
+  {"id": "g", "toma": "ep2·s04·f9"}
+ ],
+ "claves": ["nulo", "bono"],
+ "planos": [
+  {"tipo": "unidades", "desde": 0, "hasta": "b", "entra": "corte", "beats": {"llega": "a:100", "marca": "a:75"},
+   "props": {"total": 100, "columnas": 10, "quitadas": 25, "modo": "caen", "simbolo": "£", "etiqueta": "PROMETE DEVOLVER 100 LIBRAS", "etiqueta_quedan": "RECIBE 75", "etiqueta_quitadas": null}},
+  {"tipo": "ficha", "desde": "b", "hasta": "d", "entra": "funde", "beats": {"l0": "b", "l1": "b:1822", "l2": "c:guerra"},
+   "props": {"lineas": ["LONDRES", "OCTUBRE 1822", "GUERRA CON ESPAÑA"], "nota": null}},
+  {"tipo": "cadena", "desde": "d", "hasta": "e", "entra": "corte", "beats": {"p0": "d:papel", "p1": "d:compra", "p2": "d:100"},
+   "props": {"titulo": "UN BONO", "pasos": ["PAPEL DE DEUDA", "SE COMPRA Y SE VENDE", "PRECIO SOBRE 100"], "ultimo_rojo": false}},
+  {"tipo": "ruta", "desde": "e", "hasta": "f", "entra": "empuje", "beats": {"sale": "e:prestaba", "llega": "e:Perú"},
+   "props": {"a": {"nombre": "QUIEN COMPRA EL BONO", "sub": null}, "b": {"nombre": "PERÚ", "sub": "promete 100 libras"}, "objeto": "moneda", "etiqueta": "6 % AL AÑO", "sentido": "baja"}},
+  {"tipo": "unidades", "desde": "f", "hasta": "g", "entra": "barrido", "beats": {"llega": "f:100", "marca": "f:75"},
+   "props": {"total": 100, "columnas": 10, "quitadas": 25, "modo": "caen", "simbolo": "£", "etiqueta": "SE DEBEN 100", "etiqueta_quedan": "LLEGAN 75", "etiqueta_quitadas": null}},
+  {"tipo": "ficha", "desde": "g", "hasta": "fin-1.5", "entra": "corte", "beats": {"l0": "g:eso", "l1": "g:abogado"},
+   "props": {"lineas": ["ABOGADO DE LA", "CORONA BRITÁNICA"], "nota": null, "fuente": "Quiroz, p. 138"}},
+  {"tipo": "sello", "desde": "g:nulo-0.1", "hasta": "fin-1.5", "entra": "corte", "beats": {"cae": "g:nulo"},
+   "props": {"texto": "VIRTUALMENTE NULO", "color": "tinta", "y": 1000, "size": 70}},
+  {"tipo": "final", "desde": "fin-1.5", "hasta": "fin", "entra": "iris",
+   "props": {"serie": "Historia de la corrupción en el Perú", "episodio": "Ep. 2 · Saqueo patriota", "titulo": "El primer préstamo: el bono y la usura", "minuto": "en el minuto 5:47", "actual": 0}}
+ ],
+ "sfx": [
+  {"nombre": "monedas", "en": "e-0.2", "db": -14, "dura": 0.9},
+  {"nombre": "nota-final", "en": "fin-1.5", "db": -10, "dura": 1.5}
+ ],
+ "ambientes": [],
+ "musica": [{"pista": "005-la-plata-y-el-mercurio/musica/s06-m3b.mp3", "recorte_desde": 0, "desde": 0, "hasta": "fin"}]
+}

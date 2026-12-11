@@ -1,0 +1,46 @@
+{
+ "id": "sh09",
+ "titulo": "El que vendía el guano era el que prestaba",
+ "episodio": "Ep. 2 · Saqueo patriota",
+ "inicio": 0.3,
+ "cola": 1.62,
+ "clips": [
+  {"id": "a", "toma": "ep2·s08·f8", "pausa": 0.01},
+  {"id": "b", "toma": "ep2·s08·f2", "pausa": 0},
+  {"id": "c", "toma": "ep2·s08·f9", "pausa": 0.23},
+  {"id": "d", "toma": "ep2·s08·f3", "pausa": 0},
+  {"id": "e", "toma": "ep2·s08·f11", "pausa": 0},
+  {"id": "f", "toma": "ep2·s08·f12", "pausa": 0},
+  {"id": "g", "toma": "ep2·s08·f13", "pausa": 0},
+  {"id": "h", "toma": "ep2·s08·f14", "pausa": 1.2},
+  {"id": "i", "toma": "ep2·s08·f15"}
+ ],
+ "claves": ["guano", "consignatario", "Estado"],
+ "planos": [
+  {"tipo": "ruta", "desde": 0, "hasta": "b", "entra": "corte", "beats": {"sale": "a:llevaba", "llega": "a:prestamista"},
+   "props": {"a": {"nombre": "QUIEN VENDE EL GUANO", "sub": "GUANO: ABONO DE AVES MARINAS"}, "b": {"nombre": "SU CLIENTE", "sub": "EL GOBIERNO"}, "objeto": "moneda", "etiqueta": null, "sentido": "baja"}},
+  {"tipo": "cadena", "desde": "b", "hasta": "d", "entra": "empuje", "beats": {"p0": "b:vendía", "p1": "b:cobraba", "p2": "b:cargaba", "p3": "c:incentivos"},
+   "props": {"titulo": "EL CONSIGNATARIO", "pasos": ["VENDE EL GUANO EN EL EXTRANJERO", "COBRA UNA COMISIÓN", "LE CARGA AL ESTADO LOS GASTOS", "POCOS INCENTIVOS A SER HONESTO"], "ultimo_rojo": false}},
+  {"tipo": "ficha", "desde": "d", "hasta": "e", "entra": "corte", "beats": {"l0": "d:adelantos", "nota": "d:préstamos"},
+   "props": {"lineas": ["ADELANTOS AL GOBIERNO"], "nota": "préstamos a cuenta del guano que no se había vendido"}},
+  {"tipo": "persona", "desde": "e", "hasta": "f", "entra": "empuje", "beats": {"datos": "e:diplomático"},
+   "props": {"nombre": "John Randolph Clay", "cargo": "Diplomático de Estados Unidos", "rotulo": "PRÉSTAMO DE 1848"}},
+  {"tipo": "ficha", "desde": "f", "hasta": "g", "entra": "corte", "beats": {"l0": "f:cuarta", "l1": "f:papeles"},
+   "props": {"lineas": ["UNA CUARTA PARTE DEL GUANO", "SE PAGA CON PAPELES DE DEUDA"], "nota": null, "fuente": "Clay · préstamo de 1848"}},
+  {"tipo": "cifra", "desde": "g", "hasta": "h", "entra": "barrido", "beats": {"etiqueta": "g:valían", "cuenta": "g:quinta", "cuenta_dura": "g+1.0"},
+   "props": {"de": 100, "a": 20, "decimales": 0, "prefijo": "≈ ", "sufijo": " %", "etiqueta": "LO QUE VALÍAN ESOS PAPELES", "sub": "de lo que decían", "color": "tinta"}},
+  {"tipo": "unidades", "desde": "h", "hasta": "i", "entra": "corte", "beats": {"llega": "h:25", "marca": "h:5"},
+   "props": {"total": 25, "columnas": 5, "quitadas": 20, "modo": "caen", "simbolo": "$", "etiqueta": "DE CADA 100 PESOS DE GUANO, 25 EN PAPEL", "etiqueta_quedan": "VALEN ≈ 5", "etiqueta_quitadas": null, "fuente": "Cuenta nuestra"}},
+  {"tipo": "cadena", "desde": "i", "hasta": "fin-1.5", "entra": "corte", "beats": {"p0": "i:guano", "p1": "i:vendía", "p2": "i:también"},
+   "props": {"titulo": "EL CÍRCULO DEL GUANO", "pasos": ["SE GASTA ANTES DE VENDERSE", "EL QUE LO VENDE LE PRESTA", "ESTADO"], "ultimo_rojo": true}},
+  {"tipo": "final", "desde": "fin-1.5", "hasta": "fin", "entra": "iris",
+   "props": {"serie": "Historia de la corrupción en el Perú", "episodio": "Ep. 2 · Saqueo patriota", "titulo": "Los adelantos: el que vende es el que presta", "minuto": "en el minuto 12:10", "actual": 0}}
+ ],
+ "sfx": [
+  {"nombre": "carta", "en": "d-0.25", "db": -16, "dura": 1.0},
+  {"nombre": "monedas", "en": "g.fin+0.1", "db": -14, "dura": 0.9},
+  {"nombre": "nota-final", "en": "fin-1.5", "db": -10, "dura": 1.5}
+ ],
+ "ambientes": [],
+ "musica": [{"pista": "005-la-plata-y-el-mercurio/musica/s09-m3.mp3", "recorte_desde": 55.5, "desde": 0, "hasta": "fin"}]
+}

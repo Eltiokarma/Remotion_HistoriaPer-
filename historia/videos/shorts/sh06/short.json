@@ -1028,10 +1028,9 @@
    "hasta": 16.77,
    "entra": "corte",
    "beats": {
-    "etiqueta": 3.06,
+    "etiqueta": 0.96,
     "cuenta": 3.16,
-    "cuenta_dura": -4.37,
-    "sub": 2.18
+    "cuenta_dura": 1.2
    },
    "props": {
     "de": 1.6,
@@ -1079,7 +1078,7 @@
    "hasta": 41.44,
    "entra": "barrido",
    "beats": {
-    "b0": 2.38,
+    "b0": 1.2,
     "b1": 7.67
    },
    "props": {
@@ -1107,9 +1106,9 @@
    "hasta": 48.82,
    "entra": "corte",
    "beats": {
-    "b0": 3.34,
-    "b1": 5.12,
-    "b2": 6.38
+    "b0": 0.42,
+    "b1": 3.78,
+    "b2": 5.12
    },
    "props": {
     "titulo": "LOS MISMOS 2,0 M",
@@ -1152,9 +1151,9 @@
    "beats": {},
    "props": {
     "serie": "Historia de la corrupción en el Perú",
-    "episodio": "Ep. 1",
+    "episodio": "Ep. 1 · La plata y el mercurio",
     "titulo": "La cuenta de la colonia",
-    "minuto": "17:31",
+    "minuto": "en el minuto 17:31",
     "actual": 0
    }
   }

@@ -20,18 +20,18 @@
  "planos": [
   {"tipo": "portada", "desde": 0, "hasta": "b", "entra": "corte", "oculta_subtitulos": true, "beats": {"acento": "a:1750"},
    "props": {"sobre": "EPISODIO 1", "texto": "¿Cuánta plata se desviaba por corrupción cada año en el Perú de 1750?", "acento": "1750"}},
-  {"tipo": "cifra", "desde": "b", "hasta": "e", "entra": "corte", "beats": {"etiqueta": "b:2-0.1", "cuenta": "b:2", "cuenta_dura": 1.2, "sub": "b:promedio"},
+  {"tipo": "cifra", "desde": "b", "hasta": "e", "entra": "corte", "beats": {"etiqueta": "b:desviado-0.1", "cuenta": "b:2", "cuenta_dura": "b+1.2"},
    "props": {"de": 1.6, "a": 2.0, "decimales": 1, "prefijo": "≈ ", "sufijo": " M", "etiqueta": "PESOS DESVIADOS POR CORRUPCIÓN AL AÑO", "sub": "promedio de la década 1750–59 · estimado de Quiroz", "fuente": "Quiroz, cuadro 1.2, p. 125", "color": "tinta"}},
   {"tipo": "barras", "desde": "e", "hasta": "g", "entra": "corte", "beats": {"b0": "e:gasto", "b1": "f:desviado"},
    "props": {"barras": [{"etiqueta": "GASTO DEL GOBIERNO", "valor": 3.4, "texto": "10", "color": "tinta"}, {"etiqueta": "DESVIADO", "valor": 2.0, "texto": "casi 6", "color": "ocre"}], "max": 3.4, "fuente": "Quiroz, cuadro 1.2, p. 125"}},
-  {"tipo": "barras", "desde": "g", "hasta": "i", "entra": "barrido", "beats": {"b0": "g:PBI", "b1": "h:2"},
+  {"tipo": "barras", "desde": "g", "hasta": "i", "entra": "barrido", "beats": {"b0": "g:grande-0.2", "b1": "h:2"},
    "props": {"barras": [{"etiqueta": "PBI ESTIMADO", "valor": 48, "texto": "100", "color": "tinta"}, {"etiqueta": "DESVIADO", "valor": 2.0, "texto": "4", "color": "ocre"}], "max": 48, "fuente": "Quiroz, cuadro 1.2, p. 125 · PBI estimado (nota a)"}},
-  {"tipo": "barras", "desde": "i", "hasta": "j", "entra": "corte", "beats": {"b0": "i:millones", "b1": "i:cosas", "b2": "i:distinto"},
+  {"tipo": "barras", "desde": "i", "hasta": "j", "entra": "corte", "beats": {"b0": "i:resultados", "b1": "i:medidos", "b2": "i:cosas"},
    "props": {"titulo": "LOS MISMOS 2,0 M", "barras": [{"etiqueta": "PBI ESTIMADO", "valor": 48}, {"etiqueta": "GASTO", "valor": 3.4}, {"etiqueta": "DESVIADO", "valor": 2.0}], "max": 48}},
   {"tipo": "cita", "desde": "j", "hasta": "fin-1.5", "entra": "corte", "beats": {"subraya": "j:conservador"},
    "props": {"texto": "provisionalmente, de modo conservador", "fuente": "Quiroz, p. 122", "subrayado": "conservador"}},
   {"tipo": "final", "desde": "fin-1.5", "hasta": "fin", "entra": "iris",
-   "props": {"serie": "Historia de la corrupción en el Perú", "episodio": "Ep. 1", "titulo": "La cuenta de la colonia", "minuto": "17:31", "actual": 0}}
+   "props": {"serie": "Historia de la corrupción en el Perú", "episodio": "Ep. 1 · La plata y el mercurio", "titulo": "La cuenta de la colonia", "minuto": "en el minuto 17:31", "actual": 0}}
  ],
  "sfx": [
   {"nombre": "nota-final", "en": "fin-1.5", "db": -10, "dura": 1.5}

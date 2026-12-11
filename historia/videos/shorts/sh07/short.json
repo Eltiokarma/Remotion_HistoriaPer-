@@ -1,0 +1,894 @@
+{
+ "id": "sh07",
+ "titulo": "Prometió devolver 100 y recibió 75",
+ "serie": "Historia de la corrupción",
+ "episodio": "Ep. 2 · Saqueo patriota",
+ "fps": 30,
+ "ancho": 1080,
+ "alto": 1920,
+ "duracion_s": 43.84,
+ "paleta": {
+  "fondo": "#1c1b19",
+  "papel": "#ede4d3",
+  "ocre": "#c2a878",
+  "rojo": "#b3261e",
+  "verde": "#5e6b4e"
+ },
+ "voz": [
+  {
+   "src": "videos/002-saqueo-patriota/voz/s00.mp3",
+   "en": 0.3,
+   "recorte_desde": 8.38,
+   "recorte_hasta": 12.2,
+   "id": "a"
+  },
+  {
+   "src": "videos/002-saqueo-patriota/voz/s00.mp3",
+   "en": 4.22,
+   "recorte_desde": 0.1,
+   "recorte_hasta": 3.48,
+   "id": "b"
+  },
+  {
+   "src": "videos/002-saqueo-patriota/voz/s00.mp3",
+   "en": 7.6,
+   "recorte_desde": 3.74,
+   "recorte_hasta": 8.3,
+   "id": "c"
+  },
+  {
+   "src": "videos/002-saqueo-patriota/voz/s04.mp3",
+   "en": 12.31,
+   "recorte_desde": 22.55,
+   "recorte_hasta": 27.78,
+   "id": "d"
+  },
+  {
+   "src": "videos/002-saqueo-patriota/voz/s04.mp3",
+   "en": 17.54,
+   "recorte_desde": 27.82,
+   "recorte_hasta": 35.02,
+   "id": "e"
+  },
+  {
+   "src": "videos/002-saqueo-patriota/voz/s04.mp3",
+   "en": 24.74,
+   "recorte_desde": 38.42,
+   "recorte_hasta": 45.76,
+   "id": "f"
+  },
+  {
+   "src": "videos/002-saqueo-patriota/voz/s04.mp3",
+   "en": 33.68,
+   "recorte_desde": 45.76,
+   "recorte_hasta": 53.59,
+   "id": "g"
+  }
+ ],
+ "musica": [
+  {
+   "src": "videos/shorts/sh07/musica-0.mp3",
+   "en": 0.0,
+   "hasta": 43.84,
+   "recorte_desde": 0.0,
+   "nivel_db": 0.0,
+   "duck_db": -10.0,
+   "origen": "005-la-plata-y-el-mercurio/musica/s06-m3b.mp3",
+   "origen_desde": 0.0,
+   "ganancia_db": 11.9
+  }
+ ],
+ "sfx": [
+  {
+   "nombre": "monedas",
+   "en": 17.54,
+   "db": -14.0,
+   "dura": 0.9
+  },
+  {
+   "nombre": "nota-final",
+   "en": 42.34,
+   "db": -10.0,
+   "dura": 1.5
+  }
+ ],
+ "ambientes": [],
+ "silencios": [],
+ "subtitulos": [
+  {
+   "p": "Por",
+   "d": 0.46,
+   "h": 0.62,
+   "g": 0
+  },
+  {
+   "p": "cada",
+   "d": 0.62,
+   "h": 0.8,
+   "g": 0
+  },
+  {
+   "p": "100",
+   "d": 0.8,
+   "h": 1.18,
+   "g": 0,
+   "clave": true
+  },
+  {
+   "p": "libras",
+   "d": 1.18,
+   "h": 1.66,
+   "g": 0
+  },
+  {
+   "p": "que",
+   "d": 1.66,
+   "h": 1.78,
+   "g": 1
+  },
+  {
+   "p": "promete",
+   "d": 1.78,
+   "h": 2.18,
+   "g": 1
+  },
+  {
+   "p": "devolver,",
+   "d": 2.18,
+   "h": 2.62,
+   "g": 1
+  },
+  {
+   "p": "recibe",
+   "d": 2.92,
+   "h": 3.4,
+   "g": 2
+  },
+  {
+   "p": "75.",
+   "d": 3.4,
+   "h": 3.94,
+   "g": 2,
+   "clave": true
+  },
+  {
+   "p": "Londres,",
+   "d": 4.12,
+   "h": 5.08,
+   "g": 3
+  },
+  {
+   "p": "octubre",
+   "d": 5.5,
+   "h": 6.0,
+   "g": 4
+  },
+  {
+   "p": "de",
+   "d": 6.0,
+   "h": 6.14,
+   "g": 4
+  },
+  {
+   "p": "1822",
+   "d": 6.14,
+   "h": 7.4,
+   "g": 4,
+   "clave": true
+  },
+  {
+   "p": "Todavía",
+   "d": 7.14,
+   "h": 8.26,
+   "g": 5
+  },
+  {
+   "p": "en",
+   "d": 8.26,
+   "h": 8.44,
+   "g": 5
+  },
+  {
+   "p": "guerra",
+   "d": 8.44,
+   "h": 8.58,
+   "g": 5
+  },
+  {
+   "p": "con",
+   "d": 8.58,
+   "h": 8.8,
+   "g": 5
+  },
+  {
+   "p": "España,",
+   "d": 8.8,
+   "h": 9.16,
+   "g": 6
+  },
+  {
+   "p": "el",
+   "d": 9.64,
+   "h": 9.72,
+   "g": 7
+  },
+  {
+   "p": "Perú",
+   "d": 9.72,
+   "h": 9.96,
+   "g": 7
+  },
+  {
+   "p": "firma",
+   "d": 9.96,
+   "h": 10.3,
+   "g": 7
+  },
+  {
+   "p": "su",
+   "d": 10.3,
+   "h": 10.48,
+   "g": 7
+  },
+  {
+   "p": "primer",
+   "d": 10.48,
+   "h": 10.86,
+   "g": 8
+  },
+  {
+   "p": "préstamo",
+   "d": 10.86,
+   "h": 11.34,
+   "g": 8
+  },
+  {
+   "p": "extranjero.",
+   "d": 11.34,
+   "h": 11.96,
+   "g": 9
+  },
+  {
+   "p": "Un",
+   "d": 12.46,
+   "h": 12.62,
+   "g": 10
+  },
+  {
+   "p": "bono",
+   "d": 12.62,
+   "h": 13.02,
+   "g": 10,
+   "clave": true
+  },
+  {
+   "p": "es",
+   "d": 13.02,
+   "h": 13.2,
+   "g": 10
+  },
+  {
+   "p": "un",
+   "d": 13.2,
+   "h": 13.32,
+   "g": 10
+  },
+  {
+   "p": "papel",
+   "d": 13.32,
+   "h": 13.54,
+   "g": 11
+  },
+  {
+   "p": "de",
+   "d": 13.54,
+   "h": 13.76,
+   "g": 11
+  },
+  {
+   "p": "deuda",
+   "d": 13.76,
+   "h": 14.06,
+   "g": 11
+  },
+  {
+   "p": "que",
+   "d": 14.06,
+   "h": 14.22,
+   "g": 11
+  },
+  {
+   "p": "se",
+   "d": 14.22,
+   "h": 14.36,
+   "g": 12
+  },
+  {
+   "p": "compra",
+   "d": 14.36,
+   "h": 14.76,
+   "g": 12
+  },
+  {
+   "p": "y",
+   "d": 14.76,
+   "h": 15.04,
+   "g": 12
+  },
+  {
+   "p": "se",
+   "d": 15.04,
+   "h": 15.2,
+   "g": 12
+  },
+  {
+   "p": "vende,",
+   "d": 15.2,
+   "h": 15.5,
+   "g": 13
+  },
+  {
+   "p": "y",
+   "d": 15.5,
+   "h": 15.86,
+   "g": 14
+  },
+  {
+   "p": "su",
+   "d": 15.86,
+   "h": 16.02,
+   "g": 14
+  },
+  {
+   "p": "precio",
+   "d": 16.02,
+   "h": 16.32,
+   "g": 14
+  },
+  {
+   "p": "se",
+   "d": 16.32,
+   "h": 16.54,
+   "g": 14
+  },
+  {
+   "p": "cuenta",
+   "d": 16.54,
+   "h": 16.8,
+   "g": 15
+  },
+  {
+   "p": "sobre",
+   "d": 16.8,
+   "h": 17.06,
+   "g": 15
+  },
+  {
+   "p": "100.",
+   "d": 17.06,
+   "h": 17.34,
+   "g": 15,
+   "clave": true
+  },
+  {
+   "p": "Quien",
+   "d": 17.3,
+   "h": 17.88,
+   "g": 16
+  },
+  {
+   "p": "lo",
+   "d": 17.88,
+   "h": 18.04,
+   "g": 16
+  },
+  {
+   "p": "compraba",
+   "d": 18.04,
+   "h": 18.54,
+   "g": 16
+  },
+  {
+   "p": "le",
+   "d": 18.54,
+   "h": 18.64,
+   "g": 16
+  },
+  {
+   "p": "prestaba",
+   "d": 18.64,
+   "h": 19.06,
+   "g": 17
+  },
+  {
+   "p": "al",
+   "d": 19.06,
+   "h": 19.18,
+   "g": 17
+  },
+  {
+   "p": "Perú,",
+   "d": 19.18,
+   "h": 19.48,
+   "g": 17
+  },
+  {
+   "p": "y",
+   "d": 19.64,
+   "h": 19.86,
+   "g": 18
+  },
+  {
+   "p": "el",
+   "d": 19.86,
+   "h": 19.96,
+   "g": 18
+  },
+  {
+   "p": "Perú",
+   "d": 19.96,
+   "h": 20.24,
+   "g": 18
+  },
+  {
+   "p": "prometía",
+   "d": 20.24,
+   "h": 20.78,
+   "g": 18
+  },
+  {
+   "p": "devolverle",
+   "d": 20.78,
+   "h": 21.36,
+   "g": 19
+  },
+  {
+   "p": "100",
+   "d": 21.36,
+   "h": 21.64,
+   "g": 19,
+   "clave": true
+  },
+  {
+   "p": "libras,",
+   "d": 21.64,
+   "h": 22.22,
+   "g": 19
+  },
+  {
+   "p": "con",
+   "d": 22.36,
+   "h": 22.54,
+   "g": 20
+  },
+  {
+   "p": "un",
+   "d": 22.54,
+   "h": 22.66,
+   "g": 20
+  },
+  {
+   "p": "interés",
+   "d": 22.66,
+   "h": 23.08,
+   "g": 20
+  },
+  {
+   "p": "del",
+   "d": 23.08,
+   "h": 23.26,
+   "g": 20
+  },
+  {
+   "p": "6",
+   "d": 23.26,
+   "h": 23.56,
+   "g": 21,
+   "clave": true
+  },
+  {
+   "p": "%",
+   "d": 23.56,
+   "h": 23.94,
+   "g": 21
+  },
+  {
+   "p": "al",
+   "d": 23.94,
+   "h": 24.28,
+   "g": 21
+  },
+  {
+   "p": "año.",
+   "d": 24.28,
+   "h": 24.54,
+   "g": 21
+  },
+  {
+   "p": "Por",
+   "d": 24.88,
+   "h": 25.04,
+   "g": 22
+  },
+  {
+   "p": "cada",
+   "d": 25.04,
+   "h": 25.28,
+   "g": 22
+  },
+  {
+   "p": "bono",
+   "d": 25.28,
+   "h": 25.6,
+   "g": 22,
+   "clave": true
+  },
+  {
+   "p": "de",
+   "d": 25.6,
+   "h": 25.7,
+   "g": 22
+  },
+  {
+   "p": "100,",
+   "d": 25.7,
+   "h": 25.98,
+   "g": 23,
+   "clave": true
+  },
+  {
+   "p": "al",
+   "d": 26.34,
+   "h": 26.42,
+   "g": 24
+  },
+  {
+   "p": "Perú",
+   "d": 26.42,
+   "h": 26.68,
+   "g": 24
+  },
+  {
+   "p": "le",
+   "d": 26.68,
+   "h": 26.76,
+   "g": 24
+  },
+  {
+   "p": "llegaban",
+   "d": 26.76,
+   "h": 27.16,
+   "g": 24
+  },
+  {
+   "p": "75,",
+   "d": 27.16,
+   "h": 27.72,
+   "g": 25,
+   "clave": true
+  },
+  {
+   "p": "pero",
+   "d": 28.42,
+   "h": 28.64,
+   "g": 26
+  },
+  {
+   "p": "quedaba",
+   "d": 28.64,
+   "h": 28.98,
+   "g": 26
+  },
+  {
+   "p": "debiendo",
+   "d": 28.98,
+   "h": 29.44,
+   "g": 26
+  },
+  {
+   "p": "las",
+   "d": 29.44,
+   "h": 29.62,
+   "g": 27
+  },
+  {
+   "p": "100",
+   "d": 29.62,
+   "h": 29.92,
+   "g": 27,
+   "clave": true
+  },
+  {
+   "p": "completas,",
+   "d": 29.92,
+   "h": 30.7,
+   "g": 27
+  },
+  {
+   "p": "al",
+   "d": 30.86,
+   "h": 31.04,
+   "g": 28
+  },
+  {
+   "p": "6%.",
+   "d": 31.04,
+   "h": 32.28,
+   "g": 28,
+   "clave": true
+  },
+  {
+   "p": "6%.",
+   "d": 32.64,
+   "h": 33.88,
+   "g": 29,
+   "clave": true
+  },
+  {
+   "p": "Por",
+   "d": 35.44,
+   "h": 36.0,
+   "g": 30
+  },
+  {
+   "p": "eso",
+   "d": 36.0,
+   "h": 36.26,
+   "g": 30
+  },
+  {
+   "p": "un",
+   "d": 36.48,
+   "h": 36.56,
+   "g": 30
+  },
+  {
+   "p": "abogado",
+   "d": 36.56,
+   "h": 36.96,
+   "g": 30
+  },
+  {
+   "p": "de",
+   "d": 36.96,
+   "h": 37.1,
+   "g": 31
+  },
+  {
+   "p": "la",
+   "d": 37.1,
+   "h": 37.2,
+   "g": 31
+  },
+  {
+   "p": "Corona",
+   "d": 37.2,
+   "h": 37.44,
+   "g": 31
+  },
+  {
+   "p": "británica",
+   "d": 37.44,
+   "h": 38.14,
+   "g": 31
+  },
+  {
+   "p": "opinó",
+   "d": 38.14,
+   "h": 38.6,
+   "g": 32
+  },
+  {
+   "p": "que",
+   "d": 38.6,
+   "h": 38.7,
+   "g": 32
+  },
+  {
+   "p": "el",
+   "d": 38.7,
+   "h": 38.78,
+   "g": 32
+  },
+  {
+   "p": "contrato",
+   "d": 38.78,
+   "h": 39.24,
+   "g": 32
+  },
+  {
+   "p": "del",
+   "d": 39.24,
+   "h": 39.42,
+   "g": 33
+  },
+  {
+   "p": "préstamo",
+   "d": 39.42,
+   "h": 39.88,
+   "g": 33
+  },
+  {
+   "p": "era",
+   "d": 39.88,
+   "h": 40.2,
+   "g": 33
+  },
+  {
+   "p": "nulo",
+   "d": 40.2,
+   "h": 40.62,
+   "g": 33,
+   "clave": true
+  },
+  {
+   "p": "en",
+   "d": 40.62,
+   "h": 40.76,
+   "g": 34
+  },
+  {
+   "p": "la",
+   "d": 40.76,
+   "h": 40.86,
+   "g": 34
+  },
+  {
+   "p": "práctica.",
+   "d": 40.86,
+   "h": 41.34,
+   "g": 34
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "unidades",
+   "desde": 0.0,
+   "hasta": 4.42,
+   "entra": "corte",
+   "beats": {
+    "llega": 0.8,
+    "marca": 3.4
+   },
+   "props": {
+    "total": 100,
+    "columnas": 10,
+    "quitadas": 25,
+    "modo": "caen",
+    "simbolo": "£",
+    "etiqueta": "PROMETE DEVOLVER 100 LIBRAS",
+    "etiqueta_quedan": "RECIBE 75",
+    "etiqueta_quitadas": null
+   }
+  },
+  {
+   "tipo": "ficha",
+   "desde": 4.42,
+   "hasta": 12.46,
+   "entra": "funde",
+   "beats": {
+    "l0": 0.0,
+    "l1": 1.72,
+    "l2": 4.02
+   },
+   "props": {
+    "lineas": [
+     "LONDRES",
+     "OCTUBRE 1822",
+     "GUERRA CON ESPAÑA"
+    ],
+    "nota": null
+   }
+  },
+  {
+   "tipo": "cadena",
+   "desde": 12.46,
+   "hasta": 17.74,
+   "entra": "corte",
+   "beats": {
+    "p0": 0.86,
+    "p1": 1.9,
+    "p2": 4.6
+   },
+   "props": {
+    "titulo": "UN BONO",
+    "pasos": [
+     "PAPEL DE DEUDA",
+     "SE COMPRA Y SE VENDE",
+     "PRECIO SOBRE 100"
+    ],
+    "ultimo_rojo": false
+   }
+  },
+  {
+   "tipo": "ruta",
+   "desde": 17.74,
+   "hasta": 24.88,
+   "entra": "empuje",
+   "beats": {
+    "sale": 0.9,
+    "llega": 1.44
+   },
+   "props": {
+    "a": {
+     "nombre": "QUIEN COMPRA EL BONO",
+     "sub": null
+    },
+    "b": {
+     "nombre": "PERÚ",
+     "sub": "promete 100 libras"
+    },
+    "objeto": "moneda",
+    "etiqueta": "6 % AL AÑO",
+    "sentido": "baja"
+   }
+  },
+  {
+   "tipo": "unidades",
+   "desde": 24.88,
+   "hasta": 33.68,
+   "entra": "barrido",
+   "beats": {
+    "llega": 0.82,
+    "marca": 2.28
+   },
+   "props": {
+    "total": 100,
+    "columnas": 10,
+    "quitadas": 25,
+    "modo": "caen",
+    "simbolo": "£",
+    "etiqueta": "SE DEBEN 100",
+    "etiqueta_quedan": "LLEGAN 75",
+    "etiqueta_quitadas": null
+   }
+  },
+  {
+   "tipo": "ficha",
+   "desde": 33.68,
+   "hasta": 42.34,
+   "entra": "corte",
+   "beats": {
+    "l0": 2.32,
+    "l1": 2.88
+   },
+   "props": {
+    "lineas": [
+     "ABOGADO DE LA",
+     "CORONA BRITÁNICA"
+    ],
+    "nota": null,
+    "fuente": "Quiroz, p. 138"
+   }
+  },
+  {
+   "tipo": "sello",
+   "desde": 40.1,
+   "hasta": 42.34,
+   "entra": "corte",
+   "beats": {
+    "cae": 0.1
+   },
+   "props": {
+    "texto": "VIRTUALMENTE NULO",
+    "color": "tinta",
+    "y": 1000,
+    "size": 70
+   }
+  },
+  {
+   "tipo": "final",
+   "desde": 42.34,
+   "hasta": 43.84,
+   "entra": "iris",
+   "beats": {},
+   "props": {
+    "serie": "Historia de la corrupción en el Perú",
+    "episodio": "Ep. 2 · Saqueo patriota",
+    "titulo": "El primer préstamo: el bono y la usura",
+    "minuto": "en el minuto 5:47",
+    "actual": 0
+   }
+  }
+ ]
+}
