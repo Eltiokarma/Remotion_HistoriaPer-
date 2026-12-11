@@ -75,8 +75,8 @@ por si Plataforma pide más volumen o Dirección prefiere uno de ellos a otro de
   él echa por la borda sus papeles confidenciales (pp. 65–66).
 - **Dato que se pesa.** El informe que escribió con Jorge Juan en 1748–1749 «permaneció inédito por más de siete décadas»
   (p. 60) y salió en Londres en 1826 (p. 61). Ulloa tenía 19 años cuando partió en 1735 (p. 63).
-- **Giro.** Los papeles que tiró al agua no eran el informe. El informe lo escribió en España y lo leyeron los ministros, pero
-  no el público (pp. 60–62).
+- **Giro.** Los papeles que tiró al agua no eran el informe. El informe lo escribió después, en España, para el marqués de la
+  Ensenada; quedó inédito pero «políticamente influyente» (p. 60).
 - **Cierre.** La frase que el informe dejó para siempre: «Empieza el abuso del Perú desde aquellos que debieran corregirlo»
   (p. 72 [Q→Ulloa y Juan]). *Remate:* la cita contesta quién tenía razones para que no se publicara, sin decirlo.
 - **Ganchos.**
