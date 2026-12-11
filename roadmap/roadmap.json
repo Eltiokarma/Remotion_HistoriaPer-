@@ -3879,7 +3879,7 @@
       "id": "e3-guion-v7",
       "fase": "e2",
       "titulo": "Ep. 3 · Guion v7: decisiones de Gerson sobre los pendientes del 5 de diciembre",
-      "entregable": "guion-v7.md con las decisiones 1–7, 9 y 10 aplicadas; el n.º 8 (seis puntos del arbitraje) resumido para Gerson con una recomendación por punto.",
+      "entregable": "guion-v7.md con las decisiones 1–7, 9 y 10 aplicadas; el n.º 8 (seis puntos del arbitraje) decidido por Gerson con la recomendación de cada punto.",
       "estado": "hecho",
       "depende_de": [
         "e3-guion-v6"
@@ -3899,7 +3899,7 @@
         "render_s": null,
         "maquina": null
       },
-      "nota": "Voz ≈ 79 % de la escena (medida sobre la toma B de la v6): respiros de montaje de 60,5 a 147 s, episodio ≈ 14:18. Cinco frases cambian en la voz (n.º 9): hay que regrabar esos párrafos. Música sin cambio: rige CLAUDE §6 (20–24 dB) y la mezcla de 21–23 dB ya cumple. Sin merge a main."
+      "nota": "Voz ≈ 79 % de la escena (medida sobre la toma B de la v6): respiros de montaje de 60,5 a 147 s, episodio ≈ 14:18. Cinco frases cambian en la voz (n.º 9): hay que regrabar esos párrafos. Música sin cambio: rige CLAUDE §6 (20–24 dB) y la mezcla de 21–23 dB ya cumple. N.º 8 decidido por Gerson el 11 dic.: van las seis recomendaciones; Coz vuelve solo en pantalla (ficha en el corcho de la ESC 4, Q n. 122)."
     },
     {
       "id": "e1-revision-gerson-2026-12-05",

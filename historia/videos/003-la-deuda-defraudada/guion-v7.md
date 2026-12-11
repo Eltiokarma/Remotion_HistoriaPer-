@@ -2,7 +2,7 @@
 
 **Serie:** Historia de la corrupción en el Perú (basada en Alfonso W. Quiroz, *Historia de la corrupción en el Perú*, IEP/IDL, 2013) · episodio 3, 1850–1853
 **Formato:** 100 % Remotion · 1920×1080 · 30 fps
-**Estado:** versión 7 del 11 de diciembre de 2026. Base: [`guion-v6.md`](guion-v6.md), que no se toca (historial). Aplica las decisiones de Gerson sobre [`pendientes_2026-12-05.md`](pendientes_2026-12-05.md) §1 (n.º 1 a 7, 9 y 10); el n.º 8 queda para él, resumido abajo con una recomendación por punto. Qué cambió y por qué: «Cambios de la v6 a la v7», justo después de este encabezado. Lo demás es la v6 tal cual (arbitraje, fe del escribano y cotejo del 4 de diciembre).
+**Estado:** versión 7 del 11 de diciembre de 2026. Base: [`guion-v6.md`](guion-v6.md), que no se toca (historial). Aplica las decisiones de Gerson sobre [`pendientes_2026-12-05.md`](pendientes_2026-12-05.md) §1 (n.º 1 a 10); en el n.º 8 eligió, el 11 de diciembre, la recomendación de cada punto (ver «El n.º 8», abajo). Qué cambió y por qué: «Cambios de la v6 a la v7», justo después de este encabezado. Lo demás es la v6 tal cual (arbitraje, fe del escribano y cotejo del 4 de diciembre).
 **Pregunta central:** ¿Cómo se infló la deuda justo cuando, gracias al guano, por fin había con qué pagarla? Suena hacia el segundo 14–15, después del caso (el hecho va primero, sin la fecha; YouTube H1, G14). Se responde en dos tiempos, como en la v3: la causa en la ESC 1 («Por eso el guano les puso precio a esos reclamos viejos») y el cómo y el cuánto en la ESC 5 («Así se infló la deuda. Los especuladores…»).
 **Palabra del episodio:** *los consolidados* (Q, p. 174). Quieta, a pantalla completa, en la ESC 5.
 **Duración (v7):** medida sobre la toma B de la v6 (`narracion_tiempos_v6.json`) con los respiros de montaje de esta versión: **≈ 680 s de voz en ≈ 858 s de episodio (14 min 18 s), 79 %**; ninguna escena pasa del 80 % (la v6: 88 %, en ≈ 772 s). La voz cambia en cinco frases (n.º 9) y suma 5 palabras: **1796 palabras**, ninguna oración pasa de 25. La medida es la de `pendientes_2026-12-05.md` §1.7: voz = de la primera a la última palabra de la toma; escena = toma + cola + respiros. La voz se graba con ElevenLabs v4, tono calmado y lento (toma B). Marcas: `[calm]` en todo; `[slowly]` solo en 14 párrafos (cifras, cierres y la bisagra); `[serious]` con mesura; ni `[sad]` ni `[ironic]` (Dirección H18–H19).
@@ -40,11 +40,11 @@ Numerados como en `pendientes_2026-12-05.md` §1.
 - **`linea.json`:** las anclas de «el toque de Midas», «el gobierno aprobó el expediente», «Hubo más», «Así se infló la deuda» y «el título de este episodio» ya no están literales en la voz.
 - **Montaje:** los respiros nuevos se agregan en `escenas.json` (beats y `cola_s`), y la música se vuelve a montar para cubrirlos, con el mismo nivel de hoy (21–23 dB bajo la voz).
 
-## Para Gerson: el n.º 8 (arbitraje del guion, seis puntos)
+## El n.º 8 (arbitraje del guion, seis puntos): decidido
 
-Lo que el árbitro del 4 de diciembre dejó para ti (`arbitraje_guion_2026-12-04.md` §3). La v7 sigue como la v6 en los seis; con tu sí, se cambia.
+Lo que el árbitro del 4 de diciembre dejó a Gerson (`arbitraje_guion_2026-12-04.md` §3). **Gerson, 11 de diciembre: va la recomendación en los seis puntos.** Cinco quedan como en la v6; el único cambio es Coz, que vuelve solo en pantalla (ficha en el corcho de la ESC 4, sin voz).
 
-| Punto | Qué hay hoy en la v7 | La otra opción | Recomiendo |
+| Punto | Qué había en la v6 | La otra opción | Decidido (la recomendación) |
 |---|---|---|---|
 | **Apertura** | Abre con el hecho (el presidente y el reclamo fuera de plazo); la pregunta suena hacia los 15 s. | Abrir con «Lima, mil ochocientos cincuenta y dos» (Dirección): +5 palabras y la pregunta pasa a ≈ 16 s. | **Dejarla como está.** Cumple la regla de la pregunta antes de los 15 s, y la fecha ya está en el riel y en la ESC 3. |
 | **Cláusula de Midas** | Sin la cláusula «lo que no valía nada se volvía un papel con precio». | Devolverla (11 palabras). | **No devolverla.** Repite la bisagra, y la v7 ya dice qué es el toque de Midas («al cambio del reclamo en vale»). |
@@ -390,7 +390,7 @@ En mil ochocientos cincuenta y cinco, un grabado de Lima retrató a Torrico en u
 Torrico va fumando un cigarro carísimo que, según Quiroz, representa los millones de pesos repartidos por tramas corruptas de la consolidación. [PAUSA 1,2s] <!-- respiro de montaje +3 s: vuelta al grabado entero -->
 
 <!-- {tono: cierre de sección, firme | etiquetas: [calm] [slowly]} -->
-Entonces, el caso de Novoa era la manera de trabajar de una red, del mariscal al suegro del presidente. [PAUSA 1,5s] <!-- respiro de montaje +2,5 s: el corcho de la sección II -->
+Entonces, el caso de Novoa era la manera de trabajar de una red, del mariscal al suegro del presidente. [PAUSA 1,5s] <!-- respiro de montaje +2,5 s: el corcho de la sección II, con la ficha de Coz (n.º 8) -->
 
 **Voz v5 → v6:** el párrafo de Coz sale de la voz y de la pantalla (recorte; los 731 200 de Coz quedan en la fuente); «peculado» sale de la voz, que dice «apropiarse de fondos públicos». Las dos cartas se leen con el mismo tono plano. La frase «En enero, los vales eran de otros… en junio, aquel resto era suyo» pasa a: «En enero decía que unos vales eran de otros; en junio reclamaba como suyo el resto de ese expediente», con la frase de Q n. 121 antes (cotejo C8: el libro no dice que sea el mismo expediente de enero). El grabado de Torrico se parte en dos y entre ambas mitades van ≈ 6 s de respiro sin voz (Dirección H8). Pío Tristán sin comparar con Echenique (Mairena H6 descartada: la n. 126 dice que Echenique era sospechoso de hasta dos millones por vías indirectas; el contraste insinuaría lo contrario; queda como pieza **[Gerson]**).
 
@@ -411,6 +411,7 @@ Entonces, el caso de Novoa era la manera de trabajar de una red, del mariscal al
 | «me pertenecen a mí exclusivamente» | La frase se ilumina en la carta; `RECREACIÓN · Q, N. 121` | Q, n. 121 |
 | «En enero decía que unos vales eran de otros» | Las dos cartas lado a lado; en el respiro, ficha aparte `LA FUENTE · 82 500 PESOS EN VALES · REGISTRO OFICIAL` | Q, n. 121 |
 | «Pío Tristán» | Medallón; flecha `SOBRINO` desde Saco; `124 000 PESOS EN VALES` | Q, p. 175 |
+| (sin voz) en el respiro tras «del mariscal al suegro del presidente» | Ficha en el corcho de la sección II, sin voz: `CORONEL FELIPE COZ · 731 200 PESOS EN VALES · N.º 5 DE LA LISTA DE QUIROZ · Q, N. 122`, en tinta (decisión n.º 4). Entra sola, al armarse el corcho, para no sumar dos rótulos nuevos a la vez; con la hoja llena, pasa a otra hoja del corcho (n.º 1). Decisión n.º 8, Gerson, 11 dic. | Q, p. 175, n. 122 |
 | «un grabado de Lima retrató a Torrico en una carroza» | Fig. 3 de Quiroz; pie `CÁNDIDO · ADEFESIOS · LIMA, 1855 · BNP`; la cámara va de los gallinazos al cigarro | Q, p. 159 |
 
 Las cadenas y los lentes por monto siguen la tabla D5 de la v3 (Coz nivel 3; Tristán, La Fuente y Torrico nivel 2; Rivas, Saco y Echenique nivel 1).

@@ -1124,11 +1124,11 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Nota: Pausado: Gerson pidió volver al Ep. 1 el 2026-12-05. El 11 de diciembre Gerson decidió los n.º 1–7, 9 y 10 (guion v7); el n.º 8 sigue pendiente.
   - Evidencia: [003-la-deuda-defraudada/pendientes_2026-12-05.md](historia/videos/003-la-deuda-defraudada/pendientes_2026-12-05.md)
 - [x] **Ep. 3 · Guion v7: decisiones de Gerson sobre los pendientes del 5 de diciembre** `e3-guion-v7` — ✅ hecho
-  - Entregable: guion-v7.md con las decisiones 1–7, 9 y 10 aplicadas; el n.º 8 (seis puntos del arbitraje) resumido para Gerson con una recomendación por punto.
+  - Entregable: guion-v7.md con las decisiones 1–7, 9 y 10 aplicadas; el n.º 8 (seis puntos del arbitraje) decidido por Gerson con la recomendación de cada punto.
   - Depende de: `e3-guion-v6`
   - Prevista: — · Real: 2026-12-11
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Voz ≈ 79 % de la escena (medida sobre la toma B de la v6): respiros de montaje de 60,5 a 147 s, episodio ≈ 14:18. Cinco frases cambian en la voz (n.º 9): hay que regrabar esos párrafos. Música sin cambio: rige CLAUDE §6 (20–24 dB) y la mezcla de 21–23 dB ya cumple. Sin merge a main.
+  - Nota: Voz ≈ 79 % de la escena (medida sobre la toma B de la v6): respiros de montaje de 60,5 a 147 s, episodio ≈ 14:18. Cinco frases cambian en la voz (n.º 9): hay que regrabar esos párrafos. Música sin cambio: rige CLAUDE §6 (20–24 dB) y la mezcla de 21–23 dB ya cumple. N.º 8 decidido por Gerson el 11 dic.: van las seis recomendaciones; Coz vuelve solo en pantalla (ficha en el corcho de la ESC 4, Q n. 122).
   - Evidencia: [003-la-deuda-defraudada/guion-v7.md](historia/videos/003-la-deuda-defraudada/guion-v7.md)
 - [x] **Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md): riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones** `e2-nivel-ep1` — ✅ hecho
   - Entregable: s02, s08 y s09 regrabadas; animatic con las correcciones de composición (A6, A7, A8, A13, A16); música v3 continua de la biblioteca, voz 20,6-23,7 dB sobre la música, un solo silencio (s03, 2,08 s). Los cuatro arreglos que faltaban (PREG de s00, V_BONO, DUPLICAN, V_CUENTA) aplicados el 5-dic; música v3 con cinco pistas leídas de los WAV de Drive (tajadas, país, la deuda, el hombre y tres velocidades), mismas medidas. Sin escuchar: falta que Gerson la oiga. Rutina de composición §6 (5-dic, tarde): saturación 0/0, huérfanas 14→6, casi 51→42, margen 20→5; música v4 (familia A y ep2-recorrido) montada en el animatic
