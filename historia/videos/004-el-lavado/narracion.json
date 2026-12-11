@@ -1,0 +1,610 @@
+{
+ "voz": "sku3dGbfu1taqEDqvHsQ",
+ "nombre": "Joder Jolines",
+ "tipo": "clon de la voz de Gerson",
+ "modelo": "eleven_v4",
+ "voice_settings": {
+  "stability": 0.65,
+  "similarity_boost": 0.8
+ },
+ "respiro_minimo": 1.0,
+ "nota": "Generado por scripts/narracion_desde_guion.py desde guion-v3.md; no se edita a mano. Una toma por escena (scripts/narracion.py, con faster-whisper: scripts/narracion_eleven.py); cada frase es [texto con etiquetas, pausa después en segundos].",
+ "guion": "guion-v3.md",
+ "cortes": {
+  "s05": {
+   "15": 2.0
+  }
+ },
+ "colas": {
+  "s00": 1.5,
+  "s01": 2.0,
+  "s02": 2.5,
+  "s03": 1.2,
+  "s04": 2.0,
+  "s05": 2.5,
+  "s06": 2.0,
+  "s07": 2.0,
+  "s08": 2.0
+ },
+ "nota_colas": "Pausa del guion al final de cada escena: no va en la toma, se da en el montaje (cola).",
+ "frases": {
+  "s00": [
+   [
+    "[calm] [serious] Doce millones de pesos.",
+    0.6
+   ],
+   [
+    "Una junta del Estado revisó una deuda: más de la mitad salió de expedientes irregulares o ilegales.",
+    0.8
+   ],
+   [
+    "Una ley suspendió el pago.",
+    0.5
+   ],
+   [
+    "Menos de tres meses después, otra ley lo restauró todo. [pause]",
+    1.0
+   ],
+   [
+    "[calm] [serious] ¿Cómo se le quita la mancha a una deuda? [pause]",
+    1.2
+   ],
+   [
+    "[calm] [serious] Para entonces, buena parte de esa deuda ya no se cobraba en Lima.",
+    0.5
+   ],
+   [
+    "La habían cambiado por papeles nuevos, que se cobraban en Londres. [pause]",
+    1.2
+   ],
+   [
+    "[calm] [serious] Y al hombre que la había denunciado en un periódico lo metieron preso.",
+    0.6
+   ],
+   [
+    "Poco después, su nombre aparece en una lista de pagos del propio Estado. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] La respuesta está en este corcho.",
+    1.5
+   ]
+  ],
+  "s01": [
+   [
+    "[calm] [serious] Esta deuda empezó en mil ochocientos cincuenta.",
+    0.35
+   ],
+   [
+    "Una ley mandó revisar y pagar lo que el Estado les debía a sus propios ciudadanos desde la independencia.",
+    0.35
+   ],
+   [
+    "A esa operación se le llamó consolidación de la deuda interna.",
+    0.6
+   ],
+   [
+    "Cada reclamo aprobado se pagaba con un vale: un papel donde el Estado prometía devolver la suma con intereses, y que se podía vender.",
+    0.8
+   ],
+   [
+    "En un solo año, esa deuda saltó de cinco a veinticuatro millones de pesos.",
+    0.6
+   ],
+   [
+    "A la red que se benefició, en esos años le decían los consolidados. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] En mil ochocientos cincuenta y tres, el presidente Echenique mandó a Londres a Manuel de Mendiburu, con una carta de recomendación para los banqueros Murrieta.",
+    0.6
+   ],
+   [
+    "Llevaba dos encargos.",
+    0.35
+   ],
+   [
+    "Uno era renegociar el arreglo con los acreedores de Londres.",
+    0.4
+   ],
+   [
+    "El otro es el que importa aquí.",
+    0.4
+   ],
+   [
+    "Tenía que ver con los vales: cambiar parte de la deuda de adentro, la interna, por deuda nueva de afuera, la externa. [pause]",
+    1.2
+   ],
+   [
+    "[calm] [serious] Desde mil ochocientos cuarenta y nueve, el Perú pagaba su vieja deuda de Londres con la mitad de lo que dejaba el guano vendido allá.",
+    0.35
+   ],
+   [
+    "Así había vuelto a tener crédito afuera.",
+    0.6
+   ],
+   [
+    "Ese crédito tomaba la forma de bonos.",
+    0.35
+   ],
+   [
+    "Un bono es una promesa de pago, como el vale, pero de la deuda externa, y se cobraba en Londres. [pause]",
+    1.0
+   ],
+   [
+    "[calm] [serious] Entonces, había vales que en Lima valían poco, y un país con crédito en Londres.",
+    0.35
+   ],
+   [
+    "Con ese crédito, la deuda de adentro se podía mandar afuera.",
+    2.0
+   ]
+  ],
+  "s02": [
+   [
+    "[calm] [serious] Pongamos un vale de mil pesos.",
+    0.6
+   ],
+   [
+    "En el mercado, ese vale se vendía por unos cuatrocientos.",
+    0.6
+   ],
+   [
+    "Un bono de mil pesos, en cambio, pronto llegó a venderse por casi mil.",
+    0.8
+   ],
+   [
+    "Ahora imagina que el Estado te recibe el vale y te entrega un bono por la misma suma escrita.",
+    0.6
+   ],
+   [
+    "Tus cuatrocientos pesos se vuelven casi mil. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] Un cambio así se firmó de verdad.",
+    0.6
+   ],
+   [
+    "En agosto de mil ochocientos cincuenta y dos, el Estado contrató con Joseph Hegan dos millones en vales por dos millones en bonos.",
+    0.6
+   ],
+   [
+    "Hegan entregaría los vales de a pocos, a lo largo de dos años.",
+    0.35
+   ],
+   [
+    "Los bonos se los adelantaron en Londres.",
+    0.8
+   ],
+   [
+    "Quiroz llama a ese negocio una especulación muy rentable. [pause]",
+    3.0
+   ],
+   [
+    "[calm] [serious] Después llegaron los contratos grandes, con dos casas que vendían el guano del Estado.",
+    0.6
+   ],
+   [
+    "Esas casas habían juntado vales antes de firmar, y ganaron con la subida.",
+    0.6
+   ],
+   [
+    "Según Quiroz, con esos dos contratos, cerca de la mitad de toda la deuda de la consolidación se volvió deuda externa, en silencio. [pause]",
+    1.2
+   ],
+   [
+    "[calm] [serious] En el papel, el Estado pagaba menos interés, porque el bono rendía menos que el vale.",
+    0.6
+   ],
+   [
+    "Pero, según Quiroz, comprometía su crédito afuera para pagar una deuda creada en gran parte con deshonestidad en su propia administración.",
+    0.35
+   ],
+   [
+    "Y esos cambios hacían más difícil investigarla y anularla después. [pause]",
+    1.2
+   ],
+   [
+    "[calm] [serious] Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el Estado debía pagar enteros.",
+    0.6
+   ],
+   [
+    "El historiador Alfonso Quiroz llama a esos cambios un lavado: se diseñaron para que los vales manchados por su origen salieran limpios, como bonos.",
+    2.5
+   ]
+  ],
+  "s03": [
+   [
+    "[calm] [serious] Pero alguien habló.",
+    0.6
+   ],
+   [
+    "En agosto de mil ochocientos cincuenta y tres, Domingo Elías publicó dos cartas en El Comercio contra la consolidación.",
+    0.6
+   ],
+   [
+    "Elías era uno de los capitalistas más importantes del país, y conocía el negocio por dentro.",
+    0.35
+   ],
+   [
+    "Había movido el expediente de Ignacia Novoa, y Echenique le dijo que estaba fuera de plazo.",
+    0.6
+   ],
+   [
+    "Días después, el expediente se aprobó por mucho más de lo pedido, gracias al ministro de Guerra, Torrico.",
+    0.8
+   ],
+   [
+    "Según Quiroz, ese choque con Echenique y con Torrico lo llevó a denunciar. [pause]",
+    1.0
+   ],
+   [
+    "[calm] [serious] Elías sostenía que la consolidación no beneficiaba a los reclamantes originales, sino a los agiotistas: los que especulaban con los vales.",
+    0.8
+   ],
+   [
+    "Denunció también expedientes con nombre, como la donación de un millón de pesos a los herederos de Bolívar, que según él se tramitó con sobornos.",
+    0.8
+   ],
+   [
+    "El gobierno no procesó a ninguno de los acusados.",
+    0.35
+   ],
+   [
+    "A quien apresó fue a Elías, que al salir encabezó una revolución contra Echenique. [pause]",
+    1.0
+   ],
+   [
+    "Según Quiroz, la documentación oficial confirma hoy el grueso de esas denuncias. [pause]",
+    1.2
+   ],
+   [
+    "[calm] [serious] Elías no denunciaba desde afuera.",
+    0.35
+   ],
+   [
+    "Él mismo movía expedientes por comisión, y Echenique le había quitado el contrato para cargar el guano.",
+    0.6
+   ],
+   [
+    "Su denuncia traía información y también defendía sus intereses. [pause]",
+    1.2
+   ],
+   [
+    "[calm] [serious] Quiroz distingue dos cosas que no siempre suben y bajan juntas.",
+    0.35
+   ],
+   [
+    "La corrupción percibida depende de los escándalos que se destapan, y cambia rápido.",
+    0.35
+   ],
+   [
+    "La corrupción sistémica está metida en las instituciones y en las redes, y cambia más despacio. [pause]",
+    1.0
+   ],
+   [
+    "Entonces, con las cartas de Elías, lo que se percibía subió de golpe.",
+    0.35
+   ],
+   [
+    "Pero el fraude venía de antes, y nadie fue castigado. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] Y a Elías todavía le faltaba aparecer en esa lista de pagos.",
+    1.2
+   ]
+  ],
+  "s04": [
+   [
+    "[calm] [serious] Pero el que denunció llegó al poder. [pause]",
+    1.0
+   ],
+   [
+    "La revolución se volvió una guerra civil en casi todo el país.",
+    0.35
+   ],
+   [
+    "En mil ochocientos cincuenta y cinco cayó Echenique, volvió Castilla, y Elías, el que había estado preso, fue su ministro de Hacienda. [pause]",
+    1.0
+   ],
+   [
+    "[calm] [serious] En plena guerra, Castilla había decretado la libertad de las personas esclavizadas.",
+    0.35
+   ],
+   [
+    "Según Quiroz, lo hizo para ganar respaldo popular y para reclutar soldados. [pause]",
+    1.0
+   ],
+   [
+    "[calm] [serious] Ya en el poder, el nuevo gobierno indemnizó a los antiguos dueños, con trescientos pesos por cada persona liberada.",
+    0.35
+   ],
+   [
+    "En total les entregó casi ocho millones de pesos, la mayor parte en vales.",
+    0.8
+   ],
+   [
+    "En esa lista de pagos hay un renglón con el nombre del ministro de Hacienda.",
+    0.35
+   ],
+   [
+    "Domingo Elías, el tercer antiguo dueño más importante, recibió ciento once mil pesos en vales. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] Algunos antiguos dueños pusieron en sus listas a personas que ya habían muerto, o inflaron las cifras.",
+    0.6
+   ],
+   [
+    "Y esos vales se pagaron puntualmente: hacia mil ochocientos sesenta, ya se pagaban casi por su valor escrito.",
+    0.8
+   ],
+   [
+    "Según Quiroz, Castilla y Elías pagaban así favores políticos, para asegurar el respaldo de la élite al nuevo gobierno, a costa del Estado. [pause]",
+    1.0
+   ],
+   [
+    "[calm] [serious] Entonces, para Quiroz, el nuevo gobierno repetía, en otra forma, lo que Elías había denunciado en sus cartas: favores del Estado para un grupo pequeño.",
+    2.0
+   ]
+  ],
+  "s05": [
+   [
+    "[calm] [serious] Aun así, se investigó.",
+    0.35
+   ],
+   [
+    "Según Quiroz, la junta de mil ochocientos cincuenta y cinco hizo una investigación exhaustiva, y al principio la respaldaron el gobierno y el Congreso.",
+    0.8
+   ],
+   [
+    "A fines de mil ochocientos cincuenta y seis, una ley suspendió el pago de los vales fraudulentos.",
+    0.35
+   ],
+   [
+    "También detuvo, por un tiempo, los cambios por bonos.",
+    0.6
+   ],
+   [
+    "Algunas personas fueron llevadas a juicio, pero muchas ya habían huido del país, entre ellas Torrico, Echenique y Mendiburu. [pause]",
+    1.2
+   ],
+   [
+    "[calm] [serious] Los que tenían vales y bonos protestaron: decían que un vale era como un billete, y que quien lo compró no tenía por qué perder.",
+    0.6
+   ],
+   [
+    "Una de esas peticiones llegó al gobierno en enero de mil ochocientos cincuenta y siete.",
+    0.35
+   ],
+   [
+    "La encabezaban tres tenedores, y el primero de la lista era Hegan, probablemente el mismo del primer cambio. [pause]",
+    1.0
+   ],
+   [
+    "La junta respondía que un vale seguía siendo una deuda del Estado, y que el fraude podía anularlo. [pause]",
+    1.0
+   ],
+   [
+    "[calm] [serious] Los diplomáticos de Gran Bretaña y de Francia respaldaron a los que tenían vales y bonos.",
+    0.35
+   ],
+   [
+    "El general Vivanco se había alzado en armas, y sus barcos amenazaban las islas del guano.",
+    0.35
+   ],
+   [
+    "Barcos de guerra ingleses y franceses estaban listos para intervenir.",
+    0.8
+   ],
+   [
+    "Según Quiroz, aceptar lo que pedían los extranjeros era probablemente lo único que Castilla podía hacer para seguir en el poder. [pause]",
+    1.2
+   ],
+   [
+    "[calm] [serious] En marzo de mil ochocientos cincuenta y siete, Castilla y el Congreso dieron otra ley.",
+    0.35
+   ],
+   [
+    "Restauró todos los acuerdos sobre bonos y cambios que se habían suspendido.",
+    0.35
+   ],
+   [
+    "Quiroz la llama una ley de tabla rasa, porque en los hechos absolvía a los especuladores y funcionarios que se beneficiaron.",
+    2.0
+   ],
+   [
+    "En el papel, sin embargo, dejaba en pie la responsabilidad penal, como anota el historiador César Antonio Ugarte. [pause]",
+    1.2
+   ],
+   [
+    "[calm] [serious] Entonces, ¿cómo se le quita la mancha a una deuda? [pause]",
+    1.0
+   ],
+   [
+    "La junta encontró el fraude.",
+    0.35
+   ],
+   [
+    "Pero los vales ya habían cambiado de manos.",
+    0.35
+   ],
+   [
+    "Buena parte ya eran bonos de Londres.",
+    0.5
+   ],
+   [
+    "Y detrás tenían diplomáticos y barcos de guerra.",
+    0.6
+   ],
+   [
+    "Una ley los volvió a poner en circulación.",
+    2.5
+   ]
+  ],
+  "s06": [
+   [
+    "[calm] [serious] Y la fuga no fue el final.",
+    0.6
+   ],
+   [
+    "Echenique conspiró desde el exilio y regresó a Lima en mil ochocientos sesenta y uno.",
+    0.35
+   ],
+   [
+    "Lo eligieron diputado, y le devolvieron sus propiedades y los sueldos que reclamaba. [pause]",
+    1.0
+   ],
+   [
+    "[calm] [serious] Torrico pasó esos años en París, gastando lo que Quiroz llama su fortuna mal habida.",
+    0.35
+   ],
+   [
+    "En mil ochocientos sesenta y cinco, el presidente Pezet lo nombró ministro plenipotenciario en esa misma ciudad. [pause]",
+    1.0
+   ],
+   [
+    "[calm] [serious] La casa Gibbs, otra de las que vendían el guano del Estado, había prorrogado en secreto su contrato, con un gran adelanto y, probablemente, sobornos.",
+    0.35
+   ],
+   [
+    "Una comisión del segundo gobierno de Castilla la investigó y la dejó sin castigo. [pause]",
+    1.0
+   ],
+   [
+    "[calm] [serious] Entonces, los que huyeron volvieron, y algunos con cargo.",
+    0.35
+   ],
+   [
+    "En mil ochocientos setenta y uno, el comerciante Heinrich Witt volvió sobre esos años en su diario.",
+    0.35
+   ],
+   [
+    "Se engañaban enormemente, escribió, quienes creían que la corrupción había tocado techo con la consolidación.",
+    0.8
+   ],
+   [
+    "Para él, esos delitos nunca habían sido tan descarados como en ese momento.",
+    2.0
+   ]
+  ],
+  "s07": [
+   [
+    "[calm] [serious] Dos nombres sirven para cerrar la cuenta del lavado.",
+    0.8
+   ],
+   [
+    "El primero es Mendiburu.",
+    0.35
+   ],
+   [
+    "Firmó en Londres el contrato más grande, por hasta seis millones de pesos en vales.",
+    0.6
+   ],
+   [
+    "Años después escribió que en Londres solo había recibido una comisión legal.",
+    0.6
+   ],
+   [
+    "Huyó antes de los juicios, y hacia mil ochocientos sesenta estaba entre los amigos de Echenique en el Congreso. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] El segundo es Elías, el que denunció.",
+    0.35
+   ],
+   [
+    "En unos dos años pasó de la cárcel al Ministerio de Hacienda.",
+    0.6
+   ],
+   [
+    "Como ministro, cobró su parte de la indemnización que repartía su propio gobierno.",
+    0.6
+   ],
+   [
+    "Después se opuso a restituir los vales y tuvo que dejar el gabinete.",
+    0.35
+   ],
+   [
+    "Intentó ser presidente, no lo logró y se retiró de la política hasta su muerte. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] Ninguna de las dos actas registra una condena.",
+    0.8
+   ],
+   [
+    "Para Alfonso Quiroz, eso no cierra el caso: la prueba del historiador no es la del juez.",
+    0.35
+   ],
+   [
+    "Trabaja con probabilidades, y la falta de una sentencia no quiere decir que no hubo corrupción.",
+    2.0
+   ]
+  ],
+  "s08": [
+   [
+    "[calm] [serious] ¿Cuánto costó la corrupción de esos años?",
+    0.35
+   ],
+   [
+    "Según la estimación de Quiroz, en la década de mil ochocientos cincuenta costó el doble que en la de mil ochocientos cuarenta.",
+    0.6
+   ],
+   [
+    "Cada año, equivalía a más de la mitad de lo que gastaba el Estado. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] Esa cuenta se puede sacar, en parte, porque este caso dejó papeles.",
+    0.6
+   ],
+   [
+    "Mucha corrupción se hace, justamente, para no dejar huellas en los papeles oficiales.",
+    0.35
+   ],
+   [
+    "Pero Quiroz encontró que igual quedan rastros. [pause]",
+    1.2
+   ],
+   [
+    "[calm] [serious] Y esos papeles muestran que la ley de mil ochocientos cincuenta y siete no cerró nada.",
+    0.35
+   ],
+   [
+    "Según Quiroz, al restituir esa deuda, reforzó una costumbre: compañías extranjeras que compraban a funcionarios para ganar contratos del guano cada vez mayores. [pause]",
+    1.0
+   ],
+   [
+    "[calm] [serious] En mil ochocientos sesenta y nueve, el Perú firmó uno de esos contratos con la casa Dreyfus.",
+    0.35
+   ],
+   [
+    "Para que se ratificara, Dreyfus hizo entrar como accionistas a peruanos interesados en defenderlo. [pause]",
+    1.0
+   ],
+   [
+    "Entre ellos estaba un hermano de Torrico.",
+    0.35
+   ],
+   [
+    "Y estaba Nicanor González, al que Quiroz cuenta entre los que facilitaron el desvío de fondos públicos en los años cincuenta.",
+    0.8
+   ],
+   [
+    "En su libro, lo llama el viejo consolidado. [pause]",
+    2.5
+   ],
+   [
+    "[calm] [serious] Con ese contrato y sus socios de París, Dreyfus llegó a controlar casi como un monopolio el grueso de las finanzas del Perú.",
+    0.8
+   ],
+   [
+    "Esa es la cuenta que sigue.",
+    2.0
+   ]
+  ]
+ }
+}

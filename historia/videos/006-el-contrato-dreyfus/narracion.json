@@ -1,0 +1,662 @@
+{
+ "voz": "sku3dGbfu1taqEDqvHsQ",
+ "nombre": "Joder Jolines",
+ "tipo": "clon de la voz de Gerson",
+ "modelo": "eleven_v4",
+ "voice_settings": {
+  "stability": 0.65,
+  "similarity_boost": 0.8
+ },
+ "respiro_minimo": 1.0,
+ "nota": "Generado por scripts/narracion_desde_guion.py desde guion-v2.md; no se edita a mano. Una toma por escena (scripts/narracion.py, con faster-whisper: scripts/narracion_eleven.py); cada frase es [texto con etiquetas, pausa después en segundos].",
+ "guion": "guion-v2.md",
+ "cortes": {},
+ "colas": {
+  "s00": 3.0,
+  "s01": 3.0,
+  "s02": 3.0,
+  "s03": 3.0,
+  "s04": 3.0,
+  "s05": 2.0,
+  "s06": 3.0,
+  "s07": 3.0,
+  "s08": 4.0
+ },
+ "nota_colas": "Pausa del guion al final de cada escena: no va en la toma, se da en el montaje (cola).",
+ "frases": {
+  "s00": [
+   [
+    "[calm] [serious] Lima, primero de enero de mil ochocientos setenta.",
+    0.4
+   ],
+   [
+    "Henry Meiggs y el gobierno celebran la primera piedra del ferrocarril a La Oroya con un banquete para ochocientos invitados.",
+    0.6
+   ],
+   [
+    "[calm] [serious] Ese ferrocarril llevaba coimas metidas en su precio.",
+    0.5
+   ],
+   [
+    "¿Quién las pagó? [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] Meiggs le contó su secreto a un representante de los acreedores británicos.",
+    0.5
+   ],
+   [
+    "Con cada gobierno, dejaba que las autoridades más altas se vendieran y pusieran su propio precio.",
+    0.8
+   ],
+   [
+    "Después, ese precio lo sumaba al costo de la obra. [pause]",
+    1.2
+   ],
+   [
+    "[calm] [serious] Quiroz recoge un cálculo: Meiggs repartió más de once millones de soles en coimas.",
+    0.6
+   ],
+   [
+    "Once millones, y alguien tuvo que pagarlos. [pause]",
+    1.0
+   ],
+   [
+    "Para saber quién, hay que volver diez años.",
+    3.0
+   ]
+  ],
+  "s01": [
+   [
+    "[calm] [serious] Hacia mil ochocientos sesenta, Lima vive del guano.",
+    0.5
+   ],
+   [
+    "Se abren bancos, las compañías construyen ferrocarriles y los ricos lucen joyas en los bailes.",
+    0.6
+   ],
+   [
+    "Un panfletista de esos años preguntaba, con ironía: «¿no hay esta noche baile en palacio?». [pause]",
+    2.0
+   ],
+   [
+    "[calm] [serious] El guano seguía siendo del Estado.",
+    0.4
+   ],
+   [
+    "Y casi todo lo que daba plata pasaba por las manos del Estado.",
+    0.5
+   ],
+   [
+    "Quiroz ve ahí el defecto de fondo: para hacer negocio, había que cortejar a los que mandaban. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] En mil ochocientos sesenta se dio una ley que parecía un remedio: todo contrato público importante tenía que aprobarlo el Congreso.",
+    0.6
+   ],
+   [
+    "Quiroz advierte el efecto contrario: había más funcionarios que sobornar, y eso pudo aumentar las coimas.",
+    0.6
+   ],
+   [
+    "Y dos años después, el gobierno ya se la saltó.",
+    0.4
+   ],
+   [
+    "El nuevo contrato del guano para Gran Bretaña lo aprobó el ministro de Hacienda, sin pasar por el Congreso. [pause]",
+    2.0
+   ],
+   [
+    "[calm] [serious] Fueron años de deuda cara.",
+    0.4
+   ],
+   [
+    "En mil ochocientos sesenta y cuatro, una flota española tomó las islas de Chincha, las del guano.",
+    0.5
+   ],
+   [
+    "Las casas que vendían el guano le prestaban al gobierno a corto plazo, con intereses que a veces pasaban del treinta por ciento. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] El ministro de Hacienda de esos años era un comerciante y banquero, Manuel Pardo.",
+    0.5
+   ],
+   [
+    "Entre sus reformas volvió la contribución indígena, y en mil ochocientos sesenta y seis Huancané, aquí en Puno, se levantó contra ella. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] Durante su gestión salió a la luz un caso grave.",
+    0.4
+   ],
+   [
+    "Un ministro de Hacienda del gobierno anterior se habría quedado con doscientos mil pesos, con ayuda del tesorero y del cajero.",
+    0.4
+   ],
+   [
+    "Pardo denunció a los tres.",
+    0.6
+   ],
+   [
+    "Guarden ese nombre: Pardo va a volver. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] Entonces, hacia mil ochocientos sesenta y ocho, el Estado tenía guano, deudas caras y una ley que pedía más firmas.",
+    3.0
+   ]
+  ],
+  "s02": [
+   [
+    "[calm] [serious] En agosto de mil ochocientos sesenta y ocho asumió la presidencia el coronel José Balta.",
+    0.5
+   ],
+   [
+    "Su ministro de Hacienda fue Francisco García Calderón, un jurista arequipeño que había escrito un diccionario de las leyes del Perú.",
+    0.6
+   ],
+   [
+    "En ese diccionario, la corrupción era el delito de quien tiene autoridad y sucumbe a la seducción, y también de quien lo corrompe. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] García Calderón quería ordenar las aduanas, controlar el gasto y bajar el déficit.",
+    0.4
+   ],
+   [
+    "Y se oponía a pedir más prestado afuera: la deuda externa venía alcanzando niveles peligrosos. [pause]",
+    1.0
+   ],
+   [
+    "En la Cámara de Diputados ganaba la idea contraria: darle al gobierno poderes amplios para contratar grandes préstamos en el extranjero.",
+    0.5
+   ],
+   [
+    "Esa presión lo llevó a renunciar el veintidós de diciembre. [pause]",
+    2.0
+   ],
+   [
+    "[calm] [serious] Al que lo reemplazó lo recomendó un viejo conocido de esta serie: el general Echenique, el presidente de la consolidación.",
+    0.5
+   ],
+   [
+    "Había vuelto del exilio, y ya lo habían elegido diputado.",
+    0.5
+   ],
+   [
+    "Su recomendado era Nicolás de Piérola, joven y pariente lejano suyo.",
+    0.5
+   ],
+   [
+    "El padre de Piérola había sido ministro de Hacienda de Echenique en los años de la consolidación. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] En sus memorias, Echenique dice que lo recomendó a través de otra persona.",
+    0.4
+   ],
+   [
+    "Para Quiroz no hay duda: Piérola era su asociado muy cercano. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] Entonces, el ministro que frenaba la deuda se fue, y entró el protegido de Echenique.",
+    3.0
+   ]
+  ],
+  "s03": [
+   [
+    "[calm] [serious] Piérola necesitaba plata para el déficit, y la buscó afuera, con el guano como garantía.",
+    0.5
+   ],
+   [
+    "En enero de mil ochocientos sesenta y nueve, el Congreso le dio al gobierno una autorización amplia.",
+    0.5
+   ],
+   [
+    "Se abrió una licitación: varias casas podían ofrecer, y debía ganar la mejor oferta.",
+    0.5
+   ],
+   [
+    "Hubo por lo menos cuatro propuestas. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] Pero el gobierno ya hablaba con una casa de París, Dreyfus Hermanos, desde diciembre del año anterior.",
+    0.6
+   ],
+   [
+    "Y desde mayo, Dreyfus ya le adelantaba dinero al gobierno.",
+    0.4
+   ],
+   [
+    "Las otras tres propuestas todavía no se habían presentado. [pause]",
+    1.0
+   ],
+   [
+    "Por eso Quiroz escribe entre comillas la palabra abierta. [pause]",
+    3.0
+   ],
+   [
+    "[calm] [serious] Dreyfus ofrecía comprarle al Estado dos millones de toneladas de guano a un precio fijo, y adelantarle dinero a cuenta.",
+    0.8
+   ],
+   [
+    "El cinco de julio, en París, el comisionado del gobierno firmó el contrato: era Juan Martín Echenique, el hijo del general.",
+    0.6
+   ],
+   [
+    "Con el contrato iba un acuerdo secreto: la casa que manejaba las finanzas del Perú en Londres se cambiaría por otra que eligiera Dreyfus. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] En el episodio anterior vimos a los peruanos que Dreyfus hizo accionistas para que el contrato se ratificara.",
+    0.5
+   ],
+   [
+    "Se ratificó el diecisiete de agosto, en Lima.",
+    0.4
+   ],
+   [
+    "Dreyfus iba a reemplazar a las casas que vendían el guano en toda Europa.",
+    0.5
+   ],
+   [
+    "Quedó como el que vendía el guano, el que prestaba y el que manejaba las cuentas del Perú afuera. [pause]",
+    2.0
+   ],
+   [
+    "[calm] [serious] Hubo pedidos para anular el contrato.",
+    0.4
+   ],
+   [
+    "Pero eso obligaba a devolverle a Dreyfus todo lo que ya había adelantado, y la caja no tenía con qué.",
+    0.8
+   ],
+   [
+    "Entonces, el adelanto que ya vimos en los años del primer guano funcionó aquí como un candado.",
+    3.0
+   ]
+  ],
+  "s04": [
+   [
+    "[calm] [serious] Los que perdían eran los consignatarios peruanos, los que vendían el guano hasta entonces.",
+    0.4
+   ],
+   [
+    "Ofrecieron igualar la oferta de Dreyfus, con el respaldo de un banco de capitalistas peruanos, el Banco del Perú.",
+    0.5
+   ],
+   [
+    "El gobierno respondió con un decreto: los billetes de ese banco ya no se aceptaban en las oficinas del Estado.",
+    0.4
+   ],
+   [
+    "Y arrestaron a varios de los que se oponían al contrato, entre ellos al gerente del banco. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] Entre octubre y noviembre de mil ochocientos sesenta y nueve, la Corte Suprema declaró que el contrato debía anularse.",
+    0.5
+   ],
+   [
+    "Casi al mismo tiempo, una comisión del Congreso lo declaró inconstitucional. [pause]",
+    1.0
+   ],
+   [
+    "[calm] [serious] El gobierno no acató a la Corte: le pasó la decisión final al Congreso.",
+    0.6
+   ],
+   [
+    "En noviembre de mil ochocientos setenta, la Cámara de Diputados aprobó el contrato: sesenta y tres votos contra treinta y tres.",
+    0.5
+   ],
+   [
+    "Según Quiroz, la campaña de Dreyfus y el soborno de parlamentarios habían inclinado la balanza. [pause]",
+    2.0
+   ],
+   [
+    "[calm] [serious] Heinrich Witt era un comerciante alemán de Lima que también vendía guano.",
+    0.4
+   ],
+   [
+    "Recién ratificado el contrato, anotó en su diario una conversación con un ministro de Balta.",
+    0.5
+   ],
+   [
+    "Los dos coincidieron en la razón por la que habían perdido los consignatarios peruanos: «fundamentalmente porque ellos no habían presentado sobornos lo suficientemente grandes». [pause]",
+    2.0
+   ],
+   [
+    "[calm] [serious] Nadie salió limpio de la pelea.",
+    0.4
+   ],
+   [
+    "El diplomático francés en Lima creía que los jueces de la Corte Suprema habían aceptado sobornos, de Dreyfus o de sus rivales. [pause]",
+    1.0
+   ],
+   [
+    "Entonces, el contrato no ganó por ser la mejor oferta: ganó con los votos del Congreso.",
+    3.0
+   ]
+  ],
+  "s05": [
+   [
+    "[calm] [serious] Mientras se peleaba el guano, empezaba la otra mitad del negocio.",
+    0.5
+   ],
+   [
+    "Volvamos a mil ochocientos sesenta y ocho, ahora por los rieles. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] Ese año, antes de que asumiera Balta, el presidente Pedro Diez Canseco le dio a Henry Meiggs el ferrocarril de Arequipa al puerto de Mollendo.",
+    0.5
+   ],
+   [
+    "Meiggs venía de construir en Chile la línea de Valparaíso a Santiago.",
+    0.5
+   ],
+   [
+    "Con esa fama bastó: no se le pidió otra garantía, y se le pagaría en efectivo por cada milla construida.",
+    0.6
+   ],
+   [
+    "Hay indicios de que Meiggs les regaló al presidente y a su primer ministro una letra de cambio por cien mil pesos a cada uno.",
+    0.4
+   ],
+   [
+    "Después, supuestamente, se las devolvieron. [pause]",
+    2.0
+   ],
+   [
+    "[calm] [serious] En enero de mil ochocientos sesenta y nueve, el Congreso autorizó pagar los ferrocarriles con bonos del Estado.",
+    0.4
+   ],
+   [
+    "Esos bonos rendían un seis por ciento de interés.",
+    0.5
+   ],
+   [
+    "Desde entonces, al contratista se le pagaba sobre todo con papeles de deuda, y él buscaba venderlos afuera. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] Un empresario peruano, Manuel Argumaniz, compitió con Meiggs por un ferrocarril a Jauja, y perdió.",
+    0.5
+   ],
+   [
+    "En sus memorias escribió que Meiggs se llevó el contrato «derramando el oro hasta a los porteros del Ministerio». [pause]",
+    2.0
+   ],
+   [
+    "[calm] [serious] Meiggs llevaba la cuenta de sus coimas en unos cuadernos que se volvieron leyenda: verdes o rojos, dice Quiroz.",
+    0.6
+   ],
+   [
+    "Lo conocían como el hombre más generoso del Perú. [pause]",
+    3.0
+   ],
+   [
+    "[calm] [serious] Ese era el secreto de Meiggs, el mismo con el que consiguió la línea de Arequipa a Puno, la que sube hasta esta meseta.",
+    0.6
+   ],
+   [
+    "Las autoridades ponían su precio, y Meiggs lo sumaba al costo de la obra.",
+    0.6
+   ],
+   [
+    "Entre mil ochocientos sesenta y ocho y mil ochocientos setenta y uno, el Estado le dio siete líneas por ciento veinte millones de soles.",
+    0.6
+   ],
+   [
+    "De cada diez soles de ese precio, casi uno era coima.",
+    0.6
+   ],
+   [
+    "Entonces, ese precio lo pagaba el Estado.",
+    2.0
+   ]
+  ],
+  "s06": [
+   [
+    "[calm] [serious] Detrás de Meiggs vinieron otros.",
+    0.4
+   ],
+   [
+    "El ferrocarril de Chimbote a Huaraz se propuso por veintiún millones de soles.",
+    0.4
+   ],
+   [
+    "Meiggs entró al negocio comprando la parte de algunos socios, y pagó coimas a parientes de las principales autoridades.",
+    0.4
+   ],
+   [
+    "El precio aprobado subió a veinticuatro millones. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] El muelle del Callao fue para los hermanos Bergman, cuñados de Dreyfus.",
+    0.4
+   ],
+   [
+    "Según Quiroz, habrían sobornado a un ministro para conseguirlo.",
+    0.4
+   ],
+   [
+    "En mil ochocientos setenta y cuatro le vendieron la concesión a una casa financiera de París. [pause]",
+    1.0
+   ],
+   [
+    "Y en Lima, los hijos de Echenique y un hermano de Piérola dirigían una empresa constructora favorecida con obras públicas. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] Quiroz dice que la mayoría de estas obras no se terminaban, o ni siquiera comenzaban.",
+    0.5
+   ],
+   [
+    "Pero se anunciaban como la varita mágica que iba a traer la riqueza. [pause]",
+    2.0
+   ],
+   [
+    "[calm] [serious] Todo esto se pagaba con más deuda.",
+    0.5
+   ],
+   [
+    "En mayo de mil ochocientos setenta, el gobierno le encargó a Dreyfus un préstamo de doce millones de libras esterlinas.",
+    0.5
+   ],
+   [
+    "A fines de mil ochocientos setenta y uno vino otro, también con Dreyfus, tres veces más grande. [pause]",
+    1.0
+   ],
+   [
+    "Entonces, las obras se pagaban con deuda, y la deuda vieja, con deuda nueva. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] El primero de enero de mil ochocientos setenta y uno, Witt escribió en su diario cómo iba a terminar esto.",
+    0.4
+   ],
+   [
+    "Se iba a seguir pidiendo prestado hasta que ningún capitalista de Europa quisiera bonos peruanos.",
+    0.5
+   ],
+   [
+    "¿Y entonces qué se iba a hacer?",
+    0.6
+   ],
+   [
+    "«No pagarle a nadie».",
+    3.0
+   ]
+  ],
+  "s07": [
+   [
+    "[calm] [serious] En mil ochocientos setenta y dos volvió Manuel Pardo: ganó las elecciones con un partido nuevo, el Partido Civil.",
+    0.5
+   ],
+   [
+    "Antes de que asumiera, unos coroneles, los hermanos Gutiérrez, dieron un golpe y mataron al presidente Balta. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] Pardo asumió en agosto, y en su primer mensaje al Congreso dijo lo que había encontrado.",
+    0.4
+   ],
+   [
+    "Todo lo que entraba por el guano ya estaba comprometido para pagar la deuda externa. [pause]",
+    1.0
+   ],
+   [
+    "Dos años después, un periódico lo dijo así: los partidarios de Dreyfus habían comprometido el crédito del país para toda una generación.",
+    0.4
+   ],
+   [
+    "Y habían construido ferrocarriles «a la luna». [pause]",
+    2.0
+   ],
+   [
+    "[calm] [serious] El Congreso discutió acusaciones contra varios ministros de Balta, pero no juntó una mayoría para castigar a nadie.",
+    0.5
+   ],
+   [
+    "Piérola se defendió ante un Congreso que no logró probar de manera convincente su corrupción.",
+    0.6
+   ],
+   [
+    "El historiador Jorge Basadre lo defendió: para él, el contrato Dreyfus liberó las finanzas del país de los capitalistas de Lima.",
+    0.4
+   ],
+   [
+    "Quiroz no está de acuerdo. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] Piérola pasó a conspirar contra el gobierno de Pardo.",
+    0.4
+   ],
+   [
+    "Según Quiroz, Dreyfus esperaba una excelente retribución si Piérola llegaba al poder. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] Pardo no pudo soltarse de Dreyfus de golpe.",
+    0.4
+   ],
+   [
+    "Había que pagar la deuda, y unos veinte mil trabajadores seguían en las obras de los ferrocarriles.",
+    0.5
+   ],
+   [
+    "En mil ochocientos setenta y seis, el guano pasó a otra compañía.",
+    0.4
+   ],
+   [
+    "Dreyfus llevó su pelea con el gobierno a los tribunales de Londres y de París.",
+    0.4
+   ],
+   [
+    "En la práctica, el Perú dejó de pagar su deuda externa. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] A Pardo lo asesinaron en los años siguientes, a la entrada del Congreso.",
+    0.6
+   ],
+   [
+    "Y en enero de mil ochocientos setenta y nueve, la compañía del guano dejó de pagar la deuda externa.",
+    0.4
+   ],
+   [
+    "En la práctica, era la segunda vez en tres años. [pause]",
+    1.0
+   ],
+   [
+    "Entonces, nadie fue castigado, y en tres años la deuda externa dejó de pagarse dos veces.",
+    0.8
+   ],
+   [
+    "Ese mismo año empezó la guerra con Chile.",
+    3.0
+   ]
+  ],
+  "s08": [
+   [
+    "[calm] [serious] Quiroz le sacó la cuenta a esta época.",
+    0.5
+   ],
+   [
+    "En la década de mil ochocientos setenta, la corrupción le costó al Perú unos ciento ocho millones de soles.",
+    0.4
+   ],
+   [
+    "Es un estimado, y es el más alto de todo el siglo diecinueve.",
+    0.5
+   ],
+   [
+    "En esa cuenta, Quiroz suma también la inversión que se dejó de hacer por la corrupción: casi un tercio de los ciento ocho millones. [pause]",
+    1.0
+   ],
+   [
+    "En la década de la consolidación, la de mil ochocientos cincuenta, habían sido cincuenta millones. [pause]",
+    2.0
+   ],
+   [
+    "[calm] [serious] Pero si se la compara con lo que gastaba el Estado, la década de mil ochocientos setenta parece la menos corrupta del siglo.",
+    0.5
+   ],
+   [
+    "Por cada cien soles que gastaba el Estado, la corrupción costaba unos veinte.",
+    0.4
+   ],
+   [
+    "En la década de la consolidación, costaba sesenta y tres. [pause]",
+    1.0
+   ],
+   [
+    "Es que el Estado gastaba casi siete veces más que entonces, con la plata del guano y de los préstamos.",
+    0.5
+   ],
+   [
+    "Y un costo grande, al lado de un gasto enorme, se ve chico. [pause]",
+    2.0
+   ],
+   [
+    "[calm] [serious] Entonces, ¿quién pagó las coimas de los ferrocarriles?",
+    0.6
+   ],
+   [
+    "Las pagó el público, con la plata de todos.",
+    0.4
+   ],
+   [
+    "Iban dentro del precio de cada obra, y ese precio se pagó con bonos y con un guano que ya estaba vendido por adelantado. [pause]",
+    2.5
+   ],
+   [
+    "[calm] [serious] Años después, un parlamentario liberal, José María Quimper, escribió el epitafio de esa época.",
+    0.5
+   ],
+   [
+    "«El Perú dejó de ser una nación de ciudadanos y se convirtió en una sociedad de mercaderes». [pause]",
+    3.0
+   ],
+   [
+    "[calm] [serious] Cuando empezó la guerra, el guano estaba comprometido y el crédito, roto.",
+    0.5
+   ],
+   [
+    "Y uno de los hombres que más había hecho por el contrato Dreyfus estaba por llegar al poder.",
+    0.5
+   ],
+   [
+    "Nicolás de Piérola.",
+    4.0
+   ]
+  ]
+ }
+}
