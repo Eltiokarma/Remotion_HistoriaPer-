@@ -6,7 +6,6 @@
 
 - **Miniaturas con verbo y tres cifras (Estructura, Animación): ACEPTO.**
   - Les sumo una frase con lo que afirma la miniatura.
-  - Las cifras sirven para medir la claridad y la frase, la pertinencia.
 - **De 8 a 12 viñetas (Plataforma) y 6 conceptos para el momento difícil (Estructura): ACEPTO las dos.**
   - Los 6 conceptos van solo para el cuadro 0, el proceso y el golpe.
 - **Voz de ElevenLabs desde el animatic (Sonido, Animación, Enseñar, Plataforma, Dirección): ACEPTO.**
@@ -18,7 +17,6 @@
 - **`biblia.md` o `tablero.json`: AJUSTO a un solo `biblia.json`.**
   - Lleva una cabecera con la intención y una fila por beat.
   - El `.md` se genera desde el JSON.
-  - Cada silla escribe solo sus columnas y el animatic lo lee.
 - **Karma ve la biblia y 3 miniaturas en la vuelta 0: ACEPTO.**
   - Le sumo una pieza de tinta junto a su lámina de R2, una sola vez por serie y antes del primer cuadro de estilo, para que diga si parece del mismo libro.
 - **Prueba con 3 personas (Plataforma, Enseñar): ACEPTO, con un ajuste.**
@@ -27,7 +25,6 @@
 - **En cada puerta decide Dirección y en las aprobaciones, Karma: ACEPTO.**
   - Pido derecho a devolver la pieza a la vuelta 1 si la composición afirma algo distinto del guion. Lo pido con una frase que diga qué se ve.
 - **Guion abierto hasta la vuelta 3 (Estructura): ACEPTO.**
-  - Lo que la imagen ya dice, la voz no tiene que decirlo.
 
 ## Choques que resuelvo
 
