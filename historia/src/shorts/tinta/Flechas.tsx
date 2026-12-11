@@ -42,6 +42,9 @@ const curva = (p0: Pt, p1: Pt, sagita: number) => {
   return { d: `M${p0.x} ${p0.y} Q ${c.x} ${c.y} ${p1.x} ${p1.y}`, largo, en, pts };
 };
 
+/** Los puntos de la curva de una flecha (96 tramos): para que otra pieza (el caudal) corra sobre el mismo eje. */
+export const puntosCurva = (desde: Pt, hasta: Pt, sagita = 0): Pt[] => curva(desde, hasta, sagita).pts;
+
 type Props = {
   id: string;
   desde: Pt;
@@ -52,6 +55,10 @@ type Props = {
   k: number;
   /** color del contorno (rastro: #5f666c) */
   color?: string;
+  /** multiplica los grosores (dentro de un mundo con zoom: 1 / escala, para que el trazo quede de 6 px en pantalla) */
+  escala?: number;
+  /** tamaño del lienzo en el que se dibuja (por defecto, la pantalla 1080 × 1920; en un mundo, el del mundo) */
+  lienzo?: { w: number; h: number };
 };
 
 const Punta: React.FC<{ p: Pt; ang: number; largo: number; ancho: number; relleno: string; color: string; grosor: number }> = ({ p, ang, largo, ancho, relleno, color, grosor }) => (
@@ -61,39 +68,43 @@ const Punta: React.FC<{ p: Pt; ang: number; largo: number; ancho: number; rellen
 );
 
 /** Flujo: flecha hueca (cinta de 18 px de papel con contorno ocre de 6 px y punta hueca). */
-export const FlechaFlujo: React.FC<Props & { anchoCinta?: number }> = ({ id, desde, hasta, sagita = 0, k, color = TINTA.ocre, anchoCinta = 18 }) => {
+export const FlechaFlujo: React.FC<Props & { anchoCinta?: number; punteada?: boolean }> = ({ id, desde, hasta, sagita = 0, k, color = TINTA.ocre, anchoCinta: cinta = 18, escala: e = 1, lienzo = { w: 1080, h: 1920 }, punteada = false }) => {
   if (k <= 0.01) return null;
   const cv = curva(desde, hasta, sagita);
-  const punta = { largo: 26, ancho: anchoCinta + 22 };
+  const anchoCinta = cinta * e;
+  const punta = { largo: 26 * e, ancho: anchoCinta + 22 * e };
   const tip = cv.en(k);
   // la cinta llega a la base de la punta
   const base = Math.max(0, k * cv.largo - punta.largo + 4);
   return (
-    <svg width={1080} height={1920} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible', pointerEvents: 'none' }}>
+    <svg width={lienzo.w} height={lienzo.h} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible', pointerEvents: 'none' }}>
       <defs>
-        <mask id={`${id}-m`} maskUnits="userSpaceOnUse" x={0} y={0} width={1080} height={1920}>
-          <path d={cv.d} fill="none" stroke="#fff" strokeWidth={anchoCinta + 22} strokeLinecap="butt" strokeDasharray={`${base} ${cv.largo + 10}`} />
+        <mask id={`${id}-m`} maskUnits="userSpaceOnUse" x={-200} y={-200} width={lienzo.w + 400} height={lienzo.h + 400}>
+          <path d={cv.d} fill="none" stroke="#fff" strokeWidth={anchoCinta + 22 * e} strokeLinecap="butt" strokeDasharray={`${base} ${cv.largo + 10}`} />
         </mask>
       </defs>
       <g mask={`url(#${id}-m)`}>
-        <path d={cv.d} fill="none" stroke={color} strokeWidth={anchoCinta + 12} strokeLinecap="butt" />
+        <path d={cv.d} fill="none" stroke={color} strokeWidth={anchoCinta + 12 * e} strokeLinecap="butt" />
         <path d={cv.d} fill="none" stroke={TINTA.papel} strokeWidth={anchoCinta} strokeLinecap="butt" />
+        {/* lo que no pasó: la cinta cortada a trechos (la flecha prohibida) */}
+        {punteada ? <path d={cv.d} fill="none" stroke={TINTA.papel} strokeWidth={anchoCinta + 14 * e} strokeLinecap="butt" strokeDasharray={`${10 * e} ${16 * e}`} strokeDashoffset={-14 * e} /> : null}
       </g>
       {/* el arranque cerrado: la cinta sale de un borde, no de la nada */}
       {(() => {
         const a = cv.en(0);
-        return <g transform={`translate(${a.p.x} ${a.p.y}) rotate(${(a.ang * 180) / Math.PI})`}><line x1={0} x2={0} y1={-(anchoCinta + 12) / 2} y2={(anchoCinta + 12) / 2} stroke={color} strokeWidth={6} /></g>;
+        return <g transform={`translate(${a.p.x} ${a.p.y}) rotate(${(a.ang * 180) / Math.PI})`}><line x1={0} x2={0} y1={-(anchoCinta + 12 * e) / 2} y2={(anchoCinta + 12 * e) / 2} stroke={color} strokeWidth={6 * e} /></g>;
       })()}
-      <Punta p={tip.p} ang={tip.ang} largo={punta.largo} ancho={punta.ancho} relleno={TINTA.papel} color={color} grosor={6} />
+      <Punta p={tip.p} ang={tip.ang} largo={punta.largo} ancho={punta.ancho} relleno={TINTA.papel} color={color} grosor={6 * e} />
     </svg>
   );
 };
 
 /** Despojo: flecha dentada (diente de sierra a lo largo de la curva), #5a1f38 de 6 px, con punta llena. */
-export const FlechaDespojo: React.FC<Props & { diente?: number; alto?: number }> = ({ id, desde, hasta, sagita = 0, k, color = TINTA.despojo, diente = 16, alto = 9 }) => {
+export const FlechaDespojo: React.FC<Props & { diente?: number; alto?: number }> = ({ id, desde, hasta, sagita = 0, k, color = TINTA.despojo, diente: d0 = 16, alto: a0 = 9, escala: e = 1, lienzo = { w: 1080, h: 1920 } }) => {
   if (k <= 0.01) return null;
   const cv = curva(desde, hasta, sagita);
-  const punta = { largo: 30, ancho: 30 };
+  const diente = d0 * e, alto = a0 * e;
+  const punta = { largo: 30 * e, ancho: 30 * e };
   const util = Math.max(0, cv.largo - punta.largo);
   const n = Math.max(2, Math.round(util / diente));
   const dientes: string[] = [];
@@ -105,14 +116,14 @@ export const FlechaDespojo: React.FC<Props & { diente?: number; alto?: number }>
   const tip = cv.en(k);
   const base = Math.max(0, k * cv.largo - punta.largo + 2);
   return (
-    <svg width={1080} height={1920} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible', pointerEvents: 'none' }}>
+    <svg width={lienzo.w} height={lienzo.h} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible', pointerEvents: 'none' }}>
       <defs>
-        <mask id={`${id}-m`} maskUnits="userSpaceOnUse" x={0} y={0} width={1080} height={1920}>
-          <path d={cv.d} fill="none" stroke="#fff" strokeWidth={alto * 2 + 22} strokeLinecap="butt" strokeDasharray={`${base} ${cv.largo + 10}`} />
+        <mask id={`${id}-m`} maskUnits="userSpaceOnUse" x={-200} y={-200} width={lienzo.w + 400} height={lienzo.h + 400}>
+          <path d={cv.d} fill="none" stroke="#fff" strokeWidth={alto * 2 + 22 * e} strokeLinecap="butt" strokeDasharray={`${base} ${cv.largo + 10}`} />
         </mask>
       </defs>
-      <path d={dientes.join(' ')} fill="none" stroke={color} strokeWidth={6} strokeLinejoin="miter" strokeLinecap="round" mask={`url(#${id}-m)`} />
-      <Punta p={tip.p} ang={tip.ang} largo={punta.largo} ancho={punta.ancho} relleno={color} color={color} grosor={4} />
+      <path d={dientes.join(' ')} fill="none" stroke={color} strokeWidth={6 * e} strokeLinejoin="miter" strokeLinecap="round" mask={`url(#${id}-m)`} />
+      <Punta p={tip.p} ang={tip.ang} largo={punta.largo} ancho={punta.ancho} relleno={color} color={color} grosor={4 * e} />
     </svg>
   );
 };

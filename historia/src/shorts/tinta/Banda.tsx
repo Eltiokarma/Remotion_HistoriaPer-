@@ -33,21 +33,25 @@ export const Banda: React.FC<{ data: FojaData }> = ({ data }) => {
   const fps = data.fps;
   // actividad de la voz (cuadros), con rampas: el ambiente baja antes de la palabra y vuelve despacio
   const tramos = data.voz.map((v) => ({ d: v.en_c + 3, h: v.en_c + (v.recorte_hasta - v.recorte_desde) * fps - 3 }));
-  const habla = (c: number) => {
+  const habla = (c: number, suelta = 24) => {
     let m = 0;
     for (const v of tramos) {
-      if (c >= v.d - 7 && c <= v.h + 24) m = Math.max(m, Math.min(tramo(c, v.d - 7, 7), 1 - tramo(c, v.h, 24)));
+      if (c >= v.d - 7 && c <= v.h + suelta) m = Math.max(m, Math.min(tramo(c, v.d - 7, 7), 1 - tramo(c, v.h, suelta)));
     }
     return m;
   };
+  const master = db(data.master_db ?? 0);
   return (
     <>
       {data.voz.map((v) => {
-        const largo = Math.round((v.recorte_hasta - v.recorte_desde) * fps);
+        // recortes en cuadros fraccionarios: el borde cae en el segundo medido, no redondeado a 33 ms
+        const desde = v.recorte_desde * fps;
+        const largo = (v.recorte_hasta - v.recorte_desde) * fps;
+        const entra = v.entra_c ?? FADE_VOZ, sale = v.sale_c ?? FADE_VOZ_SALE;
         return (
-          <Sequence key={v.id} from={v.en_c} durationInFrames={largo} layout="none" name={`voz ${v.id}`}>
-            <Audio src={staticFile(v.src)} trimBefore={Math.round(v.recorte_desde * fps)} trimAfter={Math.round(v.recorte_desde * fps) + largo}
-              volume={(f) => db(v.ganancia_db ?? 0) * Math.max(0, Math.min(1, f / FADE_VOZ, (largo - f) / FADE_VOZ_SALE))} />
+          <Sequence key={v.id} from={v.en_c} durationInFrames={Math.ceil(largo)} layout="none" name={`voz ${v.id}`}>
+            <Audio src={staticFile(v.src)} trimBefore={desde} trimAfter={desde + largo}
+              volume={(f) => master * db(v.ganancia_db ?? 0) * Math.max(0, Math.min(1, entra ? f / entra : 1, sale ? (largo - f) / sale : 1))} />
           </Sequence>
         );
       })}
@@ -60,7 +64,7 @@ export const Banda: React.FC<{ data: FojaData }> = ({ data }) => {
               volume={(f) => {
                 const c = m.en_c + f;
                 const bordes = Math.min(1, m.entra_c ? f / m.entra_c : 1, m.sale_c ? (largo - f) / m.sale_c : 1);
-                return escalon(Math.max(0, db(m.ganancia_db + nivel(data.nivel_musica, c)) * bordes));
+                return escalon(Math.max(0, master * db(m.ganancia_db + nivel(data.nivel_musica, c)) * bordes));
               }} />
           </Sequence>
         );
@@ -70,7 +74,7 @@ export const Banda: React.FC<{ data: FojaData }> = ({ data }) => {
         const largo = Math.max(2, Math.min(data.duracion_c - s.c, s.dura_c ?? data.duracion_c));
         return (
           <Sequence key={`s${i}`} from={s.c} durationInFrames={largo} layout="none" name={`sfx ${s.nombre}`}>
-            <Audio src={rutaSfx(s.nombre)} volume={(f) => db(s.db) * Math.max(0, Math.min(1, f / 2, (largo - f) / 6))} />
+            <Audio src={rutaSfx(s.nombre)} volume={(f) => master * db(s.db) * Math.max(0, Math.min(1, f / 2, (largo - f) / 6))} />
           </Sequence>
         );
       })}
@@ -82,7 +86,7 @@ export const Banda: React.FC<{ data: FojaData }> = ({ data }) => {
           <Sequence key={a.nombre} from={desde} durationInFrames={Math.max(1, hasta - desde)} layout="none" name={`ambiente ${a.nombre}`}>
             <Audio src={rutaAmbiente(a.nombre)} loop volume={(f) => {
               const c = desde + f;
-              return escalon(Math.max(0, db(nivel(a.puntos, c)) * (1 - (1 - db(a.duck_db)) * habla(c))));
+              return escalon(Math.max(0, master * db(nivel(a.puntos, c)) * (1 - (1 - db(a.duck_db)) * habla(c, a.suelta_c))));
             }} />
           </Sequence>
         );
