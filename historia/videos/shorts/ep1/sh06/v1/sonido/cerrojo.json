@@ -1,0 +1,22 @@
+{
+ "fuente": "public/compartido/audio/sfx/higgsfield/27-reja-cierra.mp3 (biblioteca del repo; catálogo Epidemic Sound d98a53eb-dc71-4ca6-b057-69ea226ac947, según videos/005-la-plata-y-el-mercurio/recursos_sonido_2026-12-03.md)",
+ "recorte_s": [
+  0.945,
+  1.195
+ ],
+ "fundido_entrada_ms": 2,
+ "fundido_salida_ms": 100,
+ "cola": "ninguna: se corta 0,24 s después del golpe del pestillo, antes del zumbido de las barras",
+ "transitorio_en_recorte_s": 0.008,
+ "colocado_en_s": {
+  "cierra_presos": 6.92,
+  "abre_libres": 14.72
+ },
+ "mismo_sonido_las_dos_veces": true,
+ "M_max_LUFS_cerrojo": -37.0,
+ "M_max_LUFS_voz_en_H1": -24.0,
+ "diferencia_dB": 13.0,
+ "M_max_voz_en_presos": -16.6,
+ "M_max_voz_en_libres": -21.5,
+ "ganancia_dB": -20.6
+}
