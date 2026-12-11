@@ -14,6 +14,20 @@ El trabajo avanza por **vueltas sobre una sola pieza**, no por fases.
 - **Dirección** cierra cada vuelta con una pregunta de puerta.
 - **Karma** aprueba mientras corregir todavía es barato.
 
+## Regla de Karma: cada short es un chisme aparte (2026-12-11)
+
+> «Cada TikTok es un chisme aparte… Cada TikTok, aunque sea episódico, tiene que poder mantenerse por su cuenta… una persona
+> puede empezar en el short número 6 y si no tiene el contexto anterior… se va a asquear… Además de mantener la coherencia en
+> todos los shorts.»
+
+- **Se sostiene solo.** Quien llega desde videos aleatorios entiende dónde está parado (año, lugar, quién) sin haber visto los
+  anteriores. Ningún short da por sabido algo que solo cuenta otro short.
+- **Historia completa.** Cada short tiene principio, conflicto y cierre: no termina cortado ni manda a «la próxima parte».
+- **Coherencia de serie, sin dependencia.** El orden cronológico y los recursos que se repiten sirven al que ve varios; al
+  que ve uno solo no le estorban.
+- **Cómo se comprueba.** En V0 cada tarjeta declara su anclaje (qué contexto mínimo da y en qué segundo). En la prueba de
+  Karma (V2) se ve el short **suelto**, sin los anteriores, y la pregunta es: «¿sé dónde estoy y me quedo hasta el final?»
+
 ## 1. Los artefactos
 
 Todo vive en `historia/videos/shorts/<serie>/<short>/`, por ejemplo `shorts/ep1/sh06/`.
