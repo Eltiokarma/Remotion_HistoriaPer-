@@ -89,7 +89,7 @@ export const SombraContacto: React.FC<{ id: string; x0: number; x1: number; y: n
 
 /** Muestra de los tres grosores, para la hoja de estilo. */
 export const GROSORES = [
-  { nombre: 'silueta', px: GROSOR.silueta, nota: '6 del lado de la luz · 10 del lado de la sombra' },
+  { nombre: 'silueta', px: GROSOR.silueta, nota: '6 hacia la luz · 10 hacia la sombra' },
   { nombre: 'arista', px: GROSOR.arista, nota: 'bordes de cara, pliegues, interiores' },
-  { nombre: 'achurado', px: GROSOR.achurado, nota: 'achurado y punteado: nunca carga la lectura' },
+  { nombre: 'achurado', px: GROSOR.achurado, nota: 'achurado y punteado, nunca la lectura' },
 ] as const;

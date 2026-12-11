@@ -32,10 +32,10 @@ const construir = (semilla: number): Geo => {
   // bultos: ruido por nodo suavizado con sus vecinos (escalones, no dientes)
   const crudo = base.map(() => r.rango(-1, 1));
   const n = crudo.length;
-  const suave = crudo.map((_, i) => (crudo[(i - 2 + n) % n] + 2 * crudo[(i - 1 + n) % n] + 3 * crudo[i] + 2 * crudo[(i + 1) % n] + crudo[(i + 2) % n]) / 9);
+  const suave = crudo.map((_, i) => (crudo[(i - 1 + n) % n] + 2 * crudo[i] + crudo[(i + 1) % n]) / 4);
   const poli: Pt[] = base.map(([x, y], i) => {
     const nx = x - cx, ny = y - cy, l = Math.hypot(nx, ny) || 1;
-    const a = W * 0.11 * suave[i] * (y < H * 0.97 ? 1 : 0.3); // la base apoya: casi sin bultos
+    const a = W * 0.06 * suave[i] * (y < H * 0.97 ? 1 : 0.3); // la base apoya: casi sin bultos
     return [x + (nx / l) * a, y + (ny / l) * a];
   });
   // poros: tamaños de cola larga (Pareto), lejos del borde y entre sí
@@ -64,8 +64,8 @@ const construir = (semilla: number): Geo => {
 /** Copia de la silueta corrida hacia la luz y achicada: lo que deja ver de la de abajo es la cara que gira. */
 const hacia = (dx: number, dy: number, s: number) =>
   `translate(${dx * W} ${dy * H}) translate(${W / 2} ${H * 0.6}) scale(${s}) translate(${-W / 2} ${-H * 0.6})`;
-const T_MEDIO = hacia(-0.06, -0.035, 0.98);
-const T_LUZ = hacia(-0.15, -0.08, 0.86);
+const T_MEDIO = hacia(-0.07, -0.02, 0.985);
+const T_LUZ = hacia(-0.17, -0.045, 0.88);
 
 export const PinaTinta: React.FC<{
   id: string;
@@ -79,7 +79,7 @@ export const PinaTinta: React.FC<{
   const alto = (ancho * VB.h) / VB.w;
   const arcos = Array.from({ length: 40 }, (_, i) => {
     const y = H * 0.02 + i * 12.5;
-    return `M-10 ${y}Q${W / 2} ${y + W * 0.16} ${W + 10} ${y}`;
+    return `M-10 ${y}Q${W / 2} ${y + W * 0.1} ${W + 10} ${y}`;
   }).join('');
   const diagonales = Array.from({ length: 70 }, (_, i) => {
     const x = -H + i * 13;

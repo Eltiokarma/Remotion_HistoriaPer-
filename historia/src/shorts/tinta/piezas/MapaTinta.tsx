@@ -22,7 +22,7 @@ const TIERRA = feature(topo, topo.objects.land) as unknown as FeatureCollection<
 export type LugarTinta = { nombre: string; lon: number; lat: number; principal?: boolean; lado?: 'izq' | 'der' };
 
 /** Encuadre por defecto [oeste, sur, este, norte]: Lima y Huancavelica cerca del centro, sin el mar vacío del norte. */
-export const ENCUADRE_PERU: [number, number, number, number] = [-81, -20, -68, -4];
+export const ENCUADRE_PERU: [number, number, number, number] = [-82.5, -20, -69.5, -4];
 
 export const MapaTinta: React.FC<{
   id: string;
@@ -40,26 +40,38 @@ export const MapaTinta: React.FC<{
     const p = geoMercator().scale(k).translate([0, 0]).center([0, 0]);
     const [x0, y0] = p([o, n]) ?? [0, 0];
     p.translate([-x0, -y0]).clipExtent([[-60, -60], [w + 60, h + 60]]);
-    return { d: geoPath(p)(TIERRA) ?? '', proy: p };
+    // solo los polígonos que tocan el encuadre: con la Antártida (u otro anillo lejano) el recorte de d3 invierte el
+    // relleno y la tierra tapa el mar (comprobado en el primer cuadro)
+    const [, s, , ] = encuadre;
+    const cerca = TIERRA.features[0].geometry.coordinates.filter((poli) => poli[0].some(([lon, lat]) =>
+      lon > o - 6 && lon < e + 6 && lat > s - 6 && lat < n + 6));
+    const geo: MultiPolygon = { type: 'MultiPolygon', coordinates: cerca };
+    return { d: geoPath(p)(geo) ?? '', proy: p };
   }, [encuadre, w, h]);
   const mar = Array.from({ length: Math.ceil(h / 10) + 1 }, (_, i) => `M0 ${i * 10 + 4}H${w}`).join('');
-  // líneas de agua: anillos a 13 y 24 px de la costa (trazos anchos del valor sombra tapados por trazos de papel)
-  const anillos: [number, string][] = [[64, TINTA.papel], [50, TINTA.medio], [46, TINTA.papel], [28, TINTA.medio], [24, TINTA.papel]];
+  // líneas de agua: anillos a 12 y 23 px de la costa (trazos anchos del valor sombra tapados por trazos de papel)
+  const anillos: [number, string][] = [[64, TINTA.papel], [50, TINTA.sombra], [45, TINTA.papel], [28, TINTA.sombra], [23, TINTA.papel]];
   const tam = REJILLA.cuerpos.rotulo;
   return (
     <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} role="img" aria-label="mapa de la costa del Perú">
       <defs>
         <DefsPluma id={id} />
         <clipPath id={`${id}-caja`}><rect width={w} height={h} /></clipPath>
+        <clipPath id={`${id}-tierra`}><path d={d} /></clipPath>
+        <filter id={`${id}-banda`} x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation={6} /></filter>
       </defs>
       <g clipPath={`url(#${id}-caja)`}>
         <rect width={w} height={h} fill={TINTA.papel} />
         <g filter={`url(#${id}-pluma)`}>
-          <path d={mar} stroke={TINTA.medio} strokeWidth={GROSOR.achurado} />
+          <path d={mar} stroke={TINTA.sombra} strokeWidth={GROSOR.achurado} />
           {anillos.map(([ancho, color], i) => (
             <path key={i} d={d} fill="none" stroke={color} strokeWidth={ancho} strokeLinejoin="round" />
           ))}
-          <path d={d} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={GROSOR.arista + 2} strokeLinejoin="round" />
+          <path d={d} fill={TINTA.luz} />
+          {/* banda de costa dentro de la tierra, en medio, que se funde hacia adentro: el borde oscuro de la lámina */}
+          <path d={d} fill="none" stroke={TINTA.medio} strokeWidth={30} strokeLinejoin="round" clipPath={`url(#${id}-tierra)`}
+            filter={`url(#${id}-banda)`} opacity={0.75} />
+          <path d={d} fill="none" stroke={TINTA.tinta} strokeWidth={GROSOR.arista + 2} strokeLinejoin="round" />
         </g>
         {lugares.map((l) => {
           const [x, y] = proy([l.lon, l.lat]) ?? [0, 0];
@@ -77,6 +89,9 @@ export const MapaTinta: React.FC<{
             </g>
           );
         })}
+        {atribucion && (
+          <rect x={w - 24 - 720} y={h - 74 - 44} width={736} height={108} rx={6} fill={TINTA.papel} opacity={0.92} />
+        )}
         {atribucion && (
           <text x={w - 24} y={h - 74} textAnchor="end" fontFamily={fuente.libro} fontSize={REJILLA.cuerpos.cita} fill={TINTA.sombra}
             stroke={TINTA.papel} strokeWidth={10} strokeLinejoin="round" paintOrder="stroke">

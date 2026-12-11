@@ -78,7 +78,7 @@ Notación: `s02·f0–f11` = `ep1·s02·f0` a `ep1·s02·f11`, todas, en orden.
 
 ### U9 · La cuenta de la colonia
 - **Idea:** Quiroz suma lo desviado y lo compara: en la década de 1750, ~2 millones de pesos al año, más de la mitad del gasto del gobierno y 4 de cada 100 pesos del PBI.
-- **Abre / responde:** `s09·f6` «¿Eso es mucho o poco?» → depende de contra qué se mida (gasto 3,5 M; PBI 48 M).
+- **Abre / responde:** `s09·f6` «¿Eso es mucho o poco?» → depende de contra qué se mida (gasto 3,4 M; PBI 48 M; cuadro 1.2, p. 125).
 - **Escena fuerte:** los mismos dos millones, dos medidas distintas (`s09·f14`); «por cada diez pesos que gastaba el gobierno, lo desviado equivalía a casi seis» (`s09·f10`).
 - **Frases:** `s09·f0–f16` (17, **86,2 s**). Con su arranque `s08·f9` («el historiador no es un juez», 5,9 s): 18 frases, **92,1 s**. Núcleo del short: `s08·f9, s09·f0–f14, f16` (17, **87,9 s**; sale f15, 4,2 s).
 - **Contexto mínimo:** quién es Quiroz y qué es Ulloa en Huancavelica: `s00·f1` (5,4 s) y `s00·f10` (5,4 s) o una ficha.
@@ -199,7 +199,7 @@ Página = Q salvo indicación. Entre corchetes la marca de `fuentes.md`. Lo que 
 - **Personas:** Quiroz; Ulloa; trabajadores libres de la mina.
 - **Objetos:** cuadros 1.1 y 1.2 del libro (pp. 124–125; A.7, p. 551); pesos de ocho reales (272 maravedíes, p. 124, pantalla).
 - **Procesos:** sumar lo desviado (premio del virrey, ganancias de los cargos venales, deudas sin cobrar, impuestos perdidos por contrabando; p. 122); compararlo con el gasto y con el PBI estimado desde la plata (p. 123; la plata como 10 % del PBI, 7 % desde 1777, p. 125).
-- **Cifras:** década de 1750; ~2 millones de pesos al año (cuadro 1.2, p. 125); gasto ~3,5 millones; casi seis de cada diez pesos (p. 125); PBI ~48 millones; 4 de cada 100 pesos (cuadro 1.2, col. VI); diez mil trabajadores libres durante un año [INF, p. 85; 125]; serie por década 59, 55, 43, 38, 28, 33, 41 % del gasto y 4, 4, 3, 5, 2, 3, 4 % del PBI (pantalla). Cautela del autor: cálculo «provisional y conservador» (p. 122); el PBI es estimado a partir de la plata (nota a del cuadro 1.2) [`auditoria_guion_cotejo_2026-12-11.md`, filas 37 y sh06].
+- **Cifras:** década de 1750; ~2 millones de pesos al año (cuadro 1.2, p. 125); gasto ~3,4 millones (corregido el 2026-12-11, Escribano V0); casi seis de cada diez pesos (p. 125); PBI ~48 millones; 4 de cada 100 pesos (cuadro 1.2, col. VI); diez mil trabajadores libres durante un año [INF, p. 85; 125]; serie por década 59, 55, 43, 38, 28, 33, 41 % del gasto y 4, 4, 3, 5, 2, 3, 4 % del PBI (pantalla). Cautela del autor: cálculo «provisional y conservador» (p. 122); el PBI es estimado a partir de la plata (nota a del cuadro 1.2) [`auditoria_guion_cotejo_2026-12-11.md`, filas 37 y sh06].
 
 ### U10
 - **Lugares:** Lima, Londres (publicación y préstamos), Perú, Hispanoamérica.

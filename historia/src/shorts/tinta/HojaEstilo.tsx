@@ -12,14 +12,14 @@ import { compartido, delVideo } from '../../estilo/recursos';
 import { fuente } from '../../estilo/fuentes';
 import { contraste, GROSOR, gris, LUZ, PLUMA, REJILLA, TINTA } from './estilo';
 import { DefsPluma, GROSORES, SombraContacto } from './Pluma';
-import { MapaTinta, type LugarTinta } from './piezas/MapaTinta';
+import { ENCUADRE_PERU, MapaTinta, type LugarTinta } from './piezas/MapaTinta';
 import { PinaTinta } from './piezas/PinaTinta';
 
 const LAMINA_PINA = compartido('imagenes/expediente/escenarios/mineria/pina-esponjosa.png');
 const LAMINA_MAPA = delVideo('005-la-plata-y-el-mercurio', 'imagenes/higgsfield/mapas/mapa-virreinato-peru.jpg');
 /** La lámina del mapa es equirrectangular: lon −92…−53, lat 4,25…−25 sobre 3312 × 2480 (INVENTARIO §1). */
 const LAMINA_MAPA_GEO = { o: -92, e: -53, n: 4.25, s: -25, w: 3312, h: 2480 };
-const ENC: [number, number, number, number] = [-81, -20, -68, -4];
+const ENC = ENCUADRE_PERU;
 const LUGARES: LugarTinta[] = [
   { nombre: 'Lima', lon: -77.04, lat: -12.05, lado: 'izq' },
   { nombre: 'Huancavelica', lon: -74.97, lat: -12.79, principal: true },
@@ -146,9 +146,9 @@ const Carta: React.FC = () => (
     <div style={{ position: 'absolute', left: 700, top: 780 }}><RejillaMini /></div>
     <Nota x={700} y={1214} w={330} texto="área segura x 96–936 · y 216–1500 (rojo); 4 columnas de 192; mundo 480–1296" />
 
-    <Seccion x={60} y={1050} texto="UNA LUZ · SOMBRA DE CONTACTO" />
+    <Seccion x={60} y={1070} texto="UNA LUZ · CONTACTO" />
     <div style={{ position: 'absolute', left: 60, top: 1110 }}><Bloque /></div>
-    <Nota x={60} y={1520} w={560} texto="Luz arriba a la izquierda, como en los grabados de R2. Tapa en luz, cara izquierda en medio, cara derecha en sombra; la sombra de contacto cae abajo a la derecha." />
+    <Nota x={560} y={1400} w={460} texto="Luz arriba a la izquierda, como en los grabados de R2. Tapa en luz, cara izquierda en medio, cara derecha en sombra; la sombra de contacto cae abajo a la derecha." />
 
     <Seccion x={60} y={1660} texto="PLUMA" />
     <div style={{ position: 'absolute', left: 60, top: 1700 }}><Trazo pluma={false} /></div>
@@ -213,11 +213,11 @@ const Par: React.FC<{
       <div style={{ position: 'absolute', left: 60, top: 390 + altoFila, filter: 'grayscale(1)' }}>{lamina(ANCHO * 0.62)}</div>
       <div style={{ position: 'absolute', left: 560, top: 390 + altoFila, filter: 'grayscale(1)' }}>{tinta(ANCHO * 0.62, `h-${pieza}-g`)}</div>
 
-      <Seccion x={60} y={1340} texto={`EN EL CELULAR · ${cel} PX`} />
-      <div style={{ position: 'absolute', left: 60, top: 1400 }}>{lamina(cel)}</div>
-      <div style={{ position: 'absolute', left: 260, top: 1400 }}>{tinta(cel, `h-${pieza}-c`)}</div>
-      <Nota x={500} y={1400} w={520} texto={notas[0]} />
-      <Nota x={60} y={1700} w={960} texto={notas[1]} />
+      <Seccion x={60} y={1420} texto={`EN EL CELULAR · ${cel} PX`} />
+      <div style={{ position: 'absolute', left: 60, top: 1480 }}>{lamina(cel)}</div>
+      <div style={{ position: 'absolute', left: 260, top: 1480 }}>{tinta(cel, `h-${pieza}-c`)}</div>
+      <Nota x={500} y={1480} w={520} texto={notas[0]} />
+      <Nota x={60} y={1730} w={960} texto={notas[1]} />
     </>
   );
 };
