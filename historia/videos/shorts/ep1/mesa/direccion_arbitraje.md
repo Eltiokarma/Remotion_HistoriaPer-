@@ -97,3 +97,19 @@
 8. Las licencias de Higgsfield y Suno, y la mezcla a −14 LUFS [VERIFICAR].
 9. (e) «Vox» y (f) el gato y el cuervo.
 10. El tema del canal en S11 (§1.3).
+
+## 6. Condiciones de aprobación aplicadas
+
+Dirección y Diseño y animación aprobaron la v2 con condiciones (`direccion_aprobacion_*.md`). Todas quedan aplicadas en la v2:
+- **D1 · Rostro en el golpe de SF4.** El rostro de Ulloa entra en `f14`, no en `f13`, porque en `f13` ya entran la fila C y su rótulo: dos piezas nuevas más habrían roto el tope de 2 (ojo).
+- **D2 · Un solo pico en S6.** La piña de SF1 vale 4 y `f20` vale 5, con quietud antes de cada una. La regla de un solo pico se añade a §11·5.
+- **D3 · Persona en el golpe de S6.** La recua lleva el rótulo «recua de plata».
+- **D4 · Tabla de shorts.** Se añaden las columnas «cuadro 0» y «golpe: beat y persona». A las personas reales sin rostro v7 se les pone el nombre, no una cara.
+- **A1 · Foto que cobra vida.** Pasa a `paso`; `largo` solo si el borde recorre ≤ 480 px.
+- **A2 · Gota de SF1.** Cae en `largo` (`tenso`) y en la capa superior. Se escribe la línea de tiempo de `f4`.
+- **A3 · Flechas punteadas.** Se revelan con la máscara de 22 px.
+- **A4 · Pan de SF2.** Termina antes de que entren la recua y los rótulos de `f10`. Mínimo de 120 cuadros. Se revisan las costuras.
+- **A5 · Tapar y riel.** 36 cuadros si el recorrido pasa de 900 px.
+- **A6 · Salida del negro en SF3.** Es un corte duro declarado y cuenta dentro de los 3 tipos. Los discos crecen en `corto`.
+
+Ningún par de condiciones chocó. La única tensión, D1 contra el tope de saturación, se resolvió eligiendo el beat.

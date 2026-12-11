@@ -1,5 +1,7 @@
 # Shorts del Ep. 1 «La plata y el mercurio»: dirección v2
 
+**Aprobada por Dirección y Diseño y animación el 2026-12-11, con sus condiciones aplicadas** (`mesa/direccion_aprobacion_direccion.md`, `mesa/direccion_aprobacion_animacion.md`; detalle en `mesa/direccion_arbitraje.md` §6).
+
 2026-12-11 · 1080×1920 · 30 fps · de 60 a 120 s por short. Reemplaza a `direccion_v1.md`. Recoge la mesa de skills (`mesa/direccion_r1_*`, `r2_*`) y el arbitraje (`mesa/direccion_arbitraje.md`, donde están los motivos y los ids ARB-n). Se puede construir con este documento solo.
 
 **Orden de autoridad.**
@@ -57,12 +59,12 @@ Todo se anima por cuadro (`useCurrentFrame`, pesos de `easings.ts`), sin SMIL, C
 
 | Pieza | Qué afirma | Cómo se construye y se mueve | Supervisa |
 |---|---|---|---|
-| **Flecha que se traza** | Una relación con tipo según `src/components/expediente/relaciones.ts`. Como mucho 2 tipos por short | **Lisa / en L:** `pathLength="1"`, `strokeDasharray 1`, `dashoffset 1−k`; se oculta si k < 0,01 y se quita el dasharray en k = 1. **Rayada, dentada, hueca:** máscara con un trazo sólido de 22 px que se anima; el patrón queda fijo debajo. **Punta:** delante, puesta con la tangente en k. **Arco:** sagita del 8–15 % de la cuerda; dos flechas nunca iguales. **Llegada:** al contorno visible, 12 px antes de su rótulo. **Duración:** `medio` (10 cuadros; ≤ 320 px) o `largo` (14). **Rótulo:** entra al tocar. **Primera de cada tipo:** lleva su palabra junto a la punta. **Estados:** punteado = no pasó; tachado = se deshizo o faltó el castigo | arte-generativo-svg + arte-vectorial; alineacion-visual (llegada) |
+| **Flecha que se traza** | Una relación con tipo según `src/components/expediente/relaciones.ts`. Como mucho 2 tipos por short | **Lisa / en L:** `pathLength="1"`, `strokeDasharray 1`, `dashoffset 1−k`; se oculta si k < 0,01 y se quita el dasharray en k = 1. **Rayada, dentada, hueca:** máscara con un trazo sólido de 22 px que se anima; el patrón queda fijo debajo. **Punta:** delante, puesta con la tangente en k. **Arco:** sagita del 8–15 % de la cuerda; dos flechas nunca iguales. **Llegada:** al contorno visible, 12 px antes de su rótulo. **Duración:** `medio` (10 cuadros; ≤ 320 px) o `largo` (14). **Rótulo:** entra al tocar. **Primera de cada tipo:** lleva su palabra junto a la punta. **Estados:** punteado = no pasó; tachado = se deshizo o faltó el castigo. **Una flecha punteada nunca se traza con `pathLength`/`dashoffset`** (el punteado es el propio dash): se revela con la máscara de 22 px, como la rayada | arte-generativo-svg + arte-vectorial; alineacion-visual (llegada) |
 | **Textura de tinta** | Pluma, no plantilla | Un `feDisplacementMap` (escala 2–3, frecuencia 0,03, semilla fija) sobre el grupo de flechas, con región `userSpaceOnUse` del tamaño del grupo. Rótulos sin filtro. Un efecto a la vez; se apaga durante el trazo si afecta a la máscara | arte-vectorial |
 | **Proceso** | Una transformación paso a paso | Nodo = estado (PNG); verbo = rótulo de la flecha, con la palabra de la voz. Movimiento de 14–27 cuadros más una pausa estable de ≥ 9; el paso dura ≥ 27 cuadros y lo que dure su frase. Paso anterior en rastro (§5). Como mucho 3 nodos | diseno-y-animacion; multimedia-learning |
 | **Ruta** | Un viaje en el espacio o en la cadena | Barra fija de tinta sobre papel: lo recorrido se enciende y lo que falta queda punteado (#7a705c). Si hay pan, se enciende con su reloj. Marcas que se iluminan al pasar | arte-generativo-svg; estructura-visual-motion |
 | **Cifra honesta** | Una cantidad | Entra entera (`corto`), nunca sube desde cero; sin aplastamiento | teoria-del-color; multimedia-learning |
-| **Unidades** | Una proporción exacta | Disco de r 14, paso 34. **Apagado:** anillo de 6 px #7a705c. **Encendido:** relleno de tinta que crece desde el anillo, sin rebote. **Fracción:** cuña exacta. **Base:** por grupos de filas, 5 cuadros entre grupos, en silencio. **Selección:** se enciende junta en un cuadro, con un tic | arte-generativo-svg; multimedia-learning; teoria-del-color |
+| **Unidades** | Una proporción exacta | Disco de r 14, paso 34. **Apagado:** anillo de 6 px #7a705c. **Encendido:** relleno de tinta que crece desde el anillo en `corto` (6 cuadros), sin rebote. **Fracción:** cuña exacta. **Base:** por grupos de filas, 5 cuadros entre grupos, en silencio. **Selección:** se enciende junta en un cuadro, con un tic | arte-generativo-svg; multimedia-learning; teoria-del-color |
 | **Acta** | Una persona y su estado | Rostro v7 de 270 px y marco de su bando (Ulloa añil, investigado almagre), 6 px (4 si sale de foco). Nombre en tinta. Expresión: salida de 4 cuadros y entrada de 6, con 2 de retardo, en el beat. Sello solo si el libro sostiene el estado | estructura-visual-motion; arte-generativo-svg (marco) |
 | **Figura PNG** | Gente sin rostro inventado (recua, mitayo, trabajador) | El PNG con su sombra SVG (marrón al 25 %). Se traslada en `pesado` con un vaivén vertical de ≤ 4 px. Solo con la cámara quieta | arte-generativo-svg; diseno-y-animacion |
 | **Lámina viva / ventana** | El lugar | Un movimiento: entrar (1,00 → 1,08, `solemne`, 90–200 cuadros) o recorrer de lado (`pesado`, ≤ 1000 px/s de media, medido). Motivo anotado en `escenas.json` | estructura-visual-motion |
@@ -82,12 +84,12 @@ Todo se anima por cuadro (`useCurrentFrame`, pesos de `easings.ts`), sin SMIL, C
 Ninguna va por defecto. Cada corte declara la suya y su motivo en `escenas.json`. **Como mucho 3 tipos por short.**
 
 1. **Coincidencia de forma por la gota**: gota → cuenco, solo en S6 (y en S1, si se usa).
-2. **Foto que cobra vida**: la lámina crece hasta llenar la pantalla (`largo`, escala uniforme y `clip-path`) cuando la voz entra al lugar. El color del subtítulo cambia en el cuadro en que la lámina cubre la franja y 1270–1420.
-3. **Viaje por el riel**: el cursor recorre el riel en `paso` (27 cuadros), `pesado`, y enciende las marcas de año. Fundido solo si el recorrido supera los 1000 px/s.
-4. **Objeto que cruza y tapa** (paño, carta, fajo, de ancho completo): `paso`, 27 cuadros. El corte va oculto bajo el objeto y lleva cola L.
+2. **Foto que cobra vida**: la lámina crece hasta llenar la pantalla cuando la voz entra al lugar: `paso` (27 cuadros, `pesado`, escala uniforme y `clip-path`). `largo` solo si el borde recorre ≤ 480 px. El color del subtítulo cambia en el cuadro en que la lámina cubre la franja y 1270–1420.
+3. **Viaje por el riel**: el cursor recorre el riel en `paso` (27 cuadros) si recorre ≤ 900 px, o en 36 cuadros si pasa de 900; `pesado`, y enciende las marcas de año. Fundido solo si el recorrido supera los 1000 px/s.
+4. **Objeto que cruza y tapa** (paño, carta, fajo): 27 cuadros si recorre ≤ 900 px; 36 si recorre más (el de ancho completo, 1080 px). El corte va oculto bajo el objeto y lleva cola L.
 5. **Corte a negro**: solo en el golpe de S7 y de S9.
 6. **Cambio de foco** entre dos actas: marco de tinta de 4 px en la que gana el foco; la otra no baja de α 0,75; sin escala.
-7. **Corte duro declarado**: solo en el contacto de una flecha que cambia el lugar (SF2).
+7. **Corte duro declarado**: en el contacto de una flecha que cambia el lugar (SF2) y en la salida del negro (SF3, bajo la cola del sonido). Cuenta dentro de los 3 tipos; el color del subtítulo cambia en ese mismo cuadro.
 
 Fundidos permitidos, solo dos: `criollo-a-juez 01–06` y `derrumbe-1…4` (de 0,5 a 0,8 s cada cuadro).
 
@@ -160,9 +162,9 @@ Todo se cuenta desde el beat de la voz (`beats.golpe + 2`). Las salidas van un e
 |---|---|---|---|
 | micro | 4 | ligero | Trazo corto, color, salida de una expresión |
 | corto | 6 | ligero | Rótulo, cifra entera, entrada de una expresión, tachón, atenuar una lámina |
-| medio | 10 | natural | Flecha ≤ 320 px, nodo que cae, gota que cae |
-| largo | 14 | pesado | Lámina que crece, pieza ≤ 480 px, nodo final |
-| paso | 27 | pesado | Paso de explicación, viaje por el riel, objeto que tapa |
+| medio | 10 | natural | Flecha ≤ 320 px, nodo que cae, caída ≤ 320 px |
+| largo | 14 | pesado | Pieza o borde ≤ 480 px, nodo final, gota de SF1 (`tenso`) |
+| paso | 27 | pesado | Paso de explicación, lámina que cobra vida, riel u objeto que tapa ≤ 900 px (36 cuadros si pasa de 900) |
 | fuera de escala | 90–200 | solemne / pesado | Cámara, lámina viva, pan (SF2: 180) |
 
 | Momento | Valor |
@@ -290,14 +292,15 @@ Todas se bajan de R2 antes de usarse. Las ventanas se revisan a 1:1, y se prefie
 | Pieza | Coordenadas y comportamiento |
 |---|---|
 | Lámina `horno-desazogar` | Banda x 0–1080, y 280–1240, con sombra de 6 px arriba y abajo. Sale a color en `f3` (la pregunta); se atenúa en `corto` al empezar `f4`, antes del primer rótulo |
-| Gota | Centro (186, 372), cuerpo de 48 px, suspendida 24 cuadros tras `f3`. Rótulo «azogue (mercurio)», 44 px, en placa de papel con su borde izquierdo en x 360, centrada en y 372. En `f4`, al decir «mezclaba», cae (`medio`, `tenso`) por x 186 hasta el cuenco: aplastamiento 0,12, cruce de 6 cuadros, `23-mercurio` |
+| Gota | Centro (186, 372), cuerpo de 48 px, suspendida 24 cuadros tras `f3`. Rótulo «azogue (mercurio)», 44 px, en placa de papel con su borde izquierdo en x 360, centrada en y 372. En `f4`, al decir «mezclaba», cae ≈ 430 px por x 186 hasta el cuenco, en `largo` (14 cuadros, `tenso`) y **en la capa superior** (cruza el nodo 1 y la flecha 1): aplastamiento 0,12, cruce de 6 cuadros, `23-mercurio` |
+| Línea de tiempo de `f4` | Desde el beat de `f4`: nodo 1 (+0), flecha 1 (+10), gota (+24), aplastamiento y nodo 2 (+38). El guion de S6 la ajusta a la voz medida antes de escribir el código |
 | Nodos (PNG de 180 px, x 96–276, centro x 186) | 1 · `mineral-molido`: y 410–590 (centro 500), entra con `f4`. 2 · `amalgama-en-cuenco`: y 710–890 (centro 800), entra con la gota. 3 · `pina-esponjosa`: y 1010–1190 (centro 1100), entra en `f8`, al decir «la piña» (`largo`, `pesado`) |
 | Nombres (56 px, tinta, placa de papel en x 360–900, alto 72, con halo) | «mineral molido» en y 464–536 · «plata + mercurio» en y 764–836 (`f5–f6`) · «piña» en y 1064–1136 |
 | Flechas de flujo (hueca, #7d5a12, contorno de 6 px, relleno de papel, sagita de 30 px hacia la derecha) | 1: y 602–698. 2: y 902–998 |
 | Verbos (44 px, placa alta de 56) | «se mezcla» en y 622–678, con `f4` · «se calienta» en y 922–978, con `f6` |
 | Vapor | 2 volutas desde el nodo 2 hacia arriba a la derecha (x 220–330), en «calentaba», con un siseo |
 | Rastro | Al empezar cada paso, el anterior pasa a gris #5f666c sólido (trazo de 8 px a 6 px; PNG en grises, α 1) y su rótulo a tinta α 0,75 |
-| Quietud | 15–30 cuadros antes de la piña, insertando aire entre `f7` y `f8` |
+| Quietud | 15–30 cuadros antes de la piña, insertando aire entre `f7` y `f8`. La piña es el **4** de la curva de S6 (el 5 es `f20`, en SF2) |
 | Cámara | Quieta |
 | Sonido | `ep1-recorrido_v1`; el ambiente `07-horno-desazogar` entra con la lámina |
 
@@ -308,15 +311,15 @@ Al final quedan 6 piezas visibles: gota, 3 nodos con sus nombres y 2 flechas con
 | Pieza | Coordenadas y comportamiento |
 |---|---|
 | Ventana | x 64–1016, y 340–860 (952×520), lámina pegada con sombra de 6 px |
-| Pan | Recorrido ×0,3155, de izquierda a derecha. 180 cuadros `pesado`, ≈ 400 px/s de media (medir el pico; ≤ 1000). Empieza tras `f8` (el viaje ocupa la pausa) y sigue bajo `f9–f10`. Mientras viaja, el sujeto va en el tercio izquierdo (x 360). Al frenar, puerta y escudo del almacén quedan centrados en 540. Motivo en `escenas.json`: el camino de la plata y del azogue |
+| Pan | Recorrido ×0,3155, de izquierda a derecha. 180 cuadros `pesado`, ≈ 400–450 px/s de media (medir el pico; ≤ 1000). **Termina antes de que entren la recua y los rótulos de `f10`**; si el banco no da el hueco, baja hasta un mínimo de 120 cuadros (≈ 600 px/s) y se mide el pico. Se revisan las dos costuras entre los paneos. Empieza tras `f8` (el viaje ocupa la pausa) y sigue bajo `f9–f10`. Mientras viaja, el sujeto va en el tercio izquierdo (x 360). Al frenar, puerta y escudo del almacén quedan centrados en 540. Motivo en `escenas.json`: el camino de la plata y del azogue |
 | Ruta | Línea de tinta de 6 px en y 1000, x 96–900. Se enciende con el reloj del pan; lo que falta, punteado #7a705c |
 | Marcas | Disco r 10 en x 96 · 510 · 900 |
 | Rótulos de las marcas (36 px, y 1024–1060) | «mina» con su borde izquierdo en 96 · «fundición» con su borde izquierdo en 303 · «almacén del rey» con su borde derecho en 900. Los nombres siguen a la voz (`f10`, `f16`); el orden en la barra se verifica contra lo que muestra el panorama |
-| Recua `recua-plata-pina` | 100 px de alto, apoyada en la barra (y 896–996). Con la cámara ya quieta, en `f10`, va de la mina a la fundición: `paso`–`largo`, vaivén ≤ 4 px |
+| Recua `recua-plata-pina` | 100 px de alto, apoyada en la barra (y 896–996). Con la cámara ya quieta, en `f10`, va de la mina a la fundición: `paso`–`largo`, vaivén ≤ 4 px. Rótulo «recua de plata», 36 px, en x 96, y 1080–1116, que entra con ella (`corto`): es la persona del golpe de S6 |
 | Quinto | Flujo (hueca) desde la marca (510, 1012), en arco, hasta (548, 1148). Rótulo «QUINTO REAL», 56 px, en x 560, y 1120–1176, con `f11`. Si queda `f12` [EXT]: «(ya era la décima)», 36 px, en y 1190–1226; si no, nada que pinte 1/5. En `f13`, `26-punzon-barra-a` |
 | Desvío | Despojo dentado desde la barra en (717, 988), hacia arriba, hasta (717, 884), a 24 px de la ventana, con `f16`. Palabra «despojo», 36 px, en x 741, y 900–936. Al contacto (k = 1), corte duro declarado de la ventana a `refinacion-noche`, con `traba`; el ambiente pasa a `08-fuego-clandestino` |
 | Tachón | Rojo #b3261e sobre «QUINTO REAL» cuando la voz dice «sin quintar» (`f18`), `28-tachon-a` |
-| Golpe (`f20`, «el rey perdía dos veces») | Quietud y silencio de música de 1,5 s después de `f20` (§7). La excepción del short es la gota, no el negro |
+| Golpe (`f20`, «el rey perdía dos veces») | Intensidad **5** de S6, el único. Quietud de 15–30 cuadros antes, con todo asentado y la recua rotulada a la vista. Silencio de música de 1,5 s después de `f20` (§7). La excepción del short es la gota, no el negro |
 
 Al final quedan 6 piezas visibles: ventana, ruta, recua, quinto, despojo y tachón. Tipos de flecha en S6: flujo y despojo.
 
@@ -331,7 +334,7 @@ Al final quedan 6 piezas visibles: ventana, ruta, recua, quinto, despojo y tach�
 | Rótulo del dinero | «10 000 pesos» 44 px y «según Ulloa» 36 px, centrados en 540, en y 700–744 y 756–792. Sin sfx |
 | Quietud | `f9–f10` sin entradas nuevas |
 | Golpe | En «…coloniales,» (fin de `f11`) salen la música y el ambiente (fundido de ≥ 6 cuadros) y el tono sube +6 dB. Corte a negro. 71 cuadros de silencio sin nada en pantalla. Con `f12`, «…y perdió» en papel, 150–160 px (≤ 720 px de ancho), centrado en (540, 960), quieto ≈ 45 cuadros. La música vuelve con la palabra (cruce de familia) |
-| Cierre | Vuelve la composición del primer cuadro: las actas, con Ulloa en 07. Rúbrica y folio siguiente a medio asomar |
+| Cierre | Del negro a las actas, con **corte duro declarado** bajo la cola del sonido (cuenta en los 3 tipos; el subtítulo cambia de color en ese cuadro). Vuelve la composición del primer cuadro, con Ulloa en 07. Rúbrica y folio siguiente a medio asomar |
 | Cámara | Quieta |
 
 Sin la cárcel (es de Alasta, S8), sin sello y sin las tres preguntas. Tipos de flecha: denuncia y dinero.
@@ -346,8 +349,8 @@ Sin la cárcel (es de Alasta, S8), sin sello y sin las tres preguntas. Tipos de 
 | Gasto · lo desviado | Fila aparte en x 96–294, y 714–742: 5 discos llenos y uno lleno al 71 % (2 / 3,5 = 5,71), «aparte de esos diez». Se encienden juntos con «casi seis» (`f10`), con un tic. Rótulo, 40 px, en x 480, y 722–766: «lo desviado: casi 6» |
 | PBI · base | Rejilla de 10×10 anillos en x 96–430, y 820–1154. Aparece en 3 grupos de filas (4 + 3 + 3), 5 cuadros entre grupos, en silencio (`f11–f12`). Rótulos en x 480: «PBI: 48 M al año», 40 px, y 820–864 · «(a partir de la plata)», 36 px, y 876–912 |
 | PBI · lo desviado | Fila en x 96–260, y 1160–1188: 4 discos llenos y uno al 17 % (4,17). Juntos con «cuatro de cada cien» (`f13`), con un tic. Rótulo, 40 px, en x 480, y 1152–1196: «lo desviado: 4 de 100» |
-| `f14` | Las dos medidas a la vista, quietas: es el tablero completo |
-| `f16` | Rostro `ulloa-acusado-04-escribe` de 183×183 en x 717–900, y 340–523 (`corto`); «Ulloa», 36 px, en y 539–575 |
+| `f14` (golpe, intensidad 5) | Las dos medidas a la vista, quietas: es el tablero completo. Con «los mismos dos millones» entra el rostro `ulloa-acusado-04-escribe` de 183×183 en x 717–900, y 340–523 (`corto`), con «Ulloa», 36 px, en y 539–575: son los 2 rótulos nuevos del cuadro. Va en `f14` y no en `f13`, porque en `f13` ya entran la fila C y su rótulo |
+| `f16` | El rostro sigue; la voz lo nombra («mientras Ulloa denunciaba»). Nada nuevo entra |
 | Color | Todo tinta sobre papel; sin rojo, sin ocre |
 | Sonido | `prologo-s05-aprender-a-medir`; dos tics en total |
 | Cámara | Quieta |
@@ -356,21 +359,21 @@ Sin la cárcel (es de Alasta, S8), sin sello y sin las tres preguntas. Tipos de 
 
 ## 10. La serie: un dispositivo y una excepción por short
 
-Es una propuesta del árbitro: la confirma o la cambia cada guion. Las frases son las del `mapa_contenido.md` §2. Los shorts son 11 (pendiente (c): u 8).
+Es una propuesta del árbitro: la confirma o la cambia cada guion, y es contra lo que se revisa cada guion (cuadro 0 y golpe). A una persona real sin rostro v7 no se le dibuja la cara: va con su nombre. Las frases son las del `mapa_contenido.md` §2. Los shorts son 11 (pendiente (c): u 8).
 
-| Short | Dispositivo central | Excepción (una sola) | Flechas (≤ 2 tipos) | Familia musical |
-|---|---|---|---|---|
-| S1 El acusado era él | Unidades: 1 frente a 150 discos (`s00·f8–f9`) | La gota (azogue, `f5`), opcional | Dinero (las barras de regalo, `f17`) | tensión, ventana con arpa |
-| S2 El informe que fue al mar | Riel 1735 → 1744 → 1749 | La cita textual de `s01·f10` como palabra clave | Denuncia | recorrido A |
-| S3 Se vendía hasta el virreinato | Cadena de cargos en escalón | La cruz (Cañete muere antes de llegar) | Cargo, dinero | tensión B |
-| S4 El virrey endeudado | Acta de Castelldosrius + unidades (≈ 3 M, 25 %) | Objeto que cruza (barcos, `C/barcos/`) | Flujo, dinero | recorrido B |
-| S5 Abajo pagaban todos | Ruta hacia abajo con el mitayo | Derrumbes de 1622 en cuadros fundidos | Cargo, despojo | tensión C |
-| S6 De la piña al fraude | Proceso + ruta (SF1, SF2) | La gota | Flujo, despojo | recorrido C |
-| S7 «Y perdió» | Actas (SF3) | Negro + silencio de 2,35 s | Denuncia, dinero | tensión D → golpe |
-| S8 Amat y la carta | La carta y Alasta (medallón libre → preso, cárcel) | Paralaje de la noche | Castigo (la carta no es una denuncia: `s06·f15`) | respiro |
-| S9 Se reformó y venció | Riel 1777 → 1784 | Negro con la cruz (Túpac Amaru II; la fecha de `s07·f11` es [EXT]) | Cargo, castigo | rebelión |
-| S10 La cuenta | Unidades (SF4) | Música de otra serie (`aprender-a-medir`) | — | aprender-a-medir |
-| S11 Lo que heredó la república | Ruta de la plata hacia fuera + el informe de 1826 | El legajo se cierra: sin folio siguiente (y el tema del canal, si Gerson lo aprueba) | Dinero, flujo | cierre |
+| Short | Dispositivo central | Cuadro 0 (la pieza que lo ocupa) | Golpe: beat y persona | Excepción (una sola) | Flechas (≤ 2 tipos) | Familia musical |
+|---|---|---|---|---|---|---|
+| S1 El acusado era él | Unidades: 1 frente a 150 discos (`s00·f8–f9`) | Acta de Ulloa y el 1 frente a 150 discos, ya dibujados | `s00·f8–f9` (30 000 frente a 200) · Ulloa (acta v7) | La gota (azogue, `f5`), opcional | Dinero (las barras de regalo, `f17`) | tensión, ventana con arpa |
+| S2 El informe que fue al mar | Riel 1735 → 1744 → 1749 | `libro-manuscrito` y el riel en 1735 | `s01·f10` (la cita) · Ulloa (rostro v7) | La cita textual de `s01·f10` como palabra clave | Denuncia | recorrido A |
+| S3 Se vendía hasta el virreinato | Cadena de cargos en escalón | «250 000 pesos» y la flecha de cargo hacia el virreinato | `s02·f6–f7` (muere antes de llegar) · silueta `criollo-*` rotulada «conde de Cañete», sin rostro | La cruz (Cañete muere antes de llegar) | Cargo, dinero | tensión B |
+| S4 El virrey endeudado | Acta de Castelldosrius + unidades (≈ 3 M, 25 %) | Acta de Castelldosrius y «≈ 3 M» | `s03·f14–f15` · Castelldosrius (rostro v7) | Objeto que cruza (barcos, `C/barcos/`) | Flujo, dinero | recorrido B |
+| S5 Abajo pagaban todos | Ruta hacia abajo con el mitayo | `mitayo-carga` y la flecha de cargo del corregidor | Derrumbes de 1622 (`s04`) · `mitayo-carga` rotulado «mitayos» | Derrumbes de 1622 en cuadros fundidos | Cargo, despojo | tensión C |
+| S6 De la piña al fraude | Proceso + ruta (SF1, SF2) | `pina-esponjosa` con el rótulo «del rey» | `s05·f20` = 5 (la piña de SF1 = 4) · recua rotulada «recua de plata» | La gota | Flujo, despojo | recorrido C |
+| S7 «Y perdió» | Actas (SF3) | Las dos actas (Ulloa y Amat) | `s06·f12` sobre negro · Ulloa (07) antes del negro y al volver | Negro + silencio de 2,35 s | Denuncia, dinero | tensión D → golpe |
+| S8 Amat y la carta | La carta y Alasta (medallón libre → preso, cárcel) | `carta-lacrada` y el acta de Amat | `s06·f23–f24` · Alasta (medallón, rotulado) | Paralaje de la noche | Castigo (la carta no es una denuncia: `s06·f15`) | respiro |
+| S9 Se reformó y venció | Riel 1777 → 1784 | El riel en 1777 y el acta del corregidor | `s07·f10–f11`, negro con la cruz · «Túpac Amaru II», nombre junto a la cruz, sin rostro | Negro con la cruz (Túpac Amaru II; la fecha de `s07·f11` es [EXT]) | Cargo, castigo | rebelión |
+| S10 La cuenta | Unidades (SF4) | «≈ 2 000 000» entera | `s09·f14` · Ulloa (rostro v7, entra en `f14`) | Música de otra serie (`aprender-a-medir`) | — | aprender-a-medir |
+| S11 Lo que heredó la república | Ruta de la plata hacia fuera + el informe de 1826 | «300 000 pesos» (Pezuela, `s10·f2`) | `s10·f14` · Ulloa (rostro v7, el informe de 1826) | El legajo se cierra: sin folio siguiente (y el tema del canal, si Gerson lo aprueba) | Dinero, flujo | cierre |
 
 ## 11. Reglas para los guiones
 
@@ -388,7 +391,7 @@ Cada guion de short (`videos/shorts/shNN/`) se revisa contra esta lista antes de
    - **Gota:** solo con el mercurio en escena, como mucho 2 apariciones.
    - **Palabra clave a pantalla completa:** como mucho una por short.
 5. **Curva de intensidad**, escrita antes del montaje: gancho 3 · contexto 2 · prueba 3 · quietud y golpe 5 · cierre 2.
-   - El 5 no va ni primero ni último, y cae en el beat más lento.
+   - Un solo 5 por short, y no va ni primero ni último: cae en el beat más lento, con una persona con nombre a la vista (§10). Si un short junta dos style frames con pico (S6), el primero baja a 4.
    - La frase anterior al golpe no lleva entradas pesadas.
    - Hay un cambio de patrón cada 15–20 s, que coincide con un avance del razonamiento.
 6. **Cierre en bucle.**
