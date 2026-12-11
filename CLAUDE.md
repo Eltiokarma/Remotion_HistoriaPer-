@@ -30,6 +30,8 @@ manifiesto en la misma sesión, y una sesión nueva baja de R2 lo que necesita a
 
 **Producir un episodio:** con agentes en paralelo según el skill `historia/.claude/skills/producir-episodio/` (el
 orquestador es el modelo más avanzado; los agentes, modelos intermedios, cada uno con su skill; auditorías en paralelo y un
-árbitro). Decidido por Gerson el 2026-12-04.
+árbitro). Decidido por Gerson el 2026-12-04. **Los videos largos, desde el Ep. 3, siguen
+`historia/videos/largos/FLUJO_LARGOS.md`** (vueltas sobre una sola pieza, con revisión conjunta y la última palabra de
+Dirección). Los produce la sesión de otra cuenta, y las dos cuentas se hablan por `historia/videos/largos/buzon/`.
 
 Se trabaja sobre `main`. Mensajes de commit en español.

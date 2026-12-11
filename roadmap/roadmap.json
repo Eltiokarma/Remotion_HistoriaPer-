@@ -4076,6 +4076,31 @@
         "render_s": null,
         "maquina": "contenedor"
       }
+    },
+    {
+      "id": "f0-flujo-largos",
+      "fase": "f0",
+      "titulo": "Flujo de trabajo de los videos largos (desde el Ep. 3), diseñado por la mesa de skills, y buzón entre cuentas",
+      "entregable": "historia/videos/largos/: FLUJO_LARGOS.md (vueltas V0–V6 sobre una sola pieza, revisión conjunta de las once sillas, bloqueos por vuelta, dueños entre cuentas, entrada del Ep. 3), SKILLS_LARGOS.md, plantillas, mesa de 11 sillas en 2 rondas con su arbitraje, y el buzón (README y leer.sh, probado con mensajes de prueba en una rama local). Pendiente de que Gerson lo apruebe (§11) y de fusionarlo a main para que la otra cuenta lo vea.",
+      "estado": "en_curso",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-11",
+        "fin": null
+      },
+      "bloqueo": "Esperando la aprobación de Gerson (FLUJO_LARGOS.md §11) y la fusión a main",
+      "evidencia": [
+        "historia/videos/largos/FLUJO_LARGOS.md",
+        "historia/videos/largos/mesa/arbitraje.md",
+        "historia/videos/largos/buzon/README.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      }
     }
   ]
 }
