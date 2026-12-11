@@ -50,6 +50,10 @@
     {
       "id": "e2",
       "titulo": "Episodio 0·3 · La deuda defraudada"
+    },
+    {
+      "id": "sh",
+      "titulo": "Shorts verticales · Prólogo, Ep. 1 y Ep. 2"
     }
   ],
   "tareas": [
@@ -4076,6 +4080,81 @@
         "render_s": null,
         "maquina": "contenedor"
       }
+    },
+    {
+      "fase": "sh",
+      "depende_de": [],
+      "prevista": null,
+      "bloqueo": null,
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "id": "sh-guion",
+      "titulo": "Manuscrito de 9 shorts (gancho, guion, 6 auditorías y árbitro)",
+      "entregable": "guion-v2.md: 9 shorts de 30–60 s armados con frases ya grabadas del Prólogo, Ep. 1 y Ep. 2, más 4 frases nuevas de gancho (ElevenLabs, eleven_v4, −16 LUFS).",
+      "estado": "hecho",
+      "real": {
+        "inicio": "2026-12-11",
+        "fin": "2026-12-11"
+      },
+      "evidencia": [
+        "historia/videos/shorts/guion-v2.md",
+        "historia/videos/shorts/arbitraje_guion_2026-12-11.md",
+        "historia/videos/shorts/banco_tomas.md"
+      ]
+    },
+    {
+      "fase": "sh",
+      "depende_de": [
+        "sh-guion"
+      ],
+      "prevista": null,
+      "bloqueo": null,
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "id": "sh-motor",
+      "titulo": "Motor vertical 1080×1920 (Short.tsx, 17 piezas, subtítulos palabra por palabra, constructor)",
+      "entregable": "src/shorts/ y scripts/shorts_construir.py: el short es datos (fuente.json → short.json); reusa la voz de los episodios por tramos; música normalizada por short. Prototipo sh04 renderizado: 35,6 s, −16,1 LUFS.",
+      "estado": "en_curso",
+      "real": {
+        "inicio": "2026-12-11",
+        "fin": null
+      },
+      "evidencia": [
+        "historia/src/shorts/",
+        "historia/scripts/shorts_construir.py",
+        "historia/videos/shorts/sh04/fuente.json"
+      ]
+    },
+    {
+      "fase": "sh",
+      "depende_de": [
+        "sh-motor"
+      ],
+      "prevista": null,
+      "bloqueo": null,
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "id": "sh-construir",
+      "titulo": "Construir, renderizar y auditar los 9 shorts",
+      "entregable": "Un MP4 por short, revisado con hojas de contactos y auditoría visual en paralelo con árbitro; pendientes de Gerson listados en el informe.",
+      "estado": "en_curso",
+      "real": {
+        "inicio": "2026-12-11",
+        "fin": null
+      },
+      "evidencia": []
     }
   ]
 }

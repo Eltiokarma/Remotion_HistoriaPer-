@@ -12,7 +12,7 @@ Actualizado: **2026-12-11**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **112** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **113** · 🔄 en curso: **17** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -168,9 +168,11 @@ gantt
   Ep. 3 · Guion v7 decisiones de Gerson sobre los pendientes del 5 de diciembre :done, e3guionv7, 2026-12-11, 1d
   Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md) riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones :done, e2nivelep1, 2026-12-05, 1d
   Vista previa del Ep. 2 con la música v4 (720p, menos de 50 MB) :done, e2vistam4, 2026-12-05, 2d
+  section Shorts verticales · Prólogo, Ep. 1 y Ep. 2
+  Manuscrito de 9 shorts (gancho, guion, 6 auditorías y árbitro) :done, shguion, 2026-12-11, 1d
 ```
 
-Sin fecha (31): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
+Sin fecha (33): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `sh-motor` (🔄 en curso), `sh-construir` (🔄 en curso).
 
 ## Tareas
 
@@ -1142,6 +1144,25 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-05 → 2026-12-06
   - Tiempo: H ¿? · A ¿? · R 9103 s en contenedor · tokens ¿?
   - Evidencia: [002-saqueo-patriota/musica_v4_2026-12-05.md](historia/videos/002-saqueo-patriota/musica_v4_2026-12-05.md)
+
+### Shorts verticales · Prólogo, Ep. 1 y Ep. 2
+
+- [x] **Manuscrito de 9 shorts (gancho, guion, 6 auditorías y árbitro)** `sh-guion` — ✅ hecho
+  - Entregable: guion-v2.md: 9 shorts de 30–60 s armados con frases ya grabadas del Prólogo, Ep. 1 y Ep. 2, más 4 frases nuevas de gancho (ElevenLabs, eleven_v4, −16 LUFS).
+  - Prevista: — · Real: 2026-12-11
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [shorts/guion-v2.md](historia/videos/shorts/guion-v2.md) · [shorts/arbitraje_guion_2026-12-11.md](historia/videos/shorts/arbitraje_guion_2026-12-11.md) · [shorts/banco_tomas.md](historia/videos/shorts/banco_tomas.md)
+- [ ] **Motor vertical 1080×1920 (Short.tsx, 17 piezas, subtítulos palabra por palabra, constructor)** `sh-motor` — 🔄 en curso
+  - Entregable: src/shorts/ y scripts/shorts_construir.py: el short es datos (fuente.json → short.json); reusa la voz de los episodios por tramos; música normalizada por short. Prototipo sh04 renderizado: 35,6 s, −16,1 LUFS.
+  - Depende de: `sh-guion`
+  - Prevista: — · Real: 2026-12-11 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [shorts/](historia/src/shorts/) · [scripts/shorts_construir.py](historia/scripts/shorts_construir.py) · [sh04/fuente.json](historia/videos/shorts/sh04/fuente.json)
+- [ ] **Construir, renderizar y auditar los 9 shorts** `sh-construir` — 🔄 en curso
+  - Entregable: Un MP4 por short, revisado con hojas de contactos y auditoría visual en paralelo con árbitro; pendientes de Gerson listados en el informe.
+  - Depende de: `sh-motor`
+  - Prevista: — · Real: 2026-12-11 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
 
 ## Máquinas
 
