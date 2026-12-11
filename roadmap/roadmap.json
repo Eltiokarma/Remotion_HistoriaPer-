@@ -4081,7 +4081,7 @@
       "id": "f0-flujo-largos",
       "fase": "f0",
       "titulo": "Flujo de trabajo de los videos largos (desde el Ep. 3), diseñado por la mesa de skills, y buzón entre cuentas",
-      "entregable": "historia/videos/largos/: FLUJO_LARGOS.md (vueltas V0–V6 sobre una sola pieza, revisión conjunta de las once sillas, bloqueos por vuelta, dueños entre cuentas, entrada del Ep. 3), SKILLS_LARGOS.md, plantillas, mesa de 11 sillas en 2 rondas con su arbitraje, y el buzón (README y leer.sh, probado con mensajes de prueba en una rama local). Pendiente de que Gerson lo apruebe (§11) y de fusionarlo a main para que la otra cuenta lo vea.",
+      "entregable": "historia/videos/largos/: FLUJO_LARGOS.md (vueltas V0–V6 sobre una sola pieza, revisión conjunta de las once sillas, bloqueos por vuelta, dueños entre cuentas, entrada del Ep. 3), SKILLS_LARGOS.md, plantillas, mesa de 11 sillas en 2 rondas con su arbitraje, y el buzón (README y leer.sh, probado con mensajes de prueba en una rama local). En main por el PR #12. Corregido el 2026-12-11 con lo aprendido en el sh03 de los shorts: ritmo visual (un cambio en pantalla cada 3 s como máximo) y plan de animación plano por plano atado a la voz, render de revisión del movimiento a 960 × 540 en la puerta de cada acto, y alineacion-visual, skill-tipografico y design-interface-animation copiados a .claude/skills/.",
       "estado": "en_curso",
       "depende_de": [],
       "prevista": null,
@@ -4089,11 +4089,12 @@
         "inicio": "2026-12-11",
         "fin": null
       },
-      "bloqueo": "Esperando la aprobación de Gerson (FLUJO_LARGOS.md §11) y la fusión a main",
+      "bloqueo": "Esperando la aprobación de Gerson (FLUJO_LARGOS.md §11), incluido el pedido permanente del render de revisión por acto (§11, punto 3; historia/CLAUDE.md §14)",
       "evidencia": [
         "historia/videos/largos/FLUJO_LARGOS.md",
         "historia/videos/largos/mesa/arbitraje.md",
-        "historia/videos/largos/buzon/README.md"
+        "historia/videos/largos/buzon/README.md",
+        "historia/videos/largos/buzon/2026-12-11_2252_flujo-a-largos_ritmo-visual-y-render-de-revision.md"
       ],
       "tiempo": {
         "humano_min": null,

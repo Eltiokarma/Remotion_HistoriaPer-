@@ -69,6 +69,8 @@
 ## Movimiento (Animación)
 
 - **Se anima:** … · **se congela:** … · **escena clímax:** sNN · **excepción de movimiento:** …
+- **Ritmo visual:** un cambio en pantalla cada 3 s como máximo mientras habla la voz. **Quietudes declaradas:** … (respiros,
+  silencio deliberado, palabra clave, sentido del párrafo; cada una con su motivo) · **plan de animación por acto:** `vueltas/<vuelta>/plan_animacion.md`
 
 ## Pantalla
 
@@ -76,7 +78,6 @@
 - **Pares críticos** (contraste calculado, fecha): …
 - **Reparto del rojo:** corrector y culpa: … · pérdida (apagado): …
 - **Subtítulos:** cuerpo … · posición … · contraste …
-- **No cubierto** (si falta un skill): …
 
 ## Sonido
 
