@@ -1,0 +1,20 @@
+{
+  "episodio": "NNN-slug",
+  "nota": "Una fila por párrafo audiovisual. Cada silla escribe solo su columna y sube v al cambiarla. No se repite lo que ya está en escenas.json, linea.json ni voz_palabras.json (tiempos, piezas, beats).",
+  "filas": [
+    {
+      "id": "s01.p1",
+      "escena": "s01",
+      "acto": 1,
+      "v": 1,
+      "texto": { "dice": "", "pantalla": "", "fuente": "", "estado": "por verificar" },
+      "ensenar": { "se_entiende": "", "concepto": "", "senal": "" },
+      "estructura": { "intensidad": null, "verbo": "", "plano": "" },
+      "animacion": { "peso": "", "se_mueve": "", "se_congela": "", "si_se_quita": "" },
+      "imagen": { "afirma": "", "estado": "falta", "pieza": "" },
+      "pantalla": { "rotulos_nuevos": null, "encendidos": null, "esquema": "" },
+      "sonido": { "musica": "", "silencio": false, "hit": "" },
+      "plataforma": { "bucle": "", "riesgo": "" }
+    }
+  ]
+}

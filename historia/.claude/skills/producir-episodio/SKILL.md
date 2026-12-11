@@ -5,6 +5,12 @@ description: Cómo producir un episodio completo del canal de historia (historia
 
 # Producir un episodio con agentes en paralelo
 
+> **Videos largos desde el Ep. 3 (2026-12-11):** el orden de trabajo es el de
+> [`historia/videos/largos/FLUJO_LARGOS.md`](../../../videos/largos/FLUJO_LARGOS.md): vueltas sobre una sola pieza, con
+> revisión conjunta de todas las sillas y la última palabra de Dirección. Reemplaza las fases 1 a 6 de este skill. De este
+> archivo siguen valiendo §1 (quién hace qué), §3 (plantilla de encargo), §4 (el árbitro, para las apelaciones) y la Fase 2
+> (la voz). Empieza por `historia/videos/largos/README.md`.
+
 Decidido por Gerson el 4 de diciembre de 2026, después de cerrar el Ep. 1 y rehacer el Ep. 3: **esta es la forma de
 trabajo de todos los episodios que vienen**. La meta es que baste un prompt («Produce el Ep. N: <slug>») para que se
 cree todo, y que Gerson solo intervenga en las puertas marcadas con **[Gerson]**.

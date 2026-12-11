@@ -12,7 +12,7 @@ Actualizado: **2026-12-11**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **112** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **112** · 🔄 en curso: **16** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -31,6 +31,7 @@ Actualizado: **2026-12-11**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 - `e2-narracion` Narración del 0·3 con ElevenLabs (Joder Jolines, eleven_v4), con emoción por frase y tiempos reales: Falta que Gerson la escuche (pronunciación de nombres, emoción, ritmo) antes de cuadrar los beats.
 - `e2-arco-guiones` Guiones del Prólogo (puente) y de los episodios 1 a 4, escritos con escribidor-escribano y diseno-y-animacion y revisados por el Escribano: Espera las decisiones de Gerson: recortes propuestos por el Escribano en cada episodio (el Ep. 3 tiene fe; los Ep. 1, 2 y 4 la tienen al aplicar los recortes) y las frases que son inferencia nuestra. Después: adaptar narracion_construir.py y storyboard a los guiones v2 y regenerar la voz.
 - `serie-biblioteca-referencias-r2-20261204` Biblioteca R2 completa para la nueva tanda de recursos: La descarga íntegra requiere una conexión de nube con acceso de lectura a historia-recursos.
+- `f0-flujo-largos` Flujo de trabajo de los videos largos (desde el Ep. 3), diseñado por la mesa de skills, y buzón entre cuentas: Esperando la aprobación de Gerson (FLUJO_LARGOS.md §11) y la fusión a main
 
 ## Vista temporal
 
@@ -170,7 +171,7 @@ gantt
   Vista previa del Ep. 2 con la música v4 (720p, menos de 50 MB) :done, e2vistam4, 2026-12-05, 2d
 ```
 
-Sin fecha (31): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
+Sin fecha (32): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
 
 ## Tareas
 
@@ -244,6 +245,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: 103 páginas: 96 con texto y 7 sin texto extraíble (carátula y blancos). 82 encabezados numerados verificados: página impresa = PDF + 1, sin discordancias. Las 96 páginas conservan los mismos caracteres alfanuméricos que la extracción; 475 cortes de palabra unidos (67 revisados a mano). Sin cuadros estadísticos en este tramo. El PDF no está en git. Sin cotejo visual palabra por palabra. Recotejo del Ep. 1: la voz no cambia; se corrigieron un rótulo, dos citas de tablas y cuatro páginas; se cerraron el bando de Aguirre, Mesía y Holgado y el decreto del contrabando; sigue abierto el año de la prisión de Alasta, que el libro no da.
   - Evidencia: [quiroz-2013-texto/Parte_01_PDF_001-103.md](historia/bibliografia/quiroz-2013-texto/Parte_01_PDF_001-103.md) · [quiroz-2013-texto/Control_conversion.json](historia/bibliografia/quiroz-2013-texto/Control_conversion.json) · [quiroz-2013-texto/LEEME.md](historia/bibliografia/quiroz-2013-texto/LEEME.md) · [005-la-plata-y-el-mercurio/recotejo_parte1_2026-12-01.md](historia/videos/005-la-plata-y-el-mercurio/recotejo_parte1_2026-12-01.md)
+- [ ] **Flujo de trabajo de los videos largos (desde el Ep. 3), diseñado por la mesa de skills, y buzón entre cuentas** `f0-flujo-largos` — 🔄 en curso
+  - Entregable: historia/videos/largos/: FLUJO_LARGOS.md (vueltas V0–V6 sobre una sola pieza, revisión conjunta de las once sillas, bloqueos por vuelta, dueños entre cuentas, entrada del Ep. 3), SKILLS_LARGOS.md, plantillas, mesa de 11 sillas en 2 rondas con su arbitraje, y el buzón (README y leer.sh, probado con mensajes de prueba en una rama local). Pendiente de que Gerson lo apruebe (§11) y de fusionarlo a main para que la otra cuenta lo vea.
+  - Prevista: — · Real: 2026-12-11 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Bloqueo: Esperando la aprobación de Gerson (FLUJO_LARGOS.md §11) y la fusión a main
+  - Evidencia: [largos/FLUJO_LARGOS.md](historia/videos/largos/FLUJO_LARGOS.md) · [mesa/arbitraje.md](historia/videos/largos/mesa/arbitraje.md) · [buzon/README.md](historia/videos/largos/buzon/README.md)
 
 ### Fase 1 · Tanda 1 de muestras (5 s)
 
