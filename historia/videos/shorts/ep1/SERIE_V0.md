@@ -100,5 +100,6 @@ Escribano: doy fe (2026-12-11), con reparos aplicados
 - **Licencias de Higgsfield:** el plan es comercial. Si una imagen no estuviera cubierta, se regenera.
 - **Datos menores:** se sacan del libro (que está en `bibliografia/`) o de internet. **En el short no se citan**; la cita
   queda en la biblia, y en el video largo, si toca.
-- **Siguen pendientes:** la muestra (sh06 o sh05), sh07 de reserva, el ángulo de sh02 con la posible fusión de sh04 con
-  sh03, y el orden.
+- **Orden:** cronológico («Que sea cronológico, rey»).
+- **Siguen pendientes:** la muestra (ahora recomiendo sh03), sh07 de reserva, el ángulo de sh02 con la posible fusión de sh04
+  con sh02, y si sh09 cierra la serie.
