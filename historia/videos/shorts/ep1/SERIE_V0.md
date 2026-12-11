@@ -65,7 +65,7 @@ aplicados (`v0/escribano_fe.md`). Q = Quiroz 2013, con página. Detalle de cada 
 no conoce y Quiroz no dice que la carta causara la prisión. **R2 (otra bandera)** pasa al Ep. 2, que es su capítulo.
 
 **Curva de la serie:** 3 · 3 · 4 · **5** · 3 · 3 · 4 · 4 · 2. El pico es la muestra; el final baja.
-**Voz:** en cada short calla al menos 1 s antes del golpe, porque los prototipos aceleran ahí. La toma de trabajo espera tu elección.
+**Voz:** en cada short calla al menos 1 s antes del golpe, porque los prototipos aceleran ahí. La voz es Joder Jolines con el ajuste B (elegida por Karma el 2026-12-11).
 **[VERIFICAR] que siguen abiertos:** la fecha de Cañete (sh03), la glosa de alcabala (sh05) y las licencias de Higgsfield y Suno antes de publicar.
 
 ---
@@ -77,6 +77,5 @@ no conoce y Quiroz no dice que la carta causara la prisión. **R2 (otra bandera)
 3. **¿sh07 queda de reserva** y R2 pasa al Ep. 2?
 4. **¿Apruebas el ángulo nuevo de sh02** (sin el mar) **y que sh04 se funda con sh03** si el salto de época no se sostiene?
 5. **¿Apruebas el orden:** abrir con sh03, que se entiende en frío, y cerrar con sh09?
-6. **La voz,** después de oír los prototipos.
 
 Escribano: doy fe (2026-12-11), con reparos aplicados
