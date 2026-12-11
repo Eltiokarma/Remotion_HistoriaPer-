@@ -4050,6 +4050,33 @@
       }
     },
     {
+      "id": "e2-v0-largos",
+      "fase": "e2",
+      "titulo": "Ep. 2: V0 de diagnóstico con el flujo de los largos (biblia y guion v8)",
+      "entregable": "historia/videos/002-saqueo-patriota/flujo/: biblia, tablero de 61 filas y la V0 con 11 sillas. guion-v8.md con 17 frases cambiadas y cotejadas (0 altas, 0 medias) y 3 preguntas para Gerson. La puerta pasa con condiciones. En la rama claude/exciting-dijkstra-qwzxtm, sin fusionar a main.",
+      "estado": "bloqueado",
+      "depende_de": [
+        "e2-vista-m4"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-11",
+        "fin": null
+      },
+      "bloqueo": "Decisiones de Gerson: la puerta V0, tres frases de la v8, el título, el permiso para regrabar 8 escenas y la fusión a main",
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/flujo/biblia.md",
+        "historia/videos/002-saqueo-patriota/flujo/vueltas/V0-episodio/decision.md",
+        "historia/videos/002-saqueo-patriota/guion-v8.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      }
+    },
+    {
       "id": "f4-pagina-revision",
       "fase": "f4",
       "titulo": "Página de revisión de episodios (notas por escena, dictado, bandeja y plan)",
