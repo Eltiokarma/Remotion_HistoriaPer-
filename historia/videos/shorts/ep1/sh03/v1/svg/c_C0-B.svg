@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920"><defs>
+<filter id="pluma" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="2" seed="7" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale="2.2" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="des" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+<linearGradient id="lomo" x1="0" x2="1"><stop offset="0" stop-color="#6B5646" stop-opacity="0"/><stop offset="0.5" stop-color="#6B5646" stop-opacity="0.45"/><stop offset="1" stop-color="#6B5646" stop-opacity="0"/></linearGradient>
+<marker id="flecha" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#B3261E"/></marker>
+</defs><rect width="1080" height="1920" fill="#E0D7C7"/><rect x="96" y="216" width="840" height="1284" fill="none" stroke="#B49B80" stroke-width="3" stroke-dasharray="14 14" opacity="0.8"/><g filter="url(#pluma)"><g><ellipse cx="530.4" cy="1386" rx="132" ry="14.4" fill="#6B5646" opacity="0.5" filter="url(#des)"/><rect x="426" y="1350" width="180" height="30" fill="#B49B80" stroke="#2A231C" stroke-width="6"/>
+  <line x1="516" y1="1350" x2="516" y2="750" stroke="#2A231C" stroke-width="10"/>
+  <line x1="216" y1="770" x2="816" y2="770" stroke="#2A231C" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="516" cy="770" r="14" fill="#F1E9DA" stroke="#2A231C" stroke-width="5"/>
+  <line x1="216" y1="770" x2="146" y2="1070" stroke="#2A231C" stroke-width="3"/><line x1="216" y1="770" x2="286" y2="1070" stroke="#2A231C" stroke-width="3"/><path d="M121 1070 Q216 1120 311 1070 Z" fill="#B49B80" stroke="#2A231C" stroke-width="6"/><line x1="816" y1="770" x2="746" y2="1070" stroke="#2A231C" stroke-width="3"/><line x1="816" y1="770" x2="886" y2="1070" stroke="#2A231C" stroke-width="3"/><path d="M721 1070 Q816 1120 911 1070 Z" fill="#B49B80" stroke="#2A231C" stroke-width="6"/>
+  </g><g><ellipse cx="226.8" cy="1068" rx="99" ry="10.8" fill="#6B5646" opacity="0.5" filter="url(#des)"/>
+  <rect x="140.4" y="942" width="12.6" height="120" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <rect x="279" y="942" width="12.6" height="120" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M136.8 942 L136.8 798 Q216 756 295.2 798 L295.2 942 Z" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
+  <path d="M156.6 933 L156.6 813 Q216 783 275.4 813 L275.4 933 Z" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M156.6 933 L156.6 813 Q198 792 194.4 795 L180 933 Z" fill="#B49B80" opacity="0.55"/>
+  <path d="M180 772.5 Q201.6 771 207 756 L216 744 L225 756 Q230.4 771 252 772.5 Z" fill="#F1E9DA" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M118.8 942 L313.2 942 L302.4 963 L129.6 963 Z" fill="#F1E9DA" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
+  <rect x="129.6" y="963" width="172.8" height="18" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <rect x="108" y="894" width="28.8" height="15" rx="6" fill="#F1E9DA" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <rect x="295.2" y="894" width="28.8" height="15" rx="6" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <line x1="120.6" y1="909" x2="120.6" y2="942" stroke="#2A231C" stroke-linejoin="round" stroke-width="6"/>
+  <line x1="311.4" y1="909" x2="311.4" y2="942" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
+  <rect x="133.2" y="981" width="14.4" height="81" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="6"/>
+  <rect x="284.4" y="981" width="14.4" height="81" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
+  </g><g><ellipse cx="825" cy="1068" rx="82.5" ry="9" fill="#6B5646" opacity="0.5" filter="url(#des)"/><path d="M798 927 Q733.5 979.5 741 1039.5 Q748.5 1062 816 1062 Q883.5 1062 891 1039.5 Q898.5 979.5 834 927 Z" fill="#F1E9DA" stroke="#2A231C" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M838.5 972 Q883.5 1009.5 868.5 1050" fill="none" stroke="#B49B80" stroke-width="21" stroke-linecap="round"/>
+  <path d="M786 924 L846 924" stroke="#2A231C" stroke-width="6" stroke-linecap="round"/></g><g><ellipse cx="756.6" cy="1068" rx="60.5" ry="6.6" fill="#6B5646" opacity="0.5" filter="url(#des)"/><path d="M736.8 963 Q689.5 1001.5 695 1045.5 Q700.5 1062 750 1062 Q799.5 1062 805 1045.5 Q810.5 1001.5 763.2 963 Z" fill="#F1E9DA" stroke="#2A231C" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M766.5 996 Q799.5 1023.5 788.5 1053.2" fill="none" stroke="#B49B80" stroke-width="15.4" stroke-linecap="round"/>
+  <path d="M728 960.8 L772 960.8" stroke="#2A231C" stroke-width="6" stroke-linecap="round"/></g><g><ellipse cx="886" cy="1068" rx="55" ry="6" fill="#6B5646" opacity="0.5" filter="url(#des)"/><path d="M868 972 Q825 1007 830 1047 Q835 1062 880 1062 Q925 1062 930 1047 Q935 1007 892 972 Z" fill="#F1E9DA" stroke="#2A231C" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M895 1002 Q925 1027 915 1054" fill="none" stroke="#B49B80" stroke-width="14" stroke-linecap="round"/>
+  <path d="M860 970 L900 970" stroke="#2A231C" stroke-width="6" stroke-linecap="round"/></g></g><text x="816" y="1190" font-family="'HA Maquina', monospace" font-size="44" fill="#2A231C" text-anchor="middle" paint-order="stroke" stroke="#E0D7C7" stroke-width="8.8" stroke-linejoin="round">250 000 pesos</text></svg>

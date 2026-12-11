@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920"><defs>
+<filter id="pluma" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="2" seed="7" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale="2.2" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="des" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+<linearGradient id="lomo" x1="0" x2="1"><stop offset="0" stop-color="#6B5646" stop-opacity="0"/><stop offset="0.5" stop-color="#6B5646" stop-opacity="0.45"/><stop offset="1" stop-color="#6B5646" stop-opacity="0"/></linearGradient>
+<marker id="flecha" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#B3261E"/></marker>
+</defs><rect width="1080" height="1920" fill="#E0D7C7"/><rect x="96" y="216" width="840" height="1284" fill="none" stroke="#B49B80" stroke-width="3" stroke-dasharray="14 14" opacity="0.8"/><g filter="url(#pluma)"><g><ellipse cx="529.7" cy="646" rx="125.4" ry="13.7" fill="#6B5646" opacity="0.5" filter="url(#des)"/>
+  <rect x="420.2" y="488" width="16" height="152" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <rect x="595.8" y="488" width="16" height="152" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M415.7 488 L415.7 305.6 Q516 252.4 616.3 305.6 L616.3 488 Z" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
+  <path d="M440.8 476.6 L440.8 324.6 Q516 286.6 591.2 324.6 L591.2 476.6 Z" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M440.8 476.6 L440.8 324.6 Q493.2 298 488.6 301.8 L470.4 476.6 Z" fill="#B49B80" opacity="0.55"/>
+  <path d="M470.4 273.3 Q497.8 271.4 504.6 252.4 L516 237.2 L527.4 252.4 Q534.2 271.4 561.6 273.3 Z" fill="#F1E9DA" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M392.9 488 L639.1 488 L625.4 514.6 L406.6 514.6 Z" fill="#F1E9DA" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
+  <rect x="406.6" y="514.6" width="218.9" height="22.8" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <rect x="379.2" y="427.2" width="36.5" height="19" rx="7.6" fill="#F1E9DA" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <rect x="616.3" y="427.2" width="36.5" height="19" rx="7.6" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <line x1="395.2" y1="446.2" x2="395.2" y2="488" stroke="#2A231C" stroke-linejoin="round" stroke-width="6"/>
+  <line x1="636.8" y1="446.2" x2="636.8" y2="488" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
+  <rect x="411.1" y="537.4" width="18.2" height="102.6" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="6"/>
+  <rect x="602.6" y="537.4" width="18.2" height="102.6" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
+  </g><line x1="516" y1="660" x2="516" y2="760" stroke="#6B5646" stroke-width="2.5" stroke-dasharray="10 12"/><g><ellipse cx="531.8" cy="1346" rx="145.2" ry="15.8" fill="#6B5646" opacity="0.5" filter="url(#des)"/><line x1="696" y1="800" x2="696" y2="1340" stroke="#2A231C" stroke-width="12" stroke-linecap="round"/><circle cx="696" cy="794" r="15" fill="#F1E9DA" stroke="#2A231C" stroke-width="4"/><path d="M426 872 Q516 842 606 872 L648 1304 L384 1304 Z" fill="#6B5646" stroke="#2A231C" stroke-width="8" stroke-linejoin="round"/><rect x="456" y="1298" width="42" height="42" fill="#2A231C"/><rect x="534" y="1298" width="42" height="42" fill="#2A231C"/><circle cx="516" cy="794" r="54" fill="#F1E9DA" stroke="#2A231C" stroke-width="6"/><path d="M424.2 769.7 Q516 669.8 607.8 769.7 Q516 745.4 424.2 769.7 Z" fill="#2A231C"/><rect x="396" y="944" width="120" height="90" fill="#F1E9DA" stroke="#2A231C" stroke-width="4" transform="rotate(-8 456 992)"/></g></g><g><path d="M535 270.2 Q542.5 330.1 590 330" fill="none" stroke="#2A231C" stroke-width="3"/>
+  <g transform="rotate(-4 590 330)">
+  <path d="M590 330 L608 304.5 L873.8 304.5 L873.8 355.5 L608 355.5 Z" fill="#F1E9DA" stroke="#2A231C" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="606.5" cy="330" r="3.9" fill="#E0D7C7" stroke="#2A231C" stroke-width="2.5"/>
+  <text x="618.5" y="340.5" font-family="'HA Maquina', monospace" font-size="30" fill="#2A231C">250 000 pesos</text></g></g><text x="700" y="960" font-family="'HA Maquina', monospace" font-size="52" fill="#2A231C" text-anchor="start" paint-order="stroke" stroke="#E0D7C7" stroke-width="10.4" stroke-linejoin="round">corregidor</text></svg>

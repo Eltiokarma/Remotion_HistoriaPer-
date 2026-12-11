@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920"><defs>
+<filter id="pluma" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="2" seed="7" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale="2.2" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="des" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+<linearGradient id="lomo" x1="0" x2="1"><stop offset="0" stop-color="#6B5646" stop-opacity="0"/><stop offset="0.5" stop-color="#6B5646" stop-opacity="0.45"/><stop offset="1" stop-color="#6B5646" stop-opacity="0"/></linearGradient>
+<marker id="flecha" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#B3261E"/></marker>
+</defs><rect width="1080" height="1920" fill="#E0D7C7"/><rect x="96" y="216" width="840" height="1284" fill="none" stroke="#B49B80" stroke-width="3" stroke-dasharray="14 14" opacity="0.8"/><g filter="url(#pluma)"><g><ellipse cx="547" cy="1306" rx="283.8" ry="31" fill="#6B5646" opacity="0.5" filter="url(#des)"/>
+  <rect x="299.3" y="956" width="36.1" height="344" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <rect x="696.6" y="956" width="36.1" height="344" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M289 956 L289 543.2 Q516 422.8 743 543.2 L743 956 Z" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
+  <path d="M345.7 930.2 L345.7 586.2 Q516 500.2 686.3 586.2 L686.3 930.2 Z" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M345.7 930.2 L345.7 586.2 Q464.4 526 454.1 534.6 L412.8 930.2 Z" fill="#B49B80" opacity="0.55"/>
+  <path d="M412.8 470.1 Q474.7 465.8 490.2 422.8 L516 388.4 L541.8 422.8 Q557.3 465.8 619.2 470.1 Z" fill="#F1E9DA" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M237.4 956 L794.6 956 L763.7 1016.2 L268.3 1016.2 Z" fill="#F1E9DA" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
+  <rect x="268.3" y="1016.2" width="495.4" height="51.6" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <rect x="206.4" y="818.4" width="82.6" height="43" rx="17.2" fill="#F1E9DA" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <rect x="743" y="818.4" width="82.6" height="43" rx="17.2" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <line x1="242.5" y1="861.4" x2="242.5" y2="956" stroke="#2A231C" stroke-linejoin="round" stroke-width="6"/>
+  <line x1="789.5" y1="861.4" x2="789.5" y2="956" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
+  <rect x="278.6" y="1067.8" width="41.3" height="232.2" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="6"/>
+  <rect x="712.1" y="1067.8" width="41.3" height="232.2" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
+  </g></g><g><path d="M559 461.4 Q539.5 540.7 560 560" fill="none" stroke="#2A231C" stroke-width="3"/>
+  <g transform="rotate(-4 560 560)">
+  <path d="M560 560 L591.2 515.8 L1051.9 515.8 L1051.9 604.2 L591.2 604.2 Z" fill="#F1E9DA" stroke="#2A231C" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="588.6" cy="560" r="6.8" fill="#E0D7C7" stroke="#2A231C" stroke-width="2.5"/>
+  <text x="609.4" y="578.2" font-family="'HA Maquina', monospace" font-size="52" fill="#2A231C">250 000 pesos</text></g></g></svg>
