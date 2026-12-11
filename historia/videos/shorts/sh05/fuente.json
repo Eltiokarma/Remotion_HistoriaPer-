@@ -1,0 +1,208 @@
+{
+ "id": "sh05",
+ "titulo": "La plata que no pagaba al rey",
+ "episodio": "Ep. 1 · La plata y el mercurio",
+ "inicio": 0.3,
+ "cola": 1.6,
+ "clips": [
+  {
+   "id": "a",
+   "toma": "nueva·sh05",
+   "pausa": 0.12
+  },
+  {
+   "id": "b",
+   "toma": "ep1·s05·f10",
+   "pausa": 0
+  },
+  {
+   "id": "c",
+   "toma": "ep1·s05·f11",
+   "pausa": 0
+  },
+  {
+   "id": "d",
+   "toma": "ep1·s05·f13",
+   "pausa": 0
+  },
+  {
+   "id": "e",
+   "toma": "ep1·s05·f14",
+   "pausa": 0
+  },
+  {
+   "id": "f",
+   "toma": "ep1·s05·f15",
+   "pausa": 1.21
+  },
+  {
+   "id": "g",
+   "toma": "ep1·s05·f18",
+   "pausa": 0.12
+  },
+  {
+   "id": "h",
+   "toma": "ep1·s05·f20"
+  }
+ ],
+ "claves": [
+  "piña",
+  "fraude",
+  "quinto",
+  "quintar",
+  "contrabando"
+ ],
+ "planos": [
+  {
+   "tipo": "lamina",
+   "desde": 0,
+   "hasta": "b-0.1",
+   "entra": "corte",
+   "props": {
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/obj-plata-pina.png",
+    "quieta": true,
+    "pie": "PIÑA DE PLATA"
+   },
+   "beats": {
+    "pie": "a:piña"
+   }
+  },
+  {
+   "tipo": "camino",
+   "desde": "b-0.1",
+   "hasta": "f-0.1",
+   "entra": "empuje",
+   "beats": {
+    "p0": "b",
+    "p1": "b:fundición",
+    "p2": "b:barras.",
+    "p3": "e:prohibía",
+    "salto": "e:vender"
+   },
+   "props": {
+    "pasos": [
+     "PIÑA",
+     "FUNDICIÓN OFICIAL",
+     "BARRA",
+     "VENTA"
+    ],
+    "salta": "VENTA",
+    "objeto": "barra",
+    "fuente": "p. 129 n. 2"
+   }
+  },
+  {
+   "tipo": "sello",
+   "desde": "c:quinto-0.15",
+   "hasta": "d:quintada-0.1",
+   "entra": "corte",
+   "beats": {
+    "cae": "c:quinto"
+   },
+   "props": {
+    "texto": "QUINTO REAL",
+    "color": "tinta",
+    "y": 1160,
+    "size": 44
+   }
+  },
+  {
+   "tipo": "sello",
+   "desde": "d:quintada-0.2",
+   "hasta": "f-0.1",
+   "entra": "corte",
+   "beats": {
+    "cae": "d:quintada"
+   },
+   "props": {
+    "texto": "QUINTADA",
+    "color": "tinta",
+    "y": 1160,
+    "size": 44
+   }
+  },
+  {
+   "tipo": "palabra",
+   "desde": "f-0.1",
+   "hasta": "g-0.1",
+   "entra": "iris",
+   "peso": "solemne",
+   "props": {
+    "texto": "EL FRAUDE",
+    "color": "tinta"
+   }
+  },
+  {
+   "tipo": "camino",
+   "desde": "g-0.1",
+   "hasta": "h:veces-0.1",
+   "entra": "corte",
+   "beats": {
+    "p0": "g:piña",
+    "p1": "g:piña",
+    "salto": "g:quintar",
+    "p2": "g:mercancía"
+   },
+   "props": {
+    "pasos": [
+     "PIÑA",
+     "FUNDICIÓN OFICIAL",
+     "MERCANCÍA DE CONTRABANDO"
+    ],
+    "salta": "FUNDICIÓN OFICIAL",
+    "objeto": "moneda"
+   }
+  },
+  {
+   "tipo": "cadena",
+   "desde": "h:veces-0.1",
+   "hasta": "fin-1.5",
+   "entra": "corte",
+   "beats": {
+    "p0": "h:quinto",
+    "p1": "h:impuesto"
+   },
+   "props": {
+    "titulo": "LO QUE PERDÍA EL REY",
+    "pasos": [
+     "EL QUINTO DE LA PLATA",
+     "EL IMPUESTO DE LA MERCANCÍA"
+    ]
+   }
+  },
+  {
+   "tipo": "final",
+   "desde": "fin-1.5",
+   "hasta": "fin",
+   "entra": "iris",
+   "props": {
+    "serie": "Historia de la corrupción en el Perú",
+    "episodio": "Ep. 1 · La plata y el mercurio",
+    "titulo": "La mina del rey",
+    "minuto": "en el minuto 8:28"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "nombre": "higgsfield/37-sello-d-seco",
+   "en": "d:quintada",
+   "db": -14,
+   "dura": 0.6
+  },
+  {
+   "nombre": "nota-final",
+   "en": "fin-1.5",
+   "db": -10,
+   "dura": 1.5
+  }
+ ],
+ "musica": [
+  {
+   "pista": "005-la-plata-y-el-mercurio/musica/s04-m3.mp3",
+   "recorte_desde": 0,
+   "desde": 0,
+   "hasta": "fin"
+  }
+ ]
+}

@@ -1,0 +1,982 @@
+{
+ "id": "sh02",
+ "titulo": "Los días extra",
+ "serie": "Historia de la corrupción",
+ "episodio": "Prólogo",
+ "fps": 30,
+ "ancho": 1080,
+ "alto": 1920,
+ "duracion_s": 45.899,
+ "paleta": {
+  "fondo": "#1c1b19",
+  "papel": "#ede4d3",
+  "ocre": "#c2a878",
+  "rojo": "#b3261e",
+  "verde": "#5e6b4e"
+ },
+ "voz": [
+  {
+   "src": "videos/001-el-hombre/voz/s00.mp3",
+   "en": 0.3,
+   "recorte_desde": 22.9,
+   "recorte_hasta": 24.92,
+   "id": "a"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s01.mp3",
+   "en": 2.32,
+   "recorte_desde": 0.1,
+   "recorte_hasta": 1.16,
+   "id": "b"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s01.mp3",
+   "en": 3.38,
+   "recorte_desde": 1.32,
+   "recorte_hasta": 4.98,
+   "id": "c"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s01.mp3",
+   "en": 7.04,
+   "recorte_desde": 5.04,
+   "recorte_hasta": 7.74,
+   "id": "d"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s01.mp3",
+   "en": 9.74,
+   "recorte_desde": 8.34,
+   "recorte_hasta": 10.9,
+   "id": "e"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s01.mp3",
+   "en": 12.4,
+   "recorte_desde": 12.0,
+   "recorte_hasta": 17.939,
+   "id": "f"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s01.mp3",
+   "en": 18.339,
+   "recorte_desde": 18.539,
+   "recorte_hasta": 21.839,
+   "id": "g"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s01.mp3",
+   "en": 21.839,
+   "recorte_desde": 22.939,
+   "recorte_hasta": 24.939,
+   "id": "h"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s01.mp3",
+   "en": 25.639,
+   "recorte_desde": 26.14,
+   "recorte_hasta": 27.82,
+   "id": "i"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s01.mp3",
+   "en": 27.519,
+   "recorte_desde": 28.42,
+   "recorte_hasta": 32.1,
+   "id": "j"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s02.mp3",
+   "en": 31.319,
+   "recorte_desde": 0.1,
+   "recorte_hasta": 2.9,
+   "id": "k"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s02.mp3",
+   "en": 34.119,
+   "recorte_desde": 12.34,
+   "recorte_hasta": 17.91,
+   "id": "l"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s02.mp3",
+   "en": 39.849,
+   "recorte_desde": 22.01,
+   "recorte_hasta": 24.54,
+   "id": "m"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s02.mp3",
+   "en": 42.379,
+   "recorte_desde": 24.7,
+   "recorte_hasta": 25.9,
+   "id": "n"
+  }
+ ],
+ "musica": [
+  {
+   "src": "videos/shorts/sh02/musica-0.mp3",
+   "en": 0.0,
+   "hasta": 45.899,
+   "recorte_desde": 0.0,
+   "nivel_db": 0.0,
+   "duck_db": -10.0,
+   "origen": "005-la-plata-y-el-mercurio/musica/s02-m3.mp3",
+   "origen_desde": 8.0,
+   "ganancia_db": 11.9
+  }
+ ],
+ "sfx": [
+  {
+   "nombre": "hoja",
+   "en": 25.589,
+   "db": -16.0,
+   "dura": 0.8
+  },
+  {
+   "nombre": "nota-final",
+   "en": 44.399,
+   "db": -10.0,
+   "dura": 1.5
+  }
+ ],
+ "ambientes": [
+  {
+   "nombre": "hospital",
+   "en": 9.94,
+   "hasta": 21.86,
+   "db": -34.0,
+   "en_silencio": false
+  }
+ ],
+ "silencios": [
+  {
+   "desde": 23.639,
+   "hasta": 25.639
+  }
+ ],
+ "subtitulos": [
+  {
+   "p": "Y",
+   "d": 0.5,
+   "h": 0.62,
+   "g": 0
+  },
+  {
+   "p": "no",
+   "d": 0.54,
+   "h": 0.68,
+   "g": 0
+  },
+  {
+   "p": "llegó",
+   "d": 0.68,
+   "h": 0.88,
+   "g": 0
+  },
+  {
+   "p": "a",
+   "d": 0.88,
+   "h": 1.0,
+   "g": 0
+  },
+  {
+   "p": "ver",
+   "d": 1.0,
+   "h": 1.12,
+   "g": 1
+  },
+  {
+   "p": "su",
+   "d": 1.12,
+   "h": 1.26,
+   "g": 1
+  },
+  {
+   "p": "libro",
+   "d": 1.26,
+   "h": 1.48,
+   "g": 1,
+   "clave": true
+  },
+  {
+   "p": "en",
+   "d": 1.48,
+   "h": 1.64,
+   "g": 1
+  },
+  {
+   "p": "español.",
+   "d": 1.64,
+   "h": 1.86,
+   "g": 2
+  },
+  {
+   "p": "Nueva",
+   "d": 2.22,
+   "h": 2.76,
+   "g": 3
+  },
+  {
+   "p": "York.",
+   "d": 2.76,
+   "h": 3.14,
+   "g": 3
+  },
+  {
+   "p": "Ese",
+   "d": 3.38,
+   "h": 3.7,
+   "g": 4
+  },
+  {
+   "p": "historiador",
+   "d": 3.7,
+   "h": 4.22,
+   "g": 4
+  },
+  {
+   "p": "revisa",
+   "d": 4.22,
+   "h": 4.66,
+   "g": 4
+  },
+  {
+   "p": "con",
+   "d": 4.66,
+   "h": 4.88,
+   "g": 5
+  },
+  {
+   "p": "minuciosidad",
+   "d": 4.88,
+   "h": 5.62,
+   "g": 5
+  },
+  {
+   "p": "las",
+   "d": 5.62,
+   "h": 5.86,
+   "g": 5
+  },
+  {
+   "p": "pruebas",
+   "d": 5.86,
+   "h": 6.2,
+   "g": 6
+  },
+  {
+   "p": "de",
+   "d": 6.2,
+   "h": 6.34,
+   "g": 6
+  },
+  {
+   "p": "imprenta.",
+   "d": 6.34,
+   "h": 6.84,
+   "g": 6
+  },
+  {
+   "p": "Es",
+   "d": 7.16,
+   "h": 7.3,
+   "g": 7
+  },
+  {
+   "p": "la",
+   "d": 7.3,
+   "h": 7.42,
+   "g": 7
+  },
+  {
+   "p": "traducción",
+   "d": 7.42,
+   "h": 7.88,
+   "g": 7
+  },
+  {
+   "p": "al",
+   "d": 7.88,
+   "h": 8.02,
+   "g": 7
+  },
+  {
+   "p": "español",
+   "d": 8.02,
+   "h": 8.4,
+   "g": 8
+  },
+  {
+   "p": "de",
+   "d": 8.4,
+   "h": 8.64,
+   "g": 8
+  },
+  {
+   "p": "su",
+   "d": 8.64,
+   "h": 8.8,
+   "g": 8
+  },
+  {
+   "p": "último",
+   "d": 8.8,
+   "h": 9.14,
+   "g": 8
+  },
+  {
+   "p": "libro.",
+   "d": 9.14,
+   "h": 9.46,
+   "g": 9,
+   "clave": true
+  },
+  {
+   "p": "No",
+   "d": 9.66,
+   "h": 10.0,
+   "g": 10
+  },
+  {
+   "p": "le",
+   "d": 10.0,
+   "h": 10.12,
+   "g": 10
+  },
+  {
+   "p": "queda",
+   "d": 10.12,
+   "h": 10.32,
+   "g": 10
+  },
+  {
+   "p": "mucho",
+   "d": 10.32,
+   "h": 10.58,
+   "g": 10
+  },
+  {
+   "p": "tiempo,",
+   "d": 10.58,
+   "h": 11.0,
+   "g": 11
+  },
+  {
+   "p": "y",
+   "d": 11.0,
+   "h": 11.58,
+   "g": 12
+  },
+  {
+   "p": "lo",
+   "d": 11.58,
+   "h": 11.7,
+   "g": 12
+  },
+  {
+   "p": "sabe.",
+   "d": 11.7,
+   "h": 12.0,
+   "g": 12
+  },
+  {
+   "p": "En",
+   "d": 12.46,
+   "h": 12.68,
+   "g": 13
+  },
+  {
+   "p": "los",
+   "d": 12.68,
+   "h": 12.78,
+   "g": 13
+  },
+  {
+   "p": "agradecimientos",
+   "d": 12.78,
+   "h": 13.52,
+   "g": 13
+  },
+  {
+   "p": "menciona",
+   "d": 13.52,
+   "h": 14.18,
+   "g": 14
+  },
+  {
+   "p": "a",
+   "d": 14.18,
+   "h": 14.26,
+   "g": 14
+  },
+  {
+   "p": "sus",
+   "d": 14.26,
+   "h": 14.38,
+   "g": 14
+  },
+  {
+   "p": "médicos,",
+   "d": 14.38,
+   "h": 14.9,
+   "g": 15,
+   "clave": true
+  },
+  {
+   "p": "que",
+   "d": 14.9,
+   "h": 15.28,
+   "g": 16
+  },
+  {
+   "p": "alargaron",
+   "d": 15.28,
+   "h": 15.74,
+   "g": 16
+  },
+  {
+   "p": "esos",
+   "d": 15.74,
+   "h": 15.92,
+   "g": 16
+  },
+  {
+   "p": "días",
+   "d": 15.92,
+   "h": 16.24,
+   "g": 17
+  },
+  {
+   "p": "para",
+   "d": 16.24,
+   "h": 16.52,
+   "g": 17
+  },
+  {
+   "p": "que",
+   "d": 16.52,
+   "h": 16.68,
+   "g": 17
+  },
+  {
+   "p": "pudiera",
+   "d": 16.68,
+   "h": 17.02,
+   "g": 17
+  },
+  {
+   "p": "terminar",
+   "d": 17.02,
+   "h": 17.36,
+   "g": 18
+  },
+  {
+   "p": "el",
+   "d": 17.36,
+   "h": 17.62,
+   "g": 18
+  },
+  {
+   "p": "trabajo.",
+   "d": 17.62,
+   "h": 18.0,
+   "g": 18
+  },
+  {
+   "p": "Unas",
+   "d": 18.46,
+   "h": 18.72,
+   "g": 19
+  },
+  {
+   "p": "líneas",
+   "d": 18.72,
+   "h": 19.06,
+   "g": 19
+  },
+  {
+   "p": "más",
+   "d": 19.06,
+   "h": 19.22,
+   "g": 19
+  },
+  {
+   "p": "abajo",
+   "d": 19.22,
+   "h": 19.64,
+   "g": 19
+  },
+  {
+   "p": "celebra",
+   "d": 19.64,
+   "h": 20.18,
+   "g": 20
+  },
+  {
+   "p": "el",
+   "d": 20.18,
+   "h": 20.28,
+   "g": 20
+  },
+  {
+   "p": "nacimiento",
+   "d": 20.28,
+   "h": 20.74,
+   "g": 20
+  },
+  {
+   "p": "de",
+   "d": 20.74,
+   "h": 20.96,
+   "g": 21
+  },
+  {
+   "p": "su",
+   "d": 20.96,
+   "h": 21.14,
+   "g": 21
+  },
+  {
+   "p": "hijo.",
+   "d": 21.14,
+   "h": 21.38,
+   "g": 21
+  },
+  {
+   "p": "Murió",
+   "d": 21.86,
+   "h": 22.28,
+   "g": 22,
+   "clave": true
+  },
+  {
+   "p": "en",
+   "d": 22.28,
+   "h": 22.42,
+   "g": 22
+  },
+  {
+   "p": "enero",
+   "d": 22.42,
+   "h": 22.72,
+   "g": 22
+  },
+  {
+   "p": "de",
+   "d": 22.72,
+   "h": 22.86,
+   "g": 22
+  },
+  {
+   "p": "2013.",
+   "d": 22.86,
+   "h": 23.46,
+   "g": 23,
+   "clave": true
+  },
+  {
+   "p": "El",
+   "d": 25.559,
+   "h": 25.979,
+   "g": 24
+  },
+  {
+   "p": "libro",
+   "d": 25.979,
+   "h": 26.179,
+   "g": 24,
+   "clave": true
+  },
+  {
+   "p": "salió",
+   "d": 26.179,
+   "h": 26.579,
+   "g": 24
+  },
+  {
+   "p": "en",
+   "d": 26.579,
+   "h": 26.699,
+   "g": 24
+  },
+  {
+   "p": "mayo.",
+   "d": 26.699,
+   "h": 26.979,
+   "g": 25
+  },
+  {
+   "p": "Estos",
+   "d": 27.359,
+   "h": 27.939,
+   "g": 26
+  },
+  {
+   "p": "videos",
+   "d": 27.939,
+   "h": 28.239,
+   "g": 26
+  },
+  {
+   "p": "son",
+   "d": 28.239,
+   "h": 28.619,
+   "g": 26
+  },
+  {
+   "p": "sobre",
+   "d": 28.619,
+   "h": 28.899,
+   "g": 26
+  },
+  {
+   "p": "ese",
+   "d": 28.899,
+   "h": 29.179,
+   "g": 27
+  },
+  {
+   "p": "hombre,",
+   "d": 29.179,
+   "h": 29.499,
+   "g": 27
+  },
+  {
+   "p": "y",
+   "d": 29.499,
+   "h": 30.079,
+   "g": 28
+  },
+  {
+   "p": "sobre",
+   "d": 30.079,
+   "h": 30.279,
+   "g": 28
+  },
+  {
+   "p": "lo",
+   "d": 30.279,
+   "h": 30.439,
+   "g": 28
+  },
+  {
+   "p": "que",
+   "d": 30.439,
+   "h": 30.559,
+   "g": 28
+  },
+  {
+   "p": "encontró.",
+   "d": 30.559,
+   "h": 31.019,
+   "g": 29
+  },
+  {
+   "p": "Se",
+   "d": 31.219,
+   "h": 31.599,
+   "g": 30
+  },
+  {
+   "p": "llamaba",
+   "d": 31.599,
+   "h": 32.039,
+   "g": 30
+  },
+  {
+   "p": "Alfonso",
+   "d": 32.039,
+   "h": 32.879,
+   "g": 30
+  },
+  {
+   "p": "Quiroz",
+   "d": 32.879,
+   "h": 33.319,
+   "g": 31
+  },
+  {
+   "p": "Norris.",
+   "d": 33.319,
+   "h": 33.839,
+   "g": 31
+  },
+  {
+   "p": "El",
+   "d": 33.979,
+   "h": 34.379,
+   "g": 32
+  },
+  {
+   "p": "prólogo",
+   "d": 34.379,
+   "h": 34.739,
+   "g": 32
+  },
+  {
+   "p": "de",
+   "d": 34.739,
+   "h": 34.919,
+   "g": 32
+  },
+  {
+   "p": "ese",
+   "d": 34.919,
+   "h": 35.099,
+   "g": 32
+  },
+  {
+   "p": "libro",
+   "d": 35.099,
+   "h": 35.379,
+   "g": 33,
+   "clave": true
+  },
+  {
+   "p": "lo",
+   "d": 35.379,
+   "h": 35.579,
+   "g": 33
+  },
+  {
+   "p": "escribió",
+   "d": 35.579,
+   "h": 35.979,
+   "g": 33
+  },
+  {
+   "p": "Marcos",
+   "d": 35.979,
+   "h": 36.359,
+   "g": 34
+  },
+  {
+   "p": "Cueto,",
+   "d": 36.359,
+   "h": 36.719,
+   "g": 34
+  },
+  {
+   "p": "historiador",
+   "d": 36.719,
+   "h": 37.539,
+   "g": 35
+  },
+  {
+   "p": "y",
+   "d": 37.539,
+   "h": 37.719,
+   "g": 35
+  },
+  {
+   "p": "amigo",
+   "d": 37.719,
+   "h": 37.899,
+   "g": 35
+  },
+  {
+   "p": "suyo",
+   "d": 37.899,
+   "h": 38.319,
+   "g": 36
+  },
+  {
+   "p": "desde",
+   "d": 38.319,
+   "h": 38.479,
+   "g": 36
+  },
+  {
+   "p": "los",
+   "d": 38.479,
+   "h": 38.699,
+   "g": 36
+  },
+  {
+   "p": "15",
+   "d": 38.699,
+   "h": 38.999,
+   "g": 36,
+   "clave": true
+  },
+  {
+   "p": "años.",
+   "d": 38.999,
+   "h": 39.399,
+   "g": 37
+  },
+  {
+   "p": "Para",
+   "d": 39.499,
+   "h": 40.119,
+   "g": 38
+  },
+  {
+   "p": "describirlo",
+   "d": 40.119,
+   "h": 40.819,
+   "g": 38
+  },
+  {
+   "p": "le",
+   "d": 40.819,
+   "h": 40.939,
+   "g": 38
+  },
+  {
+   "p": "basta",
+   "d": 40.939,
+   "h": 41.219,
+   "g": 39
+  },
+  {
+   "p": "una",
+   "d": 41.219,
+   "h": 41.639,
+   "g": 39
+  },
+  {
+   "p": "palabra:",
+   "d": 41.639,
+   "h": 42.119,
+   "g": 39
+  },
+  {
+   "p": "inagotable.",
+   "d": 41.959,
+   "h": 43.319,
+   "g": 40,
+   "clave": true
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "ficha",
+   "desde": 0.0,
+   "hasta": 12.5,
+   "entra": "corte",
+   "beats": {
+    "l0": -0.4,
+    "l1": 2.22,
+    "l2": 5.86,
+    "nota": 6.34
+   },
+   "props": {
+    "lineas": [
+     "SU LIBRO EN ESPAÑOL",
+     "NUEVA YORK",
+     "PRUEBAS DE IMPRENTA"
+    ],
+    "nota": "el libro antes de imprimirse"
+   }
+  },
+  {
+   "tipo": "cita",
+   "desde": 12.5,
+   "hasta": 21.939,
+   "entra": "empuje",
+   "beats": {
+    "subraya": 3.42
+   },
+   "props": {
+    "texto": "el alargar estos días para poder completar la tarea",
+    "fuente": "Quiroz, Agradecimientos, p. 35",
+    "subrayado": "estos días"
+   }
+  },
+  {
+   "tipo": "cruz",
+   "desde": 21.939,
+   "hasta": 25.739,
+   "entra": "funde",
+   "peso": "solemne",
+   "beats": {
+    "lugar": 0.921
+   },
+   "props": {
+    "fecha": "ENERO DE 2013"
+   }
+  },
+  {
+   "tipo": "linea",
+   "desde": 25.739,
+   "hasta": 31.419,
+   "entra": "corte",
+   "beats": {
+    "h0": 0.0,
+    "h1": 0.96
+   },
+   "props": {
+    "hitos": [
+     {
+      "anio": "ENERO 2013",
+      "texto": "muere"
+     },
+     {
+      "anio": "MAYO 2013",
+      "texto": "sale el libro"
+     }
+    ],
+    "escala": 0
+   }
+  },
+  {
+   "tipo": "persona",
+   "desde": 31.419,
+   "hasta": 34.219,
+   "entra": "empuje",
+   "beats": {
+    "datos": 0.62
+   },
+   "props": {
+    "nombre": "Alfonso Quiroz Norris",
+    "cargo": "Historiador",
+    "rotulo": "HISTORIA DE LA CORRUPCIÓN EN EL PERÚ"
+   }
+  },
+  {
+   "tipo": "ficha",
+   "desde": 34.219,
+   "hasta": 42.479,
+   "entra": "corte",
+   "beats": {
+    "l0": 0.16,
+    "l1": 1.76
+   },
+   "props": {
+    "lineas": [
+     "PRÓLOGO DEL LIBRO",
+     "MARCOS CUETO"
+    ]
+   }
+  },
+  {
+   "tipo": "palabra",
+   "desde": 42.479,
+   "hasta": 44.399,
+   "entra": "iris",
+   "peso": "solemne",
+   "beats": {},
+   "props": {
+    "texto": "INAGOTABLE",
+    "sub": "«inagotable» · Marcos Cueto, Prólogo, p. 15",
+    "color": "tinta"
+   }
+  },
+  {
+   "tipo": "final",
+   "desde": 44.399,
+   "hasta": 45.899,
+   "entra": "iris",
+   "beats": {},
+   "props": {
+    "serie": "Historia de la corrupción en el Perú",
+    "episodio": "Prólogo",
+    "titulo": "Nueva York: los días extra",
+    "minuto": "en el minuto 0:27"
+   }
+  }
+ ]
+}

@@ -504,10 +504,12 @@ export const Cadena: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) 
 // ---------------------------------------------------------------- imagen fija (con mesura)
 /**
  * Una imagen fija con licencia, enmarcada como lámina, con un acercamiento lento solo si hay motivo (`acerca`). Se usa
- * poco: los shorts son de motion graphics. props: src (ruta en public/), pie, acerca (0–0.08)
+ * poco: los shorts son de motion graphics. props: src (ruta en public/), pie (entra en el beat `pie`), acerca (0–0.08), quieta (entera desde el cuadro 0, para abrir un short)
  */
-export const Lamina: React.FC<PropsPieza> = ({ t, props, paleta, dura }) => {
-  const entra = tramo(t, 0, 0.5, 'natural');
+export const Lamina: React.FC<PropsPieza> = ({ t, props, paleta, dura, beats }) => {
+  // abre el short: con «quieta» ya está entera en el cuadro 0 (el feed la muestra sin sonido)
+  const entra = props.quieta ? 1 : tramo(t, 0, 0.5, 'natural');
+  const pie = tramo(t, b(beats, 'pie', 0), 0.35, 'ligero');
   const sale = tramo(t, dura - 0.25, 0.25);
   const acerca = clamp(num(props.acerca, 0), 0, 0.08);
   const z = 1 + acerca * tramo(t, 0, dura, 'natural');
@@ -516,7 +518,7 @@ export const Lamina: React.FC<PropsPieza> = ({ t, props, paleta, dura }) => {
       <div style={{ position: 'absolute', left: ZONA.x0, top: 380, width: ZONA.x1 - ZONA.x0, height: 700, overflow: 'hidden', boxShadow: sombra(0.6), border: `10px solid ${paleta.papel}` }}>
         {props.src ? <Img src={staticFile(str(props.src))} style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${z})` }} /> : null}
       </div>
-      {props.pie ? <Rotulo texto={str(props.pie)} color={alfa(paleta.papel, 0.6)} size={24} style={{ position: 'absolute', left: ZONA.x0, top: 1110 }} /> : null}
+      {props.pie ? <Rotulo texto={str(props.pie)} color={alfa(paleta.papel, 0.6)} size={24} style={{ position: 'absolute', left: ZONA.x0, top: 1110, opacity: pie }} /> : null}
     </div>
   );
 };

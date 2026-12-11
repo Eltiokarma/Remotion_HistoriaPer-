@@ -1,0 +1,49 @@
+{
+ "id": "sh02",
+ "titulo": "Los días extra",
+ "episodio": "Prólogo",
+ "inicio": 0.3,
+ "cola": 2.32,
+ "clips": [
+  {"id": "a", "toma": "prologo·s00·f4", "pausa": 0},
+  {"id": "b", "toma": "prologo·s01·f0", "pausa": 0},
+  {"id": "c", "toma": "prologo·s01·f1", "pausa": 0},
+  {"id": "d", "toma": "prologo·s01·f2", "pausa": 0},
+  {"id": "e", "toma": "prologo·s01·f3", "pausa": 0.1},
+  {"id": "f", "toma": "prologo·s01·f4", "pausa": 0},
+  {"id": "g", "toma": "prologo·s01·f5", "pausa": 0.2},
+  {"id": "h", "toma": "prologo·s01·f6", "pausa": 1.8},
+  {"id": "i", "toma": "prologo·s01·f7", "pausa": 0.2},
+  {"id": "j", "toma": "prologo·s01·f8", "pausa": 0.12},
+  {"id": "k", "toma": "prologo·s02·f0", "pausa": 0},
+  {"id": "l", "toma": "prologo·s02·f3", "pausa": 0.16},
+  {"id": "m", "toma": "prologo·s02·f5", "pausa": 0},
+  {"id": "n", "toma": "prologo·s02·f6"}
+ ],
+ "claves": ["libro", "médicos", "Murió", "inagotable"],
+ "planos": [
+  {"tipo": "ficha", "desde": 0, "hasta": "f-0.1", "entra": "corte", "beats": {"l0": "-0.4", "l1": "b:Nueva", "l2": "c:pruebas", "nota": "c:imprenta."},
+   "props": {"lineas": ["SU LIBRO EN ESPAÑOL", "NUEVA YORK", "PRUEBAS DE IMPRENTA"], "nota": "el libro antes de imprimirse"}},
+  {"tipo": "cita", "desde": "f-0.1", "hasta": "h-0.1", "entra": "empuje", "beats": {"subraya": "f:días"},
+   "props": {"texto": "el alargar estos días para poder completar la tarea", "fuente": "Quiroz, Agradecimientos, p. 35", "subrayado": "estos días"}},
+  {"tipo": "cruz", "desde": "h-0.1", "hasta": "i-0.1", "entra": "funde", "peso": "solemne", "beats": {"lugar": "h:2013."},
+   "props": {"fecha": "ENERO DE 2013"}},
+  {"tipo": "linea", "desde": "i-0.1", "hasta": "k-0.1", "entra": "corte", "beats": {"h0": "i-0.1", "h1": "i:mayo."},
+   "props": {"hitos": [{"anio": "ENERO 2013", "texto": "muere"}, {"anio": "MAYO 2013", "texto": "sale el libro"}], "escala": 0}},
+  {"tipo": "persona", "desde": "k-0.1", "hasta": "l-0.1", "entra": "empuje", "beats": {"datos": "k:Alfonso"},
+   "props": {"nombre": "Alfonso Quiroz Norris", "cargo": "Historiador", "rotulo": "HISTORIA DE LA CORRUPCIÓN EN EL PERÚ"}},
+  {"tipo": "ficha", "desde": "l-0.1", "hasta": "n-0.1", "entra": "corte", "beats": {"l0": "l:prólogo", "l1": "l:Marcos"},
+   "props": {"lineas": ["PRÓLOGO DEL LIBRO", "MARCOS CUETO"]}},
+  {"tipo": "palabra", "desde": "n-0.1", "hasta": "fin-1.5", "entra": "iris", "peso": "solemne",
+   "props": {"texto": "INAGOTABLE", "sub": "«inagotable» · Marcos Cueto, Prólogo, p. 15", "color": "tinta"}},
+  {"tipo": "final", "desde": "fin-1.5", "hasta": "fin", "entra": "iris",
+   "props": {"serie": "Historia de la corrupción en el Perú", "episodio": "Prólogo", "titulo": "Nueva York: los días extra", "minuto": "en el minuto 0:27"}}
+ ],
+ "sfx": [
+  {"nombre": "hoja", "en": "i-0.25", "db": -16, "dura": 0.8},
+  {"nombre": "nota-final", "en": "fin-1.5", "db": -10, "dura": 1.5}
+ ],
+ "ambientes": [{"nombre": "hospital", "desde": "e", "hasta": "h:Murió", "db": -34, "en_silencio": false}],
+ "silencios": [{"desde": "h.fin", "hasta": "i-0.2"}],
+ "musica": [{"pista": "005-la-plata-y-el-mercurio/musica/s02-m3.mp3", "recorte_desde": 8, "desde": 0, "hasta": "fin"}]
+}

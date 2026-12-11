@@ -1,0 +1,1002 @@
+{
+ "id": "sh01",
+ "titulo": "Ninguna época de corrupción baja",
+ "serie": "Historia de la corrupción",
+ "episodio": "Prólogo",
+ "fps": 30,
+ "ancho": 1080,
+ "alto": 1920,
+ "duracion_s": 44.34,
+ "paleta": {
+  "fondo": "#1c1b19",
+  "papel": "#ede4d3",
+  "ocre": "#c2a878",
+  "rojo": "#b3261e",
+  "verde": "#5e6b4e"
+ },
+ "voz": [
+  {
+   "src": "videos/shorts/voz/sh01.mp3",
+   "en": 0.3,
+   "recorte_desde": 0.0,
+   "recorte_hasta": 2.91,
+   "id": "a"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s00.mp3",
+   "en": 3.31,
+   "recorte_desde": 20.48,
+   "recorte_hasta": 22.82,
+   "id": "b"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s07.mp3",
+   "en": 5.65,
+   "recorte_desde": 24.72,
+   "recorte_hasta": 30.11,
+   "id": "c"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s07.mp3",
+   "en": 11.04,
+   "recorte_desde": 36.04,
+   "recorte_hasta": 41.14,
+   "id": "d"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s07.mp3",
+   "en": 16.14,
+   "recorte_desde": 42.24,
+   "recorte_hasta": 48.5,
+   "id": "e"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s07.mp3",
+   "en": 22.4,
+   "recorte_desde": 49.1,
+   "recorte_hasta": 53.1,
+   "id": "f"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s07.mp3",
+   "en": 26.4,
+   "recorte_desde": 53.7,
+   "recorte_hasta": 55.5,
+   "id": "g"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s07.mp3",
+   "en": 28.2,
+   "recorte_desde": 57.54,
+   "recorte_hasta": 60.46,
+   "id": "h"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s07.mp3",
+   "en": 32.32,
+   "recorte_desde": 83.52,
+   "recorte_hasta": 88.1,
+   "id": "i"
+  },
+  {
+   "src": "videos/001-el-hombre/voz/s07.mp3",
+   "en": 36.9,
+   "recorte_desde": 93.8,
+   "recorte_hasta": 99.62,
+   "id": "j"
+  }
+ ],
+ "musica": [
+  {
+   "src": "videos/shorts/sh01/musica-0.mp3",
+   "en": 0.0,
+   "hasta": 44.34,
+   "recorte_desde": 0.0,
+   "nivel_db": 0.0,
+   "duck_db": -10.0,
+   "origen": "001-el-hombre/musica/s04-capas.mp3",
+   "origen_desde": 0.0,
+   "ganancia_db": -8.7
+  }
+ ],
+ "sfx": [
+  {
+   "nombre": "hoja",
+   "en": 3.03,
+   "db": -16.0,
+   "dura": 0.8
+  },
+  {
+   "nombre": "carpeta",
+   "en": 10.85,
+   "db": -18.0,
+   "dura": 0.8
+  },
+  {
+   "nombre": "nota-final",
+   "en": 42.84,
+   "db": -10.0,
+   "dura": 1.5
+  }
+ ],
+ "ambientes": [
+  {
+   "nombre": "cuarto",
+   "en": 30.92,
+   "hasta": 32.52,
+   "db": -40.0,
+   "en_silencio": true
+  }
+ ],
+ "silencios": [
+  {
+   "desde": 30.92,
+   "hasta": 32.32
+  }
+ ],
+ "subtitulos": [
+  {
+   "p": "¿Cuántas",
+   "d": 0.3,
+   "h": 0.72,
+   "g": 0
+  },
+  {
+   "p": "épocas",
+   "d": 0.72,
+   "h": 1.16,
+   "g": 0
+  },
+  {
+   "p": "de",
+   "d": 1.16,
+   "h": 1.24,
+   "g": 0
+  },
+  {
+   "p": "corrupción",
+   "d": 1.24,
+   "h": 1.76,
+   "g": 1
+  },
+  {
+   "p": "baja",
+   "d": 1.76,
+   "h": 2.16,
+   "g": 1,
+   "clave": true
+  },
+  {
+   "p": "tuvo",
+   "d": 2.16,
+   "h": 2.5,
+   "g": 1
+  },
+  {
+   "p": "el",
+   "d": 2.5,
+   "h": 2.66,
+   "g": 2
+  },
+  {
+   "p": "Perú?",
+   "d": 2.66,
+   "h": 2.98,
+   "g": 2
+  },
+  {
+   "p": "Esa",
+   "d": 3.39,
+   "h": 3.69,
+   "g": 3
+  },
+  {
+   "p": "cuenta",
+   "d": 3.69,
+   "h": 3.97,
+   "g": 3
+  },
+  {
+   "p": "la",
+   "d": 3.97,
+   "h": 4.19,
+   "g": 3
+  },
+  {
+   "p": "hizo",
+   "d": 4.19,
+   "h": 4.37,
+   "g": 3
+  },
+  {
+   "p": "un",
+   "d": 4.37,
+   "h": 4.49,
+   "g": 4
+  },
+  {
+   "p": "historiador",
+   "d": 4.49,
+   "h": 4.91,
+   "g": 4,
+   "clave": true
+  },
+  {
+   "p": "limeño.",
+   "d": 4.91,
+   "h": 5.43,
+   "g": 4
+  },
+  {
+   "p": "En",
+   "d": 5.67,
+   "h": 5.93,
+   "g": 5
+  },
+  {
+   "p": "el",
+   "d": 5.93,
+   "h": 6.03,
+   "g": 5
+  },
+  {
+   "p": "año",
+   "d": 6.03,
+   "h": 6.17,
+   "g": 5
+  },
+  {
+   "p": "2000",
+   "d": 6.17,
+   "h": 6.57,
+   "g": 5,
+   "clave": true
+  },
+  {
+   "p": "publicó",
+   "d": 6.57,
+   "h": 7.17,
+   "g": 6
+  },
+  {
+   "p": "un",
+   "d": 7.17,
+   "h": 7.29,
+   "g": 6
+  },
+  {
+   "p": "ensayo",
+   "d": 7.29,
+   "h": 7.63,
+   "g": 6
+  },
+  {
+   "p": "con",
+   "d": 7.63,
+   "h": 7.85,
+   "g": 6
+  },
+  {
+   "p": "una",
+   "d": 7.85,
+   "h": 8.01,
+   "g": 7
+  },
+  {
+   "p": "pregunta",
+   "d": 8.01,
+   "h": 8.41,
+   "g": 7
+  },
+  {
+   "p": "en",
+   "d": 8.41,
+   "h": 8.57,
+   "g": 7
+  },
+  {
+   "p": "el",
+   "d": 8.57,
+   "h": 8.69,
+   "g": 7
+  },
+  {
+   "p": "título:",
+   "d": 8.69,
+   "h": 8.95,
+   "g": 8
+  },
+  {
+   "p": "¿es",
+   "d": 8.95,
+   "h": 9.73,
+   "g": 9
+  },
+  {
+   "p": "factible",
+   "d": 9.73,
+   "h": 10.21,
+   "g": 9
+  },
+  {
+   "p": "su",
+   "d": 10.21,
+   "h": 10.41,
+   "g": 9
+  },
+  {
+   "p": "estudio?",
+   "d": 10.41,
+   "h": 10.75,
+   "g": 10
+  },
+  {
+   "p": "Ese",
+   "d": 11.16,
+   "h": 11.38,
+   "g": 11
+  },
+  {
+   "p": "mismo",
+   "d": 11.38,
+   "h": 11.62,
+   "g": 11
+  },
+  {
+   "p": "año",
+   "d": 11.62,
+   "h": 11.96,
+   "g": 11
+  },
+  {
+   "p": "cayó",
+   "d": 11.96,
+   "h": 12.26,
+   "g": 11
+  },
+  {
+   "p": "el",
+   "d": 12.26,
+   "h": 12.38,
+   "g": 12
+  },
+  {
+   "p": "régimen",
+   "d": 12.38,
+   "h": 12.74,
+   "g": 12
+  },
+  {
+   "p": "de",
+   "d": 12.74,
+   "h": 12.88,
+   "g": 12
+  },
+  {
+   "p": "Fujimori",
+   "d": 12.88,
+   "h": 13.38,
+   "g": 12
+  },
+  {
+   "p": "y",
+   "d": 13.38,
+   "h": 13.5,
+   "g": 13
+  },
+  {
+   "p": "Montesinos,",
+   "d": 13.5,
+   "h": 14.04,
+   "g": 13
+  },
+  {
+   "p": "y",
+   "d": 14.04,
+   "h": 14.48,
+   "g": 14
+  },
+  {
+   "p": "dejó",
+   "d": 14.48,
+   "h": 14.76,
+   "g": 14
+  },
+  {
+   "p": "abundantes",
+   "d": 14.76,
+   "h": 15.38,
+   "g": 14
+  },
+  {
+   "p": "pruebas.",
+   "d": 15.38,
+   "h": 15.9,
+   "g": 15
+  },
+  {
+   "p": "Con",
+   "d": 16.02,
+   "h": 16.44,
+   "g": 16
+  },
+  {
+   "p": "todo",
+   "d": 16.44,
+   "h": 16.68,
+   "g": 16
+  },
+  {
+   "p": "ese",
+   "d": 16.68,
+   "h": 16.86,
+   "g": 16
+  },
+  {
+   "p": "material",
+   "d": 16.86,
+   "h": 17.3,
+   "g": 16
+  },
+  {
+   "p": "calculó",
+   "d": 17.3,
+   "h": 17.8,
+   "g": 17
+  },
+  {
+   "p": "la",
+   "d": 17.8,
+   "h": 17.9,
+   "g": 17
+  },
+  {
+   "p": "corrupción",
+   "d": 17.9,
+   "h": 18.36,
+   "g": 17
+  },
+  {
+   "p": "del",
+   "d": 18.36,
+   "h": 18.52,
+   "g": 18
+  },
+  {
+   "p": "Perú",
+   "d": 18.52,
+   "h": 18.82,
+   "g": 18
+  },
+  {
+   "p": "década",
+   "d": 18.82,
+   "h": 19.36,
+   "g": 18
+  },
+  {
+   "p": "por",
+   "d": 19.36,
+   "h": 19.6,
+   "g": 18
+  },
+  {
+   "p": "década,",
+   "d": 19.6,
+   "h": 20.0,
+   "g": 19
+  },
+  {
+   "p": "desde",
+   "d": 20.18,
+   "h": 20.38,
+   "g": 20
+  },
+  {
+   "p": "la",
+   "d": 20.38,
+   "h": 20.62,
+   "g": 20
+  },
+  {
+   "p": "colonia",
+   "d": 20.62,
+   "h": 21.12,
+   "g": 20
+  },
+  {
+   "p": "hasta",
+   "d": 21.12,
+   "h": 21.4,
+   "g": 20
+  },
+  {
+   "p": "el",
+   "d": 21.4,
+   "h": 21.58,
+   "g": 21
+  },
+  {
+   "p": "año",
+   "d": 21.58,
+   "h": 21.7,
+   "g": 21
+  },
+  {
+   "p": "2000.",
+   "d": 21.7,
+   "h": 22.1,
+   "g": 21,
+   "clave": true
+  },
+  {
+   "p": "Halló",
+   "d": 22.34,
+   "h": 22.82,
+   "g": 22
+  },
+  {
+   "p": "épocas",
+   "d": 22.82,
+   "h": 23.22,
+   "g": 22
+  },
+  {
+   "p": "de",
+   "d": 23.22,
+   "h": 23.32,
+   "g": 22
+  },
+  {
+   "p": "corrupción",
+   "d": 23.32,
+   "h": 23.76,
+   "g": 23
+  },
+  {
+   "p": "moderada,",
+   "d": 23.76,
+   "h": 24.36,
+   "g": 23
+  },
+  {
+   "p": "alta",
+   "d": 24.6,
+   "h": 25.12,
+   "g": 24
+  },
+  {
+   "p": "y",
+   "d": 25.12,
+   "h": 25.46,
+   "g": 24
+  },
+  {
+   "p": "muy",
+   "d": 25.46,
+   "h": 25.78,
+   "g": 24
+  },
+  {
+   "p": "alta.",
+   "d": 25.78,
+   "h": 26.16,
+   "g": 24
+  },
+  {
+   "p": "Ninguna",
+   "d": 26.54,
+   "h": 27.0,
+   "g": 25
+  },
+  {
+   "p": "de",
+   "d": 27.0,
+   "h": 27.18,
+   "g": 25
+  },
+  {
+   "p": "corrupción",
+   "d": 27.18,
+   "h": 27.64,
+   "g": 25
+  },
+  {
+   "p": "baja.",
+   "d": 27.64,
+   "h": 27.96,
+   "g": 26,
+   "clave": true
+  },
+  {
+   "p": "Ni",
+   "d": 27.94,
+   "h": 28.56,
+   "g": 27
+  },
+  {
+   "p": "una,",
+   "d": 28.56,
+   "h": 28.8,
+   "g": 27
+  },
+  {
+   "p": "en",
+   "d": 28.8,
+   "h": 29.5,
+   "g": 28
+  },
+  {
+   "p": "toda",
+   "d": 29.5,
+   "h": 29.78,
+   "g": 28
+  },
+  {
+   "p": "la",
+   "d": 29.78,
+   "h": 30.0,
+   "g": 28
+  },
+  {
+   "p": "historia",
+   "d": 30.0,
+   "h": 30.3,
+   "g": 28
+  },
+  {
+   "p": "que",
+   "d": 30.3,
+   "h": 30.48,
+   "g": 29
+  },
+  {
+   "p": "estudió.",
+   "d": 30.48,
+   "h": 30.86,
+   "g": 29
+  },
+  {
+   "p": "Él",
+   "d": 32.42,
+   "h": 32.6,
+   "g": 30
+  },
+  {
+   "p": "mismo",
+   "d": 32.6,
+   "h": 32.86,
+   "g": 30
+  },
+  {
+   "p": "presentó",
+   "d": 32.86,
+   "h": 33.36,
+   "g": 30
+  },
+  {
+   "p": "esas",
+   "d": 33.36,
+   "h": 33.52,
+   "g": 30
+  },
+  {
+   "p": "cifras",
+   "d": 33.52,
+   "h": 33.9,
+   "g": 31
+  },
+  {
+   "p": "como",
+   "d": 33.9,
+   "h": 34.14,
+   "g": 31
+  },
+  {
+   "p": "estimados",
+   "d": 34.14,
+   "h": 34.66,
+   "g": 31
+  },
+  {
+   "p": "preliminares,",
+   "d": 34.66,
+   "h": 35.5,
+   "g": 32
+  },
+  {
+   "p": "sujetos",
+   "d": 35.68,
+   "h": 36.08,
+   "g": 33
+  },
+  {
+   "p": "a",
+   "d": 36.08,
+   "h": 36.18,
+   "g": 33
+  },
+  {
+   "p": "revisión.",
+   "d": 36.18,
+   "h": 36.64,
+   "g": 33
+  },
+  {
+   "p": "Los",
+   "d": 37.04,
+   "h": 37.18,
+   "g": 34
+  },
+  {
+   "p": "gobiernos",
+   "d": 37.18,
+   "h": 37.62,
+   "g": 34
+  },
+  {
+   "p": "cambiaban",
+   "d": 37.62,
+   "h": 38.26,
+   "g": 35
+  },
+  {
+   "p": "y",
+   "d": 38.26,
+   "h": 38.52,
+   "g": 35
+  },
+  {
+   "p": "la",
+   "d": 38.52,
+   "h": 38.62,
+   "g": 35
+  },
+  {
+   "p": "corrupción",
+   "d": 38.62,
+   "h": 39.1,
+   "g": 36
+  },
+  {
+   "p": "subía",
+   "d": 39.1,
+   "h": 39.66,
+   "g": 36
+  },
+  {
+   "p": "o",
+   "d": 39.66,
+   "h": 39.82,
+   "g": 36
+  },
+  {
+   "p": "retrocedía,",
+   "d": 39.82,
+   "h": 40.52,
+   "g": 37
+  },
+  {
+   "p": "pero",
+   "d": 40.92,
+   "h": 40.96,
+   "g": 38
+  },
+  {
+   "p": "nunca",
+   "d": 40.96,
+   "h": 41.36,
+   "g": 38
+  },
+  {
+   "p": "llegó",
+   "d": 41.36,
+   "h": 41.66,
+   "g": 38
+  },
+  {
+   "p": "a",
+   "d": 41.66,
+   "h": 41.72,
+   "g": 38
+  },
+  {
+   "p": "niveles",
+   "d": 41.72,
+   "h": 42.06,
+   "g": 39
+  },
+  {
+   "p": "bajos.",
+   "d": 42.06,
+   "h": 42.52,
+   "g": 39,
+   "clave": true
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "portada",
+   "desde": 0.0,
+   "hasta": 3.41,
+   "entra": "corte",
+   "beats": {
+    "acento": 1.76
+   },
+   "props": {
+    "sobre": "PRÓLOGO",
+    "texto": "¿Cuántas épocas de corrupción BAJA?",
+    "acento": "BAJA"
+   }
+  },
+  {
+   "tipo": "persona",
+   "desde": 3.41,
+   "hasta": 5.75,
+   "entra": "empuje",
+   "beats": {
+    "datos": 1.08,
+    "nota": 1.08
+   },
+   "props": {
+    "nombre": "Alfonso Quiroz",
+    "cargo": "Historiador",
+    "rotulo": "LIMA",
+    "nota": "Historia de la corrupción en el Perú (2013)"
+   }
+  },
+  {
+   "tipo": "cita",
+   "desde": 5.75,
+   "hasta": 11.14,
+   "entra": "corte",
+   "beats": {
+    "subraya": 3.98
+   },
+   "props": {
+    "texto": "Historia de la corrupción en el Perú: ¿es factible su estudio?",
+    "fuente": "Cueto, Prólogo, p. 23",
+    "subrayado": "¿es factible su estudio?"
+   }
+  },
+  {
+   "tipo": "ficha",
+   "desde": 11.14,
+   "hasta": 19.98,
+   "entra": "corte",
+   "beats": {
+    "l0": 0.48,
+    "l1": 0.82,
+    "l2": 1.74
+   },
+   "props": {
+    "lineas": [
+     "AÑO 2000",
+     "CAE EL RÉGIMEN",
+     "FUJIMORI Y MONTESINOS"
+    ]
+   }
+  },
+  {
+   "tipo": "linea",
+   "desde": 19.98,
+   "hasta": 22.5,
+   "entra": "empuje",
+   "beats": {
+    "h0": 0.64,
+    "h1": 1.72
+   },
+   "props": {
+    "hitos": [
+     {
+      "anio": "COLONIA",
+      "texto": "desde"
+     },
+     {
+      "anio": "2000",
+      "texto": "hasta"
+     }
+    ],
+    "escala": 0
+   }
+  },
+  {
+   "tipo": "cadena",
+   "desde": 22.5,
+   "hasta": 28.56,
+   "entra": "corte",
+   "beats": {
+    "p0": 1.26,
+    "p1": 2.1,
+    "p2": 2.96,
+    "vacio": 5.14
+   },
+   "props": {
+    "titulo": "NIVELES DE CORRUPCIÓN",
+    "pasos": [
+     "MODERADA",
+     "ALTA",
+     "MUY ALTA"
+    ],
+    "vacio": "BAJA · NO SE DETECTÓ"
+   }
+  },
+  {
+   "tipo": "palabra",
+   "desde": 28.56,
+   "hasta": 32.42,
+   "entra": "iris",
+   "peso": "solemne",
+   "beats": {},
+   "props": {
+    "texto": "0",
+    "sub": "ÉPOCAS BAJAS · p. 554",
+    "color": "tinta"
+   }
+  },
+  {
+   "tipo": "cita",
+   "desde": 32.42,
+   "hasta": 37.0,
+   "entra": "corte",
+   "beats": {
+    "subraya": 2.24
+   },
+   "props": {
+    "texto": "estimados preliminares, obviamente sujetos a revisión",
+    "fuente": "Quiroz, Introducción, p. 57",
+    "subrayado": "preliminares"
+   }
+  },
+  {
+   "tipo": "serie",
+   "desde": 37.0,
+   "hasta": 42.84,
+   "entra": "empuje",
+   "beats": {
+    "p_desde": 0.18,
+    "p_hasta": 2.82
+   },
+   "props": {
+    "titulo": "CORRUPCIÓN, % DEL PBI POR DÉCADA",
+    "puntos": [
+     6.1,
+     4.3,
+     4.2,
+     4.3,
+     3.5,
+     4.6,
+     5.0,
+     2.2,
+     1.0,
+     1.1,
+     3.8,
+     3.1,
+     3.3,
+     3.6,
+     3.7,
+     4.9,
+     3.9,
+     4.5
+    ],
+    "desde": 1820,
+    "paso": 10,
+    "unidad": "%",
+    "fuente": "Quiroz, cuadros A.4 y A.6, pp. 548 y 550"
+   }
+  },
+  {
+   "tipo": "final",
+   "desde": 42.84,
+   "hasta": 44.34,
+   "entra": "iris",
+   "beats": {},
+   "props": {
+    "serie": "Historia de la corrupción en el Perú",
+    "episodio": "Prólogo",
+    "titulo": "Ninguna época de corrupción baja",
+    "minuto": "en el minuto 4:53"
+   }
+  }
+ ]
+}

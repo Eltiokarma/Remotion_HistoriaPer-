@@ -1,0 +1,842 @@
+{
+ "id": "sh05",
+ "titulo": "La plata que no pagaba al rey",
+ "serie": "Historia de la corrupción",
+ "episodio": "Ep. 1 · La plata y el mercurio",
+ "fps": 30,
+ "ancho": 1080,
+ "alto": 1920,
+ "duracion_s": 36.04,
+ "paleta": {
+  "fondo": "#1c1b19",
+  "papel": "#ede4d3",
+  "ocre": "#c2a878",
+  "rojo": "#b3261e",
+  "verde": "#5e6b4e"
+ },
+ "voz": [
+  {
+   "src": "videos/shorts/voz/sh05.mp3",
+   "en": 0.3,
+   "recorte_desde": 0.0,
+   "recorte_hasta": 5.03,
+   "id": "a"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s05.mp3",
+   "en": 5.45,
+   "recorte_desde": 45.78,
+   "recorte_hasta": 49.7,
+   "id": "b"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s05.mp3",
+   "en": 9.37,
+   "recorte_desde": 49.74,
+   "recorte_hasta": 52.98,
+   "id": "c"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s05.mp3",
+   "en": 12.61,
+   "recorte_desde": 58.85,
+   "recorte_hasta": 63.55,
+   "id": "d"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s05.mp3",
+   "en": 17.31,
+   "recorte_desde": 63.59,
+   "recorte_hasta": 66.7,
+   "id": "e"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s05.mp3",
+   "en": 20.42,
+   "recorte_desde": 67.8,
+   "recorte_hasta": 69.31,
+   "id": "f"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s05.mp3",
+   "en": 23.14,
+   "recorte_desde": 83.46,
+   "recorte_hasta": 89.54,
+   "id": "g"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s05.mp3",
+   "en": 29.34,
+   "recorte_desde": 94.2,
+   "recorte_hasta": 99.3,
+   "id": "h"
+  }
+ ],
+ "musica": [
+  {
+   "src": "videos/shorts/sh05/musica-0.mp3",
+   "en": 0.0,
+   "hasta": 36.04,
+   "recorte_desde": 0.0,
+   "nivel_db": 0.0,
+   "duck_db": -10.0,
+   "origen": "005-la-plata-y-el-mercurio/musica/s04-m3.mp3",
+   "origen_desde": 0.0,
+   "ganancia_db": 9.6
+  }
+ ],
+ "sfx": [
+  {
+   "nombre": "higgsfield/37-sello-d-seco",
+   "en": 15.52,
+   "db": -14.0,
+   "dura": 0.6
+  },
+  {
+   "nombre": "nota-final",
+   "en": 34.54,
+   "db": -10.0,
+   "dura": 1.5
+  }
+ ],
+ "ambientes": [],
+ "silencios": [],
+ "subtitulos": [
+  {
+   "p": "Esta",
+   "d": 0.3,
+   "h": 0.6,
+   "g": 0
+  },
+  {
+   "p": "plata",
+   "d": 0.6,
+   "h": 0.98,
+   "g": 0
+  },
+  {
+   "p": "en",
+   "d": 0.98,
+   "h": 1.16,
+   "g": 0
+  },
+  {
+   "p": "forma",
+   "d": 1.16,
+   "h": 1.42,
+   "g": 0
+  },
+  {
+   "p": "de",
+   "d": 1.42,
+   "h": 1.66,
+   "g": 1
+  },
+  {
+   "p": "cono",
+   "d": 1.66,
+   "h": 1.96,
+   "g": 1
+  },
+  {
+   "p": "se",
+   "d": 1.96,
+   "h": 2.32,
+   "g": 1
+  },
+  {
+   "p": "llama",
+   "d": 2.32,
+   "h": 2.56,
+   "g": 1
+  },
+  {
+   "p": "piña.",
+   "d": 2.56,
+   "h": 3.18,
+   "g": 2,
+   "clave": true
+  },
+  {
+   "p": "¿Por",
+   "d": 3.46,
+   "h": 3.86,
+   "g": 3
+  },
+  {
+   "p": "qué",
+   "d": 3.86,
+   "h": 4.02,
+   "g": 3
+  },
+  {
+   "p": "todavía",
+   "d": 4.02,
+   "h": 4.44,
+   "g": 3
+  },
+  {
+   "p": "no",
+   "d": 4.44,
+   "h": 4.7,
+   "g": 3
+  },
+  {
+   "p": "era",
+   "d": 4.7,
+   "h": 4.84,
+   "g": 4
+  },
+  {
+   "p": "legal?",
+   "d": 4.84,
+   "h": 5.1,
+   "g": 4
+  },
+  {
+   "p": "Había",
+   "d": 5.53,
+   "h": 5.85,
+   "g": 5
+  },
+  {
+   "p": "que",
+   "d": 5.85,
+   "h": 5.97,
+   "g": 5
+  },
+  {
+   "p": "llevarla",
+   "d": 5.97,
+   "h": 6.43,
+   "g": 5
+  },
+  {
+   "p": "a",
+   "d": 6.43,
+   "h": 6.51,
+   "g": 5
+  },
+  {
+   "p": "la",
+   "d": 6.51,
+   "h": 6.55,
+   "g": 6
+  },
+  {
+   "p": "fundición",
+   "d": 6.55,
+   "h": 6.97,
+   "g": 6
+  },
+  {
+   "p": "oficial,",
+   "d": 6.97,
+   "h": 7.49,
+   "g": 6
+  },
+  {
+   "p": "donde",
+   "d": 7.77,
+   "h": 7.89,
+   "g": 7
+  },
+  {
+   "p": "la",
+   "d": 7.89,
+   "h": 8.07,
+   "g": 7
+  },
+  {
+   "p": "fundían",
+   "d": 8.07,
+   "h": 8.51,
+   "g": 7
+  },
+  {
+   "p": "en",
+   "d": 8.51,
+   "h": 8.69,
+   "g": 7
+  },
+  {
+   "p": "barras.",
+   "d": 8.69,
+   "h": 9.07,
+   "g": 8
+  },
+  {
+   "p": "Allí",
+   "d": 9.45,
+   "h": 9.83,
+   "g": 9
+  },
+  {
+   "p": "el",
+   "d": 9.83,
+   "h": 9.97,
+   "g": 9
+  },
+  {
+   "p": "rey",
+   "d": 9.97,
+   "h": 10.17,
+   "g": 9
+  },
+  {
+   "p": "cobraba",
+   "d": 10.17,
+   "h": 10.51,
+   "g": 9
+  },
+  {
+   "p": "su",
+   "d": 10.51,
+   "h": 10.69,
+   "g": 10
+  },
+  {
+   "p": "parte:",
+   "d": 10.69,
+   "h": 10.95,
+   "g": 10
+  },
+  {
+   "p": "el",
+   "d": 11.47,
+   "h": 11.57,
+   "g": 11
+  },
+  {
+   "p": "quinto",
+   "d": 11.57,
+   "h": 11.99,
+   "g": 11,
+   "clave": true
+  },
+  {
+   "p": "real.",
+   "d": 11.99,
+   "h": 12.29,
+   "g": 11
+  },
+  {
+   "p": "Pagar",
+   "d": 12.74,
+   "h": 12.98,
+   "g": 12
+  },
+  {
+   "p": "esa",
+   "d": 12.98,
+   "h": 13.2,
+   "g": 12
+  },
+  {
+   "p": "parte",
+   "d": 13.2,
+   "h": 13.5,
+   "g": 12
+  },
+  {
+   "p": "se",
+   "d": 13.5,
+   "h": 13.66,
+   "g": 12
+  },
+  {
+   "p": "llamaba",
+   "d": 13.66,
+   "h": 14.0,
+   "g": 13
+  },
+  {
+   "p": "quintar,",
+   "d": 14.0,
+   "h": 14.52,
+   "g": 13,
+   "clave": true
+  },
+  {
+   "p": "y",
+   "d": 14.76,
+   "h": 14.98,
+   "g": 14
+  },
+  {
+   "p": "la",
+   "d": 14.98,
+   "h": 15.08,
+   "g": 14
+  },
+  {
+   "p": "barra",
+   "d": 15.08,
+   "h": 15.36,
+   "g": 14
+  },
+  {
+   "p": "ya",
+   "d": 15.36,
+   "h": 15.52,
+   "g": 14
+  },
+  {
+   "p": "quintada",
+   "d": 15.52,
+   "h": 16.06,
+   "g": 15
+  },
+  {
+   "p": "salía",
+   "d": 16.06,
+   "h": 16.42,
+   "g": 15
+  },
+  {
+   "p": "con",
+   "d": 16.42,
+   "h": 16.62,
+   "g": 15
+  },
+  {
+   "p": "su",
+   "d": 16.62,
+   "h": 16.76,
+   "g": 15
+  },
+  {
+   "p": "sello.",
+   "d": 16.76,
+   "h": 17.1,
+   "g": 16
+  },
+  {
+   "p": "La",
+   "d": 17.38,
+   "h": 17.56,
+   "g": 17
+  },
+  {
+   "p": "ley",
+   "d": 17.56,
+   "h": 17.76,
+   "g": 17
+  },
+  {
+   "p": "prohibía",
+   "d": 17.76,
+   "h": 18.34,
+   "g": 17
+  },
+  {
+   "p": "vender",
+   "d": 18.34,
+   "h": 18.6,
+   "g": 17
+  },
+  {
+   "p": "la",
+   "d": 18.6,
+   "h": 18.82,
+   "g": 18
+  },
+  {
+   "p": "plata",
+   "d": 18.82,
+   "h": 19.12,
+   "g": 18
+  },
+  {
+   "p": "antes",
+   "d": 19.12,
+   "h": 19.52,
+   "g": 18
+  },
+  {
+   "p": "de",
+   "d": 19.52,
+   "h": 19.68,
+   "g": 18
+  },
+  {
+   "p": "quintarla.",
+   "d": 19.68,
+   "h": 20.24,
+   "g": 19,
+   "clave": true
+  },
+  {
+   "p": "Ahí",
+   "d": 20.5,
+   "h": 20.8,
+   "g": 20
+  },
+  {
+   "p": "entraba",
+   "d": 20.8,
+   "h": 21.24,
+   "g": 20
+  },
+  {
+   "p": "el",
+   "d": 21.24,
+   "h": 21.32,
+   "g": 20
+  },
+  {
+   "p": "fraude.",
+   "d": 21.32,
+   "h": 21.68,
+   "g": 20,
+   "clave": true
+  },
+  {
+   "p": "Y",
+   "d": 23.1,
+   "h": 23.42,
+   "g": 21
+  },
+  {
+   "p": "una",
+   "d": 23.42,
+   "h": 23.54,
+   "g": 21
+  },
+  {
+   "p": "piña",
+   "d": 23.54,
+   "h": 23.84,
+   "g": 21,
+   "clave": true
+  },
+  {
+   "p": "sin",
+   "d": 23.84,
+   "h": 24.04,
+   "g": 21
+  },
+  {
+   "p": "quintar",
+   "d": 24.04,
+   "h": 24.5,
+   "g": 22,
+   "clave": true
+  },
+  {
+   "p": "servía",
+   "d": 24.5,
+   "h": 24.88,
+   "g": 22
+  },
+  {
+   "p": "para",
+   "d": 24.88,
+   "h": 25.08,
+   "g": 22
+  },
+  {
+   "p": "comprar:",
+   "d": 25.08,
+   "h": 25.48,
+   "g": 23
+  },
+  {
+   "p": "era",
+   "d": 25.96,
+   "h": 26.12,
+   "g": 24
+  },
+  {
+   "p": "el",
+   "d": 26.12,
+   "h": 26.24,
+   "g": 24
+  },
+  {
+   "p": "medio",
+   "d": 26.24,
+   "h": 26.5,
+   "g": 24
+  },
+  {
+   "p": "preferido",
+   "d": 26.5,
+   "h": 27.12,
+   "g": 24
+  },
+  {
+   "p": "para",
+   "d": 27.12,
+   "h": 27.34,
+   "g": 25
+  },
+  {
+   "p": "pagar",
+   "d": 27.34,
+   "h": 27.6,
+   "g": 25
+  },
+  {
+   "p": "la",
+   "d": 27.6,
+   "h": 27.76,
+   "g": 25
+  },
+  {
+   "p": "mercancía",
+   "d": 27.76,
+   "h": 28.26,
+   "g": 26
+  },
+  {
+   "p": "de",
+   "d": 28.26,
+   "h": 28.38,
+   "g": 26
+  },
+  {
+   "p": "contrabando.",
+   "d": 28.38,
+   "h": 28.96,
+   "g": 27,
+   "clave": true
+  },
+  {
+   "p": "Así",
+   "d": 29.44,
+   "h": 29.74,
+   "g": 28
+  },
+  {
+   "p": "el",
+   "d": 29.74,
+   "h": 29.94,
+   "g": 28
+  },
+  {
+   "p": "rey",
+   "d": 29.94,
+   "h": 30.14,
+   "g": 28
+  },
+  {
+   "p": "perdía",
+   "d": 30.14,
+   "h": 30.5,
+   "g": 28
+  },
+  {
+   "p": "dos",
+   "d": 30.5,
+   "h": 30.78,
+   "g": 29
+  },
+  {
+   "p": "veces:",
+   "d": 30.78,
+   "h": 31.16,
+   "g": 29
+  },
+  {
+   "p": "el",
+   "d": 31.64,
+   "h": 31.74,
+   "g": 30
+  },
+  {
+   "p": "quinto",
+   "d": 31.74,
+   "h": 32.04,
+   "g": 30,
+   "clave": true
+  },
+  {
+   "p": "de",
+   "d": 32.04,
+   "h": 32.18,
+   "g": 30
+  },
+  {
+   "p": "la",
+   "d": 32.18,
+   "h": 32.3,
+   "g": 30
+  },
+  {
+   "p": "plata",
+   "d": 32.3,
+   "h": 32.6,
+   "g": 31
+  },
+  {
+   "p": "y",
+   "d": 32.6,
+   "h": 32.92,
+   "g": 31
+  },
+  {
+   "p": "el",
+   "d": 32.92,
+   "h": 33.0,
+   "g": 31
+  },
+  {
+   "p": "impuesto",
+   "d": 33.0,
+   "h": 33.34,
+   "g": 31
+  },
+  {
+   "p": "de",
+   "d": 33.34,
+   "h": 33.54,
+   "g": 32
+  },
+  {
+   "p": "la",
+   "d": 33.54,
+   "h": 33.62,
+   "g": 32
+  },
+  {
+   "p": "mercancía.",
+   "d": 33.62,
+   "h": 34.22,
+   "g": 32
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "lamina",
+   "desde": 0.0,
+   "hasta": 5.53,
+   "entra": "corte",
+   "beats": {
+    "pie": 2.56
+   },
+   "props": {
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/obj-plata-pina.png",
+    "quieta": true,
+    "pie": "PIÑA DE PLATA"
+   }
+  },
+  {
+   "tipo": "camino",
+   "desde": 5.53,
+   "hasta": 20.52,
+   "entra": "empuje",
+   "beats": {
+    "p0": 0.1,
+    "p1": 1.02,
+    "p2": 3.16,
+    "p3": 12.23,
+    "salto": 12.81
+   },
+   "props": {
+    "pasos": [
+     "PIÑA",
+     "FUNDICIÓN OFICIAL",
+     "BARRA",
+     "VENTA"
+    ],
+    "salta": "VENTA",
+    "objeto": "barra",
+    "fuente": "p. 129 n. 2"
+   }
+  },
+  {
+   "tipo": "sello",
+   "desde": 11.42,
+   "hasta": 15.42,
+   "entra": "corte",
+   "beats": {
+    "cae": 0.15
+   },
+   "props": {
+    "texto": "QUINTO REAL",
+    "color": "tinta",
+    "y": 1160,
+    "size": 44
+   }
+  },
+  {
+   "tipo": "sello",
+   "desde": 15.32,
+   "hasta": 20.52,
+   "entra": "corte",
+   "beats": {
+    "cae": 0.2
+   },
+   "props": {
+    "texto": "QUINTADA",
+    "color": "tinta",
+    "y": 1160,
+    "size": 44
+   }
+  },
+  {
+   "tipo": "palabra",
+   "desde": 20.52,
+   "hasta": 23.24,
+   "entra": "iris",
+   "peso": "solemne",
+   "beats": {},
+   "props": {
+    "texto": "EL FRAUDE",
+    "color": "tinta"
+   }
+  },
+  {
+   "tipo": "camino",
+   "desde": 23.24,
+   "hasta": 30.68,
+   "entra": "corte",
+   "beats": {
+    "p0": 0.3,
+    "p1": 0.3,
+    "salto": 0.8,
+    "p2": 4.52
+   },
+   "props": {
+    "pasos": [
+     "PIÑA",
+     "FUNDICIÓN OFICIAL",
+     "MERCANCÍA DE CONTRABANDO"
+    ],
+    "salta": "FUNDICIÓN OFICIAL",
+    "objeto": "moneda"
+   }
+  },
+  {
+   "tipo": "cadena",
+   "desde": 30.68,
+   "hasta": 34.54,
+   "entra": "corte",
+   "beats": {
+    "p0": 1.06,
+    "p1": 2.32
+   },
+   "props": {
+    "titulo": "LO QUE PERDÍA EL REY",
+    "pasos": [
+     "EL QUINTO DE LA PLATA",
+     "EL IMPUESTO DE LA MERCANCÍA"
+    ]
+   }
+  },
+  {
+   "tipo": "final",
+   "desde": 34.54,
+   "hasta": 36.04,
+   "entra": "iris",
+   "beats": {},
+   "props": {
+    "serie": "Historia de la corrupción en el Perú",
+    "episodio": "Ep. 1 · La plata y el mercurio",
+    "titulo": "La mina del rey",
+    "minuto": "en el minuto 8:28"
+   }
+  }
+ ]
+}
