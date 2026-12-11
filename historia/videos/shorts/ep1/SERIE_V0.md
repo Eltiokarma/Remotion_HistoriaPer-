@@ -1,8 +1,9 @@
 # Ep. 1 · La serie de shorts · V0 para Karma
 
 Dirección, 2026-12-11. **Todo está pendiente de Karma.** Q = Quiroz 2013, con página. Cada short tiene su detalle en
-`shNN/biblia.md`, y el árbitro de la mesa está en `mesa/solo_arbitraje.md`. Lo marcado **[NUEVO-ESCRIBANO]** es un dato nuevo
-que todavía espera la fe del Escribano.
+`shNN/biblia.md`, y el árbitro de la mesa está en `mesa/solo_arbitraje.md`. Lo marcado **[NUEVO-ESCRIBANO]** era un dato nuevo:
+el Escribano ya les dio fe (`v0/escribano_fe_2.md`). sh04, sh05, sh06 y sh08 pasaron sin reparos; sh01, sh02, sh03 y sh10
+tuvieron reparos, ya aplicados.
 
 ## Qué cambió con la regla de Karma
 
