@@ -120,7 +120,7 @@ afectadas (tabla de impactos, §7). Una columna que ninguna silla lee se quita.
 |---|---|---|---|---|
 | **V0 · Intención** | episodio | palabras | ¿Cabe en una frase de cambio? ¿Tiene tarjeta cada acto? ¿Están los hechos con página? | **Sí** |
 | **V1 · Tira** | episodio | un cuadro en grises por párrafo, sin voz, con tiempos estimados | Con la voz tapada, ¿la tira cuenta? ¿Se entiende el orden de los conceptos? | Ve la tira si quiere |
-| **V2 · Acto piloto** | 1 acto: el del gancho y el golpe | voz de trabajo del clon, animatic en el motor, música temporal y medidas | ¿La curva medida coincide con la declarada? ¿Se entiende sin contexto? | **Sí** |
+| **V2 · Acto piloto** | 1 acto: el del gancho y el golpe | voz de trabajo del clon, animatic en el motor, música temporal, medidas y un render de revisión a 960 × 540 | ¿La curva medida coincide con la declarada? ¿Se entiende sin contexto? | **Sí** |
 | **V3 · Los demás actos** | 1 acto por vuelta | igual que el piloto | Igual que V2, más la continuidad con los actos vecinos | Solo si se reabre la intención |
 | **V4 · Episodio entero** | episodio | voz completa, música, sonido y cuadros finales de todo; muestras por tramos solo con pedido | La curva y la escucha completas, el pase final y el nivel Ep. 1 | **Sí** |
 | **V5 · Acabado y publicación** | episodio | render final (con pedido), subtítulos, título, miniatura y descripción | El acta dice «doy fe», la escucha está hecha y el paquete está completo | **Sí** (publica) |
@@ -204,18 +204,22 @@ Cada acto sube igual. El piloto va primero y lo que se aprende en él pasa a la 
 6. **Imagen**, solo para el piloto o cuando haya un estilo nuevo: **una** hoja de prueba en Higgsfield junto a su pariente del
    Ep. 1, medida (detalle de trazo ≥ 55, sombras con b* ≥ 10, ciclos con 1−IoU entre 0,15 y 0,25). Si pasa, va el lote. Antes de
    generar, avisa en el buzón que hay un **lote en curso**. Las imágenes se suben a R2 en la misma sesión.
-7. **La revisión conjunta** (§5): todas las sillas sobre la misma pieza.
-8. **Prueba con personas, solo en el piloto:** 3 personas sin contexto, con sonido, sobre el acto (2 a 4 min). Antes del play:
+7. **Constructor** saca el **render de revisión del movimiento**: el tramo animado del acto, a baja resolución, con la voz de
+   trabajo y la música temporal (ver «La revisión del movimiento», abajo).
+8. **La revisión conjunta** (§5): todas las sillas sobre la misma pieza. La composición se juzga en las hojas; el movimiento, en
+   el render.
+9. **Prueba con personas, solo en el piloto:** 3 personas sin contexto, con sonido, sobre el acto (2 a 4 min). Antes del play:
    «¿qué esperas?». Antes del cierre: «¿cómo crees que termina?». Al final: qué pasó, en qué segundo te perdiste, qué frase no
-   entendiste, el caso nuevo y qué recuerdas. Nunca «¿te gustó?». Las personas las consigue Gerson y lo que ven depende de que
-   autorice una muestra (§11).
+   entendiste, el caso nuevo y qué recuerdas. Nunca «¿te gustó?». Las personas las consigue Gerson y ven el render de revisión
+   del acto.
 
 **Puerta (Dirección):** ¿la escena clímax del acto es el pico **medido**? ¿Coincide la curva medida con la declarada (1 punto de
 desvío como máximo por escena)? ¿Se entiende sin contexto? ¿Cumple el ritmo visual: ningún hueco de más de 3 s sin un cambio en pantalla fuera de las quietudes
-declaradas, y lo montado coincide con el plan de animación? ¿Respeta los bloqueos (§6)? En V3 se pregunta también si el acto empalma
+declaradas, y lo montado coincide con el plan de animación? ¿Se juzgó el movimiento sobre el render de revisión y no sobre
+las hojas? ¿Respeta los bloqueos (§6)? En V3 se pregunta también si el acto empalma
 con sus vecinos: términos, música, tono de voz y lo que queda a la vista.
-→ **Gerson**, solo en el piloto: la hoja de cuadros del acto con la voz, o la muestra si la autorizó. Se le entrega con el
-resultado de la prueba, las notas que Dirección rechazó y una línea del Escribano.
+→ **Gerson**, solo en el piloto: el render de revisión del acto y su hoja de cuadros. Se le entrega con el resultado de la
+prueba, las notas que Dirección rechazó y una línea del Escribano.
 
 **Con la puerta pasada, el texto del acto se congela.** Desde ahí la voz de ese acto es la definitiva y no se regraba salvo que
 cambie el texto por una nota de verdad.
@@ -267,6 +271,31 @@ y el porcentaje de tiempo con cámara quieta (≥ 20 %, `historia/CLAUDE.md` §4
 palabra a ±0,5 s, y Sonido para poner los efectos en los eventos. El Constructor monta desde el plan; si el montaje se aparta,
 gana el plan hasta que Animación lo cambie.
 
+### La revisión del movimiento
+
+**Las hojas de cuadros fijos no sirven para juzgar movimiento.** Sirven para la composición, la rejilla, el contraste y la
+saturación; no muestran si algo entra a tiempo con su palabra, si el ojo sabe dónde ir ni si la pantalla se queda muerta. En
+los shorts se vio así: el sh03 pasó por hojas y solo el animatic renderizado a 540 × 960 mostró que eran diapositivas. Por
+eso **la puerta de cada acto (V2 y V3) incluye un render corto de baja resolución del tramo animado**: el equivalente en 16:9
+del animatic de los shorts.
+
+- **Qué:** el acto entero, o el tramo animado que se revisa si el acto es largo, con la voz de trabajo y la música temporal.
+  A **960 × 540** (`--scale=0.5` sobre 1920 × 1080). Sin pulir: es para ver el movimiento, no para mostrar.
+- **Cómo:** `scripts/render_tramos.sh <composición> <cuadro_desde> <cuadro_hasta> out/largos/<NNN>/<vuelta> 0.5` y después
+  `scripts/unir_tramos.sh`. Para un tramo corto sirve también `revision/previa.mjs`. Concurrencia 3, como dice el script.
+- **Dónde:** en `historia/out/` (fuera de git). No va a git ni a R2: se rehace desde el commit de `pieza.md`.
+- **Qué se anota en `pieza.md`:** el comando, la ruta, los cuadros que cubre y el tiempo de render **medido** (si no se midió,
+  `null`).
+- **Quién lo usa:** Dirección y Animación lo miran antes de leer las notas; Gerson lo ve en el piloto y las personas de la
+  prueba también. Un agente no ve el movimiento: de este render saca cuadros densos (cada 0,5 s, con `ffmpeg`) para medir los
+  huecos sin evento contra el plan de animación, y lo marca como medido, no como visto.
+
+**El render y `historia/CLAUDE.md` §14.** Esa regla dice que para revisar se usan cuadros fijos y hojas, y que un video se
+renderiza solo cuando Gerson lo pide. Este flujo no la cambia: el render de revisión de cada acto se hace **con el pedido de
+Gerson**, que se da una sola vez al aprobar este punto (§11, punto 3) y vale solo para estos renders de baja resolución por
+acto. Mientras Gerson no lo dé, no se renderiza: la puerta del acto se cierra con las hojas y `decision.md` dice «movimiento
+sin revisar». Ese acto no se da por terminado en el movimiento hasta que se vea su render.
+
 ### V4 · Episodio entero
 
 - **Constructor** junta todos los actos y saca la hoja de contactos del episodio: un cuadro cada 10 a 20 s **y** un cuadro en
@@ -302,8 +331,8 @@ Es lo que reemplaza a las auditorías sueltas. Pasa en V0, V1, V2, V3 y V4.
    puerta y los bloqueos que se aplican. Cada silla recibe un encargo con la plantilla de `producir-episodio` §3 **y** la orden
    de invocar su skill con la herramienta Skill antes de trabajar (§9, regla 1).
 2. **Producción en paralelo.** Cada silla trabaja en su columna del tablero y en sus archivos. Un archivo tiene un solo dueño.
-3. **La pieza.** Constructor la integra y escribe `pieza.md`: el commit, las hojas, las medidas y qué peldaño alcanzó cada
-   escena. **Desde aquí nadie toca la pieza hasta que se decide.**
+3. **La pieza.** Constructor la integra y escribe `pieza.md`: el commit, las hojas, el render de revisión (en V2 y V3), las
+   medidas y qué peldaño alcanzó cada escena. **Desde aquí nadie toca la pieza hasta que se decide.**
 4. **Revisión en paralelo.** Las once sillas revisan **esa** pieza. Cada una escribe `notas_<silla>.md`. Cada nota dice:
    - el lugar (escena y párrafo, o el segundo);
    - qué pasa y qué propone;
@@ -314,7 +343,8 @@ Es lo que reemplaza a las auditorías sueltas. Pasa en V0, V1, V2, V3 y V4.
      medido o razonado, y se marca así.
 5. **Respuesta cruzada, solo si hace falta.** Si una nota cambia la columna de otra silla, esa silla responde en su propio
    archivo de notas: acepto, ajusto (cómo) o rechazo (por qué, con su regla). Se hace una ronda corta y nada más.
-6. **Proyección y decisión.** Dirección **primero mira la pieza sola** (las hojas y la voz con sus tiempos) y anota dónde se
+6. **Proyección y decisión.** Dirección **primero mira la pieza sola** (las hojas, el render de revisión si lo hay y la voz con
+   sus tiempos) y anota dónde se
    cae. Después lee las notas y escribe `decision.md`: qué se aplica, qué se rechaza y con qué regla, y si la puerta pasa. Hace un
    **pase de equilibrio**: ¿la pieza quedó cargada hacia un lado (todo texto, todo imagen, todo movimiento, todo música)?
 7. **Apelación.** Una silla que cita su regla puede apelar. Va al árbitro de `producir-episodio` §4, que decide con el orden de
@@ -339,6 +369,7 @@ Bloquea poco y solo cuando se puede comprobar. Todo lo demás es un aviso que Di
 | Enseñar | Un eslabón de la cadena que solo está en la voz | V1, V2, V3 |
 | Estructura y Animación | El pico declarado no es el pico medido, o la curva se desvía más de 1 punto en una escena | V2, V3, V4 |
 | Animación | Más de 2 rótulos nuevos a la vez o más de 4 piezas con texto encendidas (`historia/CLAUDE.md` §5), o un corte que salta (lecciones M11–M13). Bloquea cuando hay cómo comprobarlo; si no, avisa | V2, V3, V4 |
+| Animación | El movimiento de un acto dado por bueno sin su render de revisión (se escribe «movimiento sin revisar») | V2, V3 |
 | Animación | Un acto sin plan de animación, o un hueco de más de 3 s sin un cambio en pantalla mientras habla la voz, fuera de las quietudes declaradas (§4, «El ritmo visual») | V2, V3, V4 |
 | Imagen | Una imagen que afirma más o algo distinto que la fuente: una cara inventada de una persona real o un anacronismo | V1 en adelante |
 | Imagen | Un estilo fuera de las medidas del Ep. 1, o una pieza usada que no está en R2 ni en el manifiesto | V2 en adelante |
@@ -412,8 +443,10 @@ falta algo que solo el otro sabe.
 4. **Los agentes no hacen commits**, no tocan `roadmap/` ni suben a R2. Eso es de Dirección (el orquestador).
 5. **La voz:** el mismo clon y el mismo motor que se publicarán, una toma por escena, desde V2 y solo en el acto cuyo texto tiene
    fe. Nada definitivo de un acto antes de que pase su puerta.
-6. **Render:** solo con el pedido de Gerson (`historia/CLAUDE.md` §14). Para revisar se usan cuadros fijos y hojas. Las muestras
-   del piloto y de V4 se hacen si Gerson las autoriza (§11).
+6. **Render:** solo con el pedido de Gerson (`historia/CLAUDE.md` §14). La composición se revisa con cuadros fijos y hojas; el
+   movimiento de cada acto, con su render de revisión a 960 × 540 (§4, «La revisión del movimiento»), que se hace con el pedido
+   permanente que Gerson da al aprobar §11, punto 3. Las muestras por tramos de V4 y el render final siguen pidiéndose una por
+   una.
 7. **Lo que no existe no frena:** si una medida necesita un script que todavía no existe, se hace a mano y se marca «a mano».
 8. **Sin secretos ni créditos** en el repo, el buzón o el chat. Gerson pidió que no se hable de créditos.
 9. Siguen valiendo el rigor, R2 como única fuente (`historia/CLAUDE.md` §1.1), el roadmap en cada puerta de Gerson y las pruebas
@@ -441,8 +474,10 @@ Los umbrales de actividad (px/s) son hipótesis hasta calibrarlos contra el Ep. 
 
 1. **Si aprueba este flujo** para los largos desde el Ep. 3, en lugar de las fases 1–6 de `producir-episodio`.
 2. **El dueño del motor:** la cuenta `largos` (§8).
-3. **Las muestras:** si autoriza una muestra de 2 a 4 minutos del acto piloto en V2 (a 960 × 540) y las muestras por tramos en
-   V4. Si no, se revisa con hojas de cuadros y la voz.
+3. **El render de revisión del movimiento:** si da, una sola vez, el pedido permanente de renderizar cada acto a 960 × 540 en
+   su puerta (V2 y V3), como pide `historia/CLAUDE.md` §14 para cualquier render. Si no lo da, los actos se cierran con hojas y
+   con «movimiento sin revisar». Las muestras por tramos de V4 las sigue pidiendo una por una. Queda a su criterio si prefiere
+   actualizar el texto de §14 para que lo diga.
 4. **Las personas de prueba:** quién las consigue, 3 para el piloto y otras 3 para V4. Mientras tanto, «sin personas».
 5. **El orden de prioridad:** si «se entiende» sube por encima de «emoción». La mesa lo dejó como estaba en
    `direccion-historia` §0.
@@ -501,3 +536,5 @@ El Ep. 4 (`004-el-lavado`) y los que siguen entran por V0 completa.
 11. La silla de Animación **diseña** el movimiento antes del montaje: un plan plano por plano atado a la voz, con la regla de un
     cambio en pantalla cada 3 s como máximo y sus quietudes declaradas. Viene del sh03 de los shorts, que salió como
     diapositivas porque Animación solo medía.
+12. El movimiento se juzga sobre un render de revisión de cada acto a 960 × 540, no sobre hojas de cuadros fijos, con el pedido
+    permanente de Gerson que exige `historia/CLAUDE.md` §14.
