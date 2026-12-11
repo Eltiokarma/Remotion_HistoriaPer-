@@ -1,26 +1,23 @@
 # Flujo de los shorts · ronda 1 · silla ENSEÑAR
 
-2026-12-11. Skill cargado con la herramienta Skill: `multimedia-learning` (§1 modelo, §2 procedimiento, §3 diagnóstico, §5
-segmentación y voz, §7 cómo saber si funcionó). Leí `FLUJO_SHORTS.md`, `SKILLS_SHORTS.md`, `ep1/PROTOCOLO_MESA.md`, los
-informes del S6, `mesa/muestra2_arbitraje.md`, las tres auditorías del S6 v3 y `ep1/inventario/INVENTARIO.md`.
+2026-12-11. Skill cargado: `multimedia-learning`. Leí el flujo, la lista de skills, el protocolo, los informes y el
+arbitraje del S6, sus tres auditorías y el inventario.
 
 ## 1. Qué hace de verdad un diseñador instruccional en una producción
 
 No revisa el guion al final: **fija primero qué deberá poder decir o predecir quien vea el short** y desde ahí separa lo
 esencial de lo decorativo. Regla del skill, §2·1: «“Verá un video” describe actividad; “predecirá qué cambia…” describe
 desempeño». Y lo **prueba con principiantes reales, temprano y barato**: §7, «Quien diseñó el material ya sabe y completa lo
-que falta sin notarlo». En e-learning profesional eso es un storyboard de segmentos probado con 3–5 personas antes de producir,
-no un informe sobre el render.
+que falta sin notarlo». Se prueba un storyboard con 3–5 personas antes de producir, no el render.
 
 ## 2. Por qué el flujo lineal falla en mi parte
 
 - **Me consultan sobre palabras, y lo que enseña es la relación palabra-imagen en el tiempo.** Contigüidad temporal (1,31,
   8/8) y señalización solo se pueden juzgar con imagen y tiempos reales. En la fase 3 aprobé el S6 «sin ver una sola imagen»
   (`guion_r1_ensenar.md`: «S6 APROBADO, el tablero que acumula es el modelo»); el tablero real salió fijo, chico y gris.
-- **Se mide al final lo que debió medirse al principio.** La prueba de los «tres no expertos» (§11·13) existe, pero en el
-  flujo lineal solo hay algo que mostrarles tras el render: corregir ahí es caro.
-- **Mi auditoría llega como lista de defectos y no como diagnóstico.** «No se entiende» puede ser vocabulario, relación
-  ausente, ritmo o búsqueda visual (§3); cada causa le toca a otra silla. Sin una pieza común, mis hallazgos no se reparten bien.
+- **Se mide al final.** La prueba de los «tres no expertos» (§11·13) existe, pero no hay qué mostrarles hasta el render.
+- **Mi auditoría llega como lista de defectos, no como diagnóstico.** «No se entiende» puede ser vocabulario, relación
+  ausente, ritmo o búsqueda visual (§3), y cada causa la arregla otra silla.
 
 ## 3. Qué necesito, de quién, cuándo y en qué formato; qué entrego
 
@@ -40,9 +37,8 @@ no un informe sobre el render.
 
 ## 4. El artefacto compartido
 
-Una **biblia por short** (un archivo) con tres partes que todos leen y editan por silla:
-1. **Intención** (Dirección) + **objetivo observable y pregunta de transferencia** (yo). Es el criterio de desempate cuando
-   algo «se ve mejor pero enseña peor» (skill, «Cómo trabajar»).
+Una **biblia por short**, un archivo con tres partes:
+1. **Intención** (Dirección) + **objetivo observable y pregunta de transferencia** (yo). Desempata cuando algo «se ve mejor pero enseña peor».
 2. **Tablero de segmentos**: la tabla del skill §2, ampliada con tiempos y sonido:
    `beat · t inicio–fin · qué se ve · qué se dice · texto en pantalla · señal · sonido · qué sostiene/hace el espectador`.
    Una fila = una idea (segmentación: «corta en fronteras de idea, no por duración»).
@@ -60,23 +56,20 @@ El animatic se genera **desde el tablero**, así que nadie puede cambiar una fra
 | 3 | Cuadros de estilo sobre el animatic | Contraste y tamaño del texto que carga dato (el rojo y el gris ya fallaron: T3, T4) | ¿El acabado cae sobre el contenido o lo tapa? |
 | 4 | Muestra | Repito la prueba con otros 3; comparo con la vuelta 2 | Karma |
 
-Cada vuelta cierra con **todas las sillas mirando la misma pieza** (el animatic actual), no cada una su capa. Hipótesis
-nuestra: con dos vueltas 1–2 basta para la mayoría de los shorts; medirlo en el Ep. 1.
+Cada vuelta cierra con **todas las sillas mirando la misma pieza**, no cada una su capa.
 
-**Voz del animatic.** La contigüidad depende de tiempos y prosodia reales, y la voz es transitoria. Para la vuelta 2 prefiero
-la **voz definitiva de ElevenLabs**: rehacer una frase cuesta poco y evita aprobar tiempos que la voz final cambia. La TTS
-barata sirve solo para la vuelta 1; el banco solo si la frase ya existe tal cual. El skill advierte no juzgar voces sintéticas
-con datos viejos: se prueba con los no expertos.
+**Voz del animatic.** La contigüidad depende de tiempos y prosodia reales. En la vuelta 2, **voz definitiva de ElevenLabs**:
+rehacer una frase cuesta poco y no se aprueban tiempos que luego cambian. TTS barata solo en la vuelta 1; el banco, si la
+frase ya existe tal cual.
 
-**Prueba de la vuelta 2, en concreto.** Tres personas que no conocen el tema ven el animatic una vez. Preguntas: (a) qué pasó
-(retención), (b) el caso nuevo (transferencia), (c) qué recuerdan de lo que no carga el golpe (detalle seductor). Medir
-por separado agrado y comprensión: «preferencia no sustituye comprensión» (§7). Es chica: revela problemas, no estima efectos.
+**Prueba de la vuelta 2, en concreto.** Tres personas ajenas al tema lo ven una vez: (a) qué pasó, (b) el caso nuevo,
+(c) qué recuerdan que no carga el golpe (detalle seductor). Agrado aparte: «preferencia no sustituye comprensión» (§7).
 
 ## 6. Cuándo ve algo Karma
 
 - **Vuelta 0 de toda la serie (una hoja):** intención, golpe y pregunta de transferencia de cada short. Aprueba el qué.
-- **Animatic del short muestra, tras la vuelta 2**, con el resultado de la prueba de no expertos. Aprueba el cómo antes de
-  invertir en acabado. Es la pieza que faltó: «nadie vio la pieza completa hasta el render».
+- **Animatic del short muestra tras la vuelta 2**, con la prueba de no expertos. Aprueba el cómo antes del acabado: es la
+  pieza que faltó en el S6.
 - **Cuadros de estilo** (vuelta 3) y **muestra** (vuelta 4), como hoy.
 - En la serie, un animatic por tanda, no un render.
 

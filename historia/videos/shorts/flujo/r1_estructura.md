@@ -5,26 +5,20 @@
 
 ## 1. Cómo trabaja un motion designer de verdad
 
-- **No avanza por fases: avanza por incertidumbres.** Shaw: «planifica por incertidumbres: prueba primero lo que podría obligar
-  a rehacer más». A cada duda le toca su evidencia: si no sabemos qué ocurre, storyboard; si no sabemos cómo se verá, style frame;
-  si no sabemos si el ritmo funciona, animatic (§4).
-- **El storyboard es una herramienta de reescritura** (Block §10): decide qué información aparece, en qué orden y qué se omite. Por
-  eso se dibuja mientras el guion todavía se puede cambiar, no después de aprobarlo.
-- **Mira la secuencia completa** (Hartstone): dos fotogramas excelentes no garantizan un recorrido comprensible.
-- **Escala barata:** seis miniaturas antes de desarrollar una. «Pulir un fotograma con el conjunto sin resolver aumenta el apego a algo
-  que quizá tengas que retirar».
+- **No avanza por fases, sino por incertidumbres.** Shaw: «prueba primero lo que podría obligar a rehacer más». A cada duda le toca
+  su evidencia: si no se sabe qué ocurre, storyboard; si no se sabe cómo se verá, style frame; si no se sabe si el ritmo funciona,
+  animatic (§4).
+- **El storyboard es una herramienta de reescritura** (Block §10). Se dibuja mientras el guion todavía se puede cambiar.
+- **Mira la secuencia completa** (Hartstone) y hace seis miniaturas antes de desarrollar una: pulir un cuadro suelto crea apego.
 
 ## 2. Por qué el flujo lineal falla en mi parte
 
-En el S6 se vieron cuatro fallas del flujo, todas medidas:
-
-1. **El guion se aprobó como diagrama de flujo de dos carriles.** No era una secuencia de imágenes, y la imagen ya no lo pudo corregir:
-   el problema era de intención y estructura, no de acabado.
-2. **La imagen se diseñó sin el tiempo real.** La cámara `pesado` daba 2095–2480 px/s con los tiempos reales, y hubo que reescribirla
-   en la construcción (informe v3 §2.1).
-3. **Jerarquía accidental.** Los picos de actividad cayeron en las transiciones, y el golpe (5 en la curva) pesó menos que el camino
-   (3). Un animatic en grises lo habría mostrado en una hora.
-4. **La fase 5 llega después de aprobar la voz (B).** Si el style frame revela que una frase no se puede ver, ya no hay vuelta barata.
+1. **El guion del S6 se aprobó como un diagrama de dos carriles**, no como una secuencia de imágenes. Ningún acabado lo arregló.
+2. **La imagen se diseñó sin el tiempo real.** Con los tiempos medidos, la cámara `pesado` daba 2095–2480 px/s y hubo que rehacerla
+   al construir (informe v3 §2.1).
+3. **La jerarquía salió por accidente.** El golpe (5 en la curva) pesó menos que el camino (3). Un animatic en grises lo habría
+   mostrado en una hora.
+4. **Los style frames (fase 5) llegan después de aprobar el guion (B).** Si una frase no se puede ver, ya no hay vuelta barata.
 
 ## 3. Qué recibo y qué entrego
 
@@ -40,7 +34,7 @@ En el S6 se vieron cuatro fallas del flujo, todas medidas:
 |---|---|
 | Tres frases de cambio, **curva de intensidad con su transformación**, constantes, 1–2 progresiones y la excepción reservada | vuelta 0 |
 | Seis miniaturas del momento difícil y 1 por beat, con un **verbo** debajo (presentar, revelar…) y tres cifras: escala del protagonista, % de tinta, plano | vuelta 0–1 |
-| Animatic en grises a 128 px: ¿el golpe es el cuadro más oscuro y más grande? | vuelta 1 |
+| Lectura del animatic en grises a 128 px | vuelta 1 |
 | Color script del short (masas, no detalle) y la lista de los style frames que hacen falta | vuelta 2 |
 | Auditoría de la muestra (cronología + una pasada por componente) | vuelta 4 |
 
@@ -48,13 +42,13 @@ En el S6 se vieron cuatro fallas del flujo, todas medidas:
 
 Hacen falta dos cosas, y nada más:
 
-- **Biblia del short** (una página, fija tras la puerta 0): intención como relación verificable y no como adjetivo, las reglas
-  observables por componente y lo que no se puede perder.
+- **Biblia del short** (una página, fija tras la puerta 0): la intención como relación verificable, las reglas observables y lo que
+  no se puede perder.
 - **Tablero = una línea de tiempo única** (`tablero.json`, del que se genera la hoja y el animatic). Lleva una fila por beat y estas
   columnas: se dice · se entiende · miniatura · verbo · escala/tinta/plano · intensidad · sonido · fuente. Cada silla escribe solo
   su columna; un cambio en una columna avisa a quien comparte la fila (sirve la tabla de impactos de `PROTOCOLO_MESA.md`).
 
-El **animatic** es la pieza que todos revisan a la vez: es la versión ejecutable del tablero, no un documento aparte.
+El **animatic** es el tablero puesto en tiempo: la pieza que todos revisan a la vez.
 
 ## 5. Ciclos y puertas
 
@@ -68,8 +62,7 @@ Una escalera de fidelidad: cada peldaño responde una duda y se puede retroceder
 | 3 | ¿Funciona con imagen real? | Animatic con los style frames + voz definitiva | Recompruebo la curva con los tiempos definitivos | Guion y voz se congelan aquí, no antes |
 | 4 | ¿Se entiende y se siente? | Muestra (cuadros y hoja; render si Karma lo pide) | Auditoría y prueba con otra persona | Karma aprueba la muestra |
 
-Cada vuelta se cierra igual: todas las sillas miran la **misma** pieza en la misma vuelta, escriben solo hallazgos con una variable
-cada uno, y Dirección decide qué se cambia. Si una vuelta toca la intención, se vuelve a la 0. Si solo toca el ritmo, a la 1.
+Al cerrar cada vuelta, todas las sillas miran la **misma** pieza, cada hallazgo cambia una variable y Dirección decide. Si una vuelta toca la intención, se vuelve a la 0. Si solo toca el ritmo, a la 1.
 
 **Voz temporal.** El animatic necesita duraciones reales, no estimadas. La voz del banco sirve solo si el texto coincide; para un
 guion nuevo, recomiendo **ElevenLabs con la voz elegida en modo borrador desde la vuelta 1**: cuesta poco, da tiempos casi
