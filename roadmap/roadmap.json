@@ -4101,6 +4101,31 @@
         "render_s": null,
         "maquina": "contenedor"
       }
+    },
+    {
+      "id": "ep3-fusion-v0",
+      "fase": "e2",
+      "titulo": "Ep. 3 fusionado (Ep. 3 v7 + Ep. 4 v3, ≈ 20 min) · V0 de Dirección: actos, cortes, curva y biblia",
+      "entregable": "historia/videos/003-la-deuda-defraudada/flujo/biblia.md y flujo/vueltas/V0-episodio/ (encargo y decisión): cinco actos de tres escenas, tabla de lo que se repite, tabla de cortes, curva, registro de hechos, y la lista de acciones de Dreyfus y la pila de 50 millones planteadas para el Ep. 4 (El contrato Dreyfus).",
+      "estado": "bloqueado",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-11",
+        "fin": null
+      },
+      "bloqueo": "Puerta V0 con Gerson: visto bueno a la fusión y a la tabla de cortes, la palabra del episodio, carpeta y numeración, muestras y personas para la V2. Después, V0b con las sillas.",
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/flujo/biblia.md",
+        "historia/videos/003-la-deuda-defraudada/flujo/vueltas/V0-episodio/decision.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Rama claude/lucid-turing-14usf1, sin fusionar a main. Duración estimada con 0,478 s por palabra (medida de la v7): ≈ 2320 palabras, ≈ 18:40; sin voz todavía."
     }
   ]
 }
