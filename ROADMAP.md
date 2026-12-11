@@ -12,7 +12,7 @@ Actualizado: **2026-12-09**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **120** · 🔄 en curso: **13** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **2**
+✅ hecho: **121** · 🔄 en curso: **13** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **2**
 
 **Bloqueos y condiciones abiertas**
 
@@ -116,6 +116,7 @@ gantt
   Prólogo video del estudio de Quiroz en s01 (0 26–0 51), punto 2 de la revisión de Gerson del 2026-12-09 :done, pprologovideoestudio20261209, 2026-12-09, 1d
   Prólogo 0 00–1 27 (revisión de Gerson del 2026-12-09, puntos 1 y 3–6) riel de la serie, vuelta a la mesa, Lima de 1956 desde una foto real, tres puentes a la piscina y el archivo nuevo :done, pprologorevgersontimelinelima20261209, 2026-12-09, 1d
   Prólogo 0 00–3 00 segunda opinión de la revisión de Gerson del 2026-12-09 y vista de revisión :done, pprologorevgersonvista20261209, 2026-12-09, 1d
+  Prólogo 0 00–2 00 muestra en baja resolución con las tomas marcadas (nueva, anterior, falta) :done, pprologomuestra0a220261211, 2026-12-11, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -740,6 +741,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-09
   - Tiempo: H ¿? · A ¿? · R 676 s en contenedor de la sesión en la nube (4 núcleos, 15 GB) · tokens ¿?
   - Nota: Revisado con 91 cuadros fijos (uno cada 2 s). Render medido: 5414 cuadros a 1440 × 810 en 3 tramos, 676 s; recodificado a 1280 × 720, 49,7 MB, 3:00 (ffprobe; el recodificado tiene 5413 cuadros). Sale con lo provisional marcado: la calle de s04 (hecha con Seedance 2.5, pendiente de rehacer con Happy Wan), el fundido de 1 s entre las dos ventanas del estudio y la casona de s03. No aprobado por Gerson todavía.
+  - Evidencia: [001-el-hombre/revision_gerson_2026-12-09.md](historia/videos/001-el-hombre/revision_gerson_2026-12-09.md)
+- [x] **Prólogo 0:00–2:00: muestra en baja resolución con las tomas marcadas (nueva, anterior, falta)** `p-prologo-muestra-0a2-2026-12-11` — ✅ hecho
+  - Entregable: historia/out/prologo-muestra/prologo-0a2min-muestra-540p.mp4 (fuera de git), 960 × 540, 2:00, 12,4 MB, con un rótulo por tramo quemado con ffmpeg
+  - Depende de: `p-prologo-rev-gerson-vista-2026-12-09`
+  - Prevista: — · Real: 2026-12-11
+  - Tiempo: H ¿? · A ¿? · R 255 s en contenedor de la sesión en la nube (4 núcleos, 15 GB); 3600 cuadros a escala 0,5, medido con time · tokens ¿?
+  - Nota: Sin generar nada en Higgsfield: se usa lo que dejó la rama claude/optimistic-mayer-m6r5mu (estudio y amanecer con Happy Wan, Lima 1956, tres puentes, archivo y cinco tramos de s03 en v10). Siguen las tomas anteriores en s00 (objetos), la mesa del cierre de s01 y la piscina. Faltan el amanecer continuo (queda el fundido de 1 s) y la casona de s03 (fuera del carrusel). Voz a −16,3 LUFS integrados. Para que Gerson decida si el estilo sirve.
   - Evidencia: [001-el-hombre/revision_gerson_2026-12-09.md](historia/videos/001-el-hombre/revision_gerson_2026-12-09.md)
 
 ### Episodio 0·3 · La deuda defraudada

@@ -4308,6 +4308,32 @@
         "maquina": "contenedor de la sesión en la nube (4 núcleos, 15 GB)"
       },
       "nota": "Revisado con 91 cuadros fijos (uno cada 2 s). Render medido: 5414 cuadros a 1440 × 810 en 3 tramos, 676 s; recodificado a 1280 × 720, 49,7 MB, 3:00 (ffprobe; el recodificado tiene 5413 cuadros). Sale con lo provisional marcado: la calle de s04 (hecha con Seedance 2.5, pendiente de rehacer con Happy Wan), el fundido de 1 s entre las dos ventanas del estudio y la casona de s03. No aprobado por Gerson todavía."
+    },
+    {
+      "id": "p-prologo-muestra-0a2-2026-12-11",
+      "fase": "e1",
+      "titulo": "Prólogo 0:00–2:00: muestra en baja resolución con las tomas marcadas (nueva, anterior, falta)",
+      "entregable": "historia/out/prologo-muestra/prologo-0a2min-muestra-540p.mp4 (fuera de git), 960 × 540, 2:00, 12,4 MB, con un rótulo por tramo quemado con ffmpeg",
+      "estado": "hecho",
+      "depende_de": [
+        "p-prologo-rev-gerson-vista-2026-12-09"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-11",
+        "fin": "2026-12-11"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/001-el-hombre/revision_gerson_2026-12-09.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 255,
+        "maquina": "contenedor de la sesión en la nube (4 núcleos, 15 GB); 3600 cuadros a escala 0,5, medido con time"
+      },
+      "nota": "Sin generar nada en Higgsfield: se usa lo que dejó la rama claude/optimistic-mayer-m6r5mu (estudio y amanecer con Happy Wan, Lima 1956, tres puentes, archivo y cinco tramos de s03 en v10). Siguen las tomas anteriores en s00 (objetos), la mesa del cierre de s01 y la piscina. Faltan el amanecer continuo (queda el fundido de 1 s) y la casona de s03 (fuera del carrusel). Voz a −16,3 LUFS integrados. Para que Gerson decida si el estilo sirve."
     }
   ]
 }
