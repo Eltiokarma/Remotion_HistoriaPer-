@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const FUENTES = join(AQUI, '../../../../../public/compartido/fuentes');
 const OUT = process.env.OUT ?? join(AQUI, 'tmp'); // HTML intermedios (no se entregan)
+const M9_SOMBRA = Number(process.env.M9_SOMBRA ?? 0.5); // capa de sombra sobre el medio: fija el gris de M9
 const T = { papel: '#E0D7C7', luz: '#F1E9DA', medio: '#B49B80', sombra: '#6B5646', tinta: '#2A231C', rojo: '#B3261E' };
 const MAQ = "'HA Maquina', monospace";
 const f = n => Math.round(n * 10) / 10;
@@ -105,8 +106,9 @@ function libro(x, y, w, h, nL, nR, o = {}) {
   s += `<rect x="${f(x + half - 40)}" y="${f(y + 10)}" width="80" height="${f(h - 12)}" fill="url(#lomo)"/>`;
   s += `<line x1="${f(x + half)}" y1="${f(y + 8)}" x2="${f(x + half)}" y2="${f(y + h)}" stroke="${T.tinta}" stroke-width="4"/>`;
   const top = y + fs * 2.4;
+  if (!o.sinTitulos) {
   s += `<text x="${f(x + half / 2)}" y="${f(y + fs * 1.5)}" font-family="${MAQ}" font-size="${fs}" fill="${T.tinta}" text-anchor="middle">COBRÓ</text>`;
-  s += `<text x="${f(x + half * 1.5)}" y="${f(y + fs * 1.5)}" font-family="${MAQ}" font-size="${fs}" fill="${T.tinta}" text-anchor="middle">DECLARÓ</text>`;
+  s += `<text x="${f(x + half * 1.5)}" y="${f(y + fs * 1.5)}" font-family="${MAQ}" font-size="${fs}" fill="${T.tinta}" text-anchor="middle">DECLARÓ</text>`; }
   s += `<line x1="${f(x + half * 0.15)}" y1="${f(top - 10)}" x2="${f(x + half * 0.85)}" y2="${f(top - 10)}" stroke="${T.tinta}" stroke-width="3"/>`;
   s += `<line x1="${f(x + half * 1.15)}" y1="${f(top - 10)}" x2="${f(x + half * 1.85)}" y2="${f(top - 10)}" stroke="${T.tinta}" stroke-width="3"/>`;
   const gx = [0.2, 0.52].map(k => k * half);
@@ -158,20 +160,19 @@ const svg = (fondo, dibujo, textos = '') =>
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">${DEFS}<rect width="1080" height="1920" fill="${fondo}"/>${segura}<g filter="url(#pluma)">${dibujo}</g>${textos}</svg>`;
 
 // ---------- piezas de la vuelta 2 ----------
-// Regla con un tramo marcado (M7c): la misma línea 1696–1784, en valor medio, con el disco de 1696 hueco y el tramo en tinta.
 const xAno = a => 136 + ((a - 1696) / 88) * 760;
-function reglaTramo(y, a0, a1, l1, l2) {
-  const x0 = xAno(a0), x1 = xAno(a1);
-  return `<g><line x1="136" y1="${y}" x2="896" y2="${y}" stroke="${T.medio}" stroke-width="4" stroke-linecap="round"/>
-  <line x1="896" y1="${y - 14}" x2="896" y2="${y + 14}" stroke="${T.medio}" stroke-width="4"/>
-  <circle cx="136" cy="${y}" r="13" fill="${T.papel}" stroke="${T.medio}" stroke-width="5"/>
-  <text x="104" y="${y + 70}" font-family="${MAQ}" font-size="36" fill="${T.sombra}">1696</text>
-  <text x="896" y="${y + 70}" font-family="${MAQ}" font-size="36" fill="${T.sombra}" text-anchor="end">1784</text>
-  <line x1="${f(x0)}" y1="${y}" x2="${f(x1)}" y2="${y}" stroke="${T.tinta}" stroke-width="16" stroke-linecap="round"/>
-  <path d="M${f(x0)} ${y + 26} L${f(x0)} ${y + 40} L${f(x1)} ${y + 40} L${f(x1)} ${y + 26}" fill="none" stroke="${T.tinta}" stroke-width="4"/>
-  <text x="104" y="${y - 104}" font-family="${MAQ}" font-size="44" fill="${T.tinta}">${l1}</text>
-  <text x="104" y="${y - 48}" font-family="${MAQ}" font-size="44" fill="${T.tinta}">${l2}</text>
-  <line x1="${f((x0 + x1) / 2)}" y1="${y - 36}" x2="${f((x0 + x1) / 2)}" y2="${y - 12}" stroke="${T.tinta}" stroke-width="3"/></g>`;
+// M7c (puerta V1): la regla vuelve SOLO en su tramo y en valor medio: la década de 1720, con la llave sobre su final.
+// «fines de la década» es lo que dice la fuente (p. 68); la llave sobre el último tercio es esquemática, no un año.
+function reglaSoloTramo(y) {
+  const x0 = 200, x1 = 880, xf = x0 + (x1 - x0) * 0.62;
+  return `<g><line x1="${x0}" y1="${y}" x2="${x1}" y2="${y}" stroke="${T.medio}" stroke-width="16" stroke-linecap="round"/>
+  ${[x0, x1].map(x => `<line x1="${x}" y1="${y - 24}" x2="${x}" y2="${y + 24}" stroke="${T.medio}" stroke-width="5"/>`).join('')}
+  <text x="${x0}" y="${y + 74}" font-family="${MAQ}" font-size="36" fill="${T.sombra}" text-anchor="middle">1720</text>
+  <text x="${x1}" y="${y + 74}" font-family="${MAQ}" font-size="36" fill="${T.sombra}" text-anchor="middle">1730</text>
+  <path d="M${f(xf)} ${y - 26} L${f(xf)} ${y - 40} L${x1} ${y - 40} L${x1} ${y - 26}" fill="none" stroke="${T.tinta}" stroke-width="4"/>
+  <text x="104" y="${y - 150}" font-family="${MAQ}" font-size="44" fill="${T.tinta}">revisión</text>
+  <text x="104" y="${y - 94}" font-family="${MAQ}" font-size="44" fill="${T.tinta}">fines de la década de 1720</text>
+  <line x1="${f((xf + x1) / 2)}" y1="${y - 80}" x2="${f((xf + x1) / 2)}" y2="${y - 42}" stroke="${T.tinta}" stroke-width="3"/></g>`;
 }
 // Libro cerrado sobre la mesa (vista de tres cuartos): tapa en sombra, canto de hojas en luz.
 function libroCerrado(x, y, w, h) {
@@ -188,76 +189,69 @@ function lupa(cx, cy, r) {
   <path d="M${f(cx - r * 0.6)} ${f(cy - r * 0.2)} Q${f(cx - r * 0.55)} ${f(cy - r * 0.6)} ${f(cx - r * 0.2)} ${f(cy - r * 0.65)}" fill="none" stroke="${T.luz}" stroke-width="8" stroke-linecap="round"/></g>`;
 }
 
-// ---------- las 15 miniaturas (tiempos medidos: voz/tiempos.json, AV-1 §2) ----------
+// ---------- las 12 miniaturas (puerta V1, 2026-12-11) ----------
+// Tiempos PROVISIONALES: los de av1.md §2 (toma de trabajo). Sonido regenera T1 sin «desde 1678»; lo que va después de
+// 14,52 s puede correrse unas décimas. Se reemplazan con el AV-1 nuevo.
 const M = [];
 const add = (o) => M.push(o);
+// La etiqueta del precio: el mismo texto, el mismo tamaño y el mismo ángulo en todos los cuadros con sillón.
+const PRECIO = '250 000 pesos', PT = 40;
+const precio = (cx, by, h, x, y) => { const [ax, ay] = sillonTop(cx, by, h); return etiqueta(ax, ay + h * 0.035, x, y, PRECIO, PT); };
+const anchoEtiqueta = t => t.length * PT * 0.62 + PT * 1.4;
+// El rótulo de Cañete: misma letra, mismo tamaño y mismo lugar en M3 (3,00 s) y en M11 (47,12 s).
+const CANETE = rotulo(120, 1470, 'el conde de Cañete', 44);
 
-{ const [ax, ay] = sillonTop(516, 1300, 860);
-  add({ n: '1', s: '0,00', plano: 'Detalle del objeto (cuadro 0)', sv: 'sillón · se vende', afirma: 'El sillón de virrey tiene precio colgado.',
-    voz: '(sin voz)', pantalla: '«250 000 pesos» (tarjeta, p. 71)', dom: 860,
-    svg: svg(T.papel, sillon(516, 1300, 860), etiqueta(ax, ay + 30, 560, 560, '250 000 pesos', 52)) }); }
-{ const [ax, ay] = sillonTop(516, 1330, 760);
-  add({ n: '2', s: '0,10 (regla a 0,90)', plano: 'General: objeto y regla', sv: 'regla · marca 1696', afirma: 'Esto pasa en el Perú, en 1696: el primer punto de la línea.',
-    voz: 'Perú, 1696.', pantalla: '«1696 · Perú, virreinato» (anclaje)', dom: 760,
-    svg: svg(T.papel, sillon(516, 1330, 760), regla(330) + etiqueta(ax, ay + 26, 560, 700, '250 000 pesos', 44)) }); }
-{ const [ax, ay] = sillonTop(680, 1290, 640);
-  add({ n: '3', s: '3,00', plano: 'Medio: comprador frente al sillón', sv: 'comerciante · paga', afirma: 'Un comerciante, el conde de Cañete, compra el cargo con plata.',
-    voz: 'Un comerciante paga 250 000 pesos por ser virrey.', pantalla: '«el conde de Cañete, comerciante» (p. 71, n. 25)', dom: 640,
-    svg: svg(T.papel, sillon(680, 1290, 640) + figura(270, 1300, 560, { fill: T.sombra, sombrero: true, manto: true }) + bolsa(450, 1300, 150) + bolsa(400, 1300, 110),
-      regla(330) + etiqueta(ax, ay + 22, 720, 760, '250 000 pesos', 36) + rotulo(120, 1400, 'el conde de Cañete,', 44) + rotulo(120, 1456, 'comerciante', 44)) }); }
-{ const [ax, ay] = sillonTop(516, 640, 380);
-  add({ n: '4', s: '6,94', plano: 'General en eje vertical', sv: 'corregidor · cobra', afirma: 'Debajo del virrey, el corregidor cobra el tributo en su provincia.',
-    voz: 'Debajo, el corregidor cobraba el tributo en su provincia.', pantalla: '«corregidor» sobre su figura (pp. 67-68)', dom: 600,
-    svg: svg(T.papel, sillon(516, 640, 380) + eje(516, 660, 760) + figura(516, 1340, 600, { fill: T.sombra, sombrero: true, vara: true, libro: true }),
-      etiqueta(ax, ay + 14, 590, 330, '250 000 pesos', 30) + rotulo(700, 960, 'corregidor', 52)) }); }
-{ add({ n: '5', s: '10,28', plano: 'General: tres pisos', sv: 'tributo · se paga', afirma: 'Abajo, cada indio adulto pagaba de 4 a 9 pesos al año de tributo.',
-    voz: 'Cada indio varón adulto debía pagar de 4 a 9 pesos al año.', pantalla: '«4 a 9 pesos al año» (p. 67)', dom: 420,
-    svg: svg(T.papel, sillon(516, 560, 300) + eje(516, 580, 640) + figura(516, 1050, 420, { fill: T.sombra, sombrero: true, vara: true, libro: true }) + fila(180, 852, 1340, 7, 200, { fill: T.medio }),
-      rotulo(660, 800, '4 a 9 pesos', 48) + rotulo(660, 856, 'al año', 48)) }); }
-{ const [ax, ay] = sillonTop(220, 520, 260);
-  add({ n: '6', s: '14,52', plano: 'Medio sobre el corregidor', sv: 'cargo de corregidor · se vende', afirma: 'El cargo de corregidor también se vendía, desde 1678.',
-    voz: 'Y ese cargo también se vendía, desde 1678.', pantalla: '«en venta desde 1678», en su etiqueta (p. 70)', dom: 900,
+add({ n: '1', s: '0,00 (regla a 0,90)', plano: 'Detalle del objeto + regla (cuadro 0)', sv: 'sillón · se vende', afirma: 'El sillón de virrey tiene precio; esto pasa en el Perú, en 1696.',
+  voz: 'Perú, 1696.', pantalla: '«250 000 pesos» (p. 71, n. 25) · «1696 · Perú, virreinato» (anclaje)', dom: 760,
+  svg: svg(T.papel, sillon(516, 1330, 760), regla(330) + precio(516, 1330, 760, 556, 720)) });
+add({ n: '3', s: '3,00', plano: 'Medio: comprador frente al sillón', sv: 'comerciante · paga', afirma: 'Un comerciante, el conde de Cañete, compra el cargo con plata.',
+  voz: 'Un comerciante paga 250 000 pesos por ser virrey.', pantalla: '«el conde de Cañete» (p. 71, n. 25), en el lugar de M11', dom: 640,
+  svg: svg(T.papel, sillon(680, 1290, 640) + figura(270, 1300, 560, { fill: T.sombra, sombrero: true, manto: true }) + bolsa(450, 1300, 150) + bolsa(400, 1300, 110),
+    regla(330) + precio(680, 1290, 640, 520, 800) + CANETE) });
+add({ n: '4', s: '6,94', plano: 'General en eje vertical', sv: 'corregidor · cobra', afirma: 'Debajo del virrey, el corregidor cobra el tributo en su provincia.',
+  voz: 'Debajo, el corregidor cobraba el tributo en su provincia.', pantalla: '«corregidor» sobre su figura (pp. 67-68)', dom: 600,
+  svg: svg(T.papel, sillon(516, 640, 380) + eje(516, 660, 760) + figura(516, 1340, 600, { fill: T.sombra, sombrero: true, vara: true, libro: true }),
+    precio(516, 640, 380, 556, 430) + rotulo(700, 960, 'corregidor', 52)) });
+add({ n: '5', s: '10,28 («cuatro» a 12,42)', plano: 'General: tres pisos', sv: 'tributo · se paga', afirma: 'Abajo, cada indio adulto pagaba de 4 a 9 pesos al año de tributo.',
+  voz: 'Cada indio varón adulto debía pagar de 4 a 9 pesos al año.', pantalla: '«4 a 9 pesos al año» (p. 67), entra con «cuatro»', dom: 420,
+  svg: svg(T.papel, sillon(516, 560, 300) + eje(516, 580, 640) + figura(516, 1050, 420, { fill: T.sombra, sombrero: true, vara: true, libro: true }) + fila(180, 852, 1340, 7, 200, { fill: T.medio }),
+    precio(516, 560, 300, 556, 400) + rotulo(660, 800, '4 a 9 pesos', 48) + rotulo(660, 856, 'al año', 48)) });
+{ const sx = 560 + 0.15 * 900, sy = 1420 - 900 + 0.18 * 900 + 0.04 * 900; // hombro del corregidor
+  add({ n: '6', s: '14,52 (provisional)', plano: 'Medio sobre el corregidor', sv: 'cargo de corregidor · se vende', afirma: 'El cargo de corregidor también se vendía.',
+    voz: 'Y ese cargo también se vendía. (sale «desde 1678»)', pantalla: '«en venta desde 1678», en su etiqueta: 1678 solo en pantalla (p. 70)', dom: 900,
     svg: svg(T.papel, sillon(220, 520, 260) + figura(560, 1420, 900, { fill: T.sombra, sombrero: true, vara: true, libro: true }),
-      etiqueta(ax, ay + 10, 280, 430, '250 000', 28) + etiqueta(830, 600, 560, 700, 'en venta desde 1678', 36, -6)) }); }
-{ add({ n: '7', s: '18,50', plano: 'General: la base crece', sv: 'exentos · también pagan', afirma: 'El tributo se cobraba también a los exentos: la base se llena.',
-    voz: 'Cobraba incluso a los que la ley eximía.', pantalla: '«también a los exentos» (pp. 67-68)', dom: 560,
-    svg: svg(T.papel, sillon(516, 440, 210) + eje(516, 460, 500) + figura(516, 800, 280, { fill: T.sombra, sombrero: true, vara: true, libro: true }) +
-      [0, 1, 2, 3, 4, 5].map(i => figura(170 + i * 138.4, 1150, 240, { fill: i >= 4 ? T.luz : T.medio })).join('') + fila(130, 900, 1440, 7, 260, { fill: T.medio }),
-      rotulo(660, 680, 'también a', 46) + rotulo(660, 734, 'los exentos', 46)) }); }
-{ // M7b: la vara baja sobre la fila. Sin golpe: la punta queda sobre la cabeza, no la toca. Nada cae.
-  const hx = 330 + 0.2 * 640, hy = 1250 - 640 + 0.09 * 640 * 2 + 0.04 * 640 + 0.15 * 640;
-  add({ n: '7b', s: '20,84', plano: 'Medio: el corregidor frente a la fila', sv: 'vara · baja sobre la fila', afirma: 'Al que no podía pagar, le sacaban el pago a la fuerza.',
-    voz: 'Al que no podía pagar, se lo sacaban a la fuerza.', pantalla: 'sin rótulo nuevo (la voz lo dice; p. 68)', dom: 640,
-    svg: svg(T.papel, figura(320, 1250, 640, { fill: T.sombra, sombrero: true, libro: true }) +
-      figura(860, 1330, 330, { fill: T.medio }) + figura(740, 1330, 330, { fill: T.medio }) + figura(610, 1330, 260, { fill: T.medio }) +
-      `<line x1="${f(hx)}" y1="${f(hy)}" x2="640" y2="1100" stroke="${T.tinta}" stroke-width="14" stroke-linecap="round"/><circle cx="${f(hx)}" cy="${f(hy)}" r="16" fill="${T.luz}" stroke="${T.tinta}" stroke-width="4"/>`,
-      '') }); }
-{ add({ n: '7c', s: '23,72', plano: 'General: regla en valor medio + libro cerrado bajo la lupa', sv: 'revisión · descubre', afirma: 'La doble cuenta la descubrió una revisión de fines de la década de 1720, no de 1696.',
-    voz: 'Una revisión de fines de la década de 1720 lo descubrió:', pantalla: '«revisión · fines de la década de 1720» en el tramo de la regla (p. 68)', dom: 560,
-    svg: svg(T.papel, libroCerrado(240, 880, 600, 380) + lupa(600, 900, 150),
-      reglaTramo(430, 1720, 1729, 'revisión', 'fines de la década de 1720')) }); }
-{ add({ n: '8', s: '27,60 (pluma a 30,92 y 33,32)', plano: 'Detalle: el libro abierto sobre la mesa', sv: 'libro · se escribe en dos columnas', afirma: 'Los corregidores llevaban dos cuentas: a quiénes cobraron y a quiénes declararon.',
-    voz: 'para ganar más, los corregidores llevaban dos cuentas. En una… En la otra…', pantalla: '«COBRÓ» · «DECLARÓ» (p. 68)', dom: 760,
-    svg: svg(T.medio, `<rect x="0" y="1300" width="1080" height="620" fill="${T.sombra}" opacity="0.35"/>` + libro(170, 560, 740, 760, 6, 3, { pluma: true }), '') }); }
-{ add({ n: '9', s: '35,38 (quieta 36,46–38,06)', plano: 'Detalle más cerrado, quieto (voz calla 1,60 s)', sv: 'columnas · no cuadran', afirma: 'Las dos columnas no tienen el mismo largo.',
-    voz: 'La segunda era más corta. [C1, 1,60 s]', pantalla: 'sin texto nuevo', dom: 900,
-    svg: svg(T.sombra, libro(150, 470, 780, 900, 8, 5, {}), '') }); }
-{ add({ n: '10', s: '38,06 (quieta hasta 41,40)', plano: 'Primerísimo plano del libro (GOLPE)', sv: 'diferencia · se la queda', afirma: 'La diferencia entre lo cobrado y lo declarado se la quedaba el corregidor.',
-    voz: 'La diferencia se la quedaba el corregidor. [C2, 1,16 s]', pantalla: '«la diferencia» en rojo (p. 68)', dom: 1180,
-    svg: svg(T.tinta, libro(140, 300, 780, 1180, 8, 5, { marca: true, fs: 50, rowH: 112, sw: 6, swRojo: 9 }), '') }); }
-{ const [ax, ay] = sillonTop(516, 1220, 700);
-  add({ n: '11a', s: '41,40', plano: 'General: el sillón vacío', sv: 'venta de cargos · dura', afirma: 'La venta de cargos siguió hasta 1812.',
-    voz: 'La venta de cargos duró hasta 1812.', pantalla: '«cargos en venta hasta 1812» (p. 72)', dom: 700,
-    svg: svg(T.papel, sillon(516, 1220, 700), etiqueta(ax, ay + 24, 560, 640, '250 000 pesos', 40) + rotulo(516, 1400, 'cargos en venta hasta 1812', 44, T.tinta, 'middle')) }); }
-{ const [ax, ay] = sillonTop(516, 1400, 980);
-  add({ n: '11b', s: '44,48 (rótulo a 47,12)', plano: 'Medio: el mismo sillón, más cerca y vacío', sv: 'sillón · sigue vacío', afirma: 'El que pagó el sillón nunca se sentó en él: murió antes de llegar a Lima.',
-    voz: '¿Y el comerciante…? El conde de Cañete nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima.', pantalla: '«el conde de Cañete», chico, el mismo de M3 (p. 71, n. 25)', dom: 980,
-    svg: svg(T.papel, sillon(516, 1400, 980), etiqueta(ax, ay + 30, 500, 520, '250 000 pesos', 44) + rotulo(516, 1470, 'el conde de Cañete', 40, T.tinta, 'middle')) }); }
-{ const [ax, ay] = sillonTop(516, 760, 400);
-  add({ n: '12', s: '51,52–53,58 (quieta) + sello', plano: 'General quieto 2,06 s + sello', sv: 'precio arriba · cobro abajo', afirma: 'El cargo se compraba arriba y se cobraba abajo. La regla vuelve y el anillo se cierra.',
-    voz: '(sin voz: cola de 2,06 s)', pantalla: 'regla 1696 con anillo cerrado, sin rótulo nuevo', dom: 600,
-    svg: svg(T.papel, sillon(516, 760, 400) + fila(160, 300, 1450, 2, 300, { fill: T.medio }) + fila(760, 870, 1450, 2, 300, { fill: T.medio }) + libro(390, 860, 280, 560, 6, 4, { marca: true, fs: 22, rowH: 70, sw: 4, swRojo: 6 }),
-      regla(250, true, false) + etiqueta(ax, ay + 16, 560, 420, '250 000 pesos', 34)) }); }
+      precio(220, 520, 260, 300, 400) + etiqueta(sx, sy, 400, 820, 'en venta desde 1678', PT, -4)) }); }
+{ // M7 con su beat b: la vara del corregidor baja sobre un adulto de la fila del medio, del mismo alto que los demás.
+  const cx = 516, by = 800, h = 280, hx = cx + 0.2 * h, hy = by - h + 0.18 * h + 0.04 * h + 0.15 * h;
+  const tx = 170 + 2 * 138.4, tTop = 1150 - 240;
+  add({ n: '7', s: '18,50 (beat b, la vara: 20,84)', plano: 'General: la base crece; en b la vara baja sobre un adulto', sv: 'exentos · también pagan / vara · a la fuerza', afirma: 'El tributo se cobraba también a los exentos, y al que no podía, a la fuerza.',
+    voz: 'Cobraba incluso a los que la ley eximía. Al que no podía pagar, se lo sacaban a la fuerza.', pantalla: '«también a los exentos» (pp. 67-68); b sin rótulo nuevo (p. 68)', dom: 560,
+    svg: svg(T.papel, sillon(516, 440, 210) + eje(516, 460, 500) + figura(cx, by, h, { fill: T.sombra, sombrero: true, libro: true }) +
+      [0, 1, 2, 3, 4, 5].map(i => figura(170 + i * 138.4, 1150, 240, { fill: i >= 4 ? T.luz : T.medio })).join('') + fila(130, 900, 1440, 7, 260, { fill: T.medio }) +
+      `<line x1="${f(hx)}" y1="${f(hy)}" x2="${f(tx + 14)}" y2="${f(tTop - 6)}" stroke="${T.tinta}" stroke-width="10" stroke-linecap="round"/><circle cx="${f(hx)}" cy="${f(hy)}" r="12" fill="${T.luz}" stroke="${T.tinta}" stroke-width="4"/>`,
+      precio(516, 440, 210, 556, 330) + rotulo(660, 680, 'también a', 46) + rotulo(660, 734, 'los exentos', 46)) }); }
+add({ n: '7c', s: '23,72–27,28 (provisional)', plano: 'General: libro cerrado bajo la lupa + solo el tramo de la regla', sv: 'revisión · descubre', afirma: 'La doble cuenta la descubrió una revisión de fines de la década de 1720, no de 1696.',
+  voz: 'Una revisión de fines de la década de 1720 lo descubrió:', pantalla: '«revisión · fines de la década de 1720» sobre el tramo (p. 68)', dom: 560,
+  svg: svg(T.papel, libroCerrado(240, 880, 600, 380) + lupa(520, 1060, 150), reglaSoloTramo(430)) });
+add({ n: '8', s: '27,60 (pluma a 30,92 y 33,32)', plano: 'Detalle: el libro abierto sobre la mesa', sv: 'libro · se escribe en dos columnas', afirma: 'Los corregidores llevaban dos cuentas: a quiénes cobraron y a quiénes declararon.',
+  voz: 'para ganar más, los corregidores llevaban dos cuentas. En una… En la otra…', pantalla: '«COBRÓ» · «DECLARÓ» (p. 68)', dom: 760,
+  svg: svg(T.medio, `<rect x="0" y="1300" width="1080" height="620" fill="${T.sombra}" opacity="0.35"/>` + libro(170, 560, 740, 760, 6, 3, { pluma: true }), '') });
+add({ n: '9', s: '35,38 (quieta 36,46–38,06)', plano: 'Detalle más cerrado, quieto (voz calla 1,60 s)', sv: 'columnas · no cuadran', afirma: 'Las dos columnas no tienen el mismo largo.',
+  voz: 'La segunda era más corta. [C1, 1,60 s]', pantalla: 'sin texto nuevo', dom: 900,
+  svg: svg(T.medio, `<rect width="1080" height="1920" fill="${T.sombra}" opacity="${M9_SOMBRA}"/>` + libro(150, 470, 780, 900, 8, 5, {}), '') });
+add({ n: '10', s: '38,06 (quieta hasta 41,40)', plano: 'Primerísimo plano del libro (GOLPE)', sv: 'diferencia · se la queda', afirma: 'La diferencia entre lo cobrado y lo declarado se la quedaba el corregidor.',
+  voz: 'La diferencia se la quedaba el corregidor. [C2, 1,16 s]', pantalla: '«la diferencia» en rojo (p. 68)', dom: 1180,
+  svg: svg(T.tinta, libro(140, 300, 780, 1180, 8, 5, { marca: true, fs: 50, rowH: 112, sw: 6, swRojo: 9 }), '') });
+{ const x = 500, y = 520, w = anchoEtiqueta(PRECIO), a = -4 * Math.PI / 180;
+  const px = x + w * 0.72, py = y + PT * 0.85, ax = x + (px - x) * Math.cos(a) - (py - y) * Math.sin(a), ay = y + (px - x) * Math.sin(a) + (py - y) * Math.cos(a);
+  add({ n: '11', s: '41,40 · acercamiento · rótulo a 47,12', plano: 'General → medio: el mismo sillón, vacío, se acerca', sv: 'sillón · sigue vacío', afirma: 'La venta siguió hasta 1812, y el que pagó el sillón nunca se sentó en él.',
+    voz: 'La venta de cargos duró hasta 1812. ¿Y el comerciante…? El conde de Cañete nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima.', pantalla: '«hasta 1812» colgado de la etiqueta (p. 72) · «el conde de Cañete», igual que en M3 (n. 25)', dom: 980,
+    svg: svg(T.papel, sillon(516, 1400, 980), precio(516, 1400, 980, x, y) + etiqueta(ax, ay, 540, 690, 'hasta 1812', PT, -4) + CANETE) }); }
+add({ n: '12', s: '51,52–53,58 (quieta) + sello', plano: 'General quieto 2,06 s + sello', sv: 'precio arriba · cobro abajo', afirma: 'El cargo se compraba arriba y se cobraba abajo. La regla vuelve y el anillo se cierra.',
+  voz: '(sin voz: cola de 2,06 s)', pantalla: '3 rótulos: la etiqueta, la regla con anillo cerrado y «la diferencia»', dom: 600,
+  svg: svg(T.papel, sillon(516, 780, 380) + figura(175, 1450, 260, { fill: T.medio }) + figura(860, 1450, 260, { fill: T.medio }) +
+    libro(270, 860, 500, 600, 6, 4, { marca: true, sinTitulos: true, fs: 36, rowH: 70, sw: 5, swRojo: 8 }),
+    regla(250, true, false) + precio(516, 780, 380, 556, 500)) });
 
 // ---------- 6 conceptos ----------
 const C = [];
@@ -289,7 +283,7 @@ const C = [];
       `<text x="510" y="1420" font-family="${MAQ}" font-size="50" fill="${T.rojo}" text-anchor="middle">la diferencia</text>`) }); }
 
 // ---------- salida ----------
-// m01 … m12, m07b, m07c, m11a, m11b: dos cifras y la letra del beat, para que ordenen bien
+// m01, m03 … m12, m07c: dos cifras y la letra del beat, para que ordenen bien
 const nombre = m => 'm' + m.n.replace(/^(\d+)/, d => d.padStart(2, '0'));
 mkdirSync(join(AQUI, 'svg'), { recursive: true });
 for (const m of M) writeFileSync(join(AQUI, 'svg', `${nombre(m)}.svg`), m.svg);
@@ -302,8 +296,8 @@ body{margin:0;background:${T.papel};font-family:EBG;color:${T.tinta}}h1{font-siz
 .cap{font-size:19px;line-height:1.22;margin-top:6px}.cap b{font-size:22px}.n{font-family:'HA Maquina';font-size:22px}.golpe svg{border:5px solid ${T.rojo}}`;
 const cap = m => `<div class="cap"><span class="n">M${m.n} · ${m.s} s</span><br><b>${m.afirma}</b><br><i>${m.sv}</i> · ${m.plano}<br>voz: «${m.voz}»<br><span style="color:${T.sombra}">pantalla: ${m.pantalla}</span></div>`;
 mkdirSync(OUT, { recursive: true });
-writeFileSync(join(OUT, 'hoja_miniaturas.html'), `<html><head><meta charset="utf-8"><style>${css}.grid{grid-template-columns:repeat(5,1fr)}</style></head><body><div class="wrap">
-<h1>sh03 · El sillón de 250 000 pesos · V1 · 15 miniaturas · tiempos medidos de la toma de trabajo</h1><p class="sub">Bocetos de valor en la tinta de la serie (papel, luz, medio, sombra, tinta; rojo solo en la diferencia). Línea discontinua: zona segura 96–936 × 216–1500. Afirmación en negrita; sustantivo · verbo en cursiva.</p>
+writeFileSync(join(OUT, 'hoja_miniaturas.html'), `<html><head><meta charset="utf-8"><style>${css}.grid{grid-template-columns:repeat(6,1fr)}</style></head><body><div class="wrap">
+<h1>sh03 · El sillón de 250 000 pesos · V1 · 12 miniaturas (puerta V1) · tiempos PROVISIONALES de av1.md: T1 se regenera sin «desde 1678»</h1><p class="sub">Bocetos de valor en la tinta de la serie (papel, luz, medio, sombra, tinta; rojo solo en la diferencia). Línea discontinua: zona segura 96–936 × 216–1500. Afirmación en negrita; sustantivo · verbo en cursiva.</p>
 <div class="grid">${M.map(m => `<div class="cell${m.n === '10' ? ' golpe' : ''}">${m.svg}${cap(m)}</div>`).join('')}</div></div></body></html>`);
 writeFileSync(join(OUT, 'conceptos.html'), `<html><head><meta charset="utf-8"><style>${css}.grid{grid-template-columns:repeat(6,1fr)}</style></head><body><div class="wrap">
 <h1>sh03 · V1 · 6 conceptos (relaciones distintas)</h1><p class="sub">Dos por momento: cuadro 0, proceso y golpe. Cada uno con su relación, su afirmación y la evaluación (claridad / pertinencia).</p>
@@ -316,7 +310,7 @@ if (existsSync(GJ)) {
   const g = JSON.parse(readFileSync(GJ, 'utf8'));
   const orden = [...M].sort((a, b) => g[a.n] - g[b.n]).map(m => m.n);
   const domMax = Math.max(...M.map(m => m.dom));
-  writeFileSync(join(OUT, 'hoja_grises.html'), `<html><head><meta charset="utf-8"><style>${css}.grid{grid-template-columns:repeat(5,1fr)}.cell svg{filter:grayscale(1)}</style></head><body><div class="wrap">
+  writeFileSync(join(OUT, 'hoja_grises.html'), `<html><head><meta charset="utf-8"><style>${css}.grid{grid-template-columns:repeat(6,1fr)}.cell svg{filter:grayscale(1)}</style></head><body><div class="wrap">
 <h1>sh03 · V1 · prueba de grises</h1><p class="sub">Gris medio del cuadro (0 negro – 255 blanco), medido sobre cada miniatura rasterizada a 360 × 640 (luminancia de PIL). «Dominante» = alto del elemento principal en px del lienzo de 1920. Puerta V1: el golpe (M10) tiene que ser el más oscuro y el más grande.</p>
 <div class="grid">${M.map(m => `<div class="cell${m.n === '10' ? ' golpe' : ''}">${m.svg}<div class="cap"><span class="n">M${m.n} · ${m.s} s</span><br><b>gris medio ${g[m.n].toFixed(1)}</b> · ${orden.indexOf(m.n) + 1}.º más oscuro<br>dominante ${m.dom} px${m.dom === domMax ? ' · <b>el más grande</b>' : ''}</div></div>`).join('')}</div></div></body></html>`);
 }

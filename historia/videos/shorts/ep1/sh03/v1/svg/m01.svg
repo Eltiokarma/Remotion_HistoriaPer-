@@ -3,23 +3,28 @@
 <filter id="des" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
 <linearGradient id="lomo" x1="0" x2="1"><stop offset="0" stop-color="#6B5646" stop-opacity="0"/><stop offset="0.5" stop-color="#6B5646" stop-opacity="0.45"/><stop offset="1" stop-color="#6B5646" stop-opacity="0"/></linearGradient>
 <marker id="flecha" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#B3261E"/></marker>
-</defs><rect width="1080" height="1920" fill="#E0D7C7"/><rect x="96" y="216" width="840" height="1284" fill="none" stroke="#B49B80" stroke-width="3" stroke-dasharray="14 14" opacity="0.8"/><g filter="url(#pluma)"><g><ellipse cx="547" cy="1306" rx="283.8" ry="31" fill="#6B5646" opacity="0.5" filter="url(#des)"/>
-  <rect x="299.3" y="956" width="36.1" height="344" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
-  <rect x="696.6" y="956" width="36.1" height="344" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
-  <path d="M289 956 L289 543.2 Q516 422.8 743 543.2 L743 956 Z" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
-  <path d="M345.7 930.2 L345.7 586.2 Q516 500.2 686.3 586.2 L686.3 930.2 Z" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
-  <path d="M345.7 930.2 L345.7 586.2 Q464.4 526 454.1 534.6 L412.8 930.2 Z" fill="#B49B80" opacity="0.55"/>
-  <path d="M412.8 470.1 Q474.7 465.8 490.2 422.8 L516 388.4 L541.8 422.8 Q557.3 465.8 619.2 470.1 Z" fill="#F1E9DA" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
-  <path d="M237.4 956 L794.6 956 L763.7 1016.2 L268.3 1016.2 Z" fill="#F1E9DA" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
-  <rect x="268.3" y="1016.2" width="495.4" height="51.6" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
-  <rect x="206.4" y="818.4" width="82.6" height="43" rx="17.2" fill="#F1E9DA" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
-  <rect x="743" y="818.4" width="82.6" height="43" rx="17.2" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
-  <line x1="242.5" y1="861.4" x2="242.5" y2="956" stroke="#2A231C" stroke-linejoin="round" stroke-width="6"/>
-  <line x1="789.5" y1="861.4" x2="789.5" y2="956" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
-  <rect x="278.6" y="1067.8" width="41.3" height="232.2" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="6"/>
-  <rect x="712.1" y="1067.8" width="41.3" height="232.2" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
-  </g></g><g><path d="M559 461.4 Q539.5 540.7 560 560" fill="none" stroke="#2A231C" stroke-width="3"/>
-  <g transform="rotate(-4 560 560)">
-  <path d="M560 560 L591.2 515.8 L1051.9 515.8 L1051.9 604.2 L591.2 604.2 Z" fill="#F1E9DA" stroke="#2A231C" stroke-width="4" stroke-linejoin="round"/>
-  <circle cx="588.6" cy="560" r="6.8" fill="#E0D7C7" stroke="#2A231C" stroke-width="2.5"/>
-  <text x="609.4" y="578.2" font-family="'HA Maquina', monospace" font-size="52" fill="#2A231C">250 000 pesos</text></g></g></svg>
+</defs><rect width="1080" height="1920" fill="#E0D7C7"/><rect x="96" y="216" width="840" height="1284" fill="none" stroke="#B49B80" stroke-width="3" stroke-dasharray="14 14" opacity="0.8"/><g filter="url(#pluma)"><g><ellipse cx="543.4" cy="1336" rx="250.8" ry="27.4" fill="#6B5646" opacity="0.5" filter="url(#des)"/>
+  <rect x="324.5" y="1026" width="31.9" height="304" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <rect x="675.6" y="1026" width="31.9" height="304" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M315.4 1026 L315.4 661.2 Q516 554.8 716.6 661.2 L716.6 1026 Z" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
+  <path d="M365.5 1003.2 L365.5 699.2 Q516 623.2 666.5 699.2 L666.5 1003.2 Z" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M365.5 1003.2 L365.5 699.2 Q470.4 646 461.3 653.6 L424.8 1003.2 Z" fill="#B49B80" opacity="0.55"/>
+  <path d="M424.8 596.6 Q479.5 592.8 493.2 554.8 L516 524.4 L538.8 554.8 Q552.5 592.8 607.2 596.6 Z" fill="#F1E9DA" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M269.8 1026 L762.2 1026 L734.9 1079.2 L297.1 1079.2 Z" fill="#F1E9DA" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
+  <rect x="297.1" y="1079.2" width="437.8" height="45.6" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <rect x="242.4" y="904.4" width="73" height="38" rx="15.2" fill="#F1E9DA" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <rect x="716.6" y="904.4" width="73" height="38" rx="15.2" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="4"/>
+  <line x1="274.3" y1="942.4" x2="274.3" y2="1026" stroke="#2A231C" stroke-linejoin="round" stroke-width="6"/>
+  <line x1="757.7" y1="942.4" x2="757.7" y2="1026" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
+  <rect x="306.2" y="1124.8" width="36.5" height="205.2" fill="#B49B80" stroke="#2A231C" stroke-linejoin="round" stroke-width="6"/>
+  <rect x="689.3" y="1124.8" width="36.5" height="205.2" fill="#6B5646" stroke="#2A231C" stroke-linejoin="round" stroke-width="8"/>
+  </g></g><g><line x1="136" y1="330" x2="896" y2="330" stroke="#2A231C" stroke-width="4" stroke-linecap="round"/>
+  <line x1="896" y1="316" x2="896" y2="344" stroke="#2A231C" stroke-width="4"/>
+  <circle cx="136" cy="330" r="15" fill="#2A231C"/><path d="M166 330 A30 30 0 1 1 154.6 306.5" fill="none" stroke="#2A231C" stroke-width="5"/>
+  <text x="104" y="400" font-family="'HA Maquina', monospace" font-size="36" fill="#2A231C">1696</text>
+  <text x="896" y="400" font-family="'HA Maquina', monospace" font-size="36" fill="#6B5646" text-anchor="end">1784</text>
+  <text x="104" y="278" font-family="'HA Maquina', monospace" font-size="44" fill="#2A231C">1696 · Perú, virreinato</text></g><g><path d="M554 589 Q535 684.5 556 720" fill="none" stroke="#2A231C" stroke-width="3"/>
+  <g transform="rotate(-4 556 720)">
+  <path d="M556 720 L580 686 L934.4 686 L934.4 754 L580 754 Z" fill="#F1E9DA" stroke="#2A231C" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="578" cy="720" r="5.2" fill="#E0D7C7" stroke="#2A231C" stroke-width="2.5"/>
+  <text x="594" y="734" font-family="'HA Maquina', monospace" font-size="40" fill="#2A231C">250 000 pesos</text></g></g></svg>

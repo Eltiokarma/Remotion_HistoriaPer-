@@ -1,123 +1,86 @@
 # sh03 · El sillón de 250 000 pesos · V1 · miniaturas (silla DIBUJO)
 
-2026-12-11 · **Vuelta 2**, con la toma de trabajo. Volví a cargar los skills `arte-generativo-svg`, `arte-vectorial` y
-`canal-historia` con la herramienta Skill. Además de lo leído en la vuelta 1, leí:
-- `voz_trabajo.txt`, que manda sobre el texto;
-- `av1.md`, la tabla de segundos reales;
-- `voz/tiempos.json`;
-- `guion.md`, con los pedidos de Mairena;
-- `escribano_fe_v1.md`.
-
-No se generaron imágenes con IA.
+2026-12-11 · **Vuelta 3**: aplica las líneas [Dibujo] de `../../v1_puerta.md` (sh03 pasó la puerta V1 con cambios). Volví a
+cargar los skills `arte-generativo-svg`, `arte-vectorial` y `canal-historia` con la herramienta Skill antes de empezar.
+No se generaron imágenes con IA ni se hizo render de video.
 
 **Afirmación del short (≤ 25 palabras):** el cargo se compraba arriba y se cobraba abajo; la diferencia entre lo cobrado y lo
 declarado se la quedaba el corregidor.
 
-**Tamaño final:** 1080 × 1920, revisado a 360 × 640 (celular). Todo queda dentro de la zona segura x 96–936 × y 216–1500,
-marcada con línea discontinua en cada miniatura.
+**Tamaño final:** 1080 × 1920, revisado a 360 × 640 (celular). Todo dentro de la zona segura x 96–936 × y 216–1500 (línea
+discontinua en cada miniatura).
 
-## Qué cambió en la vuelta 2
+> **Tiempos provisionales.** Son los de `av1.md` §2 (toma de trabajo). Sonido va a regenerar el tramo T1 sin «desde 1678»,
+> así que todo lo que va después de 14,52 s puede correrse unas décimas. Se reemplazan cuando esté el AV-1 nuevo.
 
-1. **Los segundos son ahora los medidos** en la toma (`voz/tiempos.json`, ±0,05 s). El golpe va a 38,06 s y M12 queda quieta
-   de 51,52 a 53,58 s.
-2. **M7c es nueva** (23,72–27,28 s): «Una revisión de fines de la década de 1720 lo descubrió». Antes esa frase no tenía imagen.
-3. **M7b es nueva** (20,84 s): «se lo sacaban a la fuerza».
-4. **M11 se partió** en M11a (1812) y M11b (Cañete), como pidió Mairena.
-5. **Afirmaciones al día con la voz nueva.** M4 ya no dice «gobierna», M5 dice «adulto» y M8 pasa al plural («los
-   corregidores»).
-6. **Corrección:** en la vuelta 1, M7 tenía un error de código (`+ +`) que dejaba un texto «NaN» invisible en el SVG y la línea
-   guía sin dibujar. Lo saqué, y la línea guía también, porque no se veía a 360 px.
+## Qué cambió en la vuelta 3 (una línea por pedido de la puerta)
 
-**Son 15 miniaturas, tres más que el tope de 8 a 12 del flujo (§3 V1).** Las tres de más las pidieron Mairena y la
-coordinación para que cada frase tenga su imagen. Lo decide Dirección.
+1. **De 15 a 12 miniaturas.** M1 y M2 se funden (la regla entra sobre el cuadro 0); M7b pasa a ser el beat b de M7; M11a y
+   M11b quedan en una sola M11 con acercamiento. Quedan M1, M3, M4, M5, M6, M7, M7c, M8, M9, M10, M11 y M12. Se borraron
+   `m02.svg`, `m07b.svg`, `m11a.svg` y `m11b.svg`.
+2. **M9 más clara:** el fondo pasa de sombra a medio con una capa de sombra al 50 %. Gris medido 154,1 (antes 132,2); el
+   salto a M10 es de 39,2 (antes 17,3). M8 (164,9) y M9 se separan por el fondo (medio contra medio-sombra) y por la masa
+   (libro de 760 contra 900 px).
+3. **M7, beat b:** la vara baja sobre una figura adulta de la fila del medio, del mismo alto (240 px) que las demás. Contacto,
+   no golpe; sin rótulo nuevo.
+4. **M12 con 3 rótulos:** la etiqueta del precio, la regla con el anillo cerrado y el recuadro rojo con «la diferencia».
+   Salen COBRÓ y DECLARÓ. El libro mide 600 px, el 47 % del alto útil (1284), y se lee a 360 px (comprobado en el PNG).
+5. **M7c:** la regla vuelve solo en su tramo y en valor medio (1720–1730), con la llave sobre el final de la década y el
+   rótulo «revisión · fines de la década de 1720». La lupa queda sobre la tapa del libro cerrado.
+6. **La etiqueta del precio es la misma en todos los cuadros con sillón** (M1, M3, M4, M5, M6, M7, M11, M12): «250 000
+   pesos», Special Elite a 40, ángulo −4°, la misma forma y el mismo hilo. Se agregó en M5 y M7, que no la tenían. En M11,
+   «hasta 1812» cuelga de ella con la misma etiqueta.
+7. **Cañete:** el rótulo queda solo «el conde de Cañete» (sin «comerciante»), Special Elite a 44, en x 120 · y 1470, igual en
+   M3 (3,00 s) y en M11 (47,12 s). Es una sola constante en el código (`CANETE`), así que no puede divergir.
+8. **M6:** la voz queda «Y ese cargo también se vendía.»; 1678 se lee solo en la etiqueta «en venta desde 1678» (p. 70).
 
 ## Archivos
 
 | Archivo | Qué es |
 |---|---|
-| `svg/m01.svg` … `svg/m12.svg`, `svg/m07b.svg`, `svg/m07c.svg`, `svg/m11a.svg`, `svg/m11b.svg` | Las 15 miniaturas, de 1080 × 1920. `m11.svg` se borró: la reemplazan `m11a` y `m11b` |
+| `svg/m01.svg`, `svg/m03.svg` … `svg/m12.svg`, `svg/m07c.svg` | Las 12 miniaturas, de 1080 × 1920 |
 | `svg/c_*.svg` | Los 6 conceptos (sin cambios) |
-| `hoja_miniaturas.jpg` | Hoja de contactos en color. Cada cuadro lleva segundo medido, afirmación, sustantivo · verbo, plano, frase de la voz y texto en pantalla |
+| `hoja_miniaturas.jpg` | Hoja de contactos en color: segundo (provisional), afirmación, sustantivo · verbo, plano, voz y texto en pantalla |
 | `hoja_miniaturas_grises.jpg` | Prueba de grises, con el gris medio medido y el alto del elemento dominante |
 | `conceptos.jpg` | Los 6 conceptos, con su relación y la evaluación |
-| `miniaturas.mjs` | El generador. Se corre con `OUT=<carpeta temporal> node miniaturas.mjs` |
+| `miniaturas.mjs` | El generador: `OUT=<carpeta temporal> node miniaturas.mjs` (`M9_SOMBRA` regula la capa de M9; por defecto 0,5) |
 
-Los SVG piden la fuente `'HA Maquina'` (Special Elite, la de la ficha a máquina). Si se abren fuera de las hojas y no está
-instalada, el texto sale en monoespaciada del sistema.
+Los SVG piden la fuente `'HA Maquina'` (Special Elite). Fuera de las hojas, si no está instalada, sale una monoespaciada.
 
-## Las 15 miniaturas
+## Las 12 miniaturas
 
-- **Segundos:** son los de inicio de la frase, medidos en la toma (AV-1 §2).
-- **Dominante:** alto del elemento principal, en px del lienzo de 1920.
-- **Voz:** la frase de `voz_trabajo.txt`, con las cifras escritas en número.
+Segundos de inicio de la frase, de `av1.md` §2 (**provisionales**). Dominante: alto del elemento principal, en px de 1920.
 
 | N.º | Segundo | Voz | Afirmación | Sustantivo + verbo | Plano | Texto en pantalla (fuente) | Dominante |
 |---|---|---|---|---|---|---|---|
-| M1 | 0,00 | (sin voz) | El sillón de virrey tiene precio colgado. | sillón · se vende | Detalle del objeto (cuadro 0) | «250 000 pesos» (tarjeta, p. 71) | 860 |
-| M2 | 0,10 (regla a 0,90) | Perú, 1696. | Esto pasa en el Perú, en 1696: el primer punto de la línea. | regla · marca 1696 | General: objeto y regla | «1696 · Perú, virreinato» (anclaje) | 760 |
-| M3 | 3,00 | Un comerciante paga 250 000 pesos por ser virrey. | Un comerciante, el conde de Cañete, compra el cargo con plata. | comerciante · paga | Medio: el comprador frente al sillón | «el conde de Cañete, comerciante» (p. 71, n. 25) | 640 |
-| M4 | 6,94 | Debajo, el corregidor cobraba el tributo en su provincia. | Debajo del virrey, el corregidor cobra el tributo en su provincia. | corregidor · cobra | General en eje vertical | «corregidor», sobre su figura (pp. 67-68) | 600 |
-| M5 | 10,28 | Cada indio varón adulto debía pagar de 4 a 9 pesos al año. | Abajo, cada indio adulto pagaba de 4 a 9 pesos al año de tributo. | tributo · se paga | General: tres pisos | «4 a 9 pesos al año» (p. 67) | 420 |
-| M6 | 14,52 | Y ese cargo también se vendía, desde 1678. | El cargo de corregidor también se vendía, desde 1678. | cargo de corregidor · se vende | Medio sobre el corregidor | «en venta desde 1678», en su etiqueta (p. 70) | 900 |
-| M7 | 18,50 | Cobraba incluso a los que la ley eximía. | El tributo se cobraba también a los exentos: la base se llena. | exentos · también pagan | General: la base crece | «también a los exentos» (pp. 67-68) | 560 |
-| **M7b** | 20,84 | Al que no podía pagar, se lo sacaban a la fuerza. | Al que no podía pagar, le sacaban el pago a la fuerza. | vara · baja sobre la fila | Medio: el corregidor frente a la fila | Ninguno nuevo: lo dice la voz (p. 68, con fe del Escribano) | 640 |
-| **M7c** | 23,72 | Una revisión de fines de la década de 1720 lo descubrió: | La doble cuenta la descubrió una revisión de fines de la década de 1720, no de 1696. | revisión · descubre | General: la regla en valor medio y el libro cerrado bajo la lupa | «revisión · fines de la década de 1720», sobre el tramo de la regla (p. 68) | 560 |
-| M8 | 27,60 (pluma a 30,92 y 33,32) | Para ganar más, los corregidores llevaban dos cuentas. En una anotaban a los indios que cobraban. En la otra, a los que declaraban. | Los corregidores llevaban dos cuentas: a quiénes cobraron y a quiénes declararon. | libro · se escribe en dos columnas | Detalle: el libro abierto sobre la mesa | «COBRÓ» · «DECLARÓ» (p. 68) | 760 |
-| M9 | 35,38 (quieta de 36,46 a 38,06) | La segunda era más corta. [C1, 1,60 s] | Las dos columnas no tienen el mismo largo. | columnas · no cuadran | Detalle más cerrado y quieto | Ninguno nuevo | 900 |
+| M1 | 0,00 (regla a 0,90) | Perú, 1696. | El sillón de virrey tiene precio; esto pasa en el Perú, en 1696. | sillón · se vende | Detalle del objeto + regla (cuadro 0) | «250 000 pesos» (p. 71, n. 25) · «1696 · Perú, virreinato» | 760 |
+| M3 | 3,00 | Un comerciante paga 250 000 pesos por ser virrey. | Un comerciante, el conde de Cañete, compra el cargo con plata. | comerciante · paga | Medio: el comprador frente al sillón | «el conde de Cañete» (p. 71, n. 25), en el lugar de M11 | 640 |
+| M4 | 6,94 | Debajo, el corregidor cobraba el tributo en su provincia. | Debajo del virrey, el corregidor cobra el tributo en su provincia. | corregidor · cobra | General en eje vertical | «corregidor» (pp. 67-68) | 600 |
+| M5 | 10,28 («cuatro» a 12,42) | Cada indio varón adulto debía pagar de 4 a 9 pesos al año. | Abajo, cada indio adulto pagaba de 4 a 9 pesos al año. | tributo · se paga | General: tres pisos | «4 a 9 pesos al año» (p. 67), entra con «cuatro» | 420 |
+| M6 | 14,52 | Y ese cargo también se vendía. | El cargo de corregidor también se vendía. | cargo de corregidor · se vende | Medio sobre el corregidor | «en venta desde 1678», en su etiqueta (p. 70) | 900 |
+| M7 | 18,50 (b, la vara: 20,84) | Cobraba incluso a los que la ley eximía. Al que no podía pagar, se lo sacaban a la fuerza. | El tributo se cobraba también a los exentos, y al que no podía, a la fuerza. | exentos · también pagan / vara · a la fuerza | General: la base crece; en b la vara baja sobre un adulto | «también a los exentos» (pp. 67-68); b sin rótulo (p. 68) | 560 |
+| M7c | 23,72–27,28 | Una revisión de fines de la década de 1720 lo descubrió: | La doble cuenta la descubrió una revisión de fines de la década de 1720, no de 1696. | revisión · descubre | General: libro cerrado bajo la lupa + el tramo | «revisión · fines de la década de 1720» (p. 68) | 560 |
+| M8 | 27,60 (pluma a 30,92 y 33,32) | Para ganar más, los corregidores llevaban dos cuentas. En una… En la otra… | Los corregidores llevaban dos cuentas: a quiénes cobraron y a quiénes declararon. | libro · se escribe en dos columnas | Detalle: el libro abierto | «COBRÓ» · «DECLARÓ» (p. 68) | 760 |
+| M9 | 35,38 (quieta 36,46–38,06) | La segunda era más corta. [C1, 1,60 s] | Las dos columnas no tienen el mismo largo. | columnas · no cuadran | Detalle más cerrado y quieto | Ninguno nuevo | 900 |
 | **M10** | **38,06** (quieta hasta 41,40) | La diferencia se la quedaba el corregidor. [C2, 1,16 s] | **Golpe.** La diferencia entre lo cobrado y lo declarado se la quedaba el corregidor. | diferencia · se la queda | Primerísimo plano del libro | «la diferencia», en rojo (p. 68) | **1180** |
-| **M11a** | 41,40 | La venta de cargos duró hasta 1812. | La venta de cargos siguió hasta 1812. | venta de cargos · dura | General: el sillón vacío | «cargos en venta hasta 1812» (p. 72) | 700 |
-| **M11b** | 44,48 (rótulo a 47,12) | ¿Y el comerciante que compró el virreinato? El conde de Cañete nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima. | El que pagó el sillón nunca se sentó en él: murió antes de llegar a Lima. | sillón · sigue vacío | Medio: el mismo sillón, más cerca | «el conde de Cañete», chico, el mismo rótulo de M3 (p. 71, n. 25) | 980 |
-| M12 | 51,52–53,58, quieta, y después el sello | (sin voz: cola de 2,06 s) | El cargo se compraba arriba y se cobraba abajo. La regla vuelve y el anillo se cierra. | precio arriba · cobro abajo | General quieto y sello | La regla de 1696 con el anillo cerrado, sin rótulo nuevo | 600 |
-
-### Las tres miniaturas nuevas, decisión por decisión
-
-**M7c · la revisión de la década de 1720.** Tiene que decir que la doble cuenta se descubrió hacia 1720 y no en 1696.
-
-- **La regla.** Vuelve en valor medio. El disco de 1696 queda hueco y apagado, y el tramo de 1720 a 1729 va en tinta gruesa.
-  Así se ve la distancia entre el sillón (1696) y la revisión, sin que la voz tenga que decirla.
-  - El rótulo va en letra de ficha a máquina, sin rojo y alineado al «1696» de la regla.
-  - El tramo cubre toda la década porque Quiroz no da el año exacto («a finales del decenio de 1720», p. 68). No hay punto
-    en 1729.
-- **La lupa sobre el libro cerrado.** Es el «descubrió». El libro cerrado de M7c se abre en M8: es el mismo objeto.
-- **Excepción que decide Dirección.** `solo_arbitraje.md` §1 dice que la regla sale a los 4,6 s y solo vuelve para sellar. Esta
-  es una tercera aparición. La propongo porque la coordinación ofreció ponerla «en la regla o en el papel», y la regla es lo
-  único que el espectador ya leyó como tiempo. Si Dirección no la acepta, la alternativa es mover el mismo rótulo a una ficha
-  de papel atada al libro, sin regla.
-- **Gris:** 199,7. No compite con el golpe.
-
-**M7b · «a la fuerza».**
-- El corregidor apoya la punta de la vara sobre la cabeza de la figura más baja de la fila. Es contacto, no golpe: no hay
-  movimiento de impacto, nada cae y no hay sangre.
-- Sonido ya dejó la vara sin sonido (AV-1 §5).
-- No lleva rótulo: el dato lo dice la voz, y una tercera etiqueta en el tramo de contexto sobraría.
-
-**M11a y M11b · 1812 y Cañete.**
-- **M11a** es la antigua M11 sin la muerte: el sillón vacío con su precio y «cargos en venta hasta 1812».
-- **M11b** es el mismo sillón, más cerca (de 700 a 980 px), sin el rótulo de 1812.
-  - A 47,12 s vuelve chico «el conde de Cañete», el mismo de M3.
-  - Cañete queda fuera de cuadro: no se especula sobre él.
-  - El acercamiento es el cambio legible entre M11a y M11b, que si no serían dos estampas iguales.
+| M11 | 41,40 · acercamiento · rótulo a 47,12 | La venta de cargos duró hasta 1812. ¿Y el comerciante…? El conde de Cañete nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima. | La venta siguió hasta 1812, y el que pagó el sillón nunca se sentó en él. | sillón · sigue vacío | General → medio: el mismo sillón vacío se acerca (700 → 980 px) | «hasta 1812» colgado de la etiqueta (p. 72) · «el conde de Cañete», igual que en M3 (n. 25) | 980 |
+| M12 | 51,52–53,58 quieta, y el sello | (sin voz: cola de 2,06 s) | El cargo se compraba arriba y se cobraba abajo. La regla vuelve y el anillo se cierra. | precio arriba · cobro abajo | General quieto y sello | 3 rótulos: etiqueta, regla con anillo cerrado, «la diferencia» | 600 |
 
 ## Prueba de grises (puerta V1)
 
-**Medido:** el gris medio de cada miniatura rasterizada a 360 × 640 con Chromium headless, en luminancia de PIL (0 es negro y
-255 es blanco).
+**Medido:** gris medio de cada miniatura rasterizada a 360 × 640 con Chromium headless (luminancia de PIL, 0 negro – 255
+blanco), en este contenedor.
 
-| N.º | M1 | M2 | M3 | M4 | M5 | M6 | M7 | M7b | M7c | M8 | M9 | **M10** | M11a | M11b | M12 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Gris medio | 201,6 | 203,6 | 198,6 | 204,5 | 205,9 | 197,7 | 204,1 | 204,3 | 199,7 | 164,9 | 132,2 | **114,9** | 205,6 | 197,4 | 203,1 |
+| N.º | M1 | M3 | M4 | M5 | M6 | M7 | M7c | M8 | M9 | **M10** | M11 | M12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Gris medio | 203,6 | 199,6 | 204,6 | 205,8 | 198,3 | 203,9 | 200,4 | 164,9 | 154,1 | **114,9** | 197,9 | 205,4 |
 
-**El golpe (M10) sigue siendo el cuadro más oscuro y el más grande:**
-- es el más oscuro, con gris 114,9; le siguen M9 (132,2) y M8 (164,9);
-- su libro mide 1180 px. Lo que más se le acerca es el sillón de M11b, con 980 px, pero sobre papel claro (197,4).
-
-Las tres miniaturas nuevas quedan en la afinidad clara de la exposición y del cierre, entre 197 y 205.
-
-**El rojo:**
-- Sigue solo en la diferencia: en el golpe, y repetido chico en M12.
-- Siempre lleva una forma que lo nombra: recuadro, subrayado y rótulo.
-- En grises da 93 sobre una página de 234.
-- No hay rojo en M7b, M7c ni M11b, y tampoco en la regla.
+- **El golpe (M10) es el más oscuro** (114,9) y **el más grande** (libro de 1180 px; le sigue el sillón de M11, 980 px, sobre
+  papel claro).
+- **Salto M9 → M10: 39,2** (pedido: 35 o más). Antes era 17,3.
+- La rampa queda M8 164,9 → M9 154,1 → M10 114,9: el último paso es el doble de largo que el anterior.
+- **El rojo** sigue solo en la diferencia (M10, y chico en M12), siempre con forma que lo nombra. No hay rojo en M7, M7c, M11
+  ni en la regla.
 
 ## Los 6 conceptos (`conceptos.jpg`)
 
@@ -129,42 +92,39 @@ No cambian en esta vuelta. Los criterios se fijaron antes de evaluar:
 |---|---|---|---|---|---|---|
 | C0-A | Cuadro 0 | Objeto con precio colgado | Un sillón de virrey tiene precio. | Alta: objeto y cifra en 1 s | Alta: dice «se compraba el cargo» | **Elegido (M1)** |
 | C0-B | Cuadro 0 | Equivalencia: el sillón contra la plata, en la balanza | El cargo pesa lo mismo que 250 000 pesos. | Media: hay que leer dos platos | Media: la balanza sugiere «justicia», que compite con «compra» | Descartado |
-| P-A | Proceso | Transferencia: el hilo del precio baja de piso en piso | El precio pagado arriba se reparte hacia abajo. | Alta: un eje y tres pisos | Alta, con una cautela: no dice que Cañete cobró | **Elegido (M4–M7b)** |
+| P-A | Proceso | Transferencia: el hilo del precio baja de piso en piso | El precio pagado arriba se reparte hacia abajo. | Alta: un eje y tres pisos | Alta, con una cautela: no dice que Cañete cobró | **Elegido (M4–M7)** |
 | P-B | Proceso | Carga: el sillón apoyado sobre la gente | El cargo se sostiene sobre los que pagan. | Alta | **Baja:** afirma que la base le pagó a Cañete, cosa que el libro no dice | Descartado (rigor) |
 | G-A | Golpe | Comparación: dos columnas lado a lado | Lo cobrado es más largo que lo declarado, y la diferencia va en rojo. | Alta: un largo contra otro | Alta: es la escena de la tarjeta (p. 68) | **Elegido (M10)** |
 | G-B | Golpe | Ocultación: la hoja de lo declarado tapa la de lo cobrado, y asoma la diferencia | Lo declarado tapaba lo cobrado. | Media: hay que entender que son dos hojas | Alta, pero agrega un gesto (tapar) que Quiroz no describe | Reserva para V2 |
 
 ## Rigor del dibujo
 
-- **Texto en pantalla.** Todo sale de la biblia, del guion con la fe del Escribano o de `voz_trabajo.txt`, con su página. No
-  hay comillas de cita en pantalla.
-- **Rótulo de M7c.** Dice «revisión», como la voz, y no «revisita»: así la pantalla no introduce un término que no se define.
-  La fecha queda como década, sin año inventado.
-- **Las rayas de conteo son esquemáticas.** No representan ninguna cifra: Quiroz no da cuántos se cobraban ni cuántos se
-  declaraban. La proporción de 8 a 5 filas del golpe solo hace visible el largo.
-- **No se especula sobre Cañete.** En M11a y M11b queda fuera de cuadro. La base cargada de M12 está bajo el cargo, no bajo
-  su persona.
+- **Texto en pantalla.** Todo sale de la biblia, de la voz con la fe del Escribano o de `v1_puerta.md`, con su página. Sin
+  comillas de cita en pantalla.
+- **M7c.** «revisión», como la voz, y no «revisita». La fecha es una década: los topes 1720 y 1730 la enmarcan y la llave
+  sobre el último tramo dice «fines»; es esquemática y no marca ningún año (p. 68: «a finales del decenio de 1720»).
+- **M6.** 1678 queda solo en pantalla, en su etiqueta, con la p. 70. Rigor tiene que confirmarlo en la biblia (línea
+  [Rigor] de la puerta).
+- **Las rayas de conteo son esquemáticas.** La proporción de 8 a 5 filas del golpe (y 6 a 4 en M12) solo hace visible el
+  largo; Quiroz no da cifras de cobrados ni declarados.
+- **M7 b.** La figura bajo la vara es un adulto del mismo alto que el resto, de la fila de los que pagan (no de los exentos,
+  que van en luz): no dice nada que la voz no diga.
+- **No se especula sobre Cañete.** En M11 queda fuera de cuadro; solo vuelve su rótulo.
 
 ## Para las otras sillas
 
-- **Mairena y Dirección.** M3 rotula «el conde de Cañete, comerciante» a los 3,00 s, pero la voz nueva solo dice «un
-  comerciante» y nombra a Cañete a los 47,12 s. Hay tres caminos:
-  - dejar el rótulo en M3, para que la pantalla aporte el nombre que la voz calla;
-  - dejarlo solo en «comerciante»;
-  - guardar el nombre para M11b.
-
-  Hoy el dibujo hace lo primero, como pide el guion.
-- **Estructura.**
-  - El contexto termina a 14,14 s, por encima del tope de 12 s (AV-1). No es decisión de Dibujo.
-  - La base de M12 sigue en el 48 % de la zona segura.
+- **Estructura:** cuando llegue el AV-1 nuevo, pasar los segundos al tablero; las miniaturas solo cambian de pie de foto.
 - **Animación:**
-  - en M7b, la vara baja `pesado` hasta tocar, sin rebote;
-  - en M7c, el tramo de la regla se traza (`ligero`) y entra la lupa;
-  - en M8, la pluma escribe «COBRÓ» a 30,92 s y «DECLARÓ» a 33,32 s;
-  - en M10, el recuadro rojo se traza `solemne` a 38,18 s, con «diferencia»;
-  - en M11b, el acercamiento es la única cámara con motivo: el regreso al sillón que nadie ocupó.
+  - M1: la regla entra a 0,90 s sobre el cuadro 0 y sale antes de 4,6 s (en M3 sigue visible hasta su salida);
+  - M7 b: la vara baja `pesado` hasta tocar, sin rebote;
+  - M7c: el tramo se traza `ligero`, entra la lupa; la regla sale antes de M8;
+  - M10: el recuadro rojo se traza `solemne` a 38,18 s;
+  - M11: «hasta 1812» cuelga de la etiqueta a 41,40 s; el acercamiento (700 → 980 px) es la única cámara con motivo; el
+    rótulo de Cañete entra a 47,12 s en el mismo lugar que en M3;
+  - M12: el trazo rojo es lo que más se mueve en todo el short.
 
 ## Pendiente y no hecho
 
-- Desconocido: los tiempos de trabajo de esta silla, que no se midieron (`null`).
+- Los segundos son provisionales hasta el AV-1 nuevo de Sonido.
+- Desconocido: los tiempos de trabajo de esta silla (no medidos, `null`).
 - No se hizo render de video. No se tocaron `videos/00x-*` ni `recursos/manifiesto.json`. No hay commit.

@@ -27,8 +27,8 @@
   <circle cx="136" cy="330" r="15" fill="#2A231C"/><path d="M166 330 A30 30 0 1 1 154.6 306.5" fill="none" stroke="#2A231C" stroke-width="5"/>
   <text x="104" y="400" font-family="'HA Maquina', monospace" font-size="36" fill="#2A231C">1696</text>
   <text x="896" y="400" font-family="'HA Maquina', monospace" font-size="36" fill="#6B5646" text-anchor="end">1784</text>
-  <text x="104" y="278" font-family="'HA Maquina', monospace" font-size="44" fill="#2A231C">1696 · Perú, virreinato</text></g><g><path d="M712 665.6 Q696 742.8 720 760" fill="none" stroke="#2A231C" stroke-width="3"/>
-  <g transform="rotate(-4 720 760)">
-  <path d="M720 760 L741.6 729.4 L1060.6 729.4 L1060.6 790.6 L741.6 790.6 Z" fill="#F1E9DA" stroke="#2A231C" stroke-width="4" stroke-linejoin="round"/>
-  <circle cx="739.8" cy="760" r="4.7" fill="#E0D7C7" stroke="#2A231C" stroke-width="2.5"/>
-  <text x="754.2" y="772.6" font-family="'HA Maquina', monospace" font-size="36" fill="#2A231C">250 000 pesos</text></g></g><text x="120" y="1400" font-family="'HA Maquina', monospace" font-size="44" fill="#2A231C" text-anchor="start" paint-order="stroke" stroke="#E0D7C7" stroke-width="8.8" stroke-linejoin="round">el conde de Cañete,</text><text x="120" y="1456" font-family="'HA Maquina', monospace" font-size="44" fill="#2A231C" text-anchor="start" paint-order="stroke" stroke="#E0D7C7" stroke-width="8.8" stroke-linejoin="round">comerciante</text></svg>
+  <text x="104" y="278" font-family="'HA Maquina', monospace" font-size="44" fill="#2A231C">1696 · Perú, virreinato</text></g><g><path d="M712 666 Q596 763 520 800" fill="none" stroke="#2A231C" stroke-width="3"/>
+  <g transform="rotate(-4 520 800)">
+  <path d="M520 800 L544 766 L898.4 766 L898.4 834 L544 834 Z" fill="#F1E9DA" stroke="#2A231C" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="542" cy="800" r="5.2" fill="#E0D7C7" stroke="#2A231C" stroke-width="2.5"/>
+  <text x="558" y="814" font-family="'HA Maquina', monospace" font-size="40" fill="#2A231C">250 000 pesos</text></g></g><text x="120" y="1470" font-family="'HA Maquina', monospace" font-size="44" fill="#2A231C" text-anchor="start" paint-order="stroke" stroke="#E0D7C7" stroke-width="8.8" stroke-linejoin="round">el conde de Cañete</text></svg>

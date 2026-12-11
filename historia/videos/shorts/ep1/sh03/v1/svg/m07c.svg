@@ -8,15 +8,13 @@
   <line x1="250" y1="1292" x2="830" y2="1292" stroke="#B49B80" stroke-width="2.5"/><line x1="250" y1="1286" x2="830" y2="1286" stroke="#B49B80" stroke-width="2.5"/><line x1="250" y1="1280" x2="830" y2="1280" stroke="#B49B80" stroke-width="2.5"/><line x1="250" y1="1274" x2="830" y2="1274" stroke="#B49B80" stroke-width="2.5"/><line x1="250" y1="1268" x2="830" y2="1268" stroke="#B49B80" stroke-width="2.5"/>
   <rect x="228" y="880" width="624" height="380" rx="12" fill="#6B5646" stroke="#2A231C" stroke-width="8"/>
   <rect x="228" y="880" width="44" height="380" rx="10" fill="#2A231C"/>
-  <rect x="420" y="994" width="270" height="68.39999999999999" fill="#F1E9DA" stroke="#2A231C" stroke-width="4"/></g><g><line x1="708" y1="1008" x2="855" y2="1155" stroke="#2A231C" stroke-width="33" stroke-linecap="round"/>
-  <circle cx="600" cy="900" r="150" fill="#F1E9DA" fill-opacity="0.55" stroke="#2A231C" stroke-width="12"/>
-  <path d="M510 870 Q517.5 810 570 802.5" fill="none" stroke="#F1E9DA" stroke-width="8" stroke-linecap="round"/></g></g><g><line x1="136" y1="430" x2="896" y2="430" stroke="#B49B80" stroke-width="4" stroke-linecap="round"/>
-  <line x1="896" y1="416" x2="896" y2="444" stroke="#B49B80" stroke-width="4"/>
-  <circle cx="136" cy="430" r="13" fill="#E0D7C7" stroke="#B49B80" stroke-width="5"/>
-  <text x="104" y="500" font-family="'HA Maquina', monospace" font-size="36" fill="#6B5646">1696</text>
-  <text x="896" y="500" font-family="'HA Maquina', monospace" font-size="36" fill="#6B5646" text-anchor="end">1784</text>
-  <line x1="343.3" y1="430" x2="421" y2="430" stroke="#2A231C" stroke-width="16" stroke-linecap="round"/>
-  <path d="M343.3 456 L343.3 470 L421 470 L421 456" fill="none" stroke="#2A231C" stroke-width="4"/>
-  <text x="104" y="326" font-family="'HA Maquina', monospace" font-size="44" fill="#2A231C">revisión</text>
-  <text x="104" y="382" font-family="'HA Maquina', monospace" font-size="44" fill="#2A231C">fines de la década de 1720</text>
-  <line x1="382.1" y1="394" x2="382.1" y2="418" stroke="#2A231C" stroke-width="3"/></g></svg>
+  <rect x="420" y="994" width="270" height="68.39999999999999" fill="#F1E9DA" stroke="#2A231C" stroke-width="4"/></g><g><line x1="628" y1="1168" x2="775" y2="1315" stroke="#2A231C" stroke-width="33" stroke-linecap="round"/>
+  <circle cx="520" cy="1060" r="150" fill="#F1E9DA" fill-opacity="0.55" stroke="#2A231C" stroke-width="12"/>
+  <path d="M430 1030 Q437.5 970 490 962.5" fill="none" stroke="#F1E9DA" stroke-width="8" stroke-linecap="round"/></g></g><g><line x1="200" y1="430" x2="880" y2="430" stroke="#B49B80" stroke-width="16" stroke-linecap="round"/>
+  <line x1="200" y1="406" x2="200" y2="454" stroke="#B49B80" stroke-width="5"/><line x1="880" y1="406" x2="880" y2="454" stroke="#B49B80" stroke-width="5"/>
+  <text x="200" y="504" font-family="'HA Maquina', monospace" font-size="36" fill="#6B5646" text-anchor="middle">1720</text>
+  <text x="880" y="504" font-family="'HA Maquina', monospace" font-size="36" fill="#6B5646" text-anchor="middle">1730</text>
+  <path d="M621.6 404 L621.6 390 L880 390 L880 404" fill="none" stroke="#2A231C" stroke-width="4"/>
+  <text x="104" y="280" font-family="'HA Maquina', monospace" font-size="44" fill="#2A231C">revisión</text>
+  <text x="104" y="336" font-family="'HA Maquina', monospace" font-size="44" fill="#2A231C">fines de la década de 1720</text>
+  <line x1="750.8" y1="350" x2="750.8" y2="388" stroke="#2A231C" stroke-width="3"/></g></svg>
