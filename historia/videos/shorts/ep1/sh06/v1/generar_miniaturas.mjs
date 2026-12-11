@@ -204,7 +204,7 @@ add({ n: 1, t: '0,0', plano: 'general', sv: 'la red + subir',
 
 // 2 · Huancavelica, 1760: la mina, la regla entra
 add({ n: 2, t: '1,0', plano: 'general', sv: 'la mina + gobernar (Ulloa ante la bocamina)',
-  af: 'Huancavelica, 1760: Ulloa llega a la boca de la mina del rey; la regla marca el año en la vida de la serie.',
+  af: 'Huancavelica, 1760: Ulloa llega a la boca de la mina del rey; la regla marca el año en la línea de la serie.',
   texto: 'regla 1696–1784, rótulo «1760 · Huancavelica» (biblia, anclaje)',
   svg: svg(cerro(21) + regla(330) + figura(250, 1480, 470, { brazo: 'abajo' }) + `<rect x="0" y="1500" width="${W}" height="420" fill="${T.tinta}"/>`) });
 
@@ -234,8 +234,8 @@ add({ n: 5, t: '9,5', plano: 'medio (mismo encuadre que 4)', sv: 'la puerta + ab
   texto: 'rótulos «un juez de Lima» y «fines de 1761» (pp. 87-88)',
   svg: svg(`<rect x="0" y="1400" width="${W}" height="520" fill="${T.sombra}"/>` +
     puerta(470, 1400, 300, 720, 1) +
-    silueta(440, 1410, 560, T.tinta, { sombrero: 'peluca', dir: 1, toga: true, brazo: 'puerta' }) +
-    silueta(700, 1420, 330, T.sombra, { sombrero: 'redondo', dir: 1 }) + silueta(830, 1430, 320, T.sombra, { sombrero: 'redondo', dir: 1 }) +
+    figura(440, 1410, 560, { cuerpo: T.sombra, sombra: T.tinta, sombrero: 'peluca', dir: 1, toga: true, brazo: 'puerta', grosor: 6 }) +
+    silueta(720, 1420, 330, T.sombra, { sombrero: 'redondo', dir: 1 }) + silueta(850, 1430, 320, T.sombra, { sombrero: 'redondo', dir: 1 }) +
     texto(96, 330, 'un juez de Lima', { tam: 56 }) + texto(96, 396, 'fines de 1761', { tam: 40, clase: 'mono', color: T.sombra })) });
 
 // 6 · los 10 000 pesos que no pagó
@@ -308,7 +308,7 @@ add({ n: 10, t: '54,0', plano: 'general, quieto', sv: 'Ulloa + perder (la pila l
 add({ n: 11, t: '57,0', plano: 'general, quieto', sv: 'Ulloa + irse (la regla marca 1764)',
   af: 'Después del silencio, un hecho: Ulloa se fue del Perú en 1764; la regla vuelve en luz.',
   texto: '«Dejó el Perú en 1764» (p. 84) + regla, tramo 1760–1764',
-  svg: svg(pila(540, 1640, 1180, 40, { seed: 4, cara: '#3A3128', canto: '#3A3128', borde: '#332A22', cordel: '#332A22', hMin: 28, hMax: 46, grosor: 3 }) +
+  svg: svg(pila(540, 1640, 1180, 40, { seed: 4, cara: '#2F271F', canto: '#2F271F', borde: '#2C251E', cordel: '#2C251E', hMin: 28, hMax: 46, grosor: 3 }) +
     regla(330, { anio: 1764, tramo: [1760, 1764], color: T.luz, rotulo: '1760–1764 · Huancavelica' }) +
     texto(516, 900, 'Dejó el Perú', { tam: 64, color: T.luz, ancla: 'middle' }) + texto(516, 974, 'en 1764', { tam: 64, color: T.luz, ancla: 'middle' }),
     { fondo: T.tinta }) });
@@ -317,7 +317,7 @@ add({ n: 11, t: '57,0', plano: 'general, quieto', sv: 'Ulloa + irse (la regla ma
 add({ n: 12, t: '60,5', plano: 'detalle de la regla, quieto', sv: 'el anillo + cerrarse (trazo de pluma)',
   af: 'El cuento se cierra: el anillo del año se completa con un trazo de pluma y vuelve el cuadro 0.',
   texto: 'sin texto nuevo; corte de 6–10 cuadros al cuadro 0',
-  svg: svg(pila(540, 1640, 1180, 40, { seed: 4, cara: '#3A3128', canto: '#3A3128', borde: '#332A22', cordel: '#332A22', hMin: 28, hMax: 46, grosor: 3 }) +
+  svg: svg(pila(540, 1640, 1180, 40, { seed: 4, cara: '#2F271F', canto: '#2F271F', borde: '#2C251E', cordel: '#2C251E', hMin: 28, hMax: 46, grosor: 3 }) +
     regla(330, { anio: 1764, tramo: [1760, 1764], color: T.luz, rotulo: '1760–1764 · Huancavelica', anillo: 'cerrado' }) +
     pluma(`<circle cx="${xa(1764)}" cy="330" r="120" fill="none" stroke="${T.medio}" stroke-width="3" stroke-dasharray="2 12"/>`) +
     texto(516, 900, 'Dejó el Perú', { tam: 64, color: T.luz, ancla: 'middle' }) + texto(516, 974, 'en 1764', { tam: 64, color: T.luz, ancla: 'middle' }),
