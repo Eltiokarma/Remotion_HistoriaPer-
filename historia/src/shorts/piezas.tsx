@@ -251,9 +251,10 @@ export const Ruta: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =>
   const A = (props.a ?? {}) as { nombre?: string; sub?: string };
   const B = (props.b ?? {}) as { nombre?: string; sub?: string };
   const sube = str(props.sentido, 'baja') === 'sube';
-  const pa = { x: 300, y: sube ? 1040 : 420 };
-  const pb = { x: 760, y: sube ? 420 : 1040 };
-  const c = { x: 940, y: 520 + (sube ? 160 : 0) };
+  // los dos lugares en el mismo eje (x = 600) y el arco hacia la derecha: en vertical, el viaje se lee de arriba abajo
+  const pa = { x: 600, y: sube ? 1040 : 440 };
+  const pb = { x: 600, y: sube ? 440 : 1040 };
+  const c = { x: 1000, y: 740 };
   const sale = b(beats, 'sale', 0.5);
   const llega = b(beats, 'llega', sale + 2.2);
   const k = tramo(t, sale, Math.max(0.4, llega - sale), 'solemne');
@@ -303,10 +304,10 @@ export const Ruta: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =>
           </g>
         ) : null}
       </svg>
-      {lugar(pa, A, tramo(t, 0, 0.5), false)}
+      {lugar(pa, A, tramo(t, 0, 0.5), true)}
       {lugar(pb, B, tramo(t, Math.max(0, sale - 0.3), 0.6), true)}
       {props.etiqueta ? (
-        <div style={{ position: 'absolute', left: 80, top: 690 + (sube ? 120 : 0), width: 560, opacity: tramo(t, sale + 0.4, 0.5) }}>
+        <div style={{ position: 'absolute', left: ZONA.x0, top: 700, width: 440, opacity: tramo(t, sale + 0.4, 0.5) }}>
           <Rotulo texto={str(props.etiqueta)} color={color} size={30} />
         </div>
       ) : null}
@@ -490,8 +491,42 @@ export const Lamina: React.FC<PropsPieza> = ({ t, props, paleta, dura }) => {
   );
 };
 
+// ---------------------------------------------------------------- tarjeta final
+/**
+ * La tarjeta que lleva al largo: el episodio, su título y el minuto del capítulo (de publicacion.md). Entra quieta, sin voz
+ * encima; el índice de la serie como cinta de capítulos con el de este episodio encendido (§1.3).
+ * props: serie, episodio, titulo, minuto, capitulos (lista corta de rótulos), actual (índice encendido)
+ */
+export const Final: React.FC<PropsPieza> = ({ t, props, paleta }) => {
+  const caps = lista<string>(props.capitulos);
+  const actual = num(props.actual, 0);
+  const entra = tramo(t, 0, 0.6, 'solemne');
+  return (
+    <div style={{ position: 'absolute', left: ZONA.x0, width: ZONA.x1 - ZONA.x0, top: 470, opacity: entra }}>
+      <Rotulo texto={str(props.serie, 'Historia de la corrupción en el Perú')} color={alfa(paleta.papel, 0.65)} size={26} />
+      <div style={{ fontFamily: fuente.mono, fontSize: 40, color: paleta.ocre, marginTop: 40, letterSpacing: '0.1em' }}>{str(props.episodio)}</div>
+      <div style={{ fontFamily: fuente.titulo, fontWeight: 800, fontSize: 96, lineHeight: 1.02, color: paleta.papel, marginTop: 14 }}>{str(props.titulo)}</div>
+      {props.minuto ? <div style={{ fontFamily: fuente.libro, fontStyle: 'italic', fontSize: 46, color: alfa(paleta.papel, 0.8), marginTop: 30 }}>{str(props.minuto)}</div> : null}
+      {caps.length ? (
+        <div style={{ display: 'flex', gap: 10, marginTop: 60 }}>
+          {caps.map((c, i) => {
+            const on = tramo(t, 0.3 + i * 0.08, 0.3, 'ligero');
+            const es = i === actual;
+            return (
+              <div key={i} style={{ flex: 1, opacity: on }}>
+                <div style={{ height: 10, background: es ? paleta.ocre : alfa(paleta.papel, 0.25) }} />
+                <div style={{ fontFamily: fuente.mono, fontSize: 20, color: es ? paleta.ocre : alfa(paleta.papel, 0.45), marginTop: 10, letterSpacing: '0.08em' }}>{c}</div>
+              </div>
+            );
+          })}
+        </div>
+      ) : null}
+    </div>
+  );
+};
+
 /** El catálogo de piezas de short, por nombre de `tipo`. */
 export const PIEZAS: Record<string, React.FC<PropsPieza>> = {
   portada: Portada, ficha: Ficha, cifra: Cifra, unidades: Unidades, linea: Linea, ruta: Ruta,
-  persona: Persona, cita: Cita, palabra: Palabra, barras: Barras, cadena: Cadena, lamina: Lamina,
+  persona: Persona, cita: Cita, palabra: Palabra, barras: Barras, cadena: Cadena, lamina: Lamina, final: Final,
 };
