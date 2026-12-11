@@ -80,7 +80,7 @@ ningún otro short.
 - **Tarjeta:** su juicio de residencia es «uno de los más largos y complicados que se encuentran en los archivos», con 121 piezas (p. 106, n. 108) [NUEVO-ESCRIBANO] · «la mayoría de las veces», esos juicios absolvían o reprendían levemente (p. 69) · «aun así», guardaron las quejas (p. 69).
 - **Golpe:** el mismo expediente se abre hoy en un archivo.
 - **Cierre:** casi nunca castigaban, pero las quejas contra Amat siguen ahí, y por ellas hoy sabemos lo que pasó. No se dice la sentencia porque el libro no la da.
-- **Contexto:** virrey y juicio de residencia · **50–65 s** · Si el Escribano no da fe de los datos nuevos, pasa a reserva.
+- **Contexto:** virrey y juicio de residencia · **50–65 s** · El Escribano dio fe de sus datos (pp. 106-109).
 
 **8 · sh08 · Lo que pidió Túpac Amaru · 1780–1784**
 - **Abre:** «Tinta, 1780. Un cacique que vivía de transportar mulas, José Gabriel Condorcanqui, se alza como Túpac Amaru II» (p. 112) [NUEVO-ESCRIBANO: las mulas].
@@ -110,12 +110,12 @@ ningún otro short.
 1. **La muestra.** Recomiendo sh03, «El sillón de 250 000 pesos»: abre la serie y se entiende sin contexto. La alternativa es
    sh06, como prueba de estilo.
 2. **¿sh09 y sh07 quedan de reserva?** La cuenta de sh09 iría al video largo.
-3. **¿Apruebas sh04 con Amat** en lugar del juez sin nombre, y que pase a reserva si el Escribano no da fe? ¿Apruebas el
+3. **¿Apruebas sh04 con Amat** en lugar del juez sin nombre? (El Escribano ya dio fe de sus datos.) ¿Apruebas el
    ángulo nuevo de sh02, sin el mar?
 4. **¿Apruebas el anclaje y el cierre?** Es decir: la voz abre con lugar y año, la línea de tinta se va a los 4,6 s y cada
    short termina con una imagen quieta y el sello.
 
-Escribano: doy fe (2026-12-11), con reparos aplicados. Los datos [NUEVO-ESCRIBANO] esperan su fe.
+Escribano: doy fe (2026-12-11), dos veces, con reparos aplicados (`v0/escribano_fe.md` y `v0/escribano_fe_2.md`).
 
 ## Decisiones de Karma (2026-12-11)
 
