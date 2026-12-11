@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920"><defs>
+<filter id="pluma" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="2" seed="7" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale="2.2" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="des" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+<linearGradient id="lomo" x1="0" x2="1"><stop offset="0" stop-color="#6B5646" stop-opacity="0"/><stop offset="0.5" stop-color="#6B5646" stop-opacity="0.45"/><stop offset="1" stop-color="#6B5646" stop-opacity="0"/></linearGradient>
+<marker id="flecha" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#B3261E"/></marker>
+</defs><rect width="1080" height="1920" fill="#E0D7C7"/><rect x="96" y="216" width="840" height="1284" fill="none" stroke="#B49B80" stroke-width="3" stroke-dasharray="14 14" opacity="0.8"/><g filter="url(#pluma)"><g><ellipse cx="576" cy="1306" rx="330" ry="36" fill="#6B5646" opacity="0.5" filter="url(#des)"/>
+  <path d="M240 920 L840 920 L840 1300 L240 1300 Z" fill="#F1E9DA" stroke="#2A231C" stroke-width="6"/>
+  <line x1="250" y1="1292" x2="830" y2="1292" stroke="#B49B80" stroke-width="2.5"/><line x1="250" y1="1286" x2="830" y2="1286" stroke="#B49B80" stroke-width="2.5"/><line x1="250" y1="1280" x2="830" y2="1280" stroke="#B49B80" stroke-width="2.5"/><line x1="250" y1="1274" x2="830" y2="1274" stroke="#B49B80" stroke-width="2.5"/><line x1="250" y1="1268" x2="830" y2="1268" stroke="#B49B80" stroke-width="2.5"/>
+  <rect x="228" y="880" width="624" height="380" rx="12" fill="#6B5646" stroke="#2A231C" stroke-width="8"/>
+  <rect x="228" y="880" width="44" height="380" rx="10" fill="#2A231C"/>
+  <rect x="420" y="994" width="270" height="68.39999999999999" fill="#F1E9DA" stroke="#2A231C" stroke-width="4"/></g><g><line x1="708" y1="1008" x2="855" y2="1155" stroke="#2A231C" stroke-width="33" stroke-linecap="round"/>
+  <circle cx="600" cy="900" r="150" fill="#F1E9DA" fill-opacity="0.55" stroke="#2A231C" stroke-width="12"/>
+  <path d="M510 870 Q517.5 810 570 802.5" fill="none" stroke="#F1E9DA" stroke-width="8" stroke-linecap="round"/></g></g><g><line x1="136" y1="430" x2="896" y2="430" stroke="#B49B80" stroke-width="4" stroke-linecap="round"/>
+  <line x1="896" y1="416" x2="896" y2="444" stroke="#B49B80" stroke-width="4"/>
+  <circle cx="136" cy="430" r="13" fill="#E0D7C7" stroke="#B49B80" stroke-width="5"/>
+  <text x="104" y="500" font-family="'HA Maquina', monospace" font-size="36" fill="#6B5646">1696</text>
+  <text x="896" y="500" font-family="'HA Maquina', monospace" font-size="36" fill="#6B5646" text-anchor="end">1784</text>
+  <line x1="343.3" y1="430" x2="421" y2="430" stroke="#2A231C" stroke-width="16" stroke-linecap="round"/>
+  <path d="M343.3 456 L343.3 470 L421 470 L421 456" fill="none" stroke="#2A231C" stroke-width="4"/>
+  <text x="104" y="326" font-family="'HA Maquina', monospace" font-size="44" fill="#2A231C">revisión</text>
+  <text x="104" y="382" font-family="'HA Maquina', monospace" font-size="44" fill="#2A231C">fines de la década de 1720</text>
+  <line x1="382.1" y1="394" x2="382.1" y2="418" stroke="#2A231C" stroke-width="3"/></g></svg>
