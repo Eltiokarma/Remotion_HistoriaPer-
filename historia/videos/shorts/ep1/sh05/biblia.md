@@ -23,8 +23,9 @@ da fe el 2026-12-11 (`../v0/escribano_fe.md`), con reparos aplicados. Fuentes de
 - «El rey perdía dos veces» es síntesis nuestra de pp. 92-93 y 122 [INF].
 - Nada de «robo»: defraudar, dejar de cobrar (A.1·3).
 - En pantalla, la piña va «sin sello», nunca con etiqueta «del rey» (Escribano).
-- **[VERIFICAR]:**
-- La glosa `ALCABALA (IMPUESTO A LAS VENTAS)`, si sale en pantalla: de memoria, falta el DLE.
+- **Verificado (2026-12-11):** `ALCABALA (IMPUESTO A LAS VENTAS)` sirve como glosa. El *Diccionario panhispánico del
+  español jurídico* (RAE) la define como un impuesto indirecto sobre las compraventas; la alcabala de Indias empezó en
+  2 % y llegó a ir del 2 % al 6 %. La tasa no se dice en el short.
 
 ## Tarjeta (Mairena; corregida y firmada por Dirección) · pendiente de Karma
 

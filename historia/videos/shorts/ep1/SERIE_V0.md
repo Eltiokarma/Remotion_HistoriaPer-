@@ -11,7 +11,7 @@ aplicados (`v0/escribano_fe.md`). Q = Quiroz 2013, con página. Detalle de cada 
 - **Tarjeta:** el que compraba un cargo también iba a cobrar · el libro de doble cuenta del corregidor · tributo de 4 a 9 pesos, cobrado también a los exentos (pp. 67-68) · declaraban menos indios y se quedaban con la diferencia, y obligaban a comprar mercancías y mulas «a precios exorbitantes» (p. 68) · la venta de cargos se abolió recién en 1812 (p. 72).
 - **Golpe:** la doble cuenta, con la diferencia en rojo.
 - **Cuadro 0:** el sillón con su precio: «¿Quién compraba un virreinato?»
-- **45–60 s** · [VERIFICAR] en qué año compró Cañete (no se dice hasta verificarlo).
+- **45–60 s** · Cañete compró en 1696 y murió en 1697, antes de llegar (verificado fuera del libro).
 
 ### 2 · sh01 · Las barras del día del santo · tanda 1
 - **Tarjeta:** la ganancia ilícita subía a quien debía castigarla · Vega no le entrega las cuentas a Ulloa (1758) · un minero, 200 pesos al año; Vega, según Ulloa, más de 30 000 (p. 85) · las autoridades recibían barras de plata por el día de su santo (p. 85) · a Ulloa no entrar le trajo «muchos problemas».
@@ -23,7 +23,7 @@ aplicados (`v0/escribano_fe.md`). Q = Quiroz 2013, con página. Detalle de cada 
 - **Tarjeta:** algunos oficiales del rey pedían plata que no le había pagado al rey · nace la piña sin sello · el quinto se cobraba al sellar la barra (p. 92) · los oficiales «exigían el pago del mercurio con plata piña» (p. 92) · el rey perdía el quinto y la alcabala (p. 122).
 - **Golpe:** la mano del oficial se cierra sobre la piña.
 - **Cuadro 0:** la piña y la barra sellada: «¿Cuál pagaba al rey?»
-- **60–75 s** · sin tasa del quinto · [VERIFICAR] la glosa de alcabala en el DLE.
+- **60–75 s** · sin tasa del quinto · alcabala = impuesto a las ventas (verificado en la RAE).
 
 ### 4 · sh06 · «Y perdió» · tanda 1 · **muestra recomendada**
 - **Tarjeta:** Ulloa terminó acusado de lo mismo que denunciaba · encarcela a los veedores (1760); un oidor de Lima los suelta (1761) · según Ulloa, 10 000 pesos de soborno «acostumbrado» para el virrey, que no pagó (p. 88) · lo acusan de «los mismos delitos» (p. 88) · «…y perdió» (pp. 83-84).
@@ -66,16 +66,27 @@ no conoce y Quiroz no dice que la carta causara la prisión. **R2 (otra bandera)
 
 **Curva de la serie:** 3 · 3 · 4 · **5** · 3 · 3 · 4 · 4 · 2. El pico es la muestra; el final baja.
 **Voz:** en cada short calla al menos 1 s antes del golpe, porque los prototipos aceleran ahí. La voz es Joder Jolines con el ajuste B (elegida por Karma el 2026-12-11).
-**[VERIFICAR] que siguen abiertos:** la fecha de Cañete (sh03), la glosa de alcabala (sh05) y las licencias de Higgsfield y Suno antes de publicar.
+**Verificaciones:** la fecha de Cañete y la alcabala quedan cerradas (2026-12-11). Higgsfield: Karma dice que el plan es
+comercial, Pro o superior, así que el uso comercial está cubierto; si alguna imagen no lo estuviera, se regenera. Suno: todavía
+sin confirmar.
 
 ---
 
 ## Lo que decides tú
 
 1. **La muestra:** sh06 «Y perdió» (recomendada: el pico emocional y la más cerca de la fe del Escribano) o sh05 «La plata sin sello» (proceso y mecanismo).
-2. **¿9 en tres tandas** (la tercera, según los datos de la primera) **u 11 de una vez?**
+2. ✔ **Por tandas** (Karma, 2026-12-11: «así, cuando vayamos probando el primero, el segundo, el tercero, vamos viendo si los que siguen tienen coherencia»). Antes: **¿9 en tres tandas** (la tercera, según los datos de la primera) **u 11 de una vez?**
 3. **¿sh07 queda de reserva** y R2 pasa al Ep. 2?
 4. **¿Apruebas el ángulo nuevo de sh02** (sin el mar) **y que sh04 se funda con sh03** si el salto de época no se sostiene?
 5. **¿Apruebas el orden:** abrir con sh03, que se entiende en frío, y cerrar con sh09?
 
 Escribano: doy fe (2026-12-11), con reparos aplicados
+
+## Decisiones de Karma (2026-12-11)
+
+- **Tandas:** sí. Cada tanda se mira antes de la siguiente, para ver si los que siguen guardan coherencia y si cierran la idea.
+- **Licencias de Higgsfield:** el plan es comercial. Si una imagen no estuviera cubierta, se regenera.
+- **Datos menores:** se sacan del libro (que está en `bibliografia/`) o de internet. **En el short no se citan**; la cita
+  queda en la biblia, y en el video largo, si toca.
+- **Siguen pendientes:** la muestra (sh06 o sh05), sh07 de reserva, el ángulo de sh02 con la posible fusión de sh04 con
+  sh03, y el orden.

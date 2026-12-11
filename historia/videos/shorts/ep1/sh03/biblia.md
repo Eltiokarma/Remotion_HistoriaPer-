@@ -20,8 +20,10 @@ da fe el 2026-12-11 (`../v0/escribano_fe.md`), con reparos aplicados. Fuentes de
 - El que compraba también vendía: paráfrasis de Quiroz (p. 103), **sin comillas**.
 - No suponer virreyes que compraron y cobraron: el libro no los da (A.1·11). El giro vale para el corregidor.
 - Fuera «el único comprador que no cobró».
-- **[VERIFICAR]:**
-- La fecha de la compra de Cañete: la n. 25 no la da. **No se dice año ni siglo** hasta verificarla.
+- **Verificado (2026-12-11, fuera del libro):** el conde de Cañete del Pinar (Francisco José Núñez de Villavicencio) ofreció
+  los 250 000 pesos en **1696** y murió en Acapulco el 20 de abril de **1697**, esperando el barco al Callao. Fuente:
+  Domínguez Ortiz, «Un virreinato en venta» (1965), la que cita la n. 25 de Quiroz, y artículos que la siguen. En el short
+  no se cita, porque Karma decidió que un dato menor no lleva cita en pantalla; la fuente queda aquí.
 
 ## Tarjeta (Mairena; corregida y firmada por Dirección) · pendiente de Karma
 
