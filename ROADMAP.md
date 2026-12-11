@@ -2,7 +2,7 @@
 
 <!-- GENERADO por roadmap/generar.mjs a partir de roadmap/roadmap.json. No editar a mano: editar el JSON y regenerar. -->
 
-Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
+Actualizado: **2026-12-11**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
 
 - Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.
 - Tiempo humano y tokens: null = desconocido (no medido). No se estiman.
@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **110** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **111** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -166,6 +166,7 @@ gantt
   Ep. 3 · Dos muestras de 2 minutos (< 40 MB) :done, e3muestras2min, 2026-12-04, 1d
   Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md) riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones :done, e2nivelep1, 2026-12-05, 1d
   Vista previa del Ep. 2 con la música v4 (720p, menos de 50 MB) :done, e2vistam4, 2026-12-05, 2d
+  Ep. 4 · Guion v3 de El lavado más gancho con el criterio experto-youtube :done, ep4guionv3gancho, 2026-12-11, 1d
 ```
 
 Sin fecha (31): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
@@ -1126,6 +1127,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-05 → 2026-12-06
   - Tiempo: H ¿? · A ¿? · R 9103 s en contenedor · tokens ¿?
   - Evidencia: [002-saqueo-patriota/musica_v4_2026-12-05.md](historia/videos/002-saqueo-patriota/musica_v4_2026-12-05.md)
+- [x] **Ep. 4 · Guion v3 de El lavado: más gancho con el criterio experto-youtube** `ep4-guion-v3-gancho` — ✅ hecho
+  - Entregable: historia/videos/004-el-lavado/guion-v3.md, con la v2 intacta: gancho con el dato duro y dos bucles, ejemplo del vale antes que el contrato, reenganches, eco de la pregunta en el clímax, puente con dato al Ep. 5, música continua, ficha de YouTube y tabla de cambios para Gerson.
+  - Depende de: `expediente-manuscritos`
+  - Prevista: — · Real: 2026-12-11
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Falta el visto bueno de Gerson a la tabla «Cambios v2 → v3» (sobre todo las filas 4, 8 y 9, en observación por tocar la manumisión), la pasada del Escribano y la prueba de comprensión antes de grabar. La bandeja de notas (db_query, colección notas) respondió «not found» en esta sesión.
+  - Evidencia: [004-el-lavado/guion-v3.md](historia/videos/004-el-lavado/guion-v3.md)
 
 ## Máquinas
 

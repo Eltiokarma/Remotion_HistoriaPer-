@@ -1,6 +1,6 @@
 {
   "titulo": "Roadmap del laboratorio y la base de producción",
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-11",
   "notas": [
     "Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.",
     "Tiempo humano y tokens: null = desconocido (no medido). No se estiman.",
@@ -4023,6 +4023,32 @@
         "render_s": null,
         "maquina": "contenedor"
       }
+    },
+    {
+      "id": "ep4-guion-v3-gancho",
+      "fase": "e2",
+      "titulo": "Ep. 4 · Guion v3 de El lavado: más gancho con el criterio experto-youtube",
+      "entregable": "historia/videos/004-el-lavado/guion-v3.md, con la v2 intacta: gancho con el dato duro y dos bucles, ejemplo del vale antes que el contrato, reenganches, eco de la pregunta en el clímax, puente con dato al Ep. 5, música continua, ficha de YouTube y tabla de cambios para Gerson.",
+      "estado": "hecho",
+      "depende_de": [
+        "expediente-manuscritos"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-11",
+        "fin": "2026-12-11"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/004-el-lavado/guion-v3.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Falta el visto bueno de Gerson a la tabla «Cambios v2 → v3» (sobre todo las filas 4, 8 y 9, en observación por tocar la manumisión), la pasada del Escribano y la prueba de comprensión antes de grabar. La bandeja de notas (db_query, colección notas) respondió «not found» en esta sesión."
     }
   ]
 }
