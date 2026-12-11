@@ -13,7 +13,7 @@ Usa `narracion.py` sin modificarlo; cambia dos cosas, como los envoltorios de Hi
 La toma (`narracion.toma()`) es la de siempre: ElevenLabs por la API, con la clave que pone el proxy. Las tomas brutas quedan en
 public/videos/<video>/voz-pruebas/tomas/ y no se regeneran si existen (borrar una es pedir otra, y gasta créditos).
 Salidas: public/videos/<video>/voz/sNN.mp3 y videos/<video>/narracion_tiempos.json.
-`--completo` escribe public/videos/<video>/voz-pruebas/<video>_voz_completa.mp3: las escenas en orden, cada una seguida de su
+`--completo` escribe videos/<video>/voz_completa_<guion>.mp3 (64 kb/s): las escenas en orden, cada una seguida de su
 cola del guion (`colas` en narracion.json), solo para escuchar.
 """
 import json, re, subprocess, sys
@@ -57,9 +57,8 @@ def completo(video, cfg):
     partes = []
     for s in cfg["frases"]:
         partes += [nar.leer(voz / f"{s}.mp3"), np.zeros(int(cfg.get("colas", {}).get(s, 1.0) * nar.SR), np.float32)]
-    dst = nar.RAIZ / "public" / "videos" / video / "voz-pruebas" / f"{video}_voz_completa.mp3"
-    dst.parent.mkdir(parents=True, exist_ok=True)
-    nar.escribir(np.concatenate(partes), dst, kbps=128)
+    dst = nar.RAIZ / "videos" / video / f"voz_completa_{Path(cfg.get('guion', 'guion')).stem}.mp3"
+    nar.escribir(np.concatenate(partes), dst, kbps=64)
     print(dst, f"{sum(len(p) for p in partes) / nar.SR:.1f} s")
 
 

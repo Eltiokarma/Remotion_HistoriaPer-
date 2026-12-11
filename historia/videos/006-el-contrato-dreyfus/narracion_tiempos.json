@@ -1,0 +1,971 @@
+{
+ "s00": {
+  "duracion": 40.39,
+  "frases": [
+   {
+    "texto": "Lima, primero de enero de mil ochocientos setenta.",
+    "desde": 0.3,
+    "hasta": 3.36,
+    "cubre": 0.875
+   },
+   {
+    "texto": "Henry Meiggs y el gobierno celebran la primera piedra del ferrocarril a La Oroya con un banquete para ochocientos invitados.",
+    "desde": 3.94,
+    "hasta": 10.24,
+    "cubre": 0.95
+   },
+   {
+    "texto": "Ese ferrocarril llevaba coimas metidas en su precio.",
+    "desde": 10.78,
+    "hasta": 13.44,
+    "cubre": 1.0
+   },
+   {
+    "texto": "¿Quién las pagó?",
+    "desde": 14.08,
+    "hasta": 14.72,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Meiggs le contó su secreto a un representante de los acreedores británicos.",
+    "desde": 16.22,
+    "hasta": 19.48,
+    "cubre": 0.9166666666666666
+   },
+   {
+    "texto": "Con cada gobierno, dejaba que las autoridades más altas se vendieran y pusieran su propio precio.",
+    "desde": 19.92,
+    "hasta": 24.86,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Después, ese precio lo sumaba al costo de la obra.",
+    "desde": 25.28,
+    "hasta": 28.0,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Quiroz recoge un cálculo: Meiggs repartió más de once millones de soles en coimas.",
+    "desde": 29.2,
+    "hasta": 33.2,
+    "cubre": 0.7857142857142857
+   },
+   {
+    "texto": "Once millones, y alguien tuvo que pagarlos.",
+    "desde": 34.06,
+    "hasta": 36.7,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Para saber quién, hay que volver diez años.",
+    "desde": 37.7,
+    "hasta": 39.92,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s01": {
+  "duracion": 103.23,
+  "frases": [
+   {
+    "texto": "Hacia mil ochocientos sesenta, Lima vive del guano.",
+    "desde": 0.3,
+    "hasta": 3.34,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Se abren bancos, las compañías construyen ferrocarriles y los ricos lucen joyas en los bailes.",
+    "desde": 3.92,
+    "hasta": 9.26,
+    "cubre": 0.9333333333333333
+   },
+   {
+    "texto": "Un panfletista de esos años preguntaba, con ironía: «¿no hay esta noche baile en palacio?».",
+    "desde": 9.62,
+    "hasta": 14.52,
+    "cubre": 0.9333333333333333
+   },
+   {
+    "texto": "El guano seguía siendo del Estado.",
+    "desde": 16.52,
+    "hasta": 18.32,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y casi todo lo que daba plata pasaba por las manos del Estado.",
+    "desde": 18.32,
+    "hasta": 21.98,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Quiroz ve ahí el defecto de fondo: para hacer negocio, había que cortejar a los que mandaban.",
+    "desde": 22.38,
+    "hasta": 27.28,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En mil ochocientos sesenta se dio una ley que parecía un remedio: todo contrato público importante tenía que aprobarlo el Congreso.",
+    "desde": 27.28,
+    "hasta": 36.14,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Quiroz advierte el efecto contrario: había más funcionarios que sobornar, y eso pudo aumentar las coimas.",
+    "desde": 36.82,
+    "hasta": 42.18,
+    "cubre": 0.9375
+   },
+   {
+    "texto": "Y dos años después, el gobierno ya se la saltó.",
+    "desde": 42.56,
+    "hasta": 45.14,
+    "cubre": 0.9
+   },
+   {
+    "texto": "El nuevo contrato del guano para Gran Bretaña lo aprobó el ministro de Hacienda, sin pasar por el Congreso.",
+    "desde": 45.46,
+    "hasta": 50.68,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Fueron años de deuda cara.",
+    "desde": 52.68,
+    "hasta": 54.28,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En mil ochocientos sesenta y cuatro, una flota española tomó las islas de Chincha, las del guano.",
+    "desde": 54.76,
+    "hasta": 59.58,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Las casas que vendían el guano le prestaban al gobierno a corto plazo, con intereses que a veces pasaban del treinta por ciento.",
+    "desde": 59.92,
+    "hasta": 66.36,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El ministro de Hacienda de esos años era un comerciante y banquero, Manuel Pardo.",
+    "desde": 66.36,
+    "hasta": 72.26,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Entre sus reformas volvió la contribución indígena, y en mil ochocientos sesenta y seis Huancané, aquí en Puno, se levantó contra ella.",
+    "desde": 72.64,
+    "hasta": 79.86,
+    "cubre": 0.9545454545454546
+   },
+   {
+    "texto": "Durante su gestión salió a la luz un caso grave.",
+    "desde": 81.36,
+    "hasta": 83.66,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Un ministro de Hacienda del gobierno anterior se habría quedado con doscientos mil pesos, con ayuda del tesorero y del cajero.",
+    "desde": 84.04,
+    "hasta": 90.38,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Pardo denunció a los tres.",
+    "desde": 90.68,
+    "hasta": 91.9,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Guarden ese nombre: Pardo va a volver.",
+    "desde": 92.42,
+    "hasta": 94.6,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Entonces, hacia mil ochocientos sesenta y ocho, el Estado tenía guano, deudas caras y una ley que pedía más firmas.",
+    "desde": 96.1,
+    "hasta": 102.9,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s02": {
+  "duracion": 82.03,
+  "frases": [
+   {
+    "texto": "En agosto de mil ochocientos sesenta y ocho asumió la presidencia el coronel José Balta.",
+    "desde": 0.3,
+    "hasta": 5.28,
+    "cubre": 0.9333333333333333
+   },
+   {
+    "texto": "Su ministro de Hacienda fue Francisco García Calderón, un jurista arequipeño que había escrito un diccionario de las leyes del Perú.",
+    "desde": 5.94,
+    "hasta": 12.74,
+    "cubre": 0.9523809523809523
+   },
+   {
+    "texto": "En ese diccionario, la corrupción era el delito de quien tiene autoridad y sucumbe a la seducción, y también de quien lo corrompe.",
+    "desde": 13.3,
+    "hasta": 20.58,
+    "cubre": 1.0
+   },
+   {
+    "texto": "García Calderón quería ordenar las aduanas, controlar el gasto y bajar el déficit.",
+    "desde": 22.08,
+    "hasta": 26.84,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y se oponía a pedir más prestado afuera: la deuda externa venía alcanzando niveles peligrosos.",
+    "desde": 27.26,
+    "hasta": 32.44,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En la Cámara de Diputados ganaba la idea contraria: darle al gobierno poderes amplios para contratar grandes préstamos en el extranjero.",
+    "desde": 33.44,
+    "hasta": 40.58,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Esa presión lo llevó a renunciar el veintidós de diciembre.",
+    "desde": 41.22,
+    "hasta": 43.94,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Al que lo reemplazó lo recomendó un viejo conocido de esta serie: el general Echenique, el presidente de la consolidación.",
+    "desde": 45.94,
+    "hasta": 52.56,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Había vuelto del exilio, y ya lo habían elegido diputado.",
+    "desde": 53.14,
+    "hasta": 56.0,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Su recomendado era Nicolás de Piérola, joven y pariente lejano suyo.",
+    "desde": 56.52,
+    "hasta": 60.54,
+    "cubre": 0.9090909090909091
+   },
+   {
+    "texto": "El padre de Piérola había sido ministro de Hacienda de Echenique en los años de la consolidación.",
+    "desde": 61.06,
+    "hasta": 65.56,
+    "cubre": 0.9411764705882353
+   },
+   {
+    "texto": "En sus memorias, Echenique dice que lo recomendó a través de otra persona.",
+    "desde": 67.06,
+    "hasta": 70.72,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Para Quiroz no hay duda: Piérola era su asociado muy cercano.",
+    "desde": 71.22,
+    "hasta": 75.04,
+    "cubre": 0.9090909090909091
+   },
+   {
+    "texto": "Entonces, el ministro que frenaba la deuda se fue, y entró el protegido de Echenique.",
+    "desde": 76.54,
+    "hasta": 81.6,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s03": {
+  "duracion": 95.67,
+  "frases": [
+   {
+    "texto": "Piérola necesitaba plata para el déficit, y la buscó afuera, con el guano como garantía.",
+    "desde": 0.42,
+    "hasta": 5.22,
+    "cubre": 0.9333333333333333
+   },
+   {
+    "texto": "En enero de mil ochocientos sesenta y nueve, el Congreso le dio al gobierno una autorización amplia.",
+    "desde": 5.94,
+    "hasta": 10.92,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Se abrió una licitación: varias casas podían ofrecer, y debía ganar la mejor oferta.",
+    "desde": 11.42,
+    "hasta": 16.24,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Hubo por lo menos cuatro propuestas.",
+    "desde": 16.64,
+    "hasta": 18.58,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Pero el gobierno ya hablaba con una casa de París, Dreyfus Hermanos, desde diciembre del año anterior.",
+    "desde": 20.08,
+    "hasta": 25.36,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y desde mayo, Dreyfus ya le adelantaba dinero al gobierno.",
+    "desde": 25.88,
+    "hasta": 28.82,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Las otras tres propuestas todavía no se habían presentado.",
+    "desde": 28.82,
+    "hasta": 32.16,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Por eso Quiroz escribe entre comillas la palabra abierta.",
+    "desde": 33.16,
+    "hasta": 36.54,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Dreyfus ofrecía comprarle al Estado dos millones de toneladas de guano a un precio fijo, y adelantarle dinero a cuenta.",
+    "desde": 39.54,
+    "hasta": 45.86,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El cinco de julio, en París, el comisionado del gobierno firmó el contrato: era Juan Martín Echenique, el hijo del general.",
+    "desde": 46.46,
+    "hasta": 53.46,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Con el contrato iba un acuerdo secreto: la casa que manejaba las finanzas del Perú en Londres se cambiaría por otra que eligiera Dreyfus.",
+    "desde": 54.08,
+    "hasta": 61.42,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En el episodio anterior vimos a los peruanos que Dreyfus hizo accionistas para que el contrato se ratificara.",
+    "desde": 62.92,
+    "hasta": 68.1,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Se ratificó el diecisiete de agosto, en Lima.",
+    "desde": 68.6,
+    "hasta": 71.04,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Dreyfus iba a reemplazar a las casas que vendían el guano en toda Europa.",
+    "desde": 71.58,
+    "hasta": 75.06,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Quedó como el que vendía el guano, el que prestaba y el que manejaba las cuentas del Perú afuera.",
+    "desde": 75.6,
+    "hasta": 80.34,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Hubo pedidos para anular el contrato.",
+    "desde": 82.34,
+    "hasta": 84.26,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Pero eso obligaba a devolverle a Dreyfus todo lo que ya había adelantado, y la caja no tenía con qué.",
+    "desde": 84.64,
+    "hasta": 89.92,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Entonces, el adelanto que ya vimos en los años del primer guano funcionó aquí como un candado.",
+    "desde": 90.44,
+    "hasta": 95.38,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s04": {
+  "duracion": 93.71,
+  "frases": [
+   {
+    "texto": "Los que perdían eran los consignatarios peruanos, los que vendían el guano hasta entonces.",
+    "desde": 0.3,
+    "hasta": 4.92,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Ofrecieron igualar la oferta de Dreyfus, con el respaldo de un banco de capitalistas peruanos, el Banco del Perú.",
+    "desde": 5.68,
+    "hasta": 11.74,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El gobierno respondió con un decreto: los billetes de ese banco ya no se aceptaban en las oficinas del Estado.",
+    "desde": 12.4,
+    "hasta": 18.18,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y arrestaron a varios de los que se oponían al contrato, entre ellos al gerente del banco.",
+    "desde": 18.18,
+    "hasta": 23.3,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Entre octubre y noviembre de mil ochocientos sesenta y nueve, la Corte Suprema declaró que el contrato debía anularse.",
+    "desde": 23.3,
+    "hasta": 31.68,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Casi al mismo tiempo, una comisión del Congreso lo declaró inconstitucional.",
+    "desde": 32.2,
+    "hasta": 36.26,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El gobierno no acató a la Corte: le pasó la decisión final al Congreso.",
+    "desde": 37.26,
+    "hasta": 41.22,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En noviembre de mil ochocientos setenta, la Cámara de Diputados aprobó el contrato: sesenta y tres votos contra treinta y tres.",
+    "desde": 41.88,
+    "hasta": 48.52,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Según Quiroz, la campaña de Dreyfus y el soborno de parlamentarios habían inclinado la balanza.",
+    "desde": 48.52,
+    "hasta": 54.54,
+    "cubre": 0.9333333333333333
+   },
+   {
+    "texto": "Heinrich Witt era un comerciante alemán de Lima que también vendía guano.",
+    "desde": 56.54,
+    "hasta": 60.26,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Recién ratificado el contrato, anotó en su diario una conversación con un ministro de Balta.",
+    "desde": 60.76,
+    "hasta": 65.48,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Los dos coincidieron en la razón por la que habían perdido los consignatarios peruanos: «fundamentalmente porque ellos no habían presentado sobornos lo suficientemente grandes».",
+    "desde": 66.04,
+    "hasta": 75.34,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Nadie salió limpio de la pelea.",
+    "desde": 75.34,
+    "hasta": 79.74,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El diplomático francés en Lima creía que los jueces de la Corte Suprema habían aceptado sobornos, de Dreyfus o de sus rivales.",
+    "desde": 80.18,
+    "hasta": 87.1,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Entonces, el contrato no ganó por ser la mejor oferta: ganó con los votos del Congreso.",
+    "desde": 88.1,
+    "hasta": 93.28,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s05": {
+  "duracion": 106.75,
+  "frases": [
+   {
+    "texto": "Mientras se peleaba el guano, empezaba la otra mitad del negocio.",
+    "desde": 0.3,
+    "hasta": 3.88,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Volvamos a mil ochocientos sesenta y ocho, ahora por los rieles.",
+    "desde": 4.34,
+    "hasta": 8.02,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Ese año, antes de que asumiera Balta, el presidente Pedro Diez Canseco le dio a Henry Meiggs el ferrocarril de Arequipa al puerto de Mollendo.",
+    "desde": 9.52,
+    "hasta": 17.36,
+    "cubre": 0.96
+   },
+   {
+    "texto": "Meiggs venía de construir en Chile la línea de Valparaíso a Santiago.",
+    "desde": 18.2,
+    "hasta": 21.22,
+    "cubre": 0.9166666666666666
+   },
+   {
+    "texto": "Con esa fama bastó: no se le pidió otra garantía, y se le pagaría en efectivo por cada milla construida.",
+    "desde": 21.68,
+    "hasta": 27.68,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Hay indicios de que Meiggs les regaló al presidente y a su primer ministro una letra de cambio por cien mil pesos a cada uno.",
+    "desde": 28.06,
+    "hasta": 34.46,
+    "cubre": 0.96
+   },
+   {
+    "texto": "Después, supuestamente, se las devolvieron.",
+    "desde": 34.94,
+    "hasta": 37.4,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En enero de mil ochocientos sesenta y nueve, el Congreso autorizó pagar los ferrocarriles con bonos del Estado.",
+    "desde": 39.4,
+    "hasta": 44.92,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Esos bonos rendían un seis por ciento de interés.",
+    "desde": 45.32,
+    "hasta": 47.92,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Desde entonces, al contratista se le pagaba sobre todo con papeles de deuda, y él buscaba venderlos afuera.",
+    "desde": 48.26,
+    "hasta": 54.2,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Un empresario peruano, Manuel Argumaniz, compitió con Meiggs por un ferrocarril a Jauja, y perdió.",
+    "desde": 55.7,
+    "hasta": 61.16,
+    "cubre": 0.6666666666666666
+   },
+   {
+    "texto": "En sus memorias escribió que Meiggs se llevó el contrato «derramando el oro hasta a los porteros del Ministerio».",
+    "desde": 61.52,
+    "hasta": 67.44,
+    "cubre": 0.9473684210526315
+   },
+   {
+    "texto": "Meiggs llevaba la cuenta de sus coimas en unos cuadernos que se volvieron leyenda: verdes o rojos, dice Quiroz.",
+    "desde": 69.44,
+    "hasta": 75.0,
+    "cubre": 0.8947368421052632
+   },
+   {
+    "texto": "Lo conocían como el hombre más generoso del Perú.",
+    "desde": 75.8,
+    "hasta": 78.4,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Ese era el secreto de Meiggs, el mismo con el que consiguió la línea de Arequipa a Puno, la que sube hasta esta meseta.",
+    "desde": 81.4,
+    "hasta": 87.84,
+    "cubre": 0.875
+   },
+   {
+    "texto": "Las autoridades ponían su precio, y Meiggs lo sumaba al costo de la obra.",
+    "desde": 88.28,
+    "hasta": 92.18,
+    "cubre": 0.9285714285714286
+   },
+   {
+    "texto": "Entre mil ochocientos sesenta y ocho y mil ochocientos setenta y uno, el Estado le dio siete líneas por ciento veinte millones de soles.",
+    "desde": 92.58,
+    "hasta": 99.84,
+    "cubre": 1.0
+   },
+   {
+    "texto": "De cada diez soles de ese precio, casi uno era coima.",
+    "desde": 100.14,
+    "hasta": 103.5,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Entonces, ese precio lo pagaba el Estado.",
+    "desde": 103.82,
+    "hasta": 106.26,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s06": {
+  "duracion": 84.11,
+  "frases": [
+   {
+    "texto": "Detrás de Meiggs vinieron otros.",
+    "desde": 0.3,
+    "hasta": 1.92,
+    "cubre": 0.8
+   },
+   {
+    "texto": "El ferrocarril de Chimbote a Huaraz se propuso por veintiún millones de soles.",
+    "desde": 2.76,
+    "hasta": 6.76,
+    "cubre": 0.8461538461538461
+   },
+   {
+    "texto": "Meiggs entró al negocio comprando la parte de algunos socios, y pagó coimas a parientes de las principales autoridades.",
+    "desde": 7.76,
+    "hasta": 13.38,
+    "cubre": 0.7894736842105263
+   },
+   {
+    "texto": "El precio aprobado subió a veinticuatro millones.",
+    "desde": 14.12,
+    "hasta": 16.52,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El muelle del Callao fue para los hermanos Bergman, cuñados de Dreyfus.",
+    "desde": 18.02,
+    "hasta": 21.62,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Según Quiroz, habrían sobornado a un ministro para conseguirlo.",
+    "desde": 22.08,
+    "hasta": 25.24,
+    "cubre": 0.8888888888888888
+   },
+   {
+    "texto": "En mil ochocientos setenta y cuatro le vendieron la concesión a una casa financiera de París.",
+    "desde": 25.24,
+    "hasta": 30.18,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y en Lima, los hijos de Echenique y un hermano de Piérola dirigían una empresa constructora favorecida con obras públicas.",
+    "desde": 31.18,
+    "hasta": 38.04,
+    "cubre": 0.95
+   },
+   {
+    "texto": "Quiroz dice que la mayoría de estas obras no se terminaban, o ni siquiera comenzaban.",
+    "desde": 39.54,
+    "hasta": 43.44,
+    "cubre": 0.9333333333333333
+   },
+   {
+    "texto": "Pero se anunciaban como la varita mágica que iba a traer la riqueza.",
+    "desde": 43.84,
+    "hasta": 47.06,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Todo esto se pagaba con más deuda.",
+    "desde": 49.06,
+    "hasta": 51.06,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En mayo de mil ochocientos setenta, el gobierno le encargó a Dreyfus un préstamo de doce millones de libras esterlinas.",
+    "desde": 51.5,
+    "hasta": 57.36,
+    "cubre": 0.95
+   },
+   {
+    "texto": "A fines de mil ochocientos setenta y uno vino otro, también con Dreyfus, tres veces más grande.",
+    "desde": 57.7,
+    "hasta": 62.76,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Entonces, las obras se pagaban con deuda, y la deuda vieja, con deuda nueva.",
+    "desde": 63.76,
+    "hasta": 68.2,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El primero de enero de mil ochocientos setenta y uno, Witt escribió en su diario cómo iba a terminar esto.",
+    "desde": 69.7,
+    "hasta": 75.18,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Se iba a seguir pidiendo prestado hasta que ningún capitalista de Europa quisiera bonos peruanos.",
+    "desde": 75.68,
+    "hasta": 80.4,
+    "cubre": 1.0
+   },
+   {
+    "texto": "¿Y entonces qué se iba a hacer?",
+    "desde": 80.74,
+    "hasta": 82.08,
+    "cubre": 1.0
+   },
+   {
+    "texto": "«No pagarle a nadie».",
+    "desde": 82.68,
+    "hasta": 83.68,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s07": {
+  "duracion": 110.15,
+  "frases": [
+   {
+    "texto": "En mil ochocientos setenta y dos volvió Manuel Pardo: ganó las elecciones con un partido nuevo, el Partido Civil.",
+    "desde": 0.3,
+    "hasta": 6.72,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Antes de que asumiera, unos coroneles, los hermanos Gutiérrez, dieron un golpe y mataron al presidente Balta.",
+    "desde": 7.46,
+    "hasta": 13.58,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Pardo asumió en agosto, y en su primer mensaje al Congreso dijo lo que había encontrado.",
+    "desde": 15.08,
+    "hasta": 19.6,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Todo lo que entraba por el guano ya estaba comprometido para pagar la deuda externa.",
+    "desde": 20.22,
+    "hasta": 24.3,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Dos años después, un periódico lo dijo así: los partidarios de Dreyfus habían comprometido el crédito del país para toda una generación.",
+    "desde": 25.3,
+    "hasta": 32.98,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y habían construido ferrocarriles «a la luna».",
+    "desde": 32.98,
+    "hasta": 35.86,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El Congreso discutió acusaciones contra varios ministros de Balta, pero no juntó una mayoría para castigar a nadie.",
+    "desde": 37.86,
+    "hasta": 43.68,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Piérola se defendió ante un Congreso que no logró probar de manera convincente su corrupción.",
+    "desde": 44.7,
+    "hasta": 48.92,
+    "cubre": 0.9333333333333333
+   },
+   {
+    "texto": "El historiador Jorge Basadre lo defendió: para él, el contrato Dreyfus liberó las finanzas del país de los capitalistas de Lima.",
+    "desde": 49.56,
+    "hasta": 56.24,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Quiroz no está de acuerdo.",
+    "desde": 56.74,
+    "hasta": 58.06,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Piérola pasó a conspirar contra el gobierno de Pardo.",
+    "desde": 59.56,
+    "hasta": 61.54,
+    "cubre": 0.8888888888888888
+   },
+   {
+    "texto": "Según Quiroz, Dreyfus esperaba una excelente retribución si Piérola llegaba al poder.",
+    "desde": 61.98,
+    "hasta": 66.42,
+    "cubre": 0.9166666666666666
+   },
+   {
+    "texto": "Pardo no pudo soltarse de Dreyfus de golpe.",
+    "desde": 67.92,
+    "hasta": 70.2,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Había que pagar la deuda, y unos veinte mil trabajadores seguían en las obras de los ferrocarriles.",
+    "desde": 70.68,
+    "hasta": 75.26,
+    "cubre": 0.9411764705882353
+   },
+   {
+    "texto": "En mil ochocientos setenta y seis, el guano pasó a otra compañía.",
+    "desde": 75.82,
+    "hasta": 79.22,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Dreyfus llevó su pelea con el gobierno a los tribunales de Londres y de París.",
+    "desde": 79.68,
+    "hasta": 83.4,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En la práctica, el Perú dejó de pagar su deuda externa.",
+    "desde": 83.84,
+    "hasta": 86.84,
+    "cubre": 1.0
+   },
+   {
+    "texto": "A Pardo lo asesinaron en los años siguientes, a la entrada del Congreso.",
+    "desde": 88.34,
+    "hasta": 91.82,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y en enero de mil ochocientos setenta y nueve, la compañía del guano dejó de pagar la deuda externa.",
+    "desde": 92.24,
+    "hasta": 97.32,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En la práctica, era la segunda vez en tres años.",
+    "desde": 97.76,
+    "hasta": 100.5,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Entonces, nadie fue castigado, y en tres años la deuda externa dejó de pagarse dos veces.",
+    "desde": 101.5,
+    "hasta": 107.08,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Ese mismo año empezó la guerra con Chile.",
+    "desde": 107.66,
+    "hasta": 109.72,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s08": {
+  "duracion": 92.45,
+  "frases": [
+   {
+    "texto": "Quiroz le sacó la cuenta a esta época.",
+    "desde": 0.3,
+    "hasta": 2.1,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En la década de mil ochocientos setenta, la corrupción le costó al Perú unos ciento ocho millones de soles.",
+    "desde": 2.64,
+    "hasta": 8.26,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Es un estimado, y es el más alto de todo el siglo diecinueve.",
+    "desde": 8.62,
+    "hasta": 11.5,
+    "cubre": 0.9230769230769231
+   },
+   {
+    "texto": "En esa cuenta, Quiroz suma también la inversión que se dejó de hacer por la corrupción: casi un tercio de los ciento ocho millones.",
+    "desde": 12.5,
+    "hasta": 19.28,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En la década de la consolidación, la de mil ochocientos cincuenta, habían sido cincuenta millones.",
+    "desde": 20.36,
+    "hasta": 25.54,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Pero si se la compara con lo que gastaba el Estado, la década de mil ochocientos setenta parece la menos corrupta del siglo.",
+    "desde": 27.54,
+    "hasta": 34.0,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Por cada cien soles que gastaba el Estado, la corrupción costaba unos veinte.",
+    "desde": 34.44,
+    "hasta": 38.08,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En la década de la consolidación, costaba sesenta y tres.",
+    "desde": 38.58,
+    "hasta": 41.54,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Es que el Estado gastaba casi siete veces más que entonces, con la plata del guano y de los préstamos.",
+    "desde": 42.58,
+    "hasta": 47.68,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y un costo grande, al lado de un gasto enorme, se ve chico.",
+    "desde": 48.06,
+    "hasta": 51.34,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Entonces, ¿quién pagó las coimas de los ferrocarriles?",
+    "desde": 53.34,
+    "hasta": 56.22,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Las pagó el público, con la plata de todos.",
+    "desde": 56.82,
+    "hasta": 58.88,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Iban dentro del precio de cada obra, y ese precio se pagó con bonos y con un guano que ya estaba vendido por adelantado.",
+    "desde": 59.32,
+    "hasta": 65.76,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Años después, un parlamentario liberal, José María Quimper, escribió el epitafio de esa época.",
+    "desde": 68.26,
+    "hasta": 73.44,
+    "cubre": 0.9285714285714286
+   },
+   {
+    "texto": "«El Perú dejó de ser una nación de ciudadanos y se convirtió en una sociedad de mercaderes».",
+    "desde": 73.96,
+    "hasta": 78.66,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Cuando empezó la guerra, el guano estaba comprometido y el crédito, roto.",
+    "desde": 81.66,
+    "hasta": 86.06,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y uno de los hombres que más había hecho por el contrato Dreyfus estaba por llegar al poder.",
+    "desde": 86.18,
+    "hasta": 90.5,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Nicolás de Piérola.",
+    "desde": 90.94,
+    "hasta": 91.62,
+    "cubre": 0.6666666666666666
+   }
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 {
   "titulo": "Roadmap del laboratorio y la base de producción",
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-11",
   "notas": [
     "Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.",
     "Tiempo humano y tokens: null = desconocido (no medido). No se estiman.",
@@ -4023,6 +4023,55 @@
         "render_s": null,
         "maquina": "contenedor"
       }
+    },
+    {
+      "bloqueo": null,
+      "depende_de": [],
+      "estado": "hecho",
+      "fase": "e2",
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-11",
+        "fin": "2026-12-11"
+      },
+      "tiempo": {
+        "agente": null,
+        "humano_min": null,
+        "maquina": "contenedor",
+        "render_s": null
+      },
+      "id": "ep4-voz-eleven-v3",
+      "titulo": "Ep. 4 El lavado: voz en ElevenLabs con el guion v3 (sin los 12 cambios pendientes)",
+      "entregable": "9 escenas en public/videos/004-el-lavado/voz/ (Joder Jolines, eleven_v4, 0,65/0,8, una toma por escena): 708,5 s, entre −15,9 y −16,1 LUFS, cotejo del 98 al 100 % con faster-whisper. 12 302 caracteres enviados. Falta que Gerson lo escuche.",
+      "evidencia": [
+        "historia/videos/004-el-lavado/voz_eleven_v4_2026-12-11.md",
+        "historia/videos/004-el-lavado/narracion_tiempos.json",
+        "historia/scripts/narracion_eleven.py"
+      ]
+    },
+    {
+      "bloqueo": null,
+      "depende_de": [],
+      "estado": "hecho",
+      "fase": "e2",
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-11",
+        "fin": "2026-12-11"
+      },
+      "tiempo": {
+        "agente": null,
+        "humano_min": null,
+        "maquina": "contenedor",
+        "render_s": null
+      },
+      "id": "ep5-voz-eleven-v2",
+      "titulo": "Ep. 5 El contrato Dreyfus: voz en ElevenLabs con el guion v2",
+      "entregable": "9 escenas en public/videos/006-el-contrato-dreyfus/voz/: 808,5 s, entre −15,7 y −16,0 LUFS, cotejo del 94 al 100 % (las diferencias son de ortografía del transcriptor). 14 129 caracteres enviados. Falta que Gerson lo escuche.",
+      "evidencia": [
+        "historia/videos/006-el-contrato-dreyfus/voz_eleven_v4_2026-12-11.md",
+        "historia/videos/006-el-contrato-dreyfus/narracion_tiempos.json"
+      ]
     }
   ]
 }
