@@ -7,6 +7,8 @@ import { VIDEOS } from './registro';
 import { calcularCatalogo, EscenaDeCatalogo, esquemaCatalogo, muestraDe } from './templates/Catalogo';
 import { VideoLargo, type PropsVideo } from './templates/VideoLargo';
 import { validarVideo } from './validacion';
+import { SHORTS } from './shorts/registro';
+import { Short } from './shorts/Short';
 
 /** Valida el JSON, mide la voz de cada escena y calcula la duración total. */
 const calcular: CalculateMetadataFunction<PropsVideo> = async ({ props }) => {
@@ -40,6 +42,13 @@ export const RemotionRoot: React.FC = () => (
         ))}
       </Folder>
     ))}
+    {/* shorts verticales (1080 × 1920) armados con tomas ya grabadas de los episodios: videos/shorts/ */}
+    <Folder name="shorts">
+      {SHORTS.map((s) => (
+        <Composition key={s.id} id={`short-${s.id}`} component={Short} defaultProps={{ data: s }}
+          durationInFrames={Math.max(1, Math.round(s.duracion_s * s.fps))} fps={s.fps} width={s.ancho} height={s.alto} />
+      ))}
+    </Folder>
     {/* todas las escenas reutilizables con datos de muestra, editables desde el panel de props */}
     <Folder name="catalogo">
       {(Object.keys(CATALOGO) as NombreEscena[]).map((nombre) => (
