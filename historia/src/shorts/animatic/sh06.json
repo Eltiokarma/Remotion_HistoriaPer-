@@ -1,0 +1,95 @@
+{
+  "id": "sh06",
+  "titulo": "«Y perdió» · animatic V2",
+  "fps": 30,
+  "ancho": 540,
+  "alto": 960,
+  "carpeta": "shorts/ep1/sh06/animatic",
+  "voz_s": 53.52,
+  "sello": { "anillo_s": 0.4, "empalme_c": 8, "nota": "anillo 0,4 s solemne en H2 (53,52 s) y empalme de 8 cuadros con el cuadro 0 (solo_arbitraje.md §2)" },
+  "fuentes": "videos/shorts/ep1/sh06/v1: miniaturas.md (vuelta 3), av1.md y voz/tiempos.json + palabras.json (Scribe, ±0,05 s); cada corte en la palabra que dispara la miniatura",
+  "cuadros": [
+    { "id": "m01", "svg": "m01.svg", "desde_s": 0 },
+    {
+      "id": "m02", "svg": "m02_base.svg", "desde_s": 0.14,
+      "capas": [
+        { "svg": "m02_regla.svg", "caja": [90, 245, 840, 150],
+          "entra": { "s": 1.3, "dura_s": 0.5, "peso": "ligero", "modo": "barre-der" },
+          "sale": { "s": 4.0, "dura_s": 0.6, "peso": "natural", "modo": "funde" },
+          "motivo": "la regla se dibuja en «1760» (c 39) y sale entre 4,0 y 4,6 s (árbitro §1)" }
+      ]
+    },
+    { "id": "m03", "entrada": { "cuadros": 6, "peso": "natural", "motivo": "fundido: el corte seco tenía más actividad que el golpe (medido en el render 1)" }, "svg": "m03.svg", "desde_s": 5.28 },
+    {
+      "id": "m04", "entrada": { "cuadros": 6, "peso": "natural", "motivo": "fundido: el corte seco tenía más actividad que el golpe (medido en el render 1)" }, "svg": "m04_base.svg", "desde_s": 6.92,
+      "capas": [
+        { "svg": "m04_ficha.svg", "caja": [90, 1570, 400, 130], "sale": { "s": 8.84, "dura_s": 0.33, "peso": "natural", "modo": "funde" },
+          "motivo": "la ficha reducida queda hasta los 8,84 s (puerta V1, decisión 2)" }
+      ]
+    },
+    { "id": "m05", "svg": "m05.svg", "desde_s": 14.72, "nota": "la puerta se abre en «libres», con el cerrojo (síncresis); el rótulo «un juez de Lima» llega 1,0 s después de «juez»" },
+    { "id": "m06", "svg": "m06.svg", "desde_s": 16.94 },
+    { "id": "m07", "entrada": { "cuadros": 6, "peso": "natural", "motivo": "fundido: el corte seco tenía más actividad que el golpe (medido en el render 1)" }, "svg": "m07.svg", "desde_s": 25.16 },
+    { "id": "m08a", "svg": "m08a.svg", "desde_s": 30.22 },
+    { "id": "m08b", "svg": "m08b.svg", "desde_s": 32.9, "nota": "el giro cae en «pero»" },
+    {
+      "id": "m09", "svg": "m09_base.svg", "desde_s": 38.0,
+      "capas": [
+        { "svg": "m09_hilos.svg", "caja": [100, 200, 860, 720], "entra": { "s": 44.36, "dura_s": 0.33, "peso": "natural", "modo": "funde" },
+          "motivo": "los hilos de la red aparecen en «red» (44,36 s)" },
+        { "svg": "m09_pila.svg", "caja": [100, 620, 680, 865], "entra": { "s": 38.0, "dura_s": 4.7, "peso": "pesado", "modo": "barre-arriba" },
+          "motivo": "la pila crece con «una investigación tras otra» (38,00–42,70 s); lo que se levanta frena" }
+      ]
+    },
+    { "id": "m10", "svg": "m10.svg", "desde_s": 46.3, "golpe": true, "nota": "H1: corte al casi negro en «perdió» (c 1389); quieto durante el silencio C" },
+    { "id": "m11", "svg": "m11.svg", "desde_s": 48.94, "nota": "la regla vuelve en luz con «Tuvo», cuando vuelve la música" },
+    {
+      "id": "m12", "svg": "m12_base.svg", "desde_s": 51.96,
+      "trazos": [
+        { "d": "M748.2 309.6 A26 26 0 0 1 758 330", "color": "#F1E9DA", "grosor": 6, "s": 53.52, "dura_s": 0.4, "peso": "solemne",
+          "motivo": "H2, el sello: el anillo se cierra con un trazo de pluma, después de 1,56 s de imagen quieta" }
+      ]
+    }
+  ],
+  "empalme_svg": "m01.svg",
+  "pistas": [
+    { "tipo": "voz", "src": "sh06_v1_voz.mp3", "db": 0, "activa": true, "nota": "toma de trabajo a −16 LUFS (av1.md §1)" },
+    { "tipo": "sfx", "src": "sh06_v1_cerrojo_pista.mp3", "db": 0, "activa": false, "nota": "el cerrojo en «presos» y «libres», ya a su nivel (−37 LUFS, 13 dB bajo H1; cerrojo.json)" },
+    { "tipo": "musica", "src": "musica_temp.mp3", "db": 0, "activa": true, "nota": "temp de Sonido (AV-2), ya a su nivel (−38 LUFS, 22 dB bajo la voz): sh06/v1/sonido/musica_temp.mp3" },
+    { "tipo": "sfx", "src": "sfx.mp3", "db": 0, "activa": true, "nota": "efectos de Sonido, ya a su nivel: sh06/v1/sonido/sfx.mp3; trae el cerrojo en 6,92 y 14,72 s (medido: mismo pico que la pista del cerrojo), así que esa pista queda apagada" }
+  ],
+  "hits": [
+    { "id": "regla_1760", "s": 1.3, "cuadro": 39, "que": "la regla entra; tic de pluma" },
+    { "id": "cerrojo_cierra_presos", "s": 6.92, "cuadro": 208, "que": "corte a m04; la puerta cerrada" },
+    { "id": "cerrojo_abre_libres", "s": 14.72, "cuadro": 442, "que": "corte a m05; la puerta abierta" },
+    { "id": "flecha_pero", "s": 32.9, "cuadro": 987, "que": "corte a m08b; sin sonido" },
+    { "id": "H1_perdio", "s": 46.3, "cuadro": 1389, "que": "corte al casi negro" },
+    { "id": "musica_corta", "s": 46.66, "cuadro": 1400, "que": "la música se corta" },
+    { "id": "musica_vuelve_tuvo", "s": 48.94, "cuadro": 1468, "que": "vuelve la regla en luz y la música baja" },
+    { "id": "H2_sello", "s": 53.52, "cuadro": 1606, "que": "el anillo se cierra; tic de pluma" }
+  ],
+  "preparar": {
+    "svg_de": "videos/shorts/ep1/sh06/v1",
+    "audio_de": { "sh06_v1_voz.mp3": "videos/shorts/ep1/sh06/v1/voz/sh06_v1_voz.mp3", "sh06_v1_cerrojo_pista.mp3": "videos/shorts/ep1/sh06/v1/sonido/sh06_v1_cerrojo_pista.mp3", "musica_temp.mp3": "videos/shorts/ep1/sh06/v1/sonido/musica_temp.mp3", "sfx.mp3": "videos/shorts/ep1/sh06/v1/sonido/sfx.mp3" },
+    "archivos": [
+      { "de": "m01.svg" },
+      { "de": "m02.svg", "base": "m02_base.svg", "capa": "m02_regla.svg", "piezas": [["<g filter=\"url(#pluma)\"><line x1=\"120\" y1=\"330\"", "1760 · Huancavelica, Perú</text>"]] },
+      { "de": "m03.svg" },
+      { "de": "m04.svg", "base": "m04_base.svg", "capa": "m04_ficha.svg", "piezas": [["<g transform=\"translate(96 1580) scale(0.6)", "gobernador de Huancavelica</text></g>"]] },
+      { "de": "m05.svg" },
+      { "de": "m06.svg" },
+      { "de": "m07.svg" },
+      { "de": "m08a.svg" },
+      { "de": "m08b.svg" },
+      { "de": "m09.svg", "base": "m09_base.svg",
+        "capas": [
+          { "capa": "m09_hilos.svg", "piezas": [["<path d=\"M230 660 Q130.6 449 120 216\" fill=\"none\" stroke=\"#F1E9DA\"", "<path d=\"M700 900 Q905 634.5 930 300\" fill=\"none\" stroke=\"#B3261E\" stroke-width=\"6\" stroke-linecap=\"round\" opacity=\"1\"/>"]] },
+          { "capa": "m09_pila.svg", "piezas": [["<g filter=\"url(#pluma)\"><ellipse cx=\"460.5\" cy=\"1420\"", "<!--tope 642.8-->"]] }
+        ] },
+      { "de": "m10.svg" },
+      { "de": "m11.svg" },
+      { "de": "m12.svg", "base": "m12_base.svg",
+        "reemplazar": [["<circle cx=\"732\" cy=\"330\" r=\"26\" fill=\"none\" stroke=\"#F1E9DA\" stroke-width=\"6\"/>", "<path d=\"M758 330 A26 26 0 1 1 748.2 309.6\" fill=\"none\" stroke=\"#F1E9DA\" stroke-width=\"6\" stroke-linecap=\"round\"/>"]] }
+    ]
+  }
+}

@@ -11,6 +11,9 @@ import { SHORTS } from './shorts/registro';
 import { Short } from './shorts/Short';
 import { FOJAS_EP1 } from './shorts/ep1/registro';
 import { HojaEstilo } from './shorts/tinta/HojaEstilo';
+import { AnimaticShort } from './shorts/animatic/AnimaticShort';
+import { ANIMATICS } from './shorts/animatic/registro';
+import { duracionAnimatic } from './shorts/animatic/tipos';
 
 /** Valida el JSON, mide la voz de cada escena y calcula la duración total. */
 const calcular: CalculateMetadataFunction<PropsVideo> = async ({ props }) => {
@@ -54,6 +57,11 @@ export const RemotionRoot: React.FC = () => (
       {FOJAS_EP1.map((s) => (
         <Composition key={s.id} id={`short-${s.id}`} component={s.componente} defaultProps={{ data: s.data }}
           durationInFrames={s.data.duracion_c} fps={s.data.fps} width={s.data.ancho} height={s.data.alto} />
+      ))}
+      {/* animatics de V2 (FLUJO_SHORTS.md §3): miniaturas sobre la toma de trabajo, siempre a 540 × 960 (§5.5) */}
+      {ANIMATICS.map((a) => (
+        <Composition key={a.id} id={`animatic-${a.id}`} component={AnimaticShort} defaultProps={{ data: a }}
+          durationInFrames={duracionAnimatic(a)} fps={a.fps} width={a.ancho} height={a.alto} />
       ))}
       {/* hoja de estilo de tinta de la serie (Vuelta S): videos/shorts/ep1/S/README.md */}
       {([1, 2, 3] as const).map((h) => (

@@ -1,0 +1,104 @@
+{
+  "id": "sh03",
+  "titulo": "El sillón de 250 000 pesos · animatic V2",
+  "fps": 30,
+  "ancho": 540,
+  "alto": 960,
+  "carpeta": "shorts/ep1/sh03/animatic",
+  "voz_s": 53.26,
+  "sello": { "anillo_s": 0.4, "empalme_c": 8, "nota": "anillo 0,4 s solemne en H2 (53,26 s) y empalme de 8 cuadros con el cuadro 0 (solo_arbitraje.md §2)" },
+  "fuentes": "videos/shorts/ep1/sh03/v1: miniaturas.md (vuelta 3), av1.md y voz/tiempos.json (Scribe, ±0,05 s); cortes en el inicio real de la frase",
+  "cuadros": [
+    {
+      "id": "M1", "svg": "m01_base.svg", "desde_s": 0,
+      "capas": [
+        { "svg": "m01_regla.svg", "caja": [90, 230, 860, 190], "entra": { "s": 0.96, "dura_s": 0.5, "peso": "ligero", "modo": "barre-der" },
+          "motivo": "la regla de tinta se dibuja en «1696» (H, c 29)" }
+      ]
+    },
+    {
+      "id": "M3", "svg": "m03_base.svg", "desde_s": 3.2,
+      "capas": [
+        { "svg": "m03_regla.svg", "caja": [90, 230, 860, 190], "sale": { "s": 4.0, "dura_s": 0.6, "peso": "natural", "modo": "funde" },
+          "motivo": "la regla sale entre 4,0 y 4,6 s (árbitro §1)" }
+      ]
+    },
+    { "id": "M4", "svg": "m04.svg", "desde_s": 7.22 },
+    {
+      "id": "M5", "svg": "m05_base.svg", "desde_s": 10.94,
+      "capas": [
+        { "svg": "m05_rotulo.svg", "caja": [640, 740, 360, 140], "entra": { "s": 13.06, "dura_s": 0.33, "peso": "natural", "modo": "funde" },
+          "motivo": "«4 a 9 pesos al año» entra con «cuatro» (puerta V1, decisión 3)" }
+      ]
+    },
+    { "id": "M6", "svg": "m06.svg", "desde_s": 15.24 },
+    {
+      "id": "M7", "svg": "m07_base.svg", "desde_s": 17.3,
+      "trazos": [
+        { "d": "M572 623.6 L460.8 904", "color": "#2A231C", "grosor": 10, "s": 21.22, "dura_s": 0.6, "peso": "pesado",
+          "motivo": "beat b: la vara baja hasta tocar en «fuerza» (21,82 s), sin rebote y sin sonido (AV-1 §5)" }
+      ]
+    },
+    { "id": "M7c", "svg": "m07c.svg", "desde_s": 23.06 },
+    { "id": "M8", "entrada": { "cuadros": 6, "peso": "natural", "motivo": "fundido: el corte seco tenía más actividad que el golpe (medido en el render 1)" }, "svg": "m08.svg", "desde_s": 27.06 },
+    { "id": "M9", "svg": "m09.svg", "desde_s": 35.06 },
+    {
+      "id": "M10", "svg": "m10_base.svg", "desde_s": 37.74, "golpe": true,
+      "capas": [
+        { "svg": "m10_etiqueta.svg", "caja": [480, 1130, 400, 190], "entra": { "s": 37.84, "dura_s": 0.33, "peso": "natural", "modo": "funde" },
+          "motivo": "«la diferencia» llega con su palabra (37,84 s)" }
+      ],
+      "trazos": [
+        { "d": "M193 980 L477 980 Q491 980 491 994 L491 1302 Q491 1316 477 1316 L193 1316 Q179 1316 179 1302 L179 994 Q179 980 193 980 Z",
+          "color": "#B3261E", "grosor": 9, "s": 37.84, "dura_s": 2.08, "peso": "solemne",
+          "motivo": "H1: el recuadro rojo se traza de «diferencia» (c 1135) al fin de «corregidor» (c 1198); es lo que más se mueve del short" }
+      ]
+    },
+    { "id": "M11", "entrada": { "cuadros": 8, "peso": "natural", "motivo": "fundido: el corte seco tenía más actividad que el golpe (medido en el render 1)" }, "svg": "m11_base.svg", "desde_s": 41.08,
+      "capas": [
+        { "svg": "m11_canete.svg", "caja": [100, 1415, 560, 80], "entra": { "s": 46.8, "dura_s": 0.33, "peso": "natural", "modo": "funde" },
+          "motivo": "el rótulo de Cañete vuelve con su palabra (46,80 s), en el mismo lugar que en M3 (puerta V1, decisión 6)" }
+      ] },
+    {
+      "id": "M12", "svg": "m12_base.svg", "desde_s": 51.18,
+      "trazos": [
+        { "d": "M154.6 226.5 A30 30 0 0 1 166 250", "color": "#2A231C", "grosor": 5, "s": 53.26, "dura_s": 0.4, "peso": "solemne",
+          "motivo": "H2, el sello: el anillo de la regla se cierra con un trazo de pluma, después de 2,08 s de imagen quieta" }
+      ]
+    }
+  ],
+  "empalme_svg": "m01_base.svg",
+  "pistas": [
+    { "tipo": "voz", "src": "sh03_v1_voz.mp3", "db": 0, "activa": true, "nota": "toma de trabajo a −16 LUFS (av1.md §1)" },
+    { "tipo": "musica", "src": "musica_temp.mp3", "db": 0, "activa": true, "nota": "temp de Sonido (AV-2), ya a su nivel (−38 LUFS, 22 dB bajo la voz): sh03/v1/sonido/musica_temp.mp3" },
+    { "tipo": "sfx", "src": "sfx.mp3", "db": 0, "activa": true, "nota": "efectos de Sonido, ya a su nivel: sh03/v1/sonido/sfx.mp3" }
+  ],
+  "hits": [
+    { "id": "regla_1696", "s": 0.96, "cuadro": 29, "que": "la regla entra; tic de pluma" },
+    { "id": "H1_diferencia", "s": 37.84, "cuadro": 1135, "que": "empieza el recuadro rojo" },
+    { "id": "musica_vuelve_en_quedaba", "s": 38.86, "cuadro": 1166, "que": "la música vuelve en nota" },
+    { "id": "H1_cierra", "s": 39.92, "cuadro": 1198, "que": "se cierra el recuadro" },
+    { "id": "H2_sello", "s": 53.26, "cuadro": 1598, "que": "el anillo se cierra; tic de pluma" }
+  ],
+  "preparar": {
+    "svg_de": "videos/shorts/ep1/sh03/v1/svg",
+    "audio_de": { "sh03_v1_voz.mp3": "videos/shorts/ep1/sh03/v1/voz/sh03_v1_voz.mp3", "musica_temp.mp3": "videos/shorts/ep1/sh03/v1/sonido/musica_temp.mp3", "sfx.mp3": "videos/shorts/ep1/sh03/v1/sonido/sfx.mp3" },
+    "archivos": [
+      { "de": "m01.svg", "base": "m01_base.svg", "capa": "m01_regla.svg", "piezas": [["<g><line x1=\"136\" y1=\"330\"", "virreinato</text></g>"]] },
+      { "de": "m03.svg", "base": "m03_base.svg", "capa": "m03_regla.svg", "piezas": [["<g><line x1=\"136\" y1=\"330\"", "virreinato</text></g>"]] },
+      { "de": "m04.svg" },
+      { "de": "m05.svg", "base": "m05_base.svg", "capa": "m05_rotulo.svg", "piezas": [["<text x=\"660\" y=\"800\"", "al año</text>"]] },
+      { "de": "m06.svg" },
+      { "de": "m07.svg", "base": "m07_base.svg", "quitar": [["<line x1=\"572\" y1=\"623.6\" x2=\"460.8\" y2=\"904\"", "/>"]] },
+      { "de": "m07c.svg" },
+      { "de": "m08.svg" },
+      { "de": "m09.svg" },
+      { "de": "m10.svg", "base": "m10_base.svg", "capa": "m10_etiqueta.svg",
+        "quitar": [["<rect x=\"179\" y=\"980\" width=\"312\" height=\"336\"", "/>"]],
+        "piezas": [["<path d=\"M491 1148", "diferencia</text>"]] },
+      { "de": "m11.svg", "base": "m11_base.svg", "capa": "m11_canete.svg", "piezas": [["<text x=\"120\" y=\"1470\"", "el conde de Cañete</text>"]] },
+      { "de": "m12.svg", "base": "m12_base.svg",
+        "reemplazar": [["<circle cx=\"136\" cy=\"250\" r=\"30\" fill=\"none\" stroke=\"#2A231C\" stroke-width=\"5\"/>", "<path d=\"M166 250 A30 30 0 1 1 154.6 226.5\" fill=\"none\" stroke=\"#2A231C\" stroke-width=\"5\"/>"]] }
+    ]
+  }
+}
