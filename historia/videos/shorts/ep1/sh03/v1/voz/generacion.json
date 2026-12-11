@@ -1,0 +1,54 @@
+{
+ "voz": "sku3dGbfu1taqEDqvHsQ (Joder Jolines)",
+ "toma_principal": {
+  "text": "[calm] [serious] Perú, mil seiscientos noventa y seis. Un comerciante paga doscientos cincuenta mil pesos por ser virrey. Debajo, el corregidor cobraba el tributo en su provincia. Cada indio varón adulto debía pagar de cuatro a nueve pesos al año. Y ese cargo también se vendía, desde mil seiscientos setenta y ocho. Cobraba incluso a los que la ley eximía. Al que no podía pagar, se lo sacaban a la fuerza. Una revisión de fines de la década de mil setecientos veinte lo descubrió: para ganar más, los corregidores llevaban dos cuentas. En una anotaban a los indios que cobraban. En la otra, a los que declaraban. La segunda era más corta.\n\nLa diferencia se la quedaba el corregidor.\n\nLa venta de cargos duró hasta mil ochocientos doce. ¿Y el comerciante que compró el virreinato? El conde de Cañete nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35
+  },
+  "language_code": "es"
+ },
+ "tramo_golpe": {
+  "text": "[calm] [serious] La diferencia se la quedaba el corregidor.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 0.85
+  },
+  "language_code": "es",
+  "previous_text": "Una revisión de fines de la década de mil setecientos veinte lo descubrió: para ganar más, los corregidores llevaban dos cuentas. En una anotaban a los indios que cobraban. En la otra, a los que declaraban. La segunda era más corta.",
+  "next_text": "La venta de cargos duró hasta mil ochocientos doce."
+ },
+ "montaje": [
+  {
+   "corte": "C1",
+   "despues_de": "La segunda era más corta.",
+   "silencio_s": 1.5,
+   "como": "fin de la voz (−60 dB) + 1,5 s de aire de la toma"
+  },
+  {
+   "corte": "golpe",
+   "tramo": "g085.mp3",
+   "nota": "tramo regenerado aparte: speed 0.85, previous_text/next_text; la toma entera aceleraba +29 % en sílabas/s"
+  },
+  {
+   "corte": "C2",
+   "despues_de": "La diferencia se la quedaba el corregidor.",
+   "silencio_s": 1.0
+  },
+  {
+   "corte": "C3",
+   "despues_de": "…mil ochocientos doce.",
+   "nota": "pausa propia de la toma, sin cambio"
+  },
+  {
+   "corte": "cola",
+   "despues_de": "…antes de llegar a Lima.",
+   "silencio_s": 2.0
+  }
+ ]
+}

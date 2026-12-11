@@ -1,0 +1,39 @@
+{
+ "voz": "sku3dGbfu1taqEDqvHsQ (Joder Jolines, ajuste B)",
+ "toma": {
+  "text": "[calm] [serious] Huancavelica, mil setecientos sesenta. En la mina de mercurio del rey, el marino Antonio de Ulloa metió presos a sus inspectores. Se habían aliado con los mineros para desobedecer sus órdenes. Al año siguiente, un juez de Lima los dejó libres. Según Ulloa, el cargo de gobernador llevaba un soborno de costumbre: diez mil pesos para el virrey. Él se negó a pagarlo. La red de sus enemigos subía más alto: hasta varios jueces de Lima y el virrey. Los primeros fallos le dieron la razón a Ulloa. Pero el virrey y un fiscal lo acusaron a él de los mismos delitos que había denunciado. Abrieron una investigación tras otra, hasta dejarlo sin ninguna autoridad en la mina. Ulloa se enfrentó a esa red… y perdió. Tuvo que dejar el Perú en mil setecientos sesenta y cuatro.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35
+  },
+  "language_code": "es"
+ },
+ "montaje": [
+  {
+   "corte": "A",
+   "despues_de": "libres.",
+   "hueco_original_s": 0.38,
+   "hueco_nuevo_s": 1.0
+  },
+  {
+   "corte": "B",
+   "despues_de": "red",
+   "hueco_original_s": 0.39,
+   "hueco_nuevo_s": 1.5
+  },
+  {
+   "corte": "C",
+   "despues_de": "perdió.",
+   "hueco_original_s": 0.36,
+   "hueco_nuevo_s": 2.0
+  },
+  {
+   "corte": "D",
+   "despues_de": "1764.",
+   "hueco_nuevo_s": 1.5,
+   "nota": "cola: imagen quieta, después el sello"
+  }
+ ]
+}

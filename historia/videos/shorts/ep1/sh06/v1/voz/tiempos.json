@@ -1,0 +1,179 @@
+{
+ "duracion_s": 52.77,
+ "frases": [
+  {
+   "frase": "Huancavelica, mil setecientos sesenta.",
+   "ini": 0.14,
+   "fin": 2.66,
+   "dur": 2.52,
+   "palabras": 4,
+   "sil": 13,
+   "sil_s": 5.16,
+   "pal_s": 1.59,
+   "pausa_despues": 0.68
+  },
+  {
+   "frase": "En la mina de mercurio del rey, el marino Antonio de Ulloa metió presos a sus inspectores.",
+   "ini": 3.34,
+   "fin": 8.24,
+   "dur": 4.9,
+   "palabras": 17,
+   "sil": 30,
+   "sil_s": 6.12,
+   "pal_s": 3.47,
+   "pausa_despues": 0.6
+  },
+  {
+   "frase": "Se habían aliado con los mineros para desobedecer sus órdenes.",
+   "ini": 8.84,
+   "fin": 11.88,
+   "dur": 3.04,
+   "palabras": 10,
+   "sil": 22,
+   "sil_s": 7.24,
+   "pal_s": 3.29,
+   "pausa_despues": 0.68
+  },
+  {
+   "frase": "Al año siguiente, un juez de Lima los dejó libres.",
+   "ini": 12.56,
+   "fin": 15.14,
+   "dur": 2.58,
+   "palabras": 10,
+   "sil": 16,
+   "sil_s": 6.2,
+   "pal_s": 3.88,
+   "pausa_despues": 1.26
+  },
+  {
+   "frase": "Según Ulloa, el cargo de gobernador llevaba un soborno de costumbre:",
+   "ini": 16.4,
+   "fin": 19.94,
+   "dur": 3.54,
+   "palabras": 11,
+   "sil": 23,
+   "sil_s": 6.5,
+   "pal_s": 3.11,
+   "pausa_despues": 0.42
+  },
+  {
+   "frase": "diez mil pesos para el virrey.",
+   "ini": 20.36,
+   "fin": 21.96,
+   "dur": 1.6,
+   "palabras": 6,
+   "sil": 9,
+   "sil_s": 5.62,
+   "pal_s": 3.75,
+   "pausa_despues": 0.66
+  },
+  {
+   "frase": "Él se negó a pagarlo.",
+   "ini": 22.62,
+   "fin": 23.86,
+   "dur": 1.24,
+   "palabras": 5,
+   "sil": 8,
+   "sil_s": 6.45,
+   "pal_s": 4.03,
+   "pausa_despues": 0.66
+  },
+  {
+   "frase": "La red de sus enemigos subía más alto:",
+   "ini": 24.52,
+   "fin": 26.48,
+   "dur": 1.96,
+   "palabras": 8,
+   "sil": 13,
+   "sil_s": 6.63,
+   "pal_s": 4.08,
+   "pausa_despues": 0.32
+  },
+  {
+   "frase": "hasta varios jueces de Lima y el virrey.",
+   "ini": 26.8,
+   "fin": 28.96,
+   "dur": 2.16,
+   "palabras": 8,
+   "sil": 13,
+   "sil_s": 6.02,
+   "pal_s": 3.7,
+   "pausa_despues": 0.62
+  },
+  {
+   "frase": "Los primeros fallos le dieron la razón a Ulloa.",
+   "ini": 29.58,
+   "fin": 31.68,
+   "dur": 2.1,
+   "palabras": 9,
+   "sil": 15,
+   "sil_s": 7.14,
+   "pal_s": 4.29,
+   "pausa_despues": 0.56
+  },
+  {
+   "frase": "Pero el virrey y un fiscal lo acusaron a él de los mismos delitos que había denunciado.",
+   "ini": 32.24,
+   "fin": 36.7,
+   "dur": 4.46,
+   "palabras": 17,
+   "sil": 30,
+   "sil_s": 6.73,
+   "pal_s": 3.81,
+   "pausa_despues": 0.56
+  },
+  {
+   "frase": "Abrieron una investigación tras otra, hasta dejarlo sin ninguna autoridad en la mina.",
+   "ini": 37.26,
+   "fin": 41.74,
+   "dur": 4.48,
+   "palabras": 13,
+   "sil": 30,
+   "sil_s": 6.7,
+   "pal_s": 2.9,
+   "pausa_despues": 0.6
+  },
+  {
+   "frase": "Ulloa se enfrentó a esa red…",
+   "ini": 42.34,
+   "fin": 43.88,
+   "dur": 1.54,
+   "palabras": 6,
+   "sil": 10,
+   "sil_s": 6.49,
+   "pal_s": 3.9,
+   "pausa_despues": 1.56
+  },
+  {
+   "frase": "y perdió.",
+   "ini": 45.44,
+   "fin": 45.9,
+   "dur": 0.46,
+   "palabras": 2,
+   "sil": 3,
+   "sil_s": 6.52,
+   "pal_s": 4.35,
+   "pausa_despues": 2.3
+  },
+  {
+   "frase": "Tuvo que dejar el Perú en mil setecientos sesenta y cuatro.",
+   "ini": 48.2,
+   "fin": 51.22,
+   "dur": 3.02,
+   "palabras": 11,
+   "sil": 20,
+   "sil_s": 6.62,
+   "pal_s": 3.64,
+   "pausa_despues": 1.55
+  }
+ ],
+ "golpe": {
+  "golpe_sil_s": 6.52,
+  "resto_sil_s": 6.44,
+  "acel_sil_pct": 1.3,
+  "golpe_pal_s": 4.35,
+  "resto_pal_s": 3.45,
+  "acel_pal_pct": 26.1
+ },
+ "nota": "tiempos de ElevenLabs Scribe (±0,05 s); sílabas = núcleos vocálicos dichos"
+}
