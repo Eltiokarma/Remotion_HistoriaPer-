@@ -4132,14 +4132,14 @@
       "fase": "e2",
       "titulo": "Ep. 3 fusionado · V0b: las sillas y el guion fusionado v1",
       "entregable": "historia/videos/003-la-deuda-defraudada/guion-fusion-v1.md y flujo/vueltas/V0b-episodio/ (notas de Texto, Escribano —cotejo y fe por acto—, Enseñar en dos rondas, Plataforma, Imagen, Pantalla y Sonido; decisión de Dirección con el acto piloto III).",
-      "estado": "en_curso",
+      "estado": "hecho",
       "depende_de": [
         "ep3-fusion-v0"
       ],
       "prevista": null,
       "real": {
         "inicio": "2026-12-11",
-        "fin": null
+        "fin": "2026-12-11"
       },
       "bloqueo": null,
       "evidencia": [
@@ -4152,7 +4152,7 @@
         "render_s": null,
         "maquina": null
       },
-      "nota": "Guion de 2421 palabras; lectura estimada 18:36–19:17 sin voz. Falta el cotejo del Escribano sobre las frases de la cuarta nota. Siguiente: V1 (tira) y V2 (acto piloto III con voz de trabajo para que Gerson lo oiga). Sin merge a main sin Gerson."
+      "nota": "Cerrada por Dirección con fe del Escribano en los cinco actos. Guion de 2427 palabras, ≈ 19:20 estimado sin voz. Siguiente: V1 (tira) y V2 (acto piloto III con voz de trabajo para que Gerson lo oiga). Sin merge a main sin Gerson."
     }
   ]
 }

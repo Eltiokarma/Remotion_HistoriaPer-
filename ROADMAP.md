@@ -12,7 +12,7 @@ Actualizado: **2026-12-11**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **113** · 🔄 en curso: **17** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **114** · 🔄 en curso: **16** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -170,9 +170,10 @@ gantt
   Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md) riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones :done, e2nivelep1, 2026-12-05, 1d
   Vista previa del Ep. 2 con la música v4 (720p, menos de 50 MB) :done, e2vistam4, 2026-12-05, 2d
   Ep. 3 fusionado (Ep. 3 v7 + Ep. 4 v3, ≈ 20 min) · V0 de Dirección actos, cortes, curva y biblia :done, ep3fusionv0, 2026-12-11, 1d
+  Ep. 3 fusionado · V0b las sillas y el guion fusionado v1 :done, ep3fusionv0b, 2026-12-11, 1d
 ```
 
-Sin fecha (33): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `ep3-fusion-v0b` (🔄 en curso).
+Sin fecha (32): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
 
 ## Tareas
 
@@ -1156,12 +1157,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Gerson pasó la puerta V0 el 2026-12-11 (mensaje desde otra sesión): cortes aprobados mientras mantenga coherencia, palabra «los consolidados», carpeta 003 (004 historial), Dreyfus = Ep. 4. Rama claude/lucid-turing-14usf1, sin fusionar a main.
   - Evidencia: [flujo/biblia.md](historia/videos/003-la-deuda-defraudada/flujo/biblia.md) · [V0-episodio/decision.md](historia/videos/003-la-deuda-defraudada/flujo/vueltas/V0-episodio/decision.md)
-- [ ] **Ep. 3 fusionado · V0b: las sillas y el guion fusionado v1** `ep3-fusion-v0b` — 🔄 en curso
+- [x] **Ep. 3 fusionado · V0b: las sillas y el guion fusionado v1** `ep3-fusion-v0b` — ✅ hecho
   - Entregable: historia/videos/003-la-deuda-defraudada/guion-fusion-v1.md y flujo/vueltas/V0b-episodio/ (notas de Texto, Escribano —cotejo y fe por acto—, Enseñar en dos rondas, Plataforma, Imagen, Pantalla y Sonido; decisión de Dirección con el acto piloto III).
   - Depende de: `ep3-fusion-v0`
-  - Prevista: — · Real: 2026-12-11 → …
+  - Prevista: — · Real: 2026-12-11
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Guion de 2421 palabras; lectura estimada 18:36–19:17 sin voz. Falta el cotejo del Escribano sobre las frases de la cuarta nota. Siguiente: V1 (tira) y V2 (acto piloto III con voz de trabajo para que Gerson lo oiga). Sin merge a main sin Gerson.
+  - Nota: Cerrada por Dirección con fe del Escribano en los cinco actos. Guion de 2427 palabras, ≈ 19:20 estimado sin voz. Siguiente: V1 (tira) y V2 (acto piloto III con voz de trabajo para que Gerson lo oiga). Sin merge a main sin Gerson.
   - Evidencia: [003-la-deuda-defraudada/guion-fusion-v1.md](historia/videos/003-la-deuda-defraudada/guion-fusion-v1.md) · [V0b-episodio/decision.md](historia/videos/003-la-deuda-defraudada/flujo/vueltas/V0b-episodio/decision.md)
 
 ## Máquinas

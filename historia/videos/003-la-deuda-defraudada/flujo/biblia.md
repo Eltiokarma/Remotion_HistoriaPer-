@@ -15,7 +15,7 @@ nuevos las escribe Texto en la V0b (ver «Siguiente encargo»).
 
 - **Vuelta actual:** V0b · episodio, **cerrada por Dirección** el 2026-12-11 (`vueltas/V0b-episodio/decision.md`): las nueve
   notas, la fe por acto (I–IV fe; V con dos ajustes medios, aplicados en la última pasada de Texto) y el guion
-  [`../guion-fusion-v1.md`](../guion-fusion-v1.md) (≈ 2412 palabras, 18:36–19:13 de voz).
+  [`../guion-fusion-v1.md`](../guion-fusion-v1.md) (2427 palabras, ≈ 19:20 estimado; fe en los cinco actos).
 - **Siguiente encargo:** V1 (tira del episodio) y V2 con el **acto piloto III** (s07–s09) con voz de trabajo, para que Gerson lo
   oiga: s01 + acto III, y aparte los dos silencios uno tras otro.
 - **Bloqueado por:** —

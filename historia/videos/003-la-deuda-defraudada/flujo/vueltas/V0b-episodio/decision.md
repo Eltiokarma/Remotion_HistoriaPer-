@@ -40,3 +40,9 @@ generar) y B (Londres y las fragatas), este último solo con visto bueno de Gers
 - **¿El título promete las dos mitades?** Sí: el título A de Plataforma («Inflada en Lima, lavada en Londres»). **Pasa.**
 - **Siguiente encargo:** V1 (tira del episodio) y V2 (acto piloto III con voz de trabajo), para que Gerson **lo oiga**.
 - **Para Gerson:** la escucha de s01 + acto III; las preguntas de `../../biblia.md` «Pendientes de Gerson».
+
+## Cierre (2026-12-11)
+
+Texto aplicó la cuarta y la quinta nota. El Escribano cotejó las frases nuevas (`escribano-fe.md` §11) y la media de s09 quedó
+resuelta con su frase textual. **Fe en los cinco actos.** Guion: 2427 palabras, ≈ 19:20 estimado (19:30 con la tarjeta), bajo el
+techo de 2500. Los cuatro «Pasa con condición» de arriba quedan en **Pasa**. La V0b se cierra; sigue V1 (tira) y V2 (acto piloto III).
