@@ -40,8 +40,6 @@
 
 ## 4. El artefacto compartido
 
-Hacen falta dos cosas, y nada más:
-
 - **Biblia del short** (una página, fija tras la puerta 0): la intención como relación verificable, las reglas observables y lo que
   no se puede perder.
 - **Tablero = una línea de tiempo única** (`tablero.json`, del que se genera la hoja y el animatic). Lleva una fila por beat y estas
@@ -71,13 +69,12 @@ propongo cambiarla por «no se genera la voz **definitiva** antes de la puerta 3
 
 ## 6. Cuándo ve Karma qué
 
-1. **Vuelta 0**, 2 minutos: la biblia y la hoja de miniaturas. Es lo más barato de cambiar.
-2. **Vuelta 1**: el animatic de miniaturas, con la pregunta «¿se entiende qué pasa y dónde está el golpe?». Es la puerta que faltó
-   en el S6.
+1. **Vuelta 0**: la biblia y las miniaturas (2 minutos; lo más barato de cambiar).
+2. **Vuelta 1**: el animatic de miniaturas. «¿Se entiende qué pasa y dónde está el golpe?» Es la puerta que faltó en el S6.
 3. **Vuelta 2**: los style frames a tamaño real del celular.
 4. **Vuelta 4**: la muestra.
 
 Antes de Karma, cada pieza pasa la prueba a 128 px en grises y, desde la vuelta 1, la pregunta a otra persona: «¿qué pasó?».
 
-**Declaro impactos:** Texto (el guion queda abierto hasta la vuelta 3), Sonido (voz borrador en la vuelta 1), Dirección (decide al
-cierre de cada vuelta), Plataforma y Enseñar (revisan el animatic de la vuelta 1, no el texto suelto).
+**Impactos:** Texto (guion abierto hasta la vuelta 3), Sonido (voz borrador), Dirección (decide cada cierre), Plataforma y Enseñar
+(revisan el animatic, no el texto suelto).
