@@ -1051,7 +1051,8 @@
    "entra": "corte",
    "beats": {
     "b0": 0.84,
-    "b1": 8.12
+    "b1": 8.12,
+    "nota": 9.58
    },
    "props": {
     "barras": [
@@ -1069,7 +1070,8 @@
      }
     ],
     "max": 3.4,
-    "fuente": "Quiroz, cuadro 1.2, p. 125"
+    "fuente": "Quiroz, cuadro 1.2, p. 125",
+    "nota": "≈ 6 DE CADA 10"
    }
   },
   {
@@ -1079,7 +1081,8 @@
    "entra": "barrido",
    "beats": {
     "b0": 1.2,
-    "b1": 7.67
+    "b1": 7.67,
+    "nota": 9.43
    },
    "props": {
     "barras": [
@@ -1097,7 +1100,8 @@
      }
     ],
     "max": 48,
-    "fuente": "Quiroz, cuadro 1.2, p. 125 · PBI estimado (nota a)"
+    "fuente": "Quiroz, cuadro 1.2, p. 125 · PBI estimado (nota a)",
+    "nota": "4 DE CADA 100"
    }
   },
   {
@@ -1115,15 +1119,18 @@
     "barras": [
      {
       "etiqueta": "PBI ESTIMADO",
-      "valor": 48
+      "valor": 48,
+      "color": "tinta"
      },
      {
       "etiqueta": "GASTO",
-      "valor": 3.4
+      "valor": 3.4,
+      "color": "tinta"
      },
      {
       "etiqueta": "DESVIADO",
-      "valor": 2.0
+      "valor": 2.0,
+      "color": "ocre"
      }
     ],
     "max": 48

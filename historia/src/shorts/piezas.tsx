@@ -327,7 +327,7 @@ export const Ruta: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =>
       {lugar(pa, A, tramo(t, 0, 0.5), true)}
       {lugar(pb, B, tramo(t, Math.max(0, sale - 0.3), 0.6), true)}
       {props.etiqueta ? (
-        <div style={{ position: 'absolute', left: ZONA.x0, top: 700, width: 440, opacity: tramo(t, sale + 0.4, 0.5) }}>
+        <div style={{ position: 'absolute', left: ZONA.x0, top: 700, width: 440, opacity: tramo(t, b(beats, 'etiqueta', sale + 0.4), 0.4) }}>
           <Rotulo texto={str(props.etiqueta)} color={color} size={30} />
         </div>
       ) : null}
@@ -439,7 +439,7 @@ export const Palabra: React.FC<PropsPieza> = ({ t, props, paleta, dura }) => {
 // ---------------------------------------------------------------- comparación de dos barras
 /**
  * Dos barras horizontales que crecen con su beat (`izq`, `der`) para comparar dos cantidades de la misma base (§8: nunca
- * dos bases distintas juntas). props: barras [{etiqueta, valor, texto, color}], max, unidad
+ * dos bases distintas juntas). props: barras [{etiqueta, valor, texto, color}], max, titulo, nota (entra en el beat `nota`)
  */
 export const Barras: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) => {
   const barras = lista<{ etiqueta: string; valor: number; texto?: string; color?: string }>(props.barras);
@@ -447,19 +447,24 @@ export const Barras: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) 
   const sale = tramo(t, dura - 0.25, 0.25);
   const ancho = ZONA.x1 - ZONA.x0;
   return (
-    <div style={{ position: 'absolute', left: ZONA.x0, width: ancho, top: 440, opacity: 1 - sale, display: 'flex', flexDirection: 'column', gap: 70 }}>
+    <div style={{ position: 'absolute', left: ZONA.x0, width: ancho, top: 400, opacity: 1 - sale, display: 'flex', flexDirection: 'column', gap: 44 }}>
       {props.titulo ? <Rotulo texto={str(props.titulo)} color={alfa(paleta.papel, 0.75)} /> : null}
       {barras.map((x, i) => {
         const k = tramo(t, b(beats, `b${i}`, 0.3 + i * 1.2), 1.1, 'pesado');
         const col = tinta(paleta, x.color, i === 0 ? 'verde' : 'ocre');
         return (
           <div key={i} style={{ opacity: tramo(t, b(beats, `b${i}`, 0.3 + i * 1.2) - 0.2, 0.3) }}>
-            <div style={{ fontFamily: fuente.libro, fontSize: 46, color: paleta.papel, marginBottom: 16 }}>{x.etiqueta}</div>
+            <div style={{ fontFamily: fuente.libro, fontSize: 42, color: paleta.papel, marginBottom: 10 }}>{x.etiqueta}</div>
             <div style={{ height: 96, width: (ancho * x.valor * k) / max, background: col, boxShadow: sombra(0.4) }} />
-            <div style={{ fontFamily: fuente.titulo, fontWeight: 800, fontSize: 80, color: col, marginTop: 14 }}>{x.texto ?? ''}</div>
+            <div style={{ fontFamily: fuente.titulo, fontWeight: 800, fontSize: 72, color: col, marginTop: 8 }}>{x.texto ?? ''}</div>
           </div>
         );
       })}
+      {props.nota ? (
+        <div style={{ fontFamily: fuente.mono, fontSize: 40, letterSpacing: '0.08em', color: paleta.ocre, opacity: tramo(t, b(beats, 'nota', b(beats, `b${barras.length - 1}`, 1.5) + 0.6), 0.35, 'ligero') }}>
+          {str(props.nota)}
+        </div>
+      ) : null}
     </div>
   );
 };
