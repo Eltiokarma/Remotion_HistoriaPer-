@@ -167,6 +167,7 @@ def construir(carpeta: Path) -> dict:
         d, h = ref(p["desde"]), ref(p.get("hasta", "fin"))
         beats = {k: round(ref(v) - d, 3) for k, v in p.get("beats", {}).items()}
         planos.append({"tipo": p["tipo"], "desde": round(d, 3), "hasta": round(h, 3), "entra": p.get("entra", "funde"),
+                       **({"oculta_subtitulos": p["oculta_subtitulos"]} if "oculta_subtitulos" in p else {}),
                        **({"peso": p["peso"]} if "peso" in p else {}), "beats": beats, "props": p.get("props", {})})
     planos.sort(key=lambda p: p["desde"])
     # huecos sin plano y solapes largos: se avisan (un plano tapa al anterior desde que entra)
@@ -208,12 +209,15 @@ def construir(carpeta: Path) -> dict:
         musica.append({"src": src, "en": round(en, 3), "hasta": round(hasta, 3), "recorte_desde": float(m.get("recorte_desde", 0)),
                        "nivel_db": float(m.get("nivel_db", -12)), "duck_db": float(m.get("duck_db", -10))})
 
-    sfx = [{"nombre": s["nombre"], "en": round(ref(s["en"]), 3), "db": float(s.get("db", -8))} for s in f.get("sfx", [])]
+    sfx = [{"nombre": s["nombre"], "en": round(ref(s["en"]), 3), "db": float(s.get("db", -8)),
+            **({"dura": float(s["dura"])} if "dura" in s else {})} for s in f.get("sfx", [])]
+    ambientes = [{"nombre": a["nombre"], "en": round(ref(a.get("desde", 0)), 3), "hasta": round(ref(a.get("hasta", "fin")), 3),
+                  "db": float(a.get("db", -32)), "en_silencio": bool(a.get("en_silencio", True))} for a in f.get("ambientes", [])]
     silencios = [{"desde": round(ref(s["desde"]), 3), "hasta": round(ref(s["hasta"]), 3)} for s in f.get("silencios", [])]
 
     return {"id": f["id"], "titulo": f["titulo"], "serie": f.get("serie", "Historia de la corrupción"), "episodio": f["episodio"],
             "fps": 30, "ancho": 1080, "alto": 1920, "duracion_s": total, "paleta": {**PALETA, **f.get("paleta", {})},
-            "voz": voz, "musica": musica, "sfx": sfx, "silencios": silencios, "subtitulos": subs, "planos": planos}
+            "voz": voz, "musica": musica, "sfx": sfx, "ambientes": ambientes, "silencios": silencios, "subtitulos": subs, "planos": planos}
 
 
 def registro():

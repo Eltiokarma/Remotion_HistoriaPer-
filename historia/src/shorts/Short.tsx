@@ -2,7 +2,7 @@ import { AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame, useVid
 import { mix, tramo } from '../direction/anim';
 import { alfa } from '../estilo/color';
 import { fuente } from '../estilo/fuentes';
-import { sfx as rutaSfx, textura } from '../estilo/recursos';
+import { ambiente as rutaAmbiente, sfx as rutaSfx, textura } from '../estilo/recursos';
 import { PIEZAS } from './piezas';
 import { Subtitulos } from './Subtitulos';
 import { ZONA, type PlanoShort, type ShortData } from './tipos';
@@ -87,7 +87,10 @@ export const Short: React.FC<{ data: ShortData }> = ({ data }) => {
       {data.planos.map((p, i) => (t >= p.desde && t < p.hasta ? <Plano key={i} plano={p} t={t} data={data} i={i} /> : null))}
       {data.planos.map((p, i) => (p.entra === 'barrido' ? <Barrido key={`b${i}`} t={t} desde={p.desde} color={data.paleta.ocre} /> : null))}
 
-      <Subtitulos t={t} palabras={data.subtitulos} paleta={data.paleta} />
+      {/* en portada, palabra clave y citas largas la gráfica ya dice el texto: sin subtítulos (redundancia) */}
+      {data.planos.some((p) => t >= p.desde && t < p.hasta && (p.oculta_subtitulos ?? (p.tipo === 'portada' || p.tipo === 'palabra'))) ? null : (
+        <Subtitulos t={t} palabras={data.subtitulos} paleta={data.paleta} />
+      )}
 
       {/* voz: cada tramo de toma en su lugar */}
       {data.voz.map((v, i) => {
@@ -116,11 +119,29 @@ export const Short: React.FC<{ data: ShortData }> = ({ data }) => {
         );
       })}
 
-      {data.sfx.map((s, i) => (
-        <Sequence key={`s${i}`} from={Math.max(0, Math.round(s.en * fps))} layout="none" name={`sfx ${s.nombre}`}>
-          <Audio src={rutaSfx(s.nombre)} volume={db(s.db)} />
-        </Sequence>
-      ))}
+      {data.sfx.map((s, i) => {
+        const desde = Math.max(0, Math.round(s.en * fps));
+        const largo = Math.max(2, Math.min(durationInFrames - desde, s.dura ? Math.round(s.dura * fps) : durationInFrames));
+        return (
+          <Sequence key={`s${i}`} from={desde} durationInFrames={largo} layout="none" name={`sfx ${s.nombre}`}>
+            <Audio src={rutaSfx(s.nombre)} volume={(f) => db(s.db) * Math.max(0, Math.min(1, f / 2, (largo - f) / 6))} />
+          </Sequence>
+        );
+      })}
+
+      {(data.ambientes ?? []).map((a, i) => {
+        const desde = Math.round(a.en * fps);
+        const largo = Math.max(1, Math.round((Math.min(a.hasta, total) - a.en) * fps));
+        return (
+          <Sequence key={`a${i}`} from={desde} durationInFrames={largo} layout="none" name={`ambiente ${a.nombre}`}>
+            <Audio src={rutaAmbiente(a.nombre)} loop volume={(f) => {
+              const s = a.en + f / fps;
+              const bordes = Math.min(1, f / 15, (largo - f) / 15);
+              return Math.max(0, db(a.db) * bordes * (a.en_silencio ? 1 : callado(s)) * (1 - (1 - db(-8)) * habla(s)));
+            }} />
+          </Sequence>
+        );
+      })}
     </AbsoluteFill>
   );
 };

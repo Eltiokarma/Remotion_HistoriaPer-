@@ -23,6 +23,12 @@ const tinta = (p: PaletaShort, nombre: unknown, d: keyof PaletaShort = 'papel') 
   const k = (str(nombre, d) === 'tinta' ? 'papel' : str(nombre, d)) as keyof PaletaShort;
   return p[k] ?? p[d];
 };
+/** Número a la peruana: coma decimal, miles con espacio fino; un año (`anio`) no se agrupa. */
+const formato = (v: number, dec: number, anio = false): string => {
+  const [ent, fr] = Math.abs(v).toFixed(dec).split('.');
+  const miles = anio || ent.length <= 4 ? ent : ent.replace(/\B(?=(\d{3})+(?!\d))/g, '\u2009');
+  return (v < 0 ? '−' : '') + miles + (fr ? ',' + fr : '');
+};
 const sombra = (a = 0.6) => `0 18px 50px ${alfa('#000000', a)}`;
 
 /** Una hoja de papel con su textura, como tarjeta del expediente. */
@@ -44,11 +50,11 @@ const Rotulo: React.FC<{ texto: string; color: string; size?: number; style?: Re
  * El primer cuadro del short: en el feed se ve antes de que suene nada. Una frase grande, corta, que abre la pregunta.
  * props: texto, sobre (línea chica arriba), acento (palabra del texto que va en rojo de corrector, subrayada).
  */
-export const Portada: React.FC<PropsPieza> = ({ t, props, paleta, dura }) => {
+export const Portada: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) => {
   const texto = str(props.texto);
   const acento = str(props.acento);
   const sale = tramo(t, dura - 0.3, 0.3, 'natural');
-  const sub = tramo(t, 0.15, 0.5, 'solemne');
+  const sub = tramo(t, b(beats, 'acento', 0.15), 0.5, 'solemne');
   const partes = acento && texto.includes(acento) ? texto.split(acento) : [texto];
   return (
     <div style={{ position: 'absolute', inset: 0, opacity: 1 - sale }}>
@@ -71,19 +77,22 @@ export const Portada: React.FC<PropsPieza> = ({ t, props, paleta, dura }) => {
 
 // ---------------------------------------------------------------- ficha (lugar y fecha)
 /** La ficha a máquina de la serie (§1.3): lugar y fecha que se escriben letra por letra; abajo, el dato chico. props: lineas[], nota */
-export const Ficha: React.FC<PropsPieza> = ({ t, props, paleta, dura }) => {
+export const Ficha: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) => {
   const lineas = lista<string>(props.lineas);
   const sale = tramo(t, dura - 0.25, 0.25);
   let acumulado = 0.15;
+  // cada línea cabe en el ancho útil (860 px): la monoespaciada ocupa ≈ 0,6 em por letra más el espaciado y el cuadrito
+  const cabe = (texto: string, base: number) => Math.min(base, Math.floor(780 / ((texto.length + 1) * 0.74)));
   return (
     <div style={{ position: 'absolute', left: ZONA.x0, top: 560, display: 'flex', flexDirection: 'column', gap: 46, opacity: 1 - sale }}>
       {lineas.map((l, i) => {
-        const desde = acumulado;
-        acumulado += l.length / 16 + 0.25;
-        return <FichaMaquina key={i} texto={l} t={t - desde} color={paleta.papel} acento={paleta.rojo} size={i === 0 ? 62 : 46} cps={16} />;
+        // con beats `l0`, `l1`…, cada línea se escribe cuando la voz la nombra (la ficha acumula en un solo plano)
+        const desde = typeof beats[`l${i}`] === 'number' ? beats[`l${i}`] : acumulado;
+        acumulado = desde + l.length / 18 + 0.25;
+        return <FichaMaquina key={i} texto={l} t={t - desde} color={paleta.papel} acento={paleta.rojo} size={cabe(l, i === 0 ? 62 : 46)} cps={18} />;
       })}
       {props.nota ? (
-        <div style={{ opacity: tramo(t, acumulado, 0.5), marginLeft: 62 }}>
+        <div style={{ opacity: tramo(t, b(beats, 'nota', acumulado), 0.5), marginLeft: 62, maxWidth: 780 }}>
           <Rotulo texto={str(props.nota)} color={alfa(paleta.papel, 0.6)} size={28} />
         </div>
       ) : null}
@@ -97,23 +106,29 @@ export const Ficha: React.FC<PropsPieza> = ({ t, props, paleta, dura }) => {
  * props: de, a, decimales, prefijo, sufijo, etiqueta (arriba), sub (abajo, la traducción a algo que se imagina), color, fuente
  */
 export const Cifra: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) => {
-  const de = num(props.de, 0);
   const a = num(props.a, 100);
+  // la cifra no cuenta desde cero (P14): por defecto llega desde el 80 % y se asienta
+  const de = num(props.de, a * 0.8);
+  const anio = props.anio === true;
   const dec = num(props.decimales, 0);
   const cuenta = b(beats, 'cuenta', 0.2);
   const largo = b(beats, 'cuenta_dura', 1.4);
   const k = tramo(t, cuenta, largo, 'pesado');
   const v = mix(de, a, k);
-  const texto = v.toLocaleString('es-PE', { minimumFractionDigits: dec, maximumFractionDigits: dec }).replace(/,/g, ' ');
+  const texto = formato(v, dec, anio);
+  // nada entra antes de que la voz lo nombre (P1): número y etiqueta aparecen en su beat
+  const aparece = tramo(t, b(beats, 'etiqueta', cuenta - 0.15), 0.3, 'natural');
+  const largoTexto = (str(props.prefijo) + formato(a, dec, anio) + str(props.sufijo)).length;
+  const size = Math.min(num(props.size, 300), Math.floor(860 / (Math.max(2, largoTexto) * 0.62)));
   const color = tinta(paleta, props.color, 'ocre');
   const llega = asienta(t, cuenta + largo, 10, 9, 5);
   const sub = tramo(t, b(beats, 'sub', cuenta + largo + 0.2), 0.5, 'natural');
   const sale = tramo(t, dura - 0.25, 0.25);
   return (
-    <div style={{ position: 'absolute', left: ZONA.x0, width: ZONA.x1 - ZONA.x0, top: 430, opacity: 1 - sale }}>
-      {props.etiqueta ? <Rotulo texto={str(props.etiqueta)} color={alfa(paleta.papel, 0.75)} style={{ opacity: tramo(t, 0, 0.4) }} /> : null}
+    <div style={{ position: 'absolute', left: ZONA.x0, width: ZONA.x1 - ZONA.x0, top: 430, opacity: (1 - sale) * aparece }}>
+      {props.etiqueta ? <Rotulo texto={str(props.etiqueta)} color={alfa(paleta.papel, 0.75)} /> : null}
       <div style={{
-        fontFamily: fuente.titulo, fontWeight: 800, fontSize: num(props.size, 300), lineHeight: 1, color,
+        fontFamily: fuente.titulo, fontWeight: 800, fontSize: size, lineHeight: 1, color,
         fontVariantNumeric: 'tabular-nums', marginTop: 20, transform: `translateY(${-llega}px)`, textShadow: sombra(0.6), whiteSpace: 'nowrap',
       }}>
         <span style={{ fontSize: '0.5em', verticalAlign: '0.55em', marginRight: 10 }}>{str(props.prefijo)}</span>
@@ -142,11 +157,12 @@ export const Unidades: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura, 
   const quitadas = num(props.quitadas, 25);
   const modo = str(props.modo, 'caen');
   const filas = Math.ceil(total / cols);
-  const lado = 78;
-  const paso = 84;
+  // 10 filas de 68 px desde y = 400 terminan en 1080: la franja de subtítulos (1180–1440) queda libre
+  const lado = 62;
+  const paso = 68;
   const ancho = cols * paso;
-  const x0 = ZONA.cx - ancho / 2 + 10;
-  const y0 = 470;
+  const x0 = ZONA.cx - ancho / 2;
+  const y0 = 400;
   const llega = b(beats, 'llega', 0.1);
   const marca = b(beats, 'marca', 1.6);
   const color = tinta(paleta, props.color, 'ocre');
@@ -169,18 +185,18 @@ export const Unidades: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura, 
           const caida = esQuitada && modo === 'caen' ? tramo(t, marca + (i - (total - quitadas)) * 0.012 + r.rango(0, 0.05), 0.7, 'tenso') : 0;
           const tiñe = esQuitada && modo !== 'caen' ? tramo(t, marca + (i - (total - quitadas)) * 0.01, 0.35, 'natural') : 0;
           const x = x0 + c * paso + lado / 2 + caida * r.rango(-30, 30);
-          const y = y0 + f * paso + lado / 2 + (1 - entra) * -40 + caida * (1180 - (y0 + f * paso));
+          const y = y0 + f * paso + lado / 2 + (1 - entra) * -40 + caida * (1100 - (y0 + f * paso));
           const fill = tiñe > 0 ? mezclar(color, rojo, tiñe) : color;
           return (
             <g key={i} transform={`translate(${x}, ${y}) rotate(${caida * r.rango(-90, 90)})`} opacity={entra * (1 - caida * 0.9)}>
               <circle r={lado / 2 - 3} fill={alfa(fill, 0.92)} stroke={mezclar(fill, '#000000', 0.35)} strokeWidth={3} />
               <circle r={lado / 2 - 13} fill="none" stroke={alfa(mezclar(fill, '#ffffff', 0.4), 0.6)} strokeWidth={2} />
-              {props.simbolo ? <text y={11} textAnchor="middle" fontFamily={fuente.titulo} fontWeight={800} fontSize={32} fill={mezclar(fill, '#000000', 0.45)}>{str(props.simbolo)}</text> : null}
+              {props.simbolo ? <text y={9} textAnchor="middle" fontFamily={fuente.titulo} fontWeight={800} fontSize={26} fill={mezclar(fill, '#000000', 0.45)}>{str(props.simbolo)}</text> : null}
             </g>
           );
         })}
       </svg>
-      <div style={{ position: 'absolute', left: x0, top: y0 + filas * paso + 30, width: ancho, display: 'flex', justifyContent: 'space-between', opacity: leyenda }}>
+      <div style={{ position: 'absolute', left: x0, top: y0 + filas * paso + 16, width: ancho, display: 'flex', justifyContent: 'space-between', opacity: leyenda }}>
         {props.etiqueta_quedan ? <Rotulo texto={str(props.etiqueta_quedan)} color={color} size={32} /> : <span />}
         {props.etiqueta_quitadas ? <Rotulo texto={str(props.etiqueta_quitadas)} color={rojo} size={32} /> : null}
       </div>
@@ -199,7 +215,8 @@ export const Linea: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =
   if (!hitos.length) return null;
   const escala = num(props.escala, 0);
   const anios = hitos.map((h) => num(Number(h.anio), 0));
-  const ys = hitos.map((_, i) => (escala ? (anios[i] - anios[0]) * escala : i * 360));
+  const ys: number[] = [];
+  hitos.forEach((_, i) => ys.push(i === 0 ? 0 : ys[i - 1] + Math.max(300, escala ? (anios[i] - anios[i - 1]) * escala : 360)));
   const xLinea = 250;
   const activo = hitos.reduce((acc, _, i) => (t >= b(beats, `h${i}`, i * 2) ? i : acc), -1);
   // desplazamiento: interpola entre hitos con el peso solemne, durante 0,9 s desde cada beat
@@ -213,7 +230,7 @@ export const Linea: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =
   const largo = ys[ys.length - 1];
   const recorrido = yBase + desplaza; // la línea encendida llega hasta el hito actual
   return (
-    <div style={{ position: 'absolute', inset: 0, opacity: (1 - sale) * tramo(t, 0, 0.3) }}>
+    <div style={{ position: 'absolute', inset: 0, opacity: (1 - sale) * tramo(t, 0, 0.3), clipPath: `inset(${ZONA.y0 - 20}px 0 ${1920 - ZONA.y1 - 10}px 0)` }}>
       <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
         <line x1={xLinea} x2={xLinea} y1={yBase - 400} y2={yBase + largo + 400} stroke={alfa(paleta.papel, 0.25)} strokeWidth={4} strokeDasharray="4 14" />
         <line x1={xLinea} x2={xLinea} y1={yBase - 400} y2={recorrido} stroke={paleta.ocre} strokeWidth={6} />
@@ -222,7 +239,7 @@ export const Linea: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =
           const pasado = i < activo ? 0.45 : 1;
           const col = tinta(paleta, h.color, 'ocre');
           return (
-            <g key={i} transform={`translate(${xLinea}, ${yBase + ys[i]})`} opacity={mix(0.35, 1, on) * pasado}>
+            <g key={i} transform={`translate(${xLinea}, ${yBase + ys[i]})`} opacity={on * pasado}>
               <circle r={mix(10, 20, on)} fill={on > 0.01 ? col : paleta.fondo} stroke={col} strokeWidth={5} />
             </g>
           );
@@ -232,7 +249,7 @@ export const Linea: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =
         const on = tramo(t, b(beats, `h${i}`, i * 2), 0.5, 'natural');
         const pasado = i < activo ? 0.45 : 1;
         return (
-          <div key={i} style={{ position: 'absolute', left: xLinea + 60, top: yBase + ys[i] - 70, width: 600, opacity: mix(0.25, 1, on) * pasado, transform: `translateX(${(1 - on) * 24}px)` }}>
+          <div key={i} style={{ position: 'absolute', left: xLinea + 60, top: yBase + ys[i] - 70, width: 600, opacity: on * pasado, transform: `translateX(${(1 - on) * 24}px)` }}>
             <div style={{ fontFamily: fuente.titulo, fontWeight: 800, fontSize: 96, lineHeight: 1, color: tinta(paleta, h.color, 'ocre') }}>{str(h.anio)}</div>
             {h.texto ? <div style={{ fontFamily: fuente.libro, fontSize: 44, lineHeight: 1.15, color: paleta.papel, marginTop: 12 }}>{h.texto}</div> : null}
           </div>
@@ -297,6 +314,8 @@ export const Ruta: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =>
                 <path d="M -2 -2 L -2 -62 L 32 -8 Z" fill={paleta.papel} opacity={0.9} />
                 <path d="M -6 -4 L -6 -50 L -34 -6 Z" fill={paleta.papel} opacity={0.75} />
               </g>
+            ) : objeto === 'gota' ? (
+              <g><ellipse rx={20} ry={24} fill="#cfd3d6" stroke="#7d8488" strokeWidth={3} /><ellipse cx={-6} cy={-8} rx={6} ry={8} fill="#ffffff" opacity={0.7} /></g>
             ) : objeto === 'moneda' ? (
               <circle r={26} fill={color} stroke={mezclar(color, '#000000', 0.4)} strokeWidth={4} />
             ) : (
@@ -382,6 +401,9 @@ export const Cita: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =>
   const sub = tramo(t, b(beats, 'subraya', 1.2), 0.6, 'natural');
   const sale = tramo(t, dura - 0.25, 0.25);
   const partes = marca && texto.includes(marca) ? texto.split(marca) : [texto];
+  // `resto`: el final de la cita, que entra solo cuando la voz lo dice (no se destripa el giro)
+  const resto = str(props.resto);
+  const vResto = tramo(t, b(beats, 'resto', 99), 0.5, 'solemne');
   return (
     <div style={{ position: 'absolute', left: ZONA.x0, width: ZONA.x1 - ZONA.x0, top: 470, opacity: entra * (1 - sale), transform: `translateY(${(1 - entra) * 20}px)` }}>
       <div style={{ fontFamily: fuente.titulo, fontSize: 200, lineHeight: 0.6, color: paleta.ocre, height: 90 }}>“</div>
@@ -391,6 +413,7 @@ export const Cita: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) =>
           <span style={{ backgroundImage: `linear-gradient(${paleta.rojo}, ${paleta.rojo})`, backgroundRepeat: 'no-repeat', backgroundPosition: '0 92%', backgroundSize: `${sub * 100}% 8px` }}>{marca}</span>
         ) : null}
         {partes[1] ?? ''}
+        {resto ? <span style={{ opacity: vResto }}> {resto}</span> : null}
       </div>
       {props.fuente ? <Rotulo texto={str(props.fuente)} color={alfa(paleta.papel, 0.55)} size={26} style={{ marginTop: 40 }} /> : null}
     </div>
@@ -449,7 +472,7 @@ export const Barras: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) 
 export const Cadena: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) => {
   const pasos = lista<string>(props.pasos);
   const sale = tramo(t, dura - 0.25, 0.25);
-  const alto = Math.min(190, 760 / Math.max(1, pasos.length));
+  const alto = Math.min(190, 680 / Math.max(1, pasos.length));
   const activo = pasos.reduce((acc, _, i) => (t >= b(beats, `p${i}`, i * 1.5) ? i : acc), -1);
   return (
     <div style={{ position: 'absolute', left: ZONA.x0, width: ZONA.x1 - ZONA.x0, top: 360, opacity: 1 - sale }}>
@@ -500,7 +523,7 @@ export const Lamina: React.FC<PropsPieza> = ({ t, props, paleta, dura }) => {
  */
 export const Final: React.FC<PropsPieza> = ({ t, props, paleta }) => {
   const caps = lista<string>(props.capitulos);
-  const actual = num(props.actual, 0);
+  const actual = typeof props.actual === 'string' ? caps.indexOf(props.actual) : num(props.actual, -1);
   const entra = tramo(t, 0, 0.6, 'solemne');
   return (
     <div style={{ position: 'absolute', left: ZONA.x0, width: ZONA.x1 - ZONA.x0, top: 470, opacity: entra }}>
@@ -516,7 +539,7 @@ export const Final: React.FC<PropsPieza> = ({ t, props, paleta }) => {
             return (
               <div key={i} style={{ flex: 1, opacity: on }}>
                 <div style={{ height: 10, background: es ? paleta.ocre : alfa(paleta.papel, 0.25) }} />
-                <div style={{ fontFamily: fuente.mono, fontSize: 20, color: es ? paleta.ocre : alfa(paleta.papel, 0.45), marginTop: 10, letterSpacing: '0.08em' }}>{c}</div>
+                <div style={{ fontFamily: fuente.mono, fontSize: 26, color: es ? paleta.ocre : alfa(paleta.papel, 0.45), marginTop: 10, letterSpacing: '0.08em' }}>{c}</div>
               </div>
             );
           })}
