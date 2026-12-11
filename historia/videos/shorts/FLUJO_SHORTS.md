@@ -196,10 +196,11 @@ Karma no recibe guiones sueltos ni auditorías por silla, salvo que los pida.
 
 ## 7. Decisiones de Karma (2026-12-11)
 
-1. **La voz:** se elige entre «Joder Jolines» (`sku3dGbfu1taqEDqvHsQ`, la de los videos largos) y «Jolines Narrador»
-   (`av1odf4UIbxJzIjdpKwr`). «Narrador Historia Puno» quedó descartada el mismo día («muy robótico», Karma). Se hacen
-   **prototipos con las dos** sobre las mismas frases y Karma elige (`ep1/prototipos_voz/`). Hasta entonces, ninguna toma
-   definitiva.
+1. **La voz: «Joder Jolines» con el ajuste B** (`sku3dGbfu1taqEDqvHsQ`, `eleven_v4`, `stability 0.35`,
+   `similarity_boost 0.8`, `style 0.35`). Karma la eligió el 2026-12-11 entre los prototipos de `ep1/prototipos_voz/`.
+   Se descartaron «Narrador Historia Puno» («muy robótico») y «Jolines Narrador» (`av1odf4UIbxJzIjdpKwr`).
+   Lo que midieron los prototipos, y vale para todas las voces: el golpe sale acelerado y con poco aire antes. Por eso el
+   respiro antes del golpe se escribe en el guion.
 2. **El animatic** se renderiza siempre a 540 × 960 o menos, para que la aprobación sea rápida. Es una excepción declarada a
    `historia/CLAUDE.md` §14 (render solo con pedido): el pedido es este.
 3. **La prueba** la hace Karma, que es el único de este lado. Reemplaza a las 3 personas.

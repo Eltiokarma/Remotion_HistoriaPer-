@@ -1,5 +1,8 @@
 # Prototipos de voz para los shorts: «Joder Jolines», «Jolines Narrador» y «Narrador Historia Puno»
 
+> **Elegida por Karma el 2026-12-11: «Joder Jolines», toma B** (`stability 0.35`, `similarity_boost 0.8`, `style 0.35`,
+> `eleven_v4`). Es la voz de toda la serie de shorts. Las demás tomas quedan como referencia.
+
 Este es un encargo de Karma (2026-12-11). Pidió prototipos para elegir la voz. Lo hizo la silla de sonido, con
 `audiovision` y `audiovision-2`. No se commiteó nada con git.
 
