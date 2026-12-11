@@ -9,6 +9,7 @@ import { VideoLargo, type PropsVideo } from './templates/VideoLargo';
 import { validarVideo } from './validacion';
 import { SHORTS } from './shorts/registro';
 import { Short } from './shorts/Short';
+import { FOJAS_EP1 } from './shorts/ep1/registro';
 
 /** Valida el JSON, mide la voz de cada escena y calcula la duración total. */
 const calcular: CalculateMetadataFunction<PropsVideo> = async ({ props }) => {
@@ -47,6 +48,11 @@ export const RemotionRoot: React.FC = () => (
       {SHORTS.map((s) => (
         <Composition key={s.id} id={`short-${s.id}`} component={Short} defaultProps={{ data: s }}
           durationInFrames={Math.max(1, Math.round(s.duracion_s * s.fps))} fps={s.fps} width={s.ancho} height={s.alto} />
+      ))}
+      {/* los de foja (dirección v2 del Ep. 1): un componente por guion, piezas de tinta comunes */}
+      {FOJAS_EP1.map((s) => (
+        <Composition key={s.id} id={`short-${s.id}`} component={s.componente} defaultProps={{ data: s.data }}
+          durationInFrames={s.data.duracion_c} fps={s.data.fps} width={s.data.ancho} height={s.data.alto} />
       ))}
     </Folder>
     {/* todas las escenas reutilizables con datos de muestra, editables desde el panel de props */}
