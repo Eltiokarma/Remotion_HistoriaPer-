@@ -80,6 +80,33 @@ def vecinas(toma: str) -> tuple[float, float]:
     return max(0.0, min(PAD, antes - 0.02)), max(0.0, min(PAD, despues - 0.02))
 
 
+def limites_medidos(toma: str) -> tuple[float, float] | None:
+    """Dónde empieza y termina de verdad la frase según whisper (el banco puede estar corrido: en ep2·s06·f12 empezaba
+    dentro de «Gibbs», la última palabra de la frase anterior). Devuelve (desde, hasta) en el tiempo de la escena."""
+    b = BANCO[toma]
+    medidas = palabras_de(b["video"])
+    if not medidas or b["escena"] not in medidas:
+        return None
+    todas = medidas[b["escena"]]
+    texto = [norm(w) for w in b["texto"].split()]
+    ws = [w for w in todas if b["desde"] - 0.6 <= (w["d"] + w["h"]) / 2 <= b["hasta"] + 0.6]
+    m = [norm(w["p"]) for w in ws]
+    sm = difflib.SequenceMatcher(a=texto, b=m, autojunk=False)
+    iguales = [blk for blk in sm.get_matching_blocks() if blk.size]
+    if not iguales:
+        return None
+    w0 = ws[iguales[0].b]
+    w1 = ws[iguales[-1].b + iguales[-1].size - 1]
+    # solo se corrige si la primera o la última palabra del guion casan (si no, el banco manda)
+    d = w0["d"] if iguales[0].a == 0 else b["desde"]
+    h = w1["h"] if iguales[-1].a + iguales[-1].size == len(texto) else b["hasta"]
+    antes = [w for w in todas if w["h"] <= d + 0.01 and w is not w0]
+    despues = [w for w in todas if w["d"] >= h - 0.01 and w is not w1]
+    tope_antes = max((w["h"] for w in antes), default=None)
+    tope_despues = min((w["d"] for w in despues), default=None)
+    return d, h, tope_antes, tope_despues
+
+
 NUMEROS = set("""cero uno una un dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis
 diecisiete dieciocho diecinueve veinte veinti veintiuno veintidos veintitres veinticuatro veinticinco veintiseis veintisiete
 veintiocho veintinueve treinta cuarenta cincuenta sesenta setenta ochenta noventa cien ciento doscientos trescientos
@@ -156,6 +183,17 @@ def construir(carpeta: Path) -> dict:
         toma = c["toma"]
         b = BANCO[toma]
         pa, pd = vecinas(toma)
+        corrido = 0.0               # cuánto empieza después la frase real que lo que dice el banco
+        lm = limites_medidos(toma)
+        if lm:
+            d_real, h_real, tope_a, tope_d = lm
+            # si el recorte mete una palabra de la frase vecina, se cierra justo después (o antes) de ella
+            # solo una palabra vecina que entra claramente (≥ 0,15 s): los bordes de whisper bailan unas décimas
+            if tope_a is not None and tope_a > b["desde"] - pa + 0.15:
+                pa = b["desde"] - min(tope_a + 0.04, d_real - 0.03)
+                corrido = max(0.0, d_real - b["desde"])
+                avisos.append(f"{toma}: el banco empezaba dentro de la frase anterior; recorte desde {b['desde'] - pa:.2f}")
+            # el final no se corrige: whisper alarga cada palabra hasta la siguiente, y cortaría la última sílaba
         en = t                      # comienzo del recorte en el short
         habla = en + pa             # comienzo de la frase
         largo = (b["hasta"] - b["desde"]) + pa + pd
@@ -163,7 +201,7 @@ def construir(carpeta: Path) -> dict:
         voz.append({"src": src, "en": round(en, 3), "recorte_desde": round(b["desde"] - pa, 3),
                     "recorte_hasta": round(b["hasta"] + pd, 3), "id": c["id"]})
         ps = palabras_clip(toma, c.get("sub"))
-        clips[c["id"]] = {"d": habla, "h": habla + (b["hasta"] - b["desde"]),
+        clips[c["id"]] = {"d": habla + corrido, "h": habla + (b["hasta"] - b["desde"]),
                           "palabras": [{**w, "d": w["d"] + habla, "h": w["h"] + habla} for w in ps]}
         subs.extend(clips[c["id"]]["palabras"] if not c.get("sin_subtitulo") else [])
         t = en + largo + float(c.get("pausa", 0.35))
