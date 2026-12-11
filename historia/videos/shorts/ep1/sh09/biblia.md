@@ -2,7 +2,7 @@
 
 Ep. 1 «La plata y el mercurio» · unidad U9 · publicación n.º 9 (tanda 3) · intensidad en la serie: 3.
 **Estado:** V0 cerrada por Dirección el 2026-12-11. **Tarjeta: pendiente de Karma** (se congela con su aprobación). El Escribano
-todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
+da fe el 2026-12-11 (`../v0/escribano_fe.md`), con reparos aplicados. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
 
 ## Dirección
 
@@ -12,7 +12,7 @@ todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013
 - **Dónde calla la voz** (Dirección, a falta del apartado de Sonido):
 - 1 s después de «cuatro de cada cien» (parece poco: se deja asentar).
 - 1,5 s de quietud antes de que la pila llegue al gasto (golpe).
-- 1 s sobre «provisional» y «conservador» antes del bucle.
+- 1 s sobre «provisionalmente, de modo conservador» antes del bucle.
 
 ## Rigor
 
@@ -20,7 +20,7 @@ todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013
 - **Cautelas:**
 - Gasto 3,4, no 3,5 (Escribano; corregido en `mapa_contenido.md`).
 - «Cada año, en promedio, en la década de 1750», no «en un año». «Lo que gastaba», no «lo que podía gastar».
-- La cuenta es «provisional» y «conservadora» (p. 122), y el PBI se estima suponiendo que la plata era el 10 % (p. 125, nota a).
+- Quiroz estima «provisionalmente, de modo conservador» (p. 122), y el PBI se estima suponiendo que la plata era el 10 % (p. 125, nota a).
 - Nunca dos cifras a la vez en pantalla; no se mezcla con el cuadro 1.1.
 - «Diez mil sueldos» va solo en pantalla, con «cuenta nuestra».
 - **[VERIFICAR]:**
@@ -34,7 +34,7 @@ todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013
 | Escena | La mesa del historiador: Quiroz pone la misma pila primero junto a toda la economía y después junto al gasto del gobierno (cuadro 1.2, p. 125). |
 | Dato que se pesa | Cada año, en promedio, en la década de 1750: unos 2 millones desviados; la economía, unos 48; el gasto del gobierno, 3,4 (p. 125). |
 | Giro | Frente a la economía, 4 de cada 100; frente a lo que gastaba el gobierno, casi 6 de cada 10 (p. 125) [INF]. |
-| Cierre | Y Quiroz llama a su cuenta «provisional» y «conservadora» (p. 122). |
+| Cierre | Y Quiroz advierte que estima «provisionalmente, de modo conservador» (p. 122). |
 
 - **Gancho elegido:** «Dos millones de pesos al año. ¿Eso es mucho o poco?»
 - **Otros:**
@@ -57,14 +57,14 @@ todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013
 
 - **Cambio:** la pila junto a la economía → la misma pila junto al gasto → la pila tapa más de la mitad.
 - **Constantes y progresiones:** La pila tiene el mismo tamaño en pantalla todo el short; cambia solo el referente, con áreas proporcionales.
-- **Excepción:** La simultaneidad, con el rótulo «cuenta de Quiroz, provisional».
-- **Curva (0–100, a medir en V2):** gancho 50 · contra el PBI 35 · contra el gasto 90 (golpe) · «provisional» 45. El golpe es el pico de intensidad, tinta y escala; la transición del bucle queda al menos 20 puntos debajo.
+- **Excepción:** La simultaneidad, con el rótulo CUENTA PROVISIONAL DE QUIROZ (rótulo nuestro, sin comillas).
+- **Curva (0–100, a medir en V2):** gancho 50 · contra el PBI 35 · contra el gasto 90 (golpe) · provisionalmente 45. El golpe es el pico de intensidad, tinta y escala; la transición del bucle queda al menos 20 puntos debajo.
 
 ## Animación
 
 - **Se anima:** La misma pila pasa de la caja del PBI a la del gasto, `pesado`, sin rebote.
 - **Se congela:** Al final, las dos comparaciones con áreas fieles (el PBI, unas 24 veces la pila; el gasto, unas 1,7) [INF].
-- **No se anima:** Porcentajes que suben; un borde que crece para lo «conservador».
+- **No se anima:** Porcentajes que suben; un borde que crece para lo conservador.
 
 ## Sonido
 
@@ -76,5 +76,6 @@ V1: miniaturas con las áreas medidas (lado ∝ √valor). Es el cierre de la se
 
 ## Registro de decisiones
 
+- 2026-12-11 · Fe del Escribano (escribano_fe.md), reparos M aplicados: la cita textual de la p. 122, «provisionalmente, de modo conservador».
 - 2026-12-11 · Cierra la serie en voz baja (curva de Dirección).
 - 2026-12-11 · Va en la tanda 3, condicionada a la V5 de la tanda 1 (Plataforma).

@@ -2,7 +2,7 @@
 
 Ep. 1 «La plata y el mercurio» · unidad U3-A (+ el corregidor de U3-B) · publicación n.º 1 (tanda 1) · intensidad en la serie: 3.
 **Estado:** V0 cerrada por Dirección el 2026-12-11. **Tarjeta: pendiente de Karma** (se congela con su aprobación). El Escribano
-todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
+da fe el 2026-12-11 (`../v0/escribano_fe.md`), con reparos aplicados. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
 
 ## Dirección
 
@@ -15,7 +15,7 @@ todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013
 
 ## Rigor
 
-- **El dato que incomoda:** El corregidor (cargo vendido desde 1678, p. 70) cobraba el tributo, de 4 a 9 pesos al año, también a los exentos, y con caciques y curas reportaba menos contribuyentes y «se apropiaban de la diferencia» (pp. 67-68) [Q→Ulloa y Juan].
+- **El dato que incomoda:** El corregidor (cargo vendido desde 1678, p. 70) cobraba el tributo, de 4 a 9 pesos al año, también a los exentos, y con caciques y curas reportaba menos contribuyentes y «se apropiaban de la diferencia» (pp. 67-68) [Q: Quiroz lo da como hecho, confirmado por una revisita de Castelfuerte; no hace falta «según Ulloa y Juan»].
 - **Cautelas:**
 - El que compraba también vendía: paráfrasis de Quiroz (p. 103), **sin comillas**.
 - No suponer virreyes que compraron y cobraron: el libro no los da (A.1·11). El giro vale para el corregidor.
@@ -30,7 +30,7 @@ todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013
 | Ángulo | El que compraba un cargo también iba a cobrar. |
 | Escena | El libro de cuentas de un corregidor: en una columna, los indios a los que cobró; en la otra, los que declaró (p. 68). En el cuadro 0 y en el bucle, el sillón vacío del conde de Cañete, que «compró el cargo de virrey del Perú en 250.000 pesos, pero falleció antes de llegar a Lima» (p. 71). |
 | Dato que se pesa | Desde 1678 se vendía el cargo de corregidor (p. 70). El tributo era de 4 a 9 pesos al año y lo cobraban también a los exentos (pp. 67-68). |
-| Giro | Con caciques y curas, declaraban menos contribuyentes y se quedaban con la diferencia; además vendían mercancías y mulas «a precios exorbitantes» (p. 68). |
+| Giro | Con caciques y curas, declaraban menos contribuyentes y se quedaban con la diferencia; además los obligaban a comprar mercancías y mulas «a precios exorbitantes» (p. 68). |
 | Cierre | La venta de cargos «sería abolida solo en 1812» (p. 72). Vuelve el sillón vacío, con su precio. |
 
 - **Gancho elegido:** «Pagó 250 000 pesos por gobernar el Perú, y murió antes de llegar a Lima.»
@@ -73,5 +73,6 @@ V1: escena sostenida en el libro del corregidor (Animación); Cañete solo en el
 
 ## Registro de decisiones
 
+- 2026-12-11 · Fe del Escribano (escribano_fe.md), reparos M aplicados: «los obligaban a comprar»; la doble cuenta, como hecho de Quiroz.
 - 2026-12-11 · Abre la publicación (Plataforma): se entiende en frío.
 - 2026-12-11 · El golpe pasa de «1812» (Estructura) a la doble cuenta: es donde se ve el cobro, y es culpa, así que lleva el rojo. 1812 queda como cierre.

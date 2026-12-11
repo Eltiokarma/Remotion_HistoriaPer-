@@ -2,11 +2,11 @@
 
 Ep. 1 «La plata y el mercurio» · unidad U2 · publicación n.º 7 (tanda 2) · intensidad en la serie: 4.
 **Estado:** V0 cerrada por Dirección el 2026-12-11. **Tarjeta: pendiente de Karma** (se congela con su aprobación). El Escribano
-todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
+da fe el 2026-12-11 (`../v0/escribano_fe.md`), con reparos aplicados. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
 
 ## Dirección
 
-- **Intención:** Dos oficiales del rey le escribieron al rey que el abuso empezaba en quien debía corregirlo, y el texto esperó más de siete décadas para imprimirse.
+- **Intención:** Dos oficiales del rey les escribieron a sus ministros que el abuso empezaba en quien debía corregirlo, y el texto esperó más de siete décadas para imprimirse.
 - **Emoción:** asombro.
 - **Golpe:** «aquellos que debieran corregirlo» era el virrey: la cita quieta, y después la línea que la une a la cúspide.
 - **Dónde calla la voz** (Dirección, a falta del apartado de Sonido):
@@ -35,10 +35,10 @@ todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013
 | Giro | «Aquellos» eran el virrey y su colusión con los intereses locales (p. 72). |
 | Cierre | «Permaneció inédito por más de siete décadas» (p. 60). Lo imprimió en Londres, en 1826, un comerciante inglés, David Barry (p. 61). |
 
-- **Gancho elegido:** «Dos oficiales del rey le escribieron al rey dónde empezaba el abuso.» (Dirección; Mairena lo afina en V1)
+- **Gancho elegido:** «Dos oficiales del rey les escribieron a sus ministros dónde empezaba el abuso.» (Dirección; Mairena lo afina en V1)
 - **Otros:**
-- Dato: «Lo escribieron en 1749. Se imprimió recién en 1826, en Londres.» (con la corrección del Escribano)
-- Escena (sin el mar): «Dos marinos que habían ido a medir la Tierra volvieron con otra medida.» [Dirección; el Escribano la revisa]
+- Dato: «Lo escribieron entre 1748 y 1749. Se imprimió recién en 1826, en Londres.» (con la corrección del Escribano)
+- Escena (sin el mar): «Dos marinos que habían ido a ayudar a medir la Tierra volvieron con otra medida.» [Dirección; el Escribano la revisa]
 
 ## Enseñar
 
@@ -48,7 +48,7 @@ todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013
 
 ## Plataforma (hipótesis, sin línea base)
 
-- **Promesa del cuadro 0:** El manuscrito cerrado con el rótulo «para los ministros del rey · confidencial». Pregunta: «¿Qué le dijeron al rey?» (borrador; **no** papeles cayendo al mar).
+- **Promesa del cuadro 0:** El manuscrito cerrado con el rótulo «para los ministros del rey · confidencial». Pregunta: «¿Qué decía el informe confidencial?» (borrador; **no** papeles cayendo al mar).
 - **Bucle:** El libro impreso de 1826 vuelve al manuscrito cerrado del cuadro 0.
 - **Duración objetivo:** 55–70 s (la manda la voz).
 - **Predicción para V5:** Arranque más débil que en la versión con el mar; retención mejor en la cita, que ya no contradice la promesa.
@@ -62,7 +62,7 @@ todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013
 
 ## Animación
 
-- **Se anima:** La pluma escribe; después, una línea de tiempo vertical de 1749 a 1826, a escala, `solemne`.
+- **Se anima:** La pluma escribe; después, una línea de tiempo vertical de 1748-1749 a 1826, a escala, `solemne`.
 - **Se congela:** La cita, con su página.
 - **No se anima:** Ningún match cut de papeles del mar a informe; nada que sugiera censura (Quiroz dice «inédito», no «censurado»).
 
@@ -76,5 +76,6 @@ V1: Mairena reescribe la tarjeta con este ángulo (el mar fuera del cuadro 0) y 
 
 ## Registro de decisiones
 
+- 2026-12-11 · Fe del Escribano (escribano_fe.md), reparos M aplicados: «a sus ministros», no «al rey»; cuadro 0 «¿Qué decía el informe confidencial?»; «entre 1748 y 1749»; «ayudar a medir».
 - 2026-12-11 · Se cambia el ángulo de Mairena («se salvó del mar»): el Escribano dio tres A. El mar sale del ángulo y del cuadro 0.
 - 2026-12-11 · Pasa a la tanda 2 (Plataforma): conviene que Ulloa ya sea conocido.

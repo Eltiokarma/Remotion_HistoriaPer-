@@ -2,7 +2,7 @@
 
 Ep. 1 «La plata y el mercurio» · unidad U1 · publicación n.º 2 (tanda 1) · intensidad en la serie: 3.
 **Estado:** V0 cerrada por Dirección el 2026-12-11. **Tarjeta: pendiente de Karma** (se congela con su aprobación). El Escribano
-todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
+da fe el 2026-12-11 (`../v0/escribano_fe.md`), con reparos aplicados. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
 
 ## Dirección
 
@@ -31,7 +31,7 @@ todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013
 | Ángulo | La ganancia ilícita de Vega no se escondía: subía, en barras, a los que debían castigarla. |
 | Escena | Huancavelica, noviembre de 1758. Ulloa toma el mando y Vega no le entrega las cuentas de tesorería, del gremio de mineros ni del azogue (p. 85). |
 | Dato que se pesa | Un minero, unos 200 pesos al año; Vega, según Ulloa, más de 30 000 (p. 85) [Q→Ulloa]; lo de 150 mineros juntos [INF]. |
-| Giro | Las más altas autoridades lo permitían: «recibían regalos en la forma de barras de plata por el día de su santo» (p. 85). |
+| Giro | Las más altas autoridades lo permitían: «recibían regalos en la forma de barras de plata por el día de su santo o cuando quiera que enfrentaban alguna dificultad» (p. 85). |
 | Cierre | «El no participar en tal costumbre de cohecho y soborno le trajo, a Ulloa, muchos problemas» (p. 85). Abre el bucle hacia sh06. |
 
 - **Gancho elegido:** «Un minero, 200 pesos al año. Su gobernador, según Ulloa, más de 30 000.» (gancho de dato, con la corrección del Escribano)
@@ -75,5 +75,6 @@ V1: miniaturas de la mesa sin cuentas, de las 150 marcas y del hueco; guion habl
 
 ## Registro de decisiones
 
+- 2026-12-11 · Fe del Escribano (escribano_fe.md), reparos M aplicados: la cita de la p. 85, entera.
 - 2026-12-11 · El ángulo del viejo S1 («el que vino a limpiar fue el acusado») pasa a sh06, para no regalar su final aquí (Mairena, aceptado).
 - 2026-12-11 · Ganchos y cierre con las cuatro reescrituras del Escribano (cuentas no entregadas; año contra año; sin «cumpleaños»; «muchos problemas»).

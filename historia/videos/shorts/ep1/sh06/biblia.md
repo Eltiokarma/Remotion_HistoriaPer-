@@ -2,7 +2,7 @@
 
 Ep. 1 «La plata y el mercurio» · unidad U6 · publicación n.º 4 (tanda 1) · intensidad en la serie: 5.
 **Estado:** V0 cerrada por Dirección el 2026-12-11. **Tarjeta: pendiente de Karma** (se congela con su aprobación). El Escribano
-todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
+da fe el 2026-12-11 (`../v0/escribano_fe.md`), con reparos aplicados. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
 
 ## Dirección
 
@@ -76,5 +76,6 @@ V1: es la **muestra recomendada**. Miniaturas del golpe primero (el casi negro y
 
 ## Registro de decisiones
 
+- 2026-12-11 · Fe del Escribano (escribano_fe.md): sin reparos.
 - 2026-12-11 · Muestra recomendada por Dirección y apoyada por Animación; la elige Karma.
 - 2026-12-11 · El gancho de escena, con «al año siguiente» (oct. 1760 → fines de 1761).

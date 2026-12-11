@@ -2,11 +2,11 @@
 
 Ep. 1 «La plata y el mercurio» · unidad U5 · publicación n.º 3 (tanda 1) · intensidad en la serie: 4.
 **Estado:** V0 cerrada por Dirección el 2026-12-11. **Tarjeta: pendiente de Karma** (se congela con su aprobación). El Escribano
-todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
+da fe el 2026-12-11 (`../v0/escribano_fe.md`), con reparos aplicados. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
 
 ## Dirección
 
-- **Intención:** Los que cobraban el impuesto del rey pedían que les pagaran con la plata que no lo había pagado.
+- **Intención:** Algunos de los oficiales del rey pedían que les pagaran con la plata que no le había pagado al rey.
 - **Emoción:** complicidad (el espectador entiende el truco).
 - **Golpe:** El sello baja y no toca: la mano del oficial real se cierra sobre la piña sin sellar.
 - **Dónde calla la voz** (Dirección, a falta del apartado de Sonido):
@@ -30,7 +30,7 @@ todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013
 
 | | |
 |---|---|
-| Ángulo | El impuesto del rey se cobraba al sellar la plata, y sus propios oficiales pedían que les pagaran con plata sin sellar. |
+| Ángulo | El impuesto del rey se cobraba al sellar la plata, y algunos de sus propios oficiales pedían que les pagaran con plata sin sellar. |
 | Escena | En el ingenio, la pella de plata y mercurio se exprime en un paño y se calienta hasta que queda la piña, esponjosa y sin sello [EXT: Barba; DEF: DLE]. |
 | Dato que se pesa | La plata pagaba el quinto real al fundirse «en barras selladas oficialmente»; la piña es «plata sin sellar ni quintar» (p. 92). |
 | Giro | Los oficiales reales «también exigían el pago del mercurio con plata piña» (p. 92). |
@@ -38,7 +38,7 @@ todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013
 
 - **Gancho elegido:** «Así nacía la plata que el rey nunca vio.»
 - **Otros:**
-- Paradoja: «Los cobradores del rey pedían que les pagaran con plata que no le había pagado al rey.»
+- Paradoja: «Los oficiales del rey pedían que les pagaran con plata que no le había pagado al rey.»
 
 ## Enseñar
 
@@ -76,6 +76,7 @@ V1: tarjeta nueva, no hereda el guion v3. Miniaturas del proceso con un lugar (l
 
 ## Registro de decisiones
 
+- 2026-12-11 · Fe del Escribano (escribano_fe.md), reparos M aplicados: «oficiales», no «cobradores»; «algunos de sus propios oficiales».
 - 2026-12-11 · Se quitan el «20 %» y el «de cada cinco barras» (dos A del Escribano).
 - 2026-12-11 · El golpe es la mano del oficial (Animación), no el mapa lleno: es el giro de la tarjeta. El mapa lleno queda como cierre (Estructura).
 - 2026-12-11 · Es la alternativa a la muestra (ver SERIE_V0).

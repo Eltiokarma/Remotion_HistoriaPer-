@@ -2,7 +2,7 @@
 
 Ep. 1 «La plata y el mercurio» · unidad U3-C · publicación n.º 6 (tanda 2) · intensidad en la serie: 3.
 **Estado:** V0 cerrada por Dirección el 2026-12-11. **Tarjeta: pendiente de Karma** (se congela con su aprobación). El Escribano
-todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
+da fe el 2026-12-11 (`../v0/escribano_fe.md`), con reparos aplicados. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
 
 ## Dirección
 
@@ -27,7 +27,7 @@ todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013
 
 | | |
 |---|---|
-| Ángulo | El juicio que casi nunca castigaba es hoy una de las mejores pruebas de lo que pasó. |
+| Ángulo | El juicio que casi nunca castigaba es hoy una fuente importante para saber lo que pasó. |
 | Escena | Termina el mandato de un corregidor. Llega el juez de residencia y, según el informe de Ulloa y Juan, el corregidor «simplemente» lo soborna (p. 68). |
 | Dato que se pesa | «Prominente ineficacia»; «la mayoría de las veces» los residenciados eran «absueltos o reprendidos levemente» (p. 69). |
 | Giro | «Aun así, los juicios de residencia son importantes fuentes históricas», porque guardan «los cargos, quejas y demandas originales de aquellos que se atrevían a cuestionar al enjuiciado» (p. 69). |
@@ -35,7 +35,7 @@ todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013
 
 - **Gancho elegido:** «Al terminar su gobierno, lo juzgaban. Según Ulloa y Juan, él le pagaba al juez.»
 - **Otros:**
-- Paradoja: «Ese juicio casi nunca castigaba, y es una de las mejores pruebas que tenemos.»
+- Paradoja: «Ese juicio casi nunca castigaba, y es hoy una fuente importante para saber lo que pasó.»
 
 ## Enseñar
 
@@ -73,5 +73,6 @@ V1, **condicional** (Estructura): si el legajo no sostiene el match cut entre la
 
 ## Registro de decisiones
 
+- 2026-12-11 · Fe del Escribano (escribano_fe.md), reparos M aplicados: «fuente importante» en lugar de «una de las mejores pruebas».
 - 2026-12-11 · Se queda en la serie con condición, porque es el tercer eslabón del modelo de Enseñar.
 - 2026-12-11 · Cierre y ganchos con las tres correcciones del Escribano («según Ulloa y Juan», «la mayoría de las veces», «casi nunca»).

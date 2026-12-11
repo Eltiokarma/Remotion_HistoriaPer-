@@ -2,7 +2,7 @@
 
 Ep. 1 «La plata y el mercurio» · unidad U4 (era la reserva R1) · publicación n.º 5 (tanda 2) · intensidad en la serie: 3.
 **Estado:** V0 cerrada por Dirección el 2026-12-11. **Tarjeta: pendiente de Karma** (se congela con su aprobación). El Escribano
-todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
+da fe el 2026-12-11 (`../v0/escribano_fe.md`), con reparos aplicados. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013, con página; marcas como en `../v0/rigor_direccion.md`.
 
 ## Dirección
 
@@ -41,7 +41,7 @@ todavía no da fe. Fuentes de cada apartado: `../v0/<silla>.md`; Q = Quiroz 2013
 ## Enseñar
 
 - **Objetivo:** Explicar que no hacía falta comprar el cargo para usarlo como negocio: con deuda y poder, el resultado es el mismo que con un cargo comprado.
-- **Pregunta de transferencia (para la prueba de Karma):** «Cañete pagó por el cargo y Castelldosrius no. ¿Por qué los dos podían usarlo para ganar? ¿Qué tienen en común?»
+- **Pregunta de transferencia (para la prueba de Karma):** «Cañete pagó por el cargo y murió antes de usarlo; Castelldosrius no pagó y llegó endeudado. ¿Qué empujaba a Castelldosrius a usar el cargo para ganar?»
 - **Prerrequisitos:** Cargo (C2) y contrabando (C8).
 
 ## Plataforma (hipótesis, sin línea base)
@@ -74,5 +74,6 @@ V1: Mairena escribe la tarjeta final (era reserva). Dibujo evita repetir el disp
 
 ## Registro de decisiones
 
+- 2026-12-11 · Fe del Escribano (escribano_fe.md), reparos M aplicados: la pregunta de transferencia ya no supone que Cañete usó el cargo.
 - 2026-12-11 · Entra en la serie en lugar de la carta de Panamá (sh07), que no funciona en frío (Estructura, Plataforma).
 - 2026-12-11 · Las dos M del Escribano, corregidas (los barcos; el motivo de la denuncia).
