@@ -6,12 +6,12 @@
 
 | Propuesta | Voto | Motivo |
 |---|---|---|
-| Vueltas V0–V4 de Dirección (palabras → miniaturas → animatic → cuadros de estilo → muestra) | **ACEPTO** y retiro la mía | Es el orden de Block §11: el acabado va sobre una estructura probada |
+| Vueltas V0–V4 de Dirección | **ACEPTO** y retiro la mía | Es el orden de Block §11: el acabado va sobre una estructura probada |
 | V2′ con un máximo de 3 vueltas; si no pasa, se vuelve a V0 | ACEPTO | Tres fallos indican un problema de intención, no de ritmo |
 | Hoja de modelo de tinta una vez por serie (Dibujo, V0) | ACEPTO | Shaw fase 4: definir el lenguaje |
 | Prueba del golpe en V3 (Animación) | ACEPTO | Shaw fase 5: «probar el riesgo principal» |
 | Voz: TTS barata o banco (Mairena, Dibujo) | **RECHAZO** | En el S6 la cámara (px/s) y la jerarquía dependieron de los tiempos reales: con tiempos falsos, el animatic mide otra pieza |
-| Voz: ElevenLabs con la misma voz desde V1, marcada como **toma de trabajo** (Sonido, Animación, Plataforma) | ACEPTO | Se regenera cuando cambia el texto, así que no congela nada (el temor de Mairena). Las tomas finales van tras congelar el guion. **Qué voz** lo decide Karma |
+| Voz: ElevenLabs con la misma voz desde V1, marcada como **toma de trabajo** (Sonido, Animación, Plataforma) | ACEPTO | Se regenera cuando cambia el texto, así que no congela nada. Las tomas finales van tras congelar el guion. **Qué voz** lo decide Karma |
 | Guion congelado al cerrar V2, con la aprobación B (Escribano) | ACEPTO (yo decía V3) | Después, una frase cambia solo por la tabla de impactos |
 | Render del animatic a 540 × 960 | ACEPTO | Es evidencia de ritmo. Regla 4: «no hay render **final** antes de D» |
 | Prueba con 3 personas sin contexto (Plataforma, Enseñar) | AJUSTO | Una sesión en V2 y otra en V4, con **un solo guion de preguntas** de Plataforma, Enseñar y Sonido, sin anticipar respuestas |
