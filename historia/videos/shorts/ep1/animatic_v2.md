@@ -225,3 +225,17 @@ El golpe sigue siendo el único corte seco fuerte.
 - **Roadmap:** no edité `roadmap/roadmap.json`. Lo hace el orquestador para no pisar a otras sillas. Datos: render final de
   66,4 s y 83,6 s en el contenedor; tiempo humano y de agente sin medir (`null`).
 - No hice commit. No toqué `videos/00x-*` ni `recursos/manifiesto.json`.
+
+## Re-render con el AV-2 final (orquestador, 2026-12-11)
+
+El primer render usó versiones intermedias de `musica_temp.mp3` y `sfx.mp3`. Se volvió a correr
+`scripts/animatic_preparar.py` con el AV-2 final de Sonido (`sh03/v1/sonido/av2.md`, `sh06/v1/sonido/av2.md`) y se
+renderizaron de nuevo los dos animatics. Mediciones:
+
+| | Duración | Mezcla | Render |
+|---|---|---|---|
+| sh03 | 53,93 s | −16,0 LUFS | 41 s |
+| sh06 | 54,20 s | −16,0 LUFS | 48 s |
+
+Con estas versiones, la música queda entre 20,8 y 23,3 dB por debajo de la voz, frase por frase (AV-2). Ese es el MP4 que
+se le manda a Karma.
