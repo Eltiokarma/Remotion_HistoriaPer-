@@ -242,7 +242,7 @@ Entonces, el país nació con dos deudas. [PAUSA 0,4s] La de adentro venía de l
 **Carga en la voz:** 1821–1822, San Martín, Monteagudo, 1822, secuestro, dos millones, Echenique, Cochrane (8). Presenta *secuestro* y *realistas*.
 
 **VO:**
-Con una guerra que pagar y sin dinero, los jefes de la independencia tomaron lo que había. [PAUSA 1s] De cada uno vamos a preguntar tres cosas: ¿qué hizo?, ¿cuánto dinero se llevó?, ¿qué le pasó? [PAUSA 0,5s] Cuando el libro no da la cifra, lo decimos.<!-- NUEVA v8: la promesa de las tres preguntas se paga en voz (Escribano V0 n.º 7; G13) --><!-- NUEVA 5-dic: las tres preguntas en negro (Nivel Ep. 1, A4) --> [PAUSA 1s]<!-- CAMBIA v7: se quita «Según Quiroz, abusaron de la expropiación en nombre de la causa patriota», que ahora dice el gancho; se corta de la toma actual -->
+Con una guerra que pagar y sin dinero, los jefes de la independencia tomaron lo que había. [PAUSA 1s] De cada uno vamos a preguntar tres cosas: ¿qué hizo?, ¿cuánto dinero se llevó?, ¿qué le pasó?<!-- NUEVA 5-dic: las tres preguntas en negro (Nivel Ep. 1, A4) --> [PAUSA 1s]<!-- CAMBIA v7: se quita «Según Quiroz, abusaron de la expropiación en nombre de la causa patriota», que ahora dice el gancho; se corta de la toma actual -->
 
 Entre mil ochocientos veintiuno y mil ochocientos veintidós, San Martín y su ministro Bernardo Monteagudo expropiaron a la élite comercial de Lima. [PAUSA 0,6s] Algunos peruanos indignados protestaron. [PAUSA 0,3s] Según ellos, Monteagudo mandaba sacar los tesoros de las iglesias, no para salvar a la patria sino para pagar espías y obras inútiles. [PAUSA 0,8s] En mil ochocientos veintidós lo expulsaron de Lima. [PAUSA 4,5s]<!-- AIRE: acta de Monteagudo y su sello -->
 
@@ -254,7 +254,7 @@ La cuenta queda así: el dueño perdió su hacienda, el Estado no cobró casi na
 
 En el episodio anterior, el premio era lo que se llevaba el virrey. [PAUSA 0,5s] Ahora el premio era una hacienda. [PAUSA 0,8s] Entre los oficiales premiados estuvo José Rufino Echenique. [PAUSA 2s]
 
-Tampoco se salvó la plata que el gobierno de San Martín había juntado.<!-- NUEVA --> [PAUSA 0,4s] Se la llevó el almirante Thomas Cochrane, el jefe de la flota chilena de la expedición.<!-- NUEVA --> [PAUSA 0,4s] Sus servicios habían quedado sin pagar, y se apropió de la plata en barras.<!-- CAMBIA v8: «se cobró» daba un motivo como hecho; Q, p. 132 (Escribano V0 n.º 8; G10) --><!-- NUEVA --> [PAUSA 3s]<!-- AIRE: la fragata se va con las barras; la marca del riel queda vacía -->
+Tampoco se salvó la plata que el gobierno de San Martín había juntado.<!-- NUEVA --> [PAUSA 0,4s] Se la llevó el almirante Thomas Cochrane, el jefe de la flota chilena de la expedición.<!-- NUEVA --> [PAUSA 0,4s] Sus servicios habían quedado sin pagar, y se apropió de la plata en barras.<!-- CAMBIA v8: «se cobró» daba un motivo como hecho; Q, p. 132 (Escribano V0 n.º 8; G10) --> [PAUSA 0,6s] De Monteagudo y de Cochrane, Quiroz no da el monto.<!-- NUEVA v8: paga en voz la segunda de las tres preguntas («¿cuánto dinero se llevó?»), Q, pp. 130-132 sin monto (Escribano V0 n.º 7; cotejo v8 n.º 4, que pidió pagar la promesa donde toca; G13) --><!-- NUEVA --> [PAUSA 3s]<!-- AIRE: la fragata se va con las barras; la marca del riel queda vacía -->
 
 Quiroz le puso un nombre a todo esto. [PAUSA 1s] Saqueo patriota. [PAUSA 2,5s]
 
