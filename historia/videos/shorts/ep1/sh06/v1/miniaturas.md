@@ -1,6 +1,20 @@
 # sh06 «Y perdió» · V1 · miniaturas (silla Dibujo)
 
-2026-12-11, segunda vuelta. Antes de empezar volví a cargar los skills `arte-generativo-svg`, `arte-vectorial` y
+2026-12-11, tercera vuelta (cambios de la puerta V1, `../v1_puerta.md` § sh06, líneas [Dibujo]). Volví a cargar `arte-generativo-svg`, `arte-vectorial` y `canal-historia`. Lo de la segunda vuelta queda abajo.
+
+## Tercera vuelta: cambios de la puerta V1
+
+**Los segundos son provisionales.** Son los de `av1.md`. Sonido va a alargar la pausa A unos 0,5 s y las pausas tras «pagarlo» y «denunciado» 0,1 s cada una, así que todo lo que viene después de la pausa A se corre unos 0,5–0,7 s. Hay que volver a fijarlos con el AV-1 nuevo.
+
+- **m02:** el rótulo queda «1760 · Huancavelica, Perú», solo con la regla y sin «la mina de mercurio del rey». Es el valor por omisión de `regla()`.
+- **m03:** la ficha entra en «marino» (5,28 s, medido en `voz/palabras.json`), sin regla. m02 llega ahora hasta 5,28 s. En m04 la ficha sigue reducida al 60 %, abajo a la izquierda sobre el piso, hasta los 8,84 s. A 360 px se lee apenas: es un recordatorio, no un rótulo nuevo.
+- **m06:** la bolsa ocupa unos 480 px, el 45 % del ancho, y manda el cuadro. La mano se corrió a la izquierda, quieta y sin tocar la bolsa. Los rótulos quedan «10 000 pesos» y «según Ulloa»; sale «para el virrey», que lo dice la voz y lo muestra el hilo.
+- **m07:** se queda el rótulo «Amat» sobre el sillón. El hilo rojo, con su borde claro, pasa sobre la escalera clara.
+- **m11 y m12:** el fondo es #463A30 (gris ≈ 60) y el fantasma de la pila es un poco más claro (#4F4237). El rótulo queda «1760–1764 · Huancavelica, Perú», sin frase escrita. m12 es un plano general, el mismo encuadre que m11, con el anillo cerrado; se quitó el círculo de detalle.
+
+**Grises de nuevo** (medido en los PNG, luma 0–255): m10 = **23**, el más oscuro y el único con casi negro (95 %). m11 y m12 = **66**: el salto desde el golpe es de **43**, por encima de 35. Los demás quedan igual o casi: m04 159, m06 141 (antes 138) y m09 83.
+
+## Segunda vuelta Antes de empezar volví a cargar los skills `arte-generativo-svg`, `arte-vectorial` y
 `canal-historia`. Esta vuelta usa la toma de trabajo: los tiempos de `av1.md`, `voz/tiempos.json` y `voz/palabras.json`, y el
 texto de `voz_trabajo.txt`, que cierra con «Tuvo que dejar el Perú en 1764». También aplica los pedidos de Mairena
 (`guion.md`). La primera vuelta leyó `FLUJO_SHORTS.md`, `sh06/biblia.md`, `SERIE_V0.md`, `mesa/solo_arbitraje.md`,

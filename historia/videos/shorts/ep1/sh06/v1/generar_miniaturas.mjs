@@ -11,6 +11,7 @@ const W = 1080, H = 1920;
 const T = {
   papel: '#E0D7C7', luz: '#F1E9DA', medio: '#B49B80', sombra: '#6B5646', tinta: '#2A231C', rojo: '#B3261E',
   casiNegro: '#15120F', // propuesta para el golpe: el valor más bajo de la serie, sin llegar al negro
+  cierre: '#463A30', // fondo de m11-m12 (puerta V1): gris ≈ 60, un escalón sobre el golpe
 };
 const FUENTES = '../../../../../public/compartido/fuentes';
 
@@ -120,7 +121,7 @@ function hilo(x1, y1, x2, y2, { curva = 0.25, ancho = 6, color = T.rojo, op = 1,
 // Regla de tinta 1696–1784 (sistema de la serie). y = línea. disco en el año; tramo opcional.
 const X0 = 120, X1 = 912;
 const xa = a => X0 + (a - 1696) / 88 * (X1 - X0);
-function regla(y, { anio = 1760, tramo = null, color = T.tinta, rotulo = '1760 · Huancavelica', anillo = 'abierto', fondoDisco = T.papel } = {}) {
+function regla(y, { anio = 1760, tramo = null, color = T.tinta, rotulo = '1760 · Huancavelica, Perú', anillo = 'abierto', fondoDisco = T.papel } = {}) {
   const cx = xa(anio);
   const tr = tramo ? `<line x1="${xa(tramo[0])}" y1="${y}" x2="${xa(tramo[1])}" y2="${y}" stroke="${color}" stroke-width="12" stroke-linecap="round"/>` : '';
   const ring = anillo === 'cerrado'
@@ -206,15 +207,15 @@ add({ n: 1, t: '0,00–0,14', plano: 'general', sv: 'la red + subir',
   ) });
 
 // 2 · Huancavelica, 1760: la mina, la regla entra
-add({ n: 2, t: '0,14–5,14', plano: 'general', sv: 'la mina + gobernar (Ulloa ante la bocamina)',
+add({ n: 2, t: '0,14–5,28', plano: 'general', sv: 'la mina + gobernar (Ulloa ante la bocamina)',
   af: 'Huancavelica, 1760: Ulloa ante la boca de la mina del rey; la regla marca el año (entra en «1760», 1,30 s; sale a 4,6 s).',
-  texto: 'regla 1696–1784, rótulo «1760 · Huancavelica» (biblia, anclaje)',
+  texto: 'solo la regla 1696–1784 y el rótulo «1760 · Huancavelica, Perú» (biblia, anclaje; puerta V1)',
   svg: svg(cerro(21) + regla(330) + figura(250, 1480, 470, { brazo: 'abajo' }) + `<rect x="0" y="1500" width="${W}" height="420" fill="${T.tinta}"/>`) });
 
 // 3 · ficha de Ulloa
-add({ n: 3, t: '5,14–6,92', plano: 'medio', sv: 'Ulloa + gobernar (ficha)',
-  af: 'Este es el hombre: un marino que gobierna la mina; se lo presenta antes de que pierda.',
-  texto: 'ficha: «el marino Antonio de Ulloa · gobernador de Huancavelica» (p. 88)',
+add({ n: 3, t: '5,28–6,92', plano: 'medio', sv: 'Ulloa + gobernar (ficha)',
+  af: 'Este es el hombre: un marino que gobierna la mina; la ficha entra en «marino» (5,28 s), antes de que pierda.',
+  texto: 'ficha «el marino · Antonio de Ulloa · gobernador de Huancavelica» (p. 88); sin regla. Sigue reducida en m04 hasta 8,84 s',
   svg: svg(`<rect x="0" y="0" width="${W}" height="${H}" fill="${T.medio}" opacity="0.45"/>` +
     pluma(`<path d="M600 1500 C620 1300 700 1180 820 1140 L1080 1100 L1080 1500Z" fill="${T.sombra}"/>`) +
     figura(470, 2330, 1880, { brazo: 'abajo', grosor: 12 }) +
@@ -223,13 +224,14 @@ add({ n: 3, t: '5,14–6,92', plano: 'medio', sv: 'Ulloa + gobernar (ficha)',
 // 4 · mete presos a los veedores (1760)
 add({ n: 4, t: '6,92–12,56', plano: 'medio', sv: 'la puerta + cerrarse',
   af: 'Ulloa encierra a los inspectores (la puerta se cierra en «presos»), que se habían aliado con los mineros.',
-  texto: 'rótulo «los inspectores de la mina» (p. 85, glosa [INF])',
+  texto: 'rótulo «los inspectores de la mina» (p. 85, glosa [INF]); la ficha de 03, reducida, hasta 8,84 s',
   svg: svg(`<rect x="0" y="1400" width="${W}" height="520" fill="${T.sombra}"/>` +
     puerta(470, 1400, 300, 720, 0) +
     silueta(560, 1395, 330, T.tinta, { sombrero: 'redondo', dir: 1 }) + silueta(660, 1400, 320, T.tinta, { sombrero: 'redondo', dir: 1 }) +
     figura(250, 1420, 600, { brazo: 'puerta' }) +
     hilo(600, 1140, 900, 1290, { curva: -0.25, ancho: 5 }) + silueta(905, 1400, 150, T.sombra, { sombrero: 'redondo', dir: -1 }) +
-    texto(96, 330, 'los inspectores', { tam: 56 }) + texto(96, 392, 'de la mina', { tam: 56 })) });
+    texto(96, 330, 'los inspectores', { tam: 56 }) + texto(96, 392, 'de la mina', { tam: 56 }) +
+    `<g transform="translate(96 1580) scale(0.6) translate(-96 -1250)">${ficha(96, 1250, ['el marino', 'Antonio de Ulloa', 'gobernador de Huancavelica'], { w: 640 })}</g>`) });
 
 // 5 · al año siguiente, libres (1761)
 add({ n: 5, t: '12,56–16,40', plano: 'medio (mismo encuadre que 4)', sv: 'la puerta + abrirse',
@@ -243,20 +245,20 @@ add({ n: 5, t: '12,56–16,40', plano: 'medio (mismo encuadre que 4)', sv: 'la p
 
 // 6 · los 10 000 pesos que no pagó
 add({ n: 6, t: '16,40–24,52', plano: 'detalle', sv: 'la bolsa + quedarse (no sube)',
-  af: 'El cargo traía un soborno para el virrey; la mano de Ulloa queda quieta y la bolsa no sube.',
-  texto: '«10 000 pesos para el virrey» + «según Ulloa» (p. 88)',
+  af: 'El cargo traía un soborno para el virrey: la bolsa manda el cuadro (45 % del ancho), la mano de Ulloa queda quieta y la bolsa no sube.',
+  texto: '«10 000 pesos» y «según Ulloa» (p. 88); «para el virrey» lo dice la voz y lo muestra el hilo',
   svg: svg(pluma(`<rect x="0" y="760" width="${W}" height="1160" fill="${T.sombra}"/>
 <path d="M0 760 L${W} 760" stroke="${T.tinta}" stroke-width="10"/>
 <rect x="0" y="700" width="${W}" height="60" fill="${T.medio}"/>`) +
-    pluma(`<path d="M-20 1230 C160 1200 320 1190 470 1210 C520 1220 560 1260 540 1300 C520 1340 470 1350 420 1345 L-20 1360Z" fill="${T.luz}" stroke="${T.tinta}" stroke-width="8"/>
+    `<g transform="translate(-150 0)">` + pluma(`<path d="M-20 1230 C160 1200 320 1190 470 1210 C520 1220 560 1260 540 1300 C520 1340 470 1350 420 1345 L-20 1360Z" fill="${T.luz}" stroke="${T.tinta}" stroke-width="8"/>
 <path d="M-20 1215 L180 1205 L190 1370 L-20 1380Z" fill="${T.tinta}"/>
-<path d="M300 1262 C360 1258 420 1262 480 1272 M300 1300 C360 1298 420 1302 470 1312" fill="none" stroke="${T.medio}" stroke-width="4"/><path d="M300 1215 C340 1170 400 1160 430 1180 C420 1200 380 1210 360 1222Z" fill="${T.luz}" stroke="${T.tinta}" stroke-width="6"/>`) +
-    contacto(740, 1250, 160, 0.6) +
-    pluma(`<path d="M620 1250 C600 1130 640 1050 700 1010 L680 960 C700 940 780 940 800 960 L780 1010 C840 1050 880 1130 860 1250Z" fill="${T.medio}" stroke="${T.tinta}" stroke-width="8"/>
+<path d="M300 1262 C360 1258 420 1262 480 1272 M300 1300 C360 1298 420 1302 470 1312" fill="none" stroke="${T.medio}" stroke-width="4"/><path d="M300 1215 C340 1170 400 1160 430 1180 C420 1200 380 1210 360 1222Z" fill="${T.luz}" stroke="${T.tinta}" stroke-width="6"/>`) + '</g>' +
+    contacto(680, 1250, 300, 0.6) +
+    `<g transform="translate(680 1250) scale(2) translate(-740 -1250)">` + pluma(`<path d="M620 1250 C600 1130 640 1050 700 1010 L680 960 C700 940 780 940 800 960 L780 1010 C840 1050 880 1130 860 1250Z" fill="${T.medio}" stroke="${T.tinta}" stroke-width="8"/>
 <path d="M780 1020 C830 1060 860 1140 850 1245 L800 1245 C810 1150 800 1070 780 1020Z" fill="${T.sombra}"/>
-<path d="M690 985 L790 985" stroke="${T.tinta}" stroke-width="10"/>`) +
-    hilo(740, 960, 820, 230, { curva: 0.12, ancho: 7 }) +
-    texto(96, 330, '10 000 pesos', { tam: 64 }) + texto(96, 396, 'para el virrey', { tam: 56 }) + texto(96, 456, 'según Ulloa', { tam: 40, color: T.sombra, estilo: 'italic' }) +
+<path d="M690 985 L790 985" stroke="${T.tinta}" stroke-width="10"/>`) + '</g>' +
+    hilo(680, 670, 800, 216, { curva: 0.12, ancho: 7 }) +
+    texto(96, 330, '10 000 pesos', { tam: 64 }) + texto(96, 396, 'según Ulloa', { tam: 40, color: T.sombra, estilo: 'italic' }) +
     pluma(`<path d="M640 216 L640 360 L940 360 L940 216" fill="${T.tinta}" opacity="0.0"/>`)) });
 
 // 7 · la red sube: escalera del palacio
@@ -317,19 +319,18 @@ add({ n: 10, t: '45,44–48,20', plano: 'general, quieto', sv: 'Ulloa + perder (
 // 11 · la regla vuelve en luz · «Dejó el Perú en 1764»
 add({ n: 11, t: '48,20–52,8', plano: 'general, quieto', sv: 'la regla + volver (marca 1764)',
   af: 'Después del silencio vuelve la regla en luz: el tramo 1760–1764 dice cuánto duró y dónde terminó; Ulloa ya no está.',
-  texto: 'solo la regla (tramo 1760–1764, disco en 1764, rótulo «1760–1764 · Huancavelica»); la frase la dice la voz (p. 84)',
-  svg: svg(pila(540, 1640, 1180, 40, { seed: 4, cara: '#2F271F', canto: '#2F271F', borde: '#2C251E', cordel: '#2C251E', hMin: 28, hMax: 46, grosor: 3 }) +
-    regla(330, { anio: 1764, tramo: [1760, 1764], color: T.luz, rotulo: '1760–1764 · Huancavelica' }) ,
-    { fondo: T.tinta }) });
+  texto: 'solo la regla (tramo 1760–1764, disco en 1764, rótulo «1760–1764 · Huancavelica, Perú»); la frase la dice la voz (p. 84)',
+  svg: svg(pila(540, 1640, 1180, 40, { seed: 4, cara: '#4F4237', canto: '#4F4237', borde: '#3E332A', cordel: '#3E332A', hMin: 28, hMax: 46, grosor: 3 }) +
+    regla(330, { anio: 1764, tramo: [1760, 1764], color: T.luz, rotulo: '1760–1764 · Huancavelica, Perú', fondoDisco: T.cierre }) ,
+    { fondo: T.cierre }) });
 
 // 12 · el anillo se cierra · imagen quieta ≥ 1,5 s · bucle
-add({ n: 12, t: '52,8–53,5', plano: 'detalle de la regla, quieto', sv: 'el anillo + cerrarse (trazo de pluma)',
-  af: 'El cuento se cierra: el anillo del año se completa con un trazo de pluma y vuelve el cuadro 0.',
+add({ n: 12, t: '52,8–53,5', plano: 'general, quieto (mismo encuadre que 11)', sv: 'el anillo + cerrarse (trazo de pluma)',
+  af: 'El cuento se cierra: en el mismo plano general, el anillo del año se completa con un trazo de pluma y vuelve el cuadro 0.',
   texto: 'sin texto nuevo; corte de 6–10 cuadros al cuadro 0',
-  svg: svg(pila(540, 1640, 1180, 40, { seed: 4, cara: '#2F271F', canto: '#2F271F', borde: '#2C251E', cordel: '#2C251E', hMin: 28, hMax: 46, grosor: 3 }) +
-    regla(330, { anio: 1764, tramo: [1760, 1764], color: T.luz, rotulo: '1760–1764 · Huancavelica', anillo: 'cerrado' }) +
-    pluma(`<circle cx="${xa(1764)}" cy="330" r="120" fill="none" stroke="${T.medio}" stroke-width="3" stroke-dasharray="2 12"/>`) ,
-    { fondo: T.tinta }) });
+  svg: svg(pila(540, 1640, 1180, 40, { seed: 4, cara: '#4F4237', canto: '#4F4237', borde: '#3E332A', cordel: '#3E332A', hMin: 28, hMax: 46, grosor: 3 }) +
+    regla(330, { anio: 1764, tramo: [1760, 1764], color: T.luz, rotulo: '1760–1764 · Huancavelica, Perú', anillo: 'cerrado', fondoDisco: T.cierre }),
+    { fondo: T.cierre }) });
 
 // ---------- CONCEPTOS (6) ----------
 const C = [];
