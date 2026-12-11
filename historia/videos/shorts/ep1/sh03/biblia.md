@@ -14,7 +14,7 @@ Sistema de la serie (`../mesa/solo_arbitraje.md` §1-2): la voz abre con lugar y
 - **Contexto (≤ 2 conceptos, terminado antes de 12 s):**
 - 4–8 s · **corregidor** (concepto 1): «el corregidor, el que gobernaba una provincia y cobraba el tributo», rotulado sobre su figura con el libro (pp. 67-68).
 - 8–11 s · **tributo** (concepto 2): la cifra «4 a 9 pesos al año» junto a la columna (p. 67). Cargo y venta de cargos son el tema del short, no contexto.
-- **Cierre:** Remate: Cañete nunca se sentó: murió en Acapulco en 1697, esperando el barco; los cargos se siguieron vendiendo hasta 1812 (p. 72). Imagen quieta: el sillón vacío con su precio y, debajo, la base cargada con la doble cuenta. Sello y bucle.
+- **Cierre:** Remate: Cañete nunca se sentó: murió en el viaje, antes de llegar a Lima; los cargos se siguieron vendiendo hasta 1812 (p. 72). Imagen quieta: el sillón vacío con su precio y, debajo, la base cargada con la doble cuenta. Sello y bucle.
 
 ## Dirección
 
@@ -33,7 +33,7 @@ Sistema de la serie (`../mesa/solo_arbitraje.md` §1-2): la voz abre con lugar y
 - No suponer que Cañete habría cobrado: el remate cierra en su muerte, sin especular (A.1·11).
 - Fuera «el único comprador que no cobró».
 - Sacado de la voz (Enseñar, tope de 2 conceptos): el reparto. Si vuelve, con la redacción del Escribano: «además los obligaban a comprar mercancías y mulas "a precios exorbitantes" (p. 68)».
-- **Verificado (2026-12-11, fuera del libro):** el conde de Cañete del Pinar (Francisco José Núñez de Villavicencio) ofreció los 250 000 pesos en **1696** y murió en Acapulco el 20 de abril de **1697**, esperando el barco al Callao. Fuente: Domínguez Ortiz, «Un virreinato en venta» (1965), la que cita la n. 25 de Quiroz, y artículos que la siguen. En el short no se cita (Karma: dato menor sin cita en pantalla).
+- **Verificado (2026-12-11, fuera del libro):** el conde de Cañete del Pinar (Francisco José Núñez de Villavicencio) ofreció los 250 000 pesos en **1696** y murió en **1697** en el viaje, antes de llegar a Lima (un buscador da Acapulco y el 20 de abril; el Escribano no lo encontró en las fuentes, así que **no se dice el lugar**). Fuente: Domínguez Ortiz, «Un virreinato en venta» (1965), la que cita la n. 25 de Quiroz, y artículos que la siguen. En el short no se cita (Karma: dato menor sin cita en pantalla).
 - «Un comerciante»: la n. 25 dice «El comerciante Francisco de Villavicencio, conde de Cañete» (p. 71) [NUEVO-ESCRIBANO].
 - **[VERIFICAR]:**
 - Ninguno.
@@ -46,7 +46,7 @@ Sistema de la serie (`../mesa/solo_arbitraje.md` §1-2): la voz abre con lugar y
 | Escena | En 1696 un comerciante, el conde de Cañete, paga 250 000 pesos por ser virrey del Perú (p. 71). Debajo, el libro de cuentas de un corregidor: en una columna, los indios a los que cobró; en la otra, los que declaró (p. 68). |
 | Dato que se pesa | Desde 1678 se vendía el cargo de corregidor (p. 70). El tributo era de 4 a 9 pesos al año y lo cobraban también a los exentos (pp. 67-68). |
 | Giro | Declaraban menos contribuyentes y se quedaban con la diferencia (p. 68). |
-| Cierre | Cañete nunca se sentó en el sillón: murió en Acapulco en 1697, esperando el barco [EXT, verificado]. La venta de cargos «sería abolida solo en 1812» (p. 72). |
+| Cierre | Cañete nunca se sentó en el sillón: murió en el viaje, antes de llegar a Lima [EXT; reparo del Escribano, fe 2]. La venta de cargos «sería abolida solo en 1812» (p. 72). |
 
 - **Gancho elegido:** «En 1696, un comerciante, el conde de Cañete, pagó 250 000 pesos por ser virrey del Perú.»
 - **Otros:**
@@ -71,7 +71,7 @@ Sistema de la serie (`../mesa/solo_arbitraje.md` §1-2): la voz abre con lugar y
 - **Cambio:** el sillón y su precio arriba → el precio se reparte hacia abajo → la base cargada bajo el sillón vacío.
 - **Constantes y progresiones:** La masa pasa de arriba a abajo; la base, del 5 al 50 % del alto. Un eje vertical: arriba el cargo, abajo el tributo.
 - **Excepción:** La inversión de la masa.
-- **Curva (0–100, a medir en V2):** gancho 50 · corregidor 45 · tributo 60 · doble cuenta 80 (golpe) · Acapulco y 1812, 50 · imagen quieta 30 · sello 35. El golpe es el pico; el cierre queda quieto ≥ 1,5 s.
+- **Curva (0–100, a medir en V2):** gancho 50 · corregidor 45 · tributo 60 · doble cuenta 80 (golpe) · muerte en el viaje y 1812, 50 · imagen quieta 30 · sello 35. El golpe es el pico; el cierre queda quieto ≥ 1,5 s.
 
 ## Animación
 

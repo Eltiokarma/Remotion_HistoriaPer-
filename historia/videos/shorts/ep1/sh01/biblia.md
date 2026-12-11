@@ -13,7 +13,7 @@ Sistema de la serie (`../mesa/solo_arbitraje.md` §1-2): la voz abre con lugar y
 - **Regla de tinta:** disco en 1758; rótulo `1758 · Huancavelica`.
 - **Contexto (≤ 2 conceptos, terminado antes de 12 s):**
 - 3–5 s · ficha de Ulloa, 1,5 s: «el marino Antonio de Ulloa · gobernador de Huancavelica».
-- 5–10 s · **la mina de mercurio del rey** (concepto 1): «sin mercurio no se sacaba la plata» (mapa_contenido U1) [NUEVO-ESCRIBANO]. Ulloa es el concepto 2; Vega se dice «el gobernador anterior, Vega» (sale «interino»).
+- 5–10 s · **la mina de mercurio del rey** (concepto 1): con el mercurio se refinaba la plata (p. 80; sin comillas, reparo del Escribano) [NUEVO-ESCRIBANO]. Ulloa es el concepto 2; Vega se dice «el gobernador anterior, Vega» (sale «interino»).
 - **Cierre:** Remate: los mineros le daban regalos al gobernador, «costumbres que Ulloa rechazó y prohibió» (p. 86). Imagen quieta: las barras arriba, en las manos de las autoridades, y la casilla de Ulloa vacía. Sello y bucle.
 
 ## Dirección

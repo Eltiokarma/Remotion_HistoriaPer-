@@ -32,19 +32,19 @@ ningún otro short.
 - **Abre:** «En 1696, un comerciante, el conde de Cañete, pagó 250 000 pesos por ser virrey del Perú.» [NUEVO-ESCRIBANO: «un comerciante», n. 25]
 - **Tarjeta:** el que compraba un cargo también iba a cobrar · el libro de doble cuenta del corregidor · tributo de 4 a 9 pesos, cobrado también a los exentos (pp. 67-68) · declaraban menos indios y se quedaban con la diferencia (p. 68).
 - **Golpe:** la doble cuenta, con la diferencia en rojo.
-- **Cierre:** Cañete nunca se sentó: murió en Acapulco en 1697, esperando el barco. Los cargos se vendieron hasta 1812 (p. 72).
+- **Cierre:** Cañete nunca se sentó: murió en el viaje, antes de llegar a Lima. Los cargos se vendieron hasta 1812 (p. 72).
 - **Contexto:** corregidor y tributo · **45–60 s**
 
 **2 · sh10 · El virrey que llegó endeudado · 1707–1717**
 - **Abre:** «Lima, 1707. Llega el nuevo virrey, el marqués de Castelldosrius, lleno de deudas.» Había perdido sus propiedades en Barcelona (p. 94) [NUEVO-ESCRIBANO].
-- **Tarjeta:** no hacía falta comprar el cargo para hacer negocio · de cada cuatro pesos de la carga ilegal de tres barcos franceses, uno era suyo (p. 94) · lo denunciaron unos rivales de Lima ante el consejo del rey en España (p. 95) [NUEVO-ESCRIBANO: simplificación de «Consejo de Indias»].
+- **Tarjeta:** no hacía falta comprar el cargo para hacer negocio · de cada cuatro pesos de la carga ilegal de tres barcos franceses, uno era suyo (p. 94) · lo denunciaron unos comerciantes de Lima que se oponían al contrabando ante el consejo del rey en España (p. 95) [NUEVO-ESCRIBANO: simplificación de «Consejo de Indias»].
 - **Golpe:** separado en 1709, «una sanción con escasos precedentes».
 - **Cierre:** murió en Lima en 1710; su juicio de 1717 «no sancionó pena seria a sus herederos» (p. 95).
 - **Contexto:** virrey y contrabando · **55–70 s**
 
 **3 · sh02 · El informe secreto · 1748–1749**
 - **Abre:** «Entre 1748 y 1749, dos marinos del rey, Jorge Juan y Antonio de Ulloa, les escribieron a sus ministros dónde empezaba el abuso del Perú.»
-- **Tarjeta:** habían recorrido el Perú de 1736 a 1744 con la misión que fue a ayudar a medir la Tierra (pp. 60, 63) [NUEVO-ESCRIBANO] · «Empieza el abuso del Perú desde aquellos que debieran corregirlo» (p. 72) · «aquellos» eran el virrey (p. 72).
+- **Tarjeta:** habían recorrido Sudamérica («la América meridional», p. 60) de 1736 a 1744 con la misión que fue a ayudar a medir la Tierra (pp. 60, 63) [NUEVO-ESCRIBANO] · «Empieza el abuso del Perú desde aquellos que debieran corregirlo» (p. 72) · «aquellos» eran el virrey (p. 72).
 - **Golpe:** la cita, quieta, y la línea que la une al virrey.
 - **Cierre:** «permaneció inédito por más de siete décadas»; lo imprimió David Barry en Londres, en 1826 (pp. 60-61).
 - **Contexto:** quiénes escriben y el virrey; aquí se presenta Ulloa · **55–70 s**

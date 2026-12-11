@@ -46,7 +46,7 @@ Sistema de la serie (`../mesa/solo_arbitraje.md` §1-2): la voz abre con lugar y
 | Ángulo | No hacía falta comprar el cargo para hacer negocio con él. |
 | Escena | Lima, 1707. Llega Castelldosrius, primer virrey borbón; el cargo le llegó «como recompensa» en 1702, y llegó «fuertemente endeudado»: había perdido sus propiedades en Barcelona (p. 94) [NUEVO-ESCRIBANO]. |
 | Dato que se pesa | De cada cuatro pesos de la carga ilegal de tres barcos franceses, unos 3 millones, uno era del virrey (p. 94). |
-| Giro | Unos rivales de Lima lo denunciaron ante el consejo del rey en España (p. 95) [NUEVO-ESCRIBANO]. |
+| Giro | Unos comerciantes de Lima que se oponían al contrabando lo denunciaron ante el consejo del rey en España (p. 95) [NUEVO-ESCRIBANO]. |
 | Cierre | Separado en 1709, «una sanción con escasos precedentes»; murió en Lima en 1710 esperando su apelación, y «su tardía residencia en 1717 no sancionó pena seria a sus herederos» (p. 95). |
 
 - **Gancho elegido:** «Lima, 1707. Llega el nuevo virrey, el marqués de Castelldosrius, lleno de deudas.»
