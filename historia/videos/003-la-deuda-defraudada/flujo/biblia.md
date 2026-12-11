@@ -65,7 +65,7 @@ escena de la v7 (`E3·n`) o de la v3 (`E4·n`) sale cada una. Palabras y tiempos
 | s05 «Me los firmara de preferencia» | II | E3·4 | 140 (268) | 67 | 5:40 | 3 | de «un caso» a «una manera de trabajar, del mariscal al ministro» |
 | s06 Los consolidados | II | E3·5 (+ una frase de E3·6) | 150 (194) | 72 | 6:47 | 3 | de «algunos casos» a «la red tiene nombre y cabecilla, y así se infló la deuda» (paga la 1.ª mitad) |
 | s07 Hacia Londres | III | E3·7 + E4·1 | 110 (192 + 240) | 53 | 7:59 | 2 | de «la deuda se quedaba en Lima» a «un ministro viaja a Londres con un encargo que tiene que ver con los vales» |
-| s08 Un vale de mil pesos | III | E4·2 (1.ª mitad) | 120 (≈ 120) | 57 | 8:52 | 4 | de «un vale vale poco» a «cambiado por un bono, vale casi el doble, y alguien lo firmó» |
+| s08 Un vale de mil pesos | III | E4·2 (1.ª mitad) | 120 (≈ 120) | 57 | 8:52 | 4 | de «un vale vale poco» a «cambiado por un bono, cuatrocientos se vuelven casi mil, y alguien lo firmó» |
 | s09 El lavado | III | E4·2 (2.ª mitad) | 170 (≈ 137) | 81 | 9:49 | 3 | de «un negocio de uno» a «la mitad de la deuda se volvió externa: eso es lavar» |
 | s10 La denuncia | IV | E4·3 | 180 (272) | 86 | 11:10 | 3 | de «nadie dice nada» a «el intermediario de Novoa habla, y lo meten preso» |
 | s11 Cae Echenique | IV | E4·4 (1.ª mitad) + E3·6 (defensa) | 110 (≈ 60 + 50) | 53 | 12:36 | 2 | de «el que denunció, preso» a «el que denunció, ministro; el que cayó dice que benefició a miles» |
