@@ -139,3 +139,12 @@ investigación tras otra, hasta quitarle toda autoridad en la mina» (p. 88); «
 **A Dirección:** decidir si «sin haber podido cambiar esa red» es una frase de hecho o se acerca a la moraleja que se descartó
 («Las redes siguieron»). Mi lectura es que dice qué le pasó al protagonista y que contesta el cuadro 0, como pide el
 árbitro en §2.1. La alternativa mínima es «Dejó el Perú en 1764.».
+
+## Fe del Escribano y lo que decidió el orquestador (2026-12-11, `escribano_fe_v1.md`)
+
+El Escribano dio fe de las 12 frases, sin reparos de verdad. Se aplican sus dos sugerencias de estilo al texto de la toma
+(`voz_trabajo.txt` manda):
+- «hasta quitarle toda autoridad» pasa a «hasta **dejarlo sin ninguna autoridad**» (p. 88). «Quitarle» se oía como una
+  destitución que no hubo.
+- El cierre pasa a «**Tuvo que dejar el Perú en 1764.**» (p. 84). Conserva que se fue forzado, no repite «esa red» y deja el
+  golpe y el silencio sin explicar. «Sin haber podido cambiar esa red» era verdad, pero sobraba.
