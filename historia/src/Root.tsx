@@ -1,4 +1,4 @@
-import { Composition, Folder, type CalculateMetadataFunction } from 'remotion';
+import { Composition, Folder, Still, type CalculateMetadataFunction } from 'remotion';
 import { resolverEscenas } from './direction/timing';
 import { CATALOGO, type NombreEscena } from './escenas/esquemas';
 import type { VideoData } from './esquema';
@@ -10,6 +10,7 @@ import { validarVideo } from './validacion';
 import { SHORTS } from './shorts/registro';
 import { Short } from './shorts/Short';
 import { FOJAS_EP1 } from './shorts/ep1/registro';
+import { HojaEstilo } from './shorts/tinta/HojaEstilo';
 
 /** Valida el JSON, mide la voz de cada escena y calcula la duración total. */
 const calcular: CalculateMetadataFunction<PropsVideo> = async ({ props }) => {
@@ -53,6 +54,10 @@ export const RemotionRoot: React.FC = () => (
       {FOJAS_EP1.map((s) => (
         <Composition key={s.id} id={`short-${s.id}`} component={s.componente} defaultProps={{ data: s.data }}
           durationInFrames={s.data.duracion_c} fps={s.data.fps} width={s.data.ancho} height={s.data.alto} />
+      ))}
+      {/* hoja de estilo de tinta de la serie (Vuelta S): videos/shorts/ep1/S/README.md */}
+      {([1, 2, 3] as const).map((h) => (
+        <Still key={h} id={`hoja-tinta-${h}`} component={HojaEstilo} defaultProps={{ hoja: h }} width={1080} height={1920} />
       ))}
     </Folder>
     {/* todas las escenas reutilizables con datos de muestra, editables desde el panel de props */}
