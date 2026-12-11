@@ -67,11 +67,13 @@ const Punta: React.FC<{ p: Pt; ang: number; largo: number; ancho: number; rellen
   </g>
 );
 
-/** Flujo: flecha hueca (cinta de 18 px de papel con contorno ocre de 6 px y punta hueca). */
-export const FlechaFlujo: React.FC<Props & { anchoCinta?: number; punteada?: boolean }> = ({ id, desde, hasta, sagita = 0, k, color = TINTA.ocre, anchoCinta: cinta = 18, escala: e = 1, lienzo = { w: 1080, h: 1920 }, punteada = false }) => {
+/** Flujo: flecha hueca (cinta de 18 px de papel con contorno ocre de 6 px y punta hueca). `relleno` y `contorno` (px) cambian
+ * la cinta y su borde: la flecha de plata de sh03 v3 va en luz con contorno de tinta de 4 px (plan_animacion.md, P6). */
+export const FlechaFlujo: React.FC<Props & { anchoCinta?: number; punteada?: boolean; relleno?: string; contorno?: number }> = ({ id, desde, hasta, sagita = 0, k, color = TINTA.ocre, anchoCinta: cinta = 18, escala: e = 1, lienzo = { w: 1080, h: 1920 }, punteada = false, relleno = TINTA.papel, contorno: c0 = 6 }) => {
   if (k <= 0.01) return null;
   const cv = curva(desde, hasta, sagita);
   const anchoCinta = cinta * e;
+  const contorno = c0 * e;
   const punta = { largo: 26 * e, ancho: anchoCinta + 22 * e };
   const tip = cv.en(k);
   // la cinta llega a la base de la punta
@@ -84,17 +86,17 @@ export const FlechaFlujo: React.FC<Props & { anchoCinta?: number; punteada?: boo
         </mask>
       </defs>
       <g mask={`url(#${id}-m)`}>
-        <path d={cv.d} fill="none" stroke={color} strokeWidth={anchoCinta + 12 * e} strokeLinecap="butt" />
-        <path d={cv.d} fill="none" stroke={TINTA.papel} strokeWidth={anchoCinta} strokeLinecap="butt" />
+        <path d={cv.d} fill="none" stroke={color} strokeWidth={anchoCinta + 2 * contorno} strokeLinecap="butt" />
+        <path d={cv.d} fill="none" stroke={relleno} strokeWidth={anchoCinta} strokeLinecap="butt" />
         {/* lo que no pasó: la cinta cortada a trechos (la flecha prohibida) */}
-        {punteada ? <path d={cv.d} fill="none" stroke={TINTA.papel} strokeWidth={anchoCinta + 14 * e} strokeLinecap="butt" strokeDasharray={`${10 * e} ${16 * e}`} strokeDashoffset={-14 * e} /> : null}
+        {punteada ? <path d={cv.d} fill="none" stroke={relleno} strokeWidth={anchoCinta + 14 * e} strokeLinecap="butt" strokeDasharray={`${10 * e} ${16 * e}`} strokeDashoffset={-14 * e} /> : null}
       </g>
       {/* el arranque cerrado: la cinta sale de un borde, no de la nada */}
       {(() => {
         const a = cv.en(0);
-        return <g transform={`translate(${a.p.x} ${a.p.y}) rotate(${(a.ang * 180) / Math.PI})`}><line x1={0} x2={0} y1={-(anchoCinta + 12 * e) / 2} y2={(anchoCinta + 12 * e) / 2} stroke={color} strokeWidth={6 * e} /></g>;
+        return <g transform={`translate(${a.p.x} ${a.p.y}) rotate(${(a.ang * 180) / Math.PI})`}><line x1={0} x2={0} y1={-(anchoCinta + 2 * contorno) / 2} y2={(anchoCinta + 2 * contorno) / 2} stroke={color} strokeWidth={contorno} /></g>;
       })()}
-      <Punta p={tip.p} ang={tip.ang} largo={punta.largo} ancho={punta.ancho} relleno={TINTA.papel} color={color} grosor={6 * e} />
+      <Punta p={tip.p} ang={tip.ang} largo={punta.largo} ancho={punta.ancho} relleno={relleno} color={color} grosor={contorno} />
     </svg>
   );
 };

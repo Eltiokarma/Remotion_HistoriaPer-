@@ -4165,7 +4165,7 @@
       "id": "sh-ep1",
       "fase": "sh",
       "titulo": "Rehacer los shorts del Ep. 1 (1–2 min): dirección con la mesa de skills, guiones, un short de muestra",
-      "entregable": "Pedido de Karma (2026-12-11): shorts del Ep. 1 rehechos con el flujo v2 (FLUJO_SHORTS.md) y la mesa de skills. Muestras S6 v2 y v3 rechazadas; flujo v2 aprobado; vuelta S (hoja de estilo de tinta) aprobada; voz Joder Jolines B elegida; regla «cada short es un chisme aparte»; gate V0 aprobado el 2026-12-11: 8 shorts cronológicos en tres tandas (sh09 y sh07 de reserva), doble fe del Escribano. Muestras: sh03 y sh06, en V1. V1 de sh03 y sh06 cerrada por Dirección (v1_puerta.md); animatics V2 a 540×960 renderizados (sh03 53,95 s; sh06 54,20 s; mezcla −16,0 LUFS), esperando la prueba de Karma.",
+      "entregable": "Pedido de Karma (2026-12-11): shorts del Ep. 1 rehechos con el flujo v2 (FLUJO_SHORTS.md) y la mesa de skills. Muestras S6 v2 y v3 rechazadas; flujo v2 aprobado; vuelta S (hoja de estilo de tinta) aprobada; voz Joder Jolines B elegida; regla «cada short es un chisme aparte»; gate V0 aprobado el 2026-12-11: 8 shorts cronológicos en tres tandas (sh09 y sh07 de reserva), doble fe del Escribano. Muestras: sh03 y sh06, en V1. V1 de sh03 y sh06 cerrada por Dirección (v1_puerta.md); animatics V2 a 540×960 renderizados (sh03 53,95 s; sh06 54,20 s; mezcla −16,0 LUFS), esperando la prueba de Karma. Karma rechazó el animatic V2 de sh03 («pobremente animado»); plan V2 de animación (sh03/v2/plan_animacion.md) y bloque 1 del animatic V3 construido (composición animatic-sh03-v3, cuadros 0–449: el árbol de tinta que se dibuja con la voz; sh03/v2/bloque1.md).",
       "estado": "en_curso",
       "depende_de": [
         "sh-construir"
@@ -4175,7 +4175,7 @@
         "inicio": "2026-12-11",
         "fin": null
       },
-      "bloqueo": "Prueba de Karma sobre los animatics V2 de sh03 y sh06",
+      "bloqueo": "Bloques 2–4 del animatic V3 de sh03 y revisión de Karma del bloque 1",
       "evidencia": [
         "historia/videos/shorts/ep1/PROTOCOLO_MESA.md",
         "historia/videos/shorts/ep1/mapa_contenido.md",
@@ -4193,12 +4193,15 @@
         "historia/videos/shorts/ep1/v0/escribano_fe_2.md",
         "historia/videos/shorts/ep1/v1_puerta.md",
         "historia/videos/shorts/ep1/animatic_v2.md",
-        "historia/src/shorts/animatic/"
+        "historia/src/shorts/animatic/",
+        "historia/videos/shorts/ep1/sh03/v2/plan_animacion.md",
+        "historia/videos/shorts/ep1/sh03/v2/bloque1.md",
+        "historia/videos/shorts/ep1/sh03/v2/bloque1_contactos.jpg"
       ],
       "tiempo": {
         "humano_min": null,
         "agente": null,
-        "render_s": 341,
+        "render_s": 446,
         "maquina": "contenedor"
       }
     }

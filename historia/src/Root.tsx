@@ -13,7 +13,9 @@ import { FOJAS_EP1 } from './shorts/ep1/registro';
 import { HojaEstilo } from './shorts/tinta/HojaEstilo';
 import { AnimaticShort } from './shorts/animatic/AnimaticShort';
 import { ANIMATICS } from './shorts/animatic/registro';
-import { duracionAnimatic } from './shorts/animatic/tipos';
+import { duracionAnimatic, type AnimaticData } from './shorts/animatic/tipos';
+import { ArbolSh03 } from './shorts/animatic/sh03v3/ArbolSh03';
+import sh03 from './shorts/animatic/sh03.json';
 
 /** Valida el JSON, mide la voz de cada escena y calcula la duración total. */
 const calcular: CalculateMetadataFunction<PropsVideo> = async ({ props }) => {
@@ -63,6 +65,9 @@ export const RemotionRoot: React.FC = () => (
         <Composition key={a.id} id={`animatic-${a.id}`} component={AnimaticShort} defaultProps={{ data: a }}
           durationInFrames={duracionAnimatic(a)} fps={a.fps} width={a.ancho} height={a.alto} />
       ))}
+      {/* animatic V3 de sh03: un solo lienzo, el árbol de tinta que se dibuja con la voz (v2/plan_animacion.md); mismo audio que V2 */}
+      <Composition id="animatic-sh03-v3" component={ArbolSh03} defaultProps={{ data: sh03 as unknown as AnimaticData }}
+        durationInFrames={duracionAnimatic(sh03 as unknown as AnimaticData)} fps={30} width={540} height={960} />
       {/* hoja de estilo de tinta de la serie (Vuelta S): videos/shorts/ep1/S/README.md */}
       {([1, 2, 3] as const).map((h) => (
         <Still key={h} id={`hoja-tinta-${h}`} component={HojaEstilo} defaultProps={{ hoja: h }} width={1080} height={1920} />
