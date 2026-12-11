@@ -1,8 +1,6 @@
 # Flujo de los shorts · ronda 1 · silla de Dirección
 
-2026-12-11. Skills cargados: `direccion-historia` (con `referencias.md`) y `canal-historia`. Leídos: `FLUJO_SHORTS.md`,
-`SKILLS_SHORTS.md`, `PROTOCOLO_MESA.md`, los dos informes del S6, `muestra2_arbitraje.md`, las tres auditorías del S6 v3 y
-`INVENTARIO.md`.
+2026-12-11. Skills cargados: `direccion-historia` (con `referencias.md`) y `canal-historia`.
 
 ## 1. Cómo trabaja un director
 

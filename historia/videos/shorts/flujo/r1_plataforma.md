@@ -16,12 +16,12 @@ muestra a alguien del público. Del skill:
 ## 2. Por qué el flujo lineal falla en mi parte
 
 - **Mis pruebas solo existen en el tiempo.** El gancho de 2 s, el robo a los 10 s y el bucle que empalma no se ven en un
-  texto. En el S6 v3 aprobé esas tres cosas sobre una tabla del guion. El arbitraje lo dice: «estimado sobre la tabla; se
-  mide en el render». Cuando por fin se vio, cambiar el gancho costaba un short entero.
-- **Gané sin ver la imagen.** Plataforma impuso el orden de la voz y la imagen se acomodó a él. La auditoría de estructura
-  lo resume: «el clímax pesa menos que el promedio». Un gancho que suena fuerte sobre un cuadro débil no retiene.
+  texto. En el S6 v3 aprobé esas tres cosas sobre una tabla del guion. («estimado sobre la tabla; se mide en el
+  render»). Al verlo, cambiar el gancho costaba un short entero.
+- **Gané sin ver la imagen.** Plataforma impuso el orden de la voz y la imagen se acomodó a él. Estructura: «el clímax pesa
+  menos que el promedio».
 - **«Verde, parece boceto» describe, no diagnostica.** Para saber dónde se rompe hace falta una pieza que corra.
-- **El flujo termina al publicar.** No hay una vuelta que lleve lo aprendido del short 1 al guion del short 3.
+- **El flujo termina al publicar:** lo aprendido del short 1 no vuelve al guion del short 3.
 
 ## 3. Qué recibo y qué entrego
 
@@ -38,17 +38,16 @@ descripción, el orden y **un solo experimento** por tanda.
 
 ## 4. Artefacto compartido
 
-1. **La biblia del short**, una página por short. Lleva la frase, la promesa, el protagonista, el golpe, las cifras de
-   intensidad que pide Estructura, mi ficha y las decisiones abiertas con su dueño.
-2. **El animatic vivo**, un solo MP4 por short que se reemplaza en cada vuelta. Todas las sillas critican esa misma pieza
-   con el minuto exacto («en 0:11 no se ve quién roba»). Hoy cada silla revisa un objeto distinto.
+1. **La biblia del short**, una página: frase, promesa, protagonista, golpe, cifras de intensidad, mi ficha y decisiones
+   abiertas con su dueño.
+2. **El animatic vivo**, un solo MP4 por short que se reemplaza en cada vuelta. Todas las sillas lo critican con minuto
+   exacto («en 0:11 no se ve quién roba»).
 3. **El tablero**: una fila por short, con el peldaño en que va y quién tiene la pelota.
 
 ## 5. Propuesta: vueltas sobre una escalera de fidelidad
 
-Cada vuelta cierra con todas las sillas sobre la misma pieza. Dirección decide el cambio, uno por vez cuando se pueda.
-Desde cualquier peldaño se puede volver atrás: si en la vuelta 2 nadie entiende el robo, se reescribe en la vuelta 0, que
-cuesta minutos.
+Cada vuelta cierra con todas las sillas sobre la misma pieza. Dirección decide el cambio, uno por vez cuando se pueda. Se puede volver atrás: si en la vuelta 2
+nadie entiende el robo, se reescribe en la vuelta 0.
 
 | Vuelta | Pieza | Qué hago yo | Puerta |
 |---|---|---|---|
@@ -61,8 +60,8 @@ cuesta minutos.
 
 **La voz temporal debe ser la misma voz y el mismo motor del final** (ElevenLabs), en una toma por tramo, como manda
 `historia/CLAUDE.md` §1.1·1, y se regenera entera cuando cambia el texto. Una TTS distinta falsea la cadencia, y el gancho y
-el empalme del bucle dependen de ella. El banco solo sirve si el short final lo va a usar. Es una hipótesis: se confirma
-comparando el animatic con la versión final.
+el empalme del bucle dependen de ella. Hipótesis: se confirma comparando animatic y
+versión final.
 
 ## 6. Qué ve Karma y cuándo
 
