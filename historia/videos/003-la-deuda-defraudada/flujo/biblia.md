@@ -13,20 +13,20 @@ nuevos las escribe Texto en la V0b (ver «Siguiente encargo»).
 
 ## Estado (lo primero que lee la otra cuenta y Gerson)
 
-- **Vuelta actual:** V0 · episodio (Dirección: actos, cortes, curva y biblia). **Puerta V0 → Gerson.**
-- **Siguiente encargo:** V0b, con el visto bueno de Gerson a los cortes: Escribano (registro de hechos con fe), Texto (tarjetas
-  afinadas y `guion-fusion-v1.md` acto por acto), Enseñar, Plataforma, Pantalla, Sonido, Imagen y Constructor, cada uno en su
-  apartado. Encargo en [`vueltas/V0-episodio/encargo.md`](vueltas/V0-episodio/encargo.md).
-- **Bloqueado por:** el visto bueno de Gerson a la fusión y a la tabla de cortes (lección G18: ninguna línea aprobada se borra sin
-  pasar por él). No se escribe guion antes, porque un corte rechazado rehace los actos.
-- **Última decisión de Gerson:** 2026-12-11, fusionar el Ep. 3 y el Ep. 4 en un largo de unos 20 min; Dreyfus pasa a Ep. 4 (chat de
-  esta sesión). Ese mismo día: los n.º 1–10 de la v7 del Ep. 3 y las 12 filas de «Cambios v2 → v3» del Ep. 4, incluidas la 4, la 8 y la 9
-  (el bucle de la lista de pagos).
+- **Vuelta actual:** V0b · episodio (las sillas, sobre la V0 de Dirección que Gerson aprobó).
+- **Siguiente encargo:** V0b en curso: Texto escribe `guion-fusion-v1.md`; Escribano, Enseñar, Plataforma, Imagen, Pantalla y
+  Sonido, sus apartados. Después, la fe por acto (otra pasada) y la puerta V0. Encargo en
+  [`vueltas/V0b-episodio/encargo.md`](vueltas/V0b-episodio/encargo.md).
+- **Bloqueado por:** —
+- **Última decisión de Gerson:** 2026-12-11 (mensaje desde otra sesión): **la puerta V0 pasa.** Cortes aprobados «mientras el
+  episodio mantenga coherencia», y prefiere **escucharlo antes que leerlo**; palabra del episodio, *los consolidados*; el episodio
+  vive en `003-la-deuda-defraudada/`, `004-el-lavado/` queda como historial y Dreyfus pasa a Ep. 4; la muestra del piloto, «no te
+  preocupes»; da acceso a la bandeja de notas. Sin merge a `main` sin su visto bueno.
 - **Pruebas con personas:** sin personas.
 - **Peldaño por escena:** sin medir. El animatic del Ep. 3 existe para s00–s07 de la v7; del Ep. 4 no hay piezas en R2 (0 entradas
   en `recursos/manifiesto.json`; el Ep. 3 tiene 434). Lo mide Constructor en V0b.
-- **Bandeja de notas de Gerson:** `db_query` sobre el slug `6b5a0e70-…` respondió «not found» desde esta cuenta (igual que en la
-  sesión del Ep. 4). No se procesaron notas.
+- **Bandeja de notas de Gerson:** Gerson dijo que da acceso; a las 19:40 UTC del 2026-12-11 `db_query` seguía respondiendo
+  «not found» desde esta cuenta. Se vuelve a probar al empezar cada sesión.
 
 ## Dirección
 
@@ -339,18 +339,11 @@ su visto bueno en bloque** (G18). Lo que sale de la voz puede quedar en pantalla
 
 ## Pendientes de Gerson (lista corta)
 
-1. **La fusión y sus cortes.** ¿Va la tabla «Descartado» tal como está? Los más grandes: la defensa de Echenique con el 65 % y la
-   grava, la tesis de Quiroz, Tristán y la acusación de 1831 (solo a pantalla), la corrupción percibida y sistémica, y la escena
-   entera de los que volvieron (Witt incluido).
-2. **La palabra del episodio:** *los consolidados* (recomendada: abre en s06 y vuelve como «el viejo consolidado» en s15, que deja
-   planteado a Dreyfus) o *lavar*.
-3. **Carpeta, título y número.** Propuesta: el episodio fusionado vive en `003-la-deuda-defraudada/` (es el Ep. 3; su `flujo/`
-   es este); `004-el-lavado/` queda como historial y la v3 sigue en su rama sin fusionarse; Dreyfus (`006-el-contrato-dreyfus/`)
-   pasa a Ep. 4. Hay que cambiar después `mapa-serie.md` y el guion de Dreyfus, que dicen «Ep. 5» y esperan «la tarjeta del Ep. 4»:
-   ¿lo hace la cuenta `largos` (Dreyfus también es un largo) o la cuenta `flujo`?
-4. **Para la V2:** si autoriza una muestra de 2 a 4 minutos del acto piloto (el V) y quién consigue a las 3 personas de la prueba
-   (FLUJO §11, n.º 3 y 4). Sin eso, se revisa con hojas de cuadros y la voz, y la biblia dice «sin personas».
-5. **La bandeja de notas** no se puede leer desde esta cuenta («not found»). ¿Da acceso, o deja aquí las notas de estos episodios?
+Resueltos el 2026-12-11 (ver «Registro de decisiones»). Abiertos:
+
+1. **Cómo quiere oírlo.** «Prefiere escucharlo antes que leerlo»: la próxima entrega para él es audio (la voz de trabajo del acto
+   piloto en V2), no el guion. Si quiere oír antes el episodio entero con la voz de trabajo, se adelanta la voz de todos los actos.
+2. **Personas de prueba:** sin respuesta. Mientras tanto, «sin personas».
 
 ## Registro de decisiones
 
@@ -365,3 +358,6 @@ su visto bueno en bloque** (G18). Lo que sale de la voz puede quedar en pantalla
 | 2026-12-11 | V0 | La cuenta es la de la década (A.3, 50 millones); el 65 % del A.7 sale de la voz | `mapa-serie.md`: una sola serie por comparación; lo hereda Dreyfus | — |
 | 2026-12-11 | V0 | Dos cameos: el cuervo (s09) y el gato (s14) | `DIRECCION_EXPEDIENTE.md` §4 | — |
 | 2026-12-11 | V0 | El acto piloto es el V (salvo que Enseñar muestre en V1 que es el III) | FLUJO §4, V1 | — |
+| 2026-12-11 | V0 → V0b | **Gerson pasa la puerta V0**: cortes aprobados (con coherencia; prefiere oírlo); palabra *los consolidados*; carpeta 003, 004 como historial, Dreyfus = Ep. 4; muestra «no te preocupes»; da acceso a las notas | Gerson (mensaje desde otra sesión) | — |
+| 2026-12-11 | V0b | *lavar* queda como concepto en tiza (s09), no a pantalla completa | `historia/CLAUDE.md` §1.3 (una palabra por episodio) | — |
+| 2026-12-11 | V0b | «No te preocupes» por la muestra se lee como: no hace falta pedir permiso para la muestra del piloto a 960 × 540; se hace en V2 y se le entrega con la voz | FLUJO §11, n.º 3 | — |
