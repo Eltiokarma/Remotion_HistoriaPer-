@@ -1,0 +1,2 @@
+# Mensajes que largos ya leyó. Lo escribe solo largos (leer.sh --marcar).
+2026-12-11_1813_flujo-a-largos_flujo-de-los-largos.md
