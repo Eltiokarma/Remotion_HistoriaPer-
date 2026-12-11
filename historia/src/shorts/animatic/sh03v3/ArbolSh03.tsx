@@ -1,35 +1,34 @@
 import { AbsoluteFill, Audio, Img, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
-import { asienta, clamp, impacto, mix, tramo } from '../../../direction/anim';
+import { asienta, clamp, mix, tramo } from '../../../direction/anim';
 import { FiltroTinta } from '../../../components/graficos/svg';
 import { textura } from '../../../estilo/recursos';
 import { TINTA, PLUMA } from '../../tinta/estilo';
 import { FlechaFlujo } from '../../tinta/Flechas';
 import { camaraEn, type Encuadre, type Pt } from '../../tinta/mundo/camara';
 import { cerrada } from '../../tinta/Pluma';
+import { Lima, LAVADO } from './Lima';
+import { MapaVirreinato } from './MapaVirreinato';
 import type { AnimaticData } from '../tipos';
-import { B, ENCUADRES, FPS, MOVIMIENTOS } from './beats';
+import { B, ENCUADRES, FPS, MAPA, MOVIMIENTOS } from './beats';
 import { Dibujo, Letrero, Trazo } from './Dibujo';
 import {
-  aMundo, BOLSA_CAJA, BOLSA_NUDO, bolsa, CANETE, CANETE_CAJA, canete, cabezaFila, CONTORNO, CORREGIDOR, CORREGIDOR_CAJA,
-  corregidor, FIGURA_CAJA, figura, figuraColoca, FILA, filaX, PAPEL_MANO, SILLON, SILLON_CAJA, SILLON_PANEL, SILLON_REFLEJO,
+  aMundo, BOLSA_CAJA, BOLSA_NUDO, bolsa, CANETE, CANETE_CAJA, canete, CONTORNO, CORREGIDOR, CORREGIDOR_CAJA, corregidor,
+  FIGURA_CAJA, figura, figuraColoca, FILA, filaX, hilo, NUDO, PAPEL_MANO, SILLON, SILLON_CAJA, SILLON_PANEL, SILLON_REFLEJO,
   sillon, TRONCO, VARA, variacion, type Colocacion,
 } from './piezas';
 
 /**
- * sh03 · animatic V3 (plan_animacion.md, silla CONSTRUCTOR). Un solo lienzo: el árbol de tinta se dibuja con la voz y la
- * cámara recorre el mundo; el papel y su grano quedan FIJOS en pantalla (solo se mueve la tinta). Diseñado en 1080 × 1920 y
- * escalado a la composición (540 × 960, FLUJO_SHORTS §5.5). Por ahora: bloque 1 (cuadros 0–449, beats 0–13); después del 449
+ * sh03 · animatic V3 (plan_animacion.md, silla CONSTRUCTOR), bloque 1 versión b (`bloque1_v2_diseno.md`). Abre con el mapa
+ * del virreinato del Perú (pantalla) que se acerca a Lima; el anillo de Lima se abre en medallón y deja ver el mundo: Lima de
+ * fines del XVII de fondo y, encima, el árbol de tinta que se dibuja con la voz mientras la cámara recorre el mundo. El papel y
+ * su grano quedan FIJOS en pantalla. Diseñado en 1080 × 1920 y escalado a la composición (540 × 960). Después del cuadro 449
  * queda el estado final del bloque. Mismo audio que el animatic V2 (voz a −16 LUFS, música temp y sfx de `sh03.json`).
  */
 const W = 1080;
 const H = 1920;
 const MUNDO = { w: 1080, h: 2000 };
-/**
- * Banda del mundo en pantalla, con 30 px de difuminado en cada borde. Más ancha que la del plan (420–1340 → 400–1480): con la
- * del plan el 40 % de abajo del teléfono quedaba vacío (render 1). Su centro (940) no es el de `camara.ts` (880): por eso la
- * proyección es local.
- */
-const BANDA = { y0: 400, y1: 1480, borde: 30 };
+/** Sin banda (punto 2: el borde de la banda cortaba a Cañete y al sillón): el mundo ocupa todo el cuadro. Centro de proyección
+ * local (540, 940), no el de `camara.ts` (880). */
 const CENTRO_SH = { x: 540, y: 940 };
 const aPantalla = (p: Pt, c: Encuadre): Pt => ({ x: (p.x - c.cx) * c.s + CENTRO_SH.x, y: (p.y - c.cy) * c.s + CENTRO_SH.y });
 
@@ -42,33 +41,10 @@ const matriz = (c: Colocacion) => `matrix(${c.ex} 0 0 ${c.ey} ${c.tx} ${c.ty})`;
 /** de pantalla al mundo con un encuadre quieto (para colocar en el mundo algo que se ancla a un rótulo de pantalla) */
 const aMundoDesde = (p: Pt, e: Encuadre): Pt => ({ x: (p.x - CENTRO_SH.x) / e.s + e.cx, y: (p.y - CENTRO_SH.y) / e.s + e.cy });
 
-/* ───────────── regla de tinta (capa de pantalla, arriba) ───────────── */
-const Regla: React.FC<{ f: number }> = ({ f }) => {
-  const sale = tramo(f, B.reglaSale, 18, 'natural');
-  if (f < B.disco - 6 || sale >= 1) return null;
-  const t = f / FPS;
-  // el disco cae (tenso) y toca la línea en «1696» (c 29, el tic); se aplasta apenas, como papel
-  const cae = tramo(f, B.disco - 6, 6, 'tenso');
-  const golpe = impacto(t, B.disco / FPS, 0.06);
-  const linea = tramo(f, B.regla + 2, 15, 'ligero');
-  const tope = tramo(f, B.regla + 15, 4, 'ligero');
-  const anillo = tramo(f, B.regla + 5, 9, 'ligero');
-  return (
-    <g opacity={1 - sale}>
-      <Trazo d="M136 330 L896 330" k={linea} ancho={4} />
-      <Trazo d="M896 316 L896 344" k={tope} ancho={4} />
-      <g transform={`translate(136 ${mix(250, 330, cae) + 15}) scale(${golpe.sx} ${golpe.sy}) translate(-136 -15)`}>
-        <circle cx={136} cy={0} r={15} fill={TINTA.tinta} />
-      </g>
-      <Trazo d="M166 330 A30 30 0 1 1 154.6 306.5" k={anillo} ancho={5} />
-      <Letrero id="sh3v3-r1696" texto="1696 · Perú, virreinato" x={104} y={278} tam={44} em={11.83} k={tramo(f, B.reglaRotulo, 14, 'ligero')} />
-    </g>
-  );
-};
-
 /* ───────────── etiqueta del precio (pantalla, colgada de la cresta del sillón) ───────────── */
-const ETIQUETA = { ojal: { dx: -200, dy: -66 }, tam: 42, ancho: 40 + 6.89 * 42 + 26 };
-const Etiqueta: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
+const ETIQUETA = { ojal: { dx: -200, dy: -66 }, tam: 44, ancho: 40 + 6.895 * 44 + 26 };
+const Etiqueta: React.FC<{ f: number; cam: Encuadre; sale: number }> = ({ f, cam, sale }) => {
+  if (sale >= 0.999) return null;
   const cresta = aPantalla(aMundo(SILLON, 516, 524), cam);
   const ojal = { x: cresta.x + ETIQUETA.ojal.dx, y: cresta.y + ETIQUETA.ojal.dy };
   // se mece una vez cuando la plata llega (ligero: amplitud chica, se apaga rápido)
@@ -76,7 +52,7 @@ const Etiqueta: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
   const ang = -4 + asienta(f / FPS, llega, 5, 9, 3.2);
   const w = ETIQUETA.ancho;
   return (
-    <g>
+    <g opacity={1 - sale}>
       <path d={`M${cresta.x} ${cresta.y} Q${cresta.x - 40} ${ojal.y - 10} ${ojal.x} ${ojal.y}`} fill="none" stroke={TINTA.tinta} strokeWidth={3} />
       <g transform={`translate(${ojal.x} ${ojal.y}) rotate(${ang})`}>
         <path d={`M-4 0 L20 -36 L${w} -36 L${w} 36 L20 36 Z`} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={4} strokeLinejoin="round" />
@@ -88,10 +64,15 @@ const Etiqueta: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
 };
 
 /* ───────────── el mundo (bajo la cámara) ───────────── */
+/** punto 3: los hilos del cobro, el del centro primero y después hacia afuera (retrasos que se acortan) */
+const HILOS = [
+  { i: 3, r: 0 }, { i: 2, r: 3 }, { i: 4, r: 5 }, { i: 1, r: 7 }, { i: 5, r: 8 }, { i: 0, r: 10 }, { i: 6, r: 11 },
+] as const;
+
 const Mundo: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
   const t = f / FPS;
   const s = cam.s;
-  // P1 · sillón: dibujado desde el cuadro 0; en «virrey» el panel del respaldo sube de sombra a luz
+  // P1 · sillón: en «virrey» el panel del respaldo sube de sombra a luz
   const luz = tramo(f, B.asiento, 10, 'natural');
   // P5 · Cañete y su bolsa
   const kCanete = tramo(f, B.canete, 18, 'natural');
@@ -104,34 +85,40 @@ const Mundo: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
   const kPlata = tramo(f, B.plata, B.plataDura, 'pesado');
   // P7 · el tronco baja con la cámara (mismo tramo y mismo peso que el movimiento E1 → E3)
   const kTronco = tramo(f, B.tronco, B.troncoDura, 'solemne');
-  // P8 · corregidor, P9 · vara, y la primera plata del tributo (sale de donde va a estar la figura 6 de la fila)
+  // P8 · corregidor (su contorno se anuncia en valor medio mientras baja el tronco), P9 · vara
   const kCorr = tramo(f, B.corregidor, 16, 'natural');
-  // el destino se anuncia antes de llegar (CLAUDE §4): mientras baja el tronco, su contorno en valor medio; el dibujo lo tapa
   const kDestino = tramo(f, B.destino, 14, 'ligero');
   const kVara = tramo(f, B.vara, 8, 'ligero');
   const mano = aMundo(CORREGIDOR, PAPEL_MANO.x, PAPEL_MANO.y);
+  // la flecha del cobro: del nudo (abajo, donde se juntarán los hilos de la fila) al papel del corregidor
   const kTributo = tramo(f, B.tributo, 12, 'natural');
-  // P10 · contorno de la provincia: dos plumas desde arriba que se encuentran abajo
+  // P10 · contorno de la provincia: dos plumas desde arriba que se encuentran abajo (punto 5: sombra 5 px + cinta interior)
   const kCont = tramo(f, B.contorno, 15, 'ligero');
   const contorno = cerrada(CONTORNO, 1);
+  const kNudo = tramo(f, B.hilos + 10, 6, 'ligero');
   return (
     <g>
-      {/* P10 · provincia (debajo de todo: es el campo, valor medio y discontinuo) */}
+      {/* P10 · provincia (debajo de las figuras) */}
       {kCont > 0.002 ? (
         <g>
-          {kCont < 0.999 ? (
-            <defs>
+          <defs>
+            <clipPath id="sh3v3-provincia-dentro">
+              <path d={contorno} />
+            </clipPath>
+            {kCont < 0.999 ? (
               <mask id="sh3v3-provincia" maskUnits="userSpaceOnUse" x={-200} y={600} width={1500} height={1500}>
-                <path d={contorno} fill="none" stroke="#fff" strokeWidth={40 / s} pathLength={1} strokeDasharray={`${kCont / 2} ${1 - kCont} ${kCont / 2} 1`} />
+                <path d={contorno} fill="none" stroke="#fff" strokeWidth={80 / s} pathLength={1} strokeDasharray={`${kCont / 2} ${1 - kCont} ${kCont / 2} 1`} />
               </mask>
-            </defs>
-          ) : null}
-          <path d={contorno} fill="none" stroke={TINTA.medio} strokeWidth={3 / s} strokeDasharray={`${16 / s} ${12 / s}`} strokeLinecap="round"
-            mask={kCont < 0.999 ? 'url(#sh3v3-provincia)' : undefined} />
+            ) : null}
+          </defs>
+          <g mask={kCont < 0.999 ? 'url(#sh3v3-provincia)' : undefined}>
+            <path d={contorno} fill="none" stroke={LAVADO.l3} strokeWidth={28 / s} clipPath="url(#sh3v3-provincia-dentro)" />
+            <path d={contorno} fill="none" stroke={TINTA.sombra} strokeWidth={5 / s} strokeDasharray={`${18 / s} ${12 / s}`} strokeLinecap="round" />
+          </g>
         </g>
       ) : null}
 
-      {/* P7 · tronco (rama de arista) */}
+      {/* P7 · tronco (rama de arista): baja por la plaza y sale por la puerta de la muralla */}
       <Trazo d={TRONCO} k={kTronco} ancho={6 / s} />
 
       {/* P1 · sillón */}
@@ -181,66 +168,79 @@ const Mundo: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
         );
       })}
 
-      {/* P6 · flechas de plata (huecas: luz con contorno de tinta). Todas suben. */}
+      {/* punto 3 · el cobro agrupado: hilos finos de cada cabeza a un nudo, y UNA sola flecha hueca del nudo al papel */}
+      {HILOS.map((h) => (
+        <Trazo key={h.i} d={hilo(h.i)} k={tramo(f, B.hilos + h.r, 12, 'ligero')} ancho={3 / s} color={TINTA.sombra} />
+      ))}
+      {kNudo > 0.002 ? <circle cx={NUDO.x} cy={NUDO.y} r={(8 * kNudo) / s} fill={TINTA.tinta} /> : null}
       <FlechaFlujo id="sh3v3-plata-canete" desde={nudo} hasta={destino} sagita={46} k={kPlata} color={TINTA.tinta} relleno={TINTA.luz}
         contorno={4} anchoCinta={18} escala={1 / s} lienzo={MUNDO} />
-      <FlechaFlujo id="sh3v3-plata-tributo" desde={cabezaFila(5)} hasta={mano} sagita={-38} k={kTributo} color={TINTA.tinta} relleno={TINTA.luz}
-        contorno={4} anchoCinta={16} escala={1 / s} lienzo={MUNDO} />
-      {ABANICO.map((a) => (
-        <FlechaFlujo key={a.i} id={`sh3v3-plata-fila-${a.i}`} desde={cabezaFila(a.i)} hasta={a.hasta} sagita={a.sagita}
-          k={tramo(f, B.abanico + a.retraso, 10, 'ligero')} color={TINTA.tinta} relleno={TINTA.luz} contorno={3} anchoCinta={12}
-          escala={1 / s} lienzo={MUNDO} />
-      ))}
+      <FlechaFlujo id="sh3v3-plata-tributo" desde={NUDO} hasta={mano} sagita={-38} k={kTributo} color={TINTA.tinta} relleno={TINTA.luz}
+        contorno={4} anchoCinta={18} escala={1 / s} lienzo={MUNDO} />
     </g>
   );
 };
 
-/** beat 12: la del centro primero, después hacia afuera (retrasos que se acortan); cada punta llega a un lugar distinto */
-const ABANICO = [
-  { i: 3, retraso: 0, hasta: { x: 322, y: 1262 }, sagita: 8 },
-  { i: 2, retraso: 3, hasta: { x: 286, y: 1272 }, sagita: 20 },
-  { i: 4, retraso: 5, hasta: { x: 358, y: 1270 }, sagita: -16 },
-  { i: 1, retraso: 7, hasta: { x: 250, y: 1286 }, sagita: 28 },
-  { i: 6, retraso: 9, hasta: { x: 396, y: 1282 }, sagita: -30 },
-  { i: 0, retraso: 10, hasta: { x: 214, y: 1302 }, sagita: 36 },
-]
-
 /* ───────────── rótulos anclados al mundo (tamaño de pantalla constante) ───────────── */
-const Rotulos: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
+/** tres tamaños (bloque1_v2_diseno.md §4): 64 título del mapa · 52 cargo · 44 dato y nota */
+const Rotulos: React.FC<{ f: number; cam: Encuadre; arribaSale: number }> = ({ f, cam, arribaSale }) => {
   const p = (x: number, y: number) => aPantalla({ x, y }, cam);
-  const arribaSale = tramo(f, B.rotulosArribaSalen, 4, 'ligero');
-  const canete = p(220, 512);
+  const comerciante = p(150, 512);
   const virrey = p(600, 512);
-  const corr = p(440, 905);
-  const trib = p(520, 1300);
+  const corr = p(440, 1005);
+  const trib = p(470, 1300);
   // «4 a 9 pesos al año» se escribe con la voz: «4» · «a 9» · «pesos al año» (fracciones medidas con fontTools)
   const kCifra = (0.612 / 8.868) * tramo(f, B.cifra4, 4, 'ligero')
     + ((2.348 - 0.612) / 8.868) * tramo(f, B.cifra9, 6, 'ligero')
     + ((8.868 - 2.348) / 8.868) * tramo(f, B.cifraPesos, 15, 'natural');
   return (
     <g>
-      <Letrero id="sh3v3-canete" texto="el conde de Cañete" x={canete.x - 120} y={canete.y + 72} tam={42} em={9.4}
+      <Letrero id="sh3v3-canete" texto="un comerciante" x={comerciante.x} y={comerciante.y + 64} tam={44} em={7.849} halo
         k={tramo(f, B.caneteRotulo, 12, 'ligero')} sale={arribaSale} />
-      <Letrero id="sh3v3-virrey" texto="virrey" x={virrey.x} y={virrey.y + 72} tam={44} em={3.47} ancla="middle"
+      <Letrero id="sh3v3-virrey" texto="virrey" x={virrey.x} y={virrey.y + 64} tam={44} em={3.468} ancla="middle" halo
         k={tramo(f, B.virrey, 8, 'ligero')} sale={arribaSale} />
-      <Letrero id="sh3v3-corr" texto="corregidor" x={corr.x + 40} y={corr.y - 26} tam={52} em={5.75} k={tramo(f, B.corregidorRotulo, 10, 'ligero')} />
-      <Letrero id="sh3v3-gob1" texto="gobernaba" x={corr.x + 40} y={corr.y + 24} tam={38} em={5.18} color={TINTA.sombra}
+      <Letrero id="sh3v3-corr" texto="corregidor" x={corr.x + 40} y={corr.y - 26} tam={52} em={5.75} halo k={tramo(f, B.corregidorRotulo, 10, 'ligero')} />
+      <Letrero id="sh3v3-gob1" texto="gobernaba" x={corr.x + 40} y={corr.y + 30} tam={44} em={5.184} color={TINTA.sombra} halo
         k={tramo(f, B.gobernaba, 8, 'ligero')} />
-      <Letrero id="sh3v3-gob2" texto="una provincia" x={corr.x + 40} y={corr.y + 66} tam={38} em={7.37} color={TINTA.sombra}
+      <Letrero id="sh3v3-gob2" texto="una provincia" x={corr.x + 40} y={corr.y + 80} tam={44} em={7.366} color={TINTA.sombra} halo
         k={tramo(f, B.gobernaba + 6, 9, 'ligero')} />
-      <Letrero id="sh3v3-trib" texto="tributo" x={trib.x + 30} y={trib.y} tam={44} em={3.96} k={tramo(f, B.tributoRotulo, 8, 'ligero')} />
-      <Letrero id="sh3v3-cifra" texto="4 a 9 pesos al año" x={trib.x + 30} y={trib.y + 54} tam={40} em={8.868} k={kCifra} />
+      <Letrero id="sh3v3-trib" texto="tributo" x={trib.x + 30} y={trib.y} tam={52} em={3.956} halo k={tramo(f, B.tributoRotulo, 8, 'ligero')} />
+      <Letrero id="sh3v3-cifra" texto="4 a 9 pesos al año" x={trib.x + 30} y={trib.y + 60} tam={44} em={8.868} halo k={kCifra} />
     </g>
   );
+};
+
+/** T · el medallón: el anillo de Lima se abre y crece hasta cubrir el cuadro; su centro viaja de Lima al sillón (en E1) */
+const irisEn = (f: number) => {
+  const k = tramo(f, B.iris, B.irisDura, 'solemne');
+  const sillon = aPantalla({ x: 600, y: 320 }, ENCUADRES.E1);
+  return { k, x: mix(MAPA.pantalla.x, sillon.x, k), y: mix(MAPA.pantalla.y, sillon.y, k), r: mix(MAPA.anillo, 1530, k) };
 };
 
 export const ArbolSh03: React.FC<{ data: AnimaticData }> = ({ data: d }) => {
   const frame = useCurrentFrame();
   const { width, height } = useVideoConfig();
-  const cam = camaraEn(frame, ENCUADRES, MOVIMIENTOS, 'E0');
-  const g0 = (BANDA.borde / (BANDA.y1 - BANDA.y0)).toFixed(4);
-  const g1 = (1 - BANDA.borde / (BANDA.y1 - BANDA.y0)).toFixed(4);
+  const cam = camaraEn(frame, ENCUADRES, MOVIMIENTOS, 'E1');
   const lin = (db: number) => Math.pow(10, db / 20);
+  const iris = irisEn(frame);
+  const conMapa = frame < B.iris + B.irisDura;
+  const conMundo = frame >= B.iris;
+  const enIris = conMapa && conMundo;
+  // los rótulos de arriba (y la etiqueta) se van cuando el tronco ya bajó un tramo
+  const arribaSale = tramo(frame, B.tronco + 18, 22, 'natural');
+  const mundo = (
+    <g>
+      <g transform={`translate(${CENTRO_SH.x} ${CENTRO_SH.y}) scale(${cam.s.toFixed(5)}) translate(${(-cam.cx).toFixed(3)} ${(-cam.cy).toFixed(3)})`}>
+        <Lima s={cam.s} />
+        <g filter="url(#sh3v3-pluma)">
+          <Mundo f={frame} cam={cam} />
+        </g>
+      </g>
+      {/* lo que cuelga del mundo pero se lee a tamaño de pantalla */}
+      <Etiqueta f={frame} cam={cam} sale={arribaSale} />
+      <Rotulos f={frame} cam={cam} arribaSale={arribaSale} />
+    </g>
+  );
   return (
     <AbsoluteFill style={{ backgroundColor: TINTA.papel }}>
       {/* el papel y su grano, fijos en pantalla: la cámara no los mueve */}
@@ -252,27 +252,23 @@ export const ArbolSh03: React.FC<{ data: AnimaticData }> = ({ data: d }) => {
           <filter id="sh3v3-contacto" x="-30%" y="-200%" width="160%" height="500%">
             <feGaussianBlur stdDeviation={9} />
           </filter>
-          <linearGradient id="sh3v3-banda-g" gradientUnits="userSpaceOnUse" x1={0} y1={BANDA.y0} x2={0} y2={BANDA.y1}>
-            <stop offset={0} stopColor="#fff" stopOpacity={0} />
-            <stop offset={g0} stopColor="#fff" stopOpacity={1} />
-            <stop offset={g1} stopColor="#fff" stopOpacity={1} />
-            <stop offset={1} stopColor="#fff" stopOpacity={0} />
-          </linearGradient>
-          <mask id="sh3v3-banda" maskUnits="userSpaceOnUse" x={0} y={0} width={W} height={H}>
-            <rect x={0} y={BANDA.y0} width={W} height={BANDA.y1 - BANDA.y0} fill="url(#sh3v3-banda-g)" />
-          </mask>
+          {enIris ? (
+            <clipPath id="sh3v3-iris">
+              <circle cx={iris.x} cy={iris.y} r={iris.r} />
+            </clipPath>
+          ) : null}
         </defs>
-        <g mask="url(#sh3v3-banda)">
-          <g transform={`translate(${CENTRO_SH.x} ${CENTRO_SH.y}) scale(${cam.s.toFixed(5)}) translate(${(-cam.cx).toFixed(3)} ${(-cam.cy).toFixed(3)})`}>
-            <g filter="url(#sh3v3-pluma)">
-              <Mundo f={frame} cam={cam} />
+        {conMapa ? <MapaVirreinato f={frame} /> : null}
+        {conMundo ? (
+          enIris ? (
+            <g>
+              <circle cx={iris.x} cy={iris.y} r={iris.r} fill={TINTA.papel} />
+              <g clipPath="url(#sh3v3-iris)">{mundo}</g>
+              <circle cx={iris.x} cy={iris.y} r={iris.r - 10} fill="none" stroke={TINTA.medio} strokeWidth={2} />
+              <circle cx={iris.x} cy={iris.y} r={iris.r} fill="none" stroke={TINTA.tinta} strokeWidth={5} />
             </g>
-          </g>
-          {/* lo que cuelga del mundo pero se lee a tamaño de pantalla */}
-          <Etiqueta f={frame} cam={cam} />
-          <Rotulos f={frame} cam={cam} />
-        </g>
-        <Regla f={frame} />
+          ) : mundo
+        ) : null}
       </svg>
       {d.pistas.filter((p) => p.activa).map((p) => (
         <Audio key={`${p.tipo}-${p.src}`} src={staticFile(`${d.carpeta}/${p.src}`)} volume={lin(p.db)} />

@@ -110,7 +110,9 @@ export const Letrero: React.FC<{
   familia?: string;
   /** ancho del texto en em (medido con fontTools sobre la fuente; si falta, 0,6 em por letra) */
   em?: number;
-}> = ({ id, texto, x, y, tam, k, sale = 0, ancla = 'start', color = TINTA.tinta, familia = fuente.maquina, em }) => {
+  /** halo del color del papel detrás de la letra (paint-order: solo la mitad exterior del trazo), para leer sobre el fondo de Lima */
+  halo?: boolean;
+}> = ({ id, texto, x, y, tam, k, sale = 0, ancla = 'start', color = TINTA.tinta, familia = fuente.maquina, em, halo = false }) => {
   if (k <= 0.002 || sale >= 0.999) return null;
   const ancho = (em ?? texto.length * 0.6) * tam;
   const izq = ancla === 'middle' ? x - ancho / 2 : x;
@@ -124,7 +126,8 @@ export const Letrero: React.FC<{
           </clipPath>
         </defs>
       ) : null}
-      <text x={x} y={y} fontFamily={familia} fontSize={tam} fill={color} textAnchor={ancla} clipPath={parcial ? `url(#${id}-escribe)` : undefined}>
+      <text x={x} y={y} fontFamily={familia} fontSize={tam} fill={color} textAnchor={ancla} clipPath={parcial ? `url(#${id}-escribe)` : undefined}
+        stroke={halo ? TINTA.papel : undefined} strokeWidth={halo ? tam / 4 : undefined} strokeLinejoin="round" paintOrder={halo ? 'stroke' : undefined}>
         {texto}
       </text>
     </g>

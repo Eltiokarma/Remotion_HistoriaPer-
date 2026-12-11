@@ -61,8 +61,8 @@ export const bolsa: Elem[] = [
 export const BOLSA_NUDO = { x: 450, y: 1150 };
 
 /* ───── P8 · corregidor (m05, reflejado: la vara a su derecha, que en pantalla es la izquierda; el papel a la otra) ───── */
-/** sombrero (516, 615) → mundo (330, 860); pies (1050) → 1220 */
-export const CORREGIDOR = coloca(516, 615, 330, 860, 0.828, true);
+/** sombrero (516, 615) → mundo (330, 960); pies (1050) → 1320. Debajo de la muralla de Lima (bloque1_v2_diseno.md §5) */
+export const CORREGIDOR = coloca(516, 615, 330, 960, 0.828, true);
 export const CORREGIDOR_CAJA: [number, number, number, number] = [395, 600, 640, 1070];
 export const corregidor: Elem[] = [
   { d: elipse(527.1, 1056, 101.6, 11.1), relleno: TINTA.sombra, alfa: 0.5, borrosa: true },
@@ -80,8 +80,8 @@ export const VARA = { x: 642, y0: 672, y1: 1050, perilla: 667.8 };
 export const PAPEL_MANO = { x: 430, y: 851 };
 
 /* ───── P11 · figura de la fila (m05) ───── */
-/** 10 lugares de la fila (7 adultos y, desde el bloque 2, 3 exentos), pies en y 1840 */
-export const FILA = { x0: 140, paso: 90, pie: 1840, escala: 0.95 };
+/** 10 lugares de la fila (7 adultos y, desde el bloque 2, 3 exentos), pies en y 1690 (provincia comprimida, bloque1_v2_diseno.md §5) */
+export const FILA = { x0: 185, paso: 82, pie: 1690, escala: 0.92 };
 export const filaX = (i: number) => FILA.x0 + i * FILA.paso;
 export const FIGURA_CAJA: [number, number, number, number] = [130, 1135, 230, 1352];
 export const figura = (valor: string): Elem[] => [
@@ -101,12 +101,14 @@ export const figuraColoca = (i: number): Colocacion => coloca(180, 1340, filaX(i
 export const cabezaFila = (i: number) => aMundo(figuraColoca(i), 180, 1132);
 
 /* ───── P7 · el tronco: del pie del sillón al sombrero del corregidor ───── */
-export const TRONCO = 'M600 514 C600 690 332 660 332 852';
+/** baja por la plaza y las manzanas y sale de Lima por la puerta de la muralla (PUERTA, en `Lima.tsx`) */
+export const TRONCO_P = [[600, 514], [600, 760], [332, 700], [332, 952]] as const;
+export const TRONCO = `M${TRONCO_P[0].join(' ')} C${TRONCO_P[1].join(' ')} ${TRONCO_P[2].join(' ')} ${TRONCO_P[3].join(' ')}`;
 /** punto del tronco a la fracción u (la cúbica muestreada) — la cámara va con la punta */
 export const puntaTronco = (u: number) => {
-  const [p0, p1, p2, p3] = [[600, 514], [600, 690], [332, 660], [332, 852]];
+  const [p0, p1, p2, p3] = TRONCO_P;
   const m = 1 - u;
-  const f = (j: 0 | 1) => m * m * m * p0[j] + 3 * m * m * u * p1[j] + 3 * m * u * u * p2[j] + u * u * u * p3[j];
+  const f = (j: 0 | 1): number => m * m * m * p0[j] + 3 * m * m * u * p1[j] + 3 * m * u * u * p2[j] + u * u * u * p3[j];
   return { x: f(0), y: f(1) };
 };
 
@@ -118,5 +120,17 @@ export const CONTORNO: [number, number][] = (() => {
     [560, 822], [790, 832], [972, 884], [1016, 1080], [1010, 1400], [1020, 1680], [972, 1866], [760, 1896], [540, 1888],
     [300, 1898], [104, 1868], [62, 1680], [68, 1380], [58, 1080], [104, 886], [320, 834],
   ];
-  return base.map(([x, y]) => [x + a.rango(-10, 10), y + a.rango(-8, 8)]);
+  // la base es la de la primera versión (x 58–1020, y 822–1898), llevada a la provincia comprimida: x 175–900, y 925–1745
+  return base.map(([x, y]) => [175 + ((x - 58) * 725) / 962 + a.rango(-8, 8), 925 + ((y - 822) * 820) / 1076 + a.rango(-6, 6)]);
 })();
+
+/* ───── P6b · el cobro agrupado (punto 3: las siete flechas «parecían un arpa») ───── */
+/** el nudo donde se juntan los hilos de la fila; de ahí sube la única flecha hueca del tributo al papel del corregidor */
+export const NUDO = { x: 430, y: 1420 };
+/** hilo de la figura i al nudo: una cuadrática que sube de la cabeza y dobla hacia el nudo */
+export const hilo = (i: number) => {
+  const h = cabezaFila(i);
+  const desde = { x: h.x, y: h.y - 14 };
+  const ctrl = { x: h.x + (NUDO.x - h.x) * 0.15, y: NUDO.y + 8 };
+  return `M${desde.x.toFixed(1)} ${desde.y.toFixed(1)} Q${ctrl.x.toFixed(1)} ${ctrl.y.toFixed(1)} ${NUDO.x} ${NUDO.y}`;
+};
