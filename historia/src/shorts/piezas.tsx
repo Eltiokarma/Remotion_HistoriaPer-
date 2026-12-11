@@ -19,7 +19,8 @@ const lista = <T,>(v: unknown): T[] => (Array.isArray(v) ? (v as T[]) : []);
 const b = (beats: Record<string, number>, k: string, d: number) => (typeof beats[k] === 'number' ? beats[k] : d);
 /** Color de la paleta por nombre («ocre», «rojo», «verde», «papel»); cualquier otra cosa, papel. */
 const tinta = (p: PaletaShort, nombre: unknown, d: keyof PaletaShort = 'papel') => {
-  const k = str(nombre, d) as keyof PaletaShort;
+  // «tinta» sobre el fondo oscuro del short se lee como papel (la tinta del canal es el fondo)
+  const k = (str(nombre, d) === 'tinta' ? 'papel' : str(nombre, d)) as keyof PaletaShort;
   return p[k] ?? p[d];
 };
 const sombra = (a = 0.6) => `0 18px 50px ${alfa('#000000', a)}`;
@@ -525,8 +526,143 @@ export const Final: React.FC<PropsPieza> = ({ t, props, paleta }) => {
   );
 };
 
+// ---------------------------------------------------------------- serie por década
+/**
+ * Una serie de puntos por década sobre un eje, con una banda de umbral (por ejemplo «BAJA») punteada que queda vacía.
+ * Los puntos entran uno a uno entre los beats `p_desde` y `p_hasta`; no se interpola entre décadas (son estimados por
+ * período, no una curva). props: titulo, puntos[], desde (año de la primera década), paso (10), banda {hasta, etiqueta},
+ * max, unidad, fuente
+ */
+export const Serie: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) => {
+  const puntos = lista<number>(props.puntos);
+  const desde = num(props.desde, 1820);
+  const paso = num(props.paso, 10);
+  const max = num(props.max, Math.ceil(Math.max(1, ...puntos)));
+  const banda = props.banda as { hasta?: number; etiqueta?: string } | undefined;
+  const x0 = ZONA.x0 + 70, x1 = ZONA.x1 - 10, y0 = 1040, y1 = 520;
+  const X = (i: number) => x0 + ((x1 - x0) * i) / Math.max(1, puntos.length - 1);
+  const Y = (v: number) => y0 - ((y0 - y1) * v) / max;
+  const pd = b(beats, 'p_desde', 0.4);
+  const ph = b(beats, 'p_hasta', Math.max(pd + 1, dura - 1.5));
+  const sale = tramo(t, dura - 0.25, 0.25);
+  const bandaOn = tramo(t, b(beats, 'banda', ph + 0.2), 0.6, 'natural');
+  return (
+    <div style={{ position: 'absolute', inset: 0, opacity: (1 - sale) * tramo(t, 0, 0.35) }}>
+      {props.titulo ? <Rotulo texto={str(props.titulo)} color={alfa(paleta.papel, 0.8)} size={26} style={{ position: 'absolute', left: ZONA.x0, top: 400, width: ZONA.x1 - ZONA.x0 }} /> : null}
+      <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
+        {banda && typeof banda.hasta === 'number' ? (
+          <g opacity={bandaOn}>
+            <rect x={x0 - 20} y={Y(banda.hasta)} width={x1 - x0 + 40} height={y0 - Y(banda.hasta)} fill={alfa(paleta.papel, 0.05)} stroke={alfa(paleta.papel, 0.6)} strokeWidth={3} strokeDasharray="10 10" />
+          </g>
+        ) : null}
+        <line x1={x0 - 20} x2={x1 + 20} y1={y0} y2={y0} stroke={alfa(paleta.papel, 0.45)} strokeWidth={3} />
+        {[0, Math.round(max / 2), max].map((v) => (
+          <text key={v} x={x0 - 34} y={Y(v) + 10} textAnchor="end" fontFamily={fuente.mono} fontSize={26} fill={alfa(paleta.papel, 0.5)}>{v}{str(props.unidad, '')}</text>
+        ))}
+        {puntos.map((v, i) => {
+          const on = tramo(t, mix(pd, ph, i / Math.max(1, puntos.length - 1)), 0.3, 'ligero');
+          return (
+            <g key={i} opacity={on}>
+              <line x1={X(i)} x2={X(i)} y1={y0} y2={mix(y0, Y(v), on)} stroke={alfa(paleta.ocre, 0.35)} strokeWidth={3} />
+              <circle cx={X(i)} cy={mix(y0, Y(v), on)} r={11} fill={paleta.ocre} />
+            </g>
+          );
+        })}
+        {puntos.map((_, i) => (i % 3 === 0 ? (
+          <text key={`a${i}`} x={X(i)} y={y0 + 44} textAnchor="middle" fontFamily={fuente.mono} fontSize={24} fill={alfa(paleta.papel, 0.55)}>{desde + i * paso}</text>
+        ) : null))}
+      </svg>
+      {banda?.etiqueta ? (
+        <Rotulo texto={banda.etiqueta} color={paleta.papel} size={30} style={{ position: 'absolute', left: x0, top: (typeof banda.hasta === 'number' ? Y(banda.hasta) : y0) - 48, opacity: bandaOn }} />
+      ) : null}
+      {props.fuente ? <Rotulo texto={str(props.fuente)} color={alfa(paleta.papel, 0.45)} size={22} style={{ position: 'absolute', left: ZONA.x0, top: 1100 }} /> : null}
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------- sello
+/**
+ * Un sello de oficina que cae sobre lo que hay en pantalla (va como plano encima del otro). Cae hacia la cámara: no se
+ * deforma, se pasa apenas de tamaño y vuelve (§4); el texto nunca se estira. Tinta oscura sobre un parche de papel; rojo
+ * solo para la culpa (IMPUNE, ACUSADO por el corrector). props: texto, fecha, color ('tinta' | 'rojo'), y (centro, 760)
+ */
+export const SelloShort: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura, id }) => {
+  const cae = b(beats, 'cae', 0.1);
+  const k = tramo(t, cae - 0.16, 0.16, 'tenso');
+  if (k <= 0) return null;
+  const pasa = 1 + 0.05 * Math.exp(-(t - cae) * 14) * (t > cae ? 1 : 0);
+  const sale = tramo(t, dura - 0.25, 0.25);
+  const col = str(props.color, 'tinta') === 'rojo' ? paleta.rojo : '#2a231c';
+  const giro = azar(semillaDe(id)).rango(-7, -3);
+  const y = num(props.y, 760);
+  return (
+    <div style={{ position: 'absolute', left: 0, right: 0, top: y - 120, display: 'flex', justifyContent: 'center', opacity: 1 - sale }}>
+      <Hoja paleta={paleta} style={{ position: 'relative', padding: '26px 44px', transform: `rotate(${giro}deg) scale(${mix(1.7, 1, k) * pasa})`, opacity: k }}>
+        <div style={{ border: `8px solid ${col}`, padding: '12px 34px', textAlign: 'center', color: col, mixBlendMode: 'multiply' }}>
+          <div style={{ fontFamily: fuente.afiche, fontWeight: 700, fontSize: num(props.size, 92), letterSpacing: '0.08em', lineHeight: 1, textTransform: 'uppercase' }}>{str(props.texto)}</div>
+          {props.fecha ? <div style={{ fontFamily: fuente.mono, fontSize: 32, letterSpacing: '0.14em', marginTop: 10 }}>{str(props.fecha)}</div> : null}
+        </div>
+      </Hoja>
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------- camino con un paso saltado
+/**
+ * Los pasos de un trámite, de arriba abajo, con un objeto que baja por ellos; el paso `salta` (el que se evita: la
+ * fundición, el impuesto) queda punteado y en rojo, y el objeto lo esquiva por un arco. Beats: p0, p1… y `salto`.
+ * props: pasos[], salta, titulo, objeto ('moneda' | 'barra')
+ */
+export const Camino: React.FC<PropsPieza> = ({ t, props, beats, paleta, dura }) => {
+  const pasos = lista<string>(props.pasos);
+  const salta = str(props.salta);
+  const n = pasos.length;
+  const alto = Math.min(230, 700 / Math.max(1, n));
+  const xC = 330;
+  const yDe = (i: number) => 460 + i * alto;
+  const sale = tramo(t, dura - 0.25, 0.25);
+  const iSalto = pasos.indexOf(salta);
+  const tSalto = b(beats, 'salto', 99);
+  const marca = tramo(t, tSalto, 0.45, 'natural');
+  // el objeto: va de paso en paso con peso pesado; en el salto, rodea por la derecha
+  let yObj = yDe(0);
+  let xObj = xC;
+  for (let i = 1; i < n; i++) {
+    const k = tramo(t, b(beats, `p${i}`, i * 1.2), 0.6, 'pesado');
+    yObj = mix(yObj, yDe(i), k);
+    if (i === iSalto || (iSalto >= 0 && i === iSalto + 1 && marca > 0)) xObj = xC + Math.sin(k * Math.PI) * (i === iSalto ? 0 : 260) * marca;
+  }
+  return (
+    <div style={{ position: 'absolute', inset: 0, opacity: (1 - sale) * tramo(t, 0, 0.35) }}>
+      {props.titulo ? <Rotulo texto={str(props.titulo)} color={paleta.ocre} style={{ position: 'absolute', left: ZONA.x0, top: 380 }} /> : null}
+      <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
+        {pasos.slice(1).map((_, i) => (
+          <line key={i} x1={xC} x2={xC} y1={yDe(i) + 40} y2={yDe(i + 1) - 40} stroke={alfa(paleta.papel, 0.35)} strokeWidth={4} />
+        ))}
+        {iSalto > 0 && iSalto < n - 1 ? (
+          <path d={`M ${xC + 40} ${yDe(iSalto - 1)} C ${xC + 330} ${yDe(iSalto - 1) + 40}, ${xC + 330} ${yDe(iSalto + 1) - 40}, ${xC + 40} ${yDe(iSalto + 1)}`}
+            fill="none" stroke={paleta.rojo} strokeWidth={6} strokeDasharray="900" strokeDashoffset={900 * (1 - marca)} />
+        ) : null}
+        <circle cx={xObj} cy={yObj} r={24} fill={paleta.ocre} stroke={mezclar(paleta.ocre, '#000000', 0.4)} strokeWidth={4} opacity={tramo(t, b(beats, 'p0', 0), 0.3)} />
+      </svg>
+      {pasos.map((p, i) => {
+        const on = tramo(t, b(beats, `p${i}`, i * 1.2) - 0.1, 0.4, 'natural');
+        const esSalto = i === iSalto;
+        return (
+          <div key={i} style={{
+            position: 'absolute', left: xC + 60, top: yDe(i) - 34, maxWidth: 560, padding: '10px 22px', opacity: esSalto ? mix(on, 0.85, marca) : on,
+            border: `3px ${esSalto && marca > 0 ? 'dashed' : 'solid'} ${esSalto ? mezclar(paleta.papel, paleta.rojo, marca) : alfa(paleta.papel, 0.5)}`,
+            fontFamily: fuente.mono, fontSize: 38, letterSpacing: '0.06em', color: esSalto ? mezclar(paleta.papel, paleta.rojo, marca) : paleta.papel,
+            textDecoration: esSalto && marca > 0.5 ? `line-through ${paleta.rojo}` : 'none',
+          }}>{p}</div>
+        );
+      })}
+    </div>
+  );
+};
+
 /** El catálogo de piezas de short, por nombre de `tipo`. */
 export const PIEZAS: Record<string, React.FC<PropsPieza>> = {
   portada: Portada, ficha: Ficha, cifra: Cifra, unidades: Unidades, linea: Linea, ruta: Ruta,
-  persona: Persona, cita: Cita, palabra: Palabra, barras: Barras, cadena: Cadena, lamina: Lamina, final: Final,
+  persona: Persona, cita: Cita, palabra: Palabra, barras: Barras, cadena: Cadena, lamina: Lamina, final: Final, serie: Serie, sello: SelloShort, camino: Camino,
 };
