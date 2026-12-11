@@ -24,6 +24,6 @@
 <path d="M872.5 1440 C882.5 1460 885 1502.5 890 1565 L810 1565 C812.5 1515 817.5 1465 827.5 1440 C837.5 1432.5 862.5 1432.5 872.5 1440Z" fill="none" stroke="#B49B80" stroke-width="5" stroke-linejoin="round"/>
 <path d="M862.5 1435 C867.5 1425 867.5 1407.5 852.5 1402.5 C837.5 1400 830 1410 830 1420 L825 1425 L832.5 1427.5 C835 1435 842.5 1437.5 862.5 1435Z" fill="#F1E9DA" stroke="#B49B80" stroke-width="3.75"/>
 <path d="M880 1407.5 C870 1387.5 857.5 1392.5 850 1385 C840 1392.5 827.5 1387.5 820 1405 C837.5 1400 862.5 1400 880 1407.5Z" fill="#B49B80"/>
-<path d="M850 1445 C840 1465 837.5 1495 840 1520 L830 1522.5 C827.5 1495 827.5 1465 837.5 1442.5Z" fill="#B49B80" stroke="#B49B80" stroke-width="3" stroke-linejoin="round"/></g>
+<ellipse cx="828.8" cy="1523.8" rx="8.5" ry="10" fill="#F1E9DA" stroke="#B49B80" stroke-width="2.5"/><path d="M852.5 1442.5 C840 1437.5 830 1442.5 827.5 1455 C822.5 1475 820 1495 820 1512.5 L837.5 1515 C837.5 1495 840 1475 847.5 1460Z" fill="#F1E9DA" stroke="#B49B80" stroke-width="3.5" stroke-linejoin="round"/></g>
 <rect x="96" y="216" width="840" height="1284" fill="none" stroke="#B49B80" stroke-width="2" stroke-dasharray="10 14" opacity="0.35"/>
 </svg>

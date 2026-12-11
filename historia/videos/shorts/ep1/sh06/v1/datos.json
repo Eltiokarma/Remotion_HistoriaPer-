@@ -2,100 +2,121 @@
  "miniaturas": [
   {
    "n": 1,
-   "t": "0,0",
+   "t": "0,00–0,14",
    "plano": "general",
    "sv": "la red + subir",
    "af": "Ulloa está abajo y solo; la red de hilos rojos sube por encima de él hasta el virrey.",
-   "texto": "«¿Se podía limpiar la mina?» (pregunta de Plataforma, biblia)"
+   "texto": "«¿Se podía limpiar la mina?» (pregunta de Plataforma, biblia)",
+   "k": "m01"
   },
   {
    "n": 2,
-   "t": "1,0",
+   "t": "0,14–5,14",
    "plano": "general",
    "sv": "la mina + gobernar (Ulloa ante la bocamina)",
-   "af": "Huancavelica, 1760: Ulloa llega a la boca de la mina del rey; la regla marca el año en la línea de la serie.",
-   "texto": "regla 1696–1784, rótulo «1760 · Huancavelica» (biblia, anclaje)"
+   "af": "Huancavelica, 1760: Ulloa ante la boca de la mina del rey; la regla marca el año (entra en «1760», 1,30 s; sale a 4,6 s).",
+   "texto": "regla 1696–1784, rótulo «1760 · Huancavelica» (biblia, anclaje)",
+   "k": "m02"
   },
   {
    "n": 3,
-   "t": "3,2",
+   "t": "5,14–6,92",
    "plano": "medio",
    "sv": "Ulloa + gobernar (ficha)",
    "af": "Este es el hombre: un marino que gobierna la mina; se lo presenta antes de que pierda.",
-   "texto": "ficha: «el marino Antonio de Ulloa · gobernador de Huancavelica» (p. 88)"
+   "texto": "ficha: «el marino Antonio de Ulloa · gobernador de Huancavelica» (p. 88)",
+   "k": "m03"
   },
   {
    "n": 4,
-   "t": "5,5",
+   "t": "6,92–12,56",
    "plano": "medio",
    "sv": "la puerta + cerrarse",
-   "af": "Ulloa encierra a los inspectores que estaban coludidos con los mineros: tiene la ley y la llave.",
-   "texto": "rótulo «los inspectores de la mina» (p. 85, glosa [INF])"
+   "af": "Ulloa encierra a los inspectores (la puerta se cierra en «presos»), que se habían aliado con los mineros.",
+   "texto": "rótulo «los inspectores de la mina» (p. 85, glosa [INF])",
+   "k": "m04"
   },
   {
    "n": 5,
-   "t": "9,5",
+   "t": "12,56–16,40",
    "plano": "medio (mismo encuadre que 4)",
    "sv": "la puerta + abrirse",
-   "af": "La misma puerta, un año después: un juez de Lima la abre y los inspectores salen.",
-   "texto": "rótulos «un juez de Lima» y «fines de 1761» (pp. 87-88)"
+   "af": "La misma puerta, un año después: un juez de Lima la abre (en «libres», 14,72 s) y los inspectores salen.",
+   "texto": "rótulos «un juez de Lima» y «fines de 1761» (pp. 87-88)",
+   "k": "m05"
   },
   {
    "n": 6,
-   "t": "15,0",
+   "t": "16,40–24,52",
    "plano": "detalle",
    "sv": "la bolsa + quedarse (no sube)",
    "af": "El cargo traía un soborno para el virrey; la mano de Ulloa queda quieta y la bolsa no sube.",
-   "texto": "«10 000 pesos para el virrey» + «según Ulloa» (p. 88)"
+   "texto": "«10 000 pesos para el virrey» + «según Ulloa» (p. 88)",
+   "k": "m06"
   },
   {
    "n": 7,
-   "t": "24,0",
+   "t": "24,52–29,58",
    "plano": "general",
    "sv": "la red + subir (escalera)",
-   "af": "La red llega más alto que Ulloa: de los inspectores, por un juez de Lima, hasta el virrey.",
-   "texto": "rótulo «Amat» sobre el virrey (biblia: «el virrey» en voz, «Amat» en rótulo)"
+   "af": "La red sube más alto que Ulloa: de los inspectores, por varios jueces de Lima, hasta el virrey.",
+   "texto": "rótulo «Amat» sobre el virrey (biblia: «el virrey» en voz, «Amat» en rótulo)",
+   "k": "m07"
   },
   {
    "n": 8,
-   "t": "34,0",
+   "k": "m08a",
+   "t": "29,58–32,24",
    "plano": "medio",
-   "sv": "la acusación + girar (180°)",
+   "sv": "la denuncia + avanzar (hacia ellos)",
+   "af": "Los primeros fallos le dan la razón: la flecha punteada sale de Ulloa hacia el virrey y el fiscal.",
+   "texto": "ninguno (la voz dice «los primeros fallos le dieron la razón», p. 88)"
+  },
+  {
+   "n": 8,
+   "k": "m08b",
+   "t": "32,24–37,26",
+   "plano": "medio (mismo encuadre que 08a)",
+   "sv": "la acusación + girar 180° (en «pero»)",
    "af": "La acusación cambia de lado: el que denunciaba queda acusado de los mismos delitos.",
    "texto": "«los mismos delitos» (p. 88)"
   },
   {
    "n": 9,
-   "t": "47,0",
+   "t": "37,26–45,44",
    "plano": "general",
-   "sv": "la pila + crecer",
-   "af": "Las acusaciones se apilan frente a él: Ulloa ya ocupa menos que el papel que lo acusa.",
-   "texto": "sin rótulo (la voz cuenta; quietud de 1,5 s antes del golpe)"
+   "sv": "la pila + crecer; la red + sostener (entra en «red», 43,62)",
+   "af": "Las investigaciones se apilan frente a Ulloa, y la pila cuelga de la red: detrás suben los hilos rojos hacia el virrey, fuera del cuadro.",
+   "texto": "sin rótulo; quietud de 1,56 s (43,88–45,44) antes del golpe",
+   "k": "m09"
   },
   {
    "n": 10,
-   "t": "54,0",
+   "t": "45,44–48,20",
    "plano": "general, quieto",
    "sv": "Ulloa + perder (la pila lo tapa todo)",
    "af": "Y perdió: la pila oscura llena el cuadro y Ulloa queda como una figura chica de luz al pie.",
-   "texto": "ninguno: «…y perdió» lo dice la voz; luego 2 s de silencio",
-   "golpe": true
+   "texto": "ninguno: el corte cae en «perdió» (45,56 s); después, 2,30 s de silencio",
+   "golpe": true,
+   "k": "m10"
   },
   {
    "n": 11,
-   "t": "57,0",
+   "t": "48,20–52,8",
    "plano": "general, quieto",
-   "sv": "Ulloa + irse (la regla marca 1764)",
-   "af": "Después del silencio, un hecho: Ulloa se fue del Perú en 1764; la regla vuelve en luz.",
-   "texto": "«Dejó el Perú en 1764» (p. 84) + regla, tramo 1760–1764"
+   "sv": "la regla + volver (marca 1764)",
+   "af": "Después del silencio vuelve la regla en luz: el tramo 1760–1764 dice cuánto duró y dónde terminó; Ulloa ya no está.",
+   "texto": "solo la regla (tramo 1760–1764, disco en 1764, rótulo «1760–1764 · Huancavelica»); la frase la dice la voz (p. 84)",
+   "k": "m11"
   },
   {
    "n": 12,
-   "t": "60,5",
+   "t": "52,8–53,5",
    "plano": "detalle de la regla, quieto",
    "sv": "el anillo + cerrarse (trazo de pluma)",
    "af": "El cuento se cierra: el anillo del año se completa con un trazo de pluma y vuelve el cuadro 0.",
-   "texto": "sin texto nuevo; corte de 6–10 cuadros al cuadro 0"
+   "texto": "sin texto nuevo; corte de 6–10 cuadros al cuadro 0",
+   "k": "m12"
   }
  ],
  "conceptos": [

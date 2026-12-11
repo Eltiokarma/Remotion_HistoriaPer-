@@ -72,10 +72,12 @@ function figura(x, y, h, { dir = 1, cuerpo = T.luz, borde = T.tinta, sombra = T.
   if (sombrero === 'redondo') somb = `M${P(-13, 94)} L${P(13, 94)} L${P(12, 92)} L${P(-12, 92)}Z M${P(-6, 94)} C${P(-6, 101)} ${P(6, 101)} ${P(6, 94)}Z`;
   if (sombrero === 'peluca') somb = `M${P(-8, 90)} C${P(-9, 98)} ${P(6, 99)} ${P(6, 92)} L${P(-1, 92)} L${P(-3, 84)} C${P(-6, 80)} ${P(-10, 78)} ${P(-11, 80)} C${P(-10, 84)} ${P(-9, 87)} ${P(-8, 90)}Z`;
   let arm = '';
-  if (brazo === 'abajo') arm = `M${P(0, 78)} C${P(4, 70)} ${P(5, 58)} ${P(4, 48)} L${P(8, 47)} C${P(9, 58)} ${P(9, 70)} ${P(5, 79)}Z`;
-  if (brazo === 'adelante') arm = `M${P(0, 78)} C${P(8, 74)} ${P(18, 72)} ${P(27, 71)} L${P(28, 67)} C${P(18, 67)} ${P(8, 68)} ${P(3, 70)}Z`;
-  if (brazo === 'puerta') arm = `M${P(0, 78)} C${P(8, 76)} ${P(15, 70)} ${P(19, 62)} L${P(22, 63)} C${P(19, 72)} ${P(10, 79)} ${P(4, 80)}Z`;
+  let mano = null;
+  if (brazo === 'abajo') { arm = `M${P(-1, 79)} C${P(4, 81)} ${P(8, 79)} ${P(9, 74)} C${P(11, 66)} ${P(12, 58)} ${P(12, 51)} L${P(5, 50)} C${P(5, 58)} ${P(4, 66)} ${P(1, 72)}Z`; mano = [8.5, 46.5]; }
+  if (brazo === 'adelante') { arm = `M${P(0, 79)} C${P(8, 76)} ${P(18, 74)} ${P(27, 73)} L${P(27, 66)} C${P(18, 66)} ${P(8, 67)} ${P(2, 70)}Z`; mano = [30, 69.5]; }
+  if (brazo === 'puerta') { arm = `M${P(-1, 79)} C${P(8, 80)} ${P(16, 72)} ${P(20, 61)} L${P(14, 59)} C${P(11, 68)} ${P(6, 72)} ${P(1, 72)}Z`; mano = [19, 57]; }
   if (brazo === 'mesa') arm = `M${P(0, 78)} C${P(6, 70)} ${P(14, 58)} ${P(22, 54)} L${P(23, 50)} C${P(14, 53)} ${P(5, 62)} ${P(2, 70)}Z`;
+  const puno = mano ? `<ellipse cx="${f(x + dir * mano[0] * u)}" cy="${f(y - mano[1] * u)}" rx="${f(3.4 * u)}" ry="${f(4 * u)}" fill="${cuerpo}" stroke="${borde}" stroke-width="${f(grosor * 0.5)}"/>` : '';
   // sombra propia: cuña del lado contrario a la luz (la luz viene de arriba a la izquierda)
   const cuna = `M${P(4, 80)} C${P(10, 70)} ${P(13, 55)} ${P(16, faldon)} L${P(6, faldon)} C${P(7, 50)} ${P(6, 66)} ${P(4, 80)}Z`;
   const ladoSombra = dir === 1 ? cuna : cuna; // P ya refleja
@@ -86,7 +88,7 @@ function figura(x, y, h, { dir = 1, cuerpo = T.luz, borde = T.tinta, sombra = T.
 <path d="${coat}" fill="none" stroke="${borde}" stroke-width="${grosor}" stroke-linejoin="round"/>
 <path d="${cabeza}" fill="${cuerpo}" stroke="${borde}" stroke-width="${grosor * 0.75}"/>
 <path d="${somb}" fill="${borde}"/>
-<path d="${arm}" fill="${sombra}" stroke="${borde}" stroke-width="${grosor * 0.6}" stroke-linejoin="round"/>`);
+${puno}<path d="${arm}" fill="${cuerpo}" stroke="${borde}" stroke-width="${grosor * 0.7}" stroke-linejoin="round"/>`);
 }
 // Silueta plana (contraluz), para las figuras de la red: una sola masa.
 const silueta = (x, y, h, color, opts = {}) => figura(x, y, h, { cuerpo: color, borde: color, sombra: color, grosor: 2, ...opts });
@@ -109,9 +111,10 @@ function virrey(cx, y, sz, sillonC = T.tinta, figC = T.sombra, borde = T.tinta) 
   return pluma(contacto(cx, y, sz * 0.8, 0.5) + `<path d="${back}" fill="${sillonC}"/>${fin}${patas}${asiento}<path d="${fig}" fill="${figC}" stroke="${borde}" stroke-width="5" stroke-linejoin="round"/>${cab}`);
 }
 
-function hilo(x1, y1, x2, y2, { curva = 0.25, ancho = 6, color = T.rojo, op = 1 } = {}) {
+function hilo(x1, y1, x2, y2, { curva = 0.25, ancho = 6, color = T.rojo, op = 1, casco = false } = {}) {
   const mx = (x1 + x2) / 2 + (y2 - y1) * curva, my = (y1 + y2) / 2 - (x2 - x1) * curva;
-  return `<path d="M${f(x1)} ${f(y1)} Q${f(mx)} ${f(my)} ${f(x2)} ${f(y2)}" fill="none" stroke="${color}" stroke-width="${ancho}" stroke-linecap="round" opacity="${op}"/>`;
+  const d = `M${f(x1)} ${f(y1)} Q${f(mx)} ${f(my)} ${f(x2)} ${f(y2)}`;
+  return (casco ? `<path d="${d}" fill="none" stroke="${T.luz}" stroke-width="${ancho + 8}" stroke-linecap="round"/>` : '') + `<path d="M${f(x1)} ${f(y1)} Q${f(mx)} ${f(my)} ${f(x2)} ${f(y2)}" fill="none" stroke="${color}" stroke-width="${ancho}" stroke-linecap="round" opacity="${op}"/>`;
 }
 
 // Regla de tinta 1696–1784 (sistema de la serie). y = línea. disco en el año; tramo opcional.
@@ -188,7 +191,7 @@ const M = [];
 const add = (o) => M.push(o);
 
 // 1 · cuadro 0
-add({ n: 1, t: '0,0', plano: 'general', sv: 'la red + subir',
+add({ n: 1, t: '0,00–0,14', plano: 'general', sv: 'la red + subir',
   af: 'Ulloa está abajo y solo; la red de hilos rojos sube por encima de él hasta el virrey.',
   texto: '«¿Se podía limpiar la mina?» (pregunta de Plataforma, biblia)',
   svg: svg(
@@ -203,23 +206,23 @@ add({ n: 1, t: '0,0', plano: 'general', sv: 'la red + subir',
   ) });
 
 // 2 · Huancavelica, 1760: la mina, la regla entra
-add({ n: 2, t: '1,0', plano: 'general', sv: 'la mina + gobernar (Ulloa ante la bocamina)',
-  af: 'Huancavelica, 1760: Ulloa llega a la boca de la mina del rey; la regla marca el año en la línea de la serie.',
+add({ n: 2, t: '0,14–5,14', plano: 'general', sv: 'la mina + gobernar (Ulloa ante la bocamina)',
+  af: 'Huancavelica, 1760: Ulloa ante la boca de la mina del rey; la regla marca el año (entra en «1760», 1,30 s; sale a 4,6 s).',
   texto: 'regla 1696–1784, rótulo «1760 · Huancavelica» (biblia, anclaje)',
   svg: svg(cerro(21) + regla(330) + figura(250, 1480, 470, { brazo: 'abajo' }) + `<rect x="0" y="1500" width="${W}" height="420" fill="${T.tinta}"/>`) });
 
 // 3 · ficha de Ulloa
-add({ n: 3, t: '3,2', plano: 'medio', sv: 'Ulloa + gobernar (ficha)',
+add({ n: 3, t: '5,14–6,92', plano: 'medio', sv: 'Ulloa + gobernar (ficha)',
   af: 'Este es el hombre: un marino que gobierna la mina; se lo presenta antes de que pierda.',
   texto: 'ficha: «el marino Antonio de Ulloa · gobernador de Huancavelica» (p. 88)',
   svg: svg(`<rect x="0" y="0" width="${W}" height="${H}" fill="${T.medio}" opacity="0.45"/>` +
     pluma(`<path d="M600 1500 C620 1300 700 1180 820 1140 L1080 1100 L1080 1500Z" fill="${T.sombra}"/>`) +
-    figura(470, 2330, 1880, { brazo: 'abajo', grosor: 12 }) + regla(300, { color: T.tinta }) +
+    figura(470, 2330, 1880, { brazo: 'abajo', grosor: 12 }) +
     ficha(96, 1250, ['el marino', 'Antonio de Ulloa', 'gobernador de Huancavelica'], { w: 640 })) });
 
 // 4 · mete presos a los veedores (1760)
-add({ n: 4, t: '5,5', plano: 'medio', sv: 'la puerta + cerrarse',
-  af: 'Ulloa encierra a los inspectores que estaban coludidos con los mineros: tiene la ley y la llave.',
+add({ n: 4, t: '6,92–12,56', plano: 'medio', sv: 'la puerta + cerrarse',
+  af: 'Ulloa encierra a los inspectores (la puerta se cierra en «presos»), que se habían aliado con los mineros.',
   texto: 'rótulo «los inspectores de la mina» (p. 85, glosa [INF])',
   svg: svg(`<rect x="0" y="1400" width="${W}" height="520" fill="${T.sombra}"/>` +
     puerta(470, 1400, 300, 720, 0) +
@@ -229,8 +232,8 @@ add({ n: 4, t: '5,5', plano: 'medio', sv: 'la puerta + cerrarse',
     texto(96, 330, 'los inspectores', { tam: 56 }) + texto(96, 392, 'de la mina', { tam: 56 })) });
 
 // 5 · al año siguiente, libres (1761)
-add({ n: 5, t: '9,5', plano: 'medio (mismo encuadre que 4)', sv: 'la puerta + abrirse',
-  af: 'La misma puerta, un año después: un juez de Lima la abre y los inspectores salen.',
+add({ n: 5, t: '12,56–16,40', plano: 'medio (mismo encuadre que 4)', sv: 'la puerta + abrirse',
+  af: 'La misma puerta, un año después: un juez de Lima la abre (en «libres», 14,72 s) y los inspectores salen.',
   texto: 'rótulos «un juez de Lima» y «fines de 1761» (pp. 87-88)',
   svg: svg(`<rect x="0" y="1400" width="${W}" height="520" fill="${T.sombra}"/>` +
     puerta(470, 1400, 300, 720, 1) +
@@ -239,7 +242,7 @@ add({ n: 5, t: '9,5', plano: 'medio (mismo encuadre que 4)', sv: 'la puerta + ab
     texto(96, 330, 'un juez de Lima', { tam: 56 }) + texto(96, 396, 'fines de 1761', { tam: 40, clase: 'mono', color: T.sombra })) });
 
 // 6 · los 10 000 pesos que no pagó
-add({ n: 6, t: '15,0', plano: 'detalle', sv: 'la bolsa + quedarse (no sube)',
+add({ n: 6, t: '16,40–24,52', plano: 'detalle', sv: 'la bolsa + quedarse (no sube)',
   af: 'El cargo traía un soborno para el virrey; la mano de Ulloa queda quieta y la bolsa no sube.',
   texto: '«10 000 pesos para el virrey» + «según Ulloa» (p. 88)',
   svg: svg(pluma(`<rect x="0" y="760" width="${W}" height="1160" fill="${T.sombra}"/>
@@ -258,45 +261,52 @@ add({ n: 6, t: '15,0', plano: 'detalle', sv: 'la bolsa + quedarse (no sube)',
 
 // 7 · la red sube: escalera del palacio
 const escalera = (() => { let s = ''; for (let i = 0; i < 12; i++) { const x = 360 + i * 50, y = 1480 - i * 70; s += `<rect x="${x}" y="${y - 70}" width="${W - x}" height="70" fill="${T.medio}" stroke="${T.tinta}" stroke-width="4"/><rect x="${x}" y="${y - 22}" width="${W - x}" height="22" fill="${T.sombra}"/>`; } return pluma(s); })();
-add({ n: 7, t: '24,0', plano: 'general', sv: 'la red + subir (escalera)',
-  af: 'La red llega más alto que Ulloa: de los inspectores, por un juez de Lima, hasta el virrey.',
+add({ n: 7, t: '24,52–29,58', plano: 'general', sv: 'la red + subir (escalera)',
+  af: 'La red sube más alto que Ulloa: de los inspectores, por varios jueces de Lima, hasta el virrey.',
   texto: 'rótulo «Amat» sobre el virrey (biblia: «el virrey» en voz, «Amat» en rótulo)',
   svg: svg(`<rect x="0" y="0" width="${W}" height="${H}" fill="${T.sombra}" opacity="0.28"/>` + escalera +
-    virrey(860, 650, 140) + silueta(670, 1060, 240, T.tinta, { sombrero: 'peluca', dir: 1, toga: true }) +
-    silueta(470, 1400, 190, T.tinta, { sombrero: 'redondo' }) + silueta(560, 1330, 180, T.tinta, { sombrero: 'redondo' }) +
-    hilo(480, 1250, 670, 880, { curva: 0.12 }) + hilo(570, 1190, 690, 880, { curva: 0.06 }) + hilo(690, 860, 820, 470, { curva: 0.12, ancho: 8 }) +
+    virrey(880, 650, 140) +
+    silueta(420, 1410, 190, T.tinta, { sombrero: 'redondo' }) + silueta(490, 1340, 180, T.tinta, { sombrero: 'redondo' }) +
+    silueta(630, 1130, 220, T.tinta, { sombrero: 'peluca', toga: true }) + silueta(780, 920, 210, T.tinta, { sombrero: 'peluca', toga: true }) +
+    hilo(450, 1270, 655, 1000, { curva: -0.18, casco: true }) + hilo(515, 1200, 660, 1000, { curva: -0.1, casco: true }) +
+    hilo(665, 1000, 805, 800, { curva: -0.2, casco: true }) + hilo(810, 800, 850, 470, { curva: -0.12, ancho: 8, casco: true }) +
     figura(190, 1500, 420, { brazo: 'abajo' }) + `<rect x="0" y="1500" width="${W}" height="420" fill="${T.tinta}"/>` +
     texto(760, 420, 'Amat', { tam: 56, ancla: 'end' })) });
 
-// 8 · los papeles cambian de lado: la flecha gira 180°
-add({ n: 8, t: '34,0', plano: 'medio', sv: 'la acusación + girar (180°)',
+// 8 · dos estados: los primeros fallos (a) y la acusación que gira (b)
+const base08 = () => `<rect x="0" y="0" width="${W}" height="${H}" fill="${T.sombra}" opacity="0.55"/><rect x="0" y="1380" width="${W}" height="540" fill="${T.tinta}"/>` +
+  virrey(840, 1380, 190) + silueta(640, 1380, 430, T.tinta, { sombrero: 'peluca', dir: -1, toga: true, brazo: 'adelante' }) +
+  hilo(640, 1060, 820, 1020, { curva: 0.3, ancho: 6, casco: true }) + figura(230, 1400, 520, { brazo: 'abajo' });
+add({ n: 8, k: 'm08a', t: '29,58–32,24', plano: 'medio', sv: 'la denuncia + avanzar (hacia ellos)',
+  af: 'Los primeros fallos le dan la razón: la flecha punteada sale de Ulloa hacia el virrey y el fiscal.',
+  texto: 'ninguno (la voz dice «los primeros fallos le dieron la razón», p. 88)',
+  svg: svg(base08() + pluma(`<path d="M330 900 L560 900" stroke="${T.tinta}" stroke-width="20" stroke-dasharray="4 30" stroke-linecap="round"/>
+<path d="M590 900 L540 860 L540 940Z" fill="${T.tinta}"/>`)) });
+add({ n: 8, k: 'm08b', t: '32,24–37,26', plano: 'medio (mismo encuadre que 08a)', sv: 'la acusación + girar 180° (en «pero»)',
   af: 'La acusación cambia de lado: el que denunciaba queda acusado de los mismos delitos.',
   texto: '«los mismos delitos» (p. 88)',
-  svg: svg(`<rect x="0" y="0" width="${W}" height="${H}" fill="${T.sombra}" opacity="0.55"/><rect x="0" y="1380" width="${W}" height="540" fill="${T.tinta}"/>` +
-    virrey(840, 1380, 190) + silueta(640, 1380, 430, T.tinta, { sombrero: 'peluca', dir: -1, toga: true, brazo: 'adelante' }) +
-    hilo(640, 1060, 820, 1020, { curva: 0.3, ancho: 6 }) +
-    figura(230, 1400, 520, { brazo: 'abajo' }) +
-    // flecha fantasma (antes: de Ulloa hacia ellos) y flecha final (hacia Ulloa)
-    pluma(`<path d="M300 760 L560 760" stroke="${T.medio}" stroke-width="14" stroke-dasharray="6 18" stroke-linecap="round"/>
-<path d="M560 760 L520 730 M560 760 L520 790" stroke="${T.medio}" stroke-width="10" stroke-linecap="round"/>
-<path d="M460 700 A110 110 0 0 1 680 720" fill="none" stroke="${T.luz}" stroke-width="5" stroke-dasharray="4 14"/>
-<path d="M640 900 L380 900" stroke="${T.tinta}" stroke-width="26" stroke-linecap="round"/>
-<path d="M360 900 L420 850 L420 950Z" fill="${T.tinta}"/>`) +
-    pila(540, 1380, 160, 6, { seed: 8 }) +
+  svg: svg(base08() +
+    pluma(`<path d="M330 760 L540 760" stroke="${T.medio}" stroke-width="12" stroke-dasharray="4 24" stroke-linecap="round"/>
+<path d="M440 700 A110 110 0 0 1 660 720" fill="none" stroke="${T.luz}" stroke-width="5" stroke-dasharray="4 14"/>
+<path d="M600 900 L380 900" stroke="${T.tinta}" stroke-width="26" stroke-linecap="round"/>
+<path d="M350 900 L415 848 L415 952Z" fill="${T.tinta}"/>`) +
+    pila(500, 1380, 160, 6, { seed: 8 }) +
     texto(96, 330, 'los mismos', { tam: 64 }) + texto(96, 400, 'delitos', { tam: 64 })) });
 
 // 9 · la pila frente a Ulloa (quietud previa 1,5 s)
-add({ n: 9, t: '47,0', plano: 'general', sv: 'la pila + crecer',
-  af: 'Las acusaciones se apilan frente a él: Ulloa ya ocupa menos que el papel que lo acusa.',
-  texto: 'sin rótulo (la voz cuenta; quietud de 1,5 s antes del golpe)',
+add({ n: 9, t: '37,26–45,44', plano: 'general', sv: 'la pila + crecer; la red + sostener (entra en «red», 43,62)',
+  af: 'Las investigaciones se apilan frente a Ulloa, y la pila cuelga de la red: detrás suben los hilos rojos hacia el virrey, fuera del cuadro.',
+  texto: 'sin rótulo; quietud de 1,56 s (43,88–45,44) antes del golpe',
   svg: svg(`<rect x="0" y="0" width="${W}" height="${H}" fill="${T.sombra}"/><rect x="0" y="1420" width="${W}" height="500" fill="${T.tinta}"/>` +
+    hilo(230, 660, 120, 216, { curva: 0.1, casco: true }) + hilo(420, 650, 520, 216, { curva: -0.1, ancho: 8, casco: true }) +
+    hilo(640, 660, 760, 216, { curva: -0.12, casco: true }) + hilo(700, 900, 930, 300, { curva: -0.15, casco: true }) +
     pila(440, 1420, 620, 30, { seed: 3, cara: T.medio, canto: T.sombra, hMin: 18, hMax: 34 }) +
     figura(860, 1430, 360, { brazo: 'abajo', dir: -1 })) });
 
 // 10 · GOLPE: «…y perdió» · casi negro, 2 s de silencio
-add({ n: 10, t: '54,0', plano: 'general, quieto', sv: 'Ulloa + perder (la pila lo tapa todo)',
+add({ n: 10, t: '45,44–48,20', plano: 'general, quieto', sv: 'Ulloa + perder (la pila lo tapa todo)',
   af: 'Y perdió: la pila oscura llena el cuadro y Ulloa queda como una figura chica de luz al pie.',
-  texto: 'ninguno: «…y perdió» lo dice la voz; luego 2 s de silencio',
+  texto: 'ninguno: el corte cae en «perdió» (45,56 s); después, 2,30 s de silencio',
   golpe: true,
   svg: svg(`<rect x="0" y="1640" width="${W}" height="280" fill="#0F0D0B"/>` +
     pila(540, 1640, 1180, 40, { seed: 4, cara: '#1B1712', canto: '#120F0C', borde: '#2E261F', cordel: '#2E261F', hMin: 28, hMax: 46, grosor: 3 }) +
@@ -305,22 +315,20 @@ add({ n: 10, t: '54,0', plano: 'general, quieto', sv: 'Ulloa + perder (la pila l
     { fondo: T.casiNegro }) });
 
 // 11 · la regla vuelve en luz · «Dejó el Perú en 1764»
-add({ n: 11, t: '57,0', plano: 'general, quieto', sv: 'Ulloa + irse (la regla marca 1764)',
-  af: 'Después del silencio, un hecho: Ulloa se fue del Perú en 1764; la regla vuelve en luz.',
-  texto: '«Dejó el Perú en 1764» (p. 84) + regla, tramo 1760–1764',
+add({ n: 11, t: '48,20–52,8', plano: 'general, quieto', sv: 'la regla + volver (marca 1764)',
+  af: 'Después del silencio vuelve la regla en luz: el tramo 1760–1764 dice cuánto duró y dónde terminó; Ulloa ya no está.',
+  texto: 'solo la regla (tramo 1760–1764, disco en 1764, rótulo «1760–1764 · Huancavelica»); la frase la dice la voz (p. 84)',
   svg: svg(pila(540, 1640, 1180, 40, { seed: 4, cara: '#2F271F', canto: '#2F271F', borde: '#2C251E', cordel: '#2C251E', hMin: 28, hMax: 46, grosor: 3 }) +
-    regla(330, { anio: 1764, tramo: [1760, 1764], color: T.luz, rotulo: '1760–1764 · Huancavelica' }) +
-    texto(516, 900, 'Dejó el Perú', { tam: 64, color: T.luz, ancla: 'middle' }) + texto(516, 974, 'en 1764', { tam: 64, color: T.luz, ancla: 'middle' }),
+    regla(330, { anio: 1764, tramo: [1760, 1764], color: T.luz, rotulo: '1760–1764 · Huancavelica' }) ,
     { fondo: T.tinta }) });
 
 // 12 · el anillo se cierra · imagen quieta ≥ 1,5 s · bucle
-add({ n: 12, t: '60,5', plano: 'detalle de la regla, quieto', sv: 'el anillo + cerrarse (trazo de pluma)',
+add({ n: 12, t: '52,8–53,5', plano: 'detalle de la regla, quieto', sv: 'el anillo + cerrarse (trazo de pluma)',
   af: 'El cuento se cierra: el anillo del año se completa con un trazo de pluma y vuelve el cuadro 0.',
   texto: 'sin texto nuevo; corte de 6–10 cuadros al cuadro 0',
   svg: svg(pila(540, 1640, 1180, 40, { seed: 4, cara: '#2F271F', canto: '#2F271F', borde: '#2C251E', cordel: '#2C251E', hMin: 28, hMax: 46, grosor: 3 }) +
     regla(330, { anio: 1764, tramo: [1760, 1764], color: T.luz, rotulo: '1760–1764 · Huancavelica', anillo: 'cerrado' }) +
-    pluma(`<circle cx="${xa(1764)}" cy="330" r="120" fill="none" stroke="${T.medio}" stroke-width="3" stroke-dasharray="2 12"/>`) +
-    texto(516, 900, 'Dejó el Perú', { tam: 64, color: T.luz, ancla: 'middle' }) + texto(516, 974, 'en 1764', { tam: 64, color: T.luz, ancla: 'middle' }),
+    pluma(`<circle cx="${xa(1764)}" cy="330" r="120" fill="none" stroke="${T.medio}" stroke-width="3" stroke-dasharray="2 12"/>`) ,
     { fondo: T.tinta }) });
 
 // ---------- CONCEPTOS (6) ----------
@@ -348,7 +356,7 @@ C.push({ id: 'c4', grupo: 'Proceso', nombre: 'B · Los papeles cambian de lado (
     pila(420, 860, 260, 6, { seed: 12 }) + pila(660, 1300, 300, 12, { seed: 13 }) +
     pluma(`<path d="M420 880 C420 1020 560 1080 640 1140" fill="none" stroke="${T.luz}" stroke-width="10" stroke-dasharray="4 18" stroke-linecap="round"/>`)) });
 C.push({ id: 'c5', grupo: 'Golpe', nombre: 'A · La pila (elegido)', af: 'Y perdió: la pila oscura llena el cuadro; Ulloa queda chico, en luz, al pie.',
-  rel: 'proporción (aplastamiento)', svg: M[9].svg });
+  rel: 'proporción (aplastamiento)', svg: M.find(m => m.n === 10).svg });
 C.push({ id: 'c6', grupo: 'Golpe', nombre: 'B · Picado: el fondo del pozo', af: 'Visto desde arriba, Ulloa es un punto de luz al fondo de la mina: se quedó solo.',
   rel: 'aislamiento',
   svg: svg(pluma(`<ellipse cx="516" cy="420" rx="430" ry="150" fill="${T.medio}" stroke="${T.tinta}" stroke-width="8"/>
@@ -360,7 +368,7 @@ ${[0, 1, 2, 3, 4, 5, 6].map(k => `<path d="M${136 + k * 127} 450 L${420 + k * 32
     { fondo: T.casiNegro }) });
 
 // ---------- salida ----------
-for (const m of M) writeFileSync(join(AQUI, `m${String(m.n).padStart(2, '0')}.svg`), m.svg);
+for (const m of M) { m.k ??= `m${String(m.n).padStart(2, '0')}`; writeFileSync(join(AQUI, `${m.k}.svg`), m.svg); }
 for (const c of C) writeFileSync(join(AQUI, `${c.id}.svg`), c.svg);
 writeFileSync(join(AQUI, 'datos.json'), JSON.stringify({
   miniaturas: M.map(({ svg: _, ...r }) => r), conceptos: C.map(({ svg: _, ...r }) => r),

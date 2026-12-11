@@ -32,6 +32,6 @@
 <path d="M207.7 1104 C188.9 1141.6 184.2 1221.5 174.8 1339 L325.2 1339 C320.5 1245 311.1 1151 292.3 1104 C273.5 1089.9 226.5 1089.9 207.7 1104Z" fill="none" stroke="#2A231C" stroke-width="8" stroke-linejoin="round"/>
 <path d="M226.5 1094.6 C217.1 1075.8 217.1 1042.9 245.3 1033.5 C273.5 1028.8 287.6 1047.6 287.6 1066.4 L297 1075.8 L282.9 1080.5 C278.2 1094.6 264.1 1099.3 226.5 1094.6Z" fill="#F1E9DA" stroke="#2A231C" stroke-width="6"/>
 <path d="M193.6 1042.9 C212.4 1005.3 235.9 1014.7 250 1000.6 C268.8 1014.7 292.3 1005.3 306.4 1038.2 C273.5 1028.8 226.5 1028.8 193.6 1042.9Z" fill="#2A231C"/>
-<path d="M250 1113.4 C268.8 1151 273.5 1207.4 268.8 1254.4 L287.6 1259.1 C292.3 1207.4 292.3 1151 273.5 1108.7Z" fill="#B49B80" stroke="#2A231C" stroke-width="4.8" stroke-linejoin="round"/></g><rect x="0" y="1500" width="1080" height="420" fill="#2A231C"/>
+<ellipse cx="289.9" cy="1261.5" rx="16" ry="18.8" fill="#F1E9DA" stroke="#2A231C" stroke-width="4"/><path d="M245.3 1108.7 C268.8 1099.3 287.6 1108.7 292.3 1132.2 C301.7 1169.8 306.4 1207.4 306.4 1240.3 L273.5 1245 C273.5 1207.4 268.8 1169.8 254.7 1141.6Z" fill="#F1E9DA" stroke="#2A231C" stroke-width="5.6" stroke-linejoin="round"/></g><rect x="0" y="1500" width="1080" height="420" fill="#2A231C"/>
 <rect x="96" y="216" width="840" height="1284" fill="none" stroke="#6B5646" stroke-width="2" stroke-dasharray="10 14" opacity="0.35"/>
 </svg>
