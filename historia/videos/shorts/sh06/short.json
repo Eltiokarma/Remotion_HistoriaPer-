@@ -1,0 +1,1162 @@
+{
+ "id": "sh06",
+ "titulo": "Dos millones, dos medidas",
+ "serie": "Historia de la corrupción",
+ "episodio": "Ep. 1 · La plata y el mercurio",
+ "fps": 30,
+ "ancho": 1080,
+ "alto": 1920,
+ "duracion_s": 55.0,
+ "paleta": {
+  "fondo": "#1c1b19",
+  "papel": "#ede4d3",
+  "ocre": "#c2a878",
+  "rojo": "#b3261e",
+  "verde": "#5e6b4e"
+ },
+ "voz": [
+  {
+   "src": "videos/shorts/voz/sh06.mp3",
+   "en": 0.3,
+   "recorte_desde": 0.0,
+   "recorte_hasta": 4.97,
+   "id": "a"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s09.mp3",
+   "en": 5.37,
+   "recorte_desde": 24.68,
+   "recorte_hasta": 30.0,
+   "id": "b"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s09.mp3",
+   "en": 10.69,
+   "recorte_desde": 36.98,
+   "recorte_hasta": 38.8,
+   "id": "c"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s09.mp3",
+   "en": 12.51,
+   "recorte_desde": 38.92,
+   "recorte_hasta": 42.98,
+   "id": "d"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s09.mp3",
+   "en": 16.57,
+   "recorte_desde": 43.58,
+   "recorte_hasta": 48.34,
+   "id": "e"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s09.mp3",
+   "en": 21.33,
+   "recorte_desde": 51.42,
+   "recorte_hasta": 58.56,
+   "id": "f"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s09.mp3",
+   "en": 28.47,
+   "recorte_desde": 60.16,
+   "recorte_hasta": 66.19,
+   "id": "g"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s09.mp3",
+   "en": 34.5,
+   "recorte_desde": 71.96,
+   "recorte_hasta": 77.5,
+   "id": "h"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s09.mp3",
+   "en": 41.24,
+   "recorte_desde": 78.6,
+   "recorte_hasta": 85.98,
+   "id": "i"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s09.mp3",
+   "en": 48.62,
+   "recorte_desde": 13.0,
+   "recorte_hasta": 17.78,
+   "id": "j"
+  }
+ ],
+ "musica": [
+  {
+   "src": "videos/shorts/sh06/musica-0.mp3",
+   "en": 0.0,
+   "hasta": 55.0,
+   "recorte_desde": 0.0,
+   "nivel_db": 0.0,
+   "duck_db": -10.0,
+   "origen": "001-el-hombre/musica/s05-aprender-a-medir.mp3",
+   "origen_desde": 0.0,
+   "ganancia_db": -6.4
+  }
+ ],
+ "sfx": [
+  {
+   "nombre": "nota-final",
+   "en": 53.5,
+   "db": -10.0,
+   "dura": 1.5
+  }
+ ],
+ "ambientes": [],
+ "silencios": [],
+ "subtitulos": [
+  {
+   "p": "¿Cuánta",
+   "d": 0.3,
+   "h": 0.76,
+   "g": 0
+  },
+  {
+   "p": "plata",
+   "d": 0.76,
+   "h": 1.02,
+   "g": 0
+  },
+  {
+   "p": "se",
+   "d": 1.02,
+   "h": 1.26,
+   "g": 0
+  },
+  {
+   "p": "desviaba",
+   "d": 1.26,
+   "h": 1.72,
+   "g": 1
+  },
+  {
+   "p": "por",
+   "d": 1.72,
+   "h": 1.88,
+   "g": 1
+  },
+  {
+   "p": "corrupción",
+   "d": 1.88,
+   "h": 2.48,
+   "g": 2
+  },
+  {
+   "p": "cada",
+   "d": 2.48,
+   "h": 2.82,
+   "g": 2
+  },
+  {
+   "p": "año",
+   "d": 2.82,
+   "h": 3.2,
+   "g": 2
+  },
+  {
+   "p": "en",
+   "d": 3.2,
+   "h": 3.32,
+   "g": 2
+  },
+  {
+   "p": "el",
+   "d": 3.32,
+   "h": 3.44,
+   "g": 3
+  },
+  {
+   "p": "Perú",
+   "d": 3.44,
+   "h": 3.76,
+   "g": 3
+  },
+  {
+   "p": "de",
+   "d": 3.76,
+   "h": 3.84,
+   "g": 3
+  },
+  {
+   "p": "1750?",
+   "d": 3.84,
+   "h": 5.04,
+   "g": 3,
+   "clave": true
+  },
+  {
+   "p": "En",
+   "d": 5.05,
+   "h": 5.63,
+   "g": 4
+  },
+  {
+   "p": "esa",
+   "d": 5.63,
+   "h": 5.81,
+   "g": 4
+  },
+  {
+   "p": "década,",
+   "d": 5.81,
+   "h": 6.25,
+   "g": 4
+  },
+  {
+   "p": "lo",
+   "d": 6.25,
+   "h": 6.63,
+   "g": 5
+  },
+  {
+   "p": "desviado",
+   "d": 6.63,
+   "h": 7.05,
+   "g": 5
+  },
+  {
+   "p": "sumó,",
+   "d": 7.05,
+   "h": 7.49,
+   "g": 5
+  },
+  {
+   "p": "en",
+   "d": 7.49,
+   "h": 7.75,
+   "g": 6
+  },
+  {
+   "p": "promedio,",
+   "d": 7.75,
+   "h": 8.35,
+   "g": 6
+  },
+  {
+   "p": "unos",
+   "d": 8.35,
+   "h": 8.73,
+   "g": 7
+  },
+  {
+   "p": "2",
+   "d": 8.73,
+   "h": 9.05,
+   "g": 7,
+   "clave": true
+  },
+  {
+   "p": "millones",
+   "d": 9.05,
+   "h": 9.39,
+   "g": 7,
+   "clave": true
+  },
+  {
+   "p": "¿Eso",
+   "d": 9.29,
+   "h": 11.05,
+   "g": 7
+  },
+  {
+   "p": "de",
+   "d": 9.39,
+   "h": 9.67,
+   "g": 8
+  },
+  {
+   "p": "pesos",
+   "d": 9.67,
+   "h": 9.87,
+   "g": 8
+  },
+  {
+   "p": "al",
+   "d": 9.87,
+   "h": 10.17,
+   "g": 8
+  },
+  {
+   "p": "año.",
+   "d": 10.17,
+   "h": 10.45,
+   "g": 8
+  },
+  {
+   "p": "es",
+   "d": 11.05,
+   "h": 11.19,
+   "g": 9
+  },
+  {
+   "p": "mucho",
+   "d": 11.19,
+   "h": 11.57,
+   "g": 9
+  },
+  {
+   "p": "o",
+   "d": 11.57,
+   "h": 11.93,
+   "g": 9
+  },
+  {
+   "p": "poco?",
+   "d": 11.93,
+   "h": 12.21,
+   "g": 9
+  },
+  {
+   "p": "Depende",
+   "d": 12.09,
+   "h": 12.95,
+   "g": 10
+  },
+  {
+   "p": "de",
+   "d": 12.95,
+   "h": 13.23,
+   "g": 10
+  },
+  {
+   "p": "contra",
+   "d": 13.23,
+   "h": 13.45,
+   "g": 10
+  },
+  {
+   "p": "qué",
+   "d": 13.45,
+   "h": 13.63,
+   "g": 10
+  },
+  {
+   "p": "se",
+   "d": 13.63,
+   "h": 13.75,
+   "g": 11
+  },
+  {
+   "p": "mida,",
+   "d": 13.75,
+   "h": 14.27,
+   "g": 11
+  },
+  {
+   "p": "y",
+   "d": 14.27,
+   "h": 14.53,
+   "g": 12
+  },
+  {
+   "p": "Quiroz",
+   "d": 14.53,
+   "h": 14.89,
+   "g": 12
+  },
+  {
+   "p": "lo",
+   "d": 14.89,
+   "h": 15.03,
+   "g": 12
+  },
+  {
+   "p": "mide",
+   "d": 15.03,
+   "h": 15.23,
+   "g": 12
+  },
+  {
+   "p": "contra",
+   "d": 15.23,
+   "h": 15.55,
+   "g": 13
+  },
+  {
+   "p": "dos",
+   "d": 15.55,
+   "h": 15.83,
+   "g": 13
+  },
+  {
+   "p": "La",
+   "d": 15.63,
+   "h": 16.83,
+   "g": 13
+  },
+  {
+   "p": "cosas.",
+   "d": 15.83,
+   "h": 16.23,
+   "g": 13
+  },
+  {
+   "p": "primera",
+   "d": 16.83,
+   "h": 17.15,
+   "g": 14
+  },
+  {
+   "p": "es",
+   "d": 17.15,
+   "h": 17.47,
+   "g": 14
+  },
+  {
+   "p": "el",
+   "d": 17.47,
+   "h": 17.61,
+   "g": 14
+  },
+  {
+   "p": "gasto:",
+   "d": 17.61,
+   "h": 18.15,
+   "g": 14
+  },
+  {
+   "p": "todo",
+   "d": 18.15,
+   "h": 18.59,
+   "g": 15
+  },
+  {
+   "p": "lo",
+   "d": 18.59,
+   "h": 18.79,
+   "g": 15
+  },
+  {
+   "p": "que",
+   "d": 18.79,
+   "h": 18.89,
+   "g": 15
+  },
+  {
+   "p": "gastaba",
+   "d": 18.89,
+   "h": 19.31,
+   "g": 15
+  },
+  {
+   "p": "en",
+   "d": 19.31,
+   "h": 19.43,
+   "g": 16
+  },
+  {
+   "p": "un",
+   "d": 19.43,
+   "h": 19.57,
+   "g": 16
+  },
+  {
+   "p": "año",
+   "d": 19.57,
+   "h": 19.79,
+   "g": 16
+  },
+  {
+   "p": "el",
+   "d": 19.79,
+   "h": 19.93,
+   "g": 16
+  },
+  {
+   "p": "gobierno",
+   "d": 19.93,
+   "h": 20.23,
+   "g": 17
+  },
+  {
+   "p": "del",
+   "d": 20.23,
+   "h": 20.51,
+   "g": 17
+  },
+  {
+   "p": "virreinato.",
+   "d": 20.51,
+   "h": 21.27,
+   "g": 18
+  },
+  {
+   "p": "Es",
+   "d": 21.07,
+   "h": 21.59,
+   "g": 19
+  },
+  {
+   "p": "decir:",
+   "d": 21.59,
+   "h": 21.89,
+   "g": 19
+  },
+  {
+   "p": "por",
+   "d": 21.89,
+   "h": 22.41,
+   "g": 20
+  },
+  {
+   "p": "cada",
+   "d": 22.41,
+   "h": 22.65,
+   "g": 20
+  },
+  {
+   "p": "10",
+   "d": 22.65,
+   "h": 22.95,
+   "g": 20,
+   "clave": true
+  },
+  {
+   "p": "pesos",
+   "d": 22.95,
+   "h": 23.35,
+   "g": 20
+  },
+  {
+   "p": "que",
+   "d": 23.35,
+   "h": 23.55,
+   "g": 21
+  },
+  {
+   "p": "gastaba",
+   "d": 23.55,
+   "h": 23.95,
+   "g": 21
+  },
+  {
+   "p": "el",
+   "d": 23.95,
+   "h": 24.05,
+   "g": 21
+  },
+  {
+   "p": "gobierno,",
+   "d": 24.05,
+   "h": 24.43,
+   "g": 22
+  },
+  {
+   "p": "lo",
+   "d": 24.43,
+   "h": 24.89,
+   "g": 23
+  },
+  {
+   "p": "desviado",
+   "d": 24.89,
+   "h": 25.35,
+   "g": 23
+  },
+  {
+   "p": "equivalía",
+   "d": 25.35,
+   "h": 25.91,
+   "g": 23
+  },
+  {
+   "p": "a",
+   "d": 25.91,
+   "h": 26.15,
+   "g": 24
+  },
+  {
+   "p": "casi",
+   "d": 26.15,
+   "h": 26.35,
+   "g": 24
+  },
+  {
+   "p": "seis,",
+   "d": 26.35,
+   "h": 26.77,
+   "g": 24
+  },
+  {
+   "p": "La",
+   "d": 26.51,
+   "h": 28.73,
+   "g": 25
+  },
+  {
+   "p": "aparte",
+   "d": 26.77,
+   "h": 27.59,
+   "g": 25
+  },
+  {
+   "p": "de",
+   "d": 27.59,
+   "h": 27.69,
+   "g": 25
+  },
+  {
+   "p": "esos",
+   "d": 27.69,
+   "h": 27.87,
+   "g": 25
+  },
+  {
+   "p": "10",
+   "d": 27.87,
+   "h": 28.11,
+   "g": 26,
+   "clave": true
+  },
+  {
+   "p": "la",
+   "d": 28.11,
+   "h": 30.33,
+   "g": 26
+  },
+  {
+   "p": "segunda",
+   "d": 28.73,
+   "h": 29.11,
+   "g": 26
+  },
+  {
+   "p": "es",
+   "d": 29.11,
+   "h": 29.47,
+   "g": 26
+  },
+  {
+   "p": "mucho",
+   "d": 29.47,
+   "h": 29.85,
+   "g": 27
+  },
+  {
+   "p": "más",
+   "d": 29.85,
+   "h": 30.07,
+   "g": 27
+  },
+  {
+   "p": "grande:",
+   "d": 30.07,
+   "h": 30.43,
+   "g": 27
+  },
+  {
+   "p": "el",
+   "d": 30.43,
+   "h": 31.05,
+   "g": 28
+  },
+  {
+   "p": "PBI,",
+   "d": 31.05,
+   "h": 31.61,
+   "g": 28,
+   "clave": true
+  },
+  {
+   "p": "todo",
+   "d": 31.61,
+   "h": 32.25,
+   "g": 29
+  },
+  {
+   "p": "lo",
+   "d": 32.25,
+   "h": 32.47,
+   "g": 29
+  },
+  {
+   "p": "que",
+   "d": 32.47,
+   "h": 32.57,
+   "g": 29
+  },
+  {
+   "p": "producía",
+   "d": 32.57,
+   "h": 33.07,
+   "g": 29
+  },
+  {
+   "p": "el",
+   "d": 33.07,
+   "h": 33.21,
+   "g": 30
+  },
+  {
+   "p": "virreinato",
+   "d": 33.21,
+   "h": 33.79,
+   "g": 30
+  },
+  {
+   "p": "en",
+   "d": 33.79,
+   "h": 33.87,
+   "g": 30
+  },
+  {
+   "p": "un",
+   "d": 33.87,
+   "h": 33.99,
+   "g": 30
+  },
+  {
+   "p": "año.",
+   "d": 33.99,
+   "h": 34.29,
+   "g": 31
+  },
+  {
+   "p": "Contra",
+   "d": 34.06,
+   "h": 34.92,
+   "g": 32
+  },
+  {
+   "p": "esa",
+   "d": 34.92,
+   "h": 35.14,
+   "g": 32
+  },
+  {
+   "p": "medida,",
+   "d": 35.14,
+   "h": 35.54,
+   "g": 32
+  },
+  {
+   "p": "los",
+   "d": 35.54,
+   "h": 36.04,
+   "g": 33
+  },
+  {
+   "p": "mismos",
+   "d": 36.04,
+   "h": 36.34,
+   "g": 33
+  },
+  {
+   "p": "2",
+   "d": 36.34,
+   "h": 36.74,
+   "g": 33,
+   "clave": true
+  },
+  {
+   "p": "millones",
+   "d": 36.74,
+   "h": 37.12,
+   "g": 33,
+   "clave": true
+  },
+  {
+   "p": "equivalían",
+   "d": 37.12,
+   "h": 37.94,
+   "g": 34
+  },
+  {
+   "p": "a",
+   "d": 37.94,
+   "h": 38.1,
+   "g": 34
+  },
+  {
+   "p": "4",
+   "d": 38.1,
+   "h": 38.48,
+   "g": 34,
+   "clave": true
+  },
+  {
+   "p": "de",
+   "d": 38.48,
+   "h": 38.68,
+   "g": 34
+  },
+  {
+   "p": "cada",
+   "d": 38.68,
+   "h": 38.88,
+   "g": 35
+  },
+  {
+   "p": "100",
+   "d": 38.88,
+   "h": 39.26,
+   "g": 35,
+   "clave": true
+  },
+  {
+   "p": "pesos.",
+   "d": 39.26,
+   "h": 39.72,
+   "g": 35
+  },
+  {
+   "p": "No",
+   "d": 39.82,
+   "h": 41.5,
+   "g": 36
+  },
+  {
+   "p": "son",
+   "d": 41.5,
+   "h": 41.7,
+   "g": 36
+  },
+  {
+   "p": "dos",
+   "d": 41.7,
+   "h": 41.86,
+   "g": 36
+  },
+  {
+   "p": "resultados",
+   "d": 41.86,
+   "h": 42.26,
+   "g": 36
+  },
+  {
+   "p": "que",
+   "d": 42.26,
+   "h": 42.56,
+   "g": 37
+  },
+  {
+   "p": "se",
+   "d": 42.56,
+   "h": 42.68,
+   "g": 37
+  },
+  {
+   "p": "contradicen:",
+   "d": 42.68,
+   "h": 43.42,
+   "g": 37
+  },
+  {
+   "p": "son",
+   "d": 43.42,
+   "h": 43.88,
+   "g": 38
+  },
+  {
+   "p": "los",
+   "d": 43.88,
+   "h": 44.06,
+   "g": 38
+  },
+  {
+   "p": "mismos",
+   "d": 44.06,
+   "h": 44.42,
+   "g": 38
+  },
+  {
+   "p": "2",
+   "d": 44.42,
+   "h": 44.78,
+   "g": 38,
+   "clave": true
+  },
+  {
+   "p": "millones,",
+   "d": 44.78,
+   "h": 45.22,
+   "g": 39,
+   "clave": true
+  },
+  {
+   "p": "medidos",
+   "d": 45.22,
+   "h": 45.96,
+   "g": 40
+  },
+  {
+   "p": "contra",
+   "d": 45.96,
+   "h": 46.28,
+   "g": 40
+  },
+  {
+   "p": "dos",
+   "d": 46.28,
+   "h": 46.56,
+   "g": 40
+  },
+  {
+   "p": "cosas",
+   "d": 46.56,
+   "h": 46.9,
+   "g": 41
+  },
+  {
+   "p": "de",
+   "d": 46.9,
+   "h": 47.1,
+   "g": 41
+  },
+  {
+   "p": "tamaño",
+   "d": 47.1,
+   "h": 47.52,
+   "g": 41
+  },
+  {
+   "p": "muy",
+   "d": 47.52,
+   "h": 47.82,
+   "g": 41
+  },
+  {
+   "p": "distinto.",
+   "d": 47.82,
+   "h": 48.36,
+   "g": 42
+  },
+  {
+   "p": "Y",
+   "d": 48.24,
+   "h": 48.88,
+   "g": 43
+  },
+  {
+   "p": "advierte",
+   "d": 48.88,
+   "h": 49.16,
+   "g": 43
+  },
+  {
+   "p": "que",
+   "d": 49.16,
+   "h": 49.4,
+   "g": 43
+  },
+  {
+   "p": "su",
+   "d": 49.4,
+   "h": 49.56,
+   "g": 43
+  },
+  {
+   "p": "cálculo",
+   "d": 49.56,
+   "h": 49.94,
+   "g": 44
+  },
+  {
+   "p": "es",
+   "d": 49.94,
+   "h": 50.14,
+   "g": 44
+  },
+  {
+   "p": "provisional",
+   "d": 50.14,
+   "h": 50.74,
+   "g": 44
+  },
+  {
+   "p": "y",
+   "d": 50.74,
+   "h": 50.92,
+   "g": 45
+  },
+  {
+   "p": "conservador:",
+   "d": 50.92,
+   "h": 51.52,
+   "g": 45,
+   "clave": true
+  },
+  {
+   "p": "calculado",
+   "d": 51.52,
+   "h": 52.48,
+   "g": 46
+  },
+  {
+   "p": "por",
+   "d": 52.48,
+   "h": 52.7,
+   "g": 46
+  },
+  {
+   "p": "lo",
+   "d": 52.7,
+   "h": 52.82,
+   "g": 46
+  },
+  {
+   "p": "bajo.",
+   "d": 52.82,
+   "h": 53.12,
+   "g": 46
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "portada",
+   "desde": 0.0,
+   "hasta": 5.57,
+   "entra": "corte",
+   "oculta_subtitulos": true,
+   "beats": {
+    "acento": 3.84
+   },
+   "props": {
+    "sobre": "EPISODIO 1",
+    "texto": "¿Cuánta plata se desviaba por corrupción cada año en el Perú de 1750?",
+    "acento": "1750"
+   }
+  },
+  {
+   "tipo": "cifra",
+   "desde": 5.57,
+   "hasta": 16.77,
+   "entra": "corte",
+   "beats": {
+    "etiqueta": 3.06,
+    "cuenta": 3.16,
+    "cuenta_dura": -4.37,
+    "sub": 2.18
+   },
+   "props": {
+    "de": 1.6,
+    "a": 2.0,
+    "decimales": 1,
+    "prefijo": "≈ ",
+    "sufijo": " M",
+    "etiqueta": "PESOS DESVIADOS POR CORRUPCIÓN AL AÑO",
+    "sub": "promedio de la década 1750–59 · estimado de Quiroz",
+    "fuente": "Quiroz, cuadro 1.2, p. 125",
+    "color": "tinta"
+   }
+  },
+  {
+   "tipo": "barras",
+   "desde": 16.77,
+   "hasta": 28.67,
+   "entra": "corte",
+   "beats": {
+    "b0": 0.84,
+    "b1": 8.12
+   },
+   "props": {
+    "barras": [
+     {
+      "etiqueta": "GASTO DEL GOBIERNO",
+      "valor": 3.4,
+      "texto": "10",
+      "color": "tinta"
+     },
+     {
+      "etiqueta": "DESVIADO",
+      "valor": 2.0,
+      "texto": "casi 6",
+      "color": "ocre"
+     }
+    ],
+    "max": 3.4,
+    "fuente": "Quiroz, cuadro 1.2, p. 125"
+   }
+  },
+  {
+   "tipo": "barras",
+   "desde": 28.67,
+   "hasta": 41.44,
+   "entra": "barrido",
+   "beats": {
+    "b0": 2.38,
+    "b1": 7.67
+   },
+   "props": {
+    "barras": [
+     {
+      "etiqueta": "PBI ESTIMADO",
+      "valor": 48,
+      "texto": "100",
+      "color": "tinta"
+     },
+     {
+      "etiqueta": "DESVIADO",
+      "valor": 2.0,
+      "texto": "4",
+      "color": "ocre"
+     }
+    ],
+    "max": 48,
+    "fuente": "Quiroz, cuadro 1.2, p. 125 · PBI estimado (nota a)"
+   }
+  },
+  {
+   "tipo": "barras",
+   "desde": 41.44,
+   "hasta": 48.82,
+   "entra": "corte",
+   "beats": {
+    "b0": 3.34,
+    "b1": 5.12,
+    "b2": 6.38
+   },
+   "props": {
+    "titulo": "LOS MISMOS 2,0 M",
+    "barras": [
+     {
+      "etiqueta": "PBI ESTIMADO",
+      "valor": 48
+     },
+     {
+      "etiqueta": "GASTO",
+      "valor": 3.4
+     },
+     {
+      "etiqueta": "DESVIADO",
+      "valor": 2.0
+     }
+    ],
+    "max": 48
+   }
+  },
+  {
+   "tipo": "cita",
+   "desde": 48.82,
+   "hasta": 53.5,
+   "entra": "corte",
+   "beats": {
+    "subraya": 2.1
+   },
+   "props": {
+    "texto": "provisionalmente, de modo conservador",
+    "fuente": "Quiroz, p. 122",
+    "subrayado": "conservador"
+   }
+  },
+  {
+   "tipo": "final",
+   "desde": 53.5,
+   "hasta": 55.0,
+   "entra": "iris",
+   "beats": {},
+   "props": {
+    "serie": "Historia de la corrupción en el Perú",
+    "episodio": "Ep. 1",
+    "titulo": "La cuenta de la colonia",
+    "minuto": "17:31",
+    "actual": 0
+   }
+  }
+ ]
+}
