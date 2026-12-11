@@ -20,7 +20,7 @@
 - **Pruebas con personas:** sin personas. La prueba de promesa (3 personas, sobre los 3 títulos) está escrita en
   `vueltas/V0-episodio/notas_plataforma.md` §6.
 - **Escucha:** «no se escuchó» (`escucha.md`). Nadie oyó la música v4 ni la vista m4.
-- **Peldaño por escena:** ver «Constructor» abajo.
+- **Peldaño por escena:** L5 según el roadmap (vista m4); medido en esta V0 hasta L2. Ver «Constructor».
 
 ## Dirección
 
@@ -185,7 +185,18 @@ Detalle: `vueltas/V0-episodio/biblia_texto.md`.
 
 ## Constructor
 
-*(se completa con el informe de la silla: construye o no, tiempos, errores, typecheck, reglas, validar, R2 y peldaño por escena)*
+- **Peldaño por escena:** s00–s09 están en **L5** según el roadmap (`e2-vista-m4`, vista a 720p con música v4). En esta V0 se
+  midió solo hasta **L2**. El mp4 no está en este disco y no se vio ningún cuadro. **L6:** ninguna.
+- **Construye:** `animatic_construir.py` reproduce el `escenas.json` del commit idéntico: 4 s, 0 errores y 61 avisos. 55 de los
+  avisos son referencias de fuente de 3 a 10 px; el piso es 13 px.
+- **Comprobaciones:** `tsc` sin errores; `reglas` ✓; `validar` ✓, con 51 [VERIFICAR] en `fuentes.md`;
+  `composicion_comprueba` da 24 avisos.
+- **Bloquea la V3/V4:**
+  - **La música v4 no se reconstruye.** `musica_construir.py` sin bandera arma la v3 y pisa la v4 (`constructor_diff.txt`).
+    `--v4 --medir` necesita los WAV de Suno, que están solo en Drive.
+  - **`recursos bajar --video` no alcanza.** Se salta 52 archivos del 002 y unos 950 de `compartido/expediente`. Sin ellos, el
+    constructor escribe un `escenas.json` degradado sin dar error.
+- **Detalle:** `vueltas/V0-episodio/notas_constructor.md`, `pieza.md` y `biblia_constructor.md`.
 
 ## Descartado, por qué
 

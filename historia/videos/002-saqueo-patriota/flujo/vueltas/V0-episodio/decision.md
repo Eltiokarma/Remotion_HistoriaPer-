@@ -39,6 +39,8 @@
 | Sonido · 129 de 195 efectos son la misma hoja; 5 sellos en 36 s en s09 | Se aplica en el acto piloto: se fija el presupuesto de golpes | Chion; §6 | Sonido, V2 |
 | Imagen · La Fuente, Echenique, Monteagudo, Osma | Se aplica: medallón de 1825, rótulo de año, rótulo de póstumo, silueta. No se genera ningún rostro | §1.1·2; FLUJO §6 | Imagen, V1 |
 | Imagen · bandera chilena de 1817 | Se queda con fuente; si no hay fuente, la nave va sin enseña | §1.1·2 | Imagen, V1 |
+| Constructor · `musica_construir.py` pisa la v4 con la v3; la v4 no se reconstruye sin los WAV de Suno (Drive) | Se aplica como bloqueo de V3/V4: nadie corre el constructor de música hasta que los WAV estén en R2 | §1.1·5 (R2 única fuente) | Gerson sube o autoriza; Constructor |
+| Constructor · `bajar --video` se salta 52 + ~950 archivos | Se anota para la cuenta `flujo` (motor): avisar por buzón | FLUJO §8 | Dirección |
 | Imagen · licencias [VERIFICAR] (8) | Se resuelven antes de V4; no bloquean la tira | §1.1·3 | Imagen |
 
 ## Puerta
@@ -67,5 +69,5 @@
    - s09: la cautela de Echenique. Propuesta: «… estuvo, otra vez, … oficialmente le concedieron…» (Q, p. 176, n. 126).
 3. **El título** entre A', B' y C', y quiénes son las 3 personas de la prueba de promesa (y las del piloto).
 4. **Permiso para regrabar** las 8 escenas de la v8 en V2, y la muestra del acto piloto (FLUJO §11).
-5. **Escuchar la música v4 y la vista m4.** Nadie las escuchó todavía (`escucha.md`).
+5. **Escuchar la música v4 y la vista m4.** Nadie las escuchó todavía (`escucha.md`). Además: los WAV de Suno de la v4 están solo en Drive; sin ellos en R2, la v4 no se puede reconstruir.
 6. **Fusionar la rama a `main`.** Queda esperando tu visto bueno.
