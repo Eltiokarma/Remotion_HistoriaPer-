@@ -2,7 +2,7 @@
 
 <!-- GENERADO por roadmap/generar.mjs a partir de roadmap/roadmap.json. No editar a mano: editar el JSON y regenerar. -->
 
-Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
+Actualizado: **2026-12-11**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
 
 - Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.
 - Tiempo humano y tokens: null = desconocido (no medido). No se estiman.
@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **110** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **112** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -143,6 +143,7 @@ gantt
   Ep. 2 Saqueo patriota rigor — cerrar con Quiroz los [VERIFICAR] de linea.json, correcciones de pantalla del escribano y cotejo de las tres imágenes :done, e2lsaqueorigor, 2026-12-03, 1d
   Ep. 2 Saqueo patriota animatic al día con el motor A7 (avisos de §24, gestos y ciclos v7, sellos por clase, referencias en la esquina) :done, e2ksaqueopantallaa7, 2026-12-03, 2d
   Ep. 5 El contrato Dreyfus (tramo IV, 1860–1879) expediente y manuscrito v1 :done, e5manuscritotramoiv, 2026-12-03, 1d
+  Ep. 5 · Guion v2 más gancho y las nueve decisiones de Gerson (A–I) :done, e5guionv2, 2026-12-11, 1d
   Ep. 3 auditoría de lo entregado por ChatGPT y encargo nuevo (solo recursos) :done, e3auditoriachatgpt, 2026-12-04, 1d
   Mapa de recursos de toda la serie de Quiroz :done, seriemaparecursosportramo, 2026-12-04, 1d
   Ep. 3 · Inventario de recursos y propuestas de título, gancho y miniatura :done, ep3inventariorecursosauditado, 2026-12-04, 1d
@@ -164,6 +165,7 @@ gantt
   Ep. 3 · Música y sonido montados sobre la voz final :done, e3sonidomontaje, 2026-12-04, 1d
   Ep. 3 · Cinco auditorías visuales del animatic A1 y árbitro :done, e3auditoriavisuala1, 2026-12-04, 1d
   Ep. 3 · Dos muestras de 2 minutos (< 40 MB) :done, e3muestras2min, 2026-12-04, 1d
+  Ep. 3 · Guion v7 decisiones de Gerson sobre los pendientes del 5 de diciembre :done, e3guionv7, 2026-12-11, 1d
   Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md) riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones :done, e2nivelep1, 2026-12-05, 1d
   Vista previa del Ep. 2 con la música v4 (720p, menos de 50 MB) :done, e2vistam4, 2026-12-05, 2d
 ```
@@ -967,6 +969,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Guion v1.1: 9 escenas, 2228 palabras, ≈ 14:21 de voz estimada (sin voz grabada). Escribano: 50 hallazgos; cotejo: 36 (3 altos cada uno, sobre todo el 20 % del A.4 dicho como parte del gasto). Aplicado lo que no pide decisión; 9 decisiones para Gerson al final del guion. [VERIFICAR] abiertos: adelanto mensual de Dreyfus (Q, p. 208 no cuadra), lugar del banquete, fechas fuera de Q (golpe de 1872, asesinato de Pardo, tren a Puno). Sin imágenes, voz ni animatic.
   - Evidencia: [diseno/expediente.md](historia/videos/006-el-contrato-dreyfus/diseno/expediente.md) · [006-el-contrato-dreyfus/guion-v1.md](historia/videos/006-el-contrato-dreyfus/guion-v1.md) · [006-el-contrato-dreyfus/revision_escribano_v1_2026-12-03.md](historia/videos/006-el-contrato-dreyfus/revision_escribano_v1_2026-12-03.md) · [006-el-contrato-dreyfus/revision_cotejo_v1_2026-12-03.md](historia/videos/006-el-contrato-dreyfus/revision_cotejo_v1_2026-12-03.md) · [006-el-contrato-dreyfus/fuentes.md](historia/videos/006-el-contrato-dreyfus/fuentes.md) · [006-el-contrato-dreyfus/glosario.txt](historia/videos/006-el-contrato-dreyfus/glosario.txt)
+- [x] **Ep. 5 · Guion v2: más gancho y las nueve decisiones de Gerson (A–I)** `e5-guion-v2` — ✅ hecho
+  - Entregable: guion-v2.md: pregunta a los ≈ 13 s; Pardo con Huancané; «abierta»; sin linchamiento ni Talismán; 8 contra 6 solo en pantalla; un rótulo peso→sol; Juliaca; Lima confirmada.
+  - Depende de: `e5-manuscrito-tramo-iv`
+  - Prevista: — · Real: 2026-12-11
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: 2211 palabras, ≈ 14:15 de voz estimada. Lima confirmada con Stewart (1946, pp. 60–63) y El Comercio del 3 de enero de 1870. Sin merge a main.
+  - Evidencia: [006-el-contrato-dreyfus/guion-v2.md](historia/videos/006-el-contrato-dreyfus/guion-v2.md) · [006-el-contrato-dreyfus/fuentes.md](historia/videos/006-el-contrato-dreyfus/fuentes.md)
 - [x] **Ep. 3: auditoría de lo entregado por ChatGPT y encargo nuevo (solo recursos)** `e3-auditoria-chatgpt` — ✅ hecho
   - Entregable: Informe con veredicto por recurso (usar, retocar, rehacer), medidas contra el Ep. 1 y reglas para el próximo encargo; prompt nuevo de ChatGPT.
   - Prevista: — · Real: 2026-12-04
@@ -1112,8 +1121,15 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Entregable: Decisiones de Gerson, arbitraje visual fuera de las muestras, escucha y render completo.
   - Prevista: — · Real: 2026-12-05 → …
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Pausado: Gerson pidió volver al Ep. 1 el 2026-12-05.
+  - Nota: Pausado: Gerson pidió volver al Ep. 1 el 2026-12-05. El 11 de diciembre Gerson decidió los n.º 1–7, 9 y 10 (guion v7); el n.º 8 sigue pendiente.
   - Evidencia: [003-la-deuda-defraudada/pendientes_2026-12-05.md](historia/videos/003-la-deuda-defraudada/pendientes_2026-12-05.md)
+- [x] **Ep. 3 · Guion v7: decisiones de Gerson sobre los pendientes del 5 de diciembre** `e3-guion-v7` — ✅ hecho
+  - Entregable: guion-v7.md con las decisiones 1–7, 9 y 10 aplicadas; el n.º 8 (seis puntos del arbitraje) resumido para Gerson con una recomendación por punto.
+  - Depende de: `e3-guion-v6`
+  - Prevista: — · Real: 2026-12-11
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Voz ≈ 79 % de la escena (medida sobre la toma B de la v6): respiros de montaje de 60,5 a 147 s, episodio ≈ 14:18. Cinco frases cambian en la voz (n.º 9): hay que regrabar esos párrafos. Música a 12–18 dB bajo la voz, en choque con CLAUDE §6 (20–24 dB): avisado a Gerson. Sin merge a main.
+  - Evidencia: [003-la-deuda-defraudada/guion-v7.md](historia/videos/003-la-deuda-defraudada/guion-v7.md)
 - [x] **Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md): riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones** `e2-nivel-ep1` — ✅ hecho
   - Entregable: s02, s08 y s09 regrabadas; animatic con las correcciones de composición (A6, A7, A8, A13, A16); música v3 continua de la biblioteca, voz 20,6-23,7 dB sobre la música, un solo silencio (s03, 2,08 s). Los cuatro arreglos que faltaban (PREG de s00, V_BONO, DUPLICAN, V_CUENTA) aplicados el 5-dic; música v3 con cinco pistas leídas de los WAV de Drive (tajadas, país, la deuda, el hombre y tres velocidades), mismas medidas. Sin escuchar: falta que Gerson la oiga. Rutina de composición §6 (5-dic, tarde): saturación 0/0, huérfanas 14→6, casi 51→42, margen 20→5; música v4 (familia A y ep2-recorrido) montada en el animatic
   - Depende de: `e2-gancho-v7-cierre`

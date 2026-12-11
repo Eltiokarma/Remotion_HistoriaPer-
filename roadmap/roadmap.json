@@ -1,6 +1,6 @@
 {
   "titulo": "Roadmap del laboratorio y la base de producción",
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-11",
   "notas": [
     "Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.",
     "Tiempo humano y tokens: null = desconocido (no medido). No se estiman.",
@@ -3237,6 +3237,33 @@
       "nota": "Guion v1.1: 9 escenas, 2228 palabras, ≈ 14:21 de voz estimada (sin voz grabada). Escribano: 50 hallazgos; cotejo: 36 (3 altos cada uno, sobre todo el 20 % del A.4 dicho como parte del gasto). Aplicado lo que no pide decisión; 9 decisiones para Gerson al final del guion. [VERIFICAR] abiertos: adelanto mensual de Dreyfus (Q, p. 208 no cuadra), lugar del banquete, fechas fuera de Q (golpe de 1872, asesinato de Pardo, tren a Puno). Sin imágenes, voz ni animatic."
     },
     {
+      "id": "e5-guion-v2",
+      "fase": "e2",
+      "titulo": "Ep. 5 · Guion v2: más gancho y las nueve decisiones de Gerson (A–I)",
+      "entregable": "guion-v2.md: pregunta a los ≈ 13 s; Pardo con Huancané; «abierta»; sin linchamiento ni Talismán; 8 contra 6 solo en pantalla; un rótulo peso→sol; Juliaca; Lima confirmada.",
+      "estado": "hecho",
+      "depende_de": [
+        "e5-manuscrito-tramo-iv"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-11",
+        "fin": "2026-12-11"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/006-el-contrato-dreyfus/guion-v2.md",
+        "historia/videos/006-el-contrato-dreyfus/fuentes.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "2211 palabras, ≈ 14:15 de voz estimada. Lima confirmada con Stewart (1946, pp. 60–63) y El Comercio del 3 de enero de 1870. Sin merge a main."
+    },
+    {
       "id": "e3-auditoria-chatgpt",
       "fase": "e2",
       "titulo": "Ep. 3: auditoría de lo entregado por ChatGPT y encargo nuevo (solo recursos)",
@@ -3846,7 +3873,33 @@
         "render_s": null,
         "maquina": null
       },
-      "nota": "Pausado: Gerson pidió volver al Ep. 1 el 2026-12-05."
+      "nota": "Pausado: Gerson pidió volver al Ep. 1 el 2026-12-05. El 11 de diciembre Gerson decidió los n.º 1–7, 9 y 10 (guion v7); el n.º 8 sigue pendiente."
+    },
+    {
+      "id": "e3-guion-v7",
+      "fase": "e2",
+      "titulo": "Ep. 3 · Guion v7: decisiones de Gerson sobre los pendientes del 5 de diciembre",
+      "entregable": "guion-v7.md con las decisiones 1–7, 9 y 10 aplicadas; el n.º 8 (seis puntos del arbitraje) resumido para Gerson con una recomendación por punto.",
+      "estado": "hecho",
+      "depende_de": [
+        "e3-guion-v6"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-11",
+        "fin": "2026-12-11"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/guion-v7.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Voz ≈ 79 % de la escena (medida sobre la toma B de la v6): respiros de montaje de 60,5 a 147 s, episodio ≈ 14:18. Cinco frases cambian en la voz (n.º 9): hay que regrabar esos párrafos. Música a 12–18 dB bajo la voz, en choque con CLAUDE §6 (20–24 dB): avisado a Gerson. Sin merge a main."
     },
     {
       "id": "e1-revision-gerson-2026-12-05",
