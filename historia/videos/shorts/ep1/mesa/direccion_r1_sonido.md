@@ -6,18 +6,18 @@
 - Silencio de «y perdió» con tono de sala debajo (H6), no audio cero.
 - Sincronizar la consecuencia, no la acción (BF30): el golpe cae cuando «10 000» se asienta.
 - Un efecto fuerte por párrafo; `lapiz` solo en la primera flecha.
-- Ambiente que entra con la lámina (corte J de 12 cuadros): da territorio a la foto pegada.
-- Stem sin melodía bajo la voz (BF28); solo música de biblioteca y voz ya grabada.
+- Ambiente que entra con la lámina (corte J de 12 cuadros).
+- Stem sin melodía bajo la voz (BF28); sin audio nuevo.
 
 ## 3. Cambios
 
-**SONIDO-1 · Cama estática en vez de ducking de 20–24 dB.** La voz ocupa ~85 % del metraje (p. ej. 68 s de voz en ~80 s); con 20–24 dB la música solo se oye en los huecos y bombea. Cama fija ~12 dB bajo la voz (≈ −28 LUFS), stem sin melodía; +6 dB solo en pausas ≥ 0,7 s (ataque 150 ms, relajación 600 ms). La competencia es de registro y actividad, no solo de nivel (BF28).
+**SONIDO-1 · Cama estática en vez de ducking de 20–24 dB.** La voz ocupa ~85 % del metraje; con 20–24 dB la música solo se oye en los huecos y bombea. Cama fija ~12 dB bajo la voz (≈ −28 LUFS), stem sin melodía; +6 dB solo en pausas ≥ 0,7 s (ataque 150 ms, relajación 600 ms). La competencia es de registro y actividad, no solo de nivel (BF28).
 Afecta a: Dirección (la emoción la llevan la voz y el pedal grave); Plataforma (primeros 3 s: voz con tono de sala; la música entra bajo la 2.ª frase).
 
 **SONIDO-2 · Mandan la voz y los tiempos por palabra; la música se mueve hacia el corte.** «Los cortes caen en tiempo fuerte» se invierte: el corte sale de la frontera de frase del banco. Se desplaza el arranque de la música para que un pulso caiga en el corte mayor, y solo en ese (H13, H15). A 63 BPM (inferido; leer `musica/rejillas.json`) hay 28,57 cuadros por pulso; 28 pulsos = 800 cuadros exactos: resincronizar cada 28 pulsos, calcular en código.
 Afecta a: Diseño y animación (sus entradas siguen a la voz, no se cuantizan al pulso); Dirección (ritmo).
 
-**SONIDO-3 · El tono de sala (`13-tono-sala-mesa`, −42 LUFS) es el suelo continuo de la foja, de principio a fin.** Así el silencio retira algo establecido (H10) y no suena a corte técnico; además une los cortes (H12). Sobre decisión (d): tono continuo, no audio cero. En lámina se suma el ambiente; al volver a la foja, sale y queda el tono.
+**SONIDO-3 · El tono de sala (`13-tono-sala-mesa`, −42 LUFS) es el suelo continuo de la foja, de principio a fin.** Así el silencio retira algo establecido (H10) y no suena a corte técnico; además une los cortes (H12). En lámina se suma el ambiente; al volver a la foja, sale y queda el tono.
 Afecta a: Dirección (la foja suena a un lugar); Plataforma.
 
 **SONIDO-4 · Máximo 3 capas bajo la voz.** Voz + música + ambiente + sfx + tono son 5 y se enmascaran. Foja: voz + música + tono. Lámina: música −4 dB más, entra ambiente. El sfx va en huecos de voz.
@@ -41,13 +41,11 @@ Afecta a: Dirección (concepto musical de la serie); Plataforma.
 **SONIDO-10 · Nombres y trazabilidad.** No existen `17-monedas`, `26-punzon-barra`, `28-tachon` ni `sello` así: son `17-monedas-bolsa-b`/`-madera-a`, `26-punzon-barra-a/b`, `28-tachon-a/b`, `sfx/sello.mp3` o `37-sello-a…d-seco`. Las pistas `ep1-*` y sus stems no están en el checkout (`musica/suno/`, fuera de git): bajarlas de R2 antes de medir. Un cue sheet por short (pista, ventana, pulso, uso).
 Afecta a: Dibujo, Diseño y animación (nombre del evento).
 
-**SONIDO-11 · Mezcla final.** Voz −16 LUFS está bien como relación; integrado final −14 ±1 LUFS y pico ≤ −1 dBTP [VERIFICAR norma vigente de la plataforma]. Revisar a mano cada empalme de voz (saltos de tono s00→s01, s04→s05; S5 une s04 con s08 sin medir).
-Afecta a: Plataforma, Texto (frases del banco con riesgo).
+**SONIDO-11 · Mezcla final.** Voz −16 LUFS está bien como relación; integrado final −14 ±1 LUFS y pico ≤ −1 dBTP [VERIFICAR norma vigente de la plataforma].
+Afecta a: Plataforma, Texto (empalmes s00→s01, s04→s05 y S5, s04 con s08, sin medir).
 
 ## 4. Riesgos de equilibrio
 1. **Sobrecarga**: imagen muy activa (tinta, láminas, gota) más un sonido que subraya cada una deja la voz cercada. El sonido debe ser más escaso que la imagen.
-2. **Collage de voz**: tomas del banco unidas sin voz nueva; el tono continuo ayuda, pero cada empalme se oye.
-3. **Cama inaudible en móvil**: ~−28 LUFS puede quedar solo como zumbido; probar en altavoz de teléfono.
+2. **Collage de voz**: cada empalme del banco se oye.
+3. **Cama inaudible en móvil**: probar en altavoz de teléfono.
 4. **Negro con silencio en todos los shorts** deja de ser golpe.
-
-**Resumen:** aprobado con cambios. Cama musical estática bajo la voz en vez de ducking; corte lo manda la voz, la música se desplaza; tono de sala continuo; silencio completo solo en S7; sfx por contacto y una cualidad por tipo de flecha; vapor fuera de las sibilantes; tics ≥120 ms; una familia musical por short; corregir nombres de archivo y bajar `ep1-*` de R2.

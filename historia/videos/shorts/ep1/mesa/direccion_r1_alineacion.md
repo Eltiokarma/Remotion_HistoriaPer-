@@ -9,15 +9,11 @@ Traducción de `COMPOSICION_PANTALLA.md` a 9:16: bandas del 10 % contra el terci
 ## 2. Lo que está bien y se queda
 
 - La foja quieta como marco estable: el movimiento se atribuye a lo que se dibuja.
-- Imagen y tinta lado a lado, cada una en su zona; flechas hasta el contorno visible, no la caja.
 - Zona sin texto x > 900 en y 700–1500 (botones) y y > 1500.
 
 ## 3. Cambios
 
-**ALINEACION-1 · Una sola retícula de texto.** §4 declara 4 columnas de 220 (márgenes 64, medianil 24) y, a la vez, texto en x 96–900 y escalones 96/316/536. No coinciden: las columnas empiezan en 64/308/552/796, y la cuarta (796–1016) cae entera en la zona de botones. Retícula única: marco de texto x 96–900 (804 px), 4 columnas de 183, medianil 24 → bordes en **96 · 303 · 510 · 717**. Escalones B: 96/303/510 (paso 207). Borde derecho de texto: 900.
-- Dirección: los esquemas B ganan un paso de 207, no de 220.
-- Diseño y animación: los desplazamientos por columna se recalculan.
-- Dibujo: SF1 y SF4 se recolocan (ver −5, −6).
+**ALINEACION-1 · Una sola retícula de texto** (afecta a Dirección, Diseño y animación y Dibujo: pasos B de 207 y SF1/SF4 recolocados). §4 declara 4 columnas de 220 (márgenes 64, medianil 24) y, a la vez, texto en x 96–900 y escalones 96/316/536. No coinciden: las columnas empiezan en 64/308/552/796, y la cuarta (796–1016) cae entera en la zona de botones. Retícula única: marco de texto x 96–900 (804 px), 4 columnas de 183, medianil 24 → bordes en **96 · 303 · 510 · 717**. Escalones B: 96/303/510 (paso 207). Borde derecho de texto: 900.
 
 **ALINEACION-2 · El centro útil es 540 solo con medio ancho 360 (180–900).** El marco 96–900 está centrado en 498, no en 540. Todo lo «centrado» (esquema A, «…y perdió», citas, subtítulos) se centra en 540 con ancho máximo 720 (180–900). Subtítulo: x **180–900**, no 140–940 (hoy invade la columna de botones en x 900–940). Los tercios en x son **360 y 720**; 540 es el centro, no un tercio: corregir el rótulo de §4.
 
@@ -29,8 +25,6 @@ Traducción de `COMPOSICION_PANTALLA.md` a 9:16: bandas del 10 % contra el terci
 - Sonido: `28-tachon` cae en «sin quintar» sobre la palabra QUINTO; no cambia.
 
 **ALINEACION-5 · SF1: nodos fuera de la rejilla.** Los nodos en x 300 (centro) quedan a 60 px del tercio (360 ± 36) y los rótulos en x 450 no son ninguna línea. Propuesta: PNG de 240 px con borde izquierdo en **96** (centro 216), rótulos en x **372** (36 px de hueco), alineados a la izquierda, ancho hasta 900 (≈ 18 caracteres a 56 px; si no cabe, a dos líneas). Pasos en y de 300 se mantienen (420 · 720 · 1020). La lámina pegada no debe sangrar: x 64–1016 (con su sombra de 6 px visible), y 300–1180.
-- Dibujo: gota cae en x 216.
-- Diseño y animación: las flechas huecas en arco se acortan.
 
 **ALINEACION-6 · SF4: la cifra no cabe y las unidades no se comparan.** «≈ 2 000 000 pesos al año» a 120 px mide ~1 580 px; el marco tiene 804. Va en dos líneas: «≈ 2 000 000» a 120 px (~726 px) y «pesos al año» a 56 px. La fila de 10 discos (y 700–820) y la rejilla de 10×10 (y 900–1240) no tienen el mismo tamaño de disco: 6 de 10 y 4 de 100 deben leerse con la misma unidad. Mismo paso de 34 px en ambas, x 96–436, fila en y 740–774 y rejilla en y 900–1240; rótulos en x 480, alineados a la izquierda, dos líneas de 44 px.
 - Color/Enseñar: el ocre oscuro de una fila y el rojo apagado de la otra son dos colores para la misma operación. Se acuerda con Color.
@@ -42,5 +36,5 @@ Traducción de `COMPOSICION_PANTALLA.md` a 9:16: bandas del 10 % contra el terci
 ## 4. Riesgos del conjunto
 
 1. **Todo a la izquierda.** El marco 96–900 y los rótulos a la izquierda cargan el plano en x < 540; el contrapeso debe ser la imagen a la derecha o abajo, no más texto. Prueba a 1/8 del tamaño en cada style frame.
-2. **Densidad vertical.** Entre texto (hasta 1240) y subtítulo (desde 1270) hay 30 px: no hay aire para un tercer elemento en SF4 mientras corre la voz.
+2. Entre texto (hasta 1240) y subtítulo (desde 1270) hay 30 px: sin aire.
 3. Nada de lo anterior se probó en un teléfono: las zonas son hipótesis.
