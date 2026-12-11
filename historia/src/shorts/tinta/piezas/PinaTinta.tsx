@@ -18,44 +18,45 @@ const VB = { w: 520, h: 560, x: -30, y: -24 };
 
 /** Contorno base, normalizado (horario desde la punta). Proporciones medidas a ojo sobre la lámina (396 × 433). */
 const BASE: Pt[] = [
-  [0.5, 0.02], [0.6, 0.14], [0.67, 0.29], [0.76, 0.45], [0.86, 0.62], [0.95, 0.78], [0.98, 0.9], [0.91, 0.975],
-  [0.7, 0.997], [0.5, 1.0], [0.3, 0.997], [0.09, 0.975], [0.02, 0.9], [0.05, 0.78], [0.14, 0.62], [0.24, 0.45],
-  [0.33, 0.29], [0.4, 0.14],
+  [0.5, 0.015], [0.585, 0.05], [0.64, 0.14], [0.7, 0.26], [0.77, 0.39], [0.84, 0.52], [0.91, 0.66], [0.965, 0.79],
+  [0.99, 0.89], [0.94, 0.968], [0.72, 0.995], [0.5, 1.0], [0.28, 0.995], [0.06, 0.968], [0.01, 0.89], [0.035, 0.79],
+  [0.09, 0.66], [0.16, 0.52], [0.23, 0.39], [0.3, 0.26], [0.36, 0.14], [0.415, 0.05],
 ];
 
-type Geo = { d: string; poli: Pt[]; poros: { x: number; y: number; r: number }[]; puntos: { x: number; y: number; r: number }[] };
+type Geo = { d: string; poli: Pt[]; poros: { x: number; y: number; r: number }[]; puntos: { x: number; y: number; r: number; a: number; c: number }[] };
 
 const construir = (semilla: number): Geo => {
   const r = azar(semilla);
-  const base = remuestrear(BASE.map(([x, y]) => [x * W, y * H] as Pt), 46);
+  const base = remuestrear(BASE.map(([x, y]) => [x * W, y * H] as Pt), 64);
   const cx = W / 2, cy = H * 0.62;
   // bultos: ruido por nodo suavizado con sus vecinos (escalones, no dientes)
   const crudo = base.map(() => r.rango(-1, 1));
-  const suave = crudo.map((_, i) => (crudo[(i - 1 + crudo.length) % crudo.length] + 2 * crudo[i] + crudo[(i + 1) % crudo.length]) / 4);
+  const n = crudo.length;
+  const suave = crudo.map((_, i) => (crudo[(i - 2 + n) % n] + 2 * crudo[(i - 1 + n) % n] + 3 * crudo[i] + 2 * crudo[(i + 1) % n] + crudo[(i + 2) % n]) / 9);
   const poli: Pt[] = base.map(([x, y], i) => {
     const nx = x - cx, ny = y - cy, l = Math.hypot(nx, ny) || 1;
-    const a = W * 0.026 * suave[i] * (y < H * 0.97 ? 1 : 0.3); // la base apoya: casi sin bultos
+    const a = W * 0.11 * suave[i] * (y < H * 0.97 ? 1 : 0.3); // la base apoya: casi sin bultos
     return [x + (nx / l) * a, y + (ny / l) * a];
   });
   // poros: tamaños de cola larga (Pareto), lejos del borde y entre sí
   const poros: Geo['poros'] = [];
-  for (let k = 0; k < 600 && poros.length < 20; k++) {
+  for (let k = 0; k < 600 && poros.length < 30; k++) {
     const p: Pt = [r.rango(0.08, 0.92) * W, r.rango(0.1, 0.95) * H];
     const rad = Math.min(17, 4.5 / Math.pow(1 - r.n(), 1 / 1.6));
     if (!dentro(p, poli) || alBorde(p, poli) < rad + 14) continue;
-    if (poros.some((q) => Math.hypot(q.x - p[0], q.y - p[1]) < q.r + rad + 22)) continue;
+    if (poros.some((q) => Math.hypot(q.x - p[0], q.y - p[1]) < q.r + rad + 16)) continue;
     poros.push({ x: p[0], y: p[1], r: rad });
   }
   // punteado: denso en la sombra, ralo en la luz (distancia al punto más iluminado)
   const foco: Pt = [W * 0.32, H * 0.36];
   const puntos: Geo['puntos'] = [];
-  for (let k = 0; k < 2600; k++) {
+  for (let k = 0; k < 5200; k++) {
     const p: Pt = [r.rango(0, W), r.rango(0, H)];
     if (!dentro(p, poli) || alBorde(p, poli) < 5) continue;
     const dist = Math.hypot(p[0] - foco[0], p[1] - foco[1]) / (W * 0.75);
-    const prob = 0.1 + 0.7 * Math.max(0, Math.min(1, (dist - 0.25) / 0.6));
+    const prob = 0.16 + 0.6 * Math.max(0, Math.min(1, (dist - 0.25) / 0.6));
     if (r.n() > prob) continue;
-    puntos.push({ x: p[0], y: p[1], r: r.rango(1.1, 2.1) });
+    puntos.push({ x: p[0], y: p[1], r: r.rango(3.5, 7), a: r.rango(0, Math.PI * 2), c: r.rango(-1, 1) });
   }
   return { d: cerrada(poli), poli, poros, puntos };
 };
@@ -63,8 +64,8 @@ const construir = (semilla: number): Geo => {
 /** Copia de la silueta corrida hacia la luz y achicada: lo que deja ver de la de abajo es la cara que gira. */
 const hacia = (dx: number, dy: number, s: number) =>
   `translate(${dx * W} ${dy * H}) translate(${W / 2} ${H * 0.6}) scale(${s}) translate(${-W / 2} ${-H * 0.6})`;
-const T_MEDIO = hacia(-0.07, -0.04, 0.98);
-const T_LUZ = hacia(-0.17, -0.1, 0.83);
+const T_MEDIO = hacia(-0.06, -0.035, 0.98);
+const T_LUZ = hacia(-0.15, -0.08, 0.86);
 
 export const PinaTinta: React.FC<{
   id: string;
@@ -77,8 +78,8 @@ export const PinaTinta: React.FC<{
   const g = useMemo(() => construir(semilla), [semilla]);
   const alto = (ancho * VB.h) / VB.w;
   const arcos = Array.from({ length: 40 }, (_, i) => {
-    const y = H * 0.08 + i * 11.5;
-    return `M-10 ${y}Q${W / 2} ${y + W * 0.07} ${W + 10} ${y}`;
+    const y = H * 0.02 + i * 12.5;
+    return `M-10 ${y}Q${W / 2} ${y + W * 0.16} ${W + 10} ${y}`;
   }).join('');
   const diagonales = Array.from({ length: 70 }, (_, i) => {
     const x = -H + i * 13;
@@ -88,6 +89,8 @@ export const PinaTinta: React.FC<{
     <svg width={ancho} height={alto} viewBox={`${VB.x} ${VB.y} ${VB.w} ${VB.h}`} role="img" aria-label="plata piña">
       <defs>
         <DefsPluma id={id} />
+        {/* el paso entre valores se funde como una aguada: de lejos son tres valores, de cerca no hay escalón */}
+        <filter id={`${id}-aguada`} x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation={9} /></filter>
         <clipPath id={`${id}-sil`}><path d={g.d} /></clipPath>
         {/* lo que no es luz: donde va el achurado de contorno cruzado */}
         <mask id={`${id}-noluz`} maskUnits="userSpaceOnUse" x={VB.x} y={VB.y} width={VB.w} height={VB.h}>
@@ -114,8 +117,10 @@ export const PinaTinta: React.FC<{
       {/* tres valores: sombra → medio → luz, recortados a la silueta */}
       <g clipPath={`url(#${id}-sil)`}>
         <rect x={0} y={0} width={W} height={H} fill={TINTA.sombra} />
-        <path d={g.d} transform={T_MEDIO} fill={TINTA.medio} />
-        <path d={g.d} transform={T_LUZ} fill={TINTA.luz} />
+        <g filter={`url(#${id}-aguada)`}>
+          <path d={g.d} transform={T_MEDIO} fill={TINTA.medio} />
+          <path d={g.d} transform={T_LUZ} fill={TINTA.luz} />
+        </g>
       </g>
 
       <g filter={`url(#${id}-pluma)`}>
@@ -123,11 +128,15 @@ export const PinaTinta: React.FC<{
           <g clipPath={`url(#${id}-sil)`} fill="none" stroke={TINTA.tinta} strokeWidth={GROSOR.achurado} strokeLinecap="round">
             <path d={arcos} mask={`url(#${id}-noluz)`} opacity={0.5} />
             <path d={diagonales} mask={`url(#${id}-sombra)`} opacity={0.55} />
-            {g.puntos.map((p, i) => <circle key={i} cx={p.x} cy={p.y} r={p.r} fill={TINTA.tinta} stroke="none" opacity={0.5} />)}
+            {/* textura de esponja: gusanillos cortos (vermiculado), como el grabado de la lámina */}
+            <path d={g.puntos.map((p) => {
+              const ux = Math.cos(p.a) * p.r, uy = Math.sin(p.a) * p.r, nx = -uy * p.c, ny = ux * p.c;
+              return `M${(p.x - ux).toFixed(1)} ${(p.y - uy).toFixed(1)}Q${(p.x - ux / 2 + nx).toFixed(1)} ${(p.y - uy / 2 + ny).toFixed(1)} ${p.x.toFixed(1)} ${p.y.toFixed(1)}T${(p.x + ux).toFixed(1)} ${(p.y + uy).toFixed(1)}`;
+            }).join('')} strokeWidth={2} opacity={0.42} />
             {g.poros.map((p, i) => (
               <g key={`p${i}`}>
                 {/* hueco: pared de arriba a la izquierda en sombra, la de abajo a la derecha recibe luz */}
-                <ellipse cx={p.x} cy={p.y} rx={p.r} ry={p.r * 0.78} fill={TINTA.tinta} stroke="none" />
+                <ellipse cx={p.x} cy={p.y} rx={p.r} ry={p.r * 0.78} fill={p.r < 8 ? TINTA.sombra : TINTA.tinta} stroke="none" />
                 <ellipse cx={p.x + p.r * 0.32} cy={p.y + p.r * 0.26} rx={p.r * 0.55} ry={p.r * 0.42} fill={TINTA.sombra} stroke="none" />
                 <path d={`M${p.x + p.r * 0.95} ${p.y + p.r * 0.1}A${p.r * 1.1} ${p.r * 0.9} 0 0 1 ${p.x - p.r * 0.2} ${p.y + p.r * 0.95}`}
                   stroke={TINTA.luz} strokeWidth={GROSOR.achurado} opacity={0.9} />
