@@ -3689,7 +3689,7 @@
       "x": 4600,
       "y": 700,
       "w": 220,
-      "en": 13.870000000000001,
+      "en": 13.75,
       "entra": "crece",
       "peso": "ligero",
       "dura": 0.45,
@@ -3698,7 +3698,7 @@
         "COLUMBIA UNIVERSITY",
         "NUEVA YORK"
        ],
-       "en": 14.27,
+       "en": 14.15,
        "lado": "abajo",
        "size": 24,
        "margen": 14
@@ -3735,7 +3735,7 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 0.35,
-      "sale": 13.82
+      "sale": 13.7
      },
      {
       "tipo": "imagen",
@@ -3747,7 +3747,7 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 0.35,
-      "sale": 13.82,
+      "sale": 13.7,
       "apaga": [
        {
         "en": 0,
@@ -3768,31 +3768,23 @@
      },
      {
       "en": 9.32,
-      "dura": 1.8,
-      "x": 2860,
+      "dura": 2.2,
+      "x": 2900,
       "y": 540,
       "escala": 1.08,
-      "peso": "pesado"
-     },
-     {
-      "en": 11.12,
-      "dura": 1.0,
-      "x": 2915,
-      "y": 530,
-      "escala": 1.1,
       "peso": "natural"
      },
      {
-      "en": 12.12,
-      "dura": 1.7,
+      "en": 10.7,
+      "dura": 3.0,
       "x": 4960,
       "y": 540,
       "escala": 1,
       "peso": "pesado"
      },
      {
-      "en": 13.92,
-      "dura": 6.98,
+      "en": 13.8,
+      "dura": 7.1,
       "x": 4960,
       "y": 560,
       "escala": 1.12,

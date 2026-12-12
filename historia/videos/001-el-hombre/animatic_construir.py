@@ -531,16 +531,15 @@ s05["capas"] += [cuadro("cuadro-s05-mar-almacen.png", luj - 0.0333, 6458.77, 527
 # ───────── s06 · París o Nueva York; la regresión (tramo de datos); la máxima autoridad ─────────
 s = "s06"
 ny, kl, reg = W(s, 2, "nueva york"), W(s, 3, "herbert"), V.f(s, 5)["desde"] - 0.25
-# el viaje París → Nueva York (Gerson, 2026-12-12: «sigue siendo muy corta. Debería tener más frames»; luego: «necesita más
-# cielo, un frame más de cielo, para que no se sienta tan corto el salto»). En tres tramos, 4,5 s: de París al cielo (se posa
-# en una vista de solo cielo, con el avión entrando), una deriva lenta sobre el cielo, y de ahí a Nueva York. Sale cuando
-# termina el acercamiento a París y llega con el fin de la frase de Nueva York; la voz no se mueve.
-# La vista de cielo: con escala 1,08 se ven 1778 px de mundo; entre el borde de París (1960) y la copa del árbol (3811)
-# caben con x de 2849 a 2922
+# el viaje París → Nueva York (Gerson, 2026-12-12: «sigue siendo muy corta. Debería tener más frames»; «necesita más cielo,
+# un frame más de cielo»; y luego: «no le pongas un segundo de duración ahí… y congeles la imagen… para que se genere
+# movimiento»). Dos tramos solapados: hacia el cielo («natural», que frena largo) y, antes de que llegue, hacia Nueva York
+# («pesado»). La cámara nunca se detiene: sobre el cielo baja a ~13 px por cuadro (antes pasaba a 147) y le da ~38 cuadros
+# (antes, 4); el resto del viaje, hasta 92 px por cuadro. Medido con los mismos bezier (scratch vel.py). 4,4 s; la voz no se mueve
 VIAJE0 = 0.3 + 9.0 + 0.02
-CIELO = [(VIAJE0, 1.8, 2860, 540, 1.08, "pesado"), (VIAJE0 + 1.8, 1.0, 2915, 530, 1.1, "natural")]
-LLEGA0 = VIAJE0 + 2.8                       # el último tramo, del cielo a Nueva York
-LLEGA = LLEGA0 + 1.7
+CIELO = [(VIAJE0, 2.2, 2900, 540, 1.08, "natural")]
+LLEGA0 = VIAJE0 + 1.38                      # el tramo a Nueva York arranca mientras el primero todavía se mueve
+LLEGA = LLEGA0 + 3.0
 assert 13.5 < LLEGA < V.f(s, 3)["desde"] - 1.0, "el viaje a Nueva York choca con la frase de Klein"
 max_en = W(s, 10)
 # París y Nueva York como eran en 1980 (Gerson, 2026-12-08): la Torre Eiffel y el Sacré-Cœur; las Torres Gemelas y los taxis Checker
@@ -553,7 +552,7 @@ g6b = [fondo(V9 + "ny-1980.png", nivel=0.85, w=2000),
        medallon(H3 + "medallon-silueta-anciano.png", 1300, 700, 200, kl, etiqueta=eti(["HERBERT S. KLEIN", "HISTORIADOR · LE OFRECE UNA BECA"], kl + 0.3)),
        ]
 s06_main = {"obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24}, "giro": GIRO, "capas": celdas_puente([g6a, g6b], [("puente-paris-ny-cielo.png", VIAJE0 - 0.05, LLEGA)]),
-            "camara": [cam(0.3, 0, 9.0, 1000, 500, 1.14, "solemne"), *[cam(e, 0, d, x, y, k, pe) for e, d, x, y, k, pe in CIELO], cam(LLEGA0, 2, 1.7), cam(LLEGA + 0.1, 2, round(ny + 9.6 - LLEGA - 0.1, 2), 960, 560, 1.12, "solemne")],
+            "camara": [cam(0.3, 0, 9.0, 1000, 500, 1.14, "solemne"), *[cam(e, 0, d, x, y, k, pe) for e, d, x, y, k, pe in CIELO], cam(LLEGA0, 2, 3.0), cam(LLEGA + 0.1, 2, round(ny + 9.6 - LLEGA - 0.1, 2), 960, 560, 1.12, "solemne")],
             "rotulos": [rot(W(s, 0, "comienzos"), "ficha", "COMIENZOS DE LOS AÑOS OCHENTA", 110, 110, hasta=VIAJE0 + 0.3),
                         rot(W(s, 4, "cuantitativa"), "tira", ["HISTORIA CUANTITATIVA", "EL PASADO CON NÚMEROS"], 110, 110, hasta=reg)]}
 # v13 (2026-12-12, Gerson: «Sí, tápalas a mano»): el árbol de otoño del borde de Nueva York, al frente del puente de cielo

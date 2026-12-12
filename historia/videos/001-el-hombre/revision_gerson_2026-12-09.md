@@ -435,3 +435,9 @@ tan corto el salto»).** Sin créditos ni imágenes nuevas: el viaje va en tres 
 Sale al terminar el acercamiento a París (9,32 s) y llega a 13,82 s, con el fin de la frase de Nueva York. La voz no se
 movió; el medallón de Quiroz entra 0,25 s después de que termina la frase. Render:
 `historia/out/prologo-costuras/v13d-s06-270-450.mp4`.
+
+**Sin imagen congelada (2026-12-12; Gerson: «no le pongas un segundo de duración ahí… y congeles la imagen… para que se
+genere movimiento»).** Se quitó la deriva de 1 s. Ahora son dos tramos solapados: hacia el cielo, con peso «natural», que frena
+largo; y, antes de que ese llegue, hacia Nueva York, con peso «pesado». La cámara nunca se detiene. Sobre el cielo baja a unos
+13 px por cuadro y le da unos 38 cuadros (en v13c pasaba a 147 px por cuadro y le daba 4); en el resto del viaje llega a 92.
+Dura 4,4 s (9,32 → 13,70) y la voz no se movió. Render: `historia/out/prologo-costuras/v13e-s06-270-450.mp4`.
