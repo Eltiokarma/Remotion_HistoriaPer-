@@ -324,3 +324,9 @@ El modelo de video lo indicó Gerson el 2026-12-09 (Happy Wan). Referencias: no 
 No se incluye el tratado Polo–Bustamante con Bolivia (1909): fue un canje (Bolivia reconoció unos 250 000 km² al Perú y el Perú, 91 726 km² del Acre a Bolivia). «LA REPÚBLICA · DESDE 1821»: la independencia, como en el tramo II de `linea.json`. Antes de publicar conviene contrastar las fechas con una fuente impresa (Basadre, *Historia de la República*), no solo con Wikipedia.
 
 **s09, Huancavelica (v14).** Gerson eligió el grabado de 1854: `File:FMIB_49737_Matriz_de_San_Antonio--Huancavelica,_Peru.jpeg` (Wikimedia Commons), la Matriz de San Antonio en la plaza de Huancavelica, de *Exploration of the Valley of the Amazon* (Herndon y Gibbon, 1854). **Dominio público** (PD-UWASH-FMIB, Fish and Wildlife Service / University of Washington). Bajado el 2026-12-12 a través de fal (con permiso de Gerson). Tratamiento propio: recorte del cielo, desenfoque leve del moaré del escaneo y virado al sepia del canal con borde de papel (`imagenes/higgsfield/v14/grabado-huancavelica-1854.png`, R2). El grabado es de 1854, casi un siglo después de 1758: el rótulo dice el año del grabado, no el de la escena.
+
+**s10, el Perú por departamentos (v14, 2026-12-12).** Al final el Perú de hoy se rompe en sus 24 departamentos (Gerson: «se tiene que
+seguir rompiendo… en cada departamento»). Límites: Natural Earth 1:10m *Admin 1 – States, Provinces* (v5, **dominio público**),
+extracto del Perú en `diseno/peru_departamentos.geojson`, simplificado a 0,004°. Natural Earth trae aparte «Lima Province» (Lima
+Metropolitana) y el Callao: aquí van unidos al departamento de Lima para contar 24 (el Callao es provincia constitucional, no
+departamento). Los límites se recortan al contorno del Perú del resto del mapa (world-atlas 50m); son aproximados, para ver la idea.

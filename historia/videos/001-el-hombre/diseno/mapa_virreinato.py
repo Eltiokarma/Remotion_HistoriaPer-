@@ -114,30 +114,38 @@ for k in ["nueva-granada", "rio-de-la-plata", "chile", "tarapaca", "arica", "col
 for n, capas in PIEZAS.items():
     svg(n, capas)
 
-# ── los puntitos: el Perú de hoy en puntos, repartidos en ocho grupos que se separan ──
-random.seed(1758)
-minx, miny, maxx, maxy = PERU_HOY.bounds
-puntos = []
-from shapely.geometry import Point  # noqa: E402
-while len(puntos) < 260:
-    p = Point(random.uniform(minx, maxx), random.uniform(miny, maxy))
-    if PERU_HOY.contains(p):
-        puntos.append(p)
-cent = PERU_HOY.centroid
-grupos = {}
-for p in puntos:
-    ang = math.atan2(p.y - cent.y, p.x - cent.x)
-    k = int(((ang + math.pi) / (2 * math.pi)) * 8) % 8
-    grupos.setdefault(k, []).append(p)
-meta = []
-puntitos = []  # cada punto por separado (Gerson, 2026-12-12: «tiene que ser punto por punto»): x, y, radio y grupo
-for k, ps in sorted(grupos.items()):
-    radios = [random.uniform(3.2, 5.2) for _ in ps]
-    puntitos += [[round(pxy(p.x, p.y)[0], 1), round(pxy(p.x, p.y)[1], 1), round(r, 1), k] for p, r in zip(ps, radios)]
-    circ = "".join(f'<circle cx="{pxy(p.x, p.y)[0]:.1f}" cy="{pxy(p.x, p.y)[1]:.1f}" r="{r:.1f}" fill="{OCRE}"/>' for p, r in zip(ps, radios))
-    svg(f"puntos-{k}.svg", [circ])
-    ang = (k + 0.5) / 8 * 2 * math.pi - math.pi
-    meta.append({"src": f"puntos-{k}.svg", "dx": round(math.cos(ang), 3), "dy": round(-math.sin(ang), 3)})
+# ── el Perú de hoy en sus 24 departamentos (Gerson, 2026-12-12: «se tiene que seguir rompiendo… en cada departamento»). Natural
+# Earth 1:10m Admin 1 (dominio público), extracto del Perú en peru_departamentos.geojson. Natural Earth separa «Lima Province» (Lima
+# Metropolitana) y el Callao: aquí van unidos al departamento de Lima, para contar 24. Cada departamento se recorta al contorno del
+# Perú que ya usa el mapa (world-atlas 50m) y lo que sobra del recorte se suma al departamento más cercano: así, al cambiar el Perú
+# entero por sus piezas, no se abre ni un hueco.
+DEP = {}
+for f in json.loads((AQUI / "peru_departamentos.geojson").read_text(encoding="utf-8"))["features"]:
+    n = f["properties"]["name"]
+    n = "Lima" if n in ("Lima Province", "Callao") else n
+    DEP[n] = unary_union([DEP[n], shape(f["geometry"])]) if n in DEP else shape(f["geometry"])
+assert len(DEP) == 24, len(DEP)
+DEP = {n: g.buffer(0).intersection(PERU_HOY) for n, g in DEP.items()}
+resto = PERU_HOY.difference(unary_union(list(DEP.values())))
+for trozo in ([resto] if resto.geom_type == "Polygon" else list(getattr(resto, "geoms", []))):
+    if trozo.is_empty:
+        continue
+    n = min(DEP, key=lambda k: DEP[k].distance(trozo))
+    DEP[n] = unary_union([DEP[n], trozo])
+import unicodedata  # noqa: E402
+
+
+def slug(n):
+    return unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower().replace(" ", "-")
+
+
+departamentos = []
+for n, g in sorted(DEP.items()):
+    svg(f"dep-{slug(n)}.svg", [pieza(g, OCRE)])
+    a, b, c, d = g.bounds
+    (x0, y0), (x1, y1) = pxy(a, d), pxy(c, b)
+    cx, cy = pxy(g.centroid.x, g.centroid.y)
+    departamentos.append({"nombre": n, "src": f"dep-{slug(n)}.svg", "centro": [round(cx), round(cy)]})
 
 # dónde queda cada pieza en el cuadro (para las etiquetas): el centro de su caja, en px
 def centro(geom):
@@ -146,7 +154,7 @@ def centro(geom):
     return [round((x0 + x1) / 2), round((y0 + y1) / 2)]
 
 
-info = {"puntos": meta, "puntitos": puntitos, "centros": {"nueva-granada": centro(NUEVA_GRANADA), "rio-de-la-plata": centro(RIO_PLATA), "chile": centro(CHILE_SUR),
+info = {"departamentos": departamentos, "centros": {"nueva-granada": centro(NUEVA_GRANADA), "rio-de-la-plata": centro(RIO_PLATA), "chile": centro(CHILE_SUR),
         "tarapaca": centro(TARAPACA), "arica": centro(ARICA), "colombia-1922": centro(ZONA_1922), "brasil-1909": centro(ZONA_1909), "peru": centro(PERU_HOY)},
         "caja": [*pxy(-82, 13.5), *pxy(-34, -56)]}
 (SALIDA / "mapa.json").write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")

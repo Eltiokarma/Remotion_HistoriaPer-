@@ -745,7 +745,7 @@ PERDIDAS = [("nueva-granada", 1.8, 1739, ["1739 · NUEVA GRANADA", "NUEVO VIRREI
             ("brasil-1909", 9.0, 1909, ["1909 · TRATADO CON BRASIL", "EL PURÚS Y EL YURÚA"], 45),
             ("colombia-1922", 10.4, 1922, ["1922 · TRATADO CON COLOMBIA", "ENTRE EL PUTUMAYO Y EL CAQUETÁ"], 45),
             ("arica", 11.8, 1929, ["1929 · ARICA, A CHILE", "TRATADO DE LIMA"], 45)]
-FIN_P = 13.4  # el Perú de hoy se vuelve puntos
+FIN_P = 13.4  # el Perú de hoy se rompe por departamentos
 g10 = [capa_mapa("vecinos.svg", 0.1, apaga=[{"en": 0, "nivel": 1, "dura": 0.01}])]
 lab = []
 for k, (pz, en_, ano, nom, d) in enumerate(PERDIDAS):
@@ -753,49 +753,44 @@ for k, (pz, en_, ano, nom, d) in enumerate(PERDIDAS):
     vx, vy = cx - PC[0], cy - PC[1]
     n = math.hypot(vx, vy) or 1
     dx, dy = round(960 + vx / n * d), round(540 + vy / n * d)
-    # Los principios de la animación (Gerson, 2026-12-12: «aplicar la regla de anticipación… el mapa ya tiene que estar
-    # separándose lentamente… los movimientos son algo acelerados y secos al final»):
-    #  1. la grieta se anuncia: desde que empieza la escena, cada pieza que se va a perder ya se aleja despacio (el 12 % del
-    #     camino, con un mínimo de 8 px), así nada se separa de golpe;
-    #  2. anticipación: justo antes de irse, la pieza vuelve 6 px hacia el Perú, como quien toma impulso;
-    #  3. el viaje, más largo (2,4 s) y `solemne` (sale y llega sin tirones), se pasa un 6 % de su destino;
-    #  4. y vuelve a su sitio en 0,9 s `natural`: se asienta en vez de clavarse.
+    # Los principios de la animación (Gerson, 2026-12-12). La anticipación es la grieta que se anuncia: desde que empieza la
+    # escena, cada pieza que se va a perder ya se aleja despacio (el 12 % del camino, mínimo 8 px) y la grieta se ve antes de que
+    # se separe; nada se rompe de golpe. Sin contramovimiento ni rebote hacia el Perú (Gerson: «parece que el terreno entra otra
+    # vez»). El viaje, largo (2,4 s) y `solemne`, empalma con la grieta sin pausa y llega sin frenar en seco.
     ux, uy = vx / n, vy / n
-    def a_(f, extra=0.0):
-        return round(960 + ux * (d * f + extra)), round(540 + uy * (d * f + extra))
     c_ = max(0.12, 8 / d)
-    p1, p2, p3, p4 = a_(c_), a_(c_, -6), a_(1.06), a_(1.0)
-    se_va = [{"en": 0.3, "dura": round(max(en_ - 0.4, 1.2), 2), "x": p1[0], "y": p1[1], "peso": "natural"},
-             {"en": round(en_ + 0.05, 2), "dura": 0.35, "x": p2[0], "y": p2[1], "peso": "natural"},
-             {"en": round(en_ + 0.45, 2), "dura": 2.4, "x": p3[0], "y": p3[1], "peso": "solemne"},
-             {"en": round(en_ + 2.85, 2), "dura": 0.9, "x": p4[0], "y": p4[1], "peso": "natural"}]
+    p1 = round(960 + ux * d * c_), round(540 + uy * d * c_)
+    sale_ = round(en_ + 0.45, 2)
+    se_va = [{"en": 0.3, "dura": round(sale_ - 0.3, 2), "x": p1[0], "y": p1[1], "peso": "natural"},
+             {"en": sale_, "dura": 2.4, "x": dx, "y": dy, "peso": "solemne"}]
     g10.append(capa_mapa(pz + ".svg", mueve=se_va, apaga=[{"en": round(en_ + 2.0, 2), "nivel": 0.3, "dura": 1.4}]))
     g10.append(capa_mapa(pz + "-roja.svg", round(en_, 2), dura=0.5, mueve=se_va, apaga=[{"en": round(en_ + 2.0, 2), "nivel": 0.3, "dura": 1.4}]))
     sig_ = PERDIDAS[k + 1][1] if k + 1 < len(PERDIDAS) else FIN_P
     # una etiqueta a la vez (sale cuando entra la siguiente), a la altura de su pieza
     lab.append(txt(nom, 1640, min(max(cy, 190), 960), 560, round(en_ + 0.2, 2), 24, "papel", "mono", respaldo=True, sale=round(sig_ + 0.1, 2)))
-# El Perú de hoy se deshace punto por punto (Gerson, 2026-12-12: «esa animación no es fluida, tiene que ser punto por punto»):
-# los 260 puntos aparecen de a uno, de norte a sur, sobre el mapa que se va apagando; después cada uno se aleja por su cuenta
-# desde el centro, primero los del borde (el país se desgrana desde afuera), con su propio retraso y su propia distancia, y
-# frena despacio (`natural`). Cada punto es una `caja` redonda (el radio de 4 px de la caja con lado 2r ≈ un círculo).
-g10.append(capa_mapa("peru.svg", sale=FIN_P + 1.6))
-PTS = MJ["puntitos"]
-mx, my = sum(p_[0] for p_ in PTS) / len(PTS), sum(p_[1] for p_ in PTS) / len(PTS)
+# El Perú de hoy también se rompe, por sus 24 departamentos (Gerson, 2026-12-12: «no me gustaría que se desintegre por puntos; se
+# tiene que seguir rompiendo, en cada departamento»). Mismo lenguaje que las pérdidas: primero se dibujan las grietas (los
+# departamentos entran sobre el Perú entero, del mismo ocre, y solo se nota su borde de papel) recién cuando se fue Arica; durante
+# unos 2,5 s se abren despacio, todas a la vez (la anticipación), y luego cada departamento se aparta del centro por su cuenta, primero los del borde, con su retraso y su distancia
+# (más lejos cuanto más afuera), `solemne`, sin volver atrás.
+DEPS = MJ["departamentos"]
+GRIETA = PERDIDAS[-1][1] + 0.6   # las grietas: recién cuando Arica ya se fue (Gerson: «después de que se pierde Arica y Chile»)
+ROMPE = GRIETA + 2.6      # tras unos 2,5 s de separarse despacio, empiezan a irse
+g10.append(capa_mapa("peru.svg", sale=GRIETA + 1.0))
+mx, my = (sum(d_["centro"][0] for d_ in DEPS) / len(DEPS), sum(d_["centro"][1] for d_ in DEPS) / len(DEPS))
 rnd = random.Random(1758)
-norte_sur = {i: r_ for r_, i in enumerate(sorted(range(len(PTS)), key=lambda i: PTS[i][1] + rnd.uniform(-18, 18)))}
-lejos_ = sorted(range(len(PTS)), key=lambda i: -math.hypot(PTS[i][0] - mx, PTS[i][1] - my))
-afuera = {i: r_ for r_, i in enumerate(lejos_)}
-for i, (px_, py_, r_, _) in enumerate(PTS):
-    vx_, vy_ = px_ - mx, py_ - my
+orden = sorted(range(len(DEPS)), key=lambda i: -math.hypot(DEPS[i]["centro"][0] - mx, DEPS[i]["centro"][1] - my))
+for r_, i in enumerate(orden):
+    cx_, cy_ = DEPS[i]["centro"]
+    vx_, vy_ = cx_ - mx, cy_ - my
     dist = math.hypot(vx_, vy_) or 1
-    ang = math.atan2(vy_, vx_) + rnd.uniform(-0.35, 0.35)
-    viaje = 22 + 0.32 * dist + rnd.uniform(0, 26)
-    aparece = FIN_P + 1.4 * norte_sur[i] / len(PTS)
-    parte = FIN_P + 1.3 + 0.0055 * afuera[i] + rnd.uniform(0, 0.18)
-    g10.append({"tipo": "caja", "x": px_, "y": py_, "w": round(2 * r_, 1), "h": round(2 * r_, 1), "color": "#c2a878", "en": round(aparece, 2),
-                "entra": "aparece", "dura": 0.35,
-                "mueve": [{"en": round(parte, 2), "dura": round(2.4 + rnd.uniform(0, 0.5), 2), "x": round(px_ + math.cos(ang) * viaje, 1),
-                           "y": round(py_ + math.sin(ang) * viaje, 1), "peso": "natural"}]})
+    ux_, uy_ = vx_ / dist, vy_ / dist
+    viaje = 26 + 0.45 * dist + rnd.uniform(0, 14)
+    grieta = 6 + 0.07 * dist
+    parte = round(ROMPE + 0.06 * r_ + rnd.uniform(0, 0.1), 2)
+    g10.append(capa_mapa(DEPS[i]["src"], round(GRIETA, 2), dura=1.0,
+                         mueve=[{"en": round(GRIETA + 0.2, 2), "dura": round(parte - GRIETA - 0.2, 2), "x": round(960 + ux_ * grieta), "y": round(540 + uy_ * grieta), "peso": "natural"},
+                                {"en": parte, "dura": 1.9, "x": round(960 + ux_ * viaje), "y": round(540 + uy_ * viaje), "peso": "solemne"}]))
 g10 += lab
 g10 += [txt("EL VIRREINATO DEL PERÚ", 1640, 190, 560, 0.5, 24, "papel", "mono", respaldo=True, sale=1.9),
         txt(["LA REPÚBLICA", "DESDE 1821"], 1640, 190, 560, 6.4, 24, "papel", "mono", respaldo=True, sale=7.8)]
