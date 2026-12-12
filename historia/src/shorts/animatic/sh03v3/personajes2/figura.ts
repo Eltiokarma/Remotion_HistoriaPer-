@@ -218,13 +218,26 @@ const CABEZA: Record<Vista, Nodo[]> = {
 };
 
 /** Nodos del contorno de la cabeza ya colocados en el centro `c` (las esquinas siguen siendo esquinas). */
-export const cabezaNodos = (v: Vista, c: P): Nodo[] => CABEZA[v].map((n) => (Array.isArray(n) ? suma(c, n) : esq(suma(c, n.p))));
+export const cabezaNodos = (v: Vista, c: P, ancho = 1, quijada = 1): Nodo[] => {
+  // `ancho` escala la cabeza en x; `quijada` solo la parte de abajo (y > 10): cara más ancha o más afilada
+  const k = ([x, y]: P): P => suma(c, [x * ancho * (y > 10 ? 1 + (quijada - 1) * Math.min(1, (y - 10) / 40) : 1), y]);
+  return CABEZA[v].map((n) => (Array.isArray(n) ? k(n) : esq(k(n.p))));
+};
 
 /** Centro de la cabeza en coordenadas de la figura, por vista. */
 export const CENTRO_CABEZA: Record<Vista, P> = { tres: [6, -92], frente: [0, -92], perfil: [2, -92] };
 
-export const cara = (c: P, k: Cara, vista: Vista, arrugas = false): Linea[] => {
+/**
+ * Rasgos que distinguen a una persona de otra con la misma expresión (opcionales; sin ellos, la cara de siempre).
+ * `nariz` −1…1 (corta → larga), `ojos` separación extra en u, `boca` ancho extra en u, `edad` 18–55: desde 32 los surcos de la
+ * nariz a la boca, desde 44 las patas de gallo y una arruga de frente (si la frente no la tapa el chullo: `frente` = false).
+ */
+export type Rasgos = { nariz?: number; ojos?: number; boca?: number; edad?: number; frente?: boolean };
+
+export const cara = (c: P, k: Cara, vista: Vista, arrugas = false, rs: Rasgos = {}): Linea[] => {
   const out: Linea[] = [];
+  const nz = rs.nariz ?? 0, dOjo = rs.ojos ?? 0, dBoca = rs.boca ?? 0, edad = rs.edad ?? 0;
+  const surcos = edad >= 32, patas = edad >= 44, frenteL = edad >= 44 && rs.frente !== false;
   const ceja = (o: P, s: number, largoEx = 13) => {
     const yIn = o[1] - 16 + k.cejaIn, yEx = o[1] - 16 + k.cejaEx;
     const xIn = o[0] - s * 5, xEx = o[0] + s * largoEx;
@@ -250,20 +263,26 @@ export const cara = (c: P, k: Cara, vista: Vista, arrugas = false): Linea[] => {
   };
   if (vista === 'tres') {
     const F = suma(c, [14, 6]);
-    [suma(F, [-18, -4]), suma(F, [16, -4])].forEach((o, i) => { ojo(o, i === 0 ? 5.4 : 4.8); ceja(o, i === 0 ? -1 : 1); });
+    [suma(F, [-18 - dOjo, -4]), suma(F, [16 + dOjo * 0.6, -4])].forEach((o, i) => { ojo(o, i === 0 ? 5.4 : 4.8); ceja(o, i === 0 ? -1 : 1); });
     if (k.ceño > 0.02) out.push(linea([[F[0] - 2, F[1] - 22], [F[0] - 1, F[1] - 13]], { ancho: 0.7 }));
-    out.push(linea([[F[0] + 5, F[1] - 2], [F[0] + 13, F[1] + 13], [F[0] + 5, F[1] + 16]], { ancho: 0.9 }));
-    boca(suma(F, [2, 31]), 12);
+    out.push(linea([[F[0] + 5, F[1] - 2], [F[0] + 13 + nz * 2, F[1] + 13 + nz * 3], [F[0] + 5, F[1] + 16 + nz * 3]], { ancho: 0.9 }));
+    boca(suma(F, [2, 31 + nz]), 12 + dBoca);
+    if (surcos) out.push(linea([suma(F, [-10, 14]), suma(F, [-13, 24])], { ancho: 0.55 }), linea([suma(F, [16, 15]), suma(F, [18, 25])], { ancho: 0.55 }));
+    if (patas) out.push(linea([suma(F, [-28, -6]), suma(F, [-33, -8])], { ancho: 0.5 }), linea([suma(F, [-28, 0]), suma(F, [-33, 2])], { ancho: 0.5 }));
+    if (frenteL) out.push(linea([suma(F, [-22, -28]), suma(F, [-4, -30]), suma(F, [14, -28])], { ancho: 0.5 }));
     if (arrugas) {
       out.push(linea([suma(F, [-26, -30]), suma(F, [-6, -33]), suma(F, [14, -30])], { ancho: 0.6 }));
       out.push(linea([suma(F, [-12, 22]), suma(F, [-14, 30])], { ancho: 0.6 }), linea([suma(F, [16, 22]), suma(F, [18, 30])], { ancho: 0.6 }));
     }
   } else if (vista === 'frente') {
     const F = suma(c, [0, 6]);
-    [suma(F, [-17, -4]), suma(F, [17, -4])].forEach((o, i) => { ojo(o, 5.1); ceja(o, i === 0 ? -1 : 1, 11); });
+    [suma(F, [-17 - dOjo, -4]), suma(F, [17 + dOjo, -4])].forEach((o, i) => { ojo(o, 5.1); ceja(o, i === 0 ? -1 : 1, 11); });
     if (k.ceño > 0.02) out.push(linea([[F[0], F[1] - 22], [F[0], F[1] - 13]], { ancho: 0.7 }));
-    out.push(linea([[F[0] + 1, F[1] + 1], [F[0] + 4, F[1] + 13], [F[0] - 3, F[1] + 15]], { ancho: 0.9 }));
-    boca(suma(F, [0, 30]), 11);
+    out.push(linea([[F[0] + 1, F[1] + 1], [F[0] + 4 + nz, F[1] + 13 + nz * 3], [F[0] - 3, F[1] + 15 + nz * 3]], { ancho: 0.9 }));
+    boca(suma(F, [0, 30 + nz]), 11 + dBoca);
+    if (surcos) out.push(linea([suma(F, [-11, 14]), suma(F, [-15, 25])], { ancho: 0.55 }), linea([suma(F, [11, 14]), suma(F, [15, 25])], { ancho: 0.55 }));
+    if (patas) out.push(...[-1, 1].flatMap((q) => [linea([suma(F, [q * 27, -7]), suma(F, [q * 32, -9])], { ancho: 0.5 }), linea([suma(F, [q * 27, -1]), suma(F, [q * 32, 1])], { ancho: 0.5 })]));
+    if (frenteL) out.push(linea([suma(F, [-16, -30]), suma(F, [0, -32]), suma(F, [16, -30])], { ancho: 0.5 }));
     if (arrugas) {
       out.push(linea([suma(F, [-18, -32]), suma(F, [0, -35]), suma(F, [18, -32])], { ancho: 0.6 }));
       out.push(linea([suma(F, [-15, 20]), suma(F, [-17, 30])], { ancho: 0.6 }), linea([suma(F, [15, 20]), suma(F, [17, 30])], { ancho: 0.6 }));
