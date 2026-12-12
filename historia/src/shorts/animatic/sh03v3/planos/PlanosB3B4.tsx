@@ -155,7 +155,7 @@ const Q3: React.FC<{ f: number }> = ({ f }) => (
 );
 
 /* ═════════════════════ Q2 · «Hacía de juez, castigaba» (plano medio) ═════════════════════ */
-const C2 = { x: 420, y: 900, s: 2.0 };
+const C2 = { x: 470, y: 700, s: 1.62 };
 const Q2: React.FC<{ f: number }> = ({ f }) => {
   const t = f / FPS;
   // «castigaba»: la vara se levanta (anticipa) y golpea el suelo; el cuerpo acusa el golpe
@@ -205,7 +205,7 @@ const Q4: React.FC<{ f: number }> = ({ f }) => {
       {/* v3e·b5b6 (Karma: «35–37 s casi vacío»): desde «abajo» la fila ya está, como siluetas punteadas en el suelo que se
           traza (los de abajo, todavía sin nombre); en «indio» cada una se llena con su persona, de adelante hacia atrás */}
       {[6, 5, 4, 3, 2, 1, 0].map((k) => {
-        const kSil = tramo(f, PLANOS34.Q4[0] + (6 - k), 8, 'natural');
+        const kSil = 1; // la fila ya está en silueta al cortar: Q4 no empieza con la mitad baja vacía
         const kLleno = tramo(f, BQ.indio + RETRASO4[k], 10, 'natural');
         return (
           <g key={k}>
