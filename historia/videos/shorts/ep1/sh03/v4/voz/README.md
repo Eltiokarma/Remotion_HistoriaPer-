@@ -1,0 +1,139 @@
+# Voz de sh03 V4
+
+Esta es la voz V3 con los cuatro cambios de guion que dictó Karma el 2026-12-12 (`../voz_trabajo.txt`). La
+hizo la silla VOZ ese mismo día. Lo que no cambió es la voz V3 tal cual: no se regeneró.
+
+| # | Antes (V3) | Ahora (V4) | Cómo |
+|---|---|---|---|
+| 1 | «Perú, mil seiscientos noventa y seis.» | «**Virreinato del Perú**, mil seiscientos noventa y seis.» | T1 regenerado entero |
+| 2 | «… del rey de España. Era un cargo que se podía conseguir de más de una forma.» [PAUSA 1.5] | «… del rey de España.» [PAUSA 1.0] | cortado en la onda de V3 |
+| 3 | «¿Y el comerciante que compró el virreinato?» | «**¿Y qué pasó con él?**» (mismo [curious]) | T7a regenerado entero |
+| 4 | «Y luego, el de virrey.» | «Y luego, el de **virrey del Perú**.» | en la misma toma de T7a |
+
+- **Voz:** «Joder Jolines» (`sku3dGbfu1taqEDqvHsQ`).
+- **Modelo:** `eleven_v4`, con el ajuste B: stability 0.35, similarity_boost 0.8, style 0.35, `language_code` es. Sin `speed`.
+- **Continuidad:** T1 lleva `next_text` = P2 ya sin «Era un cargo…»; T7a lleva `previous_text` = el golpe y
+  `next_text` = T7b.
+- **Base:** el MP3 de V3. Las tomas originales de V3 no se guardaron, así que lo que no cambió pasa por una segunda
+  codificación MP3 a 128 kb/s.
+
+| Archivo | Qué es |
+|---|---|
+| `sh03_v4_voz.mp3` | La voz montada, mono, a 128 kb/s |
+| `palabras.json` | Scribe (`scribe_v1`) sobre el MP3 final, en el formato de V3 |
+| `tiempos.json` | Frases con su inicio, fin y ritmo; las pausas; el ritmo por párrafo; los hits del golpe |
+| `cotejo.json` | Comparación palabra por palabra con el guion nuevo, más el nivel |
+| `generacion.json` | Pedido de cada toma, cuál se eligió y por qué, y el montaje pieza por pieza |
+| `mapa_v3_a_v4.json` | Correspondencia de tiempos V3 → V4, para mover la animación |
+
+## Mapa V3 → V4 (para la animación)
+
+`mapa_v3_a_v4.json` tiene tres partes:
+
+- **`desfase_constante`**: los tramos de V3 que pasaron intactos, con su desfase exacto, sacado del montaje
+  por muestras. Un tiempo de V3 que cae ahí se lleva a V4 sumándole el desfase:
+
+  | V3 (s) | V4 (s) | Desfase | Qué |
+  |---|---|---|---|
+  | 14,775–20,548 | 15,385–21,158 | **+0,610** | pausa tras «abajo.» y P2 hasta «España.» |
+  | 24,421–131,511 | 21,143–128,233 | **−3,278** | P3 a P6, el golpe y el [SILENCIO 1.6] |
+  | 158,883–final | 155,703–final | **−3,180** | T7b entero («Cayó enfermo…» hasta «pesos.») |
+
+- **`anclas`**: 868 pares `{v3_s, v4_s, palabra}`, con el inicio y el fin de cada una de las 433 palabras comunes, más
+  el inicio (0) y el fin del archivo. Es **estrictamente creciente** en las dos voces (comprobado). En los tramos
+  intactos, `v4_s` viene del desfase exacto (y `v4_scribe` guarda lo que dijo Scribe). En T1 y T7a, que son
+  tomas nuevas, sale de Scribe. Ahí el tiempo de las palabras se mueve de forma desigual, así que hay que
+  interpolar entre anclas, no sumar un desfase.
+- **`cambios`**: lo que no tiene correspondencia. Los límites van del fin de la palabra común anterior al inicio
+  de la siguiente:
+
+  | Tipo | V3 (s) | V4 (s) | Texto V3 → V4 |
+  |---|---|---|---|
+  | reemplazo | 0,00–0,10 | 0,00–0,88 | — → «Virreinato del» |
+  | corte | 20,40–25,42 | 21,02–22,14 | «Era un cargo… una forma.» → — |
+  | reemplazo | 137,98–140,34 | 134,96–136,38 | «el comerciante que compró el virreinato?» → «qué pasó con él?» |
+  | reemplazo | 154,08–154,52 | 150,28–151,26 | — → «del Perú.» |
+
+**Desfase total:** −3,16 s según ffprobe (179,304 → 176,144 s). Medido por muestras y con Scribe, el desfase
+desde «Lima.» hasta el final es de −3,18 s. La diferencia es el relleno de los marcos MP3 al final del archivo.
+A 30 fps son unos 95 cuadros menos.
+
+## Mediciones
+
+Medido en este contenedor (la sesión en la nube) con ffmpeg (`ebur128`, `silencedetect`), ffprobe y Scribe,
+sobre el MP3 final:
+
+- **Duración:** 176,14 s, es decir **2:56** (V3: 179,30 s).
+- **Nivel:** −16,0 LUFS integrados, LRA de 3,8 LU y pico real de −2,1 dBTP. Las tomas nuevas se igualaron a la
+  sonoridad del tramo de V3 que reemplazan (+7,6 dB en T1 y +7,9 dB en T7a) y pasaron por el mismo limitador de
+  V3, a −2,2 dBFS. Antes de codificar se subió todo 0,4 dB, porque el `libmp3lame` de este contenedor baja
+  0,4–0,5 dB en mono (lo medí con un seno, con ruido rosa y recodificando V3).
+- **Peso:** 2,82 MB.
+- **Cotejo:** 457 de 457 palabras, el **100 %**, sin diferencias ni eventos de audio. «Virreinato del Perú»,
+  «qué pasó con él» y «virrey del Perú» salen bien transcritos.
+- **Empalmes:** los cuatro caen en aire, con fundidos de 5 a 20 ms. Medí la derivada máxima en ±50 ms de cada
+  empalme: queda entre −62 y −49 dBFS, así que no hay salto de muestra. Nadie lo escuchó todavía.
+
+### Pausas
+
+Silencio real medido con `silencedetect` a −50 dB:
+
+| Pausa | Objetivo | V3 | V4 |
+|---|---|---|---|
+| tras «de abajo» | 1,5 | 1,519 | 1,520 |
+| **tras «España» (cambio 2)** | **1,0** | (1,513, tras «una forma») | **1,000** |
+| tras «un libro» | 0,8 | 0,808 | 0,808 |
+| tras «una parte» | — | 0,709 | 0,709 |
+| tras «su provincia» | 1,0 | 1,012 | 1,012 |
+| tras «la fuerza» | 1,0 | 1,011 | 1,011 |
+| tras «más corta» | ~0,5 | 0,509 | 0,509 |
+| **[SILENCIO 1.6] tras el golpe** | **1,6** | **1,615** | **1,615** |
+| tras «llegar a Lima» (T7a → T7b) | 0,5 | 0,512 | 0,513 |
+| tras «al Perú» | 0,8 | 0,813 | 0,813 |
+| tras «le dieron» (antes de «Por tan solo») | 0,9 | 0,913 | 0,913 |
+
+### Ritmo de los tramos nuevos
+
+En sílabas por segundo de habla (núcleos vocálicos, de la primera a la última palabra de cada frase, como en V3):
+
+| Frase | V3 | V4 |
+|---|---|---|
+| (Virreinato del) Perú, mil seiscientos noventa y seis. | 4,10 | 4,87 |
+| Un comerciante paga doscientos cincuenta mil pesos… | 5,71 | 5,85 |
+| Pagar por ese cargo tenía su lógica. | 6,57 | 6,50 |
+| Quien lo compraba esperaba recuperar esa plata… | 6,50 | 6,40 |
+| La venta de cargos duró hasta mil ochocientos doce… | 5,34 | 5,22 |
+| ¿Y el comerciante que compró el virreinato? → **¿Y qué pasó con él?** | 6,91 | **4,81** |
+| Se llamaba Francisco Núñez de Villavicencio. | 5,95 | 5,95 |
+| Su fortuna venía de la familia de su madre… | 6,20 | 6,33 |
+| Antes ya había comprado un título de noble… | 6,57 | 6,39 |
+| Y luego, el de virrey (del Perú). | 4,48 | 5,29 |
+| Pero nunca se sentó en el sillón. | 6,40 | 6,87 |
+| Murió en el viaje, antes de llegar a Lima. | 6,93 | 6,48 |
+
+Por tramo: T1 va a 5,93 síl/s (V3: 5,84) y T7a a 5,92 (V3: 6,05). Sus vecinos van así: P2 a 5,39, P3 a 5,56, el golpe
+a 5,73 y T7b a 5,59. El promedio del resto, sin el golpe, es 5,64. Los dos tramos nuevos quedan dentro de lo que
+ya tenía V3.
+
+### Tomas
+
+Hubo seis tomas, tres por tramo. Todas tienen el texto completo y ningún evento de audio.
+
+| Tramo | Elegida | Por qué |
+|---|---|---|
+| T1 | t1 | Las tres son casi iguales. La t1 tiene el puente un poco más lento (6,50 y 6,43 síl/s), y sus pausas entre frases (0,62, 0,62 y 0,50 s) son las más parecidas a V3 (0,66, 0,60 y 0,58). |
+| T7a | t1 | La pregunta nueva tiene más aire: 0,46 s antes y 0,60 s después, como en V3 (0,48 y 0,58). En la t3 entraba a 0,36 s de «Cañete.» y en la t2, a 0,40. Además, «Murió en el viaje…» baja de 6,93 a 6,54. |
+
+## Lo que no convence
+
+- **«Pero nunca se sentó en el sillón.»** quedó a 6,87 síl/s (medido). En V3 iba a 6,40, y salió igual en las
+  tres tomas (6,55 a 6,87). Es la frase más rápida del tramo nuevo.
+- **La entonación de la pregunta.** Según una estimación gruesa de la fundamental (inferido), «¿Y qué pasó con
+  él?» sube en «qué pasó» (unos 210 Hz) y cae en «él» (unos 120 Hz). Eso es lo normal en una pregunta con «qué»,
+  y la de V3 también caía. Si suena a pregunta curiosa **no lo comprobó nadie escuchando**.
+- **Cómo suena «Virreinato del Perú» al abrir.** Por la fundamental, la frase no tiene un acento raro (inferido).
+  Falta que alguien la escuche.
+- **Segunda codificación.** Todo lo que viene de V3 pasó dos veces por MP3 a 128 kb/s. No lo medí como pérdida
+  audible. Si se nota, la salida es regenerar desde las tomas, pero las de V3 no se guardaron.
+- **Las tomas nuevas no están en R2.** Están en el scratchpad de la sesión, como las de V3. Si hace falta rehacer el
+  montaje, se pueden regenerar con los pedidos de `generacion.json`, aunque no saldrían idénticas.

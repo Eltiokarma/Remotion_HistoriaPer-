@@ -1,0 +1,475 @@
+{
+ "fecha": "2026-12-12",
+ "voz": "sku3dGbfu1taqEDqvHsQ (Joder Jolines)",
+ "modelo": "eleven_v4",
+ "ajuste": "B: stability 0.35, similarity_boost 0.8, style 0.35, language_code es (igual que V3; sin speed, que no hace nada en eleven_v4)",
+ "endpoint": "POST /v1/text-to-speech/{voz}?output_format=mp3_44100_192, por el proxy de la sesión; Scribe: POST /v1/speech-to-text model_id=scribe_v1, language_code=spa, timestamps_granularity=word, tag_audio_events=true",
+ "texto_fuente": "videos/shorts/ep1/sh03/v4/voz_trabajo.txt (cambios dictados por Karma el 2026-12-12 sobre el guion de V3)",
+ "cambios_de_guion": [
+  {
+   "n": 1,
+   "antes": "Perú, mil seiscientos noventa y seis.",
+   "despues": "Virreinato del Perú, mil seiscientos noventa y seis.",
+   "como": "T1 regenerado entero"
+  },
+  {
+   "n": 2,
+   "antes": "Era un cargo que se podía conseguir de más de una forma. [PAUSA 1.5] (+ fichas)",
+   "despues": "(nada) [PAUSA 1.0]",
+   "como": "cortado en la onda de V3, sin regenerar"
+  },
+  {
+   "n": 3,
+   "antes": "[curious] ¿Y el comerciante que compró el virreinato?",
+   "despues": "[curious] ¿Y qué pasó con él?",
+   "como": "T7a regenerado entero"
+  },
+  {
+   "n": 4,
+   "antes": "Y luego, el de virrey.",
+   "despues": "Y luego, el de virrey del Perú.",
+   "como": "en la misma toma de T7a"
+  }
+ ],
+ "base": "V3 tal cual (v3/voz/sh03_v3_voz.mp3, decodificado a 44,1 kHz mono). Las tomas originales de V3 no se guardaron, así que lo que no cambia sale del MP3 de V3 y pasa por una segunda codificación MP3 (128 kb/s).",
+ "preparacion": [
+  "se quitan las notas entre llaves {…}",
+  "las etiquetas de tono se mandan tal cual",
+  "previous_text y next_text: el texto plano del tramo vecino, ya con el guion nuevo (T1: next_text = P2 sin «Era un cargo…»; T7a: previous_text = el golpe, next_text = T7b)"
+ ],
+ "tomas": {
+  "T1": [
+   {
+    "toma": "T1_t1",
+    "elegida": true,
+    "motivo": "elegida: puente a 6,50 y 6,43 síl/s (el más lento de los tres en «Quien lo compraba…»), apertura a 4,87 síl/s; pausas entre frases 0,62 / 0,62 / 0,50 s, las más cercanas a V3 (0,66 / 0,60 / 0,58)",
+    "pedido": {
+     "text": "[calm] [serious] Virreinato del Perú, mil seiscientos noventa y seis. Un comerciante paga doscientos cincuenta mil pesos por ser virrey. [thoughtful] Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "next_text": "Arriba, en Lima, el virrey gobernaba en nombre del rey de España."
+    },
+    "habla_s": 15.22,
+    "frases": [
+     {
+      "frase": "Virreinato del Perú, mil seiscientos noventa y seis.",
+      "ini": 0.14,
+      "fin": 3.22,
+      "sil_s": 4.87,
+      "pausa_despues": 0.62
+     },
+     {
+      "frase": "Un comerciante paga doscientos cincuenta mil pesos por ser virrey.",
+      "ini": 3.84,
+      "fin": 7.26,
+      "sil_s": 5.85,
+      "pausa_despues": 0.62
+     },
+     {
+      "frase": "Pagar por ese cargo tenía su lógica.",
+      "ini": 7.88,
+      "fin": 9.88,
+      "sil_s": 6.5,
+      "pausa_despues": 0.5
+     },
+     {
+      "frase": "Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.",
+      "ini": 10.38,
+      "fin": 15.36,
+      "sil_s": 6.43
+     }
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "Virreinato del Perú, 1696. Un comerciante paga 250 000 pesos por ser virrey. Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata y más, cobrándoles a los funcionarios de abajo."
+   },
+   {
+    "toma": "T1_t2",
+    "elegida": false,
+    "motivo": "descartada: «Pagar por ese cargo…» a 6,70 síl/s y pausa de 0,48 s antes de «Quien»",
+    "pedido": {
+     "text": "[calm] [serious] Virreinato del Perú, mil seiscientos noventa y seis. Un comerciante paga doscientos cincuenta mil pesos por ser virrey. [thoughtful] Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "next_text": "Arriba, en Lima, el virrey gobernaba en nombre del rey de España."
+    },
+    "habla_s": 15.26,
+    "frases": [
+     {
+      "frase": "Virreinato del Perú, mil seiscientos noventa y seis.",
+      "ini": 0.1,
+      "fin": 3.28,
+      "sil_s": 4.72,
+      "pausa_despues": 0.66
+     },
+     {
+      "frase": "Un comerciante paga doscientos cincuenta mil pesos por ser virrey.",
+      "ini": 3.94,
+      "fin": 7.34,
+      "sil_s": 5.88,
+      "pausa_despues": 0.6
+     },
+     {
+      "frase": "Pagar por ese cargo tenía su lógica.",
+      "ini": 7.94,
+      "fin": 9.88,
+      "sil_s": 6.7,
+      "pausa_despues": 0.48
+     },
+     {
+      "frase": "Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.",
+      "ini": 10.36,
+      "fin": 15.36,
+      "sil_s": 6.4
+     }
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "Virreinato del Perú, 1696. Un comerciante paga 250 000 pesos por ser virrey. Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata y más, cobrándoles a los funcionarios de abajo."
+   },
+   {
+    "toma": "T1_t3",
+    "elegida": false,
+    "motivo": "descartada por poco: igual a t1 salvo «Quien lo compraba…» a 6,53 síl/s y pausa de 0,48 s antes de «Quien»",
+    "pedido": {
+     "text": "[calm] [serious] Virreinato del Perú, mil seiscientos noventa y seis. Un comerciante paga doscientos cincuenta mil pesos por ser virrey. [thoughtful] Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "next_text": "Arriba, en Lima, el virrey gobernaba en nombre del rey de España."
+    },
+    "habla_s": 15.1,
+    "frases": [
+     {
+      "frase": "Virreinato del Perú, mil seiscientos noventa y seis.",
+      "ini": 0.16,
+      "fin": 3.2,
+      "sil_s": 4.93,
+      "pausa_despues": 0.66
+     },
+     {
+      "frase": "Un comerciante paga doscientos cincuenta mil pesos por ser virrey.",
+      "ini": 3.86,
+      "fin": 7.32,
+      "sil_s": 5.78,
+      "pausa_despues": 0.56
+     },
+     {
+      "frase": "Pagar por ese cargo tenía su lógica.",
+      "ini": 7.88,
+      "fin": 9.88,
+      "sil_s": 6.5,
+      "pausa_despues": 0.48
+     },
+     {
+      "frase": "Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.",
+      "ini": 10.36,
+      "fin": 15.26,
+      "sil_s": 6.53
+     }
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "Virreinato del Perú, 1696. Un comerciante paga 250 000 pesos por ser virrey. Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata y más, cobrándoles a los funcionarios de abajo."
+   }
+  ],
+  "T7a": [
+   {
+    "toma": "T7a_t1",
+    "elegida": true,
+    "motivo": "elegida: la pregunta «¿Y qué pasó con él?» con más aire (0,46 s antes y 0,60 s después, como V3: 0,48 / 0,58) y a 4,72 síl/s; «Murió en el viaje…» baja de 6,93 (V3) a 6,54",
+    "pedido": {
+     "text": "[calm] La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. [curious] ¿Y qué pasó con él? [calm] Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete. Y luego, el de virrey del Perú. [serious] Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "La diferencia se la quedaba el corregidor.",
+     "next_text": "Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos."
+    },
+    "habla_s": 27.34,
+    "frases": [
+     {
+      "frase": "La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete.",
+      "ini": 0.12,
+      "fin": 6.06,
+      "sil_s": 5.22,
+      "pausa_despues": 0.46
+     },
+     {
+      "frase": "¿Y qué pasó con él?",
+      "ini": 6.52,
+      "fin": 7.58,
+      "sil_s": 4.72,
+      "pausa_despues": 0.6
+     },
+     {
+      "frase": "Se llamaba Francisco Núñez de Villavicencio.",
+      "ini": 8.18,
+      "fin": 10.7,
+      "sil_s": 5.95,
+      "pausa_despues": 0.46
+     },
+     {
+      "frase": "Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla.",
+      "ini": 11.16,
+      "fin": 15.9,
+      "sil_s": 6.33,
+      "pausa_despues": 0.8
+     },
+     {
+      "frase": "Antes ya había comprado un título de noble, el de conde de Cañete.",
+      "ini": 16.7,
+      "fin": 20.3,
+      "sil_s": 6.39,
+      "pausa_despues": 0.54
+     },
+     {
+      "frase": "Y luego, el de virrey del Perú.",
+      "ini": 20.84,
+      "fin": 22.54,
+      "sil_s": 5.29,
+      "pausa_despues": 0.52
+     },
+     {
+      "frase": "Pero nunca se sentó en el sillón.",
+      "ini": 23.06,
+      "fin": 24.66,
+      "sil_s": 6.87,
+      "pausa_despues": 0.66
+     },
+     {
+      "frase": "Murió en el viaje, antes de llegar a Lima.",
+      "ini": 25.32,
+      "fin": 27.46,
+      "sil_s": 6.54
+     }
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "La venta de cargos duró hasta 1812, más de 100 años después del conde de Cañete. ¿Y qué pasó con él? Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete, y luego el de virrey del Perú. Pero nunca se sentó en el sillón. Murió en el viaje antes de llegar a Lima."
+   },
+   {
+    "toma": "T7a_t2",
+    "elegida": false,
+    "motivo": "descartada: la más rápida en «Antes ya había comprado…» (6,57) y la pregunta pegada (0,40 s antes, 0,48 después); «Pero nunca se sentó» a 6,55, mejor que t1",
+    "pedido": {
+     "text": "[calm] La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. [curious] ¿Y qué pasó con él? [calm] Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete. Y luego, el de virrey del Perú. [serious] Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "La diferencia se la quedaba el corregidor.",
+     "next_text": "Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos."
+    },
+    "habla_s": 26.68,
+    "frases": [
+     {
+      "frase": "La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete.",
+      "ini": 0.12,
+      "fin": 5.96,
+      "sil_s": 5.31,
+      "pausa_despues": 0.4
+     },
+     {
+      "frase": "¿Y qué pasó con él?",
+      "ini": 6.36,
+      "fin": 7.32,
+      "sil_s": 5.21,
+      "pausa_despues": 0.48
+     },
+     {
+      "frase": "Se llamaba Francisco Núñez de Villavicencio.",
+      "ini": 7.8,
+      "fin": 10.3,
+      "sil_s": 6.0,
+      "pausa_despues": 0.44
+     },
+     {
+      "frase": "Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla.",
+      "ini": 10.74,
+      "fin": 15.46,
+      "sil_s": 6.36,
+      "pausa_despues": 0.7
+     },
+     {
+      "frase": "Antes ya había comprado un título de noble, el de conde de Cañete.",
+      "ini": 16.16,
+      "fin": 19.66,
+      "sil_s": 6.57,
+      "pausa_despues": 0.54
+     },
+     {
+      "frase": "Y luego, el de virrey del Perú.",
+      "ini": 20.2,
+      "fin": 21.88,
+      "sil_s": 5.36,
+      "pausa_despues": 0.54
+     },
+     {
+      "frase": "Pero nunca se sentó en el sillón.",
+      "ini": 22.42,
+      "fin": 24.1,
+      "sil_s": 6.55,
+      "pausa_despues": 0.58
+     },
+     {
+      "frase": "Murió en el viaje, antes de llegar a Lima.",
+      "ini": 24.68,
+      "fin": 26.8,
+      "sil_s": 6.6
+     }
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "La venta de cargos duró hasta 1812, más de 100 años después del conde de Cañete. ¿Y qué pasó con él? Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete, y luego el de virrey del Perú. Pero nunca se sentó en el sillón. Murió en el viaje antes de llegar a Lima."
+   },
+   {
+    "toma": "T7a_t3",
+    "elegida": false,
+    "motivo": "descartada por poco: ritmo parecido a t1 («Su fortuna…» 6,17, mejor) pero la pregunta entra a 0,36 s de «Cañete.», menos aire que en V3",
+    "pedido": {
+     "text": "[calm] La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. [curious] ¿Y qué pasó con él? [calm] Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete. Y luego, el de virrey del Perú. [serious] Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "La diferencia se la quedaba el corregidor.",
+     "next_text": "Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos."
+    },
+    "habla_s": 26.78,
+    "frases": [
+     {
+      "frase": "La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete.",
+      "ini": 0.12,
+      "fin": 5.98,
+      "sil_s": 5.29,
+      "pausa_despues": 0.36
+     },
+     {
+      "frase": "¿Y qué pasó con él?",
+      "ini": 6.34,
+      "fin": 7.36,
+      "sil_s": 4.9,
+      "pausa_despues": 0.52
+     },
+     {
+      "frase": "Se llamaba Francisco Núñez de Villavicencio.",
+      "ini": 7.88,
+      "fin": 10.44,
+      "sil_s": 5.86,
+      "pausa_despues": 0.38
+     },
+     {
+      "frase": "Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla.",
+      "ini": 10.82,
+      "fin": 15.68,
+      "sil_s": 6.17,
+      "pausa_despues": 0.6
+     },
+     {
+      "frase": "Antes ya había comprado un título de noble, el de conde de Cañete.",
+      "ini": 16.28,
+      "fin": 19.88,
+      "sil_s": 6.39,
+      "pausa_despues": 0.46
+     },
+     {
+      "frase": "Y luego, el de virrey del Perú.",
+      "ini": 20.34,
+      "fin": 22.04,
+      "sil_s": 5.29,
+      "pausa_despues": 0.5
+     },
+     {
+      "frase": "Pero nunca se sentó en el sillón.",
+      "ini": 22.54,
+      "fin": 24.14,
+      "sil_s": 6.87,
+      "pausa_despues": 0.64
+     },
+     {
+      "frase": "Murió en el viaje, antes de llegar a Lima.",
+      "ini": 24.78,
+      "fin": 26.9,
+      "sil_s": 6.6
+     }
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "La venta de cargos duró hasta 1812, más de 100 años después del conde de Cañete. ¿Y qué pasó con él? Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete, y luego el de virrey del Perú. Pero nunca se sentó en el sillón. Murió en el viaje antes de llegar a Lima."
+   }
+  ]
+ },
+ "montaje": {
+  "script": "montaje.py de la sesión (no se guardó en el repo); por muestras, a 44,1 kHz",
+  "ganancia_db": {
+   "T1": 7.6,
+   "T7a": 7.9
+  },
+  "ganancia_nota": "a cada toma nueva se le da la ganancia que iguala su sonoridad integrada con la del tramo de V3 que reemplaza (V3 T1 0–14,8 s: −15,9 LUFS; V3 T7a 131,5–158,9 s: −15,8 LUFS), y pasa por el mismo limitador de V3: alimiter a −2,2 dBFS sobremuestreado a 176,4 kHz",
+  "piezas": [
+   {
+    "v4_s": [
+     0.0,
+     15.385
+    ],
+    "origen": "T1_t1, de 0,01 s hasta el fin de voz tras «abajo.» (RMS < −60 dB) − 0,03 s; fundido de entrada de 5 ms"
+   },
+   {
+    "v4_s": [
+     15.385,
+     21.158
+    ],
+    "origen": "V3 14,775–20,548 s: el aire de la [PAUSA 1.5] y P2 hasta «España.» + 0,10 s; empalme con fundido cruzado de 15 ms en aire"
+   },
+   {
+    "v4_s": [
+     21.143,
+     128.233
+    ],
+    "origen": "V3 24,421–131,511 s: los últimos 0,915 s de la pausa de párrafo antes de «Debajo» (aire ya bajado en V3), P3–P6, el golpe y el [SILENCIO 1.6] entero; fundido cruzado de 15 ms en aire. Esto es el corte 2: se van V3 20,548–24,421 s («Era un cargo… una forma.» y 0,6 s de la pausa)"
+   },
+   {
+    "v4_s": [
+     128.233,
+     155.718
+    ],
+    "origen": "T7a_t1, desde 0,02 s antes de su arranque de voz (RMS > −50 dB) hasta el fin de voz tras «Lima.» − 0,06 s; fundido de entrada de 20 ms"
+   },
+   {
+    "v4_s": [
+     155.703,
+     176.097
+    ],
+    "origen": "V3 158,883 s hasta el final: el aire tras «Lima.» y T7b entero con su cola; fundido cruzado de 15 ms en aire"
+   }
+  ],
+  "ajustes_finos_s": {
+   "T1_fin": -0.03,
+   "corte": -0.015,
+   "T7a_ini": 0.0,
+   "T7a_fin": -0.06
+  },
+  "ajustes_nota": "recortes de borde para que los silencios medidos con silencedetect a −50 dB queden como en V3 (1,52 / 1,615 / 0,512) y el del corte en 1,00",
+  "master": "sin limitador nuevo sobre lo de V3; +0,4 dB a todo antes de codificar porque el libmp3lame de este contenedor baja 0,4–0,5 dB en mono (medido con un seno de 1 kHz, ruido rosa y la propia V3 recodificada); MP3 mono 128 kb/s (libmp3lame)",
+  "empalmes_clic": "medido: en los cuatro empalmes la derivada máxima en ±50 ms queda entre −62 y −49 dBFS (la voz vecina llega a −16), así que no hay salto de muestra; no se escuchó"
+ }
+}
