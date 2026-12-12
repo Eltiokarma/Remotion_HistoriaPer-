@@ -43,3 +43,9 @@ Las tomas anteriores quedaron fuera del repo (scratchpad de la sesión). Voz com
 papel en el que el Estado reconocía que te debía», el gobierno de Echenique como el que firma, el ferrocarril de Tacna a Arica
 como razón del contrato y «Con ese negocio financió el ferrocarril» (Q, p. 180). En la pausa de 3 s entra la cuenta lado a lado
 del Estado y de Hegan (pedido de Gerson; cálculo nuestro sobre la n. 143). Toma regenerada: 50,5 s, −16,1 LUFS.
+
+**Tercera nota de Gerson (2026-12-12).** «No fue el Estado bajo una determinación nacional, sino corruptos en nombre del
+Estado.» En s08 y s09 el sujeto de los canjes pasa a ser quien firma en nombre del Estado, y el país queda como el que paga;
+entra en s09 «No fue una decisión del país. Según Quiroz, redes de autoridades corruptas y sus amigos usaron la deuda pública
+para sus propios intereses» (Q, p. 173; p. 188). El tablero de la s08 ya no dice que el país «recibe el ferrocarril» (Quiroz no
+lo dice). Tomas regeneradas: s08 52,1 s, s09 73,3 s, −16,0 LUFS.

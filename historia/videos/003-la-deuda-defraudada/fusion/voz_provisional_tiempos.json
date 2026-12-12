@@ -495,7 +495,7 @@
   ]
  },
  "s08": {
-  "duracion": 64.65,
+  "duracion": 66.95,
   "frases": [
    {
     "desde": 0.3,
@@ -519,43 +519,43 @@
    },
    {
     "desde": 20.12,
-    "hasta": 27.43,
-    "texto": "Ahora imagina que el Estado te recibe el vale y te entrega un bono por la misma suma escrita."
+    "hasta": 28.97,
+    "texto": "Ahora imagina que un funcionario, en nombre del Estado, te recibe el vale y te entrega un bono por la misma suma escrita."
    },
    {
-    "desde": 28.03,
-    "hasta": 30.72,
+    "desde": 29.57,
+    "hasta": 32.26,
     "texto": "Tus cuatrocientos pesos se vuelven casi mil."
    },
    {
-    "desde": 32.22,
-    "hasta": 42.22,
+    "desde": 33.76,
+    "hasta": 43.76,
     "texto": "Un canje así ya lo había firmado el gobierno de Echenique antes de ese viaje, con Joseph Jígan, el contratista del ferrocarril de Tacna a Arica."
    },
    {
-    "desde": 42.82,
-    "hasta": 46.67,
-    "texto": "El Estado le entregó por adelantado dos millones en bonos."
+    "desde": 44.36,
+    "hasta": 48.98,
+    "texto": "En nombre del Estado, le entregaron por adelantado dos millones en bonos."
    },
    {
-    "desde": 47.27,
-    "hasta": 55.35,
+    "desde": 49.58,
+    "hasta": 57.65,
     "texto": "A cambio, Jígan le iría entregando dos millones en vales: al comienzo, solo quinientos mil, y el resto en dos años."
    },
    {
-    "desde": 56.15,
-    "hasta": 58.45,
+    "desde": 58.45,
+    "hasta": 60.76,
     "texto": "Con ese negocio financió el ferrocarril."
    },
    {
-    "desde": 58.95,
-    "hasta": 61.65,
+    "desde": 61.26,
+    "hasta": 63.95,
     "texto": "Quiroz lo llama una especulación muy rentable."
    }
   ]
  },
  "s09": {
-  "duracion": 71.91,
+  "duracion": 86.57,
   "frases": [
    {
     "desde": 0.3,
@@ -579,32 +579,42 @@
    },
    {
     "desde": 29.28,
-    "hasta": 35.44,
-    "texto": "En el papel, el Estado pagaba menos interés, porque el bono rendía menos que el vale."
+    "hasta": 36.21,
+    "texto": "En el papel, el canje le convenía al Perú, porque el bono rendía menos interés que el vale."
    },
    {
-    "desde": 36.04,
-    "hasta": 40.65,
-    "texto": "Pero, para Quiroz, el Estado comprometía así su crédito público en Londres."
+    "desde": 36.81,
+    "hasta": 42.96,
+    "texto": "Pero, para Quiroz, los que firmaban esos canjes comprometían en Londres el crédito público del Perú."
    },
    {
-    "desde": 40.95,
-    "hasta": 47.11,
-    "texto": "Lo comprometía para pagar una deuda creada en gran parte con deshonestidad en su propia administración."
+    "desde": 43.26,
+    "hasta": 49.42,
+    "texto": "Lo comprometían para pagar una deuda creada en gran parte con deshonestidad en la propia administración."
    },
    {
-    "desde": 47.61,
-    "hasta": 51.45,
+    "desde": 49.92,
+    "hasta": 53.76,
     "texto": "Y esos canjes hacían más difícil investigarla y anularla después."
    },
    {
-    "desde": 52.65,
-    "hasta": 60.73,
-    "texto": "Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el Estado debía pagar enteros."
+    "desde": 54.56,
+    "hasta": 56.87,
+    "texto": "No fue una decisión del país."
    },
    {
-    "desde": 61.33,
-    "hasta": 69.41,
+    "desde": 57.27,
+    "hasta": 63.81,
+    "texto": "Según Quiroz, redes de autoridades corruptas y sus amigos usaron la deuda pública para sus propios intereses."
+   },
+   {
+    "desde": 65.01,
+    "hasta": 75.39,
+    "texto": "Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el país tendría que pagar enteros, con el dinero del guano."
+   },
+   {
+    "desde": 75.99,
+    "hasta": 84.07,
     "texto": "Quiroz llama a esos canjes un lavado: se diseñaron para que los vales manchados por su origen salieran limpios, como bonos."
    }
   ]

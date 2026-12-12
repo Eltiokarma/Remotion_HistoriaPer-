@@ -103,8 +103,8 @@
   },
   "s09": {
    "3": 6.5,
-   "7": 2.0,
-   "9": 4.0
+   "9": 2.0,
+   "11": 4.0
   },
   "s10": {
    "5": 3.0,
@@ -539,7 +539,7 @@
     1.2
    ],
    [
-    "Ahora imagina que el Estado te recibe el vale y te entrega un bono por la misma suma escrita.",
+    "Ahora imagina que un funcionario, en nombre del Estado, te recibe el vale y te entrega un bono por la misma suma escrita.",
     0.6
    ],
    [
@@ -551,7 +551,7 @@
     0.6
    ],
    [
-    "El Estado le entregó por adelantado dos millones en bonos.",
+    "En nombre del Estado, le entregaron por adelantado dos millones en bonos.",
     0.6
    ],
    [
@@ -585,23 +585,31 @@
     1.2
    ],
    [
-    "[calm] En el papel, el Estado pagaba menos interés, porque el bono rendía menos que el vale.",
+    "[calm] En el papel, el canje le convenía al Perú, porque el bono rendía menos interés que el vale.",
     0.6
    ],
    [
-    "Pero, para Quiroz, el Estado comprometía así su crédito público en Londres.",
+    "Pero, para Quiroz, los que firmaban esos canjes comprometían en Londres el crédito público del Perú.",
     0.3
    ],
    [
-    "Lo comprometía para pagar una deuda creada en gran parte con deshonestidad en su propia administración.",
+    "Lo comprometían para pagar una deuda creada en gran parte con deshonestidad en la propia administración.",
     0.5
    ],
    [
-    "Y esos canjes hacían más difícil investigarla y anularla después. [pause]",
+    "Y esos canjes hacían más difícil investigarla y anularla después.",
+    0.8
+   ],
+   [
+    "No fue una decisión del país.",
+    0.4
+   ],
+   [
+    "Según Quiroz, redes de autoridades corruptas y sus amigos usaron la deuda pública para sus propios intereses. [pause]",
     1.2
    ],
    [
-    "[calm] [slowly] Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el Estado debía pagar enteros.",
+    "[calm] [slowly] Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el país tendría que pagar enteros, con el dinero del guano.",
     0.6
    ],
    [
