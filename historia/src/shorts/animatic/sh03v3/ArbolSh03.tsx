@@ -2,8 +2,9 @@ import { AbsoluteFill, Audio, Img, interpolate, staticFile, useCurrentFrame, use
 import { asienta, clamp, impacto, mix, tramo } from '../../../direction/anim';
 import { Sfx } from '../../../components/audio/Sfx';
 import { PlanosB1B2, SonidoB1B2 } from './planos/PlanosB1B2';
-import { FIN_B2, FIN_PLANOS } from './planos/tiempos';
+import { FIN_B2, FIN_B4, FIN_PLANOS } from './planos/tiempos';
 import { PlanosB3B4, SonidoB3B4 } from './planos/PlanosB3B4';
+import { PlanosB5B6, SonidoB5B6 } from './planos/PlanosB5B6';
 import { fuente } from '../../../estilo/fuentes';
 import { textura } from '../../../estilo/recursos';
 import { TINTA } from '../../tinta/estilo';
@@ -490,10 +491,11 @@ export const ArbolSh03: React.FC = () => {
             </clipPath>
           ) : null}
         </defs>
-        {/* v3e: 0–1799 es el montaje de planos (planos/PlanosB1B2.tsx hasta 906 y planos/PlanosB3B4.tsx de 907 a 1799); desde
-            1800, el mundo de la v3d sin cambios */}
+        {/* v3e: 0–1799 es el montaje de planos (planos/PlanosB1B2.tsx hasta 906 y planos/PlanosB3B4.tsx de 907 a 1799, planos/PlanosB5B6.tsx de
+            1800 a 2699); desde 2700, el mundo de la v3d sin cambios */}
         {frame < FIN_B2 ? <PlanosB1B2 f={frame} /> : null}
-        {frame >= FIN_B2 && frame < FIN_PLANOS ? <PlanosB3B4 f={frame} /> : null}
+        {frame >= FIN_B2 && frame < FIN_B4 ? <PlanosB3B4 f={frame} /> : null}
+        {frame >= FIN_B4 && frame < FIN_PLANOS ? <PlanosB5B6 f={frame} /> : null}
         {frame >= FIN_PLANOS && conMapa ? <MapaVirreinato f={frame} opacidad={mapaOp} /> : null}
         {frame >= FIN_PLANOS && conMundo ? (
           enIris ? (
@@ -520,6 +522,8 @@ export const ArbolSh03: React.FC = () => {
       <SonidoB1B2 />
       {/* v3e · 30–60 s: sello, monedas en la mano, pluma (planos/PlanosB3B4.tsx) */}
       <SonidoB3B4 />
+      {/* v3e · 60–90 s: la etiqueta en la vara, la bolsa que se vacía, monedas en las pausas (planos/PlanosB5B6.tsx) */}
+      <SonidoB5B6 />
     </AbsoluteFill>
   );
 };

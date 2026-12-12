@@ -46,7 +46,7 @@ const cuelloDe = (pie: number, s: number) => pie - s * (SUELO + 14);
 
 /** Cinta de plata (luz con contorno de tinta) a lo largo de un trazado cualquiera: se dibuja de `a` a `k` (fracciones del largo);
  *  con `punta`, la punta hueca en `k`. Para seguir el camino real (FlechaFlujo solo hace un arco). */
-const Cinta: React.FC<{ d: string; k: number; a?: number; ancho?: number; punta?: boolean }> = ({ d, k, a = 0, ancho = 22, punta = true }) => {
+export const Cinta: React.FC<{ d: string; k: number; a?: number; ancho?: number; punta?: boolean }> = ({ d, k, a = 0, ancho = 22, punta = true }) => {
   if (k - a <= 0.003) return null;
   const L = getLength(d);
   const largoPunta = 26, anchoPunta = ancho + 22;
@@ -312,7 +312,7 @@ const CIERRA8 = 1405;
 const PUNO8: Pt = { x: 400, y: 470 };
 const giro8 = (f: number) => mix(-72, 18, tramo(f, Q8_0, 9, 'natural'));
 /** la chuspa en coordenadas del puño: el FONDO en el agarre (0, 0), el cuerpo cuelga hacia +y, la boca en +y */
-const CHUSPA8: Pieza[] = [
+export const CHUSPA8: Pieza[] = [
   { nombre: 'cuerpo', valor: 'luz', formas: [forma([[-30, -14], [30, -14], [36, 40], [30, 88], esq([22, 98]), esq([-22, 98]), [-30, 88], [-36, 40]])],
     lineas: [
       linea([[-34, 34], [34, 34]], { ancho: 1.1 }), linea([[-35, 58], [35, 58]], { ancho: 1.1 }),
@@ -321,7 +321,7 @@ const CHUSPA8: Pieza[] = [
     ] },
   { nombre: 'boca', valor: 'luz', formas: [forma([esq([-22, 98]), esq([22, 98]), esq([28, 112]), esq([-28, 112])])] },
 ];
-const BOCA8: P = [0, 112];
+export const BOCA8: P = [0, 112];
 const rotar = (p: P, g: number): P => { const a = (g * Math.PI) / 180; return [p[0] * Math.cos(a) - p[1] * Math.sin(a), p[0] * Math.sin(a) + p[1] * Math.cos(a)]; };
 const puno8Mundo = (p: P, g: number): Pt => { const q = rotar(p, g); return { x: PUNO8.x + SM * q[0], y: PUNO8.y + SM * q[1] }; };
 

@@ -37,8 +37,10 @@ export const PLANOS = {
 export type IdPlano = keyof typeof PLANOS;
 /** fin de los planos de 1–2 (desde aquí, `PlanosB3B4`) */
 export const FIN_B2 = 907;
-/** fin del montaje de planos: desde aquí, el mundo de la v3d sin cambios */
-export const FIN_PLANOS = 1800;
+/** fin de los planos de 3–4 (desde aquí, `PlanosB5B6`) */
+export const FIN_B4 = 1800;
+/** fin del montaje de planos: desde aquí, el mundo de la v3d sin cambios (v3e·b5b6: de 1800 a 2700) */
+export const FIN_PLANOS = 2700;
 
 export const planoEn = (f: number): IdPlano => {
   for (const [id, [a, b]] of Object.entries(PLANOS) as [IdPlano, readonly [number, number]][]) if (f >= a && f < b) return id;

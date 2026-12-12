@@ -108,6 +108,8 @@ export const ROTULOS2: Rotulo2[] = [
   { de: 'corona', texto: 'rey de España', beat: 'B2 · «rey» 19,68 s', fuente: 'la voz; Corona de España', estado: 'listo' },
   { de: 'libro', texto: 'COBRÓ · DECLARÓ', beat: 'F15 / F17 · 119,40 s y 122,84 s (cabeceras)', fuente: 'dos cuentas, Q p. 68', estado: 'listo' },
   { de: 'monedas', texto: '4 a 9 pesos al año', beat: 'C13 · «cuatro» 45,32 s (v3e: plano Q8, hilo al cuenco)', fuente: 'Q pp. 67-68 («entre cuatro y nueve pesos»); guion_apertura §8.2; la v1 y la v2 ya lo rotulaban', estado: 'listo' },
+  { de: 'etiqueta del corregidor', texto: 'en venta desde 1678', beat: '«Desde 1678» 63,3 s (v3e: plano R2, la etiqueta del cargo)', fuente: 'Q p. 70 («La venta de cargos se extendió para incluir al de corregidor en 1678»)', estado: 'listo' },
+  { de: 'criollo', texto: 'criollos ricos', beat: '«criollos» 67,6 s (v3e: plano R4)', fuente: 'Q p. 70 («vendidos mayormente a criollos acaudalados»; paráfrasis, sin comillas)', estado: 'listo' },
   { de: 'arca', texto: 'cajas reales', beat: '«cajas» 51,22 s (v3e: plano Q11, hilo al arca)', fuente: 'Q p. 68; Seminario 2016, f. 81 (los corregidores entregaban el tributo a las cajas reales); biblia', estado: 'listo' },
   { de: 'padrón', texto: 'revisita', linea2: 'recuento de indios', beat: 'F7 · «revisita» 106,80 s', fuente: 'Q p. 68; qué es una visita, S f. 445', estado: 'listo' },
 ];

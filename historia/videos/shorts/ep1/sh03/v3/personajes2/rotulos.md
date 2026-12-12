@@ -36,6 +36,8 @@ Estados: **listo** = tiene fuente y puede ir a pantalla · **verificar** = falta
 | corona | rey de España | listo | 1,0 | 446 | B2 · «rey» 19,68 s | la voz; Corona de España |
 | libro | COBRÓ · DECLARÓ | listo | 1,0 | 508 | F15 / F17 · 119,40 s y 122,84 s (cabeceras) | dos cuentas, Q p. 68 |
 | monedas | 4 a 9 pesos al año | listo | 1,1 | 601 | C13 · «cuatro» 45,32 s (v3e: plano Q8, hilo al cuenco) | Q pp. 67-68 («entre cuatro y nueve pesos»); guion_apertura §8.2; la v1 y la v2 ya lo rotulaban |
+| etiqueta del corregidor | en venta desde 1678 | listo | 1,1 | 632 | «Desde 1678» 63,3 s (v3e: plano R2, la etiqueta del cargo) | Q p. 70 («La venta de cargos se extendió para incluir al de corregidor en 1678») |
+| criollo | criollos ricos | listo | 1,0 | 477 | «criollos» 67,6 s (v3e: plano R4) | Q p. 70 («vendidos mayormente a criollos acaudalados»; paráfrasis, sin comillas) |
 | arca | cajas reales | listo | 1,0 | 415 | «cajas» 51,22 s (v3e: plano Q11, hilo al arca) | Q p. 68; Seminario 2016, f. 81 (los corregidores entregaban el tributo a las cajas reales); biblia |
 | padrón | revisita / recuento de indios | listo | 1,6 | 472 | F7 · «revisita» 106,80 s | Q p. 68; qué es una visita, S f. 445 |
 

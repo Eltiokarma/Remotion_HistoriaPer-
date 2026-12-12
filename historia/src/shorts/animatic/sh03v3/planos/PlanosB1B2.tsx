@@ -272,7 +272,7 @@ const BOLSA_ESPERA_D = BOLSA_ESPERA.piezas.filter((p) => p.formas.length).map((p
  * `apagado` (contorno punteado + relleno del color del muro) y se leía como otra bolsa, más oscura. Ahora es un hueco con forma
  * de bolsa: lo que todavía no tiene. Un velo de luz muy tenue la separa del muro; el trazo se dibuja con `k`.
  */
-const BolsaPunteada: React.FC<{ x: number; y: number; s: number; k: number }> = ({ x, y, s, k }) => (
+export const BolsaPunteada: React.FC<{ x: number; y: number; s: number; k: number }> = ({ x, y, s, k }) => (
   <g transform={`translate(${x.toFixed(2)} ${y.toFixed(2)}) scale(${s.toFixed(4)})`} strokeLinecap="round" strokeLinejoin="round">
     <path d={BOLSA_ESPERA_D[0]} fill={TINTA.luz} opacity={0.22 * k} />
     {BOLSA_ESPERA_D.map((d, i) => (
