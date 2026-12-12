@@ -246,10 +246,13 @@ const P3: React.FC<{ f: number }> = ({ f }) => {
 const C4 = { x: 330, y: 960, s: 1.5 };
 const SITIAL_P4 = { x: 830, y: 1352, s: 0.36 };
 const P4: React.FC<{ f: number }> = ({ f }) => {
-  // la mano baja con la bolsa vacía (de la palma a colgar del puño): pesado
+  // Karma 12-12: en «tenía su lógica» el comerciante ya NO lleva la bolsa (pagó: no le queda nada en la mano). La mano baja de
+  // la palma tendida a colgar relajada (pesado); la única bolsa que vuelve es la punteada de P5 (lo que espera recuperar).
   const k = mix(0.45, 1, tramo(f, PLANOS.P4[0], 18, 'pesado'));
-  const a = armar('comerciante', entrePoses2('comerciante', 'paga', 'quieto', k), { bolsa: { abre: 0, lleno: 0 } }, C4);
-  const bolsa = { x: a.anclas.bolsa.x + 30, y: a.anclas.bolsa.y - 60 * C4.s };
+  const r = entrePoses2('comerciante', 'paga', 'quieto', k);
+  const a = armar('comerciante', { ...r, D: { hombro: r.D.hombro, codo: r.D.codo, mano: r.D.mano, escorzo: r.D.escorzo, tipo: 'relajada' } }, {}, C4);
+  // «inversión» se ancla al sitial del palacio: lo que compró (antes, a la bolsa vacía)
+  const sitial = { x: SITIAL_P4.x, y: SITIAL_P4.y - 130 };
   return (
     <g>
       <Fondo>
@@ -257,7 +260,7 @@ const P4: React.FC<{ f: number }> = ({ f }) => {
         <Obj fig={SITIAL_LUZ} x={SITIAL_P4.x} y={SITIAL_P4.y} s={SITIAL_P4.s} />
       </Fondo>
       <Plana id="v3e-com4" fig={a.fig} c={C4} />
-      <Rotulo3 id="v3e-r-inv" texto="inversión" x={600} y={1424} ancla={bolsa} k={tramo(f, BE.inversion, 10, 'ligero')} />
+      <Rotulo3 id="v3e-r-inv" texto="inversión" x={600} y={1424} ancla={sitial} k={tramo(f, BE.inversion, 10, 'ligero')} />
     </g>
   );
 };

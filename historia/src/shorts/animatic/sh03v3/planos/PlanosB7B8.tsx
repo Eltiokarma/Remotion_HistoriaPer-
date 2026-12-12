@@ -8,7 +8,7 @@
  * Bordes: R1 (2700) entra como corte duro desde cualquier plano de los exentos; R15 deja el libro listo para el bloque 9
  * (página de la izquierda con dos rayas, sin cabecera: «COBRÓ» llega en 3618).
  */
-import { clamp, impacto, mix, tramo } from '../../../../direction/anim';
+import { clamp, mix, tramo } from '../../../../direction/anim';
 import { Sfx } from '../../../../components/audio/Sfx';
 import { fuente } from '../../../../estilo/fuentes';
 import { TINTA } from '../../../tinta/estilo';
@@ -140,6 +140,62 @@ const R2: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
+/* ═════════════════════ el látigo (Karma 12-12) ═════════════════════ */
+/**
+ * Karma 12-12: la vara que se inclinaba no se entendía como amenaza. Ahora el corregidor (tinta) lleva un LÁTIGO en la mano de
+ * adelante; la vara de justicia sigue en la otra (es su cargo). Nadie golpea a nadie en pantalla: el látigo se levanta en
+ * «amenazas» y en «fuerza» su punta toca el SUELO delante de los pies del tributario, como antes la vara; no hay sonido
+ * (guion: «no se sonoriza la violencia»). El orden lo pidió Karma: primero el arma y la amenaza, DESPUÉS sale la cinta del
+ * tributo (R4), para que se lea que el tributo sale por la amenaza.
+ *
+ * La tralla es una cúbica de Bézier con grosor que se afina de la mano a la punta (polígono por normales).
+ */
+type Cubica = [Pt, Pt, Pt, Pt];
+const mixPt = (a: Pt, b: Pt, k: number): Pt => ({ x: mix(a.x, b.x, k), y: mix(a.y, b.y, k) });
+const mixCub = (a: Cubica, b: Cubica, k: number): Cubica => [mixPt(a[0], b[0], k), mixPt(a[1], b[1], k), mixPt(a[2], b[2], k), mixPt(a[3], b[3], k)];
+const enCub = ([p0, p1, p2, p3]: Cubica, t: number): Pt => {
+  const u = 1 - t;
+  return {
+    x: u * u * u * p0.x + 3 * u * u * t * p1.x + 3 * u * t * t * p2.x + t * t * t * p3.x,
+    y: u * u * u * p0.y + 3 * u * u * t * p1.y + 3 * u * t * t * p2.y + t * t * t * p3.y,
+  };
+};
+/** tralla de grosor w0 (en la mano) a w1 (en la punta), con un nudo de cuero al final */
+const Tralla: React.FC<{ c: Cubica; w0: number; w1: number }> = ({ c, w0, w1 }) => {
+  const N = 28;
+  const pts = Array.from({ length: N + 1 }, (_, i) => enCub(c, i / N));
+  const izq: Pt[] = [], der: Pt[] = [];
+  pts.forEach((p, i) => {
+    const a = pts[Math.max(0, i - 1)], b = pts[Math.min(N, i + 1)];
+    const dx = b.x - a.x, dy = b.y - a.y, l = Math.hypot(dx, dy) || 1;
+    const w = mix(w0, w1, i / N) / 2;
+    izq.push({ x: p.x - (dy / l) * w, y: p.y + (dx / l) * w });
+    der.push({ x: p.x + (dy / l) * w, y: p.y - (dx / l) * w });
+  });
+  const d = [...izq, ...der.reverse()].map((p, i) => `${i ? 'L' : 'M'}${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join('') + 'Z';
+  const fin = pts[N];
+  return (
+    <g>
+      <path d={d} fill={TINTA.tinta} stroke={TINTA.tinta} strokeWidth={1.5} strokeLinejoin="round" />
+      <circle cx={fin.x} cy={fin.y} r={w1 * 1.2} fill={TINTA.tinta} />
+    </g>
+  );
+};
+/** el mango: un palo corto de tinta desde el puño, con su remate */
+const Mango: React.FC<{ g: Pt; ang: number; largo: number; s: number }> = ({ g, ang, largo, s }) => (
+  <g transform={`translate(${g.x.toFixed(1)} ${g.y.toFixed(1)}) rotate(${ang.toFixed(2)}) scale(${s})`}>
+    <rect x={-22} y={-9} width={largo + 22} height={18} rx={8} fill={TINTA.tinta} />
+    <circle cx={-22} cy={0} r={13} fill={TINTA.tinta} />
+  </g>
+);
+const puntaMango = (g: Pt, ang: number, largo: number, s: number): Pt => ({
+  x: g.x + Math.cos((ang * Math.PI) / 180) * largo * s, y: g.y + Math.sin((ang * Math.PI) / 180) * largo * s,
+});
+/** el corregidor con el látigo: abajo (cuelga) y arriba (amenaza). La vara, quieta en la otra mano. */
+const brazo = (hombro: number, codo: number): Rig['D'] => ({ hombro, codo, mano: 0, tipo: 'agarra' });
+const RIG_LATIGO_BAJO: Rig = { ...rigDe2('corregidor', 'quieto'), D: brazo(78, 52) };
+const RIG_LATIGO_ALTO: Rig = { ...rigDe2('corregidor', 'amenaza'), vara: 0, D: brazo(-58, -104) };
+
 /* ═════════════════════ R3 · «sacaban igual, con amenazas»: los dos en su pueblo ═════════════════════ */
 const SUELO3 = 1700;
 const C3C = { x: 290, y: cuelloDe(SUELO3, 1.12), s: 1.12, mira: 1 as const };
@@ -147,45 +203,50 @@ const S3T = 1.08 * UNO.escala;
 const C3T = { x: 800, y: cuelloDe(SUELO3, S3T), s: S3T, mira: -1 as const };
 const T3 = armar('tributario', rigNoPuede(1), { entero: true, ...UNO.opciones }, C3T);
 const R3: React.FC<{ f: number }> = ({ f }) => {
-  const k1 = tramo(f, BR.sacaban, 8, 'natural');
-  const k2 = tramo(f, BR.amenazas, 18, 'pesado');
-  const rig = k2 > 0 ? entrePoses2('corregidor', 'cobra', 'amenaza', k2) : entrePoses2('corregidor', 'quieto', 'cobra', k1);
+  // «sacaban»: el látigo ya está en su mano, colgando (el arma se ve desde el corte); «amenazas»: lo levanta (pesado) y la
+  // tralla queda en alto, sobre el espacio entre los dos, sin tocar a nadie
+  const k1 = tramo(f, BR.sacaban, 10, 'natural');
+  const k2 = tramo(f, BR.amenazas - 4, 16, 'pesado');
+  const rig = mezclaRig(RIG_LATIGO_BAJO, RIG_LATIGO_ALTO, k2);
   const a = armar('corregidor', rig, { entero: true }, C3C);
-  // la sombra de la vara se alarga por el suelo hasta los pies del tributario
-  const x0 = C3C.x + 40;
-  const x1 = mix(x0 + 30, C3T.x - 70, k2);
+  const g = a.anclas.puñoD;
+  const angM = mix(mix(70, 40, k1), -112, k2);
+  const tip = puntaMango(g, angM, 70, C3C.s);
+  const s = C3C.s;
+  // tralla colgando: baja hasta el suelo y se enrosca un poco; en alto: se arquea hacia el tributario y queda en el aire
+  const baja: Cubica = [tip, { x: tip.x + 40 * s, y: tip.y + 160 * s }, { x: tip.x + 120 * s, y: SUELO3 - 10 }, { x: tip.x + 30 * s, y: SUELO3 - 8 }];
+  const alta: Cubica = [tip, { x: tip.x - 60 * s, y: tip.y - 150 * s }, { x: tip.x + 230 * s, y: tip.y - 230 * s }, { x: tip.x + 330 * s, y: tip.y + 30 * s }];
+  const tr = mixCub(baja, alta, k2);
   return (
     <g>
       <Fondo><FondoPueblo y0={0} alto={1920} pueblo={780} e={0.8} horizonte={1080} /></Fondo>
-      {k2 > 0.01 ? <path d={`M${x0} ${SUELO3 - 4}L${x1} ${SUELO3 + 2}L${x1 - 8} ${SUELO3 + 16}L${x0} ${SUELO3 + 14}Z`} fill={TINTA.tinta} opacity={0.3} /> : null}
       <Plana id="v3e-r3-corr" fig={a.fig} c={C3C} />
+      <Tralla c={tr} w0={13 * s} w1={4 * s} />
+      <Mango g={g} ang={angM} largo={70} s={s} />
       <Plana id="v3e-r3-t" fig={T3.fig} c={C3T} />
     </g>
   );
 };
 
-/* ═════════════════════ R4 · «o por la fuerza»: la vara toca el suelo, el hilo se llena ═════════════════════ */
+/* ═════════════════════ R4 · «o por la fuerza»: el látigo toca el suelo; DESPUÉS sale el tributo ═════════════════════ */
 const SUELO4 = 1770;
 const S4 = 1.42 * UNO.escala;
 const C4 = { x: 660, y: cuelloDe(SUELO4, S4), s: S4, mira: -1 as const };
 const T4 = armar('tributario', rigNoPuede(1), { entero: true, ...UNO.opciones }, C4);
-/** dirección de la vara (de la punta hacia arriba a la izquierda) y su largo visible */
-const VARA4 = { dx: -0.34, dy: -0.94, largo: 1500 };
 const R4: React.FC<{ f: number }> = ({ f }) => {
-  const t = f / FPS;
+  // el látigo entra en alto desde arriba a la izquierda (la mano del corregidor queda fuera de cuadro) y se sostiene sobre él
   const entra = tramo(f, PLANOS78.R4[0], 8, 'natural');
+  // «fuerza»: la punta baja de golpe al suelo delante de sus pies (tenso 5 c), sin tocarlo; y vuelve a quedar en alto
   const golpe = tramo(f, BR.fuerza - 5, 5, 'tenso');
-  const sale = tramo(f, BR.fuerza + 17, 10, 'natural');
-  const tocar: Pt = { x: C4.x - 170, y: SUELO4 + 4 };
-  const flota: Pt = { x: tocar.x - 70, y: tocar.y - 200 };
-  const fuera: Pt = { x: tocar.x - 520, y: tocar.y - 1400 };
-  let p: Pt = { x: mix(fuera.x, flota.x, entra), y: mix(fuera.y, flota.y, entra) };
-  if (golpe > 0) p = { x: mix(flota.x, tocar.x, golpe), y: mix(flota.y, tocar.y, golpe) };
-  if (sale > 0) p = { x: mix(tocar.x, fuera.x, sale), y: mix(tocar.y, fuera.y, sale) };
-  // contacto de madera: `impacto` 0,035 solo en la vara, sin rebote de la persona
-  const g = f >= BR.fuerza ? impacto(t, BR.fuerza / FPS, 0.035) : { sx: 1, sy: 1 };
-  const ang = (Math.atan2(VARA4.dy, VARA4.dx) * 180) / Math.PI;
-  // el hilo de sus manos vacías: punteado (no tiene), y en «fuerza» se llena (se lo sacan igual)
+  const vuelve = tramo(f, BR.fuerza + 8, 14, 'pesado');
+  const tocar: Pt = { x: C4.x - 190, y: SUELO4 + 2 };
+  const fuera: Cubica = [{ x: -120, y: -60 }, { x: 60, y: -260 }, { x: 260, y: -200 }, { x: 300, y: -120 }];
+  const alto: Cubica = [{ x: -40, y: 380 }, { x: 200, y: 120 }, { x: 430, y: 220 }, { x: 440, y: 560 }];
+  const suelo: Cubica = [{ x: -40, y: 380 }, { x: 260, y: 300 }, { x: 330, y: 1300 }, tocar];
+  let tr = mixCub(fuera, alto, entra);
+  const enGolpe = golpe * (1 - vuelve);
+  if (enGolpe > 0) tr = mixCub(alto, suelo, enGolpe);
+  // el tributo: la cinta sale de sus manos vacías hacia el corregidor DESPUÉS de la amenaza (desde «fuerza» + 6, pesado 14)
   const pm: Pt = { x: (T4.anclas.palmaD.x + T4.anclas.palmaI.x) / 2, y: (T4.anclas.palmaD.y + T4.anclas.palmaI.y) / 2 + 40 };
   const hacia: Pt = { x: -40, y: 1250 };
   return (
@@ -196,15 +257,8 @@ const R4: React.FC<{ f: number }> = ({ f }) => {
       </Fondo>
       <ellipse cx={C4.x} cy={SUELO4 + 6} rx={150} ry={16} fill={TINTA.tinta} opacity={0.12} />
       <Plana id="v3e-r4-t" fig={T4.fig} c={C4} />
-      <FlechaFlujo id="v3e-r4-vacio" desde={pm} hasta={hacia} sagita={60} k={tramo(f, PLANOS78.R4[0], 8, 'ligero')} {...CINTA} anchoCinta={16} punteada />
-      <FlechaFlujo id="v3e-r4-lleno" desde={pm} hasta={hacia} sagita={60} k={tramo(f, BR.fuerza, 5, 'tenso')} {...CINTA} anchoCinta={16} />
-      {entra > 0.002 && sale < 0.999 ? (
-        <g transform={`translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) rotate(${ang.toFixed(2)}) scale(${(1 / g.sy).toFixed(4)} ${g.sy.toFixed(4)})`}>
-          {/* la vara de justicia: tinta, con su contera; el pomo queda fuera de cuadro */}
-          <rect x={0} y={-9} width={VARA4.largo} height={18} rx={9} fill={TINTA.tinta} />
-          <rect x={0} y={-10} width={22} height={20} rx={4} fill={TINTA.sombra} stroke={TINTA.tinta} strokeWidth={3} />
-        </g>
-      ) : null}
+      <FlechaFlujo id="v3e-r4-lleno" desde={pm} hasta={hacia} sagita={60} k={tramo(f, BR.fuerza + 6, 14, 'pesado')} {...CINTA} anchoCinta={16} />
+      {entra > 0.002 ? <Tralla c={tr} w0={22} w1={6} /> : null}
     </g>
   );
 };

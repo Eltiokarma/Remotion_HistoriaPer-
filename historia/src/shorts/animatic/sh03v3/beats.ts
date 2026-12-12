@@ -16,8 +16,10 @@ export const DURACION = 5379;
 export const B = {
   /* ── Tramo A · el mapa y el precio (P1) ── */
   // A2 · «1696» 0,94: acercamiento ×2,1 alrededor de Lima
-  mapaZoom: 6,
-  mapaZoomDura: 68,
+  /** Karma 12-12 (correcciones_karma_1212): el virreinato entero se ve quieto 1,33 s (con «1696» ya escrito) antes del viaje a Lima; el acercamiento
+   *  termina en el mismo cuadro que antes (74) y con la misma escala final, así el iris de P1 no cambia */
+  mapaZoom: 40,
+  mapaZoomDura: 34,
   // A3 · el disco cae en la regla de la cartela y toca en c 29 (tic); la línea se traza
   disco: 29,
   /** M-3 (auditoría): la cartela y la regla salen (micro, 4 c) antes de que el borde del medallón las alcance (c ≈ 85) */
@@ -166,9 +168,11 @@ export const MOVIMIENTOS: Movimiento[] = [
 export const MAPA = {
   lima: { lon: -77.04, lat: -12.05 },
   pantalla: { x: 330, y: 820 },
-  /** px por radián en el cuadro 0 */
-  k0: 1300,
-  zoom: 1.4, // v3e: 2,1 → 1,4 (medido), para que el primer pico de actividad sea el precio (P2), no el mapa
+  /** px por radián en el cuadro 0. Karma 12-12: 960 para que entre Sudamérica entera con Lima en el mismo punto de pantalla
+   *  (antes 1300: el Brasil y el sur de Chile quedaban fuera y no se veía el tamaño del virreinato) */
+  k0: 960,
+  /** escala final = 1300 × 1,4 = 1820 px/rad, la de la v3e (la del iris): 1820 / 960 */
+  zoom: 1820 / 960,
   /** radios del marcador de Lima (px de pantalla) */
   punto: 13,
   anillo: 30,

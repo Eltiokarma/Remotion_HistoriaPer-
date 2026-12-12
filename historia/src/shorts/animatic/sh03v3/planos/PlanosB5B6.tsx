@@ -146,15 +146,53 @@ const C_R5 = (() => {
   return { ...c0, y: c0.y + 1780 - pies.y };
 })();
 const CRIOLLO_R5 = armar('comerciante', rigDe2('comerciante', 'quieto'), { ...OP_CRIOLLO, entero: true }, C_R5);
+/**
+ * Karma 12-12: la bandera de la nave es la de la Monarquía Hispánica en el s. XVII, la Cruz de Borgoña: aspa roja de troncos
+ * nudosos sobre blanco (bandera militar y naval; fuente y cautela en `biblia.md`, Registro 2026-12-12). Ondea hacia atrás (popa,
+ * a la derecha: la nave navega hacia la izquierda), en lo alto del palo mayor, por encima de las velas, para que se lea a
+ * 540 × 960 (≈ 85 × 59 px). El rojo aquí es la bandera, no el del corrector: excepción de paleta anotada en el informe.
+ */
+const BANDERA = { x0: 4, y0: -342, w: 130, h: 90 };
+/** un brazo del aspa: tronco con nudos (muñones cortados) alternados a cada lado */
+const TroncoNudoso: React.FC<{ a: [number, number]; b: [number, number] }> = ({ a, b }) => {
+  const dx = b[0] - a[0], dy = b[1] - a[1];
+  const L = Math.hypot(dx, dy), ang = (Math.atan2(dy, dx) * 180) / Math.PI;
+  return (
+    <g transform={`translate(${a[0]} ${a[1]}) rotate(${ang.toFixed(2)})`} fill={TINTA.rojo}>
+      <rect x={-4} y={-8} width={L + 8} height={16} rx={3} />
+      {[0.2, 0.38, 0.62, 0.8].map((u, i) => (
+        <rect key={u} x={u * L - 5} y={i % 2 ? 4 : -15} width={10} height={11} rx={2} />
+      ))}
+    </g>
+  );
+};
+const Bandera: React.FC<{ ola: number }> = ({ ola }) => {
+  const { x0, y0, w, h } = BANDERA;
+  // ondea: el borde libre sube y baja un poco (la tela, no la cruz, que va recortada por la tela)
+  const d = `M${x0} ${y0}C${x0 + w * 0.35} ${y0 - 8 + ola} ${x0 + w * 0.65} ${y0 + 8 - ola} ${x0 + w} ${y0 + ola}`
+    + `V${y0 + h + ola}C${x0 + w * 0.65} ${y0 + h + 8 - ola} ${x0 + w * 0.35} ${y0 + h - 8 + ola} ${x0} ${y0 + h}Z`;
+  return (
+    <g>
+      <defs><clipPath id="v3e-r5-bandera"><path d={d} /></clipPath></defs>
+      <path d={d} fill="#FBF8F1" />
+      <g clipPath="url(#v3e-r5-bandera)">
+        <TroncoNudoso a={[x0 + 6, y0 + 6]} b={[x0 + w - 6, y0 + h - 6]} />
+        <TroncoNudoso a={[x0 + 6, y0 + h - 6]} b={[x0 + w - 6, y0 + 6]} />
+      </g>
+      <path d={d} fill="none" stroke={TINTA.tinta} strokeWidth={4} />
+    </g>
+  );
+};
 /** la nave: casco de tinta (viene de la Corona), velas claras. Origen = la línea de flotación */
-const Nave: React.FC<{ x: number; y: number; s: number; cabeceo: number }> = ({ x, y, s, cabeceo }) => (
+const Nave: React.FC<{ x: number; y: number; s: number; cabeceo: number; ola?: number }> = ({ x, y, s, cabeceo, ola = 0 }) => (
   <g transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${cabeceo.toFixed(2)}) scale(${s})`} strokeLinejoin="round">
-    <line x1={0} y1={-10} x2={0} y2={-210} stroke={TINTA.tinta} strokeWidth={7} />
+    <line x1={0} y1={-10} x2={0} y2={BANDERA.y0 - 8} stroke={TINTA.tinta} strokeWidth={7} />
     <line x1={-70} y1={-10} x2={-70} y2={-150} stroke={TINTA.tinta} strokeWidth={6} />
     <path d="M6 -200C70 -170 74 -90 6 -40Z" fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} />
     <path d="M-64 -140C-14 -118 -12 -60 -64 -30Z" fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} />
     <path d="M-150 -26H140L104 30H-118Z" fill={TINTA.tinta} stroke={TINTA.tinta} strokeWidth={5} />
     <path d="M70 -26L140 -60V-26Z" fill={TINTA.tinta} />
+    <Bandera ola={ola} />
   </g>
 );
 const R5: React.FC<{ f: number }> = ({ f }) => {
@@ -175,7 +213,7 @@ const R5: React.FC<{ f: number }> = ({ f }) => {
         <Con d={`M-20 ${ORILLA_Y}C300 ${ORILLA_Y - 30} 700 ${ORILLA_Y + 50} 1100 ${ORILLA_Y + 10}V1940H-20Z`} fill={FONDO3.campo} ancho={3} />
       </Fondo>
       <line x1={xN + 170} y1={MAR_Y + 262} x2={1120} y2={MAR_Y + 262} stroke={TINTA.tinta} strokeWidth={6} strokeDasharray="2 22" strokeLinecap="round" />
-      <Nave x={xN} y={MAR_Y + 250} s={1.3} cabeceo={cabeceo} />
+      <Nave x={xN} y={MAR_Y + 250} s={1.3} cabeceo={cabeceo} ola={5 * Math.sin(t * 3.1)} />
       <Plana id="v3e-r5-cri" fig={CRIOLLO_R5.fig} c={C_R5} k={tramo(f, BR.nacidos - 2, 12, 'natural')} caja={[-300, 700]} />
     </g>
   );
