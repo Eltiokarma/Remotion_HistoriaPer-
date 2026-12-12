@@ -711,6 +711,60 @@ g9 = [*vivo(H + "capas/huancavelica-montes.png", cielo=H + "capas/cielo-andino.p
 s09 = {"capas": g9, "sfx": [{"en": W(s, 1, "mercurio") + 0.35, "nombre": "gota", "volumen": 0.35}, {"en": W(s, 1, "plata") + 0.35, "nombre": "metal", "volumen": 0.25}], "camara": [{"en": 0.3, "dura": 16.0, "x": 1060, "y": 540, "escala": 1.2, "peso": "solemne"}],
        "rotulos": [rot(W(s, 0, "huancavelica"), "ficha", "HUANCAVELICA · 1758", 110, 110, hasta=ul - 0.3)]}
 
+# ───────── s10 · el Virreinato que se parte, hasta quedar en puntitos; y el próximo episodio ─────────
+# Gerson (2026-12-12): «mapa del Virreinato del Perú en Sudamérica fraccionándose por los territorios perdidos con vecinos, hasta
+# quedar en puntitos desunidos. Mantener carteles finales y ajustar color con teoria-del-color». Aprobó las dos etapas con la
+# fecha de cada pérdida. Las piezas salen de diseno/mapa_virreinato.py (esquema aproximado, fronteras de hoy; fuentes.md).
+# Cada pérdida: su versión roja entra sobre la ocre, las dos se alejan del Perú y quedan apagadas (fragmentos, no borradas).
+# El tarjetón del próximo episodio (los carteles finales del Cierre) queda a la izquierda desde la voz; el mapa, a la derecha.
+MAPA = "imagenes/mapa/"
+MJ = json.loads((AQUI.parent.parent / "public" / "videos" / "001-el-hombre" / "imagenes" / "mapa" / "mapa.json").read_text(encoding="utf-8"))
+PC = MJ["centros"]["peru"]
+
+
+def capa_mapa(src, en=0.2, **kw):
+    return img(MAPA + src, 960, 540, 1920, en, sombra=False, entra=kw.pop("entra", "aparece"), dura=kw.pop("dura", 1.0), **kw)
+
+
+# (pieza, segundo, año, nombre, distancia de deriva)
+PERDIDAS = [("nueva-granada", 1.8, 1739, ["1739 · NUEVA GRANADA", "NUEVO VIRREINATO"], 80),
+            ("rio-de-la-plata", 3.4, 1776, ["1776 · RÍO DE LA PLATA", "NUEVO VIRREINATO"], 80),
+            ("chile", 5.0, 1798, ["1798 · CHILE", "SE SEPARA DEL VIRREINATO"], 70),
+            ("tarapaca", 7.6, 1883, ["1883 · TARAPACÁ, A CHILE", "TRATADO DE ANCÓN"], 50),
+            ("brasil-1909", 9.0, 1909, ["1909 · TRATADO CON BRASIL", "EL PURÚS Y EL YURÚA"], 45),
+            ("colombia-1922", 10.4, 1922, ["1922 · TRATADO CON COLOMBIA", "ENTRE EL PUTUMAYO Y EL CAQUETÁ"], 45),
+            ("arica", 11.8, 1929, ["1929 · ARICA, A CHILE", "TRATADO DE LIMA"], 45)]
+FIN_P = 13.4  # el Perú de hoy se vuelve puntos
+g10 = [capa_mapa("vecinos.svg", 0.1, apaga=[{"en": 0, "nivel": 1, "dura": 0.01}])]
+lab = []
+for k, (pz, en_, ano, nom, d) in enumerate(PERDIDAS):
+    cx, cy = MJ["centros"][pz]
+    vx, vy = cx - PC[0], cy - PC[1]
+    n = math.hypot(vx, vy) or 1
+    dx, dy = round(960 + vx / n * d), round(540 + vy / n * d)
+    se_va = [{"en": round(en_ + 0.45, 2), "dura": 1.3, "x": dx, "y": dy, "peso": "pesado"}]
+    g10.append(capa_mapa(pz + ".svg", mueve=se_va, apaga=[{"en": round(en_ + 1.5, 2), "nivel": 0.3, "dura": 0.8}]))
+    g10.append(capa_mapa(pz + "-roja.svg", round(en_, 2), dura=0.4, mueve=se_va, apaga=[{"en": round(en_ + 1.5, 2), "nivel": 0.3, "dura": 0.8}]))
+    sig_ = PERDIDAS[k + 1][1] if k + 1 < len(PERDIDAS) else FIN_P
+    # una etiqueta a la vez (sale cuando entra la siguiente), a la altura de su pieza
+    lab.append(txt(nom, 1640, min(max(cy, 190), 960), 560, round(en_ + 0.2, 2), 24, "papel", "mono", respaldo=True, sale=round(sig_ + 0.1, 2)))
+g10.append(capa_mapa("peru.svg", sale=FIN_P + 0.3))
+# los puntitos: el Perú de hoy en ocho grupos que se separan (de a poco, cada uno hacia su lado)
+for k, pt in enumerate(MJ["puntos"]):
+    g10.append(capa_mapa(pt["src"], FIN_P, dura=0.6,
+                         mueve=[{"en": round(FIN_P + 0.5 + 0.08 * k, 2), "dura": 3.2, "x": round(960 + pt["dx"] * 70), "y": round(540 + pt["dy"] * 70), "peso": "natural"}]))
+g10 += lab
+g10 += [txt("EL VIRREINATO DEL PERÚ", 1640, 190, 560, 0.5, 24, "papel", "mono", respaldo=True, sale=1.9),
+        txt(["LA REPÚBLICA", "DESDE 1821"], 1640, 190, 560, 6.4, 24, "papel", "mono", respaldo=True, sale=7.8)]
+# el tarjetón del próximo episodio (los carteles finales, como en el Cierre): a la izquierda, centrado en el tercio
+VZ = 2.5
+g10 += [txt("PRÓXIMO", 560, 430, 500, VZ, 26, "ocre", "mono"),
+        {"tipo": "caja", "x": 560, "y": 462, "w": 170, "h": 2, "color": "ocre", "en": VZ + 0.1, "entra": "izq", "dura": 0.5},
+        txt("1758", 560, 545, 500, VZ + 0.2, 120, "papel", "titulo"),
+        txt("Huancavelica · La plata y el mercurio", 560, 640, 700, VZ + 0.4, 38, "papel", "libro")]
+s10 = {"capas": g10, "camara": [], "fondo": "#1c1b19"}
+s10["riel"] = riel(1740, en=0.2, mueve=[(en_ - 0.1, 0.9, ano) for _, en_, ano, _, _ in PERDIDAS[1:]])
+
 # ───────── rótulos tipeados → riel y carteles (Gerson, 2026-12-12: «todo el video: usar el timeline y carteles en vez del
 # texto inferior tipeado a la izquierda», con alineacion-visual) ─────────
 # La ficha y la tira de la gramática de la serie (§1.3) salían abajo a la izquierda, lejos de lo que nombran. En el Prólogo, por
@@ -781,7 +835,7 @@ for e in viejo["escenas"]:
 esc["s04"]["cola_s"] = 3.0
 # los beats de la pizarra vieja de s08 (pz_*) no los usa la Mesa y, sin las cinco preguntas, caían fuera de la escena
 esc["s08"]["beats"] = {k: v for k, v in esc["s08"]["beats"].items() if not k.startswith("pz_")}
-NUEVO = {"s00": s00, "s01": s01, "s02": s02, "s03": s03, "s04": s04, "s05": s05, "s08": s08, "s09": s09}
+NUEVO = {"s00": s00, "s01": s01, "s02": s02, "s03": s03, "s04": s04, "s05": s05, "s08": s08, "s09": s09, "s10": s10}
 for sid, props in NUEVO.items():
     e = esc[sid]
     props.setdefault("fondo", "#1c1b19")
@@ -789,6 +843,11 @@ for sid, props in NUEVO.items():
     e.pop("tramos", None)
     e["beats_ajustados"] = True
 
+# s10: el mapa que se parte en vez de las pruebas de imprenta que se cierran (Gerson, 2026-12-12); el tarjetón se conserva
+e = esc["s10"]
+e["intencion"] = ("el Virreinato del Perú se parte en dos etapas (las reformas borbónicas y las pérdidas de la república), cada pérdida "
+                  "con su año en el riel, hasta quedar en puntitos desunidos; a la izquierda, el próximo episodio · Esquema C")
+e["camara"] = []
 # s06: Mesa → regresión (el tramo de datos que ya existía) → Mesa
 e = esc["s06"]
 reg_beats = {k: v for k, v in e["beats"].items() if k in ("regresion", "caen", "recta", "pendiente")}

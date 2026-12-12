@@ -6644,13 +6644,13 @@
   {
    "id": "s10",
    "seccion": "cierre",
-   "componente": "Cierre",
+   "componente": "Mesa",
    "duracion_s": 3.77,
    "cola_s": 12.5,
    "voz_retraso_s": 2.2,
    "intensidad": 1,
    "cambio": "del honesto que pierde a la promesa del próximo episodio",
-   "intencion": "las pruebas de imprenta del comienzo se cierran; el tema entra unos segundos antes y se queda después, para que la tristeza se asiente (DIRECCION_DE_VIDEO §2.15) · Esquema A (simetría sobre 960)",
+   "intencion": "el Virreinato del Perú se parte en dos etapas (las reformas borbónicas y las pérdidas de la república), cada pérdida con su año en el riel, hasta quedar en puntitos desunidos; a la izquierda, el próximo episodio · Esquema A (simetría sobre 960)",
    "beats_ajustados": true,
    "beats": {
     "cerrar": 0.3,
@@ -6659,15 +6659,948 @@
     "fin_musica": 17.87
    },
    "props": {
-    "limpiar": false,
-    "emblema": "mercurio",
-    "proximo": {
-     "etiqueta": "Próximo",
-     "anio": "1758",
-     "titulo": "Huancavelica · La plata y el mercurio"
-    },
-    "laminas": {
-     "carpeta": "vectorcraft/tanda05-carpeta-v2.json"
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/vecinos.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 0.1,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 1.0,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 1,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/nueva-granada.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 0.2,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 1.0,
+      "mueve": [
+       {
+        "en": 2.25,
+        "dura": 1.3,
+        "x": 984,
+        "y": 464,
+        "peso": "pesado"
+       }
+      ],
+      "apaga": [
+       {
+        "en": 3.3,
+        "nivel": 0.3,
+        "dura": 0.8
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/nueva-granada-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 1.8,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.4,
+      "mueve": [
+       {
+        "en": 2.25,
+        "dura": 1.3,
+        "x": 984,
+        "y": 464,
+        "peso": "pesado"
+       }
+      ],
+      "apaga": [
+       {
+        "en": 3.3,
+        "nivel": 0.3,
+        "dura": 0.8
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/rio-de-la-plata.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 0.2,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 1.0,
+      "mueve": [
+       {
+        "en": 3.85,
+        "dura": 1.3,
+        "x": 990,
+        "y": 614,
+        "peso": "pesado"
+       }
+      ],
+      "apaga": [
+       {
+        "en": 4.9,
+        "nivel": 0.3,
+        "dura": 0.8
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/rio-de-la-plata-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 3.4,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.4,
+      "mueve": [
+       {
+        "en": 3.85,
+        "dura": 1.3,
+        "x": 990,
+        "y": 614,
+        "peso": "pesado"
+       }
+      ],
+      "apaga": [
+       {
+        "en": 4.9,
+        "nivel": 0.3,
+        "dura": 0.8
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/chile.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 0.2,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 1.0,
+      "mueve": [
+       {
+        "en": 5.45,
+        "dura": 1.3,
+        "x": 965,
+        "y": 610,
+        "peso": "pesado"
+       }
+      ],
+      "apaga": [
+       {
+        "en": 6.5,
+        "nivel": 0.3,
+        "dura": 0.8
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/chile-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 5.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.4,
+      "mueve": [
+       {
+        "en": 5.45,
+        "dura": 1.3,
+        "x": 965,
+        "y": 610,
+        "peso": "pesado"
+       }
+      ],
+      "apaga": [
+       {
+        "en": 6.5,
+        "nivel": 0.3,
+        "dura": 0.8
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/tarapaca.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 0.2,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 1.0,
+      "mueve": [
+       {
+        "en": 8.05,
+        "dura": 1.3,
+        "x": 982,
+        "y": 585,
+        "peso": "pesado"
+       }
+      ],
+      "apaga": [
+       {
+        "en": 9.1,
+        "nivel": 0.3,
+        "dura": 0.8
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/tarapaca-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 7.6,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.4,
+      "mueve": [
+       {
+        "en": 8.05,
+        "dura": 1.3,
+        "x": 982,
+        "y": 585,
+        "peso": "pesado"
+       }
+      ],
+      "apaga": [
+       {
+        "en": 9.1,
+        "nivel": 0.3,
+        "dura": 0.8
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/brasil-1909.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 0.2,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 1.0,
+      "mueve": [
+       {
+        "en": 9.45,
+        "dura": 1.3,
+        "x": 1005,
+        "y": 536,
+        "peso": "pesado"
+       }
+      ],
+      "apaga": [
+       {
+        "en": 10.5,
+        "nivel": 0.3,
+        "dura": 0.8
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/brasil-1909-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 9.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.4,
+      "mueve": [
+       {
+        "en": 9.45,
+        "dura": 1.3,
+        "x": 1005,
+        "y": 536,
+        "peso": "pesado"
+       }
+      ],
+      "apaga": [
+       {
+        "en": 10.5,
+        "nivel": 0.3,
+        "dura": 0.8
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/colombia-1922.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 0.2,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 1.0,
+      "mueve": [
+       {
+        "en": 10.85,
+        "dura": 1.3,
+        "x": 973,
+        "y": 497,
+        "peso": "pesado"
+       }
+      ],
+      "apaga": [
+       {
+        "en": 11.9,
+        "nivel": 0.3,
+        "dura": 0.8
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/colombia-1922-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 10.4,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.4,
+      "mueve": [
+       {
+        "en": 10.85,
+        "dura": 1.3,
+        "x": 973,
+        "y": 497,
+        "peso": "pesado"
+       }
+      ],
+      "apaga": [
+       {
+        "en": 11.9,
+        "nivel": 0.3,
+        "dura": 0.8
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/arica.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 0.2,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 1.0,
+      "mueve": [
+       {
+        "en": 12.25,
+        "dura": 1.3,
+        "x": 983,
+        "y": 579,
+        "peso": "pesado"
+       }
+      ],
+      "apaga": [
+       {
+        "en": 13.3,
+        "nivel": 0.3,
+        "dura": 0.8
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/arica-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 11.8,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.4,
+      "mueve": [
+       {
+        "en": 12.25,
+        "dura": 1.3,
+        "x": 983,
+        "y": 579,
+        "peso": "pesado"
+       }
+      ],
+      "apaga": [
+       {
+        "en": 13.3,
+        "nivel": 0.3,
+        "dura": 0.8
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/peru.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 0.2,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 1.0,
+      "sale": 13.700000000000001
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/puntos-0.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 13.4,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 13.9,
+        "dura": 3.2,
+        "x": 895,
+        "y": 567,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/puntos-1.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 13.4,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 13.98,
+        "dura": 3.2,
+        "x": 933,
+        "y": 605,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/puntos-2.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 13.4,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 14.06,
+        "dura": 3.2,
+        "x": 987,
+        "y": 605,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/puntos-3.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 13.4,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 14.14,
+        "dura": 3.2,
+        "x": 1025,
+        "y": 567,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/puntos-4.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 13.4,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 14.22,
+        "dura": 3.2,
+        "x": 1025,
+        "y": 513,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/puntos-5.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 13.4,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 14.3,
+        "dura": 3.2,
+        "x": 987,
+        "y": 475,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/puntos-6.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 13.4,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 14.38,
+        "dura": 3.2,
+        "x": 933,
+        "y": 475,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/puntos-7.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 13.4,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 14.46,
+        "dura": 3.2,
+        "x": 895,
+        "y": 513,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "1739 · NUEVA GRANADA",
+       "NUEVO VIRREINATO"
+      ],
+      "x": 1640,
+      "y": 243,
+      "w": 560,
+      "en": 2.0,
+      "size": 24,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 3.5
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "1776 · RÍO DE LA PLATA",
+       "NUEVO VIRREINATO"
+      ],
+      "x": 1640,
+      "y": 710,
+      "w": 560,
+      "en": 3.6,
+      "size": 24,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 5.1
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "1798 · CHILE",
+       "SE SEPARA DEL VIRREINATO"
+      ],
+      "x": 1640,
+      "y": 788,
+      "w": 560,
+      "en": 5.2,
+      "size": 24,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 7.7
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "1883 · TARAPACÁ, A CHILE",
+       "TRATADO DE ANCÓN"
+      ],
+      "x": 1640,
+      "y": 519,
+      "w": 560,
+      "en": 7.8,
+      "size": 24,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 9.1
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "1909 · TRATADO CON BRASIL",
+       "EL PURÚS Y EL YURÚA"
+      ],
+      "x": 1640,
+      "y": 386,
+      "w": 560,
+      "en": 9.2,
+      "size": 24,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 10.5
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "1922 · TRATADO CON COLOMBIA",
+       "ENTRE EL PUTUMAYO Y EL CAQUETÁ"
+      ],
+      "x": 1640,
+      "y": 302,
+      "w": 560,
+      "en": 10.6,
+      "size": 24,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 11.9
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "1929 · ARICA, A CHILE",
+       "TRATADO DE LIMA"
+      ],
+      "x": 1640,
+      "y": 494,
+      "w": 560,
+      "en": 12.0,
+      "size": 24,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 13.5
+     },
+     {
+      "tipo": "texto",
+      "texto": "EL VIRREINATO DEL PERÚ",
+      "x": 1640,
+      "y": 190,
+      "w": 560,
+      "en": 0.5,
+      "size": 24,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 1.9
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "LA REPÚBLICA",
+       "DESDE 1821"
+      ],
+      "x": 1640,
+      "y": 190,
+      "w": 560,
+      "en": 6.4,
+      "size": 24,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 7.8
+     },
+     {
+      "tipo": "texto",
+      "texto": "PRÓXIMO",
+      "x": 560,
+      "y": 430,
+      "w": 500,
+      "en": 2.5,
+      "size": 26,
+      "color": "ocre",
+      "fuente": "mono"
+     },
+     {
+      "tipo": "caja",
+      "x": 560,
+      "y": 462,
+      "w": 170,
+      "h": 2,
+      "color": "ocre",
+      "en": 2.6,
+      "entra": "izq",
+      "dura": 0.5
+     },
+     {
+      "tipo": "texto",
+      "texto": "1758",
+      "x": 560,
+      "y": 545,
+      "w": 500,
+      "en": 2.7,
+      "size": 120,
+      "color": "papel",
+      "fuente": "titulo"
+     },
+     {
+      "tipo": "texto",
+      "texto": "Huancavelica · La plata y el mercurio",
+      "x": 560,
+      "y": 640,
+      "w": 700,
+      "en": 2.9,
+      "size": 38,
+      "color": "papel",
+      "fuente": "libro"
+     }
+    ],
+    "camara": [],
+    "fondo": "#1c1b19",
+    "riel": {
+     "linea": {
+      "desde": 1740,
+      "hasta": 2015,
+      "px_por_ano": 100,
+      "tramos": [
+       {
+        "id": "t1",
+        "desde": 1750,
+        "hasta": 1820,
+        "titulo": "I · La plata y el mercurio"
+       },
+       {
+        "id": "t2",
+        "desde": 1821,
+        "hasta": 1849,
+        "titulo": "II · El botín de la independencia"
+       },
+       {
+        "id": "t3",
+        "desde": 1849,
+        "hasta": 1859,
+        "titulo": "III · El guano"
+       },
+       {
+        "id": "t4",
+        "desde": 1860,
+        "hasta": 1879,
+        "titulo": "IV · El guano monopolizado y las obras"
+       },
+       {
+        "id": "t5",
+        "desde": 1879,
+        "hasta": 1884,
+        "titulo": "V · La guerra perdida"
+       },
+       {
+        "id": "t6",
+        "desde": 1884,
+        "hasta": 1895,
+        "titulo": "VI · Los ferrocarriles por la deuda"
+       },
+       {
+        "id": "t7",
+        "desde": 1895,
+        "hasta": 1931,
+        "titulo": "VII · Los empréstitos de la modernización"
+       },
+       {
+        "id": "t8",
+        "desde": 1931,
+        "hasta": 1963,
+        "titulo": "VIII · Los pactos secretos"
+       },
+       {
+        "id": "t9",
+        "desde": 1963,
+        "hasta": 1990,
+        "titulo": "IX · El contrabando y las empresas del Estado"
+       },
+       {
+        "id": "t10",
+        "desde": 1990,
+        "hasta": 2000,
+        "titulo": "X · El Estado capturado"
+       },
+       {
+        "id": "ep",
+        "desde": 2000,
+        "hasta": 2012,
+        "titulo": "Epílogo"
+       }
+      ],
+      "hitos": [
+       {
+        "id": "h-cuenta",
+        "fecha": "1820",
+        "hasta": 2000,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "Desde mil ochocientos veinte",
+        "fuente": "Q., apéndice, p. 554",
+        "rotulo": "LA CUENTA · 1820–2000"
+       },
+       {
+        "id": "h-colonia",
+        "fecha": "1750",
+        "hasta": 1820,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "viene desde la colonia",
+        "fuente": "Q., cap. 1",
+        "rotulo": "COLONIA"
+       },
+       {
+        "id": "h-ny",
+        "fecha": "2012",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nueva York",
+        "fuente": "Q., prólogo, p. 21; nota de los editores",
+        "rotulo": "NUEVA YORK"
+       },
+       {
+        "id": "h-muere",
+        "fecha": "2013-01",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Murió en enero de dos mil trece",
+        "fuente": "Histórica XXXVII.1, p. 158",
+        "rotulo": "ENERO DE 2013"
+       },
+       {
+        "id": "h-libro",
+        "fecha": "2013-05",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "El libro salió en mayo",
+        "fuente": "créditos: «Primera edición: Lima, mayo de 2013»",
+        "rotulo": "MAYO DE 2013"
+       },
+       {
+        "id": "h-nace",
+        "fecha": "1956",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nació en Lima, en mil novecientos cincuenta y seis",
+        "fuente": "Q., prólogo, p. 15",
+        "rotulo": "LIMA · 1956"
+       }
+      ]
+     },
+     "en": 0.2,
+     "cursor": {
+      "ano": 1740,
+      "mueve": [
+       {
+        "en": 3.3,
+        "dura": 0.9,
+        "ano": 1776,
+        "peso": "solemne"
+       },
+       {
+        "en": 4.9,
+        "dura": 0.9,
+        "ano": 1798,
+        "peso": "solemne"
+       },
+       {
+        "en": 7.5,
+        "dura": 0.9,
+        "ano": 1883,
+        "peso": "solemne"
+       },
+       {
+        "en": 8.9,
+        "dura": 0.9,
+        "ano": 1909,
+        "peso": "solemne"
+       },
+       {
+        "en": 10.3,
+        "dura": 0.9,
+        "ano": 1922,
+        "peso": "solemne"
+       },
+       {
+        "en": 11.7,
+        "dura": 0.9,
+        "ano": 1929,
+        "peso": "solemne"
+       }
+      ]
+     },
+     "rotulos": [],
+     "memoria": {
+      "marcas": [],
+      "cuentas": []
+     },
+     "tenue": [],
+     "oculto": []
     }
    },
    "audio": {
@@ -6684,13 +7617,7 @@
      }
     ]
    },
-   "camara": [
-    {
-     "beat": "tarjeta",
-     "movimiento": "se acerca muy despacio a la tarjeta del próximo episodio (5 % en 13 s)",
-     "motivo": "la música se queda sobre el final (revisión del director): el plano respira mientras se asienta la tristeza, sin congelarse"
-    }
-   ],
+   "camara": [],
    "estado_musica": "protagonista: el tema del canal entra con el negro (tras 0,5 s de silencio propio del archivo), se oye la quena al callar la voz y llega a su acorde final sobre la tarjeta"
   }
  ]

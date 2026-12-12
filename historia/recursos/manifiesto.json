@@ -7631,6 +7631,131 @@
       "bytes": 18074849,
       "subido": "2026-12-08"
     },
+    "public/videos/001-el-hombre/imagenes/mapa/arica-roja.svg": {
+      "sha256": "0a26fe3464d0340b7a9fb76d10dafbf0482741af8ae836a79ba38419ebd88602",
+      "bytes": 760,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/arica.svg": {
+      "sha256": "4ebb9bc93978230e355c8c9071ea99781f8a395b03e3a920555cf4aba2dabac1",
+      "bytes": 760,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/brasil-1909-roja.svg": {
+      "sha256": "6750cd697d1c88184f9b30f3b2e7132a51014f22fa15ecd9e00aa18c15bb52c8",
+      "bytes": 1267,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/brasil-1909.svg": {
+      "sha256": "14a07330ef653a2fdfe29963bc27f9565b377a03740bc580e8f7ad4d3b1d050a",
+      "bytes": 1267,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/chile-roja.svg": {
+      "sha256": "807641ff8bfc9993155469a3ef9bdc7a3d35e1fcf42578b0134901e7319c1ecf",
+      "bytes": 24708,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/chile.svg": {
+      "sha256": "0200541e42d4b829851e3cfd7ec9eb815a003f8944dd0c53622d93878252db46",
+      "bytes": 24708,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/colombia-1922-roja.svg": {
+      "sha256": "ceee3e52f6f59e9d65dd78200e779a6956e9bde09b1f6ba755dcd1018f3d2224",
+      "bytes": 1982,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/colombia-1922.svg": {
+      "sha256": "102b6a1e95e12d5d1c82277ecf986007297884f0541c11a2caab1bd477d2c470",
+      "bytes": 1982,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/mapa.json": {
+      "sha256": "0966014da6679f08ba225c2a41f1dc5c0466b935e423f7973f25292ae4a34d4a",
+      "bytes": 954,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/nueva-granada-roja.svg": {
+      "sha256": "e64e0ba12f954003ec3ed744d7702e534ec89b0e206fd222c2b6260b15ce5974",
+      "bytes": 13473,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/nueva-granada.svg": {
+      "sha256": "d5e762d67d3b0eeafa9032ea492889d2ef6fa37a639ca1999817e81e109d854f",
+      "bytes": 13473,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/peru.svg": {
+      "sha256": "c3d692996b973a3e379e98cb35d226bf33574735a21561aeeecde5fddf247469",
+      "bytes": 7737,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/puntos-0.svg": {
+      "sha256": "6a9700051cd8a550686b189ed2547713b8a2db1df83351188e4a403d615d89b9",
+      "bytes": 811,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/puntos-1.svg": {
+      "sha256": "c9197cd4cbfd679e07b997be24f11e6ee6cc0f0a6b185253643dddfcf41b01af",
+      "bytes": 1747,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/puntos-2.svg": {
+      "sha256": "c58d207e1b1421eb41f6f8b81258b7d16c4517937f6bfc64259d4af7548f73d9",
+      "bytes": 4277,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/puntos-3.svg": {
+      "sha256": "45ef1ab606d957571804763731f9c2ead1c0cc77d1e89dc0fd87a86fb8d157a1",
+      "bytes": 1417,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/puntos-4.svg": {
+      "sha256": "881db350ae66740127b73d56b77474e9d8fedad48aaaf37b6d168685b531691a",
+      "bytes": 207,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/puntos-5.svg": {
+      "sha256": "e9a2344ca6904bcbaa401a0293c9ce362dbcc70cea29a072ac57b8b9c68b73cd",
+      "bytes": 1692,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/puntos-6.svg": {
+      "sha256": "8b0f43beed8abef4403ab3a97c43da6f547baa2c7d55bf2992bed82c6d4d5305",
+      "bytes": 3119,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/puntos-7.svg": {
+      "sha256": "1b11f4c2249ce809ba460b554ed2c1866be6deb94496264eafcc6f27c672bb2d",
+      "bytes": 1785,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/rio-de-la-plata-roja.svg": {
+      "sha256": "e91b76436b6d225e0829495f7ea79d1e25be99f4071caa677d49748c9b925167",
+      "bytes": 18517,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/rio-de-la-plata.svg": {
+      "sha256": "cccee2b23441181a7c99ea10e5c18d76b9cfd84bd12bf0a81d5e2620fde1ec3f",
+      "bytes": 18517,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/tarapaca-roja.svg": {
+      "sha256": "5343d5d4ad9d427b0d9dd09e563446482debabb4bcd445339ebcf5c236b9d9a1",
+      "bytes": 916,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/tarapaca.svg": {
+      "sha256": "e9c14c286c449101aa90797f056707f0b7107917db1559d266e22035c0a246c0",
+      "bytes": 916,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/vecinos.svg": {
+      "sha256": "205f6c0dcddd33ed07884bdb659ef196233fae94489338eede46378ee1303f8a",
+      "bytes": 22389,
+      "subido": "2026-12-12"
+    },
     "public/videos/001-el-hombre/imagenes/miniaturas/hf-a-monedas-v2.png": {
       "sha256": "72f4d37d63afe70baa31762acf44f76954f46f602b3076d3343f69aec6522537",
       "bytes": 1685339,

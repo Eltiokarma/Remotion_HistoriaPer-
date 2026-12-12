@@ -446,3 +446,24 @@ Dura 4,4 s (9,32 → 13,70) y la voz no se movió. Render: `historia/out/prologo
 reajustados: hacia el cielo 2,5 s y, 1,35 s después de arrancar, hacia Nueva York 3,0 s. Sobre el cielo la cámara pasa a unos
 17 px por cuadro (era 13: un 31 % más rápido) y el cielo ocupa unos 29 cuadros (eran 38); sigue sin detenerse. Llega a Nueva
 York en 13,67 s y la voz no se movió. Render: `historia/out/prologo-costuras/v13f-s06-270-450.mp4`.
+
+## v14 — Pedido del 2026-12-12 (aprobado: «Sí, con tus tres»)
+
+| Minuto | Pedido | Qué se hizo |
+|---|---|---|
+| 3:00–3:25 | Alguien mira por una puerta a Quiroz joven estudiando, con «1980» | s05 cuadro a cuadro (fal nano-banana, cada cuadro editado del anterior): pasillo → puerta → sala; el joven nunca muestra el rostro; cartel «1980» arriba a la derecha (fecha de la tesis) |
+| 3:25–3:47 | El libro en primer plano: cuentas y Torrico sellando | Libro abierto: guano, lujos (tachado), cuentas, Torrico; grabado y sellos; manos con notas; la tesis. Torrico es caricatura nueva inspirada en Quiroz p. 159, fig. 3 |
+| 3:58 | Mejorar la transición | Ya rehecha en v13f |
+| 4:05–4:11 | Medallón de Klein | Sigue en silueta: no hay foto con licencia libre |
+| Todo | Timeline y carteles en vez del texto tipeado abajo a la izquierda | Riel de años arriba en s03, s05, s06, s07, s08, s09 y s10; las fichas y tiras pasan a carteles fijos sobre la rejilla de tercios; las citas y pies siguen como rótulos |
+| 5:14–5:30 | Sin biblioteca; madera y timeline | s07 sobre la madera, con riel 1995 → 2000 |
+| 6:28–6:55 | Foto en el timeline y cámara 3D a la madera | La cuenta entra como fotografía con borde de papel, gira y la cámara baja a la mesa |
+| 6:55 | Cartel adelantado, precedido de «Quiroz calcula cuánto se robaron» | Hecho |
+| 7:08 | Transición en el timeline hacia 2013 | El riel viaja 2000 → 2013 («PRÓLOGO · 2013») |
+| 7:20–7:36 | Foto real de Huancavelica | **Pendiente**: el grabado de Herndon (1854, dominio público) no se pudo bajar de Wikimedia desde la sesión |
+| 7:36 | «intentó acabar con la corrupción y perdió» | Hecho (ElevenLabs) |
+| 7:39–7:58 | Mapa del Virreinato que se parte hasta quedar en puntitos | s10 nuevo, Natural Earth (dominio público): ocre lo que queda, rojo apagado lo que se pierde, con fecha y cartel por pérdida; dos etapas («EL VIRREINATO DEL PERÚ», «LA REPÚBLICA · DESDE 1821»); al final, puntitos y la tarjeta del próximo episodio |
+
+**Reglas que se rompen a pedido:** s10 reemplaza el cierre con pruebas de imprenta (§1.3) y las fichas a máquina pasan a carteles.
+**Cautelas:** 1739 queda [VERIFICAR]; los tratados de 1909 y 1922 se rotulan «TRATADO CON…» porque su lectura se discute. Fuentes en `fuentes.md`.
+**Gasto:** 13 imágenes ≈ $0,52; acumulado ≈ $2,23 de $7.
