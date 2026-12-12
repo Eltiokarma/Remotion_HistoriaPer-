@@ -16,7 +16,7 @@ import { FlechaFlujo } from '../../../tinta/Flechas';
 import { FONDO3 } from '../Lima';
 import { armar, medidaRotulo, Plana, Rotulo3 } from '../elenco3';
 import type { Pt } from '../mundo3';
-import { entrePoses2, filaTributarios, rigDe2, type Tipo2 } from '../personajes2/elenco';
+import { filaTributarios, rigDe2, type Tipo2 } from '../personajes2/elenco';
 import { mezclaRig, SUELO, type Figura2, type Rig } from '../personajes2/figura';
 import { libro2, padron2 } from '../personajes2/objetos2';
 import { FiguraPlana } from '../personajes2/Personaje2';
@@ -234,18 +234,20 @@ const S4 = 1.42 * UNO.escala;
 const C4 = { x: 660, y: cuelloDe(SUELO4, S4), s: S4, mira: -1 as const };
 const T4 = armar('tributario', rigNoPuede(1), { entero: true, ...UNO.opciones }, C4);
 const R4: React.FC<{ f: number }> = ({ f }) => {
-  // el látigo entra en alto desde arriba a la izquierda (la mano del corregidor queda fuera de cuadro) y se sostiene sobre él
+  // el látigo entra en alto desde la izquierda: la manga negra y el puño del corregidor asoman por el borde (su cuerpo queda
+  // fuera de cuadro), el mango apunta arriba y la tralla se arquea y cuelga en el aire, lejos de la persona
   const entra = tramo(f, PLANOS78.R4[0], 8, 'natural');
   // «fuerza»: la punta baja de golpe al suelo delante de sus pies (tenso 5 c), sin tocarlo; y vuelve a quedar en alto
   const golpe = tramo(f, BR.fuerza - 5, 5, 'tenso');
   const vuelve = tramo(f, BR.fuerza + 8, 14, 'pesado');
-  const tocar: Pt = { x: C4.x - 190, y: SUELO4 + 2 };
-  const fuera: Cubica = [{ x: -120, y: -60 }, { x: 60, y: -260 }, { x: 260, y: -200 }, { x: 300, y: -120 }];
-  const alto: Cubica = [{ x: -40, y: 380 }, { x: 200, y: 120 }, { x: 430, y: 220 }, { x: 440, y: 560 }];
-  const suelo: Cubica = [{ x: -40, y: 380 }, { x: 260, y: 300 }, { x: 330, y: 1300 }, tocar];
-  let tr = mixCub(fuera, alto, entra);
-  const enGolpe = golpe * (1 - vuelve);
-  if (enGolpe > 0) tr = mixCub(alto, suelo, enGolpe);
+  const dx = mix(-260, 0, entra);
+  const puño: Pt = { x: 96 + dx, y: 600 };
+  const angM = mix(-62, -48, golpe * (1 - vuelve));
+  const tip = puntaMango(puño, angM, 80, 1.5);
+  const tocar: Pt = { x: C4.x - 400, y: SUELO4 + 2 };
+  const alto: Cubica = [tip, { x: tip.x + 150, y: tip.y - 260 }, { x: tip.x + 430, y: tip.y - 170 }, { x: tip.x + 330, y: tip.y + 170 }];
+  const suelo: Cubica = [tip, { x: tip.x + 150, y: tip.y - 140 }, { x: tip.x + 160, y: tip.y + 600 }, tocar];
+  const tr = mixCub(alto, suelo, golpe * (1 - vuelve));
   // el tributo: la cinta sale de sus manos vacías hacia el corregidor DESPUÉS de la amenaza (desde «fuerza» + 6, pesado 14)
   const pm: Pt = { x: (T4.anclas.palmaD.x + T4.anclas.palmaI.x) / 2, y: (T4.anclas.palmaD.y + T4.anclas.palmaI.y) / 2 + 40 };
   const hacia: Pt = { x: -40, y: 1250 };
@@ -256,9 +258,17 @@ const R4: React.FC<{ f: number }> = ({ f }) => {
         <Con d={R(-20, 1240, 1120, 700)} fill={FONDO3.campo} linea={FONDO3.lineaMedia} ancho={3} />
       </Fondo>
       <ellipse cx={C4.x} cy={SUELO4 + 6} rx={150} ry={16} fill={TINTA.tinta} opacity={0.12} />
+      {/* detrás de la persona: el látigo nunca pasa por encima de ella */}
+      {entra > 0.002 ? (
+        <g>
+          <Tralla c={tr} w0={20} w1={6} />
+          <line x1={puño.x - 260} y1={puño.y + 150} x2={puño.x - 20} y2={puño.y + 14} stroke={TINTA.tinta} strokeWidth={84} strokeLinecap="round" />
+          <Mango g={puño} ang={angM} largo={80} s={1.5} />
+          <circle cx={puño.x} cy={puño.y} r={34} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={6} />
+        </g>
+      ) : null}
       <Plana id="v3e-r4-t" fig={T4.fig} c={C4} />
       <FlechaFlujo id="v3e-r4-lleno" desde={pm} hasta={hacia} sagita={60} k={tramo(f, BR.fuerza + 6, 14, 'pesado')} {...CINTA} anchoCinta={16} />
-      {entra > 0.002 ? <Tralla c={tr} w0={22} w1={6} /> : null}
     </g>
   );
 };
