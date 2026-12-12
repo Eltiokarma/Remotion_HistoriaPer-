@@ -531,3 +531,8 @@ Karma dictó el remate. Se usa su texto; el Escribano solo tocó norma y ritmo:
 - «Y luego, el de virrey»: el nombramiento como virrey a cambio de los 250 000 pesos (TEMPUS p. 59; Quiroz p. 71, n. 25).
 - «por tan solo» es ironía de Karma sobre la cifra; no afirma nada nuevo.
 - La duración baja unos 3–4 s respecto de §10: el short queda en unos 2:39–2:43 (estimado, sin voz).
+
+## 12. Aprobación de Karma (2026-12-12)
+
+Karma aprobó el guion completo: «Adelante, vamos así. Con 2.40 y el pueblo vencido en la conquista». Queda la opción A del
+tributo (Quiroz p. 75, «indios vencidos») y una duración estimada de unos 2:40. Siguiente paso: generar la voz.
