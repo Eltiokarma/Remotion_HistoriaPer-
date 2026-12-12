@@ -83,7 +83,8 @@ def celdas_puente(grupos, puentes):
         # salvo París → Nueva York: ahí el puente es cielo y Nueva York empieza con edificios; el fundido ancho de v9 se lee como
         # bruma y el corte quedaba como una pared (comparado cuadro a cuadro, 2026-12-12)
         # biblioteca → mar, de v12 (diseno/biblioteca_mar_v12.py): el balcón termina en un pilar que tapa la junta de horizontes
-        v = V9 if src == "puente-paris-ny-cielo.png" else H + ("v12/" if src == "puente-biblioteca-mar.png" else "v11/")
+        # París → Nueva York, de v13 (diseno/paris_ny_v13.py): sin fundidos; la fachada de París y el árbol de Nueva York tapan
+        v = H + "v13/" if src == "puente-paris-ny-cielo.png" else H + ("v12/" if src == "puente-biblioteca-mar.png" else "v11/")
         out.append(img(v + src, 960 + S2 * k + CELDA, 540, 2600, round(en, 2), sombra=False, entra="aparece", dura=0.35, sale=round(sale, 2)))
     return out
 
@@ -312,6 +313,10 @@ capas2 = (mover(g2a, 0) + mover(g2b, PIS_X) + mover(g2c, ARC_X)
                  dura=d, sale=round(sa, 2), apaga=NIVEL_LIMA) for f, x, en, d, sa in PUENTES]
           + [img(V11 + "puente-piscina-archivo.png", 960 + PIS_X + CELDA, 540, 2600, round(ARC0 - 0.05, 2), sombra=False, entra="aparece", dura=0.35,
                  sale=round(ARC0 + ARCD, 2), apaga=NIVEL_LIMA)])
+# v13 (2026-12-12, Gerson: «Sí, tápalas a mano»): una columna de concreto en primer plano tapa la junta Costa Verde → piscina
+# (mundo x ≈ 5435), con el concreto del muro de la piscina (diseno/costa_piscina_v13.py); como el pilar de s05, sin créditos
+capas2.append(img(H + "v13/columna-costa-piscina.png", 5432, 540, 150, round(P0, 2), sombra=False, entra="aparece", dura=0.35,
+                  sale=round(P1, 2), apaga=NIVEL_LIMA))
 assert ARC0 - P1 - 0.3 > 0.4, f"no queda respiro en la piscina: {ARC0 - P1:.2f} s"
 s02 = {"capas": capas2,
        "inicio": {"x": round(CX0, 1), "y": round(CY0, 1), "escala": E0},
@@ -528,7 +533,8 @@ s = "s06"
 ny, kl, reg = W(s, 2, "nueva york"), W(s, 3, "herbert"), V.f(s, 5)["desde"] - 0.25
 max_en = W(s, 10)
 # París y Nueva York como eran en 1980 (Gerson, 2026-12-08): la Torre Eiffel y el Sacré-Cœur; las Torres Gemelas y los taxis Checker
-g6a = [fondo(V9 + "paris-1980.png", nivel=0.85, w=2000),
+# París de v13 (diseno/paris_ny_v13.py): el último edificio de la calle sube un piso y tapa la junta con el puente
+g6a = [fondo(H + "v13/paris-1980.png", nivel=0.85, w=2000),
        txt(["SUS PROFESORES", "SE FORMARON EN PARÍS"], 719, 316, 600, W(s, 1, "profesores"), 28, "papel", "mono", respaldo=True)]
 g6b = [fondo(V9 + "ny-1980.png", nivel=0.85, w=2000),
        # entra cuando la cámara ya llegó (ny + 1,7): durante el paneo nada más se mueve (§4)
@@ -539,6 +545,10 @@ s06_main = {"obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24}, "gi
             "camara": [cam(0.3, 0, 9.0, 1000, 500, 1.14, "solemne"), cam(ny - 0.7, 2, 2.4), cam(ny + 1.8, 2, 7.8, 960, 560, 1.12, "solemne")],
             "rotulos": [rot(W(s, 0, "comienzos"), "ficha", "COMIENZOS DE LOS AÑOS OCHENTA", 110, 110, hasta=ny - 0.4),
                         rot(W(s, 4, "cuantitativa"), "tira", ["HISTORIA CUANTITATIVA", "EL PASADO CON NÚMEROS"], 110, 110, hasta=reg)]}
+# v13 (2026-12-12, Gerson: «Sí, tápalas a mano»): el árbol de otoño del borde de Nueva York, al frente del puente de cielo
+# (diseno/paris_ny_v13.py); el puente termina detrás de su tronco. Solo durante el paneo: en reposo queda fuera del cuadro
+s06_main["capas"].append(img(H + "v13/arbol-ny-primer-plano.png", 4213.0, 540, 833.3, round(ny - 0.75, 2), sombra=False, entra="aparece",
+                             dura=0.35, sale=round(ny + 1.7, 2), apaga=[{"en": 0, "nivel": 0.85, "dura": 0.01}]))
 g6c = [mesa(),
        libro("deuda", 560, 560, 320, 0.2, ["LA DEUDA", "DEFRAUDADA"], "1987"),
        libro("banqueros", 900, 580, 300, 0.5, ["BANQUEROS", "EN CONFLICTO"], "1989", rot=4),

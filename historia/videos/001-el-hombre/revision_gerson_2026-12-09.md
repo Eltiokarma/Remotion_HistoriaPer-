@@ -397,3 +397,26 @@ Kling y Happy Wan quedan descartados. Se vuelve a los pasos de v12 y se suman do
    - Siguen pendientes: la junta Costa Verde → piscina (s02) y los bordes borrosos del cielo París → Nueva York (s06).
 
 Gasto por tarifa: 17 × $0,0398 ≈ $0,68. Acumulado del video, sin verificar contra el cargo de fal: **≈ $1,71 de $7**.
+
+### Las dos juntas que faltaban, tapadas a mano (2026-12-12; Gerson: «Sí, tápalas a mano»)
+
+No se gastaron créditos. Igual que el pilar de s05, cada junta queda detrás de un objeto dibujado, hecho con lo que ya
+estaba en las imágenes:
+
+- **Costa Verde → piscina (s02).** Una columna de concreto en primer plano sobre la junta (mundo x ≈ 5432, 150 px de
+  ancho). Es el mismo concreto encofrado del muro de la piscina: la tira reflejada en altura, con juntas de vaciado, la
+  cara derecha en sombra y trazo en las aristas. Script: `diseno/costa_piscina_v13.py`; imagen:
+  `v13/columna-costa-piscina.png`.
+- **París → Nueva York (s06).** Script: `diseno/paris_ny_v13.py`.
+  - El puente de cielo ya no tapa nada que no sea cielo. El fundido queda solo entre cielo y cielo, donde no se ve.
+  - París llega nítida hasta su borde. Ahí el último edificio de la calle sube un piso (`v13/paris-1980.png`, solo esa
+    columna estirada, fuera del cuadro en reposo) y termina en una esquina contra el cielo.
+  - El Sacré-Cœur del puente se borró con su propio cielo, para que no haya dos.
+  - En Nueva York, el árbol de otoño de su borde pasa al frente (`v13/arbol-ny-primer-plano.png`):
+    - las hojas, recortadas por color, y el tronco por forma, prolongado hasta abajo y con trazo de tinta;
+    - hojas clonadas del mismo árbol, para que la copa no termine recta.
+  - El puente termina detrás del tronco. El avión sigue de largo detrás de las hojas. En sus últimos 500 px, el cielo del
+    puente se acerca al color del de Nueva York.
+
+Render para Gerson: `historia/out/prologo-costuras/tapadas-a-mano-v13.mp4` (15,1 s; s02 cuadros 150–480 y s06 300–420),
+fuera de git. Gasto de esta ronda: $0. Acumulado del video, sin verificar contra el cargo de fal: ≈ $1,71 de $7.

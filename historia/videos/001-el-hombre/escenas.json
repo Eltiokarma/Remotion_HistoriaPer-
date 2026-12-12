@@ -1852,6 +1852,25 @@
         "dura": 0.01
        }
       ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v13/columna-costa-piscina.png",
+      "x": 5432,
+      "y": 540,
+      "w": 150,
+      "en": 6.26,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.35,
+      "sale": 10.86,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ]
      }
     ],
     "inicio": {
@@ -3615,7 +3634,7 @@
     "capas": [
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v9/paris-1980.png",
+      "src": "imagenes/higgsfield/v13/paris-1980.png",
       "x": 960,
       "y": 540,
       "w": 2000,
@@ -3708,7 +3727,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v9/puente-paris-ny-cielo.png",
+      "src": "imagenes/higgsfield/v13/puente-paris-ny-cielo.png",
       "x": 2960,
       "y": 540,
       "w": 2600,
@@ -3717,6 +3736,25 @@
       "entra": "aparece",
       "dura": 0.35,
       "sale": 13.0
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v13/arbol-ny-primer-plano.png",
+      "x": 4213.0,
+      "y": 540,
+      "w": 833.3,
+      "en": 10.55,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.35,
+      "sale": 13.0,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.85,
+        "dura": 0.01
+       }
+      ]
      }
     ],
     "camara": [
