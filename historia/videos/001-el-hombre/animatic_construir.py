@@ -25,6 +25,10 @@ V = Voz(AQUI)
 W, FIN = V.W, V.FIN
 import expediente_lib as XL  # noqa: E402  (el lector de linea.json del motor del riel)
 import math  # noqa: E402
+
+# el giro de cámara en los paneos (Gerson, 2026-12-12: «como si la cámara girara sobre su eje»): ver `giro` en esquema.ts
+GIRO = {"max": 6, "v0": 60, "persp": 1660}
+
 H = "imagenes/higgsfield/"
 G3 = "videos/003-la-deuda-defraudada/imagenes/chatgpt/"
 H3 = "videos/003-la-deuda-defraudada/imagenes/higgsfield/"
@@ -314,7 +318,7 @@ s02 = {"capas": capas2,
        # el obturador (Gerson, 2026-12-12: «más frames»): el paneo a la piscina pasa por 124 px por cuadro y el del archivo por
        # 301; cada cuadro en movimiento se compone con submuestras intermedias: obturador de 90° (un cuarto del recorrido, para que
        # la ciudad se siga leyendo), una submuestra cada 3 px, hasta 24
-       "obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24},
+       "obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24}, "giro": GIRO,
        "camara": [dict(cam(Z0, 0, ZD, peso="solemne"), log=True),
                   cam(P0, 3, PD, peso="solemne"),
                   # en la piscina la cámara queda quieta: el rótulo del nadador entra con ella asentada (segunda opinión)
@@ -379,7 +383,7 @@ METAS = [round(560 + (FY - 560) * (i + 1) / 6) for i in range(5)]
 viaje = [cam(sale + 0.8 * i, 0, 3.5, 960, METAS[i], 1.08, "natural") for i in range(5)]
 s03 = {"capas": g3,
        # el viaje llega a ~31 px por cuadro: el mismo obturador que el paneo de s02
-       "obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24},
+       "obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24}, "giro": GIRO,
        "camara": [cam(W(s, 0), 0, round(sale - W(s, 0), 2), 980, 560, 1.08, "solemne"), *viaje,
                                 cam(sale + 4.0, 0, round(llega - sale - 4.0, 2), FX, FY, 1.4, "solemne")],
        "sfx": [{"en": en + 0.5, "nombre": "afiche", "volumen": 0.35} for _, _, _, en in AF] + [{"en": W(s, 4, "trotskista") + 0.5, "nombre": "hoja", "volumen": 0.3}],
@@ -500,7 +504,7 @@ g5c = [mesa(),
        # la tesis cae en la mesa libre (tercio derecho bajo), no sobre los lujos; su título de tres renglones más chico, para que quepa
        # en la etiqueta de la portada (Gerson, 2026-12-08: se salía y quedaba tachado por el borde)
        libro("tesis", 1000, 790, 280, tes - 0.3, ["LA CONSOLIDACIÓN", "DE LA DEUDA", "INTERNA PERUANA"], "TESIS · PUCP · 1980", entra="cae", escala_titulo=0.06)]
-s05 = {"obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24}, "capas": celdas_puente([g5a, g5b, g5c], [("puente-biblioteca-mar.png", W(s, 2) - 0.85, W(s, 2) + 1.0), ("puente-mar-mesa.png", luj - 0.85, luj + 1.0)]),
+s05 = {"obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24}, "giro": GIRO, "capas": celdas_puente([g5a, g5b, g5c], [("puente-biblioteca-mar.png", W(s, 2) - 0.85, W(s, 2) + 1.0), ("puente-mar-mesa.png", luj - 0.85, luj + 1.0)]),
        "camara": [cam(0.3, 0, 9.0, 1100, 520, 1.16, "solemne"), cam(W(s, 2) - 0.8, 2, 1.8, 960, 540, 1.0), cam(W(s, 2) + 1.1, 2, 7.9, 1060, 520, 1.25, "solemne"), cam(luj - 0.8, 4, 1.8)],
        "sfx": [{"en": peo + 0.1, "nombre": "lapiz", "volumen": 0.35}, {"en": W(s, 6, "inflado") + 2.2, "nombre": "golpe", "volumen": 0.3}, {"en": tes + 0.2, "nombre": "hoja", "volumen": 0.3}],
        "rotulos": [rot(W(s, 6, "enriquecieran"), "tira", "DEUDA INFLADA · M. CUETO, PRÓLOGO, P. 18", 110, 110, hasta=tes - 0.2)]}
@@ -517,7 +521,7 @@ g6b = [fondo(V9 + "ny-1980.png", nivel=0.85, w=2000),
        medallon(QUIROZ_B, 600, 700, 220, ny + 1.75, etiqueta=eti(["COLUMBIA UNIVERSITY", "NUEVA YORK"], ny + 2.15)),
        medallon(H3 + "medallon-silueta-anciano.png", 1300, 700, 200, kl, etiqueta=eti(["HERBERT S. KLEIN", "HISTORIADOR · LE OFRECE UNA BECA"], kl + 0.3)),
        ]
-s06_main = {"obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24}, "capas": celdas_puente([g6a, g6b], [("puente-paris-ny-cielo.png", ny - 0.75, ny + 1.7)]),
+s06_main = {"obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24}, "giro": GIRO, "capas": celdas_puente([g6a, g6b], [("puente-paris-ny-cielo.png", ny - 0.75, ny + 1.7)]),
             "camara": [cam(0.3, 0, 9.0, 1000, 500, 1.14, "solemne"), cam(ny - 0.7, 2, 2.4), cam(ny + 1.8, 2, 7.8, 960, 560, 1.12, "solemne")],
             "rotulos": [rot(W(s, 0, "comienzos"), "ficha", "COMIENZOS DE LOS AÑOS OCHENTA", 110, 110, hasta=ny - 0.4),
                         rot(W(s, 4, "cuantitativa"), "tira", ["HISTORIA CUANTITATIVA", "EL PASADO CON NÚMEROS"], 110, 110, hasta=reg)]}

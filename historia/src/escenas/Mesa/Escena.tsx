@@ -636,9 +636,21 @@ const Mundo: React.FC<{ props: P; video: EscenaProps<P>['video']; opaco?: boolea
   const { cx, cy, ce } = camaraEn(props, t);
   const mundo = [...props.capas.filter((c: C) => !c.fija && c.id === 'fondo'), ...props.capas.filter((c: C) => !c.fija && c.id !== 'fondo')];
   const g = props.grado;
+  // el giro: la velocidad del paneo en pantalla (px por cuadro, con signo) inclina el mundo hacia donde va la cámara
+  let giro = '';
+  if (props.giro) {
+    const b = camaraEn(props, t + 0.5 / fps), a = camaraEn(props, t - 0.5 / fps);
+    const v = (b.cx - a.cx) * ce;
+    const th = props.giro.max * Math.tanh(v / props.giro.v0);
+    if (Math.abs(th) > 0.01) {
+      const s = Math.sin((Math.abs(th) * Math.PI) / 180);
+      const tapa = 1 + 1.15 * s * (960 / props.giro.persp) + 0.6 * s * s;
+      giro = `perspective(${props.giro.persp}px) rotateY(${-th}deg) scale(${tapa})`;
+    }
+  }
   return (
     // opaco solo con el obturador: cada submuestra se suma a 1/n y tiene que tapar todo el cuadro
-    <AbsoluteFill style={{ backgroundColor: opaco ? colorDe(props.fondo, pal) : undefined, filter: `contrast(${g.contraste}) saturate(${g.saturacion}) brightness(${g.brillo})` }}>
+    <AbsoluteFill style={{ backgroundColor: opaco ? colorDe(props.fondo, pal) : undefined, filter: `contrast(${g.contraste}) saturate(${g.saturacion}) brightness(${g.brillo})`, transform: giro || undefined }}>
         {mundo.map((c: C, i: number) => {
           // un lugar que la cámara no ve no se dibuja (el corcho tiene decenas de piezas): mismo resultado, menos trabajo
           const lugar = 960 + 2000 * Math.round(((c.lugarX ?? c.x ?? 960) - 960) / 2000);

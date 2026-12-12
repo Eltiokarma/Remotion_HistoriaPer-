@@ -251,6 +251,14 @@ export const esquema = z.object({
    * hasta `max`. Con la cámara quieta no cambia nada. Opcional: sin él, la escena se dibuja como siempre.
    */
   obturador: z.object({ angulo: z.number().min(0).max(360).default(180), umbral: z.number().default(16), paso: z.number().positive().default(8), max: z.number().int().min(2).max(24).default(12) }).optional(),
+  /**
+   * Giro de la cámara sobre su eje en los paneos (Gerson, 2026-12-12: «como si la cámara se desplazara moviéndose o girando
+   * sobre su eje»). Mientras la cámara corre de lado, el mundo se inclina en perspectiva hacia donde va, como una cámara que
+   * gira para mirar: el ángulo crece con la velocidad del paneo (`v0` px por cuadro dan ~76 % de `max` grados) y vuelve a
+   * cero al llegar. `persp` es la distancia focal en px (1660 ≈ 60° de campo). Lo que el giro descubre en los bordes se tapa
+   * con un leve acercamiento. Con la cámara quieta no cambia nada.
+   */
+  giro: z.object({ max: z.number().min(0).max(20).default(6), v0: z.number().positive().default(60), persp: z.number().positive().default(1660) }).optional(),
   /** Encuadre inicial. */
   inicio: z.object({ x: z.number().default(960), y: z.number().default(540), escala: z.number().positive().default(1) }).default({ x: 960, y: 540, escala: 1 }),
   /**

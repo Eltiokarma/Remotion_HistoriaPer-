@@ -1865,6 +1865,11 @@
      "paso": 3,
      "max": 24
     },
+    "giro": {
+     "max": 6,
+     "v0": 60,
+     "persp": 1660
+    },
     "camara": [
      {
       "en": 4.11,
@@ -2316,6 +2321,11 @@
      "umbral": 16,
      "paso": 3,
      "max": 24
+    },
+    "giro": {
+     "max": 6,
+     "v0": 60,
+     "persp": 1660
     },
     "camara": [
      {
@@ -3000,6 +3010,11 @@
      "paso": 3,
      "max": 24
     },
+    "giro": {
+     "max": 6,
+     "v0": 60,
+     "persp": 1660
+    },
     "capas": [
      {
       "tipo": "imagen",
@@ -3552,6 +3567,11 @@
      "umbral": 16,
      "paso": 3,
      "max": 24
+    },
+    "giro": {
+     "max": 6,
+     "v0": 60,
+     "persp": 1660
     },
     "capas": [
      {
