@@ -25,15 +25,20 @@ export const PLANOS = {
   P7: [490, 544],
   /** «el virrey gobernaba en nombre del rey de España» */
   P8: [544, 628],
-  /** «Era un cargo que se podía conseguir de más de una forma» + pausa: las fichas */
-  P9: [628, 763],
+  /** «Era un cargo que se podía conseguir de más de una forma»: las fichas */
+  P9: [628, 714],
+  /** la pausa (23,80–25,42): las dos fichas de cerca, para leerlas (Karma: P9 duraba 4,5 s y quedaba quieto 2,1 s) */
+  P9b: [714, 763],
   /** «Debajo, en cada provincia»: plano general vertical */
   P10: [763, 845],
-  /** «mandaba un corregidor» */
-  P11: [845, 900],
+  /** «mandaba un corregidor. Era la autoridad» (b3b4: se alarga hasta «del», 30,22, para no cortar dentro de «autoridad») */
+  P11: [845, 907],
 } as const satisfies Record<string, readonly [number, number]>;
 export type IdPlano = keyof typeof PLANOS;
-export const FIN_PLANOS = 900;
+/** fin de los planos de 1–2 (desde aquí, `PlanosB3B4`) */
+export const FIN_B2 = 907;
+/** fin del montaje de planos: desde aquí, el mundo de la v3d sin cambios */
+export const FIN_PLANOS = 1800;
 
 export const planoEn = (f: number): IdPlano => {
   for (const [id, [a, b]] of Object.entries(PLANOS) as [IdPlano, readonly [number, number]][]) if (f >= a && f < b) return id;

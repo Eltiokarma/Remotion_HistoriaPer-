@@ -17,11 +17,12 @@ import { FONDO3, Lima, LimaFrente } from '../Lima';
 import { MapaVirreinato } from '../MapaVirreinato';
 import { MAPA } from '../beats';
 import { armar, Plana, Rotulo3 } from '../elenco3';
-import { HORQUETA, PUERTA, SITIAL as SITIAL_MUNDO, type Pt } from '../mundo3';
+import { HORQUETA, PUERTA, RAMALES, SITIAL as SITIAL_MUNDO, type Pt } from '../mundo3';
 import { bolsaPiezas, entrePoses2, rigDe2 } from '../personajes2/elenco';
 import { mano, cap, type Figura2, type P, type Pieza } from '../personajes2/figura';
 import { bolsaObj, corona2, sitial2 } from '../personajes2/objetos2';
 import { FiguraPlana } from '../personajes2/Personaje2';
+import { aD } from '../personajes/geometria';
 import { Con, FondoPlaza, FondoPueblo, FondoSalon, M, Pueblo, R } from './fondos';
 import { BE, PLANOS, planoEn } from './tiempos';
 
@@ -119,50 +120,66 @@ const Iris: React.FC<{ f: number; children: React.ReactNode }> = ({ f, children 
 };
 
 /* ═════════════════════ P2 · EL PRECIO ═════════════════════ */
+/*
+ * b3b4 (Karma: «la mano del precio es tosca»): la mano agarra la bolsa por el CUELLO con el puño del elenco (`agarra`: una masa
+ * con nudillos, tres líneas de dedos y el pulgar encima, el que se aprobó para la vara) y la da vuelta para vaciarla. Antes la
+ * bolsa iba sobre la palma abierta y la mano quedaba escondida detrás: se veían un pulgar y tres muñones. El giro se reparte
+ * entre el antebrazo (que sigue al puño) y la muñeca (≤ 50°): antes giraba solo la muñeca, 118°, con la manga quieta.
+ */
 /** escala de la mano y la bolsa en el detalle */
-const SB = 3.2;
-/** la muñeca: entra por la izquierda en arco hasta (70, 660) (sigue el gesto de tender la bolsa de P1) */
-const muneca = (f: number): Pt => {
+const SB = 2.9;
+/** giro máximo del puño al vaciar la bolsa (grados): la boca queda hacia abajo y un poco hacia el cojín */
+const GIRO_VUELCA = 150;
+/** el puño (centro del agarre): entra por la izquierda en arco y se detiene sobre la pila (sigue el gesto de tender la bolsa de P1) */
+const puno = (f: number): Pt => {
   const k = tramo(f, BE.manoEntra - 8, BE.manoDura + 8, 'pesado');
   const kv = tramo(f, BE.vuelca, BE.vuelcaDura, 'natural') - tramo(f, BE.vuelve, BE.vuelveDura, 'natural');
-  return { x: mix(-420, 170, k) + 30 * kv, y: mix(1100, 680, k) - 110 * Math.sin(Math.PI * k) - 20 * kv };
+  // al vaciar, el puño sube un poco (levanta la bolsa para darla vuelta) y se corre hacia el cojín
+  return { x: mix(-360, 360, k) + 60 * kv, y: mix(1260, 600, k) - 120 * Math.sin(Math.PI * k) - 90 * kv };
 };
-/** giro de la mano: se vuelca (+118°) y vuelve */
-const giroMano = (f: number) => 118 * tramo(f, BE.vuelca, BE.vuelcaDura, 'natural') - 118 * tramo(f, BE.vuelve, BE.vuelveDura, 'natural');
-/** en coordenadas locales de la mano (muñeca en 0, dedos hacia +x): la palma y la boca de la bolsa */
-const PALMA: P = [30, 0];
-const BOCA_L: P = [PALMA[0], PALMA[1] - 6 - 140];
+/** giro del puño: se vuelca y vuelve */
+const giroMano = (f: number) => GIRO_VUELCA * (tramo(f, BE.vuelca, BE.vuelcaDura, 'natural') - tramo(f, BE.vuelve, BE.vuelveDura, 'natural'));
+/** en coordenadas locales del puño (centro del agarre en 0, dedos hacia +x, el cuello de la bolsa vertical): la muñeca y la boca */
+const MUNECA_L: P = [-24, 0];
+const BOCA_L: P = [0, -40];
 const aMundo = (p: P, w: Pt, g: number): Pt => {
   const a = (g * Math.PI) / 180, c = Math.cos(a), s = Math.sin(a);
   return { x: w.x + SB * (p[0] * c - p[1] * s), y: w.y + SB * (p[0] * s + p[1] * c) };
 };
+/** el antebrazo acompaña el giro: de abajo a la izquierda (−40°) hacia la izquierda (+57°); la muñeca dobla como mucho 53° */
+const antebrazo = (g: number) => -40 + 0.65 * g;
 
 const ManoBolsa: React.FC<{ f: number }> = ({ f }) => {
-  const w = muneca(f);
+  const F = puno(f);
   const g = giroMano(f);
-  // la bolsa: abierta y llena hasta que se vuelca; las monedas salen por la boca (ya no se dibujan dentro); se desinfla; al
-  // volver queda cerrada y aplastada
+  // la bolsa: llena y cerrada al entrar; se abre al darla vuelta; las monedas salen por la boca (ya no se dibujan dentro); se
+  // desinfla y, al volver, cuelga del puño vacía, cerrada y aplastada (como en P4)
   const kSale = tramo(f, BE.monedas - 2, SALIDA[SALIDA.length - 1] - BE.monedas + 4, 'natural');
-  const abre = f < BE.monedas - 2 ? 1 : mix(0.4, 0, tramo(f, BE.vuelve, BE.vuelveDura, 'natural'));
+  const abre = f < BE.monedas - 2 ? tramo(f, BE.vuelca + 2, 8, 'natural') : mix(0.5, 0, tramo(f, BE.vuelve, BE.vuelveDura, 'natural'));
   const lleno = 1 - kSale;
-  const b = bolsaPiezas([PALMA[0], PALMA[1] - 6], abre, lleno, false);
-  const m = mano('v3e-mano', [6, 0], -6, -1, 'abierta');
+  // el cuello (cordón, y ≈ −116 de la bolsa) pasa por el puño
+  const b = bolsaPiezas([0, 112], abre, lleno, false);
+  const m = mano('v3e-mano', MUNECA_L, 0, -1, 'agarra');
   const sin = m.slice(0, -1), pulgar = m.slice(-1);
-  // la manga va en el mundo, desde abajo a la izquierda hasta la muñeca: al volcar solo gira la mano (no el brazo)
-  const codo: Pt = { x: -300, y: 1240 };
-  const lx = (codo.x - w.x) / SB, ly = (codo.y - w.y) / SB;
+  // la manga (luz) y el puño de la camisa (tinta), del codo a la muñeca, en el mundo
+  const W = aMundo(MUNECA_L, F, g);
+  const fa = (antebrazo(g) * Math.PI) / 180;
+  const L = 116 * SB;
+  const codo: Pt = { x: W.x - L * Math.cos(fa), y: W.y - L * Math.sin(fa) };
+  const lx = (codo.x - W.x) / SB, ly = (codo.y - W.y) / SB;
   const largo = Math.hypot(lx, ly);
+  const u: P = [lx / largo, ly / largo];
   const manga: Pieza[] = [
-    { nombre: 'manga', valor: 'luz', formas: [cap([lx, ly], 30, [0, 0], 23)] },
-    { nombre: 'puño', valor: 'tinta', formas: [cap([(lx / largo) * 16, (ly / largo) * 16], 19, [0, 0], 18)] },
+    { nombre: 'manga', valor: 'luz', formas: [cap([lx * 1.4, ly * 1.4], 25, [u[0] * 8, u[1] * 8], 19)] },
+    { nombre: 'puño-camisa', valor: 'tinta', formas: [cap([u[0] * 14, u[1] * 14], 19, [-u[0] * 4, -u[1] * 4], 17)] },
   ];
-  const fig: Figura2 = { piezas: [...sin, ...b.atras, ...b.cuerpo, ...pulgar], anclas: {} };
+  const fig: Figura2 = { piezas: [...b.atras, ...b.cuerpo, ...sin, ...pulgar], anclas: {} };
   return (
     <g>
-      <g transform={`translate(${w.x.toFixed(2)} ${w.y.toFixed(2)}) scale(${SB})`}>
+      <g transform={`translate(${W.x.toFixed(2)} ${W.y.toFixed(2)}) scale(${SB})`}>
         <FiguraPlana fig={{ piezas: manga, anclas: {} }} />
       </g>
-      <g transform={`translate(${w.x.toFixed(2)} ${w.y.toFixed(2)}) rotate(${g.toFixed(3)}) scale(${SB})`}>
+      <g transform={`translate(${F.x.toFixed(2)} ${F.y.toFixed(2)}) rotate(${g.toFixed(3)}) scale(${SB})`}>
         <FiguraPlana fig={fig} />
       </g>
     </g>
@@ -187,7 +204,7 @@ const P2: React.FC<{ f: number }> = ({ f }) => {
         const t0 = SALIDA[i];
         if (f < t0) return null;
         const k = tramo(f, t0, CAIDA, 'tenso');
-        const boca = aMundo(BOCA_L, muneca(t0), giroMano(t0));
+        const boca = aMundo(BOCA_L, puno(t0), giroMano(t0));
         const x = mix(boca.x, p.x, k);
         const y = mix(boca.y, p.y, k) - 30 * Math.sin(Math.PI * k) * (i % 2 ? 1 : -0.4);
         const llega = t0 + CAIDA;
@@ -248,6 +265,21 @@ const P4: React.FC<{ f: number }> = ({ f }) => {
 /* ═════════════════════ P5 · «esperaba recuperar esa plata, y más» ═════════════════════ */
 const C5 = { x: 400, y: 1130, s: 2.3 };
 const BOLSA_ESPERA = bolsaObj('llena');
+/** el cuerpo y el cordón de la bolsa esperada, como trazados (sin rellenos ni líneas interiores) */
+const BOLSA_ESPERA_D = BOLSA_ESPERA.piezas.filter((p) => p.formas.length).map((p) => p.formas.map((fo) => aD(fo)).join(''));
+/**
+ * La bolsa que espera recuperar (plan A10, pedido de Karma): SOLO el contorno, discontinuo, sin relleno. Antes salía con
+ * `apagado` (contorno punteado + relleno del color del muro) y se leía como otra bolsa, más oscura. Ahora es un hueco con forma
+ * de bolsa: lo que todavía no tiene. Un velo de luz muy tenue la separa del muro; el trazo se dibuja con `k`.
+ */
+const BolsaPunteada: React.FC<{ x: number; y: number; s: number; k: number }> = ({ x, y, s, k }) => (
+  <g transform={`translate(${x.toFixed(2)} ${y.toFixed(2)}) scale(${s.toFixed(4)})`} strokeLinecap="round" strokeLinejoin="round">
+    <path d={BOLSA_ESPERA_D[0]} fill={TINTA.luz} opacity={0.22 * k} />
+    {BOLSA_ESPERA_D.map((d, i) => (
+      <path key={i} d={d} fill="none" stroke={TINTA.tinta} strokeWidth={9 / s} strokeDasharray={`${20 / s} ${15 / s}`} opacity={k} />
+    ))}
+  </g>
+);
 const P5: React.FC<{ f: number }> = ({ f }) => {
   const t = f / FPS;
   const kEsp = tramo(f, BE.espera, 14, 'natural');
@@ -263,7 +295,7 @@ const P5: React.FC<{ f: number }> = ({ f }) => {
     <g>
       <Fondo><FondoPlaza portada={1010} e={1.6} piso={1780} /></Fondo>
       <Plana id="v3e-com5" fig={a.fig} c={C5} />
-      {f >= BE.recuperar ? <Obj fig={BOLSA_ESPERA} x={x} y={y} s={sb} apagado fondo={FONDO3.palacio} op={clamp(kBaja * 3)} /> : null}
+      {f >= BE.recuperar ? <BolsaPunteada x={x} y={y} s={sb} k={clamp(kBaja * 4)} /> : null}
     </g>
   );
 };
@@ -322,8 +354,15 @@ const P6: React.FC<{ f: number }> = ({ f }) => {
 const E7 = { cx: 600, cy: 560, s: 1.5 };
 const aP7 = (p: Pt): Pt => ({ x: (p.x - E7.cx) * E7.s + 540, y: (p.y - E7.cy) * E7.s + 940 });
 const P7: React.FC<{ f: number }> = ({ f }) => {
-  const k = tramo(f, BE.arriba, 26, 'pesado');
+  // b3b4 (Karma: «Lima casi no se mueve»): la plata de los tres pueblos baja por sus ramales a la horqueta (es la del tríptico
+  // de P6), sube junta por la puerta al palacio y, cuando llega, las ventanas del palacio se encienden una por una: la plata
+  // de abajo es lo que ilumina el palacio (causa → efecto). Nada de esto es decoración: es el camino de la voz («Arriba, en Lima»).
+  const k = tramo(f, BE.arriba + 8, 26, 'pesado');
+  const llega = BE.arriba + 8 + 26;
   const palacio = aP7({ x: 560, y: 400 });
+  const ramales = RAMALES.map((r, i) => ({
+    desde: aP7(r.via[r.via.length - 1]), k: tramo(f, BE.arriba + [0, 2, 3][i], 14, 'pesado'), sag: [10, -24, 24][i],
+  }));
   return (
     <g>
       <g transform={`translate(540 940) scale(${E7.s}) translate(${-E7.cx} ${-E7.cy})`}>
@@ -331,8 +370,17 @@ const P7: React.FC<{ f: number }> = ({ f }) => {
           <Lima s={E7.s} />
           <LimaFrente s={E7.s} camino={1} pueblos={[1, 1, 1]} />
         </Fondo>
+        {/* las ventanas del palacio (Lima.tsx: x 526 + i·66, y 372, 26 × 40) se encienden cuando llega la plata */}
+        {[0, 1, 4, 5].map((i, j) => {
+          const kv = tramo(f, llega + [0, 3, 5, 6][j], 6, 'ligero');
+          return kv > 0.002 ? <rect key={i} x={526 + i * 66} y={372} width={26} height={40} fill={TINTA.luz} opacity={kv} stroke={TINTA.tinta} strokeWidth={2} /> : null;
+        })}
         <Obj fig={SITIAL_LUZ} x={SITIAL_MUNDO.x} y={SITIAL_MUNDO.y} s={SITIAL_MUNDO.s} />
       </g>
+      {ramales.map((r, i) => (
+        <FlechaFlujo key={i} id={`v3e-ramal-lima-${i}`} desde={r.desde} hasta={aP7({ x: HORQUETA.x, y: HORQUETA.y + 40 })} sagita={r.sag}
+          k={r.k} color={TINTA.tinta} relleno={TINTA.luz} contorno={3} anchoCinta={12} />
+      ))}
       <FlechaFlujo id="v3e-sube-lima" desde={aP7({ x: HORQUETA.x, y: HORQUETA.y + 30 })} hasta={aP7({ x: SITIAL_MUNDO.x - 70, y: SITIAL_MUNDO.y - 20 })} sagita={-60}
         k={k} color={TINTA.tinta} relleno={TINTA.luz} contorno={4} anchoCinta={22} />
       <Rotulo3 id="v3e-r-lima" texto="Lima" x={150} y={420} ancla={{ x: palacio.x - 30, y: palacio.y - 20 }} k={tramo(f, BE.lima, 10, 'ligero')} />
@@ -371,11 +419,18 @@ const FICHAS = [
   { id: 1, x: 96, y: 1040, rot: -1.2, l1: 'Comprado a la Corona', l2: '1696', cae: BE.ficha1, ata: { x: S9.x - 150, y: S9.y - 214 * S9.s - 6 } },
   { id: 2, x: 96, y: 600, rot: 1, l1: 'Premio del rey', l2: 'Castelldosrius, 1702', cae: BE.ficha2, ata: { x: CORONA9.x - 84 * CORONA9.s, y: CORONA9.y - 26 * CORONA9.s } },
 ];
-const P9: React.FC<{ f: number }> = ({ f }) => {
+/**
+ * P9b (b3b4, Karma: «P9 dura 4,5 s y queda quieto 2,1 s»): P9 se parte en «forma.» (23,80). La pausa es un plano de lectura: las
+ * dos fichas de cerca (×1,45, centradas: el ojo ya estaba en ellas), con el sitial y la corona fuera de cuadro a la derecha
+ * (los filetes siguen apuntando hacia allá). Cada ficha, recién clavada por una sola chinche, se mece una vez y se aquieta
+ * (`asienta`, 1,6°): no se mueve por estilo, es el papel que acaba de caer.
+ */
+const CERCA9 = { de: { x: 346, y: 889 }, a: { x: 540, y: 930 }, s: 1.45 };
+const P9: React.FC<{ f: number; cerca?: boolean }> = ({ f, cerca }) => {
   const t = f / FPS;
   const cresta = { x: S9.x, y: S9.y - 556 * S9.s };
   return (
-    <g>
+    <g transform={cerca ? `translate(${CERCA9.a.x} ${CERCA9.a.y}) scale(${CERCA9.s}) translate(${-CERCA9.de.x} ${-CERCA9.de.y})` : undefined}>
       <Fondo><FondoSalon cx={S9.x} piso={S9.y} e={1.0} /></Fondo>
       <Obj fig={SITIAL_LUZ} x={S9.x} y={S9.y} s={S9.s} />
       <g transform={desdeP2(S9)}><PilaYEtiqueta /></g>
@@ -397,7 +452,7 @@ const P9: React.FC<{ f: number }> = ({ f }) => {
                 {kFil > 0.95 ? <circle cx={fi.ata.x} cy={fi.ata.y} r={7} fill={TINTA.tinta} /> : null}
               </g>
             ) : null}
-            <g transform={`translate(${chinche.x} ${chinche.y - 50 * (1 - cae)}) rotate(${fi.rot}) scale(${g.sx.toFixed(4)} ${g.sy.toFixed(4)}) translate(${-FICHA.w / 2} -20)`}>
+            <g transform={`translate(${chinche.x} ${chinche.y - 50 * (1 - cae)}) rotate(${(fi.rot + asienta(t, fi.cae / FPS, 1.6, 9, 2.4)).toFixed(3)}) scale(${g.sx.toFixed(4)} ${g.sy.toFixed(4)}) translate(${-FICHA.w / 2} -20)`}>
               <rect x={5} y={5} width={FICHA.w} height={FICHA.h} fill={TINTA.tinta} opacity={0.25} />
               <rect x={0} y={0} width={FICHA.w} height={FICHA.h} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={4} />
               <text x={22} y={66} fontFamily={fuente.maquina} fontSize={FICHA.tam} fill={TINTA.tinta}>{fi.l1}</text>
@@ -417,13 +472,13 @@ const P9: React.FC<{ f: number }> = ({ f }) => {
 };
 
 /* ═════════════════════ P10 · «Debajo, en cada provincia»: plano general vertical ═════════════════════ */
-const PROV = [
+export const PROV = [
   { pueblo: { x: 250, y: 760 }, e: 0.55, c: { x: 250, y: 700, rx: 205, ry: 165 } },
   { pueblo: { x: 830, y: 920 }, e: 0.6, c: { x: 830, y: 860, rx: 215, ry: 170 } },
   { pueblo: { x: 540, y: 1360 }, e: 0.85, c: { x: 540, y: 1290, rx: 340, ry: 240 } },
 ];
 /** contorno irregular (provincia) alrededor de un centro, cerrado */
-const contornoProv = (c: { x: number; y: number; rx: number; ry: number }, i: number) => {
+export const contornoProv = (c: { x: number; y: number; rx: number; ry: number }, i: number) => {
   const pts: [number, number][] = [];
   for (let j = 0; j < 28; j++) {
     const a = (j / 28) * Math.PI * 2;
@@ -432,36 +487,55 @@ const contornoProv = (c: { x: number; y: number; rx: number; ry: number }, i: nu
   }
   return M(pts);
 };
-const CAMINO10 = 'M540 150C540 260 552 330 540 420';
-const RAMAL10 = ['M540 420C470 520 330 600 280 740', 'M540 420C640 560 760 760 800 900', 'M540 420C510 700 600 1000 560 1330'];
-const MANDO10 = 'M540 -20L540 150C540 260 552 330 540 420C510 700 600 1000 560 1320';
+export const CAMINO10 = 'M540 150C540 260 552 330 540 420';
+export const RAMAL10 = ['M540 420C470 520 330 600 280 740', 'M540 420C640 560 760 760 800 900', 'M540 420C510 700 600 1000 560 1330'];
+const TRONCO10 = 'M540 -20L540 150C540 260 552 330 540 420';
+/** b3b4 (Karma: «los pueblos casi no se mueven»): el mando baja por el tronco y en la horqueta se abre en tres, uno por
+ *  provincia («en CADA provincia»); cada contorno se traza cuando su rama llega a su pueblo. Antes bajaba una sola línea
+ *  fina a la provincia del centro y los tres contornos salían juntos. Orden de las ramas = orden de `PROV`. */
+const RAMA10 = [
+  { d: 'M540 420C470 520 330 600 280 700', dura: 18, prov: 0 },
+  { d: 'M540 420C640 560 760 700 810 860', dura: 22, prov: 1 },
+  { d: 'M540 420C510 700 600 1000 560 1250', dura: 26, prov: 2 },
+];
+/** El fondo de P10 (las tres provincias, sus caminos y la muralla de Lima cortada arriba). Lo usan también Q10 y Q13 (b3b4). */
+export const FondoProvincias: React.FC = () => (
+  <Fondo>
+    <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.campo} />
+    {/* cerros entre las provincias */}
+    <Con d={M([[-20, 1040], [120, 960], [300, 1010], [420, 980], [380, 1120], [-20, 1160]])} fill={FONDO3.cerro} linea={FONDO3.lineaLejos} ancho={3} />
+    <Con d={M([[700, 1180], [880, 1090], [1100, 1140], [1100, 1300], [760, 1280]])} fill={FONDO3.cerro} linea={FONDO3.lineaLejos} ancho={3} />
+    {/* el camino real que baja de la puerta y se abre */}
+    {[CAMINO10, ...RAMAL10, 'M560 1330C580 1500 520 1700 540 1940'].map((d, i) => (
+      <g key={i}>
+        <path d={d} fill="none" stroke={FONDO3.caminoBorde} strokeWidth={46} strokeLinecap="round" />
+        <path d={d} fill="none" stroke={FONDO3.camino} strokeWidth={38} strokeLinecap="round" />
+      </g>
+    ))}
+    {PROV.map((p, i) => <Pueblo key={i} x={p.pueblo.x} y={p.pueblo.y} e={p.e} espejo={i === 1} />)}
+    {/* la muralla de Lima, cortada arriba a propósito: venimos de arriba */}
+    <Con d={R(-20, -20, 1120, 130)} fill={FONDO3.muro} linea={FONDO3.lineaCerca} />
+    <Con d={R(-20, 110, 1120, 40)} fill={FONDO3.muroFrente} linea={FONDO3.lineaCerca} />
+    <Con d={R(490, 40, 100, 110)} fill={FONDO3.muro} linea={FONDO3.lineaCerca} />
+    <Con d="M515 150v-60a25 25 0 0 1 50 0v60Z" fill={FONDO3.muroFrente} linea={FONDO3.lineaCerca} />
+  </Fondo>
+);
 const P10: React.FC<{ f: number }> = ({ f }) => {
-  const kMando = tramo(f, BE.debajo, BE.debajoDura, 'solemne');
+  const TRONCO_DURA = 28;
+  const kTronco = tramo(f, BE.debajo, TRONCO_DURA, 'solemne');
+  const abre = BE.debajo + TRONCO_DURA - 2;
+  const ramas = RAMA10.map((r, i) => {
+    const desde = abre + [0, 2, 3][i];
+    return { ...r, k: tramo(f, desde, r.dura, 'natural'), llega: desde + r.dura };
+  });
   return (
     <g>
-      <Fondo>
-        <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.campo} />
-        {/* cerros entre las provincias */}
-        <Con d={M([[-20, 1040], [120, 960], [300, 1010], [420, 980], [380, 1120], [-20, 1160]])} fill={FONDO3.cerro} linea={FONDO3.lineaLejos} ancho={3} />
-        <Con d={M([[700, 1180], [880, 1090], [1100, 1140], [1100, 1300], [760, 1280]])} fill={FONDO3.cerro} linea={FONDO3.lineaLejos} ancho={3} />
-        {/* el camino real que baja de la puerta y se abre */}
-        {[CAMINO10, ...RAMAL10, 'M560 1330C580 1500 520 1700 540 1940'].map((d, i) => (
-          <g key={i}>
-            <path d={d} fill="none" stroke={FONDO3.caminoBorde} strokeWidth={46} strokeLinecap="round" />
-            <path d={d} fill="none" stroke={FONDO3.camino} strokeWidth={38} strokeLinecap="round" />
-          </g>
-        ))}
-        {PROV.map((p, i) => <Pueblo key={i} x={p.pueblo.x} y={p.pueblo.y} e={p.e} espejo={i === 1} />)}
-        {/* la muralla de Lima, cortada arriba a propósito: venimos de arriba */}
-        <Con d={R(-20, -20, 1120, 130)} fill={FONDO3.muro} linea={FONDO3.lineaCerca} />
-        <Con d={R(-20, 110, 1120, 40)} fill={FONDO3.muroFrente} linea={FONDO3.lineaCerca} />
-        <Con d={R(490, 40, 100, 110)} fill={FONDO3.muro} linea={FONDO3.lineaCerca} />
-        <Con d="M515 150v-60a25 25 0 0 1 50 0v60Z" fill={FONDO3.muroFrente} linea={FONDO3.lineaCerca} />
-      </Fondo>
-      {PROV.map((p, i) => {
-        const k = tramo(f, BE.provincia + [0, 4, 6][i], 14, 'ligero');
+      <FondoProvincias />
+      {ramas.map((r, i) => {
+        const p = PROV[r.prov];
+        const k = tramo(f, r.llega - 2, 14, 'ligero');
         if (k <= 0.002) return null;
-        const d = contornoProv(p.c, i);
+        const d = contornoProv(p.c, r.prov);
         return (
           <g key={i}>
             <defs>
@@ -469,11 +543,18 @@ const P10: React.FC<{ f: number }> = ({ f }) => {
                 <path d={d} fill="none" stroke="#fff" strokeWidth={20} pathLength={1} strokeDasharray={`${k} 1`} />
               </mask>
             </defs>
-            <path d={d} fill="none" stroke={TINTA.sombra} strokeWidth={6} strokeDasharray="20 14" strokeLinecap="round" mask={`url(#v3e-prov-${i})`} />
+            <path d={d} fill="none" stroke={TINTA.sombra} strokeWidth={7} strokeDasharray="22 14" strokeLinecap="round" mask={`url(#v3e-prov-${i})`} />
           </g>
         );
       })}
-      <path d={MANDO10} fill="none" stroke={TINTA.tinta} strokeWidth={9} strokeLinecap="round" pathLength={1} strokeDasharray={`${kMando} 1`} />
+      <path d={TRONCO10} fill="none" stroke={TINTA.tinta} strokeWidth={12} strokeLinecap="round" pathLength={1} strokeDasharray={`${kTronco} 1`} />
+      {ramas.map((r, i) => (r.k > 0.002 ? (
+        <g key={i}>
+          <path d={r.d} fill="none" stroke={TINTA.tinta} strokeWidth={10} strokeLinecap="round" pathLength={1} strokeDasharray={`${r.k} 1`} />
+          {/* al llegar, un punto de tinta en el pueblo: el mando se asienta ahí */}
+          {f >= r.llega ? <circle cx={Number(r.d.split(' ').slice(-2)[0])} cy={Number(r.d.split(' ').slice(-1)[0])} r={13 * tramo(f, r.llega, 5, 'ligero')} fill={TINTA.tinta} /> : null}
+        </g>
+      ) : null))}
     </g>
   );
 };
@@ -498,6 +579,7 @@ const P11: React.FC<{ f: number }> = ({ f }) => {
 };
 
 /* ═════════════════════ el montaje ═════════════════════ */
+export { Obj, Moneda, Fondo, SOLO };
 export const PlanosB1B2: React.FC<{ f: number }> = ({ f }) => {
   const id = planoEn(f);
   switch (id) {
@@ -511,6 +593,7 @@ export const PlanosB1B2: React.FC<{ f: number }> = ({ f }) => {
     case 'P7': return <P7 f={f} />;
     case 'P8': return <P8 f={f} />;
     case 'P9': return <P9 f={f} />;
+    case 'P9b': return <P9 f={f} cerca />;
     case 'P10': return <P10 f={f} />;
     default: return <P11 f={f} />;
   }
