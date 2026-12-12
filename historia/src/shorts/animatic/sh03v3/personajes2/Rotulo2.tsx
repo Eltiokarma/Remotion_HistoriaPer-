@@ -1,0 +1,109 @@
+/**
+ * Rótulo de personaje u objeto del short (silla DIBUJO, 2026-12-12). Pedido de Karma: «las descripciones adecuadas». Tira de
+ * cartón en luz con contorno de tinta (la misma familia que las fichas y etiquetas del plan), en «HA Maquina» (`estilo/fuentes`),
+ * DOS tamaños nada más: 52 (nombre o cargo) y 40 (la segunda línea: prenda, definición, fecha), en unidades del lienzo de 1080.
+ * Un hilo de tinta lo ata a su ancla (la cabeza, la mano, el objeto). Tiempo mínimo en pantalla: 17 caracteres por segundo.
+ *
+ * Qué rótulo va, en qué beat y con qué fuente: `ROTULOS2` (y `videos/shorts/ep1/sh03/v3/personajes2/rotulos.md`). Solo salen en
+ * pantalla los de estado `listo`; los `[VERIFICAR]` se quedan en el README hasta tener folio.
+ */
+import { fuente } from '../../../../estilo/fuentes';
+import { TINTA } from '../../../tinta/estilo';
+import type { P } from './figura';
+
+export const ROT = {
+  /** cuerpos (px del lienzo de 1080): el del plan para rótulos (52) y el de la tira de exentos (40) */
+  grande: 52, chico: 40,
+  /** ancho medio por carácter de Special Elite (medido con fontTools: 0,52–0,60 em; se usa el máximo) */
+  em: 0.6,
+  padX: 20, padY: 14, borde: 4, hilo: 3,
+  /** caracteres por segundo de lectura (`direccion-historia` §4.2) */
+  cps: 17,
+} as const;
+
+/** Segundos mínimos en pantalla para leer el rótulo (17 caracteres por segundo, nunca menos de 1 s). */
+export const lecturaS = (...lineas: (string | undefined)[]) => Math.max(1, lineas.filter(Boolean).join(' ').length / ROT.cps);
+
+export const medidaRotulo = (texto: string, linea2?: string) => {
+  const w = Math.max(texto.length * ROT.grande * ROT.em, (linea2?.length ?? 0) * ROT.chico * ROT.em) + ROT.padX * 2;
+  const h = ROT.padY * 2 + ROT.grande * 0.82 + (linea2 ? 10 + ROT.chico * 0.82 : 0);
+  return { w, h };
+};
+
+/**
+ * Un rótulo en (x, y) = esquina superior izquierda, en unidades del lienzo de 1080 (dentro de un `<svg viewBox="0 0 1080 1920">`
+ * o escalado con `k`). `ancla`: punto al que va el hilo (en las mismas unidades).
+ */
+export const RotuloSvg: React.FC<{ x: number; y: number; texto: string; linea2?: string; ancla?: P; k?: number; opacidad?: number }> = ({
+  x, y, texto, linea2, ancla, k = 1, opacidad = 1,
+}) => {
+  const { w, h } = medidaRotulo(texto, linea2);
+  // el hilo sale del borde de la tira más cercano al ancla
+  let hilo: [P, P] | null = null;
+  if (ancla) {
+    const cx = x + w / 2, cy = y + h / 2;
+    const dx = ancla[0] - cx, dy = ancla[1] - cy;
+    const sx = Math.abs(dx) * h > Math.abs(dy) * w;
+    const desde: P = sx ? [dx > 0 ? x + w : x, Math.max(y + 10, Math.min(y + h - 10, ancla[1]))] : [Math.max(x + 14, Math.min(x + w - 14, ancla[0])), dy > 0 ? y + h : y];
+    hilo = [desde, ancla];
+  }
+  return (
+    <g opacity={opacidad} transform={k !== 1 ? `scale(${k})` : undefined}>
+      {hilo ? (
+        <g>
+          <line x1={hilo[0][0]} y1={hilo[0][1]} x2={hilo[1][0]} y2={hilo[1][1]} stroke={TINTA.tinta} strokeWidth={ROT.hilo} strokeLinecap="round" />
+          <circle cx={hilo[1][0]} cy={hilo[1][1]} r={6} fill={TINTA.tinta} />
+        </g>
+      ) : null}
+      <rect x={x} y={y} width={w} height={h} rx={6} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={ROT.borde} />
+      <text x={x + ROT.padX} y={y + ROT.padY + ROT.grande * 0.78} fontFamily={fuente.maquina} fontSize={ROT.grande} fill={TINTA.tinta}>{texto}</text>
+      {linea2 ? (
+        <text x={x + ROT.padX} y={y + ROT.padY + ROT.grande * 0.82 + 10 + ROT.chico * 0.78} fontFamily={fuente.maquina} fontSize={ROT.chico} fill={TINTA.tinta}>{linea2}</text>
+      ) : null}
+    </g>
+  );
+};
+
+export type EstadoRotulo = 'listo' | 'verificar' | 'sin';
+export type Rotulo2 = {
+  /** personaje u objeto */
+  de: string;
+  /** texto de pantalla (o la prenda propuesta) */
+  texto: string;
+  linea2?: string;
+  /** beat del plan (`plan_animacion_v3.md`) y segundo de la voz (`voz/palabras.json`) */
+  beat: string;
+  fuente: string;
+  /** listo = tiene fuente con página y sale; verificar = falta el folio, NO sale; sin = no se rotula (y por qué) */
+  estado: EstadoRotulo;
+};
+
+/**
+ * Los rótulos del short, personaje por personaje y objeto por objeto. Fuentes: Q = Quiroz, S = Seminario (las del episodio,
+ * `sh03/biblia.md` y los guiones v3); GP = Guaman Poma 1615, que NO está en las fuentes del episodio con folio.
+ */
+export const ROTULOS2: Rotulo2[] = [
+  { de: 'comerciante', texto: 'un comerciante', beat: 'A6 · «comerciante» 3,32 s', fuente: 'biblia; compras de la década de 1690, Q p. 71', estado: 'listo' },
+  { de: 'comerciante', texto: 'Francisco Núñez', linea2: 'de Villavicencio', beat: 'H5b · «Francisco» 140,92 s', fuente: 'biblia (guion_resto §2)', estado: 'listo' },
+  { de: 'comerciante', texto: 'conde de Cañete', linea2: 'título comprado', beat: 'H9 · «Cañete» 151,90 s (en la etiqueta chica)', fuente: 'biblia; título comprado (guion_resto §2)', estado: 'listo' },
+  { de: 'corregidor', texto: 'corregidor', linea2: 'juez y autoridad del rey', beat: 'C2 «corregidor» 28,16 s · C5 «juez» 32,32 s', fuente: 'Q p. 76; «Corregidor y justicia mayor», S f. 429; castigo y destierro, Q p. 105', estado: 'listo' },
+  { de: 'corregidor', texto: 'vara de justicia', beat: '(C3 · 30,46 s, si se agrega)', fuente: 'insignia del oficio por convención general; sin página en las fuentes del episodio', estado: 'verificar' },
+  { de: 'funcionario', texto: 'funcionarios', linea2: 'de abajo', beat: 'A9–A11 · «funcionarios» 13,82 s (el plan v3 no dibuja la figura)', fuente: 'la voz (guion_apertura); el plan no lo rotula', estado: 'listo' },
+  { de: 'Castelfuerte', texto: 'virrey Castelfuerte', linea2: '1724-1736 · militar estricto', beat: 'F3 · «Castelfuerte» 100,32 s (en la ficha)', fuente: 'Q p. 96; Q p. 68', estado: 'listo' },
+  { de: 'cura', texto: 'cura', beat: 'F12 · «curas» 114,58 s', fuente: 'complicidad de caciques y curas, Q p. 68. El plan §2.9 dice «sin rótulos: la voz los nombra»: decide Karma', estado: 'listo' },
+  { de: 'tributario', texto: 'indio tributario', beat: 'C9 · «indio» 37,18 s', fuente: 'tributo de 4 a 9 pesos, guion_apertura §8.2 (Q pp. 67-68)', estado: 'listo' },
+  { de: 'tributario', texto: 'unku · yacolla', beat: '(C9, segunda línea, si se verifica)', fuente: 'GP 1615 (dibuja unku y yacolla); falta el folio y su vigencia en 1696', estado: 'verificar' },
+  { de: 'tributario', texto: 'chuspa', beat: '—', fuente: 'GP 1615; falta el folio', estado: 'verificar' },
+  { de: 'tributario', texto: 'chullo', beat: '—', fuente: 'decisión de Karma; el chullo de punto con orejeras en 1690–1720 no está verificado', estado: 'sin' },
+  { de: 'muchacho', texto: 'menores de 18', beat: 'E3 · «menores» 83,22 s (la tira que crece)', fuente: 'Q pp. 67-68', estado: 'listo' },
+  { de: 'anciano', texto: 'mayores de 55', beat: 'E4 · «mayores» 84,72 s', fuente: 'Q pp. 67-68', estado: 'listo' },
+  { de: 'muleta', texto: 'con discapacidad', beat: 'E5 · «discapacidad» 87,22 s', fuente: 'Q pp. 67-68 («incapacidad física»)', estado: 'listo' },
+  { de: 'cacique', texto: 'cacique', linea2: 'jefe de su comunidad', beat: 'E6 · «caciques» 88,58 s', fuente: 'Q pp. 67-68; S f. 159, n. 3', estado: 'listo' },
+  { de: 'cacique', texto: 'vara de mando · tocapu', beat: '—', fuente: 'vara: plan v3 §2.6; tocapu: GP. Sin folio', estado: 'verificar' },
+  { de: 'Cañete apagado', texto: '† Acapulco', linea2: '20 de abril de 1697', beat: 'I1–I2 · «Acapulco» 160,36 s (ficha)', fuente: 'biblia (guion_resto §2)', estado: 'listo' },
+  { de: 'bolsa', texto: '250 000 pesos', beat: 'A7 · «250» 4,50 s (en la etiqueta del sillón)', fuente: 'biblia', estado: 'listo' },
+  { de: 'sitial', texto: 'virrey', beat: 'A8 · «virrey» 6,30 s', fuente: 'la voz; el sillón es símbolo (su forma, [VERIFICAR])', estado: 'listo' },
+  { de: 'corona', texto: 'rey de España', beat: 'B2 · «rey» 19,68 s', fuente: 'la voz; Corona de España', estado: 'listo' },
+  { de: 'libro', texto: 'COBRÓ · DECLARÓ', beat: 'F15 / F17 · 119,40 s y 122,84 s (cabeceras)', fuente: 'dos cuentas, Q p. 68', estado: 'listo' },
+  { de: 'padrón', texto: 'revisita', linea2: 'recuento de indios', beat: 'F7 · «revisita» 106,80 s', fuente: 'Q p. 68; qué es una visita, S f. 445', estado: 'listo' },
+];
