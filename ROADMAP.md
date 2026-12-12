@@ -12,7 +12,7 @@ Actualizado: **2026-12-11**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **112** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
+✅ hecho: **113** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -31,8 +31,6 @@ Actualizado: **2026-12-11**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 - `e2-narracion` Narración del 0·3 con ElevenLabs (Joder Jolines, eleven_v4), con emoción por frase y tiempos reales: Falta que Gerson la escuche (pronunciación de nombres, emoción, ritmo) antes de cuadrar los beats.
 - `e2-arco-guiones` Guiones del Prólogo (puente) y de los episodios 1 a 4, escritos con escribidor-escribano y diseno-y-animacion y revisados por el Escribano: Espera las decisiones de Gerson: recortes propuestos por el Escribano en cada episodio (el Ep. 3 tiene fe; los Ep. 1, 2 y 4 la tienen al aplicar los recortes) y las frases que son inferencia nuestra. Después: adaptar narracion_construir.py y storyboard a los guiones v2 y regenerar la voz.
 - `serie-biblioteca-referencias-r2-20261204` Biblioteca R2 completa para la nueva tanda de recursos: La descarga íntegra requiere una conexión de nube con acceso de lectura a historia-recursos.
-- `e2-v0-largos` Ep. 2: V0 de diagnóstico con el flujo de los largos (biblia y guion v8): Gerson: el permiso para regrabar 8 escenas (V2), el pedido permanente del render de revisión (FLUJO §11, punto 3), el título, las personas de prueba y la fusión a main
-- `e2-v8-regrabar` Ep. 2: regrabar la voz de la v8 en ElevenLabs («Joder Jolines», eleven_v4), las 10 escenas, por acto: Permiso de Gerson para regrabar
 - `f0-flujo-largos` Flujo de trabajo de los videos largos (desde el Ep. 3), diseñado por la mesa de skills, y buzón entre cuentas: Esperando la aprobación de Gerson (FLUJO_LARGOS.md §11), incluido el pedido permanente del render de revisión por acto (§11, punto 3; historia/CLAUDE.md §14)
 
 ## Vista temporal
@@ -171,9 +169,10 @@ gantt
   Ep. 3 · Guion v7 decisiones de Gerson sobre los pendientes del 5 de diciembre :done, e3guionv7, 2026-12-11, 1d
   Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md) riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones :done, e2nivelep1, 2026-12-05, 1d
   Vista previa del Ep. 2 con la música v4 (720p, menos de 50 MB) :done, e2vistam4, 2026-12-05, 2d
+  Ep. 2 V0 de diagnóstico con el flujo de los largos (biblia y guion v8) :done, e2v0largos, 2026-12-11, 2d
 ```
 
-Sin fecha (34): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `e2-v0-largos` (⛔ bloqueado), `e2-v8-regrabar` (⏳ pendiente).
+Sin fecha (33): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `e2-v8-regrabar` (⏳ pendiente).
 
 ## Tareas
 
@@ -1151,19 +1150,17 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-05 → 2026-12-06
   - Tiempo: H ¿? · A ¿? · R 9103 s en contenedor · tokens ¿?
   - Evidencia: [002-saqueo-patriota/musica_v4_2026-12-05.md](historia/videos/002-saqueo-patriota/musica_v4_2026-12-05.md)
-- [ ] **Ep. 2: V0 de diagnóstico con el flujo de los largos (biblia y guion v8)** `e2-v0-largos` — ⛔ bloqueado
-  - Entregable: historia/videos/002-saqueo-patriota/flujo/: biblia, tablero de 61 filas y la V0 con 11 sillas. guion-v8.md con 17 frases cambiadas y cotejadas (0 altas, 0 medias) y 3 preguntas para Gerson; Gerson aprobó la v8 el 2026-12-12 con «siendo Castilla presidente». Segunda revisión contra el manual de largos del 11-dic (ritmo visual, plan de animación, render de revisión). La puerta pasa con condiciones. En la rama claude/exciting-dijkstra-qwzxtm, sin fusionar a main.
+- [x] **Ep. 2: V0 de diagnóstico con el flujo de los largos (biblia y guion v8)** `e2-v0-largos` — ✅ hecho
+  - Entregable: historia/videos/002-saqueo-patriota/flujo/: biblia, tablero de 61 filas y la V0 con 11 sillas. guion-v8.md con 17 frases cambiadas y cotejadas (0 altas, 0 medias) y 3 preguntas para Gerson; Gerson aprobó la v8 el 2026-12-12 con «siendo Castilla presidente». Segunda revisión contra el manual de largos del 11-dic (ritmo visual, plan de animación, render de revisión). La puerta pasa con condiciones. En la rama claude/exciting-dijkstra-qwzxtm, sin fusionar a main. Gerson aprobó la puerta el 2026-12-12: permiso para regrabar en ElevenLabs, pedido permanente del render de revisión por acto, sin prueba con personas por ahora; fusionado a main.
   - Depende de: `e2-vista-m4`
-  - Prevista: — · Real: 2026-12-11 → …
+  - Prevista: — · Real: 2026-12-11 → 2026-12-12
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Bloqueo: Gerson: el permiso para regrabar 8 escenas (V2), el pedido permanente del render de revisión (FLUJO §11, punto 3), el título, las personas de prueba y la fusión a main
-  - Evidencia: [flujo/biblia.md](historia/videos/002-saqueo-patriota/flujo/biblia.md) · [V0-episodio/decision.md](historia/videos/002-saqueo-patriota/flujo/vueltas/V0-episodio/decision.md) · [002-saqueo-patriota/guion-v8.md](historia/videos/002-saqueo-patriota/guion-v8.md)
+  - Evidencia: [flujo/biblia.md](historia/videos/002-saqueo-patriota/flujo/biblia.md) · [V0-episodio/decision.md](historia/videos/002-saqueo-patriota/flujo/vueltas/V0-episodio/decision.md) · [002-saqueo-patriota/guion-v8.md](historia/videos/002-saqueo-patriota/guion-v8.md) · [V0-episodio/revision_manual_2026-12-12.md](historia/videos/002-saqueo-patriota/flujo/vueltas/V0-episodio/revision_manual_2026-12-12.md)
 - [ ] **Ep. 2: regrabar la voz de la v8 en ElevenLabs («Joder Jolines», eleven_v4), las 10 escenas, por acto** `e2-v8-regrabar` — ⏳ pendiente
   - Entregable: Una toma por escena, en ElevenLabs por regla de Gerson (2026-12-12), de las 10 escenas: las tomas de hoy son del clon de Higgsfield, y mezclarlas cambiaría el timbre en las costuras. Cada toma cotejada contra la v8, con −16 LUFS y un salto de tono menor a 2 semitonos en las costuras. Primero el acto piloto. Solo en un acto con fe (acta_fe_v8_2026-12-12.md: los cinco la tienen).
   - Depende de: `e2-v0-largos`
   - Prevista: — · Real: null
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Bloqueo: Permiso de Gerson para regrabar
   - Evidencia: [V0-episodio/notas_sonido.md](historia/videos/002-saqueo-patriota/flujo/vueltas/V0-episodio/notas_sonido.md) · [002-saqueo-patriota/guion-v8.md](historia/videos/002-saqueo-patriota/guion-v8.md)
 
 ## Máquinas

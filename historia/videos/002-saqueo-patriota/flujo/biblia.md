@@ -14,14 +14,15 @@
   (`vueltas/V0-episodio/revision_manual_2026-12-12.md`).
 - **Siguiente encargo:** **V1 · tira** del episodio con las piezas que ya existen, más los cinco retratos y la bandera que bloquea
   Imagen (filas s01.p2, s02.p2, s02.p6, s02.p7, s09.p1 y s09.p6).
-- **Bloqueado por:** el permiso de Gerson para regrabar (V2) y el pedido permanente del render de revisión (FLUJO §11, punto 3).
-  Sin plan de animación no se monta ningún acto (FLUJO §6).
-- **Última decisión de Gerson:** 2026-12-12 (00:31 UTC, mensaje de otra sesión suya): los recursos gráficos se generan con fal.ai
+- **Bloqueado por:** nada de Gerson. Sin plan de animación no se monta ningún acto (FLUJO §6).
+- **Última decisión de Gerson:** 2026-12-12, en el chat: «Te doy permiso para 1, te doy permiso para 2. Sobre 3, no tomes en consideración por ahora las 3 personas. Después fusionas a main.» Es decir: permiso para regrabar en
+  ElevenLabs las 10 escenas; **pedido permanente del render de revisión** de cada acto a 960 × 540 (FLUJO §11, punto 3); la prueba
+  con personas queda fuera por ahora; fusión a `main`. El título sigue sin elegir (de trabajo, A'). Antes, 2026-12-12 (00:31 UTC, mensaje de otra sesión suya): los recursos gráficos se generan con fal.ai
   (por ahora no con Higgsfield) y la voz va en ElevenLabs. Ver «Reglas de Gerson para este video». Antes, 2026-12-12, en el
   chat: «Apruebo la v8 con “siendo Castilla presidente”». Antes, 2026-12-05 (Castilla en la voz de la ley de 1850, la tarjeta de Echenique y
   el riel hasta 1849; commit `f2030151`). **Las notas de la página de revisión no se pudieron leer** desde esta cuenta
   (`db_query` responde «not found»).
-- **Pruebas con personas:** sin personas. La prueba de promesa (3 personas, sobre los 3 títulos) está escrita en
+- **Pruebas con personas:** sin personas; Gerson las deja fuera por ahora (2026-12-12). La prueba de promesa (3 personas, sobre los 3 títulos) está escrita en
   `vueltas/V0-episodio/notas_plataforma.md` §6.
 - **Escucha:** «no se escuchó» (`escucha.md`). Nadie oyó la música v4 ni la vista m4.
 - **Peldaño por escena:** L5 según el roadmap (vista m4); medido en esta V0 hasta L2. Ver «Constructor».
@@ -251,4 +252,5 @@ Ver `vueltas/V0-episodio/decision.md`, sección «Para Gerson».
 | 2026-12-11 | V0 | Retratos: rótulo de año o silueta; ninguno se genera | FLUJO §6 Imagen; `direccion-historia` §0 | — |
 | 2026-12-12 | V0 | **Gerson** aprueba la v8 con «siendo Castilla presidente»; «Hubo excepciones, pero pocas» y la línea de Echenique quedan como estaban | Gerson | — |
 | 2026-12-12 | V0 | **Gerson:** imágenes con fal.ai (no Higgsfield por ahora), voz en ElevenLabs, y la lección de los paneos del prólogo. Por eso se regraban las 10 escenas | Gerson | — |
+| 2026-12-12 | V0 | **Gerson:** permiso para regrabar las 10 escenas en ElevenLabs; pedido permanente del render de revisión por acto (960 × 540); sin prueba con personas por ahora; fusión a `main` | Gerson; FLUJO §11, puntos 3 y 4 | — |
 | 2026-12-12 | V0 | Segunda revisión contra el manual nuevo (ritmo visual, plan de animación, render de revisión): Animación declara las quietudes; el acto piloto lleva plan de animación antes del montaje | FLUJO §4 y §6 (11-dic, 22:52) | — |
