@@ -483,36 +483,62 @@ s04 = {"capas": g4, "sfx": [{"en": round(e_ + 0.1, 2), "nombre": "tic", "volumen
 # ───────── s05 · Denegri, el guano, los lujos que no fueron, la deuda inflada ─────────
 s = "s05"
 gua, luj, deu, peo, tes = W(s, 2, "guano"), W(s, 3, "lujos"), W(s, 4, "deuda"), W(s, 5, "peor"), W(s, 7, "tesis")
-g5a = [*vivo(H + "capas/biblioteca-sala.png", luces=[(1520, 470, 300, "#ffe8b0")],
-             extras=[img(H + "capas/biblioteca-mesa.png", 900, 820, 1150, 0, sombra=False, z=0.14),
-                     {"tipo": "luz", "x": 940, "y": 520, "w": 260, "color": "#ffd98a", "en": 0, "entra": "corte", "opacidad": 0.5, "z": 0.14}]),
-       medallon(H3 + "medallon-silueta-anciano.png", 1450, 430, 300, W(s, 0, "félix"), etiqueta=eti(["FÉLIX DENEGRI LUNA", "SU BIBLIOTECA, LIMA"], W(s, 0, "félix") + 0.3)),
-       txt("SIGLO XIX", 560, 300, 420, W(s, 1, "siglo"), 56, "papel", "titulo", respaldo=True)]
-# el guano en planos (la isla completa, generada de nuevo para poder moverse a su alrededor): cielo lejos, isla lejana,
-# isla grande a media distancia, barco cerca con su sombra en el agua
-g5b = [*vivo(H + "bg-mar-panoramico.png", aves=(7, 200, 240, -34, 13), z=-0.8, w=2700, mueve=[{"en": 0, "dura": 60, "x": 760, "peso": "natural"}]),
-       img(H + "isla-guano-lejana.png", 1580, 440, 620, 0, sombra=False, z=-0.55, mascara={"y0": 0, "y1": 90, "suave": 2}, ajuste={"brillo": 1.04, "contraste": 0.9, "saturacion": 0.8, "tono": 0, "sepia": 0.05}),
-       img(H + "isla-guano-completa.png", 980, 420, 1200, 0, sombra=False, z=-0.25, mascara={"y0": 0, "y1": 99, "suave": 1},
-           etiqueta=eti(["GUANO", "EXCREMENTO DE AVES MARINAS"], gua + 0.3, "arriba", margen=-260)),
-       img(G3 + "obj01-07-barco.png", 540, 760, 440, 0, flota={"amp": 4, "vel": 0.22, "giro": 0.6}, z=0.12, piso=True, etiqueta=eti("ABONO PARA EUROPA", W(s, 2, "europa"), "arriba"),
-           mueve=[{"en": 0, "dura": 14, "x": 700, "peso": "natural"}])]
-g5c = [mesa(),
-       # 28 · lujos y Estado a la misma altura (y 420) y con la etiqueta arriba las dos: se leen como par (antes vs. lo que fue)
-       img(H + "obj-lujos.png", 560, 420, 560, luj - 0.2, etiqueta=eti("LO QUE SE DECÍA: SE DERROCHÓ EN LUJOS", luj + 0.2, "arriba", hasta=peo + 0.6),
-           apaga=[{"en": peo, "nivel": 0.35, "dura": 0.6}]),
-       {"tipo": "caja", "x": 560, "y": 420, "w": 560, "h": 8, "color": "rojo", "en": peo + 0.1, "entra": "izq", "dura": 0.4, "rot": -12},
-       img(G3 + "obj01-08-estado.png", 1380, 420, 560, deu - 0.2, etiqueta=eti("EL ESTADO PAGA SU DEUDA · 1850", deu + 0.3, "arriba", margen=14 + round(560 * (0.747 - 0.667) / 2), hasta=W(s, 6, "funcionarios"))),
-       {"tipo": "pila", "src": G3 + "obj-04-vale.png", "x": 1380, "y": 860, "w": 300, "n": 3, "en": deu + 0.6, "dy": -10,
-        "pasos": [{"en": W(s, 6, "inflado"), "n": 16, "dura": 2.0}]},
-       medallon(H3 + "medallon-silueta-coronel.png", 1120, 420, 120, W(s, 6, "funcionarios")),
-       medallon(H3 + "medallon-silueta-anciano.png", 1640, 420, 120, W(s, 6, "funcionarios") + 0.2),
-       # la tesis cae en la mesa libre (tercio derecho bajo), no sobre los lujos; su título de tres renglones más chico, para que quepa
-       # en la etiqueta de la portada (Gerson, 2026-12-08: se salía y quedaba tachado por el borde)
-       libro("tesis", 1000, 790, 280, tes - 0.3, ["LA CONSOLIDACIÓN", "DE LA DEUDA", "INTERNA PERUANA"], "TESIS · PUCP · 1980", entra="cae", escala_titulo=0.06)]
-s05 = {"obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24}, "giro": GIRO, "capas": celdas_puente([g5a, g5b, g5c], [("puente-biblioteca-mar.png", W(s, 2) - 0.85, W(s, 2) + 1.0), ("puente-mar-mesa.png", luj - 0.85, luj + 1.0)]),
-       "camara": [cam(0.3, 0, 9.0, 1100, 520, 1.16, "solemne"), cam(W(s, 2) - 0.8, 2, 1.8, 960, 540, 1.0), cam(W(s, 2) + 1.1, 2, 7.9, 1060, 520, 1.25, "solemne"), cam(luj - 0.8, 4, 1.8)],
-       "sfx": [{"en": peo + 0.1, "nombre": "lapiz", "volumen": 0.35}, {"en": W(s, 6, "inflado") + 2.2, "nombre": "golpe", "volumen": 0.3}, {"en": tes + 0.2, "nombre": "hoja", "volumen": 0.3}],
-       "rotulos": [rot(W(s, 6, "enriquecieran"), "tira", "DEUDA INFLADA · M. CUETO, PRÓLOGO, P. 18", 110, 110, hasta=tes - 0.2)]}
+# v14 (Gerson, 2026-12-12: «alguien mira por una puerta a Quiroz joven estudiando en una biblioteca, sin que se le vea la
+# cara»; «corta al libro en primer plano: una página con cuentas, la otra con Torrico sellando alegremente solicitudes»).
+# Cuadro a cuadro (fal.ai, nano-banana/edit: cada vista es una edición de la anterior, para que sea el mismo lugar y el mismo
+# libro), sin clips de IA. La cámara queda quieta: cada cuadro se acerca solo (si los elementos se mueven, la cámara no) y
+# el siguiente entra fundido antes de que salga el anterior, así nunca queda un hueco negro. Los datos van en carteles junto a
+# lo que nombran y los años en el riel de arriba, no en rótulos tipeados (alineacion-visual).
+V14 = H + "v14/"
+
+
+def plano(src, en, sale, escala=1.07, dx=0, dy=0, dura_entra=0.8):
+    """Un cuadro de la secuencia, a pantalla completa, que se acerca despacio mientras está (peso «natural», que frena)."""
+    m = {"en": round(en, 2), "dura": round(sale - en + 0.45, 2), "escala": escala, "peso": "natural"}
+    if dx or dy:
+        m.update(x=960 + dx, y=540 + dy)
+    return img(V14 + src, 960, 540, 1920, round(en, 2), sombra=False, entra="aparece", dura=dura_entra, sale=round(sale, 2), mueve=[m])
+
+
+def cartel(texto, x, y, en, hasta, size=30, **kw):
+    return txt(texto, x, y, kw.pop("w", 900), round(en, 2), size, "papel", kw.pop("fuente", "mono"), respaldo=True, sale=round(hasta, 2), **kw)
+
+
+fel, sig, eur, fun, och = W(s, 0, "félix"), W(s, 1, "siglo"), W(s, 2, "europa"), W(s, 6, "funcionarios"), W(s, 7, "ochenta")
+inf = W(s, 6, "inflado")
+T = [0.0, 3.7, 8.0, gua - 0.5, V.f(s, 3)["desde"] + 0.2, deu - 0.9, peo - 0.8, inf - 0.55, fun - 0.5, 38.0, tes - 0.3]
+g5 = [plano("s05-01-pasillo.png", T[0], T[1] + 0.8, 1.10, 20, -10),      # el pasillo: un hombre mira por la puerta entreabierta
+      plano("s05-02-puerta.png", T[1], T[2] + 0.8, 1.08, 40, 0),         # más cerca: adentro, un joven estudia
+      plano("s05-03-sala.png", T[2], T[3] + 0.8, 1.07, -30, 10),         # adentro, por detrás del joven: su cara no se ve
+      plano("s05-04-libro-guano.png", T[3], T[4] + 0.8, 1.06),          # el libro: las islas del guano
+      plano("s05-05-libro-lujos.png", T[4], T[5] + 0.8, 1.06),          # la página siguiente: los lujos
+      plano("s05-06-libro-cuentas.png", T[5], T[6] + 0.8, 1.08, -60, 0), # las cuentas de la deuda, cifras encerradas
+      plano("s05-07-libro-torrico.png", T[6], T[7] + 0.8, 1.05),        # «algo peor»: el libro entero, la otra página
+      plano("s05-08-grabado-torrico.png", T[7], T[8] + 0.8, 1.06, 40, 0),
+      plano("s05-09-grabado-sellos.png", T[8], T[9] + 0.8, 1.07, 30, -20),
+      plano("s05-10-manos-notas.png", T[9], T[10] + 0.8, 1.05),         # Quiroz toma notas (solo sus manos)
+      plano("s05-11-tesis.png", T[10], 99, 1.06, 0, 20),                # la tesis escrita a máquina
+      # carteles junto a lo que nombran (x en la rejilla de tercios; arriba la tira del riel)
+      cartel(["FÉLIX DENEGRI LUNA", "SU BIBLIOTECA · LIMA"], 640, 160, fel + 0.3, T[2] + 0.2, 30),
+      cartel("1980", 1280, 170, 0.5, T[2] + 0.2, 64, fuente="titulo", w=300),  # Gerson: «con un cartel «1980» arriba»
+      cartel("SIGLO XIX", 640, 360, sig, T[3] + 0.3, 56, fuente="titulo", w=420),
+      cartel(["GUANO", "EXCREMENTO DE AVES MARINAS"], 640, 900, gua + 0.3, T[4] + 0.2),
+      cartel("ABONO PARA EUROPA", 1280, 900, eur, T[4] + 0.2),
+      cartel("LO QUE SE DECÍA: SE DERROCHÓ EN LUJOS", 960, 900, luj + 0.2, deu + 0.9, 30, w=1100, tacha=deu - 0.2),
+      cartel("EL ESTADO PAGA SU DEUDA · 1850", 640, 160, deu + 0.3, T[6] + 0.3),
+      cartel("DEUDA INFLADA", 1280, 900, inf + 0.3, T[8] + 0.2, 40, ref="M. CUETO, PRÓLOGO, P. 18", w=600),
+      cartel(["JUAN CRISÓSTOMO TORRICO", "MINISTRO · 1851–1854"], 640, 900, fun, T[9] + 0.6, 30, ref="QUIROZ, PP. 159 Y 171", w=760),
+      cartel(["LA CONSOLIDACIÓN DE LA DEUDA", "INTERNA PERUANA"], 1280, 360, tes + 0.2, 99, 34, fuente="titulo", w=760),
+      cartel("TESIS · PUCP · 1980", 1280, 470, tes + 0.6, 99, 26, w=760)]
+s05 = {"capas": g5, "camara": [cam(0, 0, 1.0, 960, 540, 1.0)],
+       "sfx": [{"en": T[3] + 0.1, "nombre": "hoja", "volumen": 0.25}, {"en": T[4] + 0.1, "nombre": "hoja", "volumen": 0.2},
+               {"en": peo + 0.1, "nombre": "lapiz", "volumen": 0.35}, {"en": fun + 0.15, "nombre": "golpe", "volumen": 0.3},
+               {"en": tes + 0.2, "nombre": "hoja", "volumen": 0.3}],
+       "rotulos": []}
+# el riel: el joven está en 1980; la voz lo manda al siglo XIX (1850, la deuda) y la tesis lo devuelve a 1980
+s05["riel"] = riel(1980, en=0.3, mueve=[(sig - 0.1, 1.6, 1850), (och - 0.9, 1.4, 1980)],
+                   marcas=[(1980, "1980", 0.3, None), (1850, "1850", deu + 0.3, None)])
+riel_comprueba(s, s05["riel"])
 
 # Cuadros intermedios (Gerson, 2026-12-12: «hay que inventarse frames intermedios… repetir esos pasos aumentando frames
 # intermedios»). Cada uno es la vista de la cámara en un cuadro del paneo, redibujada en fal.ai (nano-banana/edit) para que la
@@ -524,9 +550,7 @@ def cuadro(src, t, cx, cy, ce, antes=0.45, despues=0.45):
             "sombra": False, "ventana": {"desde": round(t - antes, 3), "pico": round(t, 3), "hasta": round(t + despues, 3)}}
 # s03: la junta hacienda / PUCP (cuadro 164 = 1,067 s después de que arranca el carrusel); va debajo de las fichas
 s03["capas"].insert(5, cuadro("cuadro-s03-hacienda-pucp.png", sale + 1.0667, 970.67, 295.69, 1.08, 0.5, 0.5))
-# s05: mar → almacén (pilar de piedra) y almacén → escritorio (poste de madera), cuadros 659 y 664 del viaje a la mesa
-s05["capas"] += [cuadro("cuadro-s05-mar-almacen.png", luj - 0.0333, 6458.77, 527.17, 1.16034, 0.35, 0.3),
-                 cuadro("cuadro-s05-almacen-escritorio.png", luj + 0.1333, 7745.68, 533.77, 1.07784, 0.3, 0.35)]
+# s05 ya no viaja por la mesa (v14, cuadro a cuadro): sus cuadros intermedios de v13 quedan sin uso
 
 # ───────── s06 · París o Nueva York; la regresión (tramo de datos); la máxima autoridad ─────────
 s = "s06"

@@ -3036,506 +3036,428 @@
     "pregunta": 42.8
    },
    "props": {
-    "obturador": {
-     "angulo": 90,
-     "umbral": 16,
-     "paso": 3,
-     "max": 24
-    },
-    "giro": {
-     "max": 6,
-     "v0": 60,
-     "persp": 1660
-    },
     "capas": [
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/capas/biblioteca-sala.png",
+      "src": "imagenes/higgsfield/v14/s05-01-pasillo.png",
       "x": 960,
       "y": 540,
-      "w": 2040,
-      "en": 0,
-      "id": "fondo",
+      "w": 1920,
+      "en": 0.0,
       "sombra": false,
-      "entra": "corte",
-      "apaga": [
+      "entra": "aparece",
+      "dura": 0.8,
+      "sale": 4.5,
+      "mueve": [
        {
-        "en": 0,
-        "nivel": 0.8,
-        "dura": 0.01
+        "en": 0.0,
+        "dura": 4.95,
+        "escala": 1.1,
+        "peso": "natural",
+        "x": 980,
+        "y": 530
        }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v14/s05-02-puerta.png",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 3.7,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.8,
+      "sale": 8.8,
+      "mueve": [
+       {
+        "en": 3.7,
+        "dura": 5.55,
+        "escala": 1.08,
+        "peso": "natural",
+        "x": 1000,
+        "y": 540
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v14/s05-03-sala.png",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 8.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.8,
+      "sale": 13.59,
+      "mueve": [
+       {
+        "en": 8.0,
+        "dura": 6.04,
+        "escala": 1.07,
+        "peso": "natural",
+        "x": 930,
+        "y": 550
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v14/s05-04-libro-guano.png",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 12.79,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.8,
+      "sale": 18.72,
+      "mueve": [
+       {
+        "en": 12.79,
+        "dura": 6.38,
+        "escala": 1.06,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v14/s05-05-libro-lujos.png",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 17.92,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.8,
+      "sale": 24.28,
+      "mueve": [
+       {
+        "en": 17.92,
+        "dura": 6.81,
+        "escala": 1.06,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v14/s05-06-libro-cuentas.png",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 23.48,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.8,
+      "sale": 30.17,
+      "mueve": [
+       {
+        "en": 23.48,
+        "dura": 7.14,
+        "escala": 1.08,
+        "peso": "natural",
+        "x": 900,
+        "y": 540
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v14/s05-07-libro-torrico.png",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 29.37,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.8,
+      "sale": 32.11,
+      "mueve": [
+       {
+        "en": 29.37,
+        "dura": 3.19,
+        "escala": 1.05,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v14/s05-08-grabado-torrico.png",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 31.31,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.8,
+      "sale": 35.8,
+      "mueve": [
+       {
+        "en": 31.31,
+        "dura": 4.94,
+        "escala": 1.06,
+        "peso": "natural",
+        "x": 1000,
+        "y": 540
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v14/s05-09-grabado-sellos.png",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 35.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.8,
+      "sale": 38.8,
+      "mueve": [
+       {
+        "en": 35.0,
+        "dura": 4.25,
+        "escala": 1.07,
+        "peso": "natural",
+        "x": 990,
+        "y": 520
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v14/s05-10-manos-notas.png",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 38.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.8,
+      "sale": 40.47,
+      "mueve": [
+       {
+        "en": 38.0,
+        "dura": 2.92,
+        "escala": 1.05,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v14/s05-11-tesis.png",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 39.67,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.8,
+      "sale": 99,
+      "mueve": [
+       {
+        "en": 39.67,
+        "dura": 59.78,
+        "escala": 1.06,
+        "peso": "natural",
+        "x": 960,
+        "y": 560
+       }
+      ]
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "FÉLIX DENEGRI LUNA",
+       "SU BIBLIOTECA · LIMA"
       ],
-      "z": -0.35
+      "x": 640,
+      "y": 160,
+      "w": 900,
+      "en": 4.38,
+      "size": 30,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 8.2
      },
      {
-      "tipo": "luz",
-      "id": "fondo",
-      "x": 1520,
-      "y": 470,
+      "tipo": "texto",
+      "texto": "1980",
+      "x": 1280,
+      "y": 170,
       "w": 300,
-      "color": "#ffe8b0",
-      "en": 0,
-      "entra": "corte",
-      "opacidad": 0.5,
-      "z": -0.35
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/capas/biblioteca-mesa.png",
-      "x": 900,
-      "y": 820,
-      "w": 1150,
-      "en": 0,
-      "sombra": false,
-      "z": 0.14,
-      "id": "fondo",
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.8,
-        "dura": 0.01
-       }
-      ]
-     },
-     {
-      "tipo": "luz",
-      "x": 940,
-      "y": 520,
-      "w": 260,
-      "color": "#ffd98a",
-      "en": 0,
-      "entra": "corte",
-      "opacidad": 0.5,
-      "z": 0.14,
-      "id": "fondo",
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.8,
-        "dura": 0.01
-       }
-      ]
-     },
-     {
-      "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-anciano.png",
-      "x": 1450,
-      "y": 430,
-      "w": 300,
-      "en": 4.08,
-      "entra": "crece",
-      "peso": "ligero",
-      "dura": 0.45,
-      "etiqueta": {
-       "texto": [
-        "FÉLIX DENEGRI LUNA",
-        "SU BIBLIOTECA, LIMA"
-       ],
-       "en": 4.38,
-       "lado": "abajo",
-       "size": 24,
-       "margen": 14
-      }
+      "en": 0.5,
+      "size": 64,
+      "color": "papel",
+      "fuente": "titulo",
+      "respaldo": true,
+      "sale": 8.2
      },
      {
       "tipo": "texto",
       "texto": "SIGLO XIX",
-      "x": 560,
-      "y": 300,
+      "x": 640,
+      "y": 360,
       "w": 420,
       "en": 10.26,
       "size": 56,
       "color": "papel",
       "fuente": "titulo",
-      "respaldo": true
+      "respaldo": true,
+      "sale": 13.09
      },
      {
-      "tipo": "aves",
-      "id": "fondo",
-      "x": 4960,
-      "y": 200,
-      "w": 1920,
-      "h": 240,
-      "n": 7,
-      "vel": -34,
-      "size": 13,
-      "en": 0,
-      "entra": "corte",
-      "semilla": 207,
-      "z": -1.0
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-mar-panoramico.png",
-      "x": 4960,
-      "y": 540,
-      "w": 2700,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.8,
-        "dura": 0.01
-       }
+      "tipo": "texto",
+      "texto": [
+       "GUANO",
+       "EXCREMENTO DE AVES MARINAS"
       ],
-      "z": -0.8,
-      "mueve": [
-       {
-        "en": 0,
-        "dura": 60,
-        "x": 4760,
-        "peso": "natural"
-       }
-      ]
+      "x": 640,
+      "y": 900,
+      "w": 900,
+      "en": 13.59,
+      "size": 30,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 18.12
      },
      {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/isla-guano-lejana.png",
-      "x": 5580,
-      "y": 440,
-      "w": 620,
-      "en": 0,
-      "sombra": false,
-      "z": -0.55,
-      "mascara": {
-       "y0": 0,
-       "y1": 90,
-       "suave": 2
-      },
-      "ajuste": {
-       "brillo": 1.04,
-       "contraste": 0.9,
-       "saturacion": 0.8,
-       "tono": 0,
-       "sepia": 0.05
-      }
+      "tipo": "texto",
+      "texto": "ABONO PARA EUROPA",
+      "x": 1280,
+      "y": 900,
+      "w": 900,
+      "en": 15.66,
+      "size": 30,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 18.12
      },
      {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/isla-guano-completa.png",
-      "x": 4980,
-      "y": 420,
-      "w": 1200,
-      "en": 0,
-      "sombra": false,
-      "z": -0.25,
-      "mascara": {
-       "y0": 0,
-       "y1": 99,
-       "suave": 1
-      },
-      "etiqueta": {
-       "texto": [
-        "GUANO",
-        "EXCREMENTO DE AVES MARINAS"
-       ],
-       "en": 13.59,
-       "lado": "arriba",
-       "size": 24,
-       "margen": -260
-      }
+      "tipo": "texto",
+      "texto": "LO QUE SE DECÍA: SE DERROCHÓ EN LUJOS",
+      "x": 960,
+      "y": 900,
+      "w": 1100,
+      "en": 22.2,
+      "size": 30,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 25.28,
+      "tacha": 24.18
      },
      {
-      "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-07-barco.png",
-      "x": 4540,
-      "y": 760,
-      "w": 440,
-      "en": 0,
-      "flota": {
-       "amp": 4,
-       "vel": 0.22,
-       "giro": 0.6
-      },
-      "z": 0.12,
-      "piso": true,
-      "etiqueta": {
-       "texto": "ABONO PARA EUROPA",
-       "en": 15.66,
-       "lado": "arriba",
-       "size": 24,
-       "margen": 14
-      },
-      "mueve": [
-       {
-        "en": 0,
-        "dura": 14,
-        "x": 4700,
-        "peso": "natural"
-       }
+      "tipo": "texto",
+      "texto": "EL ESTADO PAGA SU DEUDA · 1850",
+      "x": 640,
+      "y": 160,
+      "w": 900,
+      "en": 24.68,
+      "size": 30,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 29.67
+     },
+     {
+      "tipo": "texto",
+      "texto": "DEUDA INFLADA",
+      "x": 1280,
+      "y": 900,
+      "w": 600,
+      "en": 32.16,
+      "size": 40,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 35.2,
+      "ref": "M. CUETO, PRÓLOGO, P. 18"
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "JUAN CRISÓSTOMO TORRICO",
+       "MINISTRO · 1851–1854"
       ],
-      "ajuste": {
-       "brillo": 1.0,
-       "contraste": 0.97,
-       "saturacion": 0.86,
-       "tono": -4,
-       "sepia": 0.14
-      }
-     },
-     {
-      "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
-      "x": 8960,
-      "y": 540,
-      "w": 2040,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.55,
-        "dura": 0.01
-       }
-      ],
-      "ajuste": {
-       "brillo": 1.0,
-       "contraste": 0.97,
-       "saturacion": 0.86,
-       "tono": -4,
-       "sepia": 0.14
-      }
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/obj-lujos.png",
-      "x": 8560,
-      "y": 420,
-      "w": 560,
-      "en": 21.8,
-      "etiqueta": {
-       "texto": "LO QUE SE DECÍA: SE DERROCHÓ EN LUJOS",
-       "en": 22.2,
-       "lado": "arriba",
-       "size": 24,
-       "margen": 14,
-       "hasta": 30.77
-      },
-      "apaga": [
-       {
-        "en": 30.17,
-        "nivel": 0.35,
-        "dura": 0.6
-       }
-      ]
-     },
-     {
-      "tipo": "caja",
-      "x": 8560,
-      "y": 420,
-      "w": 560,
-      "h": 8,
-      "color": "rojo",
-      "en": 30.270000000000003,
-      "entra": "izq",
-      "dura": 0.4,
-      "rot": -12
-     },
-     {
-      "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-08-estado.png",
-      "x": 9380,
-      "y": 420,
-      "w": 560,
-      "en": 24.18,
-      "etiqueta": {
-       "texto": "EL ESTADO PAGA SU DEUDA · 1850",
-       "en": 24.68,
-       "lado": "arriba",
-       "size": 24,
-       "margen": 36,
-       "hasta": 35.5
-      },
-      "ajuste": {
-       "brillo": 1.0,
-       "contraste": 0.97,
-       "saturacion": 0.86,
-       "tono": -4,
-       "sepia": 0.14
-      }
-     },
-     {
-      "tipo": "pila",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-04-vale.png",
-      "x": 9380,
-      "y": 860,
-      "w": 300,
-      "n": 3,
-      "en": 24.98,
-      "dy": -10,
-      "pasos": [
-       {
-        "en": 31.86,
-        "n": 16,
-        "dura": 2.0
-       }
-      ],
-      "ajuste": {
-       "brillo": 1.0,
-       "contraste": 0.97,
-       "saturacion": 0.86,
-       "tono": -4,
-       "sepia": 0.14
-      }
-     },
-     {
-      "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-coronel.png",
-      "x": 9120,
-      "y": 420,
-      "w": 120,
+      "x": 640,
+      "y": 900,
+      "w": 760,
       "en": 35.5,
-      "entra": "crece",
-      "peso": "ligero",
-      "dura": 0.45
+      "size": 30,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 38.6,
+      "ref": "QUIROZ, PP. 159 Y 171"
      },
      {
-      "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-anciano.png",
-      "x": 9640,
-      "y": 420,
-      "w": 120,
-      "en": 35.7,
-      "entra": "crece",
-      "peso": "ligero",
-      "dura": 0.45
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/libros/libro-tesis.png",
-      "x": 9000,
-      "y": 790,
-      "w": 280,
-      "en": 39.67,
-      "hijos": [
-       {
-        "tipo": "texto",
-        "texto": [
-         "LA CONSOLIDACIÓN",
-         "DE LA DEUDA",
-         "INTERNA PERUANA"
-        ],
-        "x": 148.4,
-        "y": 101.17333333333333,
-        "w": 201.6,
-        "en": 39.870000000000005,
-        "size": 17,
-        "color": "tinta",
-        "fuente": "titulo",
-        "dura": 0.4
-       },
-       {
-        "tipo": "texto",
-        "texto": "TESIS · PUCP · 1980",
-        "x": 148.4,
-        "y": 138.30133333333333,
-        "w": 201.6,
-        "en": 40.07,
-        "size": 8,
-        "color": "#6b4a2e",
-        "fuente": "mono",
-        "dura": 0.4
-       }
+      "tipo": "texto",
+      "texto": [
+       "LA CONSOLIDACIÓN DE LA DEUDA",
+       "INTERNA PERUANA"
       ],
-      "entra": "cae"
+      "x": 1280,
+      "y": 360,
+      "w": 760,
+      "en": 40.17,
+      "size": 34,
+      "color": "papel",
+      "fuente": "titulo",
+      "respaldo": true,
+      "sale": 99
      },
      {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/v12/puente-biblioteca-mar.png",
-      "x": 2960,
-      "y": 540,
-      "w": 2600,
-      "en": 11.75,
-      "sombra": false,
-      "entra": "aparece",
-      "dura": 0.35,
-      "sale": 13.6
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/v11/puente-mar-mesa.png",
-      "x": 6960,
-      "y": 540,
-      "w": 2600,
-      "en": 21.15,
-      "sombra": false,
-      "entra": "aparece",
-      "dura": 0.35,
-      "sale": 23.0
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/v13/cuadro-s05-mar-almacen.png",
-      "x": 6458.77,
-      "y": 527.17,
-      "w": 1654.69,
-      "sombra": false,
-      "ventana": {
-       "desde": 21.617,
-       "pico": 21.967,
-       "hasta": 22.267
-      }
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/v13/cuadro-s05-almacen-escritorio.png",
-      "x": 7745.68,
-      "y": 533.77,
-      "w": 1781.34,
-      "sombra": false,
-      "ventana": {
-       "desde": 21.833,
-       "pico": 22.133,
-       "hasta": 22.483
-      }
+      "tipo": "texto",
+      "texto": "TESIS · PUCP · 1980",
+      "x": 1280,
+      "y": 470,
+      "w": 760,
+      "en": 40.57,
+      "size": 26,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 99
      }
     ],
     "camara": [
      {
-      "en": 0.3,
-      "dura": 9.0,
-      "x": 1100,
-      "y": 520,
-      "escala": 1.16,
-      "peso": "solemne"
-     },
-     {
-      "en": 11.8,
-      "dura": 1.8,
-      "x": 4960,
+      "en": 0,
+      "dura": 1.0,
+      "x": 960,
       "y": 540,
       "escala": 1.0,
-      "peso": "pesado"
-     },
-     {
-      "en": 13.7,
-      "dura": 7.9,
-      "x": 5060,
-      "y": 520,
-      "escala": 1.25,
-      "peso": "solemne"
-     },
-     {
-      "en": 21.2,
-      "dura": 1.8,
-      "x": 8960,
-      "y": 540,
-      "escala": 1,
       "peso": "pesado"
      }
     ],
     "sfx": [
+     {
+      "en": 12.889999999999999,
+      "nombre": "hoja",
+      "volumen": 0.25
+     },
+     {
+      "en": 18.02,
+      "nombre": "hoja",
+      "volumen": 0.2
+     },
      {
       "en": 30.270000000000003,
       "nombre": "lapiz",
       "volumen": 0.35
      },
      {
-      "en": 34.06,
+      "en": 35.65,
       "nombre": "golpe",
       "volumen": 0.3
      },
@@ -3545,19 +3467,180 @@
       "volumen": 0.3
      }
     ],
-    "rotulos": [
-     {
-      "en": 33.5,
-      "forma": "tira",
-      "texto": "DEUDA INFLADA · M. CUETO, PRÓLOGO, P. 18",
-      "x": 110,
-      "y": 952,
-      "hasta": 39.77,
-      "caja": false,
-      "abajo": 996,
-      "alinea": "izquierda"
-     }
-    ],
+    "rotulos": [],
+    "riel": {
+     "linea": {
+      "desde": 1740,
+      "hasta": 2015,
+      "px_por_ano": 100,
+      "tramos": [
+       {
+        "id": "t1",
+        "desde": 1750,
+        "hasta": 1820,
+        "titulo": "I · La plata y el mercurio"
+       },
+       {
+        "id": "t2",
+        "desde": 1821,
+        "hasta": 1849,
+        "titulo": "II · El botín de la independencia"
+       },
+       {
+        "id": "t3",
+        "desde": 1849,
+        "hasta": 1859,
+        "titulo": "III · El guano"
+       },
+       {
+        "id": "t4",
+        "desde": 1860,
+        "hasta": 1879,
+        "titulo": "IV · El guano monopolizado y las obras"
+       },
+       {
+        "id": "t5",
+        "desde": 1879,
+        "hasta": 1884,
+        "titulo": "V · La guerra perdida"
+       },
+       {
+        "id": "t6",
+        "desde": 1884,
+        "hasta": 1895,
+        "titulo": "VI · Los ferrocarriles por la deuda"
+       },
+       {
+        "id": "t7",
+        "desde": 1895,
+        "hasta": 1931,
+        "titulo": "VII · Los empréstitos de la modernización"
+       },
+       {
+        "id": "t8",
+        "desde": 1931,
+        "hasta": 1963,
+        "titulo": "VIII · Los pactos secretos"
+       },
+       {
+        "id": "t9",
+        "desde": 1963,
+        "hasta": 1990,
+        "titulo": "IX · El contrabando y las empresas del Estado"
+       },
+       {
+        "id": "t10",
+        "desde": 1990,
+        "hasta": 2000,
+        "titulo": "X · El Estado capturado"
+       },
+       {
+        "id": "ep",
+        "desde": 2000,
+        "hasta": 2012,
+        "titulo": "Epílogo"
+       }
+      ],
+      "hitos": [
+       {
+        "id": "h-cuenta",
+        "fecha": "1820",
+        "hasta": 2000,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "Desde mil ochocientos veinte",
+        "fuente": "Q., apéndice, p. 554",
+        "rotulo": "LA CUENTA · 1820–2000"
+       },
+       {
+        "id": "h-colonia",
+        "fecha": "1750",
+        "hasta": 1820,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "viene desde la colonia",
+        "fuente": "Q., cap. 1",
+        "rotulo": "COLONIA"
+       },
+       {
+        "id": "h-ny",
+        "fecha": "2012",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nueva York",
+        "fuente": "Q., prólogo, p. 21; nota de los editores",
+        "rotulo": "NUEVA YORK"
+       },
+       {
+        "id": "h-muere",
+        "fecha": "2013-01",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Murió en enero de dos mil trece",
+        "fuente": "Histórica XXXVII.1, p. 158",
+        "rotulo": "ENERO DE 2013"
+       },
+       {
+        "id": "h-libro",
+        "fecha": "2013-05",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "El libro salió en mayo",
+        "fuente": "créditos: «Primera edición: Lima, mayo de 2013»",
+        "rotulo": "MAYO DE 2013"
+       },
+       {
+        "id": "h-nace",
+        "fecha": "1956",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nació en Lima, en mil novecientos cincuenta y seis",
+        "fuente": "Q., prólogo, p. 15",
+        "rotulo": "LIMA · 1956"
+       }
+      ]
+     },
+     "en": 0.3,
+     "cursor": {
+      "ano": 1980,
+      "mueve": [
+       {
+        "en": 10.16,
+        "dura": 1.6,
+        "ano": 1850,
+        "peso": "solemne"
+       },
+       {
+        "en": 40.58,
+        "dura": 1.4,
+        "ano": 1980,
+        "peso": "solemne"
+       }
+      ]
+     },
+     "rotulos": [],
+     "memoria": {
+      "marcas": [
+       {
+        "ano": 1980,
+        "texto": "1980",
+        "en": 0.3
+       },
+       {
+        "ano": 1850,
+        "texto": "1850",
+        "en": 24.68
+       }
+      ],
+      "cuentas": []
+     },
+     "tenue": [],
+     "oculto": []
+    },
     "fondo": "#1c1b19"
    },
    "audio": {

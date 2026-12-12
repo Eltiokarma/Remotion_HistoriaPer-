@@ -7506,6 +7506,61 @@
       "bytes": 2999132,
       "subido": "2026-12-12"
     },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v14/s05-01-pasillo.png": {
+      "sha256": "790666d8f018b23b66d384b431c32d700d5a5a8759af7b2f1e1d96206e0d0965",
+      "bytes": 2581015,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v14/s05-02-puerta.png": {
+      "sha256": "28647663731103b683a2ac460f38d0f14a4fa9dfbfed58d03cedd2580c83ead3",
+      "bytes": 2576098,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v14/s05-03-sala.png": {
+      "sha256": "dc1449b28971813b86aee7368515042f43475c9f48d2cdf83bed172409942500",
+      "bytes": 3466100,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v14/s05-04-libro-guano.png": {
+      "sha256": "78d2cc7da30dee4f2144501c54b24e61e5025b9f38cae6e22df3348ca73271b9",
+      "bytes": 3432334,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v14/s05-05-libro-lujos.png": {
+      "sha256": "85c461834aec3ef9becb71631b10aeee35af9a8a2f8276bbcea4582770806d36",
+      "bytes": 3517432,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v14/s05-06-libro-cuentas.png": {
+      "sha256": "8700c0c482979c5ed33a055857eea439cf796157d16c719dad5d0d3c6fea08c8",
+      "bytes": 2883001,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v14/s05-07-libro-torrico.png": {
+      "sha256": "d5115560e7e8541f800644e1c50175ed0ea101768ac2193dce8d76f409694176",
+      "bytes": 3278627,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v14/s05-08-grabado-torrico.png": {
+      "sha256": "76efea081abd883150db108087e4fafbca370646b07273f9683a9e55eaaba652",
+      "bytes": 3730285,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v14/s05-09-grabado-sellos.png": {
+      "sha256": "85cc0c7a42a1683dd5ba92eb245dcfcd89428e15d93c1f01681a37b7a5a6e8bb",
+      "bytes": 3835664,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v14/s05-10-manos-notas.png": {
+      "sha256": "bab22674d2e1fcc0046fc87ad27d6ef62ed75ec82455c3bc81d91f104b5d4537",
+      "bytes": 3337321,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v14/s05-11-tesis.png": {
+      "sha256": "72cac56ff10d06983d04e22a1070b22aa0afe79d0d80e488feacd56f303e0cd0",
+      "bytes": 3079887,
+      "subido": "2026-12-12"
+    },
     "public/videos/001-el-hombre/imagenes/higgsfield/v9/lima-2000-transicion.mp4": {
       "sha256": "f7e9177e724f6f2bb3dddcf104e3e2bbe7a2eb556a539836473771070262f5fe",
       "bytes": 6675449,
