@@ -35,6 +35,8 @@ Estados: **listo** = tiene fuente y puede ir a pantalla · **verificar** = falta
 | bolsa vacía | inversión | listo | 1,0 | 321 | «lógica» 8,84 s (v3e: plano P4, hilo a la bolsa vacía) | concepto, no dato: revisión del coordinador en b1b2.md (2026-12-12): la compra del cargo como inversión que se espera recuperar (la voz, 9,86–12,8 s) |
 | corona | rey de España | listo | 1,0 | 446 | B2 · «rey» 19,68 s | la voz; Corona de España |
 | libro | COBRÓ · DECLARÓ | listo | 1,0 | 508 | F15 / F17 · 119,40 s y 122,84 s (cabeceras) | dos cuentas, Q p. 68 |
+| monedas | 4 a 9 pesos al año | listo | 1,1 | 601 | C13 · «cuatro» 45,32 s (v3e: plano Q8, hilo al cuenco) | Q pp. 67-68 («entre cuatro y nueve pesos»); guion_apertura §8.2; la v1 y la v2 ya lo rotulaban |
+| arca | cajas reales | listo | 1,0 | 415 | «cajas» 51,22 s (v3e: plano Q11, hilo al arca) | Q p. 68; Seminario 2016, f. 81 (los corregidores entregaban el tributo a las cajas reales); biblia |
 | padrón | revisita / recuento de indios | listo | 1,6 | 472 | F7 · «revisita» 106,80 s | Q p. 68; qué es una visita, S f. 445 |
 
 Notas:
