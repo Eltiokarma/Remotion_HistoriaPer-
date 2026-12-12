@@ -615,3 +615,15 @@ fichas). Si se pasa del tope, «en nombre del rey» sale y la corona se lee sola
   - anclar los beats a las palabras;
   - comprobar que la toma no acelere en el puente ni antes de «Pero». Los prototipos aceleraban en los remates.
   - oír si `[thoughtful]` funciona en `eleven_v4`.
+
+## 12. Ajuste de Karma al final de la apertura (2026-12-12)
+
+Karma pidió que la apertura termine así: «y esa plata tenía que subir hasta las cajas reales, el tesoro del rey, e iba anotado en
+las cuentas de un libro. Pero en el camino alguien se quedaba con una parte.»
+
+- Aplicado en `voz_trabajo.txt`: las dos oraciones («…el tesoro del rey. Iba anotada…») quedan en una sola, unida con «e iba».
+- «anotado» se escribe «anotada», porque concuerda con «esa plata».
+- La oración completa («El corregidor cobraba el tributo, y esa plata… de un libro.») tiene 27 palabras, dos más que el tope de 25
+  del canal. Se deja así porque es la redacción pedida por Karma; queda anotado para oír si la toma se apura.
+- Se mantiene la coma de «en el camino, alguien», porque cierra el marco.
+- Sin respuesta todavía sobre la duración ni sobre «el pueblo vencido en la conquista». La voz no se genera.
