@@ -507,3 +507,27 @@ Si hay que volver a 2:30, propongo estos recortes, sin tocar el golpe ni el cier
 | La glosa de los criollos | unos 2,5 s |
 | «en México» | unos 0,5 s |
 | «más de cien años después del conde de Cañete» | unos 1,5 s |
+
+## 11. Remate dictado por Karma (2026-12-12)
+
+Karma dictó el remate. Se usa su texto; el Escribano solo tocó norma y ritmo:
+
+> Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de
+> noble, el de conde de Cañete. Y luego, el de virrey. Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a
+> Lima. Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. ¿Era corrupto? No alcanzó a gobernar, así que no se le
+> conoce ningún robo. Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos.
+
+| Karma dijo | Queda | Por qué |
+|---|---|---|
+| «de Flandes» (versión anterior) | «flamencos» | Lo pidió Karma; es la palabra de TEMPUS p. 59 |
+| «un título de noble. El de conde de Cañete.» | «un título de noble, el de conde de Cañete.» | Aposición: va con coma, no con punto |
+| «Y luego el de virrey.» | «Y luego, el de virrey.» | Coma tras el adverbio para la pausa al oído |
+| «Murió en el viaje antes de llegar a Lima.» | «…en el viaje, antes de llegar a Lima.» | Inciso con coma |
+| «Cayó enfermo en Acapulco. Mientras esperaba el barco a Perú.» | «Cayó enfermo en Acapulco, mientras esperaba el barco al Perú.» | La subordinada no va sola tras punto; «al Perú», como en todo el guion |
+| «No alcanzó a gobernar. Así que…» | «No alcanzó a gobernar, así que…» | «así que» une la consecuencia con coma |
+| «250,000» | «doscientos cincuenta mil» en la voz, «250 000» en pantalla | Miles con espacio, no con coma |
+
+- Sale la ironía de «donativo» y el «en México»; el cierre ahora termina en «pesos» y la música hace cadencia ahí.
+- «Y luego, el de virrey»: el nombramiento como virrey a cambio de los 250 000 pesos (TEMPUS p. 59; Quiroz p. 71, n. 25).
+- «por tan solo» es ironía de Karma sobre la cifra; no afirma nada nuevo.
+- La duración baja unos 3–4 s respecto de §10: el short queda en unos 2:39–2:43 (estimado, sin voz).
