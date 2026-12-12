@@ -38,6 +38,7 @@ Estados: **listo** = tiene fuente y puede ir a pantalla · **verificar** = falta
 | monedas | 4 a 9 pesos al año | listo | 1,1 | 601 | C13 · «cuatro» 45,32 s (v3e: plano Q8, hilo al cuenco) | Q pp. 67-68 («entre cuatro y nueve pesos»); guion_apertura §8.2; la v1 y la v2 ya lo rotulaban |
 | arca | cajas reales | listo | 1,0 | 415 | «cajas» 51,22 s (v3e: plano Q11, hilo al arca) | Q p. 68; Seminario 2016, f. 81 (los corregidores entregaban el tributo a las cajas reales); biblia |
 | padrón | revisita / recuento de indios | listo | 1,6 | 472 | F7 · «revisita» 106,80 s | Q p. 68; qué es una visita, S f. 445 |
+| regla (B7B8) | fines de la década / de 1720 | listo | 1,5 | 641 | F2 · «década» 97,54 s (v3e: plano R5, hilo a la llave 1725-1730) | «a finales del decenio de 1720», Q p. 68; guion_resto §10 |
 
 Notas:
 

@@ -110,4 +110,6 @@ export const ROTULOS2: Rotulo2[] = [
   { de: 'monedas', texto: '4 a 9 pesos al año', beat: 'C13 · «cuatro» 45,32 s (v3e: plano Q8, hilo al cuenco)', fuente: 'Q pp. 67-68 («entre cuatro y nueve pesos»); guion_apertura §8.2; la v1 y la v2 ya lo rotulaban', estado: 'listo' },
   { de: 'arca', texto: 'cajas reales', beat: '«cajas» 51,22 s (v3e: plano Q11, hilo al arca)', fuente: 'Q p. 68; Seminario 2016, f. 81 (los corregidores entregaban el tributo a las cajas reales); biblia', estado: 'listo' },
   { de: 'padrón', texto: 'revisita', linea2: 'recuento de indios', beat: 'F7 · «revisita» 106,80 s', fuente: 'Q p. 68; qué es una visita, S f. 445', estado: 'listo' },
+  // B7B8 (v3e, 90–120 s): la fecha de la revisita, en la regla del tiempo (plano R5)
+  { de: 'regla', texto: 'fines de la década', linea2: 'de 1720', beat: 'F2 · «década» 97,54 s (v3e: plano R5, hilo a la llave 1725-1730)', fuente: '«a finales del decenio de 1720», Q p. 68; guion_resto §10', estado: 'listo' },
 ];
