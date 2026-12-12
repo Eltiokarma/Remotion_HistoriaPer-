@@ -78,7 +78,9 @@ export const mapaPiezas = (ps: Pieza[], f: (p: P) => P): Pieza[] => ps.map((pz) 
 
 /* ───────────────────────── rig ───────────────────────── */
 
-export type TipoMano = 'abierta' | 'agarra' | 'relajada' | 'cuenco' | 'oculta';
+/** `sostiene` (nueva, 3.ª vuelta): la mano que sujeta un objeto plano por el canto, con los dedos DETRÁS (la masa va antes del
+ * objeto) y el pulgar delante, sobre la tapa (la última pieza, encima). Es la del cura con el breviario. */
+export type TipoMano = 'abierta' | 'agarra' | 'relajada' | 'cuenco' | 'oculta' | 'sostiene';
 /**
  * Ángulos de pantalla del brazo y del antebrazo, giro de la mano, `escorzo` (0–1: el antebrazo que viene hacia la cámara se
  * acorta) y tipo de mano. `tipo2` y `cruce` los pone `mezclaRig`: durante el cruce se ven las dos manos, `tipo` con opacidad
@@ -167,6 +169,17 @@ export const mano = (nombre: string, w: P, a: number, lado: 1 | -1, tipo: TipoMa
       lineas: [0, 1, 2].map((i) => linea([L(43, nud[i] + 5), L(33, nud[i] + 5.4)], { ancho: 0.75 })),
     });
     piezas.push({ nombre: `${nombre}-pulgar`, valor: 'luz', formas: [cap(L(6, 15), 8, L(34, 17), 7.2)] });
+    return piezas;
+  }
+  if (tipo === 'sostiene') {
+    // dorso de la mano visto de canto: palma y dedos juntos en una masa recta y redondeada (los dedos se esconden detrás del
+    // objeto), dos líneas cortas de nudillos, y el pulgar extendido por delante, casi paralelo a los dedos (sujeta, no aprieta)
+    piezas.push({
+      nombre: `${nombre}-dedos`, valor: 'luz',
+      formas: [forma([L(-2, -15), L(22, -18), L(46, -17), L(62, -12), L(70, -2), L(68, 8), L(58, 14), L(36, 17), L(14, 17), L(-2, 15)])],
+      lineas: [linea([L(36, -14), L(39, -4)], { ancho: 0.65 }), linea([L(48, -13), L(51, -3)], { ancho: 0.65 })],
+    });
+    piezas.push({ nombre: `${nombre}-pulgar`, valor: 'luz', formas: [cap(L(10, 13), 8.4, L(30, 21), 7.4), cap(L(30, 21), 7.4, L(50, 22), 6.4)] });
     return piezas;
   }
   if (tipo === 'relajada') {

@@ -392,24 +392,48 @@ export const figura2 = (tipo: Tipo2, r: Rig, o: Opciones2 = {}): Figura2 => {
       } else ad.push(...todo(m));
     }
   } else if (tipo === 'castelfuerte') {
-    // la espada al cinto (lado de atrás) con la mano apoyada en la empuñadura; la otra, relajada adelante
-    const G: P = [-70, 232];
-    ad.push({ nombre: 'vaina', valor: 'tinta', formas: [cap(G, 7, [-150, 560], 6)] });
-    ad.push({ nombre: 'guarda', valor: 'luz', formas: [forma([suma(G, [-22, -4]), suma(G, [20, -10]), suma(G, [22, -2]), suma(G, [-20, 6])]), conExtremos(elipse(suma(G, [-1, 2]), 9, 9))] });
-    ad.push({ nombre: 'puño-espada', valor: 'tinta', formas: [cap(suma(G, [2, -6]), 5, suma(G, [16, -40]), 5)] });
-    ad.push({ nombre: 'pomo-espada', valor: 'luz', formas: [conExtremos(circulo(suma(G, [18, -46]), 7))] });
-    ad.push(...todo(manoDe('I', bI, r.I)));
+    // la espada al cinto con la mano de atrás apoyada en la empuñadura; la otra, relajada adelante. 3.ª vuelta (Karma: «casi
+    // no se ve»): la espada sale del PUÑO (sigue a la mano al animar), con la empuñadura hacia arriba y adelante y la vaina hacia
+    // atrás y abajo, que sale de la silueta de la casaca. Tinta sobre tinta → filete de luz (`halo`) en vaina y puño; la
+    // guarda (concha y gavilanes), el pomo, la boquilla y la contera en luz.
+    const mI = manoDe('I', bI, r.I);
+    const F = anclas.puñoI;
+    const aI = ang(bI.E, bI.W) + r.I.mano;
+    const th = aI - 90; // eje de la empuñadura: perpendicular a los nudillos (como la vara)
+    const G = pol(F, -52, th), pomo = pol(F, 32, th), vainaFin = pol(G, 320, th + 180);
+    anclas.espada = G; anclas.vaina = vainaFin;
+    ad.push({ nombre: 'vaina', valor: 'tinta', formas: [cap(G, 8.5, vainaFin, 7)], halo: true,
+      lineas: [linea([pol(G, 40, th + 180 - 3.5), pol(G, 40, th + 180 + 3.5)], { color: 'luz', ancho: 1.4 })] });
+    ad.push({ nombre: 'boquilla', valor: 'luz', formas: [cap(pol(G, 16, th + 180), 9.6, pol(G, 30, th + 180), 9.2)] });
+    ad.push({ nombre: 'contera', valor: 'luz', formas: [cap(pol(vainaFin, -26, th + 180), 8.2, vainaFin, 7.6)] });
+    ad.push({ nombre: 'puño-espada', valor: 'tinta', formas: [cap(G, 5.5, pomo, 5)], halo: true });
+    // guarda: gavilanes (la cruz) y la concha, debajo del puño y separada de él: es lo que dice «espada» y no «bastón»
+    ad.push({ nombre: 'guarda', valor: 'luz', formas: [cap(pol(G, 30, th + 90), 6, pol(G, 30, th - 90), 6), conExtremos(elipse(pol(G, -3, th), 17, 10, th + 90))] });
+    ad.push(...mI.sin);
+    ad.push({ nombre: 'pomo-espada', valor: 'luz', formas: [conExtremos(circulo(pomo, 9))] });
+    ad.push(...mI.pulgar);
     ad.push(...brazo('D', bD), ...todo(manoDe('D', bD, r.D)));
   } else if (tipo === 'cura') {
     ad.push(...brazo('I', bI), ...brazo('D', bD));
     const mI = manoDe('I', bI, r.I), mD = manoDe('D', bD, r.D);
     if (o.libro) {
-      // breviario: tapa en tinta con el canto de las hojas en luz, sostenido por las dos manos
-      const B = mezcla(anclas.palmaI, anclas.palmaD, 0.5);
+      // breviario (3.ª vuelta: las manos parecían garras): el libro va ENTRE las dos manos, sujeto por los cantos. Los dedos
+      // quedan detrás (la masa de la mano va antes del libro) y los pulgares delante, sobre la tapa. El ancho del libro sale de la
+      // distancia entre las muñecas, así lo sostienen siempre. Tapa en tinta con filete de luz (separa del negro de la sotana),
+      // el canto de las hojas en luz abajo y a la derecha, la cruz y la cinta de registro en luz.
+      const wI = pol(bI.W, 6, ang(bI.E, bI.W)), wD = pol(bD.W, 6, ang(bD.E, bD.W));
+      const B = mezcla(wI, wD, 0.5);
+      const gB = ang(wI, wD);
+      const hw = Math.max(26, Math.hypot(wD[0] - wI[0], wD[1] - wI[1]) / 2 - 40), hh = 46;
+      const Q = (x: number, y: number): P => girar(suma(B, [x, y]), B, gB);
       anclas.breviario = B;
       ad.push(...mI.sin, ...mD.sin);
-      ad.push({ nombre: 'breviario', valor: 'tinta', formas: [forma([esq(suma(B, [-30, -26])), esq(suma(B, [30, -30])), esq(suma(B, [32, 10])), esq(suma(B, [-28, 14]))])],
-        lineas: [linea([suma(B, [-24, 8]), suma(B, [28, 4])], { color: 'luz', ancho: 1.2 }), linea([suma(B, [-2, -20]), suma(B, [-2, 0])], { color: 'luz', ancho: 0.8 }), linea([suma(B, [-10, -12]), suma(B, [6, -12])], { color: 'luz', ancho: 0.8 })] });
+      ad.push({ nombre: 'breviario-hojas', valor: 'luz', formas: [forma([esq(Q(-hw + 4, -hh + 6)), esq(Q(hw + 5, -hh + 6)), esq(Q(hw + 5, hh + 6)), esq(Q(-hw + 4, hh + 6))])],
+        lineas: [linea([Q(-hw + 8, hh + 2.5), Q(hw + 2, hh + 2.5)], { ancho: 0.5 }), linea([Q(hw + 2, -hh + 9), Q(hw + 2, hh + 2)], { ancho: 0.5 })] });
+      ad.push({ nombre: 'breviario', valor: 'tinta', halo: true, formas: [forma([esq(Q(-hw, -hh)), esq(Q(hw, -hh)), esq(Q(hw, hh)), esq(Q(-hw, hh))])],
+        lineas: [linea([Q(0, -hh * 0.55), Q(0, -hh * 0.05)], { color: 'luz', ancho: 1.1 }), linea([Q(-hw * 0.32, -hh * 0.38), Q(hw * 0.32, -hh * 0.38)], { color: 'luz', ancho: 1.1 }),
+          linea([Q(-hw + 7, -hh + 7), Q(hw - 7, -hh + 7), Q(hw - 7, hh - 7), Q(-hw + 7, hh - 7), Q(-hw + 7, -hh + 7)].map((p) => p), { color: 'luz', ancho: 0.45 })] });
+      ad.push({ nombre: 'breviario-cinta', valor: 'luz', formas: [cap(Q(hw * 0.3, hh - 2), 3, Q(hw * 0.36, hh + 26), 2.6)] });
       ad.push(...mI.pulgar, ...mD.pulgar);
     } else ad.push(...todo(mI), ...todo(mD));
   } else {
@@ -528,12 +552,12 @@ export const POSES2: Record<Tipo2, Record<string, Rig>> = {
   },
   castelfuerte: {
     /** F3: militar estricto: la mano en la empuñadura, el mentón alto */
-    quieto: { hombros: 0, cabeza: -4, baja: 0, D: br(86, 150, -10, 'relajada', 0.7), I: br(104, 60, 40, 'agarra', 0.55),
+    quieto: { hombros: 0, cabeza: -4, baja: 0, D: br(80, 100, -10, 'relajada', 0.8), I: br(104, 60, -30, 'agarra', 0.55),
       cara: { ...CARA0, cejaIn: 4, cejaEx: -2, boca: -2, ceño: 1 } },
   },
   cura: {
     /** F12: las manos con el breviario */
-    quieto: { hombros: 0, cabeza: 6, baja: 2, D: br(98, 196, -20, 'relajada', 0.55), I: br(82, -16, 20, 'relajada', 0.55),
+    quieto: { hombros: 0, cabeza: 6, baja: 2, D: br(85, 105, 80, 'sostiene', 0.36), I: br(95, 62, -67, 'sostiene', 0.49),
       cara: { ...CARA0, parpado: 0.25, cejaIn: 1, cejaEx: 1, boca: 0 } },
   },
   tributario: {
