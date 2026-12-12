@@ -374,4 +374,5 @@ Resultado: conserva el grabado sepia, sin deformaciones ni objetos inventados. P
 junta vertical entre la costa y la piscina se sigue viendo un instante. Para la prueba se insertó en s02 en los cuadros 114–205,
 con el color igualado y fundidos de 6 cuadros a la entrada y 18 a la salida. El rótulo y la viñeta vuelven con la imagen original.
 Clip crudo en R2: `fal/kling-costa-piscina-prueba.mp4`. Renders para Gerson en `historia/out/prologo-costuras/kling-*.mp4`, fuera
-de git. **Pendiente de Gerson:** usarlo y hacer las otras cinco (≈ $1,75 más), o descartarlo. No se integró en el código.
+de git. **Decisión de Gerson (2026-12-12): descartado**, igual que Happy Wan: «no me gusta ninguno… vamos a trabajar con la forma
+tradicional, frame a frame». Se vuelve a los cuadros intermedios inventados en el mismo estilo, y ahora más numerosos.
