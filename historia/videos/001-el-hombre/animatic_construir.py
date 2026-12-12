@@ -534,11 +534,12 @@ ny, kl, reg = W(s, 2, "nueva york"), W(s, 3, "herbert"), V.f(s, 5)["desde"] - 0.
 # el viaje París → Nueva York (Gerson, 2026-12-12: «sigue siendo muy corta. Debería tener más frames»; «necesita más cielo,
 # un frame más de cielo»; y luego: «no le pongas un segundo de duración ahí… y congeles la imagen… para que se genere
 # movimiento»). Dos tramos solapados: hacia el cielo («natural», que frena largo) y, antes de que llegue, hacia Nueva York
-# («pesado»). La cámara nunca se detiene: sobre el cielo baja a ~13 px por cuadro (antes pasaba a 147) y le da ~38 cuadros
-# (antes, 4); el resto del viaje, hasta 92 px por cuadro. Medido con los mismos bezier (scratch vel.py). 4,4 s; la voz no se mueve
+# («pesado»). La cámara nunca se detiene. Gerson: «quiero el cielo un 30% más rápido»: sobre el cielo baja a ~17 px por cuadro
+# (era 13; en v13c pasaba a 147) y le da ~29 cuadros (eran 38; en v13c, 4); el resto del viaje, hasta 96 px por cuadro.
+# Calculado con los mismos bezier de la cámara. 4,35 s; la voz no se mueve
 VIAJE0 = 0.3 + 9.0 + 0.02
-CIELO = [(VIAJE0, 2.2, 2900, 540, 1.08, "natural")]
-LLEGA0 = VIAJE0 + 1.38                      # el tramo a Nueva York arranca mientras el primero todavía se mueve
+CIELO = [(VIAJE0, 2.5, 2800, 540, 1.08, "natural")]
+LLEGA0 = VIAJE0 + 1.35                      # el tramo a Nueva York arranca mientras el primero todavía se mueve
 LLEGA = LLEGA0 + 3.0
 assert 13.5 < LLEGA < V.f(s, 3)["desde"] - 1.0, "el viaje a Nueva York choca con la frase de Klein"
 max_en = W(s, 10)

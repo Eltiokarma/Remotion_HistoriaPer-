@@ -441,3 +441,8 @@ genere movimiento»).** Se quitó la deriva de 1 s. Ahora son dos tramos solapad
 largo; y, antes de que ese llegue, hacia Nueva York, con peso «pesado». La cámara nunca se detiene. Sobre el cielo baja a unos
 13 px por cuadro y le da unos 38 cuadros (en v13c pasaba a 147 px por cuadro y le daba 4); en el resto del viaje llega a 92.
 Dura 4,4 s (9,32 → 13,70) y la voz no se movió. Render: `historia/out/prologo-costuras/v13e-s06-270-450.mp4`.
+
+**El cielo, un 30 % más rápido (2026-12-12; Gerson: «quiero el cielo un 30% más rápido»).** Los mismos dos tramos solapados,
+reajustados: hacia el cielo 2,5 s y, 1,35 s después de arrancar, hacia Nueva York 3,0 s. Sobre el cielo la cámara pasa a unos
+17 px por cuadro (era 13: un 31 % más rápido) y el cielo ocupa unos 29 cuadros (eran 38); sigue sin detenerse. Llega a Nueva
+York en 13,67 s y la voz no se movió. Render: `historia/out/prologo-costuras/v13f-s06-270-450.mp4`.
