@@ -80,6 +80,9 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
     fija: z.boolean().default(false),
     en: z.number().default(0),
     sale: z.number().optional(),
+    /** Cuánto tarda en irse desde `sale`, en segundos (por omisión, la salida corta de la Mesa). Para un desvanecerse lento
+     *  (Prólogo s10, Gerson 2026-12-12: los países y los departamentos se apagan hasta desaparecer). */
+    sale_dura: z.number().positive().optional(),
     /**
      * Cuadro intermedio de un paneo (Gerson, 2026-12-12: «hay que inventarse frames intermedios»): la capa solo se ve
      * entre `desde` y `hasta`, entera en `pico` y fundida a cada lado. Es la vista redibujada de ese instante del viaje, puesta

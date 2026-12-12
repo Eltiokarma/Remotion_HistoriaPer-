@@ -64,7 +64,7 @@ const conClase = (c: C): boolean => c.tipo === 'texto' && !!c.clase && c.entra =
 /** Cuánto está la capa: entrada (0→1) por su modo, menos la salida. */
 const presencia = (t: number, c: C) => {
   const k = c.entra === 'corte' ? (t >= c.en ? 1 : 0) : tramo(t, c.en, c.dura, c.entra === 'cae' ? 'tenso' : c.peso);
-  const s = c.sale === undefined ? 0 : tramo(t, c.sale, SALIDA, 'natural');
+  const s = c.sale === undefined ? 0 : tramo(t, c.sale, c.sale_dura ?? SALIDA, 'natural');
   if (c.ventana) {
     const v = c.ventana;
     const kv = tramo(t, v.desde, v.pico - v.desde, 'natural') * (1 - tramo(t, v.pico, v.hasta - v.pico, 'natural'));

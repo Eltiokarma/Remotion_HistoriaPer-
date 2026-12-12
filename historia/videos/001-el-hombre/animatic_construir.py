@@ -746,7 +746,12 @@ PERDIDAS = [("nueva-granada", 1.8, 1739, ["1739 · NUEVA GRANADA", "NUEVO VIRREI
             ("colombia-1922", 10.4, 1922, ["1922 · TRATADO CON COLOMBIA", "ENTRE EL PUTUMAYO Y EL CAQUETÁ"], 45),
             ("arica", 11.8, 1929, ["1929 · ARICA, A CHILE", "TRATADO DE LIMA"], 45)]
 FIN_P = 13.4  # el Perú de hoy se rompe por departamentos
-g10 = [capa_mapa("vecinos.svg", 0.1, apaga=[{"en": 0, "nivel": 1, "dura": 0.01}])]
+# Desaparecer (Gerson, 2026-12-12): del segundo 13 al 16, lo perdido se desvanece hasta 0 (ya estaba apagado al 30 %); Brasil y
+# las Guayanas, que nunca fueron del Virreinato, se suman al desvanecerse desde el 14, cuando el Perú ya empezó a agrietarse, y
+# también se van para el 16. Del 16 al 18, los pedazos del Perú que se separan se desvanecen también, primero los del borde: queda
+# el tarjetón del próximo episodio.
+APAGA_PERDIDO, APAGA_VECINOS, APAGA_PERU = 13.0, 14.0, 16.0
+g10 = [capa_mapa("vecinos.svg", 0.1, apaga=[{"en": 0, "nivel": 1, "dura": 0.01}], sale=APAGA_VECINOS, sale_dura=2.0)]
 lab = []
 for k, (pz, en_, ano, nom, d) in enumerate(PERDIDAS):
     cx, cy = MJ["centros"][pz]
@@ -763,8 +768,8 @@ for k, (pz, en_, ano, nom, d) in enumerate(PERDIDAS):
     sale_ = round(en_ + 0.45, 2)
     se_va = [{"en": 0.3, "dura": round(sale_ - 0.3, 2), "x": p1[0], "y": p1[1], "peso": "natural"},
              {"en": sale_, "dura": 2.4, "x": dx, "y": dy, "peso": "solemne"}]
-    g10.append(capa_mapa(pz + ".svg", mueve=se_va, apaga=[{"en": round(en_ + 2.0, 2), "nivel": 0.3, "dura": 1.4}]))
-    g10.append(capa_mapa(pz + "-roja.svg", round(en_, 2), dura=0.5, mueve=se_va, apaga=[{"en": round(en_ + 2.0, 2), "nivel": 0.3, "dura": 1.4}]))
+    g10.append(capa_mapa(pz + ".svg", mueve=se_va, apaga=[{"en": round(en_ + 2.0, 2), "nivel": 0.3, "dura": 1.4}], sale=APAGA_PERDIDO, sale_dura=3.0))
+    g10.append(capa_mapa(pz + "-roja.svg", round(en_, 2), dura=0.5, mueve=se_va, apaga=[{"en": round(en_ + 2.0, 2), "nivel": 0.3, "dura": 1.4}], sale=APAGA_PERDIDO, sale_dura=3.0))
     sig_ = PERDIDAS[k + 1][1] if k + 1 < len(PERDIDAS) else FIN_P
     # una etiqueta a la vez (sale cuando entra la siguiente), a la altura de su pieza
     lab.append(txt(nom, 1640, min(max(cy, 190), 960), 560, round(en_ + 0.2, 2), 24, "papel", "mono", respaldo=True, sale=round(sig_ + 0.1, 2)))
@@ -788,7 +793,7 @@ for r_, i in enumerate(orden):
     viaje = 26 + 0.45 * dist + rnd.uniform(0, 14)
     grieta = 6 + 0.07 * dist
     parte = round(ROMPE + 0.06 * r_ + rnd.uniform(0, 0.1), 2)
-    g10.append(capa_mapa(DEPS[i]["src"], round(GRIETA, 2), dura=1.0,
+    g10.append(capa_mapa(DEPS[i]["src"], round(GRIETA, 2), dura=1.0, sale=round(APAGA_PERU + 0.025 * r_, 2), sale_dura=1.5,
                          mueve=[{"en": round(GRIETA + 0.2, 2), "dura": round(parte - GRIETA - 0.2, 2), "x": round(960 + ux_ * grieta), "y": round(540 + uy_ * grieta), "peso": "natural"},
                                 {"en": parte, "dura": 1.9, "x": round(960 + ux_ * viaje), "y": round(540 + uy_ * viaje), "peso": "solemne"}]))
 g10 += lab
