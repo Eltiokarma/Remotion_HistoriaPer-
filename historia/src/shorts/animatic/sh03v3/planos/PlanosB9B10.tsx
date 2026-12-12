@@ -389,7 +389,8 @@ const T6: React.FC<{ f: number }> = ({ f }) => {
  * el plano es el comerciante (él) junto al sitial apagado con su precio, y la etiqueta se mece en «pasó» (V4 135,20 s) en lugar de
  * «compró». El cuadro V3 de la palabra nueva sale de `retiempo.ts`.
  */
-const PASO_V4 = v3DeV4s(135.2);
+// «pasó» = 136,933 s desde los silencios añadidos el 2026-12-12 (antes 135,20; +1,733 s)
+const PASO_V4 = v3DeV4s(136.933);
 const S7 = { x: 790, y: 1560, s: 1.0 };
 const C7 = { x: 280, y: 640 + 92 * 1.45, s: 1.45 };
 const COM7 = armar('comerciante', rigDe2('comerciante', 'quieto'), { bolsa: { abre: 0, lleno: 0 } }, C7);
