@@ -99,7 +99,8 @@
    "7": 5.0
   },
   "s08": {
-   "5": 6.0
+   "5": 6.0,
+   "26": 3.0
   },
   "s09": {
    "3": 6.5,
@@ -567,8 +568,72 @@
     0.5
    ],
    [
-    "Quiroz lo llama una especulación muy rentable.",
+    "Quiroz lo llama una especulación muy rentable. [pause]",
     3.0
+   ],
+   [
+    "[calm] [serious] Ese contrato se conserva, y dice más de lo que cuenta Quiroz.",
+    0.5
+   ],
+   [
+    "Es del seis de agosto de mil ochocientos cincuenta y dos, y lleva la rúbrica de Echenique. [pause]",
+    1.2
+   ],
+   [
+    "[calm] [slowly] Primero, el adelanto.",
+    0.4
+   ],
+   [
+    "Los intereses de esos dos millones se pagarían en Londres, con el dinero del guano.",
+    0.4
+   ],
+   [
+    "Y Jígan los devolvería en tres años, con vales de consolidación. [pause]",
+    1.2
+   ],
+   [
+    "Segundo, el tren.",
+    0.4
+   ],
+   [
+    "Sería propiedad de Jígan por noventa y nueve años: hasta mil novecientos cincuenta y uno.",
+    0.5
+   ],
+   [
+    "Con terrenos del Estado, sin pagar contribuciones en todo ese tiempo, y con permiso para traer cuatrocientos trabajadores chinos. [pause]",
+    1.2
+   ],
+   [
+    "Tercero, la ganancia.",
+    0.4
+   ],
+   [
+    "Por veinticinco años, el Estado le aseguraba el seis y medio por ciento sobre los dos millones: unos ciento treinta mil pesos al año.",
+    0.5
+   ],
+   [
+    "Si el tren ganaba menos, la diferencia la ponía el fisco. [pause]",
+    1.5
+   ],
+   [
+    "[calm] [serious] En septiembre de mil ochocientos cincuenta y tres, Jígan traspasó sus derechos a una compañía en Londres.",
+    0.5
+   ],
+   [
+    "El tren todavía no corría. [pause]",
+    1.5
+   ],
+   [
+    "Y el tren no dio esa ganancia.",
+    0.5
+   ],
+   [
+    "En mil ochocientos cincuenta y nueve, el gobierno escribió que cada año el Erario tenía que cubrir el déficit.",
+    0.6
+   ],
+   [
+    "En mil ochocientos sesenta y tres, que ese déficit casi se había triplicado.",
+    2.5
    ]
   ],
   "s09": [

@@ -65,72 +65,168 @@
   ]
  },
  "s08": {
-  "duracion": 54.95,
+  "duracion": 126.11,
   "frases": [
    {
     "texto": "Un vale era un papel en el que el Estado reconocía que te debía.",
     "desde": 0.3,
-    "hasta": 4.02,
+    "hasta": 3.98,
     "cubre": 1.0
    },
    {
     "texto": "Pongamos un vale de mil pesos.",
-    "desde": 4.62,
-    "hasta": 6.32,
+    "desde": 4.54,
+    "hasta": 6.46,
     "cubre": 0.8333333333333334
    },
    {
     "texto": "En el mercado, ese vale se vendía por unos cuatrocientos.",
-    "desde": 6.78,
-    "hasta": 10.02,
+    "desde": 6.98,
+    "hasta": 10.26,
     "cubre": 1.0
    },
    {
     "texto": "Un bono de mil pesos, en cambio, pronto llegó a venderse por casi mil.",
-    "desde": 10.72,
-    "hasta": 14.34,
+    "desde": 10.82,
+    "hasta": 14.54,
     "cubre": 0.8571428571428571
    },
    {
     "texto": "Ahora imagina que un funcionario, en nombre del Estado, te recibe el vale y te entrega un bono por la misma suma escrita.",
-    "desde": 15.98,
-    "hasta": 22.44,
+    "desde": 16.359,
+    "hasta": 22.72,
     "cubre": 1.0
    },
    {
     "texto": "Tus cuatrocientos pesos se vuelven casi mil.",
-    "desde": 22.98,
-    "hasta": 25.24,
+    "desde": 23.2,
+    "hasta": 25.5,
     "cubre": 0.8571428571428571
    },
    {
     "texto": "En agosto de mil ochocientos cincuenta y dos, entre los dos plazos de la consolidación, Echenique ya había aprobado un canje así con Joseph Jígan, el contratista del ferrocarril de Tacna a Arica.",
-    "desde": 26.82,
-    "hasta": 37.36,
+    "desde": 27.0,
+    "hasta": 37.38,
     "cubre": 0.9696969696969697
    },
    {
     "texto": "En nombre del Estado, le entregó por adelantado dos millones en bonos.",
-    "desde": 37.86,
-    "hasta": 41.58,
+    "desde": 37.92,
+    "hasta": 41.62,
     "cubre": 1.0
    },
    {
     "texto": "A cambio, Jígan le iría entregando dos millones en vales: al comienzo, solo quinientos mil, y el resto en dos años.",
-    "desde": 42.04,
-    "hasta": 48.88,
+    "desde": 42.06,
+    "hasta": 48.72,
     "cubre": 0.9047619047619048
    },
    {
     "texto": "Con ese negocio financió el ferrocarril.",
-    "desde": 49.36,
-    "hasta": 51.24,
+    "desde": 49.16,
+    "hasta": 51.04,
     "cubre": 1.0
    },
    {
     "texto": "Quiroz lo llama una especulación muy rentable.",
-    "desde": 51.7,
-    "hasta": 54.66,
+    "desde": 51.42,
+    "hasta": 54.16,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Ese contrato se conserva, y dice más de lo que cuenta Quiroz.",
+    "desde": 57.16,
+    "hasta": 60.38,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Es del seis de agosto de mil ochocientos cincuenta y dos, y lleva la rúbrica de Echenique.",
+    "desde": 60.82,
+    "hasta": 65.14,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Primero, el adelanto.",
+    "desde": 66.34,
+    "hasta": 67.8,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Los intereses de esos dos millones se pagarían en Londres, con el dinero del guano.",
+    "desde": 68.26,
+    "hasta": 72.38,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y Jígan los devolvería en tres años, con vales de consolidación.",
+    "desde": 72.74,
+    "hasta": 76.2,
+    "cubre": 0.9090909090909091
+   },
+   {
+    "texto": "Segundo, el tren.",
+    "desde": 77.4,
+    "hasta": 78.64,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Sería propiedad de Jígan por noventa y nueve años: hasta mil novecientos cincuenta y uno.",
+    "desde": 79.06,
+    "hasta": 83.66,
+    "cubre": 0.9333333333333333
+   },
+   {
+    "texto": "Con terrenos del Estado, sin pagar contribuciones en todo ese tiempo, y con permiso para traer cuatrocientos trabajadores chinos.",
+    "desde": 84.02,
+    "hasta": 90.86,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Tercero, la ganancia.",
+    "desde": 92.06,
+    "hasta": 93.46,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Por veinticinco años, el Estado le aseguraba el seis y medio por ciento sobre los dos millones: unos ciento treinta mil pesos al año.",
+    "desde": 93.84,
+    "hasta": 100.82,
+    "cubre": 0.875
+   },
+   {
+    "texto": "Si el tren ganaba menos, la diferencia la ponía el fisco.",
+    "desde": 101.18,
+    "hasta": 104.0,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En septiembre de mil ochocientos cincuenta y tres, Jígan traspasó sus derechos a una compañía en Londres.",
+    "desde": 105.5,
+    "hasta": 110.62,
+    "cubre": 0.9411764705882353
+   },
+   {
+    "texto": "El tren todavía no corría.",
+    "desde": 111.0,
+    "hasta": 112.56,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y el tren no dio esa ganancia.",
+    "desde": 114.06,
+    "hasta": 115.88,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En mil ochocientos cincuenta y nueve, el gobierno escribió que cada año el Erario tenía que cubrir el déficit.",
+    "desde": 116.26,
+    "hasta": 121.56,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En mil ochocientos sesenta y tres, que ese déficit casi se había triplicado.",
+    "desde": 121.9,
+    "hasta": 125.78,
     "cubre": 1.0
    }
   ]

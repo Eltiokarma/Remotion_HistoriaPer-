@@ -500,7 +500,7 @@
   ]
  },
  "s08": {
-  "duracion": 69.65,
+  "duracion": 158.06,
   "frases": [
    {
     "desde": 0.3,
@@ -556,6 +556,86 @@
     "desde": 63.95,
     "hasta": 66.65,
     "texto": "Quiroz lo llama una especulación muy rentable."
+   },
+   {
+    "desde": 69.65,
+    "hasta": 74.26,
+    "texto": "Ese contrato se conserva, y dice más de lo que cuenta Quiroz."
+   },
+   {
+    "desde": 74.76,
+    "hasta": 81.3,
+    "texto": "Es del seis de agosto de mil ochocientos cincuenta y dos, y lleva la rúbrica de Echenique."
+   },
+   {
+    "desde": 82.5,
+    "hasta": 83.65,
+    "texto": "Primero, el adelanto."
+   },
+   {
+    "desde": 84.05,
+    "hasta": 89.82,
+    "texto": "Los intereses de esos dos millones se pagarían en Londres, con el dinero del guano."
+   },
+   {
+    "desde": 90.22,
+    "hasta": 94.45,
+    "texto": "Y Jígan los devolvería en tres años, con vales de consolidación."
+   },
+   {
+    "desde": 95.65,
+    "hasta": 96.81,
+    "texto": "Segundo, el tren."
+   },
+   {
+    "desde": 97.21,
+    "hasta": 102.98,
+    "texto": "Sería propiedad de Jígan por noventa y nueve años: hasta mil novecientos cincuenta y uno."
+   },
+   {
+    "desde": 103.48,
+    "hasta": 110.78,
+    "texto": "Con terrenos del Estado, sin pagar contribuciones en todo ese tiempo, y con permiso para traer cuatrocientos trabajadores chinos."
+   },
+   {
+    "desde": 111.98,
+    "hasta": 113.14,
+    "texto": "Tercero, la ganancia."
+   },
+   {
+    "desde": 113.54,
+    "hasta": 122.77,
+    "texto": "Por veinticinco años, el Estado le aseguraba el seis y medio por ciento sobre los dos millones: unos ciento treinta mil pesos al año."
+   },
+   {
+    "desde": 123.27,
+    "hasta": 127.5,
+    "texto": "Si el tren ganaba menos, la diferencia la ponía el fisco."
+   },
+   {
+    "desde": 129.0,
+    "hasta": 135.54,
+    "texto": "En septiembre de mil ochocientos cincuenta y tres, Jígan traspasó sus derechos a una compañía en Londres."
+   },
+   {
+    "desde": 136.04,
+    "hasta": 137.96,
+    "texto": "El tren todavía no corría."
+   },
+   {
+    "desde": 139.46,
+    "hasta": 142.15,
+    "texto": "Y el tren no dio esa ganancia."
+   },
+   {
+    "desde": 142.65,
+    "hasta": 149.96,
+    "texto": "En mil ochocientos cincuenta y nueve, el gobierno escribió que cada año el Erario tenía que cubrir el déficit."
+   },
+   {
+    "desde": 150.56,
+    "hasta": 155.56,
+    "texto": "En mil ochocientos sesenta y tres, que ese déficit casi se había triplicado."
    }
   ]
  },

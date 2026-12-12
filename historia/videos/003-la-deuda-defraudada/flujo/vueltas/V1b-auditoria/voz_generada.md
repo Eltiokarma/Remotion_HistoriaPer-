@@ -56,3 +56,10 @@ atada a los plazos de 1852 («En agosto de mil ochocientos cincuenta y dos, entr
 había aprobado un canje así con Joseph Hegan, el contratista del ferrocarril de Tacna a Arica»), y en pantalla entra la línea de
 tiempo del acto III. «El contratista»: así lo llama Quiroz en agosto de 1852; según el Museo Ferroviario de Tacna, el contrato
 del ferrocarril es del 6 de agosto de 1852 [VERIFICAR]. Tomas regeneradas: s02 124,8 s, s08 55,0 s. Voz completa: 968 s.
+
+**Quinta nota de Gerson (2026-12-12): el contrato de Hegan.** «Hay que buscarlo y expandirlo»; «no se siente lo escandaloso».
+La s08 suma el contrato original del 6 de agosto de 1852 (fuente primaria, `flujo/vueltas/V2-voz/investigacion_hegan.md`):
+rúbrica de Echenique; los intereses pagados con el guano; el tren de Hegan por 99 años; la ganancia del 6,5 % garantizada por
+25 años; el traspaso en Londres en 1853, antes de que corriera el tren; y el déficit que pagó el Erario (1859, 1863). Sin
+adjetivos: la lista en tres («Primero… Segundo… Tercero…») y el giro, más bajo. Toma: 126,1 s. Voz completa: 1039 s (17:19).
+El guion pasa el techo de 2500 palabras (≈ 2630): se avisa a Gerson.
