@@ -377,3 +377,5 @@ Resueltos el 2026-12-11 (ver «Registro de decisiones»). Abiertos:
 | 2026-12-12 | V1 | s14 ¶4 es el único plano cerrado a sangre del episodio; s05 baja (grabado clavado a ≤ 45 %) para que el pico vuelva a s14 | Estructura V1 | — |
 | 2026-12-12 | V1 | s08–s09 sobre el mapa del Atlántico: el espacio se abre en el acto III | Estructura V1 | — |
 | 2026-12-12 | V1 | En pantalla se escriben `TABLA RASA`, `ESPECULADOR` y `CANJE`; «suma escrita» igual que la voz | Enseñar V1 | — |
+| 2026-12-12 | V1b | Auditoría conjunta de las diez sillas (pedido de Gerson); paquete final de voz con fe; regla de uniones contra el error del prólogo; imágenes que falten en fal.ai | `vueltas/V1b-auditoria/decision.md` | — |
+| 2026-12-12 | V2 | Voz de la fusión generada en ElevenLabs (15 tomas, ≈ 926 s); grafía de toma «Jígan» para Hegan; silencio de s04 recortado a 2,2 s | `vueltas/V1b-auditoria/voz_generada.md` | — |

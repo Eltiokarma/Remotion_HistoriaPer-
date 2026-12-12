@@ -4186,24 +4186,27 @@
       "fase": "e2",
       "titulo": "Ep. 3 fusionado · V2: acto piloto III con voz de trabajo",
       "entregable": "Acto III (s07–s09) con voz de trabajo del clon, animatic en el motor y música temporal; para que Gerson lo oiga (s01 + acto III).",
-      "estado": "pendiente",
+      "estado": "en_curso",
       "depende_de": [
         "ep3-fusion-v1"
       ],
       "prevista": null,
       "real": {
-        "inicio": null,
+        "inicio": "2026-12-12",
         "fin": null
       },
       "bloqueo": null,
-      "evidencia": [],
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/flujo/vueltas/V1b-auditoria/decision.md",
+        "historia/videos/003-la-deuda-defraudada/flujo/vueltas/V1b-auditoria/voz_generada.md"
+      ],
       "tiempo": {
         "humano_min": null,
         "agente": null,
         "render_s": null,
         "maquina": null
       },
-      "nota": "Piezas que faltan para el piloto: balanzas (vector propio), postal del Támesis y variante de la carta a Murrieta."
+      "nota": "Auditoría conjunta V1b de las diez sillas hecha (pedido de Gerson); voz de la fusión generada en ElevenLabs con el clon: 15 tomas, ≈ 926 s medidos, cotejadas; episodio ≈ 18:40 con respiros. Siguen: imágenes (fal.ai, con hoja de prueba en el laboratorio) y animatic del acto piloto III con la regla de uniones. Sin merge a main sin Gerson."
     }
   ]
 }

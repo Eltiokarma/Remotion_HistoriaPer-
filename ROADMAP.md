@@ -12,7 +12,7 @@ Actualizado: **2026-12-11**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **115** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **115** · 🔄 en curso: **17** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -174,7 +174,7 @@ gantt
   Ep. 3 fusionado · V1 la tira en grises :done, ep3fusionv1, 2026-12-12, 1d
 ```
 
-Sin fecha (33): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `ep3-fusion-v2` (⏳ pendiente).
+Sin fecha (33): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `ep3-fusion-v2` (🔄 en curso).
 
 ## Tareas
 
@@ -1172,12 +1172,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Pasa con condición: la tira cuenta a medias (4 de 9 eslabones enteros con la voz tapada); las correcciones del acto III van a V2, las demás a la V3 de cada acto. Sin merge a main sin Gerson.
   - Evidencia: [tira/tira.md](historia/videos/003-la-deuda-defraudada/flujo/vueltas/V1-episodio/tira/tira.md) · [V1-episodio/decision.md](historia/videos/003-la-deuda-defraudada/flujo/vueltas/V1-episodio/decision.md)
-- [ ] **Ep. 3 fusionado · V2: acto piloto III con voz de trabajo** `ep3-fusion-v2` — ⏳ pendiente
+- [ ] **Ep. 3 fusionado · V2: acto piloto III con voz de trabajo** `ep3-fusion-v2` — 🔄 en curso
   - Entregable: Acto III (s07–s09) con voz de trabajo del clon, animatic en el motor y música temporal; para que Gerson lo oiga (s01 + acto III).
   - Depende de: `ep3-fusion-v1`
-  - Prevista: — · Real: null
+  - Prevista: — · Real: 2026-12-12 → …
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Piezas que faltan para el piloto: balanzas (vector propio), postal del Támesis y variante de la carta a Murrieta.
+  - Nota: Auditoría conjunta V1b de las diez sillas hecha (pedido de Gerson); voz de la fusión generada en ElevenLabs con el clon: 15 tomas, ≈ 926 s medidos, cotejadas; episodio ≈ 18:40 con respiros. Siguen: imágenes (fal.ai, con hoja de prueba en el laboratorio) y animatic del acto piloto III con la regla de uniones. Sin merge a main sin Gerson.
+  - Evidencia: [V1b-auditoria/decision.md](historia/videos/003-la-deuda-defraudada/flujo/vueltas/V1b-auditoria/decision.md) · [V1b-auditoria/voz_generada.md](historia/videos/003-la-deuda-defraudada/flujo/vueltas/V1b-auditoria/voz_generada.md)
 
 ## Máquinas
 
