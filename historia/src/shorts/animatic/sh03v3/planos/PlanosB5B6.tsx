@@ -448,7 +448,8 @@ const R13: React.FC<{ f: number }> = ({ f }) => {
     <g>
       <Fondo><FondoPueblo y0={0} alto={1920} pueblo={820} e={1.3} horizonte={1240} /></Fondo>
       <Plana id="v3e-r13-cac" fig={CAC13.fig} c={C_R13} k={tramo(f, BR.caciques - 6, 12, 'natural')} caja={[-360, 1000]} />
-      <Rotulo3 id="v3e-r13-r" texto="cacique" linea2="jefe de su comunidad" x={96} y={216} ancla={{ x: cab.x - 30, y: cab.y - 120 }} k={tramo(f, BR.caciques + 2, 10, 'ligero')} />
+      <Rotulo3 id="v3e-r13-r" texto="cacique" linea2="jefe de su comunidad" x={96} y={216} ancla={{ x: cab.x - 30, y: cab.y - 120 }} k={tramo(f, BR.caciques - 4, 10, 'ligero')} />
+      {/* auditoría 12-12: entraba en «caciques» + 2 y el plano corta en 2700: 1,36 s para 27 c (19,9 c/s); con − 4, 1,57 s (17,2 c/s) */}
     </g>
   );
 };

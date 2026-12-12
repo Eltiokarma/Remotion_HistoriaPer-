@@ -520,8 +520,10 @@ const C13 = { x: 540, y: 700, s: 1.7, mira: 1 as const };
 const CORR13 = armar('corregidor', rigDe2('corregidor', 'quieto'), {}, C13);
 const MESA13 = 1330;
 const R13: React.FC<{ f: number }> = ({ f }) => {
-  const k = tramo(f, BR.llevaban, 14, 'pesado');
-  const x = mix(1240, 600, k);
+  // auditoría 12-12: salía de x 1240 y su borde izquierdo (≈ 990) asomaba en el cuadro desde el corte (111,99 s V4) hasta
+  // «llevaban» (112,79): un trozo de libro pegado al borde 0,8 s. Ahora espera entero fuera de cuadro (borde ≈ 1110)
+  const k = tramo(f, BR.llevaban, 16, 'pesado');
+  const x = mix(1360, 600, k);
   return (
     <g>
       <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.palacio} /></Fondo>
