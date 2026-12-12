@@ -217,7 +217,7 @@ Escribano (`fe_escribano_v6_2026-12-04.md`) y pasó a la v7; «cotejo v3» = cot
 | «control cuasimonopólico sobre el grueso de las finanzas peruanas» | Q, p. 207 | cotejo v3 · [VERIFICAR] página impresa | s15 |
 
 **Términos fijos** (de la v7 y la v3; no se cambian por sinónimos): reclamo · expediente · consolidación · vale · plazo oficial ·
-deuda interna / deuda externa · bono · canje (en voz: «cambio») · especulador · *los consolidados* · lavar · tabla rasa · junta.
+deuda interna / deuda externa · bono · canje (también en voz) · especulador · *los consolidados* · lavar · tabla rasa · junta.
 «Tenedores» no se dice en voz sin presentarlo (v7): «los que tenían vales y bonos» (v3).
 
 **Fe por acto:** ninguna todavía. Los actos I y II salen casi enteros de frases con fe (v6/v7): el Escribano hace el diff contra la
