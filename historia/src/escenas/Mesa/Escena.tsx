@@ -19,6 +19,7 @@ import { MarcaRecreacion } from '../../components/expediente/Recreacion';
 import { MascotaCiclo } from '../../components/expediente/Mascota';
 import { MapaPapel } from '../../components/expediente/MapaPapel';
 import { RielCuadro } from '../../components/expediente/Linea';
+import { CameraMotionBlur } from '@remotion/motion-blur';
 import { encendido } from '../../components/expediente/Foco';
 import { Caida, Equis, Fuego, LluviaMonedas, Muro, Nubes, Reflejo, Viento } from '../../components/expediente/Vivo';
 
@@ -617,22 +618,27 @@ const RielDeCuadro: React.FC<{ r: NonNullable<P['riel']>; t: number }> = ({ r, t
   );
 };
 
-/** La mesa de capas (ver esquema.ts). */
-export const Mesa: React.FC<EscenaProps<P>> = ({ props, video }) => {
-  const fps = video.fps;
-  const t = useCurrentFrame() / fps;
-  const pal = video.paleta;
+/** Dónde mira la cámara en el segundo t (centro del mundo y escala). */
+const camaraEn = (props: P, t: number) => {
   let cx = props.inicio.x, cy = props.inicio.y, ce = props.inicio.escala;
   for (const m of props.camara) {
     const k = tramo(t, m.en, m.dura, m.peso);
     cx = mix(cx, m.x, k); cy = mix(cy, m.y, k); ce = m.log ? Math.exp(mix(Math.log(ce), Math.log(m.escala), k)) : mix(ce, m.escala, k);
   }
+  return { cx, cy, ce };
+};
+
+/** El mundo de la mesa visto por la cámara. Lee su propio cuadro, para que el obturador pueda pedirle instantes intermedios. */
+const Mundo: React.FC<{ props: P; video: EscenaProps<P>['video']; opaco?: boolean }> = ({ props, video, opaco }) => {
+  const fps = video.fps;
+  const t = useCurrentFrame() / fps;
+  const pal = video.paleta;
+  const { cx, cy, ce } = camaraEn(props, t);
   const mundo = [...props.capas.filter((c: C) => !c.fija && c.id === 'fondo'), ...props.capas.filter((c: C) => !c.fija && c.id !== 'fondo')];
-  const fijas = props.capas.filter((c: C) => c.fija);
   const g = props.grado;
   return (
-    <AbsoluteFill style={{ backgroundColor: colorDe(props.fondo, pal), overflow: 'hidden' }}>
-      <AbsoluteFill style={{ filter: `contrast(${g.contraste}) saturate(${g.saturacion}) brightness(${g.brillo})` }}>
+    // opaco solo con el obturador: cada submuestra se suma a 1/n y tiene que tapar todo el cuadro
+    <AbsoluteFill style={{ backgroundColor: opaco ? colorDe(props.fondo, pal) : undefined, filter: `contrast(${g.contraste}) saturate(${g.saturacion}) brightness(${g.brillo})` }}>
         {mundo.map((c: C, i: number) => {
           // un lugar que la cámara no ve no se dibuja (el corcho tiene decenas de piezas): mismo resultado, menos trabajo
           const lugar = 960 + 2000 * Math.round(((c.lugarX ?? c.x ?? 960) - 960) / 2000);
@@ -648,10 +654,33 @@ export const Mesa: React.FC<EscenaProps<P>> = ({ props, video }) => {
           const x0 = 960 + (lx - 1000 - cx) * ce, x1 = x0 + 2000 * ce;
           return <AbsoluteFill key={c.id ?? i} style={{ clipPath: `inset(0 ${Math.max(0, 1920 - x1)}px 0 ${Math.max(0, x0)}px)` }}>{capa}</AbsoluteFill>;
         })}
-      </AbsoluteFill>
+    </AbsoluteFill>
+  );
+};
+
+/** La mesa de capas (ver esquema.ts). */
+export const Mesa: React.FC<EscenaProps<P>> = ({ props, video }) => {
+  const fps = video.fps;
+  const t = useCurrentFrame() / fps;
+  const pal = video.paleta;
+  const fijas = props.capas.filter((c: C) => c.fija);
+  // el obturador: cuánto recorre la mesa en pantalla de este cuadro al siguiente (el paneo se mide a la escala de la cámara)
+  let mundo = <Mundo props={props} video={video} />;
+  const ob = props.obturador;
+  if (ob) {
+    const a = camaraEn(props, t), b = camaraEn(props, t + 1 / fps);
+    const recorre = Math.hypot((b.cx - a.cx) * a.ce, (b.cy - a.cy) * a.ce) + 960 * Math.abs(Math.log(b.ce / a.ce));
+    if (recorre > ob.umbral) {
+      const muestras = Math.min(ob.max, Math.max(2, Math.ceil((recorre * ob.angulo) / 360 / ob.paso)));
+      mundo = <CameraMotionBlur shutterAngle={ob.angulo} samples={muestras}><Mundo props={props} video={video} opaco /></CameraMotionBlur>;
+    }
+  }
+  return (
+    <AbsoluteFill style={{ backgroundColor: colorDe(props.fondo, pal), overflow: 'hidden' }}>
+      {mundo}
       {/* el baño de color y las sombras levantadas: una sola luz para todas las fuentes */}
-      <AbsoluteFill style={{ background: pal.ocre, mixBlendMode: 'soft-light', opacity: g.calidez, pointerEvents: 'none' }} />
-      <AbsoluteFill style={{ background: '#2a2018', mixBlendMode: 'lighten', opacity: g.negros, pointerEvents: 'none' }} />
+      <AbsoluteFill style={{ background: pal.ocre, mixBlendMode: 'soft-light', opacity: props.grado.calidez, pointerEvents: 'none' }} />
+      <AbsoluteFill style={{ background: '#2a2018', mixBlendMode: 'lighten', opacity: props.grado.negros, pointerEvents: 'none' }} />
       {fijas.map((c: C, i: number) => <Capa key={c.id ?? `f${i}`} c={c} t={t} pal={pal} videoId={video.id} fps={fps} ruta={`f${i}`} />)}
       {props.riel ? <RielDeCuadro r={props.riel} t={t} /> : null}
       {props.sfx.map((s, i) => <Sfx key={i} nombre={s.nombre} en={s.en} fps={fps} volumen={s.volumen} dura={s.dura} />)}

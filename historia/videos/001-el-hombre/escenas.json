@@ -1779,7 +1779,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v10/puente-lima-avenida.png",
+      "src": "imagenes/higgsfield/v11/puente-lima-avenida.png",
       "x": 2320,
       "y": 540,
       "w": 2600,
@@ -1798,7 +1798,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v10/puente-miraflores.png",
+      "src": "imagenes/higgsfield/v11/puente-miraflores.png",
       "x": 3960,
       "y": 540,
       "w": 2600,
@@ -1817,7 +1817,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v10/puente-costa-verde.png",
+      "src": "imagenes/higgsfield/v11/puente-costa-verde.png",
       "x": 5600,
       "y": 540,
       "w": 2600,
@@ -1836,7 +1836,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v10/puente-piscina-archivo.png",
+      "src": "imagenes/higgsfield/v11/puente-piscina-archivo.png",
       "x": 8960,
       "y": 540,
       "w": 2600,
@@ -1848,7 +1848,7 @@
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.68,
+        "nivel": 0.8,
         "dura": 0.01
        }
       ]
@@ -1858,6 +1858,12 @@
      "x": 344.6,
      "y": 424.6,
      "escala": 0.52
+    },
+    "obturador": {
+     "angulo": 90,
+     "umbral": 16,
+     "paso": 3,
+     "max": 24
     },
     "camara": [
      {

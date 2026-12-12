@@ -279,3 +279,35 @@ Decidido por la segunda opinión, **no aprobado por Gerson todavía**. Revisado 
 - **Para que Gerson lo decida viendo el video:** el rótulo del nadador entra a los 10,9 s de s02 y la voz dice «nadador» a los 7,0 s, porque el paneo de Lima a la piscina ahora dura 4,6 s; en los solapes de los puentes hay una doble imagen breve en pleno paneo.
 - **Vista:** `historia/out/prologo-rev1209/prologo-0a3min-rev1209-720p.mp4` (fuera de git), 1280 × 720, 3:00, 49,7 MB; render medido de 676 s.
 
+
+## Costuras y obturador del primer minuto (2026-12-12)
+
+Pedido de Gerson el 2026-12-12: seguir con el mismo estilo de imágenes sin gastar créditos en rehacerlas, y que en las transiciones
+donde la cámara se desplaza cuadro a cuadro las imágenes queden bien pegadas y con más cuadros, empezando por el primer minuto.
+
+- **Dónde hay desplazamiento.** Entre el 0:00 y el 1:00 solo hay uno: el fundido de 1 s en la ventana del estudio (s01, 18–19 s), que
+  es del video generado. Los paneos empiezan justo después: Lima → avenida → Miraflores → Costa Verde → piscina (s02, 6,3–10,9 s;
+  1:06–1:11) y piscina → archivo (s02, 13,0–14,7 s). Se trabajaron esos dos.
+- **Costuras** (`diseno/costuras_s02.py`, v11 en R2). Se armó la tira entera con las posiciones reales de las capas y se miró a tamaño
+  real. Cada puente se fundía con su vecino en una rampa de ~960 px, y en esa franja se veían edificios fantasma: la plaza en la
+  avenida, la avenida en Miraflores, la tribuna sobre el mar. Ahora cada borde corta por donde las dos imágenes más se parecen y
+  menos detalle tienen. La diferencia media en la costura bajó a la mitad: 0,08–0,10 contra 0,16–0,17 en el solape entero. La de
+  Lima va pegada al borde de la foto, para que nada cambie mientras la cámara reposa en la plaza. El puente al archivo trae horneado
+  el paso de luz de la piscina al archivo: antes iba parejo a 0,68, entre el 0,8 y el 0,62, y dejaba un escalón en cada borde.
+- **Más cuadros: el obturador** (`obturador` de la Mesa, con `@remotion/motion-blur` 4.0.539). Medido entre cuadros con correlación
+  de fase, la cámara llega a correrse 124 px por cuadro hacia Miraflores y unos 244 px hacia el archivo. Alargar el viaje no alcanza:
+  con 8 s seguiría en 71 px por cuadro, y además movería la voz. Cada cuadro en movimiento se compone con submuestras intermedias,
+  una cada 3 px y hasta 24, con un obturador de 90°: un cuarto del recorrido, para que la ciudad se siga leyendo. Con 180° la ciudad
+  se borraba y el rótulo del nadador se duplicaba. Con la cámara quieta no cambia nada, y solo s02 lo usa.
+- **Cómo se midió.** Cuadros 170–470 de s02, renderizados antes y después a media escala y comparados de a pares. Comparación en
+  movimiento, con la voz: `historia/out/prologo-costuras/s02-paneo-antes-despues.mp4` (fuera de git; arriba antes, abajo después,
+  13 s). `validar`, `typecheck` y `reglas`, sin errores.
+- **Lo que no se arregla sin generar** (saldo de Higgsfield: 8,02 créditos; cotizado sin gastar):
+  1. **Costa Verde → piscina.** La tribuna de la piscina llega hasta el borde de su imagen y la piscina tiene paralaje, así que en
+     el paneo se ve como un rectángulo que se corre bajo el puente. La costura la deja desvanecerse en el cielo, pero el remate de
+     verdad es extender `piscina-recinto.png` hacia la izquierda, con el final de la tribuna y de la pileta. Es una edición con
+     `gpt_image_2_6`: **1 crédito**.
+  2. **El fundido de la ventana del estudio (0:44,5).** Para que sea continuo hay que generar de nuevo el amanecer (6 s, Happy Wan)
+     desde el último cuadro del acercamiento: **12 créditos**, más de lo que hay.
+  3. **Piscina → archivo** queda como un barrido rápido (1,75 s), porque llega con Cueto. Hacerlo más lento le quita tiempo de
+     lectura al rótulo del nadador: lo decide Gerson.

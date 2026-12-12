@@ -289,13 +289,21 @@ PUENTES = [("puente-lima-avenida.png", cx1, J - 0.2, 0.7, P1), ("puente-miraflor
            ("puente-costa-verde.png", cx1 + 2 * (PW - SOL), P0, 0.35, P1 - 0.5)]
 assert abs(cx1 + 2 * (PW - SOL) + PW / 2 - SOL - (PIS_X + 960 - 1020)) < 1, "los puentes no llegan a la piscina"
 ARC0, ARCD = cue - 1.75, 1.75             # el paneo al archivo: llega con Cueto
+# v11 (2026-12-12): los mismos puentes con costuras que siguen la imagen (diseno/costuras_s02.py) en vez de la rampa de 960 px
+# que dejaba edificios fantasma; el puente al archivo lleva horneada la luz del 0,8 de la piscina al 0,62 del archivo, así que
+# su filtro queda en 0,8 como la piscina (antes, 0,68 parejo: un escalón de luz en cada borde)
+V11 = H + "v11/"
 capas2 = (mover(g2a, 0) + mover(g2b, PIS_X) + mover(g2c, ARC_X)
-          + [img(V10 + f, round(x), 540, PW, round(en, 2), sombra=False, entra="aparece", dura=d, sale=round(sa, 2), apaga=NIVEL_LIMA) for f, x, en, d, sa in PUENTES]
-          + [img(V10 + "puente-piscina-archivo.png", 960 + PIS_X + CELDA, 540, 2600, round(ARC0 - 0.05, 2), sombra=False, entra="aparece", dura=0.35,
-                 sale=round(ARC0 + ARCD, 2), apaga=[{"en": 0, "nivel": 0.68, "dura": 0.01}])])
+          + [img(V11 + f, round(x), 540, PW, round(en, 2), sombra=False, entra="aparece", dura=d, sale=round(sa, 2), apaga=NIVEL_LIMA) for f, x, en, d, sa in PUENTES]
+          + [img(V11 + "puente-piscina-archivo.png", 960 + PIS_X + CELDA, 540, 2600, round(ARC0 - 0.05, 2), sombra=False, entra="aparece", dura=0.35,
+                 sale=round(ARC0 + ARCD, 2), apaga=NIVEL_LIMA)])
 assert ARC0 - P1 - 0.3 > 0.4, f"no queda respiro en la piscina: {ARC0 - P1:.2f} s"
 s02 = {"capas": capas2,
        "inicio": {"x": round(CX0, 1), "y": round(CY0, 1), "escala": E0},
+       # el obturador (Gerson, 2026-12-12: «más frames»): el paneo a la piscina pasa por 124 px por cuadro y el del archivo por
+       # 301; cada cuadro en movimiento se compone con submuestras intermedias: obturador de 90° (un cuarto del recorrido, para que
+       # la ciudad se siga leyendo), una submuestra cada 3 px, hasta 24
+       "obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24},
        "camara": [dict(cam(Z0, 0, ZD, peso="solemne"), log=True),
                   cam(P0, 3, PD, peso="solemne"),
                   # en la piscina la cámara queda quieta: el rótulo del nadador entra con ella asentada (segunda opinión)

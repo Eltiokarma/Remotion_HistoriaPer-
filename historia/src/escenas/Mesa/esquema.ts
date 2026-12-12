@@ -243,6 +243,14 @@ export const esquema = z.object({
   camara: z.array(z.object({ en: z.number(), dura: z.number().positive().default(1.5), x: z.number(), y: z.number(), escala: z.number().positive().default(1), peso: peso.default('pesado'),
     /** La escala se interpola en logaritmo: un acercamiento grande (entrar en una foto del corcho) avanza parejo y no se precipita al final. */
     log: z.boolean().optional() })).default([]),
+  /**
+   * Obturador de cámara (Gerson, 2026-12-12: «las transiciones necesitan más frames»). En un paneo rápido la mesa salta
+   * decenas de píxeles por cuadro (hasta 124 en el viaje Lima → piscina del Prólogo) y se ve a saltos. Con `obturador`, cada
+   * cuadro en que la cámara se mueve más de `umbral` px se compone con submuestras intermedias, como el obturador de una
+   * cámara de cine (`angulo` 180° = medio cuadro de recorrido). Las submuestras salen del recorrido: una cada `paso` px,
+   * hasta `max`. Con la cámara quieta no cambia nada. Opcional: sin él, la escena se dibuja como siempre.
+   */
+  obturador: z.object({ angulo: z.number().min(0).max(360).default(180), umbral: z.number().default(16), paso: z.number().positive().default(8), max: z.number().int().min(2).max(24).default(12) }).optional(),
   /** Encuadre inicial. */
   inicio: z.object({ x: z.number().default(960), y: z.number().default(540), escala: z.number().positive().default(1) }).default({ x: 960, y: 540, escala: 1 }),
   /**

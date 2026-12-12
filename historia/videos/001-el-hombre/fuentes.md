@@ -232,6 +232,13 @@ Ninguna lleva texto legible ni rostro. Los tres puentes de Lima a la piscina son
 Los tres puentes de Lima se solapan 960 px con su vecino y llevan un borde transparente gradual (smoothstep) de 260 px pegado al
 borde del vecino; el de la Costa Verde, además, se vuelve transparente antes de su propia tribuna, para que quede solo la de la
 piscina. Hecho con un script en la sesión sobre el PNG generado.
+**v11 (2026-12-12): las costuras.** `v11/puente-*.png` son los mismos cuatro PNG de v10, con el mismo RGB, sin generar nada.
+Solo cambia el alfa: en vez de la rampa de ~960 px, cada borde se corta por la costura de menor diferencia y menor detalle
+entre el puente y lo que tiene debajo, buscada con programación dinámica y con un borde suave de 36 px (110 px contra la piscina;
+30 px contra Lima, pegada al borde de la foto). El de la piscina al archivo lleva además horneada la rampa de luz del nivel 0,8
+al 0,62. Hecho con `diseno/costuras_s02.py` y subido a R2. Recreaciones ilustradas; licencia de la herramienta **[VERIFICAR]**,
+como las de v10.
+
 `capas/lima-calles.png` no se toca: la sigue usando s04 (la otra conversación).
 
 **Retratos que no se pudieron conseguir (2026-12-08).** No hay foto libre de **Félix Denegri Luna** (1919–1998, según Wikidata), **Herbert S. Klein** ni **Franklin Pease**. La única de **Fernand Braudel** en Commons (Jerry Bauer, 1988, solapa de un libro, 434 × 563 px) tiene un pedido de borrado. Siguen como silueta sin rasgos (lección I2) hasta que Gerson dé una foto para redibujar.

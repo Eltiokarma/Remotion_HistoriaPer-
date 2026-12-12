@@ -156,3 +156,10 @@ Se sube a R2 en la misma sesión (historia/CLAUDE.md §1.1·5).
   - **El riel de la serie en una escena Mesa:** `props.riel` dibuja el mismo `RielCuadro` de los episodios desde un `linea.json`
     (lector del motor: `expediente_lib.leer_linea`). El cursor no llega a un año antes de que la voz lo diga
     (`riel_comprueba` en el constructor del Prólogo). Se retira cuando el viaje es de lugar y no de tiempo.
+- **2026-12-12 · Prólogo, costuras del paneo (Gerson: «estudia la imagen para pegarlas frame a frame»).** Un puente no se funde con
+  su vecino en una rampa ancha: en la franja se ven las dos imágenes, edificios fantasma. Se arma la tira con las posiciones
+  reales, se mira a tamaño real y se corta por la costura de menor diferencia y detalle (`001-el-hombre/diseno/costuras_s02.py`),
+  con un borde corto. La costura no cae dentro del cuadro mientras la cámara reposa. Una capa con paralaje no se pega fija a un
+  puente: hay que prolongarla para que su borde termine en algo, como el final de una tribuna. Un paneo que pasa de ~40 px por
+  cuadro se ve a saltos aunque las costuras estén bien: lleva `obturador` (90°, una submuestra cada 3 px).
+
