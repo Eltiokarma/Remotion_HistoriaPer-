@@ -36,6 +36,30 @@ Sistema de la serie (`../mesa/solo_arbitraje.md` §1-2): la voz abre con lugar y
 - **Verificado (2026-12-11, fuera del libro):** el conde de Cañete del Pinar (Francisco José Núñez de Villavicencio) ofreció los 250 000 pesos en **1696** y murió en **1697** en el viaje, antes de llegar a Lima (un buscador da Acapulco y el 20 de abril; el Escribano no lo encontró en las fuentes, así que **no se dice el lugar**). Fuente: Domínguez Ortiz, «Un virreinato en venta» (1965), la que cita la n. 25 de Quiroz, y artículos que la siguen. En el short no se cita (Karma: dato menor sin cita en pantalla).
 - «Un comerciante»: la n. 25 dice «El comerciante Francisco de Villavicencio, conde de Cañete» (p. 71) [NUEVO-ESCRIBANO].
 - **Apertura V3 (2026-12-12, pedido de Karma; detalle en `v3/guion_apertura.md`):**
+- **Versión de Karma (2026-12-12, vigente; detalle en `v3/guion_apertura.md` §8):**
+  - «Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios
+    de abajo.»
+    - «Ese» = el de virrey.
+    - **[INF]** la expectativa.
+    - **Documentado** como práctica de los virreyes: gravamen a los corregidores y obsequios de todo funcionario (p. 76, Machado
+      de Chaves); regalos por interinos (p. 71); sobornos por vacantes (p. 72); cobro por corregidores interinos de
+      Castelldosrius (p. 95).
+  - Formas de conseguir el virreinato, solo en pantalla:
+    - compra a la Corona (p. 71);
+    - premio por servicios: Castelldosrius, 1702 (p. 94).
+    - **No hay página para sobornos para conseguirlo: no va.**
+  - El corregidor:
+    - «autoridad del rey»: nombrados por el rey (p. 76);
+    - juez: «Corregidor y justicia mayor de Ica» en la nómina de la Caja Real (Seminario 2016, folio 429, de Luque 2011);
+    - castigo y destierro: el corregidor Andrés Flores en Laicacota (p. 105).
+  - El tributo:
+    - era del rey: «Tributos reales», el tributo de indios bajo el control del rey (Seminario 2016, folio 83); también p. 69;
+    - «el pueblo vencido»: «millones de indios vencidos» (p. 75). Va como aposición, no como causa.
+  - La plata:
+    - subía «hasta las cajas reales, el tesoro del rey» (p. 68; Seminario 2016, folio 81: los corregidores entregaban el tributo
+      a la caja de Lima al dejar el cargo);
+    - con encomiendas en 1696, una parte iba al encomendero y al rey le tocaban las tercias (Seminario, folio 83). Por eso no se
+      dice «todo» ni «hasta el rey».
 - El puente «Pagar tanto por un cargo tenía su lógica: quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los de
   abajo» (segunda versión; antes, «Quien compraba un cargo esperaba sacarle más de lo que costaba») es
   **[INF]**, dicho como expectativa general y no de Cañete. Apoyo: carta anónima de 1662, la venta de oficios dañaba «pues
@@ -123,3 +147,4 @@ V1: el gancho sobre Cañete y la escena sostenida en el libro del corregidor; vi
   provincia, el tributo es de 4 a 9 pesos al año por indio varón adulto. El puente sigue como inferencia general. Se aplica «El
   corregidor cobraba incluso a los que la ley eximía». El tramo dura unos 35,5 s (estimado, sin voz) y el short, unos 75 s; el
   contexto termina hacia los 26 s. Las dos excepciones las decide Dirección con Karma. Sin voz todavía.
+- 2026-12-12 · **Apertura V3, versión de Karma** (dictada por él; vigente). Sus frases quedan casi literales, con 11 correcciones del Escribano (K1–K11 en `v3/guion_apertura.md` §8.5). Los huecos que marcó se llenaron con fuente (§8.2), y las marcas de tono, pausa, música y efectos salen de audiovision y audiovision-2 (§8.6). El tramo dura unos 54–58 s y el short unos 93–97 s (estimado, sin voz); el contexto termina hacia los 54 s. Las dos excepciones las decide Karma con Dirección. Sin voz todavía.

@@ -1,5 +1,7 @@
 # sh03 · El sillón de 250 000 pesos · V3 · apertura nueva (silla GUION + RIGOR)
 
+**Versión 3 (2026-12-12): vale la versión de Karma, en §8.** Lo que sigue hasta §7 es la versión 2.
+
 **Versión 2 (2026-12-12).** La primera versión de esta apertura (commit 64ab2f3) la devolvió Karma:
 
 > «Tendría que ser escrito por escribidor escribano o taller de Mairena. Que le falta un poquito de explicación, hay que
@@ -38,7 +40,7 @@ Fuentes leídas:
 
 ---
 
-## 1. El texto nuevo (de «Perú, 1696» a «…con una parte»)
+## 1. El texto de la versión 2, superado por §8 (de «Perú, 1696» a «…con una parte»)
 
 > Perú, mil seiscientos noventa y seis. Un comerciante paga doscientos cincuenta mil pesos por ser virrey. Pagar tanto por un
 > cargo tenía su lógica: quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los de abajo. Arriba, en Lima, el
@@ -80,7 +82,7 @@ El guion completo, con las etiquetas, está en `voz_trabajo.txt`.
 | Tributo | Lo que «cada indio varón adulto debía pagar», «de cuatro a nueve pesos al año» | Una fila de hombres; de cada uno sale una flecha de plata |
 | El puente | Pagar tanto «tenía su lógica»: recuperar «esa plata, y más», cobrando «a los de abajo» | La bolsa vacía de Cañete y, a su lado, una bolsa punteada más grande |
 
-## 2. Duración estimada
+## 2. Duración estimada de la versión 2
 
 **Método pedido: palabras por segundo de `../v1/voz/palabras.json`.**
 - Scribe transcribe 137 palabras entre 0,12 y 51,18 s. Son **2,68 palabras por segundo, con las pausas incluidas**.
@@ -316,7 +318,216 @@ memoria, y no se cita en el short.
 **Doy fe** del tramo nuevo y del empalme. La fe de esta silla no reemplaza la de otro agente: el Escribano de la mesa revisa
 aparte.
 
-## 8. Qué cambió en esta versión y por qué
+## 8. Versión de Karma (versión 3, vigente)
+
+**Esta es la apertura que vale.** Las secciones 1 a 7 y la 10 son de la versión 2 (commit 50a07e7) y quedan como registro. Karma
+dictó la apertura el 2026-12-12. En el dictado se mezclan el guion y sus instrucciones; él mismo pidió cuidado con eso. Su parte,
+palabra por palabra:
+
+> «Perú, 1696. Un comerciante paga 250,000 pesos por ser virrey. Pagar por un cargo tenía su lógica. Quien lo compraba esperaba
+> recuperar esa plata y más, cobrándole a los funcionarios de abajo. Ahí supongo que vamos a poner un espacio el narrador va a
+> tomarse 1 o 2 segundos y explicamos. Arriba en Lima, el virrey gobernaba en nombre del rey de España. Un cargo que podía ser
+> obtenido de muchas formas. Y en pantalla se muestran algunos casos, ¿no? Como que son pagos de favores, o son compras de
+> títulos, u otras formas más turbias en las que los virreyes conseguían el título en el Perú. Luego continuamos. Debajo, en cada
+> provincia mandaba un corregidor. Ahí explicamos qué hace el corregidor y continuamos. Al final, abajo de todo, cada indio varón
+> adulto debía pagar un tributo y explicar por qué el tributo. Y decir después de 4 a 9 pesos al año. Después se dice el corregidor
+> cobraba el tributo y esa plata tenía que subir hasta dónde. No se explica eso, hay que decirlo. Anotada en cuentas en un libro.
+> Pero en el camino alguien se quedaba con una parte. [...] ese debería ser el guión. Explicarse más en algunos puntitos. Y ya
+> supongo que en la narración vamos a tomar en consideración más la emoción y los tiempos. Para eso se va a tener que usar el skill
+> de audiovisión 1 y 2.»
+
+Skills de esta vuelta: `audiovision` y `audiovision-2`, invocados con la herramienta Skill. `taller-de-mairena` y
+`escribidor-escribano` siguen cargados de la vuelta anterior, en esta misma sesión, y se aplicaron otra vez (8.4 y 8.5).
+
+### 8.1 El texto, sin marcas
+
+Las frases de Karma son la base. Lo que va en **negrita** es nuevo: llena los huecos que él marcó.
+
+> Perú, mil seiscientos noventa y seis. Un comerciante paga doscientos cincuenta mil pesos por ser virrey. Pagar por ese cargo
+> tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo. *(pausa de
+> 1,5 s)*
+>
+> Arriba, en Lima, el virrey gobernaba en nombre del rey de España. Era un cargo que se podía conseguir de más de una forma.
+> *(pausa de 1,5 s; en pantalla, dos fichas: «Comprado a la Corona» y «Premio por servir al rey»)*
+>
+> Debajo, en cada provincia, mandaba un corregidor. **Era la autoridad del rey en su provincia: hacía de juez, castigaba y podía
+> desterrar.** Y abajo de todo, cada indio varón adulto debía pagar un tributo. **Era lo que el rey les exigía a los indios, el
+> pueblo vencido en la conquista:** de cuatro a nueve pesos al año. El corregidor cobraba el tributo, y esa plata tenía que subir
+> **hasta las cajas reales, el tesoro del rey.** Iba anotada en las cuentas de un libro. *(pausa de 0,8 s)* Pero en el camino,
+> alguien se quedaba con una parte.
+
+Empalme, igual que en la versión 2: «Y el cargo de corregidor también se vendía. El corregidor cobraba incluso a los que la ley
+eximía.» De ahí al final, V1 sin cambios; el golpe y su silencio C1 no se tocan. El texto con las marcas de tono, pausa, música y
+efectos está en `voz_trabajo.txt` y se explica en 8.6.
+
+### 8.2 Los huecos que marcó Karma, con su fuente
+
+| Hueco | Qué se puso | Fuente |
+|---|---|---|
+| a) El respiro después del puente | `[PAUSA 1.5]` tras «…los funcionarios de abajo» | Karma: «el narrador va a tomarse 1 o 2 segundos». Se eligió 1,5 s porque `scripts/narracion.py` garantiza con el aire de la toma toda pausa de 1,4 s o más (`RESPIRO = 1.4`); una de 1 s podía perderse |
+| b) Las formas de conseguir el cargo de virrey | **En pantalla, dos fichas:** «Comprado a la Corona · Cañete, década de 1690» y «Premio por servir al rey · Castelldosrius, 1702» | **Compra:** «En la década de 1690 hubo por lo menos dos virreyes, uno del Perú y otro de México, que compraron sus altísimos puestos mediante un contrato privado con la Corona española» (Q p. 71). **Premio por favores:** a Castelldosrius, «el respaldo incondicional que […] diera a la causa borbónica como embajador español en la corte de Luis XIV le ganó como recompensa, en 1702, el cargo de virrey» (Q p. 94). **«Formas más turbias»: no van.** Quiroz documenta sobornos y regalos que los virreyes **recibían** (pp. 71-72, 76, 101), no sobornos para **conseguir** el virreinato. Tampoco hay un tercer caso documentado de cómo se obtuvo el cargo; los virreyes que eran obispos (Ladrón de Guevara, p. 95; Morcillo, p. 96) dicen quién era, no cómo lo consiguió |
+| c) Qué hacía el corregidor | «Era la autoridad del rey en su provincia: hacía de juez, castigaba y podía desterrar.» Que cobraba el tributo lo dice la cadena, dos frases después | **Del rey:** corregidores «nombrados […] por el rey» (Q p. 76). **Juez:** en la nómina de salarios de la Caja Real de Lima figura el cargo de «Corregidor y justicia mayor de Ica» (Seminario 2016, cuadro de funcionarios provinciales, folio 429, que toma la lista de Luque 2011). **Castigaba y desterraba:** en Laicacota, «el corregidor local, Andrés Flores, primero intentó contener la situación dando rienda suelta al castigo y al destierro» (Q p. 105). **Cobraba el tributo:** Q p. 67. Seminario (folio 159, n. 3) lo llama un funcionario público, «similares a los sheriffs ingleses»; no se usa en la voz, pero confirma el papel |
+| d) Qué era el tributo y por qué existía | «Era lo que el rey les exigía a los indios, el pueblo vencido en la conquista: de cuatro a nueve pesos al año.» | **Del rey:** en las cuentas de las cajas reales, el ramo «Tributos reales» es el «tributo de indios bajo el control del rey» (Seminario 2016, folio 83, tabla de ingresos); «los intereses del Rey se veían afectados con la pérdida del tributo indígena» (Q p. 69). **Pueblo vencido:** la primera generación de virreyes premió con «encomiendas y cargos» a los españoles que enfrentaron «a millones de indios vencidos» (Q p. 75). **Monto y quiénes:** «Los indios varones adultos debían pagar un tributo anual de entre cuatro y nueve pesos» (Q p. 67). **Cautela:** la voz pone «el pueblo vencido» como aposición y no como causa («por ser vencidos»). La causa jurídica, el vasallaje, sale de memoria y no tiene página en nuestras fuentes; no se dice |
+| e) Hasta dónde subía la plata | «hasta las cajas reales, el tesoro del rey» | Los corregidores «retrasaban por años el pago debido a las cajas reales» (Q p. 68). «Los corregidores de indios entregaban el grueso de la recaudación del tributo indígena cuando dejaban su cargo» a la caja de Lima (Seminario 2016, folio 81, citando a Andrien 2011). «Real tesoro» y «reales cajas» van juntos en Q p. 76. **Encomiendas:** en 1696 todavía había encomiendas, y una parte del tributo de esos indios iba al encomendero; al rey le tocaba su parte, las «tercias de encomiendas» (Seminario, folio 83). La frase no contradice eso: no dice que **todo** el tributo fuera del rey, sino que la plata que cobraba el corregidor tenía que llegar a las cajas reales, que es lo que dice Q p. 68. Por eso se dice «cajas reales» y no «hasta el rey». El [VERIFICAR] del año de la supresión (1718 o 1720) sigue abierto y no toca esta frase |
+| f) «Anotada en cuentas en un libro» | «Iba anotada en las cuentas de un libro.» | Los corregidores «reportaban oficialmente» un número de tributarios (Q p. 68), y las cajas cerraban «sus libros» (Seminario, folio 81). Prepara el libro de la doble cuenta del golpe |
+| g) «cobrándole a los funcionarios de abajo» | **Va casi tal cual**, con dos ajustes: «Pagar por **ese** cargo» y «cobrándo**les**» | Ver 8.3 |
+
+### 8.3 Rigor de «cobrándole a los funcionarios de abajo»
+
+**Es defendible como regla del sistema, siempre que hable del virrey.** Quiroz documenta, para los virreyes del Perú:
+
+- el gravamen: «Para su beneficio privado, los virreyes imponían un gravamen obligatorio a quienes ya habían sido nombrados
+  corregidores por el rey», y «todo funcionario, ya fuera de alto o de bajo rango, el clero inclusive, estaba obligado a entregarle
+  obsequios para ganarse así el favor del virrey» (p. 76, según Machado de Chaves, que generaliza sobre los virreyes hasta 1747);
+- los regalos o dádivas «a las más altas autoridades responsables de asignar cargos interinos» (p. 71);
+- los sobornos: «Varios virreyes participaron del cohecho al recibir sobornos abierta o encubiertamente por conceder cargos
+  vacantes» (p. 72);
+- un caso cercano a 1696: Castelldosrius (1707-1710) cobraba «por el nombramiento de corregidores interinos» (p. 95).
+
+**El ajuste mínimo: «Pagar por un cargo» pasa a «Pagar por ese cargo».** Con «un cargo», la frase habla de cualquier cargo
+comprado, y el corregidor también compraba el suyo, pero lo recuperaba cobrándoles a los indios, no a funcionarios. Con «ese»,
+el sujeto es el cargo de virrey, que es el que sí cobraba a los funcionarios de abajo. Además deja armada la cascada que sigue: el
+virrey les cobra a los funcionarios y el corregidor les cobra a los indios.
+
+**Lo que sigue siendo inferencia.** Que «quien lo compraba esperaba» recuperar la plata es la expectativa general, no algo dicho
+de Cañete [INF] (apoyos de la versión 2: pp. 68, 70, 78, 94, 103). Que la manera de recuperarla fuera cobrar a los funcionarios
+está documentado como práctica de los virreyes (pp. 71-72, 76, 95), pero no como plan de Cañete, que murió antes de llegar a Lima.
+
+**La segunda corrección es de norma:** «cobrándole a los funcionarios» pasa a «cobrándoles», porque «le» y «les» concuerdan con el
+complemento («los funcionarios»). Es una falta en la escala 5 del Escribano.
+
+### 8.4 Taller de Mairena, sobre el dictado
+
+El taller no reinventa: Karma ya tomó las cinco decisiones. Se escribieron para comprobar que los huecos las sirven.
+
+1. **Ángulo:** el cargo se compra arriba y se cobra abajo, y ahora en cascada. El virrey les cobra a los funcionarios, el corregidor
+   a los indios, y la plata que sube llega flaca.
+2. **Escena:** la escalera de tinta del plan de V2, con el sillón y la corona arriba, la vara en el medio y la fila abajo.
+3. **Dato que se pesa:** 250 000 pesos arriba contra 4 a 9 pesos abajo. Es la misma unidad en los dos extremos de la escalera.
+4. **Giro:** «Pero en el camino». Va después de la pausa de 0,8 s, para que se oiga como cambio de dirección.
+5. **Cierre:** «una parte». Deja la pregunta de quién y cuánto, que responde el golpe de la doble cuenta.
+
+**Herramientas que usan los huecos:**
+- **El retorno con cambio:** «cobrándoles a los funcionarios de abajo» vuelve como «El corregidor cobraba el tributo», un piso más
+  abajo.
+- **El rey:** es el término que repite cada piso: «en nombre del rey», «autoridad del rey», «lo que el rey les exigía», «tesoro del
+  rey». Se repite igual, como pide `historia/CLAUDE.md` §8, y en pantalla es la corona.
+- **El verbo del cuerpo:** «juez, castigaba, desterrar», en lugar de «administraba».
+
+**Las cuatro pruebas:**
+- **Folleto:** las frases del corregidor y del tributo no sirven para otro tema, porque traen el rey, la provincia, el pueblo
+  vencido y los pesos.
+- **Imagen:** cada concepto tiene la suya: la corona, la vara, la fila y el libro.
+- **Cierre tapado:** sin «una parte», el párrafo queda pidiendo qué pasaba en el camino.
+- **Corte:** cada pausa larga entrega algo; la de 1,5 s después del virrey entrega las fichas.
+
+### 8.5 Escribidor Escribano: lo que cambió de las palabras de Karma, y por qué
+
+| # | Karma | Queda | Escala y porqué |
+|---|---|---|---|
+| K1 | «250,000 pesos» | En la voz, «doscientos cincuenta mil pesos»; en pantalla, «250 000» | 5, norma: los miles se separan con espacio, nunca con coma. La voz va en letras para ElevenLabs |
+| K2 | «Pagar por un cargo» | «Pagar por ese cargo» | 1, verdad: ata «los funcionarios de abajo» al virrey, que es donde está documentado (8.3) |
+| K3 | «esa plata y más, cobrándole» | «esa plata, y más, cobrándoles» | 5, puntuación: «y más» es un inciso y se cierra con dos comas. 5, falta: «le» concuerda en plural con «los funcionarios» |
+| K4 | «Arriba en Lima, el virrey» | «Arriba, en Lima, el virrey» | 5, puntuación: el inciso se abre y se cierra |
+| K5 | «Un cargo que podía ser obtenido de muchas formas.» | «Era un cargo que se podía conseguir de más de una forma.» | 1, verdad: Quiroz documenta dos formas para virreyes del Perú (compra, p. 71; premio, p. 94); «muchas» no se sostiene. Ley 1: la frase de Karma no tenía verbo principal. 5, palabra de todos los días: «conseguir» en lugar de la pasiva «ser obtenido» |
+| K6 | «Debajo, en cada provincia mandaba» | «Debajo, en cada provincia, mandaba» | 5, puntuación: se cierra el marco antepuesto. Conserva el paralelismo «Arriba, en Lima, / Debajo, en cada provincia,» (compás, §9.5) |
+| K7 | «Al final, abajo de todo» | «Y abajo de todo» | 5, relleno: «al final» repite lo que dice «abajo de todo», y en el oído suena a «al final de la historia». La «y» remata la serie de tres pisos (Arriba / Debajo / Y abajo de todo; la serie que remata, §9.5) |
+| K8 | «debía pagar un tributo y explicar por qué … Y decir después de 4 a 9 pesos al año» | «debía pagar un tributo. Era lo que el rey les exigía a los indios, el pueblo vencido en la conquista: de cuatro a nueve pesos al año.» | Hueco d). El monto va al final, después de los dos puntos, en el orden que pidió Karma, y no queda como frase suelta sin verbo (ley 1). 23 palabras, bajo el tope de 25 |
+| K9 | «el corregidor cobraba el tributo y esa plata tenía que subir hasta dónde» | «El corregidor cobraba el tributo, y esa plata tenía que subir hasta las cajas reales, el tesoro del rey.» | Hueco e). Coma ante «y» porque une dos oraciones con sujetos distintos. La aposición «el tesoro del rey» explica qué son las cajas reales |
+| K10 | «Anotada en cuentas en un libro.» | «Iba anotada en las cuentas de un libro.» | Ley 1: sin verbo no es oración. 9.5, sirrema: «en cuentas en un libro» encadena dos «en» y tropieza; «las cuentas de un libro» se lee de corrido |
+| K11 | «Pero en el camino alguien» | «Pero en el camino, alguien» | 5, puntuación: se cierra el complemento antepuesto |
+
+**Verdad (escala 1):** cada dato nuevo tiene su página en 8.2. No entra ninguna forma de conseguir el virreinato que no esté
+documentada, ni «hasta el rey».
+
+**Ritmo (escala 4, §9.5):**
+- **Fila de largos:** 6 · 10 · 7 · 15 | 12 · 12 | 7 · 14 · 12 · 23 · 19 · 8 | 10.
+- **La más larga** (23) es la del tributo, donde va la explicación. Ninguna pasa de 25.
+- **Las cortas** van en los giros: «Pagar por ese cargo tenía su lógica» (7) abre el puente, «Iba anotada en las cuentas de un
+  libro» (8) cierra la cadena antes de «Pero».
+- **El mínimo de 10 palabras no se aplica:** es un guion para el oído, y manda `historia/CLAUDE.md` §8 (frases de 25 palabras como
+  máximo).
+- **Figuras:** lineal · lineal · lineal · gerundio · marco · relativa · marco · dos puntos · lineal · dos puntos · aposición ·
+  lineal · marco. No hay tres iguales seguidas.
+
+**Lista negra:** se buscó en todo `voz_trabajo.txt`. La única coincidencia es «viaje», en «Murió en el viaje», frase literal de V1.
+
+### 8.6 Emoción y tiempos: las marcas de `voz_trabajo.txt`
+
+**Convención de marcas:**
+- `[calm]`, `[serious]`, `[thoughtful]`: etiquetas de tono de `eleven_v4`. Las dos primeras ya iban en V1.
+- `[PAUSA n]`: pausa en segundos, la convención de `docs/RUTINA_ELEVENLABS.md`.
+- `{MÚSICA: …}` y `{SFX: …}`: notas para el montaje. **No se le mandan a ElevenLabs.**
+
+**Antes de generar la voz** hay que quitar las llaves y convertir cada `[PAUSA n]` en un corte de la toma, o en una pausa real.
+`scripts/narracion.py` no lee esas marcas hoy; ver 11.
+
+| Dónde | Marca | Por qué (skill) |
+|---|---|---|
+| Inicio | `{MÚSICA: bajo, sin pulso marcado}` `[calm] [serious]` | Las etiquetas son las de V1. La música bajo la voz compite más por actividad (ritmo, melodía) que por volumen, así que va sin pulso marcado (audiovision-2, BF28). |
+| «noventa y seis» | `{SFX: tic}` | Es el tic de V1 (bloque 1 b, c 29). Primer punto de sincronización, leve (audiovision, cap. 3). |
+| «pesos» | `{SFX: bolsa que se vacía, sorda}` | Es el indicio que le da peso y materia a la bolsa que se desinfla (audiovision, cap. 5, rendering). Va sordo y no como golpe: los encuentros fuertes se reservan para el golpe (audiovision H15; audiovision-2 H14). |
+| Puente | `[thoughtful]` | El puente es una inferencia: tiene que sonar a razonamiento y no a acusación. Es la misma cautela del rigor llevada al tono. |
+| Tras «de abajo» | `[PAUSA 1.5]` y `{MÚSICA: sube a presente, sin cadencia}` | La pausa la pidió Karma. En ella la música sube sin cerrar: pocos segundos deciden si algo se siente cierre o suspensión (audiovision-2, BF32), y aquí el párrafo sigue. La imagen ocupa el respiro con el tronco que baja (A7): «recorrer» (`historia/CLAUDE.md` §4). |
+| Virrey | `[calm]` | Es la parte que explica. La palabra conduce la imagen (palabra-texto, audiovision cap. 9), así que la voz va pareja y clara. |
+| Tras «una forma» | `[PAUSA 1.5]`, `{SFX: dos fichas que se clavan}`, `{MÚSICA: presente y quieta}` | Las fichas se leen sin voz encima, para que la voz no compita con el texto (verbocentrismo, audiovision cap. 1). Hay un sonido por ficha y no uno por palabra, para evitar el mickey-mousing (audiovision cap. 5). |
+| Corregidor y tributo | `[serious]` | «El pueblo vencido» pide respeto: va sin dramatizar, la gravedad sale del dato. La música queda baja y sin acentos en «juez, castigaba, desterrar»: si todo recibe acento, nada destaca (audiovision §3, paso 4). |
+| «tesoro del rey» | `[calm]` y `{SFX: brillo continuo que sube y llega con «rey»}` | Un sonido continuo que sube vectoriza hacia una llegada (audiovision cap. 1, vectorización) y acompaña a las flechas que suben (A14). |
+| «libro» | `{SFX: pluma sobre papel}` | Indicio materializador del libro (audiovision cap. 5). El libro vuelve en el golpe de la doble cuenta: el sonido prepara ese retorno. |
+| Antes de «Pero» | `[PAUSA 0.8]` y `{MÚSICA: se retira el pulso; queda una nota tenida}` | Es una suspensión y no un silencio. Retirar algo ya establecido produce ausencia (audiovision H10, cap. 6), y el silencio deliberado del short queda intacto para el golpe, donde pesa más si antes no se gastó (audiovision H15; regla del canal §6). |
+| «Pero en el camino» | `[serious]` y `{SFX: el brillo se adelgaza; sin golpe}` | El sonido adelgaza con la imagen de las flechas flacas, por textura y sin un acento (audiovision cap. 6, transensorialidad). Sin rojo y sin golpe, porque el golpe es de la doble cuenta. |
+
+**Las etiquetas de tono son hipótesis.** Hay que oírlas en la toma. Los prototipos aceleraban en los remates: si `[thoughtful]`
+acelera el puente o la pausa de 0,8 s se pierde, se corta la toma ahí (una toma por escena, con cortes donde el guion pide pausa
+larga; `historia/CLAUDE.md` §1.1·1).
+
+### 8.7 Duración estimada (sin voz, no medida)
+
+| Método | Tramo, de «Perú, 1696» a «…una parte» |
+|---|---|
+| Palabras al ritmo de V1 (148 palabras de Scribe ÷ 2,68 + 0,12) | 55,3 s; con las pausas largas por encima de la normal, unos **57,5 s** |
+| Sílabas al ritmo de habla de V1 (6,57 síl/s), con las pausas marcadas | **53,9 s** |
+
+**El tramo dura entre 54 y 58 s.** Pasa de lejos los 30–35 s aceptados, porque Karma pidió explicar más y pidió las pausas.
+
+**El short entero:**
+
+| Tramo | Duración |
+|---|---|
+| Apertura de Karma | 54–58 s |
+| Empalme | unos 1,5 s |
+| De «Y ese cargo» al final, en V1 | 38,0 s |
+| **Total** | **unos 93–97 s** |
+
+La biblia pide de 45 a 60 s: el short dura más de un minuto y medio. El contexto termina hacia los 54 s, y la serie pide antes de
+los 12 s. **Las dos excepciones las decide Karma con Dirección.**
+
+Si hay que recortar sin tocar sus frases, se pueden quitar dos cosas:
+- la frase «Era un cargo que se podía conseguir de más de una forma» con su pausa, dejando las fichas sobre la frase del virrey
+  (unos 4,5 s);
+- la explicación del tributo, dejando solo el monto (unos 4 s).
+
+### 8.8 Beats visuales nuevos (resumen para el constructor)
+
+Los beats A0 a A7 de §10 siguen igual, hasta unos 14,3 s. A partir de ahí, los tiempos son estimados:
+
+| Seg. | Ancla | Qué pasa | Rótulo |
+|---|---|---|---|
+| 14,3–15,8 | (pausa 1,5 s) | El tronco baja y se detiene en el borde (A7, alargado) | — |
+| 15,8–19,2 | «virrey» · «rey de España» | El piso de arriba y la corona (A8–A9) | «virrey» |
+| 19,7–24,2 | «más de una forma» + pausa | Dos fichas del expediente, clavadas junto al sillón | «Comprado a la Corona · Cañete, década de 1690» · «Premio por servir al rey · Castelldosrius, 1702» |
+| 24,2–31,3 | «corregidor» · «juez» | Baja el tronco, la provincia y el corregidor con su vara (A10). Las fichas bajan a valor medio | «corregidor» |
+| 31,9–41,7 | «tributo» · «vencido» · «cuatro» | La fila de hombres adultos y sus flechas (A11–A12) | «tributo», «4 a 9 pesos al año» |
+| 42,2–47,7 | «cobraba» · «cajas reales» | Las flechas llegan a la vara y suben por el tronco hasta un cofre bajo la corona (A13–A14) | «cajas reales» |
+| 48,2–50,4 | «libro» | El libro cerrado, a la derecha del corregidor (A15) | — |
+| 50,4–51,2 | (pausa 0,8 s) | Quietud (A16) | — |
+| 51,2–53,9 | «camino» · «parte» | Las flechas se adelgazan (A17–A18) | — |
+| ≈ 54,4 | «Y el cargo» | Beat 15 de V2 | «en venta desde 1678» |
+
+**Tope de pantalla:** en el beat de las fichas puede haber 4 piezas con texto encendidas («virrey», «en nombre del rey» y las dos
+fichas). Si se pasa del tope, «en nombre del rey» sale y la corona se lee sola.
+
+## 9. Qué cambió en la versión 2 y por qué
 
 | Primera versión de V3 | Esta versión | Por qué |
 |---|---|---|
@@ -341,7 +552,7 @@ aparte.
 - **`direccion-historia`.**
   - Se exagera en el tono y en la imagen (la bolsa que se desinfla, las flechas que llegan flacas), nunca en el dato.
 
-## 9. Beats visuales del tramo nuevo (para el constructor)
+## 10. Beats visuales del tramo nuevo (versión 2; base de 8.8)
 
 **Sistema de partida:**
 - `../v2/plan_animacion.md`: la rama que baja es el cargo y la flecha de plata hueca que sube es el pago.
@@ -386,14 +597,21 @@ aparte.
   - La bolsa punteada no lleva cifra.
 - **No se anima:** monedas que caen, una pirámide que se arma sola, el viaje de Cañete como mapa (biblia, «No se anima»).
 
-## 10. Lo que queda abierto
+## 11. Lo que queda abierto
 
 - **[VERIFICAR], fuera del guion:** el año exacto de la supresión de las encomiendas en el Perú, 1718 o 1720. Explica por qué la
-  voz no dice «hasta el rey».
-- **Excepciones que Dirección tiene que declarar con Karma:**
-  - el contexto termina hacia los 26 s, y la serie pide antes de 12 s;
-  - el short dura unos 75 s, y la biblia pide de 45 a 60 s.
+  voz dice «cajas reales» y no «hasta el rey».
+- **Sin página en nuestras fuentes, y por eso fuera de la voz:**
+  - la causa jurídica del tributo (el vasallaje);
+  - cualquier soborno para *conseguir* el virreinato.
+- **Excepciones que Karma y Dirección tienen que declarar** (versión de Karma, §8.7):
+  - el contexto termina hacia los 54 s, y la serie pide antes de 12 s;
+  - el short dura unos 93–97 s, y la biblia pide de 45 a 60 s.
+- **Marcas de `voz_trabajo.txt`:** hoy `scripts/narracion.py` no convierte `[PAUSA n]` ni quita las llaves `{…}`.
+  - Antes de generar, hay que pasar el texto limpio, cortando la toma en las pausas.
+  - Las notas de música y efectos van al spotting del short.
 - **La voz no se generó.** Con la toma nueva, hay que:
   - medir el tramo con su `palabras.json`;
   - anclar los beats a las palabras;
   - comprobar que la toma no acelere en el puente ni antes de «Pero». Los prototipos aceleraban en los remates.
+  - oír si `[thoughtful]` funciona en `eleven_v4`.
