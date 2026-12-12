@@ -6337,13 +6337,12 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/v14/grabado-huancavelica-1854.png",
-      "x": 600,
-      "y": 590,
-      "w": 580,
+      "x": 640,
+      "y": 540,
+      "w": 520,
       "en": 0.0,
       "entra": "aparece",
       "dura": 0.8,
-      "rot": -2.5,
       "etiqueta": {
        "texto": [
         "MATRIZ DE SAN ANTONIO · HUANCAVELICA",
@@ -6359,9 +6358,9 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-mercurio.png",
-      "x": 1180,
-      "y": 780,
-      "w": 360,
+      "x": 1270,
+      "y": 705,
+      "w": 300,
       "en": 6.84,
       "entra": "cae",
       "piso": true,
@@ -6372,22 +6371,22 @@
         "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"
        ],
        "en": 7.14,
-       "lado": "arriba",
+       "lado": "abajo",
        "size": 24,
        "margen": 14,
-       "hasta": 14.85
+       "hasta": 10.24
       }
      },
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-barras-plata.png",
-      "x": 1450,
+      "x": 1440,
       "y": 760,
-      "w": 300,
+      "w": 260,
       "en": 10.14,
       "entra": "cae",
       "piso": true,
-      "z": 0.1,
+      "z": 0.15,
       "etiqueta": {
        "texto": "SIRVE PARA REFINAR LA PLATA",
        "en": 10.34,
@@ -6399,9 +6398,9 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/medallon-silueta-marino.png",
-      "x": 1480,
-      "y": 420,
-      "w": 320,
+      "x": 1280,
+      "y": 330,
+      "w": 240,
       "en": 14.85,
       "entra": "crece",
       "peso": "ligero",
@@ -6422,7 +6421,7 @@
       "texto": "HUANCAVELICA",
       "x": 640,
       "y": 190,
-      "w": 500,
+      "w": 520,
       "en": 1.29,
       "size": 28,
       "color": "papel",
@@ -6444,16 +6443,7 @@
       "volumen": 0.25
      }
     ],
-    "camara": [
-     {
-      "en": 0.3,
-      "dura": 16.0,
-      "x": 1000,
-      "y": 540,
-      "escala": 1.1,
-      "peso": "solemne"
-     }
-    ],
+    "camara": [],
     "rotulos": [],
     "riel": {
      "linea": {
@@ -6677,18 +6667,39 @@
       "dura": 1.0,
       "mueve": [
        {
+        "en": 0.3,
+        "dura": 1.4,
+        "x": 963,
+        "y": 531,
+        "peso": "natural"
+       },
+       {
+        "en": 1.85,
+        "dura": 0.35,
+        "x": 961,
+        "y": 537,
+        "peso": "natural"
+       },
+       {
         "en": 2.25,
-        "dura": 1.3,
+        "dura": 2.4,
+        "x": 985,
+        "y": 459,
+        "peso": "solemne"
+       },
+       {
+        "en": 4.65,
+        "dura": 0.9,
         "x": 984,
         "y": 464,
-        "peso": "pesado"
+        "peso": "natural"
        }
       ],
       "apaga": [
        {
-        "en": 3.3,
+        "en": 3.8,
         "nivel": 0.3,
-        "dura": 0.8
+        "dura": 1.4
        }
       ]
      },
@@ -6701,21 +6712,42 @@
       "en": 1.8,
       "sombra": false,
       "entra": "aparece",
-      "dura": 0.4,
+      "dura": 0.5,
       "mueve": [
        {
+        "en": 0.3,
+        "dura": 1.4,
+        "x": 963,
+        "y": 531,
+        "peso": "natural"
+       },
+       {
+        "en": 1.85,
+        "dura": 0.35,
+        "x": 961,
+        "y": 537,
+        "peso": "natural"
+       },
+       {
         "en": 2.25,
-        "dura": 1.3,
+        "dura": 2.4,
+        "x": 985,
+        "y": 459,
+        "peso": "solemne"
+       },
+       {
+        "en": 4.65,
+        "dura": 0.9,
         "x": 984,
         "y": 464,
-        "peso": "pesado"
+        "peso": "natural"
        }
       ],
       "apaga": [
        {
-        "en": 3.3,
+        "en": 3.8,
         "nivel": 0.3,
-        "dura": 0.8
+        "dura": 1.4
        }
       ]
      },
@@ -6731,18 +6763,39 @@
       "dura": 1.0,
       "mueve": [
        {
+        "en": 0.3,
+        "dura": 3.0,
+        "x": 964,
+        "y": 549,
+        "peso": "natural"
+       },
+       {
+        "en": 3.45,
+        "dura": 0.35,
+        "x": 961,
+        "y": 543,
+        "peso": "natural"
+       },
+       {
         "en": 3.85,
-        "dura": 1.3,
+        "dura": 2.4,
+        "x": 992,
+        "y": 619,
+        "peso": "solemne"
+       },
+       {
+        "en": 6.25,
+        "dura": 0.9,
         "x": 990,
         "y": 614,
-        "peso": "pesado"
+        "peso": "natural"
        }
       ],
       "apaga": [
        {
-        "en": 4.9,
+        "en": 5.4,
         "nivel": 0.3,
-        "dura": 0.8
+        "dura": 1.4
        }
       ]
      },
@@ -6755,21 +6808,42 @@
       "en": 3.4,
       "sombra": false,
       "entra": "aparece",
-      "dura": 0.4,
+      "dura": 0.5,
       "mueve": [
        {
+        "en": 0.3,
+        "dura": 3.0,
+        "x": 964,
+        "y": 549,
+        "peso": "natural"
+       },
+       {
+        "en": 3.45,
+        "dura": 0.35,
+        "x": 961,
+        "y": 543,
+        "peso": "natural"
+       },
+       {
         "en": 3.85,
-        "dura": 1.3,
+        "dura": 2.4,
+        "x": 992,
+        "y": 619,
+        "peso": "solemne"
+       },
+       {
+        "en": 6.25,
+        "dura": 0.9,
         "x": 990,
         "y": 614,
-        "peso": "pesado"
+        "peso": "natural"
        }
       ],
       "apaga": [
        {
-        "en": 4.9,
+        "en": 5.4,
         "nivel": 0.3,
-        "dura": 0.8
+        "dura": 1.4
        }
       ]
      },
@@ -6785,18 +6859,39 @@
       "dura": 1.0,
       "mueve": [
        {
+        "en": 0.3,
+        "dura": 4.6,
+        "x": 961,
+        "y": 548,
+        "peso": "natural"
+       },
+       {
+        "en": 5.05,
+        "dura": 0.35,
+        "x": 960,
+        "y": 542,
+        "peso": "natural"
+       },
+       {
         "en": 5.45,
-        "dura": 1.3,
+        "dura": 2.4,
+        "x": 965,
+        "y": 614,
+        "peso": "solemne"
+       },
+       {
+        "en": 7.85,
+        "dura": 0.9,
         "x": 965,
         "y": 610,
-        "peso": "pesado"
+        "peso": "natural"
        }
       ],
       "apaga": [
        {
-        "en": 6.5,
+        "en": 7.0,
         "nivel": 0.3,
-        "dura": 0.8
+        "dura": 1.4
        }
       ]
      },
@@ -6809,21 +6904,42 @@
       "en": 5.0,
       "sombra": false,
       "entra": "aparece",
-      "dura": 0.4,
+      "dura": 0.5,
       "mueve": [
        {
+        "en": 0.3,
+        "dura": 4.6,
+        "x": 961,
+        "y": 548,
+        "peso": "natural"
+       },
+       {
+        "en": 5.05,
+        "dura": 0.35,
+        "x": 960,
+        "y": 542,
+        "peso": "natural"
+       },
+       {
         "en": 5.45,
-        "dura": 1.3,
+        "dura": 2.4,
+        "x": 965,
+        "y": 614,
+        "peso": "solemne"
+       },
+       {
+        "en": 7.85,
+        "dura": 0.9,
         "x": 965,
         "y": 610,
-        "peso": "pesado"
+        "peso": "natural"
        }
       ],
       "apaga": [
        {
-        "en": 6.5,
+        "en": 7.0,
         "nivel": 0.3,
-        "dura": 0.8
+        "dura": 1.4
        }
       ]
      },
@@ -6839,18 +6955,39 @@
       "dura": 1.0,
       "mueve": [
        {
+        "en": 0.3,
+        "dura": 7.2,
+        "x": 964,
+        "y": 547,
+        "peso": "natural"
+       },
+       {
+        "en": 7.65,
+        "dura": 0.35,
+        "x": 961,
+        "y": 542,
+        "peso": "natural"
+       },
+       {
         "en": 8.05,
-        "dura": 1.3,
+        "dura": 2.4,
+        "x": 984,
+        "y": 587,
+        "peso": "solemne"
+       },
+       {
+        "en": 10.45,
+        "dura": 0.9,
         "x": 982,
         "y": 585,
-        "peso": "pesado"
+        "peso": "natural"
        }
       ],
       "apaga": [
        {
-        "en": 9.1,
+        "en": 9.6,
         "nivel": 0.3,
-        "dura": 0.8
+        "dura": 1.4
        }
       ]
      },
@@ -6863,21 +7000,42 @@
       "en": 7.6,
       "sombra": false,
       "entra": "aparece",
-      "dura": 0.4,
+      "dura": 0.5,
       "mueve": [
        {
+        "en": 0.3,
+        "dura": 7.2,
+        "x": 964,
+        "y": 547,
+        "peso": "natural"
+       },
+       {
+        "en": 7.65,
+        "dura": 0.35,
+        "x": 961,
+        "y": 542,
+        "peso": "natural"
+       },
+       {
         "en": 8.05,
-        "dura": 1.3,
+        "dura": 2.4,
+        "x": 984,
+        "y": 587,
+        "peso": "solemne"
+       },
+       {
+        "en": 10.45,
+        "dura": 0.9,
         "x": 982,
         "y": 585,
-        "peso": "pesado"
+        "peso": "natural"
        }
       ],
       "apaga": [
        {
-        "en": 9.1,
+        "en": 9.6,
         "nivel": 0.3,
-        "dura": 0.8
+        "dura": 1.4
        }
       ]
      },
@@ -6893,18 +7051,39 @@
       "dura": 1.0,
       "mueve": [
        {
+        "en": 0.3,
+        "dura": 8.6,
+        "x": 968,
+        "y": 539,
+        "peso": "natural"
+       },
+       {
+        "en": 9.05,
+        "dura": 0.35,
+        "x": 962,
+        "y": 540,
+        "peso": "natural"
+       },
+       {
         "en": 9.45,
-        "dura": 1.3,
+        "dura": 2.4,
+        "x": 1008,
+        "y": 536,
+        "peso": "solemne"
+       },
+       {
+        "en": 11.85,
+        "dura": 0.9,
         "x": 1005,
         "y": 536,
-        "peso": "pesado"
+        "peso": "natural"
        }
       ],
       "apaga": [
        {
-        "en": 10.5,
+        "en": 11.0,
         "nivel": 0.3,
-        "dura": 0.8
+        "dura": 1.4
        }
       ]
      },
@@ -6917,21 +7096,42 @@
       "en": 9.0,
       "sombra": false,
       "entra": "aparece",
-      "dura": 0.4,
+      "dura": 0.5,
       "mueve": [
        {
+        "en": 0.3,
+        "dura": 8.6,
+        "x": 968,
+        "y": 539,
+        "peso": "natural"
+       },
+       {
+        "en": 9.05,
+        "dura": 0.35,
+        "x": 962,
+        "y": 540,
+        "peso": "natural"
+       },
+       {
         "en": 9.45,
-        "dura": 1.3,
+        "dura": 2.4,
+        "x": 1008,
+        "y": 536,
+        "peso": "solemne"
+       },
+       {
+        "en": 11.85,
+        "dura": 0.9,
         "x": 1005,
         "y": 536,
-        "peso": "pesado"
+        "peso": "natural"
        }
       ],
       "apaga": [
        {
-        "en": 10.5,
+        "en": 11.0,
         "nivel": 0.3,
-        "dura": 0.8
+        "dura": 1.4
        }
       ]
      },
@@ -6947,18 +7147,39 @@
       "dura": 1.0,
       "mueve": [
        {
+        "en": 0.3,
+        "dura": 10.0,
+        "x": 962,
+        "y": 532,
+        "peso": "natural"
+       },
+       {
+        "en": 10.45,
+        "dura": 0.35,
+        "x": 961,
+        "y": 538,
+        "peso": "natural"
+       },
+       {
         "en": 10.85,
-        "dura": 1.3,
+        "dura": 2.4,
+        "x": 974,
+        "y": 494,
+        "peso": "solemne"
+       },
+       {
+        "en": 13.25,
+        "dura": 0.9,
         "x": 973,
         "y": 497,
-        "peso": "pesado"
+        "peso": "natural"
        }
       ],
       "apaga": [
        {
-        "en": 11.9,
+        "en": 12.4,
         "nivel": 0.3,
-        "dura": 0.8
+        "dura": 1.4
        }
       ]
      },
@@ -6971,21 +7192,42 @@
       "en": 10.4,
       "sombra": false,
       "entra": "aparece",
-      "dura": 0.4,
+      "dura": 0.5,
       "mueve": [
        {
+        "en": 0.3,
+        "dura": 10.0,
+        "x": 962,
+        "y": 532,
+        "peso": "natural"
+       },
+       {
+        "en": 10.45,
+        "dura": 0.35,
+        "x": 961,
+        "y": 538,
+        "peso": "natural"
+       },
+       {
         "en": 10.85,
-        "dura": 1.3,
+        "dura": 2.4,
+        "x": 974,
+        "y": 494,
+        "peso": "solemne"
+       },
+       {
+        "en": 13.25,
+        "dura": 0.9,
         "x": 973,
         "y": 497,
-        "peso": "pesado"
+        "peso": "natural"
        }
       ],
       "apaga": [
        {
-        "en": 11.9,
+        "en": 12.4,
         "nivel": 0.3,
-        "dura": 0.8
+        "dura": 1.4
        }
       ]
      },
@@ -7001,18 +7243,39 @@
       "dura": 1.0,
       "mueve": [
        {
+        "en": 0.3,
+        "dura": 11.4,
+        "x": 964,
+        "y": 547,
+        "peso": "natural"
+       },
+       {
+        "en": 11.85,
+        "dura": 0.35,
+        "x": 961,
+        "y": 542,
+        "peso": "natural"
+       },
+       {
         "en": 12.25,
-        "dura": 1.3,
+        "dura": 2.4,
+        "x": 984,
+        "y": 581,
+        "peso": "solemne"
+       },
+       {
+        "en": 14.65,
+        "dura": 0.9,
         "x": 983,
         "y": 579,
-        "peso": "pesado"
+        "peso": "natural"
        }
       ],
       "apaga": [
        {
-        "en": 13.3,
+        "en": 13.8,
         "nivel": 0.3,
-        "dura": 0.8
+        "dura": 1.4
        }
       ]
      },
@@ -7025,21 +7288,42 @@
       "en": 11.8,
       "sombra": false,
       "entra": "aparece",
-      "dura": 0.4,
+      "dura": 0.5,
       "mueve": [
        {
+        "en": 0.3,
+        "dura": 11.4,
+        "x": 964,
+        "y": 547,
+        "peso": "natural"
+       },
+       {
+        "en": 11.85,
+        "dura": 0.35,
+        "x": 961,
+        "y": 542,
+        "peso": "natural"
+       },
+       {
         "en": 12.25,
-        "dura": 1.3,
+        "dura": 2.4,
+        "x": 984,
+        "y": 581,
+        "peso": "solemne"
+       },
+       {
+        "en": 14.65,
+        "dura": 0.9,
         "x": 983,
         "y": 579,
-        "peso": "pesado"
+        "peso": "natural"
        }
       ],
       "apaga": [
        {
-        "en": 13.3,
+        "en": 13.8,
         "nivel": 0.3,
-        "dura": 0.8
+        "dura": 1.4
        }
       ]
      },
@@ -7053,164 +7337,5204 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 13.700000000000001
+      "sale": 15.0
      },
      {
-      "tipo": "imagen",
-      "src": "imagenes/mapa/puntos-0.svg",
-      "x": 960,
-      "y": 540,
-      "w": 1920,
-      "en": 13.4,
-      "sombra": false,
+      "tipo": "caja",
+      "x": 1028.3,
+      "y": 397.0,
+      "w": 10.0,
+      "h": 10.0,
+      "color": "#c2a878",
+      "en": 14.01,
       "entra": "aparece",
-      "dura": 0.6,
+      "dura": 0.35,
       "mueve": [
        {
-        "en": 13.9,
-        "dura": 3.2,
-        "x": 895,
-        "y": 567,
+        "en": 16.16,
+        "dura": 2.49,
+        "x": 1000.5,
+        "y": 404.3,
         "peso": "natural"
        }
       ]
      },
      {
-      "tipo": "imagen",
-      "src": "imagenes/mapa/puntos-1.svg",
-      "x": 960,
-      "y": 540,
-      "w": 1920,
-      "en": 13.4,
-      "sombra": false,
+      "tipo": "caja",
+      "x": 1020.3,
+      "y": 404.0,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 14.25,
       "entra": "aparece",
-      "dura": 0.6,
+      "dura": 0.35,
       "mueve": [
        {
-        "en": 13.98,
-        "dura": 3.2,
-        "x": 933,
-        "y": 605,
+        "en": 16.12,
+        "dura": 2.82,
+        "x": 985.7,
+        "y": 416.9,
         "peso": "natural"
        }
       ]
      },
      {
-      "tipo": "imagen",
-      "src": "imagenes/mapa/puntos-2.svg",
-      "x": 960,
-      "y": 540,
-      "w": 1920,
-      "en": 13.4,
-      "sombra": false,
+      "tipo": "caja",
+      "x": 1028.3,
+      "y": 396.3,
+      "w": 9.6,
+      "h": 9.6,
+      "color": "#c2a878",
+      "en": 14.06,
       "entra": "aparece",
-      "dura": 0.6,
+      "dura": 0.35,
       "mueve": [
        {
-        "en": 14.06,
-        "dura": 3.2,
-        "x": 987,
-        "y": 605,
+        "en": 16.22,
+        "dura": 2.56,
+        "x": 997.4,
+        "y": 415.9,
         "peso": "natural"
        }
       ]
      },
      {
-      "tipo": "imagen",
-      "src": "imagenes/mapa/puntos-3.svg",
-      "x": 960,
-      "y": 540,
-      "w": 1920,
-      "en": 13.4,
-      "sombra": false,
+      "tipo": "caja",
+      "x": 996.7,
+      "y": 390.3,
+      "w": 7.4,
+      "h": 7.4,
+      "color": "#c2a878",
+      "en": 14.05,
       "entra": "aparece",
-      "dura": 0.6,
+      "dura": 0.35,
       "mueve": [
        {
-        "en": 14.14,
-        "dura": 3.2,
-        "x": 1025,
-        "y": 567,
+        "en": 15.71,
+        "dura": 2.55,
+        "x": 945.5,
+        "y": 380.4,
         "peso": "natural"
        }
       ]
      },
      {
-      "tipo": "imagen",
-      "src": "imagenes/mapa/puntos-4.svg",
-      "x": 960,
-      "y": 540,
-      "w": 1920,
-      "en": 13.4,
-      "sombra": false,
+      "tipo": "caja",
+      "x": 1013.7,
+      "y": 395.3,
+      "w": 8.0,
+      "h": 8.0,
+      "color": "#c2a878",
+      "en": 14.06,
       "entra": "aparece",
-      "dura": 0.6,
+      "dura": 0.35,
       "mueve": [
        {
-        "en": 14.22,
-        "dura": 3.2,
-        "x": 1025,
-        "y": 513,
+        "en": 15.93,
+        "dura": 2.57,
+        "x": 967.6,
+        "y": 385.1,
         "peso": "natural"
        }
       ]
      },
      {
-      "tipo": "imagen",
-      "src": "imagenes/mapa/puntos-5.svg",
-      "x": 960,
-      "y": 540,
-      "w": 1920,
-      "en": 13.4,
-      "sombra": false,
+      "tipo": "caja",
+      "x": 1012.4,
+      "y": 409.3,
+      "w": 9.2,
+      "h": 9.2,
+      "color": "#c2a878",
+      "en": 14.14,
       "entra": "aparece",
-      "dura": 0.6,
+      "dura": 0.35,
       "mueve": [
        {
-        "en": 14.3,
-        "dura": 3.2,
-        "x": 987,
-        "y": 475,
+        "en": 15.9,
+        "dura": 2.57,
+        "x": 970.1,
+        "y": 442.2,
         "peso": "natural"
        }
       ]
      },
      {
-      "tipo": "imagen",
-      "src": "imagenes/mapa/puntos-6.svg",
-      "x": 960,
-      "y": 540,
-      "w": 1920,
-      "en": 13.4,
-      "sombra": false,
+      "tipo": "caja",
+      "x": 1004.7,
+      "y": 394.8,
+      "w": 7.6,
+      "h": 7.6,
+      "color": "#c2a878",
+      "en": 14.02,
       "entra": "aparece",
-      "dura": 0.6,
+      "dura": 0.35,
       "mueve": [
        {
-        "en": 14.38,
-        "dura": 3.2,
-        "x": 933,
-        "y": 475,
+        "en": 15.85,
+        "dura": 2.67,
+        "x": 956.7,
+        "y": 383.8,
         "peso": "natural"
        }
       ]
      },
      {
-      "tipo": "imagen",
-      "src": "imagenes/mapa/puntos-7.svg",
-      "x": 960,
-      "y": 540,
-      "w": 1920,
-      "en": 13.4,
-      "sombra": false,
+      "tipo": "caja",
+      "x": 1033.5,
+      "y": 392.2,
+      "w": 9.2,
+      "h": 9.2,
+      "color": "#c2a878",
+      "en": 13.98,
       "entra": "aparece",
-      "dura": 0.6,
+      "dura": 0.35,
       "mueve": [
        {
-        "en": 14.46,
-        "dura": 3.2,
-        "x": 895,
-        "y": 513,
+        "en": 16.27,
+        "dura": 2.54,
+        "x": 995.9,
+        "y": 396.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1014.5,
+      "y": 400.1,
+      "w": 9.0,
+      "h": 9.0,
+      "color": "#c2a878",
+      "en": 14.04,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.93,
+        "dura": 2.77,
+        "x": 979.6,
+        "y": 412.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1007.2,
+      "y": 393.7,
+      "w": 8.8,
+      "h": 8.8,
+      "color": "#c2a878",
+      "en": 14.17,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.84,
+        "dura": 2.56,
+        "x": 950.6,
+        "y": 382.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1015.8,
+      "y": 407.6,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 14.16,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.89,
+        "dura": 2.42,
+        "x": 981.9,
+        "y": 419.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1007.6,
+      "y": 409.3,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 14.18,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.86,
+        "dura": 2.69,
+        "x": 953.8,
+        "y": 423.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1022.4,
+      "y": 391.0,
+      "w": 6.4,
+      "h": 6.4,
+      "color": "#c2a878",
+      "en": 14.18,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.18,
+        "dura": 2.89,
+        "x": 992.8,
+        "y": 384.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1024.1,
+      "y": 411.4,
+      "w": 6.6,
+      "h": 6.6,
+      "color": "#c2a878",
+      "en": 14.3,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.98,
+        "dura": 2.44,
+        "x": 988.5,
+        "y": 436.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1021.4,
+      "y": 427.5,
+      "w": 10.4,
+      "h": 10.4,
+      "color": "#c2a878",
+      "en": 14.48,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.81,
+        "dura": 2.79,
+        "x": 996.3,
+        "y": 459.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1032.9,
+      "y": 408.0,
+      "w": 8.8,
+      "h": 8.8,
+      "color": "#c2a878",
+      "en": 14.22,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.15,
+        "dura": 2.74,
+        "x": 1000.6,
+        "y": 439.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1023.8,
+      "y": 442.8,
+      "w": 10.0,
+      "h": 10.0,
+      "color": "#c2a878",
+      "en": 14.41,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.61,
+        "dura": 2.42,
+        "x": 990.3,
+        "y": 493.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1021.9,
+      "y": 433.7,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 14.36,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.75,
+        "dura": 2.85,
+        "x": 993.7,
+        "y": 466.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1024.0,
+      "y": 435.8,
+      "w": 10.0,
+      "h": 10.0,
+      "color": "#c2a878",
+      "en": 14.26,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.64,
+        "dura": 2.84,
+        "x": 1003.2,
+        "y": 488.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1032.6,
+      "y": 408.9,
+      "w": 8.0,
+      "h": 8.0,
+      "color": "#c2a878",
+      "en": 14.28,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.16,
+        "dura": 2.5,
+        "x": 1018.4,
+        "y": 436.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1038.9,
+      "y": 392.8,
+      "w": 9.4,
+      "h": 9.4,
+      "color": "#c2a878",
+      "en": 14.11,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.16,
+        "dura": 2.75,
+        "x": 1013.3,
+        "y": 403.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1026.6,
+      "y": 442.5,
+      "w": 9.6,
+      "h": 9.6,
+      "color": "#c2a878",
+      "en": 14.41,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.68,
+        "dura": 2.46,
+        "x": 1014.4,
+        "y": 493.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1030.6,
+      "y": 456.6,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 14.71,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.23,
+        "dura": 2.65,
+        "x": 1015.1,
+        "y": 499.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1023.5,
+      "y": 421.1,
+      "w": 8.2,
+      "h": 8.2,
+      "color": "#c2a878",
+      "en": 14.48,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.83,
+        "dura": 2.43,
+        "x": 997.0,
+        "y": 451.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1023.8,
+      "y": 445.0,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 14.63,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.52,
+        "dura": 2.57,
+        "x": 1001.1,
+        "y": 493.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1023.0,
+      "y": 420.0,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 14.32,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.97,
+        "dura": 2.46,
+        "x": 981.1,
+        "y": 458.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1036.1,
+      "y": 431.8,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 14.49,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.8,
+        "dura": 2.45,
+        "x": 1027.7,
+        "y": 478.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1023.1,
+      "y": 443.3,
+      "w": 9.2,
+      "h": 9.2,
+      "color": "#c2a878",
+      "en": 14.6,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.63,
+        "dura": 2.85,
+        "x": 991.6,
+        "y": 482.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1031.5,
+      "y": 409.3,
+      "w": 7.4,
+      "h": 7.4,
+      "color": "#c2a878",
+      "en": 14.35,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.11,
+        "dura": 2.5,
+        "x": 1013.3,
+        "y": 440.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1036.2,
+      "y": 462.2,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 14.68,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.14,
+        "dura": 2.6,
+        "x": 1048.7,
+        "y": 526.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1024.6,
+      "y": 402.7,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 14.12,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.06,
+        "dura": 2.45,
+        "x": 985.1,
+        "y": 435.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1025.2,
+      "y": 433.0,
+      "w": 6.6,
+      "h": 6.6,
+      "color": "#c2a878",
+      "en": 14.4,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.72,
+        "dura": 2.57,
+        "x": 1009.6,
+        "y": 468.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1028.7,
+      "y": 456.4,
+      "w": 9.4,
+      "h": 9.4,
+      "color": "#c2a878",
+      "en": 14.71,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.34,
+        "dura": 2.48,
+        "x": 997.2,
+        "y": 514.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1037.6,
+      "y": 415.5,
+      "w": 8.4,
+      "h": 8.4,
+      "color": "#c2a878",
+      "en": 14.31,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.0,
+        "dura": 2.57,
+        "x": 1024.6,
+        "y": 447.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1031.3,
+      "y": 406.9,
+      "w": 9.4,
+      "h": 9.4,
+      "color": "#c2a878",
+      "en": 14.13,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.11,
+        "dura": 2.52,
+        "x": 1011.9,
+        "y": 454.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1030.0,
+      "y": 437.7,
+      "w": 7.6,
+      "h": 7.6,
+      "color": "#c2a878",
+      "en": 14.57,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.75,
+        "dura": 2.74,
+        "x": 1030.6,
+        "y": 499.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1032.2,
+      "y": 448.0,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 14.52,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.6,
+        "dura": 2.51,
+        "x": 1010.8,
+        "y": 492.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1030.5,
+      "y": 426.1,
+      "w": 7.2,
+      "h": 7.2,
+      "color": "#c2a878",
+      "en": 14.4,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.86,
+        "dura": 2.89,
+        "x": 1011.8,
+        "y": 464.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1031.8,
+      "y": 458.7,
+      "w": 9.0,
+      "h": 9.0,
+      "color": "#c2a878",
+      "en": 14.72,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.29,
+        "dura": 2.52,
+        "x": 1024.4,
+        "y": 512.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1026.0,
+      "y": 424.2,
+      "w": 9.8,
+      "h": 9.8,
+      "color": "#c2a878",
+      "en": 14.29,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.9,
+        "dura": 2.77,
+        "x": 1020.5,
+        "y": 483.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1021.9,
+      "y": 434.4,
+      "w": 9.0,
+      "h": 9.0,
+      "color": "#c2a878",
+      "en": 14.55,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.71,
+        "dura": 2.63,
+        "x": 989.2,
+        "y": 487.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1032.9,
+      "y": 415.1,
+      "w": 7.0,
+      "h": 7.0,
+      "color": "#c2a878",
+      "en": 14.39,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.09,
+        "dura": 2.84,
+        "x": 1026.1,
+        "y": 444.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1034.2,
+      "y": 459.3,
+      "w": 6.4,
+      "h": 6.4,
+      "color": "#c2a878",
+      "en": 14.64,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.17,
+        "dura": 2.43,
+        "x": 1023.9,
+        "y": 505.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1059.5,
+      "y": 439.1,
+      "w": 8.8,
+      "h": 8.8,
+      "color": "#c2a878",
+      "en": 14.6,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.63,
+        "dura": 2.87,
+        "x": 1074.0,
+        "y": 478.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1082.9,
+      "y": 444.9,
+      "w": 7.0,
+      "h": 7.0,
+      "color": "#c2a878",
+      "en": 14.65,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.27,
+        "dura": 2.82,
+        "x": 1131.6,
+        "y": 493.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1073.6,
+      "y": 450.8,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 14.69,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.3,
+        "dura": 2.68,
+        "x": 1111.3,
+        "y": 500.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1057.6,
+      "y": 457.0,
+      "w": 9.0,
+      "h": 9.0,
+      "color": "#c2a878",
+      "en": 14.63,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.21,
+        "dura": 2.42,
+        "x": 1055.9,
+        "y": 525.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1063.6,
+      "y": 457.6,
+      "w": 9.2,
+      "h": 9.2,
+      "color": "#c2a878",
+      "en": 14.54,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.26,
+        "dura": 2.86,
+        "x": 1083.4,
+        "y": 502.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1066.4,
+      "y": 477.6,
+      "w": 10.0,
+      "h": 10.0,
+      "color": "#c2a878",
+      "en": 14.78,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.92,
+        "dura": 2.54,
+        "x": 1068.3,
+        "y": 550.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1089.2,
+      "y": 472.0,
+      "w": 10.4,
+      "h": 10.4,
+      "color": "#c2a878",
+      "en": 14.7,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.92,
+        "dura": 2.42,
+        "x": 1117.5,
+        "y": 533.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1046.1,
+      "y": 443.5,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 14.5,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.56,
+        "dura": 2.74,
+        "x": 1045.3,
+        "y": 504.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1050.4,
+      "y": 426.1,
+      "w": 7.0,
+      "h": 7.0,
+      "color": "#c2a878",
+      "en": 14.2,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.82,
+        "dura": 2.81,
+        "x": 1057.7,
+        "y": 482.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1089.7,
+      "y": 449.0,
+      "w": 7.2,
+      "h": 7.2,
+      "color": "#c2a878",
+      "en": 14.62,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.2,
+        "dura": 2.8,
+        "x": 1136.3,
+        "y": 498.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1050.5,
+      "y": 401.4,
+      "w": 7.6,
+      "h": 7.6,
+      "color": "#c2a878",
+      "en": 14.14,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.11,
+        "dura": 2.82,
+        "x": 1092.8,
+        "y": 423.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1060.3,
+      "y": 413.5,
+      "w": 8.4,
+      "h": 8.4,
+      "color": "#c2a878",
+      "en": 14.3,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.88,
+        "dura": 2.78,
+        "x": 1081.8,
+        "y": 464.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1046.8,
+      "y": 438.4,
+      "w": 9.2,
+      "h": 9.2,
+      "color": "#c2a878",
+      "en": 14.43,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.72,
+        "dura": 2.62,
+        "x": 1045.2,
+        "y": 481.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1082.2,
+      "y": 492.0,
+      "w": 10.0,
+      "h": 10.0,
+      "color": "#c2a878",
+      "en": 14.75,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.81,
+        "dura": 2.61,
+        "x": 1117.4,
+        "y": 536.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1089.0,
+      "y": 477.6,
+      "w": 9.8,
+      "h": 9.8,
+      "color": "#c2a878",
+      "en": 14.68,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.78,
+        "dura": 2.66,
+        "x": 1127.6,
+        "y": 544.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1064.1,
+      "y": 434.8,
+      "w": 9.6,
+      "h": 9.6,
+      "color": "#c2a878",
+      "en": 14.45,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.74,
+        "dura": 2.43,
+        "x": 1082.8,
+        "y": 493.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1071.6,
+      "y": 426.5,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 14.23,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.72,
+        "dura": 2.6,
+        "x": 1093.6,
+        "y": 477.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1072.9,
+      "y": 456.5,
+      "w": 9.8,
+      "h": 9.8,
+      "color": "#c2a878",
+      "en": 14.56,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.08,
+        "dura": 2.64,
+        "x": 1105.1,
+        "y": 493.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1063.8,
+      "y": 474.9,
+      "w": 7.0,
+      "h": 7.0,
+      "color": "#c2a878",
+      "en": 14.67,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.0,
+        "dura": 2.42,
+        "x": 1069.2,
+        "y": 531.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1063.9,
+      "y": 447.9,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 14.51,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.41,
+        "dura": 2.41,
+        "x": 1068.6,
+        "y": 500.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1087.1,
+      "y": 438.3,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 14.38,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.28,
+        "dura": 2.63,
+        "x": 1124.2,
+        "y": 464.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1083.6,
+      "y": 449.8,
+      "w": 8.4,
+      "h": 8.4,
+      "color": "#c2a878",
+      "en": 14.57,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.24,
+        "dura": 2.55,
+        "x": 1106.5,
+        "y": 504.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1083.0,
+      "y": 468.7,
+      "w": 7.6,
+      "h": 7.6,
+      "color": "#c2a878",
+      "en": 14.62,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.95,
+        "dura": 2.58,
+        "x": 1118.5,
+        "y": 523.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1069.0,
+      "y": 470.7,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 14.76,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.94,
+        "dura": 2.82,
+        "x": 1080.6,
+        "y": 534.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1066.3,
+      "y": 432.6,
+      "w": 6.6,
+      "h": 6.6,
+      "color": "#c2a878",
+      "en": 14.34,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.79,
+        "dura": 2.77,
+        "x": 1094.4,
+        "y": 458.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1080.7,
+      "y": 470.3,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 14.7,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.84,
+        "dura": 2.58,
+        "x": 1108.3,
+        "y": 527.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1042.6,
+      "y": 393.3,
+      "w": 7.2,
+      "h": 7.2,
+      "color": "#c2a878",
+      "en": 14.05,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.26,
+        "dura": 2.47,
+        "x": 1072.9,
+        "y": 406.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1053.5,
+      "y": 453.2,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 14.58,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.45,
+        "dura": 2.8,
+        "x": 1063.8,
+        "y": 513.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1068.9,
+      "y": 458.3,
+      "w": 8.0,
+      "h": 8.0,
+      "color": "#c2a878",
+      "en": 14.69,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.12,
+        "dura": 2.55,
+        "x": 1094.1,
+        "y": 504.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1080.1,
+      "y": 454.9,
+      "w": 8.8,
+      "h": 8.8,
+      "color": "#c2a878",
+      "en": 14.53,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.2,
+        "dura": 2.66,
+        "x": 1122.4,
+        "y": 495.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1092.4,
+      "y": 448.8,
+      "w": 8.0,
+      "h": 8.0,
+      "color": "#c2a878",
+      "en": 14.46,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.01,
+        "dura": 2.53,
+        "x": 1125.7,
+        "y": 504.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1062.2,
+      "y": 417.8,
+      "w": 8.0,
+      "h": 8.0,
+      "color": "#c2a878",
+      "en": 14.16,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.89,
+        "dura": 2.52,
+        "x": 1085.2,
+        "y": 443.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1056.6,
+      "y": 441.5,
+      "w": 9.0,
+      "h": 9.0,
+      "color": "#c2a878",
+      "en": 14.39,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.63,
+        "dura": 2.78,
+        "x": 1055.8,
+        "y": 481.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1055.5,
+      "y": 462.4,
+      "w": 7.4,
+      "h": 7.4,
+      "color": "#c2a878",
+      "en": 14.56,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.18,
+        "dura": 2.83,
+        "x": 1067.7,
+        "y": 513.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1041.6,
+      "y": 435.5,
+      "w": 7.2,
+      "h": 7.2,
+      "color": "#c2a878",
+      "en": 14.33,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.71,
+        "dura": 2.7,
+        "x": 1050.4,
+        "y": 480.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1073.1,
+      "y": 484.6,
+      "w": 9.6,
+      "h": 9.6,
+      "color": "#c2a878",
+      "en": 14.76,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.8,
+        "dura": 2.86,
+        "x": 1078.7,
+        "y": 552.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1064.2,
+      "y": 441.3,
+      "w": 8.4,
+      "h": 8.4,
+      "color": "#c2a878",
+      "en": 14.61,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.5,
+        "dura": 2.81,
+        "x": 1087.4,
+        "y": 496.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1046.5,
+      "y": 406.7,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 14.35,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.08,
+        "dura": 2.64,
+        "x": 1052.4,
+        "y": 453.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1066.9,
+      "y": 435.9,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 14.29,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.61,
+        "dura": 2.81,
+        "x": 1076.0,
+        "y": 483.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1077.4,
+      "y": 484.9,
+      "w": 7.0,
+      "h": 7.0,
+      "color": "#c2a878",
+      "en": 14.79,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.85,
+        "dura": 2.67,
+        "x": 1108.5,
+        "y": 529.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1074.8,
+      "y": 431.8,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 14.33,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.59,
+        "dura": 2.73,
+        "x": 1112.0,
+        "y": 479.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1052.3,
+      "y": 418.8,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 14.24,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.02,
+        "dura": 2.55,
+        "x": 1072.2,
+        "y": 470.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1070.8,
+      "y": 464.4,
+      "w": 7.0,
+      "h": 7.0,
+      "color": "#c2a878",
+      "en": 14.72,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.95,
+        "dura": 2.82,
+        "x": 1073.6,
+        "y": 519.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1057.0,
+      "y": 418.7,
+      "w": 7.0,
+      "h": 7.0,
+      "color": "#c2a878",
+      "en": 14.43,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.88,
+        "dura": 2.5,
+        "x": 1094.7,
+        "y": 449.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1080.6,
+      "y": 486.6,
+      "w": 7.2,
+      "h": 7.2,
+      "color": "#c2a878",
+      "en": 14.78,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.82,
+        "dura": 2.79,
+        "x": 1097.8,
+        "y": 548.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1071.8,
+      "y": 468.1,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 14.73,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.97,
+        "dura": 2.49,
+        "x": 1096.8,
+        "y": 515.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1071.0,
+      "y": 437.6,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 14.37,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.61,
+        "dura": 2.61,
+        "x": 1099.2,
+        "y": 481.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1047.4,
+      "y": 418.2,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 14.15,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.99,
+        "dura": 2.45,
+        "x": 1049.9,
+        "y": 466.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1053.8,
+      "y": 441.2,
+      "w": 7.0,
+      "h": 7.0,
+      "color": "#c2a878",
+      "en": 14.47,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.72,
+        "dura": 2.65,
+        "x": 1051.9,
+        "y": 499.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1058.8,
+      "y": 436.6,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 14.42,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.62,
+        "dura": 2.82,
+        "x": 1079.8,
+        "y": 473.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1043.6,
+      "y": 410.5,
+      "w": 8.2,
+      "h": 8.2,
+      "color": "#c2a878",
+      "en": 14.09,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.15,
+        "dura": 2.85,
+        "x": 1055.8,
+        "y": 442.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1072.5,
+      "y": 428.1,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 14.51,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.65,
+        "dura": 2.89,
+        "x": 1121.5,
+        "y": 462.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1055.6,
+      "y": 464.7,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 14.66,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.12,
+        "dura": 2.49,
+        "x": 1054.3,
+        "y": 523.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1053.3,
+      "y": 402.8,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 14.19,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.06,
+        "dura": 2.66,
+        "x": 1069.5,
+        "y": 425.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1047.5,
+      "y": 455.3,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 14.54,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.4,
+        "dura": 2.85,
+        "x": 1059.1,
+        "y": 497.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1067.9,
+      "y": 445.4,
+      "w": 9.0,
+      "h": 9.0,
+      "color": "#c2a878",
+      "en": 14.47,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.45,
+        "dura": 2.59,
+        "x": 1098.5,
+        "y": 486.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1087.4,
+      "y": 484.5,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 14.77,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.78,
+        "dura": 2.72,
+        "x": 1134.7,
+        "y": 537.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1067.9,
+      "y": 440.7,
+      "w": 8.2,
+      "h": 8.2,
+      "color": "#c2a878",
+      "en": 14.65,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.59,
+        "dura": 2.69,
+        "x": 1102.0,
+        "y": 473.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1044.8,
+      "y": 413.8,
+      "w": 10.0,
+      "h": 10.0,
+      "color": "#c2a878",
+      "en": 14.08,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.99,
+        "dura": 2.87,
+        "x": 1060.7,
+        "y": 449.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1049.9,
+      "y": 451.9,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 14.5,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.41,
+        "dura": 2.61,
+        "x": 1071.8,
+        "y": 494.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1060.5,
+      "y": 460.6,
+      "w": 7.2,
+      "h": 7.2,
+      "color": "#c2a878",
+      "en": 14.59,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.11,
+        "dura": 2.69,
+        "x": 1062.6,
+        "y": 522.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1087.7,
+      "y": 469.8,
+      "w": 8.4,
+      "h": 8.4,
+      "color": "#c2a878",
+      "en": 14.61,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.91,
+        "dura": 2.45,
+        "x": 1105.9,
+        "y": 520.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1048.3,
+      "y": 442.5,
+      "w": 8.4,
+      "h": 8.4,
+      "color": "#c2a878",
+      "en": 14.44,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.71,
+        "dura": 2.62,
+        "x": 1066.0,
+        "y": 477.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1089.7,
+      "y": 489.8,
+      "w": 8.0,
+      "h": 8.0,
+      "color": "#c2a878",
+      "en": 14.79,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.87,
+        "dura": 2.53,
+        "x": 1106.6,
+        "y": 551.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1053.5,
+      "y": 450.2,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 14.64,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.4,
+        "dura": 2.81,
+        "x": 1070.3,
+        "y": 504.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1072.4,
+      "y": 479.2,
+      "w": 6.6,
+      "h": 6.6,
+      "color": "#c2a878",
+      "en": 14.74,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.82,
+        "dura": 2.74,
+        "x": 1072.9,
+        "y": 541.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1053.1,
+      "y": 459.3,
+      "w": 9.2,
+      "h": 9.2,
+      "color": "#c2a878",
+      "en": 14.55,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.23,
+        "dura": 2.76,
+        "x": 1084.1,
+        "y": 521.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1070.5,
+      "y": 464.0,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 14.75,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.06,
+        "dura": 2.58,
+        "x": 1107.5,
+        "y": 508.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1056.8,
+      "y": 471.8,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 14.74,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.09,
+        "dura": 2.66,
+        "x": 1077.7,
+        "y": 522.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1043.0,
+      "y": 439.2,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 14.46,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.76,
+        "dura": 2.66,
+        "x": 1026.3,
+        "y": 499.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1042.8,
+      "y": 397.8,
+      "w": 9.4,
+      "h": 9.4,
+      "color": "#c2a878",
+      "en": 14.21,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.17,
+        "dura": 2.51,
+        "x": 1048.4,
+        "y": 427.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1081.7,
+      "y": 468.2,
+      "w": 7.4,
+      "h": 7.4,
+      "color": "#c2a878",
+      "en": 14.67,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.86,
+        "dura": 2.75,
+        "x": 1093.0,
+        "y": 540.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1072.2,
+      "y": 476.2,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 14.77,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.86,
+        "dura": 2.84,
+        "x": 1098.7,
+        "y": 532.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1074.8,
+      "y": 441.9,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 14.58,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.43,
+        "dura": 2.53,
+        "x": 1111.9,
+        "y": 477.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1048.8,
+      "y": 419.6,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 14.25,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.92,
+        "dura": 2.47,
+        "x": 1071.8,
+        "y": 454.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1040.1,
+      "y": 413.7,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 14.42,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.07,
+        "dura": 2.68,
+        "x": 1050.1,
+        "y": 459.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1092.6,
+      "y": 410.8,
+      "w": 8.0,
+      "h": 8.0,
+      "color": "#c2a878",
+      "en": 14.32,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.48,
+        "dura": 2.63,
+        "x": 1133.9,
+        "y": 432.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1071.3,
+      "y": 411.2,
+      "w": 8.0,
+      "h": 8.0,
+      "color": "#c2a878",
+      "en": 14.19,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.83,
+        "dura": 2.4,
+        "x": 1108.5,
+        "y": 440.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1064.5,
+      "y": 399.4,
+      "w": 10.0,
+      "h": 10.0,
+      "color": "#c2a878",
+      "en": 14.1,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.06,
+        "dura": 2.8,
+        "x": 1116.8,
+        "y": 407.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1078.0,
+      "y": 406.2,
+      "w": 7.4,
+      "h": 7.4,
+      "color": "#c2a878",
+      "en": 14.03,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.83,
+        "dura": 2.67,
+        "x": 1130.9,
+        "y": 432.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1062.5,
+      "y": 404.3,
+      "w": 8.4,
+      "h": 8.4,
+      "color": "#c2a878",
+      "en": 14.26,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.02,
+        "dura": 2.89,
+        "x": 1101.4,
+        "y": 417.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1094.9,
+      "y": 425.7,
+      "w": 7.4,
+      "h": 7.4,
+      "color": "#c2a878",
+      "en": 14.28,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.39,
+        "dura": 2.85,
+        "x": 1138.3,
+        "y": 444.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1090.2,
+      "y": 433.3,
+      "w": 9.6,
+      "h": 9.6,
+      "color": "#c2a878",
+      "en": 14.53,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.29,
+        "dura": 2.64,
+        "x": 1129.4,
+        "y": 481.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1091.4,
+      "y": 420.9,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 14.44,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.43,
+        "dura": 2.54,
+        "x": 1135.7,
+        "y": 459.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1080.7,
+      "y": 430.2,
+      "w": 8.4,
+      "h": 8.4,
+      "color": "#c2a878",
+      "en": 14.21,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.59,
+        "dura": 2.42,
+        "x": 1108.5,
+        "y": 474.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1070.4,
+      "y": 404.0,
+      "w": 8.8,
+      "h": 8.8,
+      "color": "#c2a878",
+      "en": 14.2,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.89,
+        "dura": 2.45,
+        "x": 1108.7,
+        "y": 422.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1073.4,
+      "y": 402.6,
+      "w": 7.2,
+      "h": 7.2,
+      "color": "#c2a878",
+      "en": 14.13,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.83,
+        "dura": 2.49,
+        "x": 1128.1,
+        "y": 414.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1095.3,
+      "y": 439.3,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 14.37,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.09,
+        "dura": 2.55,
+        "x": 1127.6,
+        "y": 481.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1080.9,
+      "y": 393.5,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 13.98,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.72,
+        "dura": 2.62,
+        "x": 1133.4,
+        "y": 395.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1056.8,
+      "y": 399.7,
+      "w": 10.0,
+      "h": 10.0,
+      "color": "#c2a878",
+      "en": 14.09,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.05,
+        "dura": 2.68,
+        "x": 1092.4,
+        "y": 413.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1072.0,
+      "y": 419.7,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 14.15,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.74,
+        "dura": 2.82,
+        "x": 1112.5,
+        "y": 452.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1091.6,
+      "y": 427.6,
+      "w": 8.8,
+      "h": 8.8,
+      "color": "#c2a878",
+      "en": 14.27,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.36,
+        "dura": 2.5,
+        "x": 1125.4,
+        "y": 457.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1088.9,
+      "y": 411.5,
+      "w": 8.2,
+      "h": 8.2,
+      "color": "#c2a878",
+      "en": 14.23,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.66,
+        "dura": 2.62,
+        "x": 1145.2,
+        "y": 433.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1087.4,
+      "y": 430.8,
+      "w": 9.4,
+      "h": 9.4,
+      "color": "#c2a878",
+      "en": 14.34,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.39,
+        "dura": 2.53,
+        "x": 1110.3,
+        "y": 467.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1073.9,
+      "y": 405.7,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 14.36,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.89,
+        "dura": 2.86,
+        "x": 1111.7,
+        "y": 416.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1094.8,
+      "y": 426.6,
+      "w": 8.4,
+      "h": 8.4,
+      "color": "#c2a878",
+      "en": 14.22,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.37,
+        "dura": 2.77,
+        "x": 1146.6,
+        "y": 460.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1086.7,
+      "y": 430.5,
+      "w": 9.2,
+      "h": 9.2,
+      "color": "#c2a878",
+      "en": 14.49,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.44,
+        "dura": 2.76,
+        "x": 1134.2,
+        "y": 449.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1095.1,
+      "y": 412.9,
+      "w": 9.6,
+      "h": 9.6,
+      "color": "#c2a878",
+      "en": 14.08,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.54,
+        "dura": 2.82,
+        "x": 1135.2,
+        "y": 425.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1057.9,
+      "y": 407.0,
+      "w": 10.0,
+      "h": 10.0,
+      "color": "#c2a878",
+      "en": 14.12,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.13,
+        "dura": 2.61,
+        "x": 1090.5,
+        "y": 429.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1096.0,
+      "y": 434.5,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 14.27,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.26,
+        "dura": 2.7,
+        "x": 1142.6,
+        "y": 484.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1047.1,
+      "y": 381.2,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 13.92,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.24,
+        "dura": 2.81,
+        "x": 1057.6,
+        "y": 352.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1054.3,
+      "y": 386.9,
+      "w": 9.6,
+      "h": 9.6,
+      "color": "#c2a878",
+      "en": 14.11,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.16,
+        "dura": 2.87,
+        "x": 1098.6,
+        "y": 384.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1050.0,
+      "y": 339.2,
+      "w": 9.4,
+      "h": 9.4,
+      "color": "#c2a878",
+      "en": 13.71,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.63,
+        "dura": 2.77,
+        "x": 1044.1,
+        "y": 284.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1073.9,
+      "y": 324.9,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 13.48,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.19,
+        "dura": 2.81,
+        "x": 1097.1,
+        "y": 264.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1053.6,
+      "y": 326.2,
+      "w": 9.0,
+      "h": 9.0,
+      "color": "#c2a878",
+      "en": 13.52,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.17,
+        "dura": 2.89,
+        "x": 1062.8,
+        "y": 278.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1076.1,
+      "y": 313.0,
+      "w": 9.6,
+      "h": 9.6,
+      "color": "#c2a878",
+      "en": 13.45,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.89,
+        "dura": 2.51,
+        "x": 1101.9,
+        "y": 265.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1039.5,
+      "y": 340.8,
+      "w": 8.2,
+      "h": 8.2,
+      "color": "#c2a878",
+      "en": 13.81,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.59,
+        "dura": 2.7,
+        "x": 1028.0,
+        "y": 281.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1075.3,
+      "y": 320.2,
+      "w": 8.8,
+      "h": 8.8,
+      "color": "#c2a878",
+      "en": 13.53,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.0,
+        "dura": 2.41,
+        "x": 1098.2,
+        "y": 255.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1039.8,
+      "y": 329.0,
+      "w": 9.6,
+      "h": 9.6,
+      "color": "#c2a878",
+      "en": 13.58,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.28,
+        "dura": 2.72,
+        "x": 1038.4,
+        "y": 278.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1053.0,
+      "y": 350.6,
+      "w": 8.0,
+      "h": 8.0,
+      "color": "#c2a878",
+      "en": 13.85,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.7,
+        "dura": 2.75,
+        "x": 1075.8,
+        "y": 294.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1051.3,
+      "y": 339.3,
+      "w": 8.8,
+      "h": 8.8,
+      "color": "#c2a878",
+      "en": 13.73,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.6,
+        "dura": 2.72,
+        "x": 1067.0,
+        "y": 290.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1046.8,
+      "y": 319.4,
+      "w": 9.0,
+      "h": 9.0,
+      "color": "#c2a878",
+      "en": 13.53,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.19,
+        "dura": 2.51,
+        "x": 1052.8,
+        "y": 255.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1054.1,
+      "y": 311.1,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 13.42,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.04,
+        "dura": 2.88,
+        "x": 1062.4,
+        "y": 259.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1078.7,
+      "y": 326.5,
+      "w": 7.2,
+      "h": 7.2,
+      "color": "#c2a878",
+      "en": 13.74,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.11,
+        "dura": 2.71,
+        "x": 1114.9,
+        "y": 279.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1040.8,
+      "y": 326.6,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 13.72,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.33,
+        "dura": 2.43,
+        "x": 1033.3,
+        "y": 279.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1040.5,
+      "y": 318.8,
+      "w": 7.0,
+      "h": 7.0,
+      "color": "#c2a878",
+      "en": 13.68,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.19,
+        "dura": 2.41,
+        "x": 1035.0,
+        "y": 259.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1041.6,
+      "y": 330.2,
+      "w": 9.6,
+      "h": 9.6,
+      "color": "#c2a878",
+      "en": 13.51,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.43,
+        "dura": 2.78,
+        "x": 1042.8,
+        "y": 287.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1065.6,
+      "y": 325.9,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 13.69,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.25,
+        "dura": 2.58,
+        "x": 1076.2,
+        "y": 277.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1042.3,
+      "y": 302.6,
+      "w": 9.4,
+      "h": 9.4,
+      "color": "#c2a878",
+      "en": 13.43,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.97,
+        "dura": 2.56,
+        "x": 1049.0,
+        "y": 251.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1070.6,
+      "y": 319.1,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 13.7,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.09,
+        "dura": 2.68,
+        "x": 1078.6,
+        "y": 257.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1072.3,
+      "y": 321.2,
+      "w": 6.4,
+      "h": 6.4,
+      "color": "#c2a878",
+      "en": 13.55,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.0,
+        "dura": 2.73,
+        "x": 1102.8,
+        "y": 270.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1041.0,
+      "y": 298.9,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 13.41,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.81,
+        "dura": 2.42,
+        "x": 1037.9,
+        "y": 234.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1051.8,
+      "y": 335.4,
+      "w": 7.4,
+      "h": 7.4,
+      "color": "#c2a878",
+      "en": 13.81,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.49,
+        "dura": 2.67,
+        "x": 1062.5,
+        "y": 293.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1049.0,
+      "y": 351.2,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 13.8,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.85,
+        "dura": 2.42,
+        "x": 1055.8,
+        "y": 301.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1058.7,
+      "y": 324.4,
+      "w": 7.6,
+      "h": 7.6,
+      "color": "#c2a878",
+      "en": 13.5,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.23,
+        "dura": 2.74,
+        "x": 1091.1,
+        "y": 272.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1040.7,
+      "y": 368.0,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 13.9,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.07,
+        "dura": 2.53,
+        "x": 1038.9,
+        "y": 329.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1049.8,
+      "y": 341.8,
+      "w": 10.0,
+      "h": 10.0,
+      "color": "#c2a878",
+      "en": 13.67,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.67,
+        "dura": 2.59,
+        "x": 1071.0,
+        "y": 298.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1039.6,
+      "y": 329.0,
+      "w": 6.6,
+      "h": 6.6,
+      "color": "#c2a878",
+      "en": 13.48,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.43,
+        "dura": 2.72,
+        "x": 1033.5,
+        "y": 280.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1042.9,
+      "y": 303.3,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 13.44,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.95,
+        "dura": 2.48,
+        "x": 1049.0,
+        "y": 248.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1054.9,
+      "y": 318.2,
+      "w": 7.6,
+      "h": 7.6,
+      "color": "#c2a878",
+      "en": 13.51,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.05,
+        "dura": 2.73,
+        "x": 1049.9,
+        "y": 261.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1043.5,
+      "y": 334.9,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 13.61,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.6,
+        "dura": 2.64,
+        "x": 1038.1,
+        "y": 276.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1009.5,
+      "y": 321.9,
+      "w": 7.2,
+      "h": 7.2,
+      "color": "#c2a878",
+      "en": 13.46,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.09,
+        "dura": 2.7,
+        "x": 1002.3,
+        "y": 272.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1016.4,
+      "y": 320.8,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 13.52,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.03,
+        "dura": 2.59,
+        "x": 1003.0,
+        "y": 254.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1020.3,
+      "y": 360.5,
+      "w": 7.4,
+      "h": 7.4,
+      "color": "#c2a878",
+      "en": 13.97,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.87,
+        "dura": 2.88,
+        "x": 980.4,
+        "y": 325.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1027.4,
+      "y": 322.2,
+      "w": 7.6,
+      "h": 7.6,
+      "color": "#c2a878",
+      "en": 13.63,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.21,
+        "dura": 2.44,
+        "x": 1000.3,
+        "y": 270.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1025.1,
+      "y": 330.8,
+      "w": 9.0,
+      "h": 9.0,
+      "color": "#c2a878",
+      "en": 13.64,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.27,
+        "dura": 2.52,
+        "x": 1013.0,
+        "y": 274.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1003.4,
+      "y": 336.4,
+      "w": 9.4,
+      "h": 9.4,
+      "color": "#c2a878",
+      "en": 13.63,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.18,
+        "dura": 2.63,
+        "x": 969.4,
+        "y": 299.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1010.0,
+      "y": 343.0,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 13.67,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.49,
+        "dura": 2.52,
+        "x": 996.2,
+        "y": 296.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1008.8,
+      "y": 317.8,
+      "w": 9.6,
+      "h": 9.6,
+      "color": "#c2a878",
+      "en": 13.49,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.98,
+        "dura": 2.84,
+        "x": 1002.8,
+        "y": 269.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1018.1,
+      "y": 333.7,
+      "w": 7.4,
+      "h": 7.4,
+      "color": "#c2a878",
+      "en": 13.65,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.41,
+        "dura": 2.42,
+        "x": 1005.5,
+        "y": 287.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1029.7,
+      "y": 297.3,
+      "w": 9.2,
+      "h": 9.2,
+      "color": "#c2a878",
+      "en": 13.44,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.79,
+        "dura": 2.52,
+        "x": 1031.9,
+        "y": 226.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1028.4,
+      "y": 373.7,
+      "w": 10.0,
+      "h": 10.0,
+      "color": "#c2a878",
+      "en": 13.94,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.05,
+        "dura": 2.66,
+        "x": 1016.4,
+        "y": 331.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1017.7,
+      "y": 365.3,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 14.0,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.79,
+        "dura": 2.41,
+        "x": 979.0,
+        "y": 335.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1016.5,
+      "y": 362.4,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 13.84,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.78,
+        "dura": 2.89,
+        "x": 997.4,
+        "y": 309.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 992.4,
+      "y": 337.1,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 13.65,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.07,
+        "dura": 2.42,
+        "x": 939.7,
+        "y": 297.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1006.5,
+      "y": 325.8,
+      "w": 10.0,
+      "h": 10.0,
+      "color": "#c2a878",
+      "en": 13.6,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.15,
+        "dura": 2.41,
+        "x": 978.5,
+        "y": 283.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1029.9,
+      "y": 378.3,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 13.95,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.16,
+        "dura": 2.43,
+        "x": 1010.3,
+        "y": 354.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 992.5,
+      "y": 338.6,
+      "w": 9.8,
+      "h": 9.8,
+      "color": "#c2a878",
+      "en": 13.72,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.11,
+        "dura": 2.57,
+        "x": 964.3,
+        "y": 290.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1032.4,
+      "y": 306.0,
+      "w": 7.2,
+      "h": 7.2,
+      "color": "#c2a878",
+      "en": 13.46,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.95,
+        "dura": 2.48,
+        "x": 1024.4,
+        "y": 231.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1032.2,
+      "y": 335.2,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 13.66,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.48,
+        "dura": 2.43,
+        "x": 1037.4,
+        "y": 283.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1002.6,
+      "y": 342.2,
+      "w": 8.0,
+      "h": 8.0,
+      "color": "#c2a878",
+      "en": 13.78,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.34,
+        "dura": 2.77,
+        "x": 969.8,
+        "y": 290.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1021.7,
+      "y": 318.1,
+      "w": 9.8,
+      "h": 9.8,
+      "color": "#c2a878",
+      "en": 13.55,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.07,
+        "dura": 2.79,
+        "x": 1007.0,
+        "y": 259.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1029.3,
+      "y": 303.1,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 13.42,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.9,
+        "dura": 2.86,
+        "x": 1007.1,
+        "y": 243.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1007.7,
+      "y": 318.1,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 13.57,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.92,
+        "dura": 2.79,
+        "x": 1002.4,
+        "y": 266.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1036.2,
+      "y": 382.2,
+      "w": 9.0,
+      "h": 9.0,
+      "color": "#c2a878",
+      "en": 14.01,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.12,
+        "dura": 2.47,
+        "x": 1012.3,
+        "y": 355.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1038.2,
+      "y": 340.7,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 13.79,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.68,
+        "dura": 2.47,
+        "x": 1048.3,
+        "y": 285.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1034.4,
+      "y": 334.9,
+      "w": 6.6,
+      "h": 6.6,
+      "color": "#c2a878",
+      "en": 13.79,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.43,
+        "dura": 2.77,
+        "x": 1046.9,
+        "y": 271.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1034.6,
+      "y": 314.4,
+      "w": 10.0,
+      "h": 10.0,
+      "color": "#c2a878",
+      "en": 13.58,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.06,
+        "dura": 2.41,
+        "x": 1047.1,
+        "y": 260.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1011.7,
+      "y": 356.0,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 13.85,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.66,
+        "dura": 2.72,
+        "x": 992.8,
+        "y": 310.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1037.9,
+      "y": 301.4,
+      "w": 9.8,
+      "h": 9.8,
+      "color": "#c2a878",
+      "en": 13.47,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.92,
+        "dura": 2.41,
+        "x": 1030.5,
+        "y": 244.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1016.8,
+      "y": 360.5,
+      "w": 9.6,
+      "h": 9.6,
+      "color": "#c2a878",
+      "en": 13.91,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.75,
+        "dura": 2.84,
+        "x": 997.8,
+        "y": 328.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1037.3,
+      "y": 343.5,
+      "w": 7.6,
+      "h": 7.6,
+      "color": "#c2a878",
+      "en": 13.84,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.75,
+        "dura": 2.55,
+        "x": 1036.3,
+        "y": 299.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1033.5,
+      "y": 380.6,
+      "w": 8.4,
+      "h": 8.4,
+      "color": "#c2a878",
+      "en": 14.07,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.13,
+        "dura": 2.49,
+        "x": 1022.2,
+        "y": 343.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1035.2,
+      "y": 290.2,
+      "w": 9.0,
+      "h": 9.0,
+      "color": "#c2a878",
+      "en": 13.4,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.8,
+        "dura": 2.54,
+        "x": 1034.9,
+        "y": 223.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1031.3,
+      "y": 350.1,
+      "w": 9.2,
+      "h": 9.2,
+      "color": "#c2a878",
+      "en": 13.66,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.85,
+        "dura": 2.77,
+        "x": 1011.7,
+        "y": 317.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1023.3,
+      "y": 355.8,
+      "w": 9.4,
+      "h": 9.4,
+      "color": "#c2a878",
+      "en": 13.91,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.79,
+        "dura": 2.59,
+        "x": 985.9,
+        "y": 312.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1031.1,
+      "y": 316.1,
+      "w": 8.0,
+      "h": 8.0,
+      "color": "#c2a878",
+      "en": 13.64,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.99,
+        "dura": 2.82,
+        "x": 1036.9,
+        "y": 250.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1034.1,
+      "y": 336.8,
+      "w": 8.0,
+      "h": 8.0,
+      "color": "#c2a878",
+      "en": 13.59,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.56,
+        "dura": 2.76,
+        "x": 1023.2,
+        "y": 276.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1023.3,
+      "y": 342.4,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 13.73,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.58,
+        "dura": 2.82,
+        "x": 1001.6,
+        "y": 302.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1014.1,
+      "y": 341.9,
+      "w": 7.4,
+      "h": 7.4,
+      "color": "#c2a878",
+      "en": 13.8,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.58,
+        "dura": 2.46,
+        "x": 987.3,
+        "y": 302.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1010.4,
+      "y": 320.1,
+      "w": 8.4,
+      "h": 8.4,
+      "color": "#c2a878",
+      "en": 13.49,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.1,
+        "dura": 2.59,
+        "x": 973.1,
+        "y": 268.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1034.8,
+      "y": 340.0,
+      "w": 9.4,
+      "h": 9.4,
+      "color": "#c2a878",
+      "en": 13.56,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.66,
+        "dura": 2.65,
+        "x": 1046.4,
+        "y": 277.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1033.6,
+      "y": 380.5,
+      "w": 7.6,
+      "h": 7.6,
+      "color": "#c2a878",
+      "en": 13.88,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.19,
+        "dura": 2.61,
+        "x": 1019.0,
+        "y": 333.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1004.9,
+      "y": 344.9,
+      "w": 8.2,
+      "h": 8.2,
+      "color": "#c2a878",
+      "en": 13.62,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.44,
+        "dura": 2.87,
+        "x": 982.4,
+        "y": 292.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1020.3,
+      "y": 310.6,
+      "w": 8.2,
+      "h": 8.2,
+      "color": "#c2a878",
+      "en": 13.57,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.04,
+        "dura": 2.54,
+        "x": 995.1,
+        "y": 248.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1030.6,
+      "y": 293.6,
+      "w": 8.0,
+      "h": 8.0,
+      "color": "#c2a878",
+      "en": 13.45,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.86,
+        "dura": 2.7,
+        "x": 1025.1,
+        "y": 239.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1011.8,
+      "y": 336.8,
+      "w": 9.8,
+      "h": 9.8,
+      "color": "#c2a878",
+      "en": 13.6,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.36,
+        "dura": 2.44,
+        "x": 988.5,
+        "y": 277.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1034.4,
+      "y": 378.3,
+      "w": 7.6,
+      "h": 7.6,
+      "color": "#c2a878",
+      "en": 13.9,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.22,
+        "dura": 2.86,
+        "x": 1027.2,
+        "y": 350.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1021.1,
+      "y": 320.8,
+      "w": 8.4,
+      "h": 8.4,
+      "color": "#c2a878",
+      "en": 13.54,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.17,
+        "dura": 2.52,
+        "x": 1007.1,
+        "y": 256.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1020.9,
+      "y": 318.5,
+      "w": 7.8,
+      "h": 7.8,
+      "color": "#c2a878",
+      "en": 13.5,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.99,
+        "dura": 2.47,
+        "x": 1015.5,
+        "y": 247.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1035.0,
+      "y": 295.9,
+      "w": 9.6,
+      "h": 9.6,
+      "color": "#c2a878",
+      "en": 13.43,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.94,
+        "dura": 2.89,
+        "x": 1028.6,
+        "y": 223.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1004.9,
+      "y": 344.9,
+      "w": 7.4,
+      "h": 7.4,
+      "color": "#c2a878",
+      "en": 13.75,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.35,
+        "dura": 2.51,
+        "x": 967.2,
+        "y": 314.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1026.9,
+      "y": 331.6,
+      "w": 10.0,
+      "h": 10.0,
+      "color": "#c2a878",
+      "en": 13.7,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.38,
+        "dura": 2.79,
+        "x": 1002.3,
+        "y": 290.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1022.4,
+      "y": 332.5,
+      "w": 9.0,
+      "h": 9.0,
+      "color": "#c2a878",
+      "en": 13.59,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.3,
+        "dura": 2.49,
+        "x": 995.2,
+        "y": 277.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 999.7,
+      "y": 340.2,
+      "w": 9.8,
+      "h": 9.8,
+      "color": "#c2a878",
+      "en": 13.69,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.3,
+        "dura": 2.58,
+        "x": 975.8,
+        "y": 286.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1027.9,
+      "y": 290.0,
+      "w": 9.2,
+      "h": 9.2,
+      "color": "#c2a878",
+      "en": 13.41,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.78,
+        "dura": 2.51,
+        "x": 998.3,
+        "y": 225.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1023.0,
+      "y": 374.5,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 13.97,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.02,
+        "dura": 2.59,
+        "x": 999.9,
+        "y": 331.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1002.8,
+      "y": 382.6,
+      "w": 7.2,
+      "h": 7.2,
+      "color": "#c2a878",
+      "en": 13.94,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.78,
+        "dura": 2.43,
+        "x": 965.2,
+        "y": 372.7,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 990.7,
+      "y": 361.3,
+      "w": 7.4,
+      "h": 7.4,
+      "color": "#c2a878",
+      "en": 13.86,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.49,
+        "dura": 2.65,
+        "x": 951.4,
+        "y": 322.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1001.5,
+      "y": 357.3,
+      "w": 9.8,
+      "h": 9.8,
+      "color": "#c2a878",
+      "en": 13.78,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.57,
+        "dura": 2.87,
+        "x": 969.9,
+        "y": 315.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 988.2,
+      "y": 352.9,
+      "w": 9.6,
+      "h": 9.6,
+      "color": "#c2a878",
+      "en": 13.87,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.34,
+        "dura": 2.74,
+        "x": 945.1,
+        "y": 326.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1016.5,
+      "y": 370.2,
+      "w": 7.6,
+      "h": 7.6,
+      "color": "#c2a878",
+      "en": 13.93,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.99,
+        "dura": 2.57,
+        "x": 972.5,
+        "y": 332.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1019.4,
+      "y": 387.2,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 14.07,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.05,
+        "dura": 2.74,
+        "x": 986.8,
+        "y": 371.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1010.9,
+      "y": 385.4,
+      "w": 8.6,
+      "h": 8.6,
+      "color": "#c2a878",
+      "en": 14.04,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.97,
+        "dura": 2.7,
+        "x": 961.2,
+        "y": 382.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 991.5,
+      "y": 346.1,
+      "w": 9.0,
+      "h": 9.0,
+      "color": "#c2a878",
+      "en": 13.77,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.15,
+        "dura": 2.42,
+        "x": 968.9,
+        "y": 306.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1022.1,
+      "y": 379.6,
+      "w": 9.8,
+      "h": 9.8,
+      "color": "#c2a878",
+      "en": 14.02,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.12,
+        "dura": 2.67,
+        "x": 994.7,
+        "y": 343.6,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 967.3,
+      "y": 349.4,
+      "w": 7.6,
+      "h": 7.6,
+      "color": "#c2a878",
+      "en": 13.77,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.0,
+        "dura": 2.79,
+        "x": 926.4,
+        "y": 306.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 961.8,
+      "y": 333.2,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 13.71,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.81,
+        "dura": 2.57,
+        "x": 923.9,
+        "y": 280.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1016.7,
+      "y": 370.9,
+      "w": 7.0,
+      "h": 7.0,
+      "color": "#c2a878",
+      "en": 13.87,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.88,
+        "dura": 2.57,
+        "x": 975.5,
+        "y": 342.0,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 989.0,
+      "y": 366.9,
+      "w": 7.0,
+      "h": 7.0,
+      "color": "#c2a878",
+      "en": 13.83,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.52,
+        "dura": 2.66,
+        "x": 951.4,
+        "y": 347.2,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1013.9,
+      "y": 365.1,
+      "w": 7.4,
+      "h": 7.4,
+      "color": "#c2a878",
+      "en": 13.95,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.84,
+        "dura": 2.51,
+        "x": 990.4,
+        "y": 330.8,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 991.2,
+      "y": 350.4,
+      "w": 8.0,
+      "h": 8.0,
+      "color": "#c2a878",
+      "en": 13.76,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.34,
+        "dura": 2.48,
+        "x": 946.8,
+        "y": 303.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 973.6,
+      "y": 347.7,
+      "w": 9.0,
+      "h": 9.0,
+      "color": "#c2a878",
+      "en": 13.76,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.94,
+        "dura": 2.45,
+        "x": 911.5,
+        "y": 332.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 978.8,
+      "y": 348.1,
+      "w": 9.2,
+      "h": 9.2,
+      "color": "#c2a878",
+      "en": 13.89,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.16,
+        "dura": 2.89,
+        "x": 929.9,
+        "y": 306.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1022.9,
+      "y": 377.9,
+      "w": 10.0,
+      "h": 10.0,
+      "color": "#c2a878",
+      "en": 13.92,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.99,
+        "dura": 2.56,
+        "x": 991.5,
+        "y": 365.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 983.2,
+      "y": 366.0,
+      "w": 7.0,
+      "h": 7.0,
+      "color": "#c2a878",
+      "en": 13.99,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.4,
+        "dura": 2.82,
+        "x": 927.2,
+        "y": 341.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 980.3,
+      "y": 345.7,
+      "w": 10.2,
+      "h": 10.2,
+      "color": "#c2a878",
+      "en": 13.62,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.13,
+        "dura": 2.47,
+        "x": 934.9,
+        "y": 291.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1014.7,
+      "y": 379.0,
+      "w": 9.8,
+      "h": 9.8,
+      "color": "#c2a878",
+      "en": 13.99,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.96,
+        "dura": 2.56,
+        "x": 981.7,
+        "y": 373.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1003.0,
+      "y": 354.8,
+      "w": 8.8,
+      "h": 8.8,
+      "color": "#c2a878",
+      "en": 13.82,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.52,
+        "dura": 2.51,
+        "x": 985.0,
+        "y": 319.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1020.8,
+      "y": 372.5,
+      "w": 7.2,
+      "h": 7.2,
+      "color": "#c2a878",
+      "en": 13.88,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.0,
+        "dura": 2.61,
+        "x": 991.8,
+        "y": 343.1,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 994.9,
+      "y": 356.3,
+      "w": 10.0,
+      "h": 10.0,
+      "color": "#c2a878",
+      "en": 13.93,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.43,
+        "dura": 2.5,
+        "x": 947.2,
+        "y": 323.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 977.1,
+      "y": 341.8,
+      "w": 8.4,
+      "h": 8.4,
+      "color": "#c2a878",
+      "en": 13.74,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.96,
+        "dura": 2.67,
+        "x": 937.7,
+        "y": 295.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1030.7,
+      "y": 385.0,
+      "w": 7.4,
+      "h": 7.4,
+      "color": "#c2a878",
+      "en": 13.96,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 16.27,
+        "dura": 2.46,
+        "x": 993.4,
+        "y": 370.4,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 992.7,
+      "y": 367.0,
+      "w": 9.2,
+      "h": 9.2,
+      "color": "#c2a878",
+      "en": 14.0,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.57,
+        "dura": 2.68,
+        "x": 949.4,
+        "y": 356.5,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 976.5,
+      "y": 338.0,
+      "w": 9.8,
+      "h": 9.8,
+      "color": "#c2a878",
+      "en": 13.56,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 14.88,
+        "dura": 2.61,
+        "x": 949.3,
+        "y": 292.9,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 982.5,
+      "y": 357.8,
+      "w": 8.8,
+      "h": 8.8,
+      "color": "#c2a878",
+      "en": 13.83,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.15,
+        "dura": 2.44,
+        "x": 929.0,
+        "y": 334.3,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 986.5,
+      "y": 361.1,
+      "w": 6.8,
+      "h": 6.8,
+      "color": "#c2a878",
+      "en": 13.86,
+      "entra": "aparece",
+      "dura": 0.35,
+      "mueve": [
+       {
+        "en": 15.36,
+        "dura": 2.85,
+        "x": 932.3,
+        "y": 321.1,
         "peso": "natural"
        }
       ]

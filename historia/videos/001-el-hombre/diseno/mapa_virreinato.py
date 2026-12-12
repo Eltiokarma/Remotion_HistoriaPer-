@@ -130,8 +130,11 @@ for p in puntos:
     k = int(((ang + math.pi) / (2 * math.pi)) * 8) % 8
     grupos.setdefault(k, []).append(p)
 meta = []
+puntitos = []  # cada punto por separado (Gerson, 2026-12-12: «tiene que ser punto por punto»): x, y, radio y grupo
 for k, ps in sorted(grupos.items()):
-    circ = "".join(f'<circle cx="{pxy(p.x, p.y)[0]:.1f}" cy="{pxy(p.x, p.y)[1]:.1f}" r="{random.uniform(3.2, 5.2):.1f}" fill="{OCRE}"/>' for p in ps)
+    radios = [random.uniform(3.2, 5.2) for _ in ps]
+    puntitos += [[round(pxy(p.x, p.y)[0], 1), round(pxy(p.x, p.y)[1], 1), round(r, 1), k] for p, r in zip(ps, radios)]
+    circ = "".join(f'<circle cx="{pxy(p.x, p.y)[0]:.1f}" cy="{pxy(p.x, p.y)[1]:.1f}" r="{r:.1f}" fill="{OCRE}"/>' for p, r in zip(ps, radios))
     svg(f"puntos-{k}.svg", [circ])
     ang = (k + 0.5) / 8 * 2 * math.pi - math.pi
     meta.append({"src": f"puntos-{k}.svg", "dx": round(math.cos(ang), 3), "dy": round(-math.sin(ang), 3)})
@@ -143,7 +146,7 @@ def centro(geom):
     return [round((x0 + x1) / 2), round((y0 + y1) / 2)]
 
 
-info = {"puntos": meta, "centros": {"nueva-granada": centro(NUEVA_GRANADA), "rio-de-la-plata": centro(RIO_PLATA), "chile": centro(CHILE_SUR),
+info = {"puntos": meta, "puntitos": puntitos, "centros": {"nueva-granada": centro(NUEVA_GRANADA), "rio-de-la-plata": centro(RIO_PLATA), "chile": centro(CHILE_SUR),
         "tarapaca": centro(TARAPACA), "arica": centro(ARICA), "colombia-1922": centro(ZONA_1922), "brasil-1909": centro(ZONA_1909), "peru": centro(PERU_HOY)},
         "caja": [*pxy(-82, 13.5), *pxy(-34, -56)]}
 (SALIDA / "mapa.json").write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")

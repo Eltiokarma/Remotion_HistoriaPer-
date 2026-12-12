@@ -25,6 +25,7 @@ V = Voz(AQUI)
 W, FIN = V.W, V.FIN
 import expediente_lib as XL  # noqa: E402  (el lector de linea.json del motor del riel)
 import math  # noqa: E402
+import random  # noqa: E402
 
 # el giro de cámara en los paneos (Gerson, 2026-12-12: «como si la cámara girara sobre su eje»): ver `giro` en esquema.ts
 GIRO = {"max": 6, "v0": 60, "persp": 1660}
@@ -707,13 +708,18 @@ ul = W(s, 2, "antonio")
 # v14 (Gerson, 2026-12-12: «foto de Huancavelica real, la más antigua posible, con nuestro formato»): el grabado de 1854 de
 # Herndon y Gibbon (dominio público), en sepia del canal y con borde de papel, sobre la madera, como la foto de s08. El mercurio,
 # la plata y Ulloa caen a su derecha; la luz baja con «perdió», como antes.
+# Alineación (Gerson, 2026-12-12: «analizarla con el skill de alineación»). Esquema C, cámara quieta: antes la cámara empujaba ×1,1
+# durante 16 s mientras caían el mercurio y la plata (dos movimientos a la vez, §4) y arrastraba el grabado y los objetos lejos de los
+# carteles fijos. Ahora: columna del tercio izquierdo (eje x 640) con el cartel HUANCAVELICA, el grabado y su pie, centrados en el mismo
+# eje; columna del tercio derecho (eje x 1280) con Ulloa arriba (y 360) y la fila de la mesa abajo (y 720): el mercurio y la plata, cada
+# uno con su etiqueta debajo, que nunca están a la vez (la del mercurio sale cuando cae la plata).
 g9 = [fondo(G3 + "fondo-mesa-expediente.png", apaga=[{"en": 0, "nivel": 0.55, "dura": 0.01}, {"en": W(s, 4, "perdió"), "nivel": 0.35, "dura": 1.0}]),
-      img(V14 + "grabado-huancavelica-1854.png", 600, 590, 580, 0.0, entra="aparece", dura=0.8, rot=-2.5,
+      img(V14 + "grabado-huancavelica-1854.png", 640, 540, 520, 0.0, entra="aparece", dura=0.8,
           etiqueta=eti(["MATRIZ DE SAN ANTONIO · HUANCAVELICA", "GRABADO DE HERNDON Y GIBBON, 1854"], 1.2, "abajo", hasta=W(s, 1, "mercurio") - 0.3, size=20)),
-      img(H + "obj-mercurio.png", 1180, 780, 360, W(s, 1, "mercurio"), entra="cae", piso=True, z=0.1, etiqueta=eti(["MERCURIO", "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"], W(s, 1, "mercurio") + 0.3, "arriba", hasta=ul)),
-      img(H + "obj-barras-plata.png", 1450, 760, 300, W(s, 1, "plata"), entra="cae", piso=True, z=0.1, etiqueta=eti("SIRVE PARA REFINAR LA PLATA", W(s, 1, "plata") + 0.2, "abajo")),
-      medallon(H + "medallon-silueta-marino.png", 1480, 420, 320, ul, etiqueta=eti(["ANTONIO DE ULLOA", "MARINO · GOBERNADOR, 1758–1764"], ul + 0.3))]
-s09 = {"capas": g9, "sfx": [{"en": W(s, 1, "mercurio") + 0.35, "nombre": "gota", "volumen": 0.35}, {"en": W(s, 1, "plata") + 0.35, "nombre": "metal", "volumen": 0.25}], "camara": [{"en": 0.3, "dura": 16.0, "x": 1000, "y": 540, "escala": 1.1, "peso": "solemne"}],
+      img(H + "obj-mercurio.png", 1270, 705, 300, W(s, 1, "mercurio"), entra="cae", piso=True, z=0.1, etiqueta=eti(["MERCURIO", "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"], W(s, 1, "mercurio") + 0.3, "abajo", hasta=W(s, 1, "plata") + 0.1)),
+      img(H + "obj-barras-plata.png", 1440, 760, 260, W(s, 1, "plata"), entra="cae", piso=True, z=0.15, etiqueta=eti("SIRVE PARA REFINAR LA PLATA", W(s, 1, "plata") + 0.2, "abajo")),
+      medallon(H + "medallon-silueta-marino.png", 1280, 330, 240, ul, etiqueta=eti(["ANTONIO DE ULLOA", "MARINO · GOBERNADOR, 1758–1764"], ul + 0.3))]
+s09 = {"capas": g9, "sfx": [{"en": W(s, 1, "mercurio") + 0.35, "nombre": "gota", "volumen": 0.35}, {"en": W(s, 1, "plata") + 0.35, "nombre": "metal", "volumen": 0.25}], "camara": [],
        "rotulos": [rot(W(s, 0, "huancavelica"), "ficha", "HUANCAVELICA · 1758", 110, 110, hasta=ul - 0.3)]}
 
 # ───────── s10 · el Virreinato que se parte, hasta quedar en puntitos; y el próximo episodio ─────────
@@ -747,17 +753,49 @@ for k, (pz, en_, ano, nom, d) in enumerate(PERDIDAS):
     vx, vy = cx - PC[0], cy - PC[1]
     n = math.hypot(vx, vy) or 1
     dx, dy = round(960 + vx / n * d), round(540 + vy / n * d)
-    se_va = [{"en": round(en_ + 0.45, 2), "dura": 1.3, "x": dx, "y": dy, "peso": "pesado"}]
-    g10.append(capa_mapa(pz + ".svg", mueve=se_va, apaga=[{"en": round(en_ + 1.5, 2), "nivel": 0.3, "dura": 0.8}]))
-    g10.append(capa_mapa(pz + "-roja.svg", round(en_, 2), dura=0.4, mueve=se_va, apaga=[{"en": round(en_ + 1.5, 2), "nivel": 0.3, "dura": 0.8}]))
+    # Los principios de la animación (Gerson, 2026-12-12: «aplicar la regla de anticipación… el mapa ya tiene que estar
+    # separándose lentamente… los movimientos son algo acelerados y secos al final»):
+    #  1. la grieta se anuncia: desde que empieza la escena, cada pieza que se va a perder ya se aleja despacio (el 12 % del
+    #     camino, con un mínimo de 8 px), así nada se separa de golpe;
+    #  2. anticipación: justo antes de irse, la pieza vuelve 6 px hacia el Perú, como quien toma impulso;
+    #  3. el viaje, más largo (2,4 s) y `solemne` (sale y llega sin tirones), se pasa un 6 % de su destino;
+    #  4. y vuelve a su sitio en 0,9 s `natural`: se asienta en vez de clavarse.
+    ux, uy = vx / n, vy / n
+    def a_(f, extra=0.0):
+        return round(960 + ux * (d * f + extra)), round(540 + uy * (d * f + extra))
+    c_ = max(0.12, 8 / d)
+    p1, p2, p3, p4 = a_(c_), a_(c_, -6), a_(1.06), a_(1.0)
+    se_va = [{"en": 0.3, "dura": round(max(en_ - 0.4, 1.2), 2), "x": p1[0], "y": p1[1], "peso": "natural"},
+             {"en": round(en_ + 0.05, 2), "dura": 0.35, "x": p2[0], "y": p2[1], "peso": "natural"},
+             {"en": round(en_ + 0.45, 2), "dura": 2.4, "x": p3[0], "y": p3[1], "peso": "solemne"},
+             {"en": round(en_ + 2.85, 2), "dura": 0.9, "x": p4[0], "y": p4[1], "peso": "natural"}]
+    g10.append(capa_mapa(pz + ".svg", mueve=se_va, apaga=[{"en": round(en_ + 2.0, 2), "nivel": 0.3, "dura": 1.4}]))
+    g10.append(capa_mapa(pz + "-roja.svg", round(en_, 2), dura=0.5, mueve=se_va, apaga=[{"en": round(en_ + 2.0, 2), "nivel": 0.3, "dura": 1.4}]))
     sig_ = PERDIDAS[k + 1][1] if k + 1 < len(PERDIDAS) else FIN_P
     # una etiqueta a la vez (sale cuando entra la siguiente), a la altura de su pieza
     lab.append(txt(nom, 1640, min(max(cy, 190), 960), 560, round(en_ + 0.2, 2), 24, "papel", "mono", respaldo=True, sale=round(sig_ + 0.1, 2)))
-g10.append(capa_mapa("peru.svg", sale=FIN_P + 0.3))
-# los puntitos: el Perú de hoy en ocho grupos que se separan (de a poco, cada uno hacia su lado)
-for k, pt in enumerate(MJ["puntos"]):
-    g10.append(capa_mapa(pt["src"], FIN_P, dura=0.6,
-                         mueve=[{"en": round(FIN_P + 0.5 + 0.08 * k, 2), "dura": 3.2, "x": round(960 + pt["dx"] * 70), "y": round(540 + pt["dy"] * 70), "peso": "natural"}]))
+# El Perú de hoy se deshace punto por punto (Gerson, 2026-12-12: «esa animación no es fluida, tiene que ser punto por punto»):
+# los 260 puntos aparecen de a uno, de norte a sur, sobre el mapa que se va apagando; después cada uno se aleja por su cuenta
+# desde el centro, primero los del borde (el país se desgrana desde afuera), con su propio retraso y su propia distancia, y
+# frena despacio (`natural`). Cada punto es una `caja` redonda (el radio de 4 px de la caja con lado 2r ≈ un círculo).
+g10.append(capa_mapa("peru.svg", sale=FIN_P + 1.6))
+PTS = MJ["puntitos"]
+mx, my = sum(p_[0] for p_ in PTS) / len(PTS), sum(p_[1] for p_ in PTS) / len(PTS)
+rnd = random.Random(1758)
+norte_sur = {i: r_ for r_, i in enumerate(sorted(range(len(PTS)), key=lambda i: PTS[i][1] + rnd.uniform(-18, 18)))}
+lejos_ = sorted(range(len(PTS)), key=lambda i: -math.hypot(PTS[i][0] - mx, PTS[i][1] - my))
+afuera = {i: r_ for r_, i in enumerate(lejos_)}
+for i, (px_, py_, r_, _) in enumerate(PTS):
+    vx_, vy_ = px_ - mx, py_ - my
+    dist = math.hypot(vx_, vy_) or 1
+    ang = math.atan2(vy_, vx_) + rnd.uniform(-0.35, 0.35)
+    viaje = 22 + 0.32 * dist + rnd.uniform(0, 26)
+    aparece = FIN_P + 1.4 * norte_sur[i] / len(PTS)
+    parte = FIN_P + 1.3 + 0.0055 * afuera[i] + rnd.uniform(0, 0.18)
+    g10.append({"tipo": "caja", "x": px_, "y": py_, "w": round(2 * r_, 1), "h": round(2 * r_, 1), "color": "#c2a878", "en": round(aparece, 2),
+                "entra": "aparece", "dura": 0.35,
+                "mueve": [{"en": round(parte, 2), "dura": round(2.4 + rnd.uniform(0, 0.5), 2), "x": round(px_ + math.cos(ang) * viaje, 1),
+                           "y": round(py_ + math.sin(ang) * viaje, 1), "peso": "natural"}]})
 g10 += lab
 g10 += [txt("EL VIRREINATO DEL PERÚ", 1640, 190, 560, 0.5, 24, "papel", "mono", respaldo=True, sale=1.9),
         txt(["LA REPÚBLICA", "DESDE 1821"], 1640, 190, 560, 6.4, 24, "papel", "mono", respaldo=True, sale=7.8)]
@@ -797,7 +835,7 @@ CARTEL = {
     "QUIROZ: MIRAR LO QUE PERSISTE": (None, 960, 984, 900),
     "COMIENZOS DE LOS AÑOS OCHENTA": ("COMIENZOS DE LOS OCHENTA", 640, 170, 700),
     "HISTORIA CUANTITATIVA": (None, 1280, 190, 700),
-    "HUANCAVELICA · 1758": ("HUANCAVELICA", 640, 190, 500),
+    "HUANCAVELICA · 1758": ("HUANCAVELICA", 640, 190, 520),  # el ancho del grabado: bordes iguales
 }
 
 
