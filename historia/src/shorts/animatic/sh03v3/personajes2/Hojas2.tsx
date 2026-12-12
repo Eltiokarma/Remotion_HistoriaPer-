@@ -6,7 +6,7 @@
 import { AbsoluteFill } from 'remotion';
 import { fuente } from '../../../../estilo/fuentes';
 import { TINTA } from '../../../tinta/estilo';
-import { entrePoses2, rigDe2, type Opciones2, type Tipo2 } from './elenco';
+import { entrePoses2, filaTributarios, rigDe2, type Opciones2, type Tipo2 } from './elenco';
 import { SUELO, type Figura2, type Rig } from './figura';
 import { bolsaObj, corona2, libro2, padron2, sitial2 } from './objetos2';
 import { Colocada, FONDO2, Personaje2 } from './Personaje2';
@@ -54,7 +54,8 @@ const ELENCO: Celda[] = [
   { tipo: 'comerciante', pose: 'quieto', o: { bolsa: {} }, ...MEDIO, de: 'comerciante', titulo: 'comerciante', nota: 'en luz: paga, no manda · golilla, copa alta' },
   { tipo: 'corregidor', pose: 'quieto', ...MEDIO, cuello: [330, 470], de: 'corregidor', titulo: 'corregidor', nota: 'la masa negra es el poder · capa, vara [VERIFICAR rótulo]' },
   { tipo: 'funcionario', pose: 'quieto', o: { bolsa: { abre: 0 } }, cuello: [300, 500], s: 1.16, de: 'funcionario', titulo: 'funcionario', nota: 'más chico, sin capa · vara corta y talega' },
-  { tipo: 'castelfuerte', pose: 'quieto', ...MEDIO, cuello: [310, 470], de: 'Castelfuerte', titulo: 'Castelfuerte (1724)', nota: 'tricornio, peluca, casaca, espada' },
+  // más arriba y algo más chico que los otros medios cuerpos: la espada cuelga a la altura de la cadera y la tarjeta la cortaba
+  { tipo: 'castelfuerte', pose: 'quieto', cuello: [330, 360], s: 1.1, de: 'Castelfuerte', titulo: 'Castelfuerte (1724)', nota: 'tricornio, peluca, casaca, espada al cinto' },
   { tipo: 'cura', pose: 'quieto', o: { libro: true }, ...MEDIO, de: 'cura', titulo: 'cura', nota: 'bonete, sotana, breviario' },
   { tipo: 'comerciante', pose: 'quieto', o: { bolsa: {} }, ...MEDIO, apagado: true, de: 'Cañete apagado', titulo: 'Cañete al final', nota: 'contorno discontinuo: muerto, no borrado' },
   { tipo: 'tributario', pose: 'quieto', ...MEDIO, cuello: [300, 500], de: 'tributario', titulo: 'tributario', nota: 'chullo · unku, yacolla, chuspa [VERIFICAR]' },
@@ -227,29 +228,69 @@ export const CuadroPaga2: React.FC = () => (
   </AbsoluteFill>
 );
 
-/** La fila: cinco tributarios con chullo, de frente y de cuerpo entero, y un exento (el anciano) a 24 u, en su lugar. */
-const FILA: { tipo: Tipo2; vaiven: number; cabeza: number; baja: number }[] = [
-  { tipo: 'tributario', vaiven: 6, cabeza: -2, baja: 2 },
-  { tipo: 'tributario', vaiven: -4, cabeza: 3, baja: 4 },
-  { tipo: 'tributario', vaiven: 3, cabeza: 0, baja: 6 },
-  { tipo: 'tributario', vaiven: -7, cabeza: -3, baja: 2 },
-  { tipo: 'tributario', vaiven: 2, cabeza: 2, baja: 4 },
-];
-export const CuadroFila2: React.FC = () => {
-  // dentro del área segura (x 96–936, y 216–1500): el exento se aparta 40 de la fila
-  const s = 0.62, pie = 1440, paso = 128, x0 = 176, aparte = 40;
-  const cuelloY = pie - s * (SUELO + 14);
+/**
+ * La fila (3.ª vuelta, pedido de Karma: «la mitad de arriba vacía» y «son clones»). Esquema C, asimetría equilibrada sobre la
+ * rejilla de tercios del 9:16 (x 360 · 720; y 640 · 1280): la fila sube en diagonal y en profundidad desde el tercio de abajo a
+ * la derecha hasta el tercio de arriba a la izquierda, donde está el ancla: el corregidor que cobra (la fila termina en quien
+ * cobra: plan C10). El exento (el anciano) queda aparte, adelante a la derecha, fuera de la diagonal (plan E2: a la derecha).
+ * Los rótulos van en el aire de arriba a la derecha, que la diagonal deja libre. Los cinco tributarios son personas distintas
+ * (`filaTributarios`, semilla 1696). Todo dentro del área segura (x 96–936, y 216–1500).
+ */
+export const CuadroFila2: React.FC<{ semilla?: number; rejilla?: boolean }> = ({ semilla = 1696, rejilla = false }) => {
+  const fila = filaTributarios(5, semilla);
+  const N = fila.length;
+  // k = 0 adelante a la derecha → 4 atrás a la izquierda: el suelo sube y la escala baja (profundidad)
+  const lugar = (k: number) => ({ x: 590 - k * 104, pie: 1496 - k * 64, s: 0.82 - k * 0.055 });
+  const cuelloDe = (pie: number, s: number) => pie - s * (SUELO + 14);
+  const cabezaDe = (k: number) => { const l = lugar(k), s = l.s * fila[k].escala; return [l.x, cuelloDe(l.pie, s) - 150 * s] as [number, number]; };
+  const nivel = 742; // el piso del corregidor: su nivel en el árbol (plan: corona → virrey → corregidor → fila)
+  const ancX = 862, ancS = 0.72;
   return (
     <AbsoluteFill style={{ backgroundColor: OCRE }}>
       <svg width={540} height={960} viewBox="0 0 1080 1920">
-        <line x1={96} y1={pie} x2={936} y2={pie} stroke={TINTA.tinta} strokeWidth={6} strokeLinecap="round" />
-        {FILA.map((f, i) => {
-          const r = rigDe2('tributario', 'fila');
-          return <Personaje2 key={i} tipo="tributario" pose={{ ...r, vaiven: f.vaiven, cabeza: f.cabeza, baja: f.baja }} x={x0 + i * paso} y={cuelloY} s={s} opciones={{ entero: true }} />;
+        <defs><clipPath id="fila-nivel"><rect x={0} y={0} width={1080} height={nivel} /></clipPath></defs>
+        {/* arriba a la izquierda: el corregidor cobra, cortado por su nivel */}
+        <g clipPath="url(#fila-nivel)">
+          <Personaje2 tipo="corregidor" pose="cobra" x={270} y={400} s={0.78} />
+        </g>
+        <line x1={0} y1={nivel} x2={600} y2={nivel} stroke={TINTA.tinta} strokeWidth={6} strokeLinecap="round" />
+        {/* el suelo de la fila, en diagonal */}
+        <line x1={Math.max(96, lugar(N - 1).x - 100)} y1={lugar(N - 1).pie - 6} x2={lugar(0).x + 130} y2={lugar(0).pie + 6} stroke={TINTA.tinta} strokeWidth={6} strokeLinecap="round" />
+        {fila.map((_, j) => {
+          const k = N - 1 - j; // de atrás hacia adelante
+          const v = fila[k], l = lugar(k), s = l.s * v.escala;
+          return <Personaje2 key={k} tipo="tributario" pose={v.rig} x={l.x} y={cuelloDe(l.pie, s)} s={s} opciones={{ entero: true, ...v.opciones }} />;
         })}
-        <Personaje2 tipo="anciano" pose="quieto" x={x0 + 5 * paso + aparte} y={cuelloY} s={s} opciones={{ entero: true }} />
-        <RotuloSvg x={96} y={600} texto="indio tributario" ancla={[x0 + paso, cuelloY - 130]} />
-        <RotuloSvg x={490} y={760} texto="mayores de 55" ancla={[x0 + 5 * paso + aparte, cuelloY - 120]} />
+        {/* el exento, aparte: adelante a la derecha, fuera de la diagonal */}
+        <Personaje2 tipo="anciano" pose="quieto" x={ancX} y={cuelloDe(1496, ancS)} s={ancS} opciones={{ entero: true }} />
+        <line x1={ancX - 80} y1={1500} x2={936} y2={1500} stroke={TINTA.tinta} strokeWidth={6} strokeLinecap="round" />
+        {/* los dos rótulos con el borde derecho en 936 (el margen del área segura) */}
+        <RotuloSvg x={936 - medidaRotulo('indio tributario').w} y={540} texto="indio tributario" ancla={cabezaDe(3)} />
+        <RotuloSvg x={936 - medidaRotulo('mayores de 55').w} y={736} texto="mayores de 55" ancla={[ancX, cuelloDe(1496, ancS) - 170 * ancS]} />
+        {rejilla ? (
+          <g stroke="#B0302A" strokeWidth={3} opacity={0.8}>
+            {[360, 720].map((x) => <line key={x} x1={x} y1={0} x2={x} y2={1920} />)}
+            {[640, 1280].map((y) => <line key={y} x1={0} y1={y} x2={1080} y2={y} />)}
+            <rect x={96} y={216} width={840} height={1284} fill="none" strokeDasharray="12 12" />
+          </g>
+        ) : null}
+      </svg>
+    </AbsoluteFill>
+  );
+};
+
+/**
+ * El chullo de cerca (3.ª vuelta): cabeza y hombros de un tributario, con la vista cercana del chullo (`cerca`: rombos
+ * anidados en la franja y medios rombos arriba). Aquí la cabeza mide ~1/3 del ancho: es donde los rombos sí se leen.
+ */
+export const CuadroChulloCerca2: React.FC = () => {
+  // el primero de la fila que no lleva la chuspa en la mano (las manos quedan fuera del cuadro)
+  const v = filaTributarios(5, 1696, 'quieto').find((q) => q.opciones.chuspa !== 'mano')!;
+  const rig: Rig = { ...v.rig, vista: 'tres', inclina: 0 };
+  return (
+    <AbsoluteFill style={{ backgroundColor: OCRE }}>
+      <svg width={540} height={960} viewBox="0 0 1080 1920">
+        <Personaje2 tipo="tributario" pose={rig} x={500} y={980} s={3.1} opciones={{ ...v.opciones, chuspa: 'cadera', chullo: { ...v.opciones.chullo, cerca: true } }} />
       </svg>
     </AbsoluteFill>
   );
