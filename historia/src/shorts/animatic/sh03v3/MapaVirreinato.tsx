@@ -1,4 +1,4 @@
-import { geoGraticule10, geoMercator, geoPath } from 'd3-geo';
+import { geoArea, geoGraticule10, geoMercator, geoPath } from 'd3-geo';
 import type { FeatureCollection, MultiPolygon } from 'geojson';
 import { useMemo } from 'react';
 import { feature } from 'topojson-client';
@@ -21,7 +21,23 @@ import { LAVADO } from './Lima';
  * (achurado) queda fijo en pantalla: lo que se acerca es la tierra. La cartela con el título y la regla de 1696 no se mueve.
  */
 const topo = tierra50 as unknown as Topology<{ land: GeometryCollection }>;
-const TIERRA = feature(topo, topo.objects.land) as unknown as FeatureCollection<MultiPolygon>;
+const TIERRA_TODA = feature(topo, topo.objects.land) as unknown as FeatureCollection<MultiPolygon>;
+/**
+ * D10 (auditoria_b1b2.md): sin las islitas. Al acercarse, las islas chicas de la costa se volvían manchas sueltas que competían
+ * con el punto de Lima; se quedan solo los polígonos de más de ~1 000 km² (geoArea en estereorradianes: 2,5e-5 sr ≈ 1 000 km²).
+ */
+const TIERRA: FeatureCollection<MultiPolygon> = {
+  ...TIERRA_TODA,
+  features: TIERRA_TODA.features.map((ft) => ({
+    ...ft,
+    geometry: {
+      ...ft.geometry,
+      coordinates: ft.geometry.type === 'MultiPolygon'
+        ? ft.geometry.coordinates.filter((pol) => geoArea({ type: 'Polygon', coordinates: pol }) > 2.5e-5)
+        : ft.geometry.coordinates,
+    },
+  })),
+};
 
 /** pantalla → caja de recorte en coordenadas del mapa sin escalar (z ≥ 1: con zoom se ve menos) */
 const RECORTE: [[number, number], [number, number]] = [[-MAPA.pantalla.x - 40, -MAPA.pantalla.y - 40], [1080 - MAPA.pantalla.x + 40, 1920 - MAPA.pantalla.y + 40]];
@@ -72,8 +88,9 @@ export const MapaVirreinato: React.FC<{ f: number; opacidad: number }> = ({ f, o
       {f < B.iris ? <circle cx={L.x} cy={L.y} r={MAPA.anillo} fill="none" stroke={TINTA.tinta} strokeWidth={4} /> : null}
       <circle cx={L.x} cy={L.y} r={MAPA.punto} fill={TINTA.tinta} />
 
-      {/* la cartela: título del mapa y la regla de 1696 */}
-      <g>
+      {/* la cartela: título del mapa y la regla de 1696. M-3: sale en 4 c (ligero) apenas empieza el acercamiento, para que el
+          primer cambio grande sea el viaje a Lima y no dos cosas a la vez */}
+      <g opacity={1 - tramo(f, B.cartelaSale, 4, 'ligero')}>
         <rect x={96} y={236} width={840} height={250} fill={TINTA.papel} opacity={0.95} />
         <rect x={96} y={236} width={840} height={250} fill="none" stroke={TINTA.tinta} strokeWidth={4} />
         <rect x={108} y={248} width={816} height={226} fill="none" stroke={TINTA.medio} strokeWidth={2} />
