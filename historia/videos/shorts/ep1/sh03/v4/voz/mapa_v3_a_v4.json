@@ -1,0 +1,6202 @@
+{
+ "que_es": "correspondencia de tiempos entre la voz V3 (v3/voz/sh03_v3_voz.mp3) y la V4 (v4/voz/sh03_v4_voz.mp3) de sh03",
+ "como_usar": "para llevar un tiempo t de V3 a V4: si cae en un tramo de 'desfase_constante', sumar su desfase_s (exacto, del montaje por muestras); si no, interpolar linealmente entre las dos anclas que lo rodean. Dentro de un 'cambio', el texto de V3 ya no existe: los beats ligados a ese texto se reubican a mano dentro de [v4_desde, v4_hasta].",
+ "duracion_v3_s": 179.304,
+ "duracion_v4_s": 176.144,
+ "desfase_total_s": -3.161,
+ "desfase_total_nota": "por ffprobe: −3,161 s. Por muestras decodificadas (y por Scribe en el tramo final) es −3,180 s; la diferencia es el relleno de los marcos MP3 al final del archivo. Para la animación vale −3,18 s desde «Lima.» hasta el final.",
+ "fps": 30,
+ "desfase_total_cuadros": -95,
+ "desfase_constante": [
+  {
+   "desde_v3": 14.775,
+   "hasta_v3": 20.548,
+   "desde_v4": 15.385,
+   "hasta_v4": 21.158,
+   "desfase_s": 0.61,
+   "que": "pausa tras «abajo.» y P2 hasta «España.» (+0,10 s de aire)",
+   "comprobado_con_scribe": {
+    "bordes_de_palabra": 25,
+    "nota": "Scribe de V4 contra Scribe de V3; la diferencia con desfase_s es ruido de Scribe (resolución 0,02 s; un caso de 0,34 s en «4»)",
+    "desfase_min": 0.58,
+    "desfase_max": 0.62
+   }
+  },
+  {
+   "desde_v3": 24.421,
+   "hasta_v3": 131.511,
+   "desde_v4": 21.143,
+   "hasta_v4": 128.233,
+   "desfase_s": -3.278,
+   "que": "últimos 0,9 s de la pausa antes de «Debajo», P3 a P6, golpe y [SILENCIO 1.6] completo",
+   "comprobado_con_scribe": {
+    "bordes_de_palabra": 548,
+    "nota": "Scribe de V4 contra Scribe de V3; la diferencia con desfase_s es ruido de Scribe (resolución 0,02 s; un caso de 0,34 s en «4»)",
+    "desfase_min": -3.62,
+    "desfase_max": -3.24
+   }
+  },
+  {
+   "desde_v3": 158.883,
+   "hasta_v3": 179.304,
+   "desde_v4": 155.703,
+   "hasta_v4": 176.124,
+   "desfase_s": -3.18,
+   "que": "aire tras «Lima.» y T7b entero hasta el final",
+   "comprobado_con_scribe": {
+    "bordes_de_palabra": 86,
+    "nota": "Scribe de V4 contra Scribe de V3; la diferencia con desfase_s es ruido de Scribe (resolución 0,02 s; un caso de 0,34 s en «4»)",
+    "desfase_min": -3.2,
+    "desfase_max": -3.16
+   }
+  }
+ ],
+ "tramos_regenerados": [
+  {
+   "tramo": "T1 (párrafo 1)",
+   "v3_desde": 0.0,
+   "v3_hasta": 14.775,
+   "v4_desde": 0.0,
+   "v4_hasta": 15.385,
+   "toma": "T1_t1",
+   "nota": "toma nueva: mismas palabras salvo «Virreinato del», pero los tiempos internos son de la toma nueva; usar las anclas, no un desfase"
+  },
+  {
+   "tramo": "T7a (párrafo 7 hasta «Lima.»)",
+   "v3_desde": 131.511,
+   "v3_hasta": 158.883,
+   "v4_desde": 128.233,
+   "v4_hasta": 155.703,
+   "toma": "T7a_t1",
+   "nota": "toma nueva; usar las anclas"
+  }
+ ],
+ "cambios": [
+  {
+   "tipo": "reemplazo",
+   "v3_desde": 0.0,
+   "v3_hasta": 0.1,
+   "v4_desde": 0.0,
+   "v4_hasta": 0.88,
+   "texto_v3": "",
+   "texto_v4": "Virreinato del",
+   "palabra_antes": "(inicio)",
+   "palabra_despues": "Perú,"
+  },
+  {
+   "tipo": "corte",
+   "v3_desde": 20.4,
+   "v3_hasta": 25.42,
+   "v4_desde": 21.02,
+   "v4_hasta": 22.14,
+   "texto_v3": "Era un cargo que se podía conseguir de más de una forma.",
+   "texto_v4": "",
+   "palabra_antes": "España.",
+   "palabra_despues": "Debajo,"
+  },
+  {
+   "tipo": "reemplazo",
+   "v3_desde": 137.98,
+   "v3_hasta": 140.34,
+   "v4_desde": 134.96,
+   "v4_hasta": 136.38,
+   "texto_v3": "el comerciante que compró el virreinato?",
+   "texto_v4": "qué pasó con él?",
+   "palabra_antes": "¿Y",
+   "palabra_despues": "Se"
+  },
+  {
+   "tipo": "reemplazo",
+   "v3_desde": 154.08,
+   "v3_hasta": 154.52,
+   "v4_desde": 150.28,
+   "v4_hasta": 151.26,
+   "texto_v3": "",
+   "texto_v4": "del Perú.",
+   "palabra_antes": "virrey",
+   "palabra_despues": "Pero"
+  }
+ ],
+ "comprobacion": {
+  "monotono": true,
+  "estrictamente_creciente": true,
+  "anclas": 868,
+  "palabras_comunes": 433,
+  "palabras_v3": 451,
+  "palabras_v4": 441
+ },
+ "anclas": [
+  {
+   "v3_s": 0.0,
+   "v4_s": 0.0,
+   "palabra": "(inicio)"
+  },
+  {
+   "v3_s": 0.1,
+   "v4_s": 0.88,
+   "palabra": "Perú,",
+   "v4_scribe": 0.88,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 0.36,
+   "v4_s": 1.12,
+   "palabra": "Perú, (fin)",
+   "v4_scribe": 1.12,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 0.94,
+   "v4_s": 1.62,
+   "palabra": "1696.",
+   "v4_scribe": 1.62,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 2.54,
+   "v4_s": 3.22,
+   "palabra": "1696. (fin)",
+   "v4_scribe": 3.22,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 3.2,
+   "v4_s": 3.84,
+   "palabra": "Un",
+   "v4_scribe": 3.84,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 3.28,
+   "v4_s": 3.92,
+   "palabra": "Un (fin)",
+   "v4_scribe": 3.92,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 3.32,
+   "v4_s": 3.98,
+   "palabra": "comerciante",
+   "v4_scribe": 3.98,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 3.88,
+   "v4_s": 4.52,
+   "palabra": "comerciante (fin)",
+   "v4_scribe": 4.52,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 3.96,
+   "v4_s": 4.62,
+   "palabra": "paga",
+   "v4_scribe": 4.62,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 4.18,
+   "v4_s": 4.84,
+   "palabra": "paga (fin)",
+   "v4_scribe": 4.84,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 4.5,
+   "v4_s": 5.18,
+   "palabra": "250",
+   "v4_scribe": 5.18,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 5.22,
+   "v4_s": 5.88,
+   "palabra": "250 (fin)",
+   "v4_scribe": 5.88,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 5.26,
+   "v4_s": 5.9,
+   "palabra": "000",
+   "v4_scribe": 5.9,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 5.42,
+   "v4_s": 6.06,
+   "palabra": "000 (fin)",
+   "v4_scribe": 6.06,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 5.54,
+   "v4_s": 6.18,
+   "palabra": "pesos",
+   "v4_scribe": 6.18,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 5.84,
+   "v4_s": 6.48,
+   "palabra": "pesos (fin)",
+   "v4_scribe": 6.48,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 5.94,
+   "v4_s": 6.56,
+   "palabra": "por",
+   "v4_scribe": 6.56,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 6.04,
+   "v4_s": 6.66,
+   "palabra": "por (fin)",
+   "v4_scribe": 6.66,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 6.12,
+   "v4_s": 6.72,
+   "palabra": "ser",
+   "v4_scribe": 6.72,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 6.24,
+   "v4_s": 6.86,
+   "palabra": "ser (fin)",
+   "v4_scribe": 6.86,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 6.3,
+   "v4_s": 6.9,
+   "palabra": "virrey.",
+   "v4_scribe": 6.9,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 6.7,
+   "v4_s": 7.26,
+   "palabra": "virrey. (fin)",
+   "v4_scribe": 7.26,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 7.3,
+   "v4_s": 7.88,
+   "palabra": "Pagar",
+   "v4_scribe": 7.88,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 7.56,
+   "v4_s": 8.119,
+   "palabra": "Pagar (fin)",
+   "v4_scribe": 8.119,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 7.64,
+   "v4_s": 8.2,
+   "palabra": "por",
+   "v4_scribe": 8.2,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 7.72,
+   "v4_s": 8.3,
+   "palabra": "por (fin)",
+   "v4_scribe": 8.3,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 7.76,
+   "v4_s": 8.34,
+   "palabra": "ese",
+   "v4_scribe": 8.34,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 7.94,
+   "v4_s": 8.54,
+   "palabra": "ese (fin)",
+   "v4_scribe": 8.54,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 8.02,
+   "v4_s": 8.58,
+   "palabra": "cargo",
+   "v4_scribe": 8.58,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 8.3,
+   "v4_s": 8.9,
+   "palabra": "cargo (fin)",
+   "v4_scribe": 8.9,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 8.36,
+   "v4_s": 8.96,
+   "palabra": "tenía",
+   "v4_scribe": 8.96,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 8.66,
+   "v4_s": 9.26,
+   "palabra": "tenía (fin)",
+   "v4_scribe": 9.26,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 8.7,
+   "v4_s": 9.3,
+   "palabra": "su",
+   "v4_scribe": 9.3,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 8.78,
+   "v4_s": 9.38,
+   "palabra": "su (fin)",
+   "v4_scribe": 9.38,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 8.84,
+   "v4_s": 9.44,
+   "palabra": "lógica.",
+   "v4_scribe": 9.44,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 9.28,
+   "v4_s": 9.88,
+   "palabra": "lógica. (fin)",
+   "v4_scribe": 9.88,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 9.86,
+   "v4_s": 10.36,
+   "palabra": "Quien",
+   "v4_scribe": 10.36,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 9.98,
+   "v4_s": 10.5,
+   "palabra": "Quien (fin)",
+   "v4_scribe": 10.5,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 10.02,
+   "v4_s": 10.52,
+   "palabra": "lo",
+   "v4_scribe": 10.52,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 10.1,
+   "v4_s": 10.6,
+   "palabra": "lo (fin)",
+   "v4_scribe": 10.6,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 10.14,
+   "v4_s": 10.64,
+   "palabra": "compraba",
+   "v4_scribe": 10.64,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 10.56,
+   "v4_s": 11.08,
+   "palabra": "compraba (fin)",
+   "v4_scribe": 11.08,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 10.6,
+   "v4_s": 11.14,
+   "palabra": "esperaba",
+   "v4_scribe": 11.14,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 11.02,
+   "v4_s": 11.54,
+   "palabra": "esperaba (fin)",
+   "v4_scribe": 11.54,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 11.06,
+   "v4_s": 11.58,
+   "palabra": "recuperar",
+   "v4_scribe": 11.58,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 11.48,
+   "v4_s": 12.0,
+   "palabra": "recuperar (fin)",
+   "v4_scribe": 12.0,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 11.52,
+   "v4_s": 12.04,
+   "palabra": "esa",
+   "v4_scribe": 12.04,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 11.7,
+   "v4_s": 12.2,
+   "palabra": "esa (fin)",
+   "v4_scribe": 12.2,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 11.74,
+   "v4_s": 12.26,
+   "palabra": "plata",
+   "v4_scribe": 12.26,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 12.06,
+   "v4_s": 12.58,
+   "palabra": "plata (fin)",
+   "v4_scribe": 12.58,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 12.34,
+   "v4_s": 12.86,
+   "palabra": "y",
+   "v4_scribe": 12.86,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 12.4,
+   "v4_s": 12.9,
+   "palabra": "y (fin)",
+   "v4_scribe": 12.9,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 12.5,
+   "v4_s": 12.98,
+   "palabra": "más,",
+   "v4_scribe": 12.98,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 12.76,
+   "v4_s": 13.26,
+   "palabra": "más, (fin)",
+   "v4_scribe": 13.26,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 13.04,
+   "v4_s": 13.58,
+   "palabra": "cobrándoles",
+   "v4_scribe": 13.58,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 13.58,
+   "v4_s": 14.12,
+   "palabra": "cobrándoles (fin)",
+   "v4_scribe": 14.12,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 13.6,
+   "v4_s": 14.14,
+   "palabra": "a",
+   "v4_scribe": 14.14,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 13.64,
+   "v4_s": 14.18,
+   "palabra": "a (fin)",
+   "v4_scribe": 14.18,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 13.68,
+   "v4_s": 14.22,
+   "palabra": "los",
+   "v4_scribe": 14.22,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 13.76,
+   "v4_s": 14.32,
+   "palabra": "los (fin)",
+   "v4_scribe": 14.32,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 13.82,
+   "v4_s": 14.38,
+   "palabra": "funcionarios",
+   "v4_scribe": 14.38,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 14.32,
+   "v4_s": 14.88,
+   "palabra": "funcionarios (fin)",
+   "v4_scribe": 14.88,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 14.34,
+   "v4_s": 14.92,
+   "palabra": "de",
+   "v4_scribe": 14.92,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 14.4,
+   "v4_s": 14.96,
+   "palabra": "de (fin)",
+   "v4_scribe": 14.96,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 14.44,
+   "v4_s": 15.0,
+   "palabra": "abajo.",
+   "v4_scribe": 15.0,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 14.78,
+   "v4_s": 15.39,
+   "palabra": "abajo. (fin)",
+   "v4_scribe": 15.36,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 16.34,
+   "v4_s": 16.95,
+   "palabra": "Arriba,",
+   "v4_scribe": 16.94,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 16.74,
+   "v4_s": 17.35,
+   "palabra": "Arriba, (fin)",
+   "v4_scribe": 17.36,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 17.06,
+   "v4_s": 17.67,
+   "palabra": "en",
+   "v4_scribe": 17.68,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 17.16,
+   "v4_s": 17.77,
+   "palabra": "en (fin)",
+   "v4_scribe": 17.78,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 17.2,
+   "v4_s": 17.81,
+   "palabra": "Lima,",
+   "v4_scribe": 17.82,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 17.5,
+   "v4_s": 18.11,
+   "palabra": "Lima, (fin)",
+   "v4_scribe": 18.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 18.0,
+   "v4_s": 18.61,
+   "palabra": "el",
+   "v4_scribe": 18.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 18.06,
+   "v4_s": 18.67,
+   "palabra": "el (fin)",
+   "v4_scribe": 18.68,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 18.1,
+   "v4_s": 18.71,
+   "palabra": "virrey",
+   "v4_scribe": 18.72,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 18.38,
+   "v4_s": 18.99,
+   "palabra": "virrey (fin)",
+   "v4_scribe": 19.0,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 18.42,
+   "v4_s": 19.03,
+   "palabra": "gobernaba",
+   "v4_scribe": 19.04,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 18.92,
+   "v4_s": 19.53,
+   "palabra": "gobernaba (fin)",
+   "v4_scribe": 19.54,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 18.96,
+   "v4_s": 19.57,
+   "palabra": "en",
+   "v4_scribe": 19.58,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 19.08,
+   "v4_s": 19.69,
+   "palabra": "en (fin)",
+   "v4_scribe": 19.68,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 19.14,
+   "v4_s": 19.75,
+   "palabra": "nombre",
+   "v4_scribe": 19.74,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 19.44,
+   "v4_s": 20.05,
+   "palabra": "nombre (fin)",
+   "v4_scribe": 20.06,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 19.48,
+   "v4_s": 20.09,
+   "palabra": "del",
+   "v4_scribe": 20.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 19.6,
+   "v4_s": 20.21,
+   "palabra": "del (fin)",
+   "v4_scribe": 20.22,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 19.68,
+   "v4_s": 20.29,
+   "palabra": "rey",
+   "v4_scribe": 20.3,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 19.82,
+   "v4_s": 20.43,
+   "palabra": "rey (fin)",
+   "v4_scribe": 20.44,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 19.86,
+   "v4_s": 20.47,
+   "palabra": "de",
+   "v4_scribe": 20.46,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 19.9,
+   "v4_s": 20.51,
+   "palabra": "de (fin)",
+   "v4_scribe": 20.5,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 19.92,
+   "v4_s": 20.53,
+   "palabra": "España.",
+   "v4_scribe": 20.54,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 20.4,
+   "v4_s": 21.01,
+   "palabra": "España. (fin)",
+   "v4_scribe": 21.02,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 25.42,
+   "v4_s": 22.142,
+   "palabra": "Debajo,",
+   "v4_scribe": 22.14,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 25.88,
+   "v4_s": 22.602,
+   "palabra": "Debajo, (fin)",
+   "v4_scribe": 22.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 26.28,
+   "v4_s": 23.002,
+   "palabra": "en",
+   "v4_scribe": 23.0,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 26.38,
+   "v4_s": 23.102,
+   "palabra": "en (fin)",
+   "v4_scribe": 23.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 26.5,
+   "v4_s": 23.222,
+   "palabra": "cada",
+   "v4_scribe": 23.22,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 26.68,
+   "v4_s": 23.402,
+   "palabra": "cada (fin)",
+   "v4_scribe": 23.4,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 26.76,
+   "v4_s": 23.482,
+   "palabra": "provincia,",
+   "v4_scribe": 23.5,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 27.34,
+   "v4_s": 24.062,
+   "palabra": "provincia, (fin)",
+   "v4_scribe": 24.06,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 27.64,
+   "v4_s": 24.362,
+   "palabra": "mandaba",
+   "v4_scribe": 24.36,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 28.0,
+   "v4_s": 24.722,
+   "palabra": "mandaba (fin)",
+   "v4_scribe": 24.72,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 28.04,
+   "v4_s": 24.762,
+   "palabra": "un",
+   "v4_scribe": 24.76,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 28.12,
+   "v4_s": 24.842,
+   "palabra": "un (fin)",
+   "v4_scribe": 24.84,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 28.16,
+   "v4_s": 24.882,
+   "palabra": "corregidor.",
+   "v4_scribe": 24.88,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 28.76,
+   "v4_s": 25.482,
+   "palabra": "corregidor. (fin)",
+   "v4_scribe": 25.48,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 29.4,
+   "v4_s": 26.122,
+   "palabra": "Era",
+   "v4_scribe": 26.12,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 29.52,
+   "v4_s": 26.242,
+   "palabra": "Era (fin)",
+   "v4_scribe": 26.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 29.56,
+   "v4_s": 26.282,
+   "palabra": "la",
+   "v4_scribe": 26.28,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 29.6,
+   "v4_s": 26.322,
+   "palabra": "la (fin)",
+   "v4_scribe": 26.32,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 29.64,
+   "v4_s": 26.362,
+   "palabra": "autoridad",
+   "v4_scribe": 26.36,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 30.16,
+   "v4_s": 26.882,
+   "palabra": "autoridad (fin)",
+   "v4_scribe": 26.88,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 30.22,
+   "v4_s": 26.942,
+   "palabra": "del",
+   "v4_scribe": 26.94,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 30.34,
+   "v4_s": 27.062,
+   "palabra": "del (fin)",
+   "v4_scribe": 27.06,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 30.46,
+   "v4_s": 27.182,
+   "palabra": "rey",
+   "v4_scribe": 27.18,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 30.62,
+   "v4_s": 27.342,
+   "palabra": "rey (fin)",
+   "v4_scribe": 27.34,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 30.64,
+   "v4_s": 27.362,
+   "palabra": "en",
+   "v4_scribe": 27.36,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 30.72,
+   "v4_s": 27.442,
+   "palabra": "en (fin)",
+   "v4_scribe": 27.44,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 30.76,
+   "v4_s": 27.482,
+   "palabra": "su",
+   "v4_scribe": 27.48,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 30.82,
+   "v4_s": 27.542,
+   "palabra": "su (fin)",
+   "v4_scribe": 27.54,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 30.9,
+   "v4_s": 27.622,
+   "palabra": "provincia.",
+   "v4_scribe": 27.62,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 31.42,
+   "v4_s": 28.142,
+   "palabra": "provincia. (fin)",
+   "v4_scribe": 28.14,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 31.82,
+   "v4_s": 28.542,
+   "palabra": "Hacía",
+   "v4_scribe": 28.56,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 32.14,
+   "v4_s": 28.862,
+   "palabra": "Hacía (fin)",
+   "v4_scribe": 28.86,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 32.16,
+   "v4_s": 28.882,
+   "palabra": "de",
+   "v4_scribe": 28.88,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 32.26,
+   "v4_s": 28.982,
+   "palabra": "de (fin)",
+   "v4_scribe": 28.98,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 32.32,
+   "v4_s": 29.042,
+   "palabra": "juez,",
+   "v4_scribe": 29.04,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 32.68,
+   "v4_s": 29.402,
+   "palabra": "juez, (fin)",
+   "v4_scribe": 29.4,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 32.96,
+   "v4_s": 29.682,
+   "palabra": "castigaba",
+   "v4_scribe": 29.7,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 33.8,
+   "v4_s": 30.522,
+   "palabra": "castigaba (fin)",
+   "v4_scribe": 30.52,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 33.84,
+   "v4_s": 30.562,
+   "palabra": "y",
+   "v4_scribe": 30.56,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 33.88,
+   "v4_s": 30.602,
+   "palabra": "y (fin)",
+   "v4_scribe": 30.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 33.98,
+   "v4_s": 30.702,
+   "palabra": "podía",
+   "v4_scribe": 30.7,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 34.32,
+   "v4_s": 31.042,
+   "palabra": "podía (fin)",
+   "v4_scribe": 31.04,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 34.34,
+   "v4_s": 31.062,
+   "palabra": "desterrar.",
+   "v4_scribe": 31.06,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 34.88,
+   "v4_s": 31.602,
+   "palabra": "desterrar. (fin)",
+   "v4_scribe": 31.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 35.46,
+   "v4_s": 32.182,
+   "palabra": "Y",
+   "v4_scribe": 32.2,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 35.52,
+   "v4_s": 32.242,
+   "palabra": "Y (fin)",
+   "v4_scribe": 32.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 35.56,
+   "v4_s": 32.282,
+   "palabra": "abajo",
+   "v4_scribe": 32.28,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 35.88,
+   "v4_s": 32.602,
+   "palabra": "abajo (fin)",
+   "v4_scribe": 32.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 35.92,
+   "v4_s": 32.642,
+   "palabra": "de",
+   "v4_scribe": 32.64,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 36.0,
+   "v4_s": 32.722,
+   "palabra": "de (fin)",
+   "v4_scribe": 32.72,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 36.12,
+   "v4_s": 32.842,
+   "palabra": "todo,",
+   "v4_scribe": 32.84,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 36.38,
+   "v4_s": 33.102,
+   "palabra": "todo, (fin)",
+   "v4_scribe": 33.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 36.82,
+   "v4_s": 33.542,
+   "palabra": "cada",
+   "v4_scribe": 33.54,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 37.12,
+   "v4_s": 33.842,
+   "palabra": "cada (fin)",
+   "v4_scribe": 33.84,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 37.18,
+   "v4_s": 33.902,
+   "palabra": "indio",
+   "v4_scribe": 33.9,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 37.46,
+   "v4_s": 34.182,
+   "palabra": "indio (fin)",
+   "v4_scribe": 34.18,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 37.5,
+   "v4_s": 34.222,
+   "palabra": "varón",
+   "v4_scribe": 34.22,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 37.76,
+   "v4_s": 34.482,
+   "palabra": "varón (fin)",
+   "v4_scribe": 34.48,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 37.82,
+   "v4_s": 34.542,
+   "palabra": "adulto",
+   "v4_scribe": 34.54,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 38.22,
+   "v4_s": 34.942,
+   "palabra": "adulto (fin)",
+   "v4_scribe": 34.94,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 38.26,
+   "v4_s": 34.982,
+   "palabra": "debía",
+   "v4_scribe": 34.98,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 38.56,
+   "v4_s": 35.282,
+   "palabra": "debía (fin)",
+   "v4_scribe": 35.28,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 38.64,
+   "v4_s": 35.362,
+   "palabra": "pagar",
+   "v4_scribe": 35.36,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 38.88,
+   "v4_s": 35.602,
+   "palabra": "pagar (fin)",
+   "v4_scribe": 35.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 38.92,
+   "v4_s": 35.642,
+   "palabra": "un",
+   "v4_scribe": 35.64,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 39.02,
+   "v4_s": 35.742,
+   "palabra": "un (fin)",
+   "v4_scribe": 35.74,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 39.06,
+   "v4_s": 35.782,
+   "palabra": "tributo.",
+   "v4_scribe": 35.78,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 39.52,
+   "v4_s": 36.242,
+   "palabra": "tributo. (fin)",
+   "v4_scribe": 36.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 40.16,
+   "v4_s": 36.882,
+   "palabra": "Era",
+   "v4_scribe": 36.88,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 40.28,
+   "v4_s": 37.002,
+   "palabra": "Era (fin)",
+   "v4_scribe": 37.0,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 40.32,
+   "v4_s": 37.042,
+   "palabra": "lo",
+   "v4_scribe": 37.04,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 40.38,
+   "v4_s": 37.102,
+   "palabra": "lo (fin)",
+   "v4_scribe": 37.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 40.44,
+   "v4_s": 37.162,
+   "palabra": "que",
+   "v4_scribe": 37.18,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 40.5,
+   "v4_s": 37.222,
+   "palabra": "que (fin)",
+   "v4_scribe": 37.22,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 40.54,
+   "v4_s": 37.262,
+   "palabra": "el",
+   "v4_scribe": 37.26,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 40.64,
+   "v4_s": 37.362,
+   "palabra": "el (fin)",
+   "v4_scribe": 37.36,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 40.7,
+   "v4_s": 37.422,
+   "palabra": "rey",
+   "v4_scribe": 37.42,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 40.84,
+   "v4_s": 37.562,
+   "palabra": "rey (fin)",
+   "v4_scribe": 37.56,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 40.88,
+   "v4_s": 37.602,
+   "palabra": "les",
+   "v4_scribe": 37.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 41.0,
+   "v4_s": 37.722,
+   "palabra": "les (fin)",
+   "v4_scribe": 37.72,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 41.06,
+   "v4_s": 37.782,
+   "palabra": "exigía",
+   "v4_scribe": 37.78,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 41.52,
+   "v4_s": 38.242,
+   "palabra": "exigía (fin)",
+   "v4_scribe": 38.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 41.54,
+   "v4_s": 38.262,
+   "palabra": "a",
+   "v4_scribe": 38.26,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 41.58,
+   "v4_s": 38.302,
+   "palabra": "a (fin)",
+   "v4_scribe": 38.3,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 41.62,
+   "v4_s": 38.342,
+   "palabra": "los",
+   "v4_scribe": 38.34,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 41.78,
+   "v4_s": 38.502,
+   "palabra": "los (fin)",
+   "v4_scribe": 38.5,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 41.86,
+   "v4_s": 38.582,
+   "palabra": "indios,",
+   "v4_scribe": 38.58,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 42.22,
+   "v4_s": 38.942,
+   "palabra": "indios, (fin)",
+   "v4_scribe": 38.94,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 42.54,
+   "v4_s": 39.262,
+   "palabra": "el",
+   "v4_scribe": 39.26,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 42.62,
+   "v4_s": 39.342,
+   "palabra": "el (fin)",
+   "v4_scribe": 39.34,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 42.74,
+   "v4_s": 39.462,
+   "palabra": "pueblo",
+   "v4_scribe": 39.46,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 43.0,
+   "v4_s": 39.722,
+   "palabra": "pueblo (fin)",
+   "v4_scribe": 39.72,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 43.04,
+   "v4_s": 39.762,
+   "palabra": "vencido",
+   "v4_scribe": 39.76,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 43.5,
+   "v4_s": 40.222,
+   "palabra": "vencido (fin)",
+   "v4_scribe": 40.22,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 43.52,
+   "v4_s": 40.242,
+   "palabra": "en",
+   "v4_scribe": 40.26,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 43.58,
+   "v4_s": 40.302,
+   "palabra": "en (fin)",
+   "v4_scribe": 40.3,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 43.62,
+   "v4_s": 40.342,
+   "palabra": "la",
+   "v4_scribe": 40.34,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 43.68,
+   "v4_s": 40.402,
+   "palabra": "la (fin)",
+   "v4_scribe": 40.4,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 43.74,
+   "v4_s": 40.462,
+   "palabra": "conquista,",
+   "v4_scribe": 40.46,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 44.26,
+   "v4_s": 40.982,
+   "palabra": "conquista, (fin)",
+   "v4_scribe": 40.98,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 44.78,
+   "v4_s": 41.502,
+   "palabra": "de",
+   "v4_scribe": 41.5,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 44.9,
+   "v4_s": 41.622,
+   "palabra": "de (fin)",
+   "v4_scribe": 41.62,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 45.32,
+   "v4_s": 42.042,
+   "palabra": "4",
+   "v4_scribe": 41.7,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 45.44,
+   "v4_s": 42.162,
+   "palabra": "4 (fin)",
+   "v4_scribe": 42.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 45.5,
+   "v4_s": 42.222,
+   "palabra": "a",
+   "v4_scribe": 42.22,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 45.54,
+   "v4_s": 42.262,
+   "palabra": "a (fin)",
+   "v4_scribe": 42.26,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 45.68,
+   "v4_s": 42.402,
+   "palabra": "9",
+   "v4_scribe": 42.4,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 45.98,
+   "v4_s": 42.702,
+   "palabra": "9 (fin)",
+   "v4_scribe": 42.7,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 46.08,
+   "v4_s": 42.802,
+   "palabra": "pesos",
+   "v4_scribe": 42.8,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 46.38,
+   "v4_s": 43.102,
+   "palabra": "pesos (fin)",
+   "v4_scribe": 43.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 46.44,
+   "v4_s": 43.162,
+   "palabra": "al",
+   "v4_scribe": 43.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 46.54,
+   "v4_s": 43.262,
+   "palabra": "al (fin)",
+   "v4_scribe": 43.26,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 46.62,
+   "v4_s": 43.342,
+   "palabra": "año.",
+   "v4_scribe": 43.32,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 46.86,
+   "v4_s": 43.582,
+   "palabra": "año. (fin)",
+   "v4_scribe": 43.58,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 47.38,
+   "v4_s": 44.102,
+   "palabra": "El",
+   "v4_scribe": 44.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 47.46,
+   "v4_s": 44.182,
+   "palabra": "El (fin)",
+   "v4_scribe": 44.18,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 47.5,
+   "v4_s": 44.222,
+   "palabra": "corregidor",
+   "v4_scribe": 44.22,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 48.04,
+   "v4_s": 44.762,
+   "palabra": "corregidor (fin)",
+   "v4_scribe": 44.74,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 48.1,
+   "v4_s": 44.822,
+   "palabra": "cobraba",
+   "v4_scribe": 44.82,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 48.4,
+   "v4_s": 45.122,
+   "palabra": "cobraba (fin)",
+   "v4_scribe": 45.12,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 48.44,
+   "v4_s": 45.162,
+   "palabra": "el",
+   "v4_scribe": 45.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 48.5,
+   "v4_s": 45.222,
+   "palabra": "el (fin)",
+   "v4_scribe": 45.22,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 48.54,
+   "v4_s": 45.262,
+   "palabra": "tributo",
+   "v4_scribe": 45.26,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 49.0,
+   "v4_s": 45.722,
+   "palabra": "tributo (fin)",
+   "v4_scribe": 45.72,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 49.38,
+   "v4_s": 46.102,
+   "palabra": "y",
+   "v4_scribe": 46.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 49.42,
+   "v4_s": 46.142,
+   "palabra": "y (fin)",
+   "v4_scribe": 46.14,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 49.48,
+   "v4_s": 46.202,
+   "palabra": "esa",
+   "v4_scribe": 46.2,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 49.64,
+   "v4_s": 46.362,
+   "palabra": "esa (fin)",
+   "v4_scribe": 46.36,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 49.74,
+   "v4_s": 46.462,
+   "palabra": "plata",
+   "v4_scribe": 46.46,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 50.04,
+   "v4_s": 46.762,
+   "palabra": "plata (fin)",
+   "v4_scribe": 46.76,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 50.1,
+   "v4_s": 46.822,
+   "palabra": "tenía",
+   "v4_scribe": 46.82,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 50.38,
+   "v4_s": 47.102,
+   "palabra": "tenía (fin)",
+   "v4_scribe": 47.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 50.42,
+   "v4_s": 47.142,
+   "palabra": "que",
+   "v4_scribe": 47.14,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 50.5,
+   "v4_s": 47.222,
+   "palabra": "que (fin)",
+   "v4_scribe": 47.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 50.56,
+   "v4_s": 47.282,
+   "palabra": "subir",
+   "v4_scribe": 47.28,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 50.78,
+   "v4_s": 47.502,
+   "palabra": "subir (fin)",
+   "v4_scribe": 47.5,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 50.8,
+   "v4_s": 47.522,
+   "palabra": "hasta",
+   "v4_scribe": 47.54,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 51.0,
+   "v4_s": 47.722,
+   "palabra": "hasta (fin)",
+   "v4_scribe": 47.72,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 51.04,
+   "v4_s": 47.762,
+   "palabra": "las",
+   "v4_scribe": 47.76,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 51.16,
+   "v4_s": 47.882,
+   "palabra": "las (fin)",
+   "v4_scribe": 47.88,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 51.22,
+   "v4_s": 47.942,
+   "palabra": "cajas",
+   "v4_scribe": 47.94,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 51.5,
+   "v4_s": 48.222,
+   "palabra": "cajas (fin)",
+   "v4_scribe": 48.22,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 51.56,
+   "v4_s": 48.282,
+   "palabra": "reales,",
+   "v4_scribe": 48.28,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 52.0,
+   "v4_s": 48.722,
+   "palabra": "reales, (fin)",
+   "v4_scribe": 48.72,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 52.32,
+   "v4_s": 49.042,
+   "palabra": "el",
+   "v4_scribe": 49.04,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 52.38,
+   "v4_s": 49.102,
+   "palabra": "el (fin)",
+   "v4_scribe": 49.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 52.46,
+   "v4_s": 49.182,
+   "palabra": "tesoro",
+   "v4_scribe": 49.18,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 52.82,
+   "v4_s": 49.542,
+   "palabra": "tesoro (fin)",
+   "v4_scribe": 49.54,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 52.86,
+   "v4_s": 49.582,
+   "palabra": "del",
+   "v4_scribe": 49.58,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 52.98,
+   "v4_s": 49.702,
+   "palabra": "del (fin)",
+   "v4_scribe": 49.7,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 53.08,
+   "v4_s": 49.802,
+   "palabra": "rey,",
+   "v4_scribe": 49.8,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 53.26,
+   "v4_s": 49.982,
+   "palabra": "rey, (fin)",
+   "v4_scribe": 49.98,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 53.72,
+   "v4_s": 50.442,
+   "palabra": "e",
+   "v4_scribe": 50.44,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 53.78,
+   "v4_s": 50.502,
+   "palabra": "e (fin)",
+   "v4_scribe": 50.5,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 53.84,
+   "v4_s": 50.562,
+   "palabra": "iba",
+   "v4_scribe": 50.56,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 53.96,
+   "v4_s": 50.682,
+   "palabra": "iba (fin)",
+   "v4_scribe": 50.68,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 54.0,
+   "v4_s": 50.722,
+   "palabra": "anotada",
+   "v4_scribe": 50.72,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 54.4,
+   "v4_s": 51.122,
+   "palabra": "anotada (fin)",
+   "v4_scribe": 51.12,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 54.42,
+   "v4_s": 51.142,
+   "palabra": "en",
+   "v4_scribe": 51.14,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 54.48,
+   "v4_s": 51.202,
+   "palabra": "en (fin)",
+   "v4_scribe": 51.2,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 54.52,
+   "v4_s": 51.242,
+   "palabra": "las",
+   "v4_scribe": 51.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 54.62,
+   "v4_s": 51.342,
+   "palabra": "las (fin)",
+   "v4_scribe": 51.34,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 54.7,
+   "v4_s": 51.422,
+   "palabra": "cuentas",
+   "v4_scribe": 51.42,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 55.02,
+   "v4_s": 51.742,
+   "palabra": "cuentas (fin)",
+   "v4_scribe": 51.74,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 55.06,
+   "v4_s": 51.782,
+   "palabra": "de",
+   "v4_scribe": 51.78,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 55.1,
+   "v4_s": 51.822,
+   "palabra": "de (fin)",
+   "v4_scribe": 51.82,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 55.14,
+   "v4_s": 51.862,
+   "palabra": "un",
+   "v4_scribe": 51.86,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 55.2,
+   "v4_s": 51.922,
+   "palabra": "un (fin)",
+   "v4_scribe": 51.92,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 55.26,
+   "v4_s": 51.982,
+   "palabra": "libro.",
+   "v4_scribe": 51.98,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 55.52,
+   "v4_s": 52.242,
+   "palabra": "libro. (fin)",
+   "v4_scribe": 52.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 56.36,
+   "v4_s": 53.082,
+   "palabra": "Pero",
+   "v4_scribe": 53.08,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 56.48,
+   "v4_s": 53.202,
+   "palabra": "Pero (fin)",
+   "v4_scribe": 53.2,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 56.52,
+   "v4_s": 53.242,
+   "palabra": "en",
+   "v4_scribe": 53.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 56.58,
+   "v4_s": 53.302,
+   "palabra": "en (fin)",
+   "v4_scribe": 53.3,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 56.6,
+   "v4_s": 53.322,
+   "palabra": "el",
+   "v4_scribe": 53.32,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 56.7,
+   "v4_s": 53.422,
+   "palabra": "el (fin)",
+   "v4_scribe": 53.42,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 56.76,
+   "v4_s": 53.482,
+   "palabra": "camino,",
+   "v4_scribe": 53.48,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 57.14,
+   "v4_s": 53.862,
+   "palabra": "camino, (fin)",
+   "v4_scribe": 53.86,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 57.66,
+   "v4_s": 54.382,
+   "palabra": "alguien",
+   "v4_scribe": 54.38,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 57.94,
+   "v4_s": 54.662,
+   "palabra": "alguien (fin)",
+   "v4_scribe": 54.66,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 58.0,
+   "v4_s": 54.722,
+   "palabra": "se",
+   "v4_scribe": 54.74,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 58.1,
+   "v4_s": 54.822,
+   "palabra": "se (fin)",
+   "v4_scribe": 54.82,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 58.14,
+   "v4_s": 54.862,
+   "palabra": "quedaba",
+   "v4_scribe": 54.86,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 58.48,
+   "v4_s": 55.202,
+   "palabra": "quedaba (fin)",
+   "v4_scribe": 55.2,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 58.52,
+   "v4_s": 55.242,
+   "palabra": "con",
+   "v4_scribe": 55.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 58.64,
+   "v4_s": 55.362,
+   "palabra": "con (fin)",
+   "v4_scribe": 55.36,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 58.68,
+   "v4_s": 55.402,
+   "palabra": "una",
+   "v4_scribe": 55.4,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 58.8,
+   "v4_s": 55.522,
+   "palabra": "una (fin)",
+   "v4_scribe": 55.52,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 58.9,
+   "v4_s": 55.622,
+   "palabra": "parte.",
+   "v4_scribe": 55.62,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 59.22,
+   "v4_s": 55.942,
+   "palabra": "parte. (fin)",
+   "v4_scribe": 55.94,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 59.98,
+   "v4_s": 56.702,
+   "palabra": "Y",
+   "v4_scribe": 56.7,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 60.02,
+   "v4_s": 56.742,
+   "palabra": "Y (fin)",
+   "v4_scribe": 56.74,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 60.08,
+   "v4_s": 56.802,
+   "palabra": "el",
+   "v4_scribe": 56.8,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 60.2,
+   "v4_s": 56.922,
+   "palabra": "el (fin)",
+   "v4_scribe": 56.92,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 60.26,
+   "v4_s": 56.982,
+   "palabra": "cargo",
+   "v4_scribe": 56.98,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 60.52,
+   "v4_s": 57.242,
+   "palabra": "cargo (fin)",
+   "v4_scribe": 57.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 60.56,
+   "v4_s": 57.282,
+   "palabra": "de",
+   "v4_scribe": 57.28,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 60.64,
+   "v4_s": 57.362,
+   "palabra": "de (fin)",
+   "v4_scribe": 57.36,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 60.68,
+   "v4_s": 57.402,
+   "palabra": "corregidor",
+   "v4_scribe": 57.4,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 61.26,
+   "v4_s": 57.982,
+   "palabra": "corregidor (fin)",
+   "v4_scribe": 57.98,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 61.54,
+   "v4_s": 58.262,
+   "palabra": "también",
+   "v4_scribe": 58.26,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 61.96,
+   "v4_s": 58.682,
+   "palabra": "también (fin)",
+   "v4_scribe": 58.68,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 62.04,
+   "v4_s": 58.762,
+   "palabra": "se",
+   "v4_scribe": 58.76,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 62.12,
+   "v4_s": 58.842,
+   "palabra": "se (fin)",
+   "v4_scribe": 58.84,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 62.16,
+   "v4_s": 58.882,
+   "palabra": "vendía.",
+   "v4_scribe": 58.88,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 62.58,
+   "v4_s": 59.302,
+   "palabra": "vendía. (fin)",
+   "v4_scribe": 59.32,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 63.24,
+   "v4_s": 59.962,
+   "palabra": "Desde",
+   "v4_scribe": 59.98,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 63.5,
+   "v4_s": 60.222,
+   "palabra": "Desde (fin)",
+   "v4_scribe": 60.22,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 63.56,
+   "v4_s": 60.282,
+   "palabra": "1678,",
+   "v4_scribe": 60.28,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 65.14,
+   "v4_s": 61.862,
+   "palabra": "1678, (fin)",
+   "v4_scribe": 61.86,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 65.38,
+   "v4_s": 62.102,
+   "palabra": "la",
+   "v4_scribe": 62.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 65.44,
+   "v4_s": 62.162,
+   "palabra": "la (fin)",
+   "v4_scribe": 62.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 65.52,
+   "v4_s": 62.242,
+   "palabra": "corona",
+   "v4_scribe": 62.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 65.82,
+   "v4_s": 62.542,
+   "palabra": "corona (fin)",
+   "v4_scribe": 62.54,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 65.86,
+   "v4_s": 62.582,
+   "palabra": "lo",
+   "v4_scribe": 62.58,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 65.92,
+   "v4_s": 62.642,
+   "palabra": "lo (fin)",
+   "v4_scribe": 62.66,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 65.96,
+   "v4_s": 62.682,
+   "palabra": "vendía,",
+   "v4_scribe": 62.7,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 66.4,
+   "v4_s": 63.122,
+   "palabra": "vendía, (fin)",
+   "v4_scribe": 63.12,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 66.88,
+   "v4_s": 63.602,
+   "palabra": "sobre",
+   "v4_scribe": 63.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 67.1,
+   "v4_s": 63.822,
+   "palabra": "sobre (fin)",
+   "v4_scribe": 63.82,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 67.18,
+   "v4_s": 63.902,
+   "palabra": "todo",
+   "v4_scribe": 63.9,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 67.38,
+   "v4_s": 64.102,
+   "palabra": "todo (fin)",
+   "v4_scribe": 64.12,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 67.42,
+   "v4_s": 64.142,
+   "palabra": "a",
+   "v4_scribe": 64.14,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 67.48,
+   "v4_s": 64.202,
+   "palabra": "a (fin)",
+   "v4_scribe": 64.2,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 67.56,
+   "v4_s": 64.282,
+   "palabra": "criollos",
+   "v4_scribe": 64.28,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 67.96,
+   "v4_s": 64.682,
+   "palabra": "criollos (fin)",
+   "v4_scribe": 64.68,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 68.04,
+   "v4_s": 64.762,
+   "palabra": "ricos,",
+   "v4_scribe": 64.76,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 68.4,
+   "v4_s": 65.122,
+   "palabra": "ricos, (fin)",
+   "v4_scribe": 65.12,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 68.76,
+   "v4_s": 65.482,
+   "palabra": "hijos",
+   "v4_scribe": 65.48,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 69.0,
+   "v4_s": 65.722,
+   "palabra": "hijos (fin)",
+   "v4_scribe": 65.72,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 69.02,
+   "v4_s": 65.742,
+   "palabra": "de",
+   "v4_scribe": 65.74,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 69.06,
+   "v4_s": 65.782,
+   "palabra": "de (fin)",
+   "v4_scribe": 65.78,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 69.08,
+   "v4_s": 65.802,
+   "palabra": "españoles",
+   "v4_scribe": 65.8,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 69.62,
+   "v4_s": 66.342,
+   "palabra": "españoles (fin)",
+   "v4_scribe": 66.34,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 69.68,
+   "v4_s": 66.402,
+   "palabra": "nacidos",
+   "v4_scribe": 66.4,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 70.06,
+   "v4_s": 66.782,
+   "palabra": "nacidos (fin)",
+   "v4_scribe": 66.78,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 70.1,
+   "v4_s": 66.822,
+   "palabra": "en",
+   "v4_scribe": 66.82,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 70.18,
+   "v4_s": 66.902,
+   "palabra": "en (fin)",
+   "v4_scribe": 66.9,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 70.24,
+   "v4_s": 66.962,
+   "palabra": "América.",
+   "v4_scribe": 66.98,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 70.7,
+   "v4_s": 67.422,
+   "palabra": "América. (fin)",
+   "v4_scribe": 67.44,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 71.24,
+   "v4_s": 67.962,
+   "palabra": "Y",
+   "v4_scribe": 67.96,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 71.28,
+   "v4_s": 68.002,
+   "palabra": "Y (fin)",
+   "v4_scribe": 68.0,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 71.32,
+   "v4_s": 68.042,
+   "palabra": "el",
+   "v4_scribe": 68.04,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 71.38,
+   "v4_s": 68.102,
+   "palabra": "el (fin)",
+   "v4_scribe": 68.12,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 71.42,
+   "v4_s": 68.142,
+   "palabra": "que",
+   "v4_scribe": 68.14,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 71.5,
+   "v4_s": 68.222,
+   "palabra": "que (fin)",
+   "v4_scribe": 68.22,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 71.54,
+   "v4_s": 68.262,
+   "palabra": "lo",
+   "v4_scribe": 68.26,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 71.62,
+   "v4_s": 68.342,
+   "palabra": "lo (fin)",
+   "v4_scribe": 68.34,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 71.66,
+   "v4_s": 68.382,
+   "palabra": "compraba",
+   "v4_scribe": 68.38,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 72.12,
+   "v4_s": 68.842,
+   "palabra": "compraba (fin)",
+   "v4_scribe": 68.84,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 72.2,
+   "v4_s": 68.922,
+   "palabra": "también",
+   "v4_scribe": 68.92,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 72.58,
+   "v4_s": 69.302,
+   "palabra": "también (fin)",
+   "v4_scribe": 69.3,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 72.64,
+   "v4_s": 69.362,
+   "palabra": "esperaba",
+   "v4_scribe": 69.36,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 73.06,
+   "v4_s": 69.782,
+   "palabra": "esperaba (fin)",
+   "v4_scribe": 69.78,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 73.1,
+   "v4_s": 69.822,
+   "palabra": "recuperar",
+   "v4_scribe": 69.82,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 73.56,
+   "v4_s": 70.282,
+   "palabra": "recuperar (fin)",
+   "v4_scribe": 70.28,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 73.62,
+   "v4_s": 70.342,
+   "palabra": "su",
+   "v4_scribe": 70.34,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 73.7,
+   "v4_s": 70.422,
+   "palabra": "su (fin)",
+   "v4_scribe": 70.42,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 73.76,
+   "v4_s": 70.482,
+   "palabra": "plata,",
+   "v4_scribe": 70.5,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 74.08,
+   "v4_s": 70.802,
+   "palabra": "plata, (fin)",
+   "v4_scribe": 70.8,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 74.38,
+   "v4_s": 71.102,
+   "palabra": "cobrando",
+   "v4_scribe": 71.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 74.74,
+   "v4_s": 71.462,
+   "palabra": "cobrando (fin)",
+   "v4_scribe": 71.46,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 74.76,
+   "v4_s": 71.482,
+   "palabra": "en",
+   "v4_scribe": 71.48,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 74.82,
+   "v4_s": 71.542,
+   "palabra": "en (fin)",
+   "v4_scribe": 71.54,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 74.86,
+   "v4_s": 71.582,
+   "palabra": "su",
+   "v4_scribe": 71.58,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 74.94,
+   "v4_s": 71.662,
+   "palabra": "su (fin)",
+   "v4_scribe": 71.66,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 74.98,
+   "v4_s": 71.702,
+   "palabra": "provincia.",
+   "v4_scribe": 71.7,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 75.5,
+   "v4_s": 72.222,
+   "palabra": "provincia. (fin)",
+   "v4_scribe": 72.22,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 76.58,
+   "v4_s": 73.302,
+   "palabra": "El",
+   "v4_scribe": 73.3,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 76.68,
+   "v4_s": 73.402,
+   "palabra": "El (fin)",
+   "v4_scribe": 73.4,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 76.72,
+   "v4_s": 73.442,
+   "palabra": "corregidor",
+   "v4_scribe": 73.44,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 77.24,
+   "v4_s": 73.962,
+   "palabra": "corregidor (fin)",
+   "v4_scribe": 73.96,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 77.32,
+   "v4_s": 74.042,
+   "palabra": "cobraba",
+   "v4_scribe": 74.04,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 77.66,
+   "v4_s": 74.382,
+   "palabra": "cobraba (fin)",
+   "v4_scribe": 74.38,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 77.7,
+   "v4_s": 74.422,
+   "palabra": "incluso",
+   "v4_scribe": 74.42,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 78.22,
+   "v4_s": 74.942,
+   "palabra": "incluso (fin)",
+   "v4_scribe": 74.94,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 78.26,
+   "v4_s": 74.982,
+   "palabra": "a",
+   "v4_scribe": 74.98,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 78.28,
+   "v4_s": 75.002,
+   "palabra": "a (fin)",
+   "v4_scribe": 75.0,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 78.32,
+   "v4_s": 75.042,
+   "palabra": "los",
+   "v4_scribe": 75.04,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 78.44,
+   "v4_s": 75.162,
+   "palabra": "los (fin)",
+   "v4_scribe": 75.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 78.5,
+   "v4_s": 75.222,
+   "palabra": "que",
+   "v4_scribe": 75.22,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 78.58,
+   "v4_s": 75.302,
+   "palabra": "que (fin)",
+   "v4_scribe": 75.3,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 78.6,
+   "v4_s": 75.322,
+   "palabra": "la",
+   "v4_scribe": 75.34,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 78.7,
+   "v4_s": 75.422,
+   "palabra": "la (fin)",
+   "v4_scribe": 75.42,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 78.74,
+   "v4_s": 75.462,
+   "palabra": "ley",
+   "v4_scribe": 75.46,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 78.86,
+   "v4_s": 75.582,
+   "palabra": "ley (fin)",
+   "v4_scribe": 75.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 78.92,
+   "v4_s": 75.642,
+   "palabra": "eximía,",
+   "v4_scribe": 75.64,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 79.42,
+   "v4_s": 76.142,
+   "palabra": "eximía, (fin)",
+   "v4_scribe": 76.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 79.86,
+   "v4_s": 76.582,
+   "palabra": "es",
+   "v4_scribe": 76.58,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 79.94,
+   "v4_s": 76.662,
+   "palabra": "es (fin)",
+   "v4_scribe": 76.66,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 79.98,
+   "v4_s": 76.702,
+   "palabra": "decir,",
+   "v4_scribe": 76.7,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 80.3,
+   "v4_s": 77.022,
+   "palabra": "decir, (fin)",
+   "v4_scribe": 77.02,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 80.72,
+   "v4_s": 77.442,
+   "palabra": "a",
+   "v4_scribe": 77.44,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 80.76,
+   "v4_s": 77.482,
+   "palabra": "a (fin)",
+   "v4_scribe": 77.48,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 80.8,
+   "v4_s": 77.522,
+   "palabra": "los",
+   "v4_scribe": 77.52,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 80.92,
+   "v4_s": 77.642,
+   "palabra": "los (fin)",
+   "v4_scribe": 77.64,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 80.98,
+   "v4_s": 77.702,
+   "palabra": "que",
+   "v4_scribe": 77.7,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 81.08,
+   "v4_s": 77.802,
+   "palabra": "que (fin)",
+   "v4_scribe": 77.82,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 81.22,
+   "v4_s": 77.942,
+   "palabra": "no",
+   "v4_scribe": 77.94,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 81.34,
+   "v4_s": 78.062,
+   "palabra": "no (fin)",
+   "v4_scribe": 78.06,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 81.4,
+   "v4_s": 78.122,
+   "palabra": "tenían",
+   "v4_scribe": 78.12,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 81.74,
+   "v4_s": 78.462,
+   "palabra": "tenían (fin)",
+   "v4_scribe": 78.46,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 81.76,
+   "v4_s": 78.482,
+   "palabra": "que",
+   "v4_scribe": 78.48,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 81.88,
+   "v4_s": 78.602,
+   "palabra": "que (fin)",
+   "v4_scribe": 78.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 81.92,
+   "v4_s": 78.642,
+   "palabra": "pagar.",
+   "v4_scribe": 78.64,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 82.24,
+   "v4_s": 78.962,
+   "palabra": "pagar. (fin)",
+   "v4_scribe": 78.96,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 82.88,
+   "v4_s": 79.602,
+   "palabra": "Eran",
+   "v4_scribe": 79.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 83.04,
+   "v4_s": 79.762,
+   "palabra": "Eran (fin)",
+   "v4_scribe": 79.76,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 83.06,
+   "v4_s": 79.782,
+   "palabra": "los",
+   "v4_scribe": 79.8,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 83.18,
+   "v4_s": 79.902,
+   "palabra": "los (fin)",
+   "v4_scribe": 79.9,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 83.22,
+   "v4_s": 79.942,
+   "palabra": "menores",
+   "v4_scribe": 79.96,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 83.54,
+   "v4_s": 80.262,
+   "palabra": "menores (fin)",
+   "v4_scribe": 80.26,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 83.58,
+   "v4_s": 80.302,
+   "palabra": "de",
+   "v4_scribe": 80.3,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 83.64,
+   "v4_s": 80.362,
+   "palabra": "de (fin)",
+   "v4_scribe": 80.38,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 83.68,
+   "v4_s": 80.402,
+   "palabra": "18,",
+   "v4_scribe": 80.4,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 84.28,
+   "v4_s": 81.002,
+   "palabra": "18, (fin)",
+   "v4_scribe": 81.0,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 84.56,
+   "v4_s": 81.282,
+   "palabra": "los",
+   "v4_scribe": 81.28,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 84.66,
+   "v4_s": 81.382,
+   "palabra": "los (fin)",
+   "v4_scribe": 81.38,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 84.72,
+   "v4_s": 81.442,
+   "palabra": "mayores",
+   "v4_scribe": 81.44,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 85.0,
+   "v4_s": 81.722,
+   "palabra": "mayores (fin)",
+   "v4_scribe": 81.74,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 85.04,
+   "v4_s": 81.762,
+   "palabra": "de",
+   "v4_scribe": 81.76,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 85.12,
+   "v4_s": 81.842,
+   "palabra": "de (fin)",
+   "v4_scribe": 81.84,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 85.38,
+   "v4_s": 82.102,
+   "palabra": "55,",
+   "v4_scribe": 82.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 86.06,
+   "v4_s": 82.782,
+   "palabra": "55, (fin)",
+   "v4_scribe": 82.78,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 86.48,
+   "v4_s": 83.202,
+   "palabra": "los",
+   "v4_scribe": 83.2,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 86.58,
+   "v4_s": 83.302,
+   "palabra": "los (fin)",
+   "v4_scribe": 83.3,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 86.6,
+   "v4_s": 83.322,
+   "palabra": "que",
+   "v4_scribe": 83.34,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 86.7,
+   "v4_s": 83.422,
+   "palabra": "que (fin)",
+   "v4_scribe": 83.42,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 86.74,
+   "v4_s": 83.462,
+   "palabra": "tenían",
+   "v4_scribe": 83.46,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 87.02,
+   "v4_s": 83.742,
+   "palabra": "tenían (fin)",
+   "v4_scribe": 83.74,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 87.08,
+   "v4_s": 83.802,
+   "palabra": "una",
+   "v4_scribe": 83.8,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 87.18,
+   "v4_s": 83.902,
+   "palabra": "una (fin)",
+   "v4_scribe": 83.92,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 87.22,
+   "v4_s": 83.942,
+   "palabra": "discapacidad",
+   "v4_scribe": 83.94,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 88.24,
+   "v4_s": 84.962,
+   "palabra": "discapacidad (fin)",
+   "v4_scribe": 84.96,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 88.28,
+   "v4_s": 85.002,
+   "palabra": "y",
+   "v4_scribe": 85.0,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 88.34,
+   "v4_s": 85.062,
+   "palabra": "y (fin)",
+   "v4_scribe": 85.06,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 88.38,
+   "v4_s": 85.102,
+   "palabra": "los",
+   "v4_scribe": 85.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 88.52,
+   "v4_s": 85.242,
+   "palabra": "los (fin)",
+   "v4_scribe": 85.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 88.58,
+   "v4_s": 85.302,
+   "palabra": "caciques,",
+   "v4_scribe": 85.28,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 89.1,
+   "v4_s": 85.822,
+   "palabra": "caciques, (fin)",
+   "v4_scribe": 85.82,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 89.46,
+   "v4_s": 86.182,
+   "palabra": "jefes",
+   "v4_scribe": 86.2,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 89.74,
+   "v4_s": 86.462,
+   "palabra": "jefes (fin)",
+   "v4_scribe": 86.46,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 89.78,
+   "v4_s": 86.502,
+   "palabra": "de",
+   "v4_scribe": 86.5,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 89.84,
+   "v4_s": 86.562,
+   "palabra": "de (fin)",
+   "v4_scribe": 86.56,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 89.88,
+   "v4_s": 86.602,
+   "palabra": "su",
+   "v4_scribe": 86.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 89.96,
+   "v4_s": 86.682,
+   "palabra": "su (fin)",
+   "v4_scribe": 86.68,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 90.02,
+   "v4_s": 86.742,
+   "palabra": "comunidad.",
+   "v4_scribe": 86.74,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 90.52,
+   "v4_s": 87.242,
+   "palabra": "comunidad. (fin)",
+   "v4_scribe": 87.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 91.24,
+   "v4_s": 87.962,
+   "palabra": "Al",
+   "v4_scribe": 87.96,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 91.32,
+   "v4_s": 88.042,
+   "palabra": "Al (fin)",
+   "v4_scribe": 88.04,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 91.36,
+   "v4_s": 88.082,
+   "palabra": "que",
+   "v4_scribe": 88.08,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 91.46,
+   "v4_s": 88.182,
+   "palabra": "que (fin)",
+   "v4_scribe": 88.18,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 91.52,
+   "v4_s": 88.242,
+   "palabra": "no",
+   "v4_scribe": 88.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 91.62,
+   "v4_s": 88.342,
+   "palabra": "no (fin)",
+   "v4_scribe": 88.34,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 91.68,
+   "v4_s": 88.402,
+   "palabra": "podía",
+   "v4_scribe": 88.4,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 91.96,
+   "v4_s": 88.682,
+   "palabra": "podía (fin)",
+   "v4_scribe": 88.68,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 92.0,
+   "v4_s": 88.722,
+   "palabra": "pagar,",
+   "v4_scribe": 88.72,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 92.32,
+   "v4_s": 89.042,
+   "palabra": "pagar, (fin)",
+   "v4_scribe": 89.04,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 92.62,
+   "v4_s": 89.342,
+   "palabra": "se",
+   "v4_scribe": 89.34,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 92.68,
+   "v4_s": 89.402,
+   "palabra": "se (fin)",
+   "v4_scribe": 89.4,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 92.72,
+   "v4_s": 89.442,
+   "palabra": "lo",
+   "v4_scribe": 89.44,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 92.78,
+   "v4_s": 89.502,
+   "palabra": "lo (fin)",
+   "v4_scribe": 89.5,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 92.82,
+   "v4_s": 89.542,
+   "palabra": "sacaban",
+   "v4_scribe": 89.56,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 93.18,
+   "v4_s": 89.902,
+   "palabra": "sacaban (fin)",
+   "v4_scribe": 89.9,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 93.24,
+   "v4_s": 89.962,
+   "palabra": "igual,",
+   "v4_scribe": 89.96,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 93.52,
+   "v4_s": 90.242,
+   "palabra": "igual, (fin)",
+   "v4_scribe": 90.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 93.96,
+   "v4_s": 90.682,
+   "palabra": "con",
+   "v4_scribe": 90.68,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 94.08,
+   "v4_s": 90.802,
+   "palabra": "con (fin)",
+   "v4_scribe": 90.8,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 94.14,
+   "v4_s": 90.862,
+   "palabra": "amenazas",
+   "v4_scribe": 90.86,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 94.94,
+   "v4_s": 91.662,
+   "palabra": "amenazas (fin)",
+   "v4_scribe": 91.66,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 95.0,
+   "v4_s": 91.722,
+   "palabra": "o",
+   "v4_scribe": 91.72,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 95.06,
+   "v4_s": 91.782,
+   "palabra": "o (fin)",
+   "v4_scribe": 91.8,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 95.12,
+   "v4_s": 91.842,
+   "palabra": "por",
+   "v4_scribe": 91.84,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 95.24,
+   "v4_s": 91.962,
+   "palabra": "por (fin)",
+   "v4_scribe": 91.96,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 95.28,
+   "v4_s": 92.002,
+   "palabra": "la",
+   "v4_scribe": 92.0,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 95.38,
+   "v4_s": 92.102,
+   "palabra": "la (fin)",
+   "v4_scribe": 92.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 95.44,
+   "v4_s": 92.162,
+   "palabra": "fuerza.",
+   "v4_scribe": 92.18,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 95.8,
+   "v4_s": 92.522,
+   "palabra": "fuerza. (fin)",
+   "v4_scribe": 92.52,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 96.88,
+   "v4_s": 93.602,
+   "palabra": "A",
+   "v4_scribe": 93.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 96.9,
+   "v4_s": 93.622,
+   "palabra": "A (fin)",
+   "v4_scribe": 93.64,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 97.02,
+   "v4_s": 93.742,
+   "palabra": "fines",
+   "v4_scribe": 93.74,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 97.26,
+   "v4_s": 93.982,
+   "palabra": "fines (fin)",
+   "v4_scribe": 93.98,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 97.3,
+   "v4_s": 94.022,
+   "palabra": "de",
+   "v4_scribe": 94.02,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 97.36,
+   "v4_s": 94.082,
+   "palabra": "de (fin)",
+   "v4_scribe": 94.08,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 97.42,
+   "v4_s": 94.142,
+   "palabra": "la",
+   "v4_scribe": 94.14,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 97.48,
+   "v4_s": 94.202,
+   "palabra": "la (fin)",
+   "v4_scribe": 94.2,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 97.54,
+   "v4_s": 94.262,
+   "palabra": "década",
+   "v4_scribe": 94.26,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 97.9,
+   "v4_s": 94.622,
+   "palabra": "década (fin)",
+   "v4_scribe": 94.62,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 97.94,
+   "v4_s": 94.662,
+   "palabra": "de",
+   "v4_scribe": 94.66,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 98.04,
+   "v4_s": 94.762,
+   "palabra": "de (fin)",
+   "v4_scribe": 94.76,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 98.1,
+   "v4_s": 94.822,
+   "palabra": "1720,",
+   "v4_scribe": 94.82,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 99.38,
+   "v4_s": 96.102,
+   "palabra": "1720, (fin)",
+   "v4_scribe": 96.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 99.7,
+   "v4_s": 96.422,
+   "palabra": "con",
+   "v4_scribe": 96.42,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 99.8,
+   "v4_s": 96.522,
+   "palabra": "con (fin)",
+   "v4_scribe": 96.52,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 99.84,
+   "v4_s": 96.562,
+   "palabra": "el",
+   "v4_scribe": 96.58,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 99.94,
+   "v4_s": 96.662,
+   "palabra": "el (fin)",
+   "v4_scribe": 96.66,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 99.98,
+   "v4_s": 96.702,
+   "palabra": "virrey",
+   "v4_scribe": 96.7,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 100.26,
+   "v4_s": 96.982,
+   "palabra": "virrey (fin)",
+   "v4_scribe": 96.98,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 100.32,
+   "v4_s": 97.042,
+   "palabra": "Castelfuerte,",
+   "v4_scribe": 97.04,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 101.08,
+   "v4_s": 97.802,
+   "palabra": "Castelfuerte, (fin)",
+   "v4_scribe": 97.8,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 101.44,
+   "v4_s": 98.162,
+   "palabra": "un",
+   "v4_scribe": 98.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 101.52,
+   "v4_s": 98.242,
+   "palabra": "un (fin)",
+   "v4_scribe": 98.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 101.56,
+   "v4_s": 98.282,
+   "palabra": "militar",
+   "v4_scribe": 98.28,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 101.88,
+   "v4_s": 98.602,
+   "palabra": "militar (fin)",
+   "v4_scribe": 98.62,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 101.94,
+   "v4_s": 98.662,
+   "palabra": "estricto,",
+   "v4_scribe": 98.66,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 102.44,
+   "v4_s": 99.162,
+   "palabra": "estricto, (fin)",
+   "v4_scribe": 99.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 102.98,
+   "v4_s": 99.702,
+   "palabra": "se",
+   "v4_scribe": 99.7,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 103.06,
+   "v4_s": 99.782,
+   "palabra": "se (fin)",
+   "v4_scribe": 99.78,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 103.1,
+   "v4_s": 99.822,
+   "palabra": "volvió",
+   "v4_scribe": 99.84,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 103.42,
+   "v4_s": 100.142,
+   "palabra": "volvió (fin)",
+   "v4_scribe": 100.14,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 103.46,
+   "v4_s": 100.182,
+   "palabra": "a",
+   "v4_scribe": 100.18,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 103.5,
+   "v4_s": 100.222,
+   "palabra": "a (fin)",
+   "v4_scribe": 100.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 103.56,
+   "v4_s": 100.282,
+   "palabra": "contar",
+   "v4_scribe": 100.3,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 103.88,
+   "v4_s": 100.602,
+   "palabra": "contar (fin)",
+   "v4_scribe": 100.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 103.92,
+   "v4_s": 100.642,
+   "palabra": "a",
+   "v4_scribe": 100.64,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 103.96,
+   "v4_s": 100.682,
+   "palabra": "a (fin)",
+   "v4_scribe": 100.68,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 104.0,
+   "v4_s": 100.722,
+   "palabra": "los",
+   "v4_scribe": 100.72,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 104.14,
+   "v4_s": 100.862,
+   "palabra": "los (fin)",
+   "v4_scribe": 100.86,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 104.24,
+   "v4_s": 100.962,
+   "palabra": "indios.",
+   "v4_scribe": 100.96,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 104.6,
+   "v4_s": 101.322,
+   "palabra": "indios. (fin)",
+   "v4_scribe": 101.34,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 105.24,
+   "v4_s": 101.962,
+   "palabra": "Ese",
+   "v4_scribe": 101.96,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 105.4,
+   "v4_s": 102.122,
+   "palabra": "Ese (fin)",
+   "v4_scribe": 102.12,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 105.46,
+   "v4_s": 102.182,
+   "palabra": "recuento",
+   "v4_scribe": 102.2,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 105.96,
+   "v4_s": 102.682,
+   "palabra": "recuento (fin)",
+   "v4_scribe": 102.68,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 106.02,
+   "v4_s": 102.742,
+   "palabra": "se",
+   "v4_scribe": 102.74,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 106.08,
+   "v4_s": 102.802,
+   "palabra": "se (fin)",
+   "v4_scribe": 102.8,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 106.12,
+   "v4_s": 102.842,
+   "palabra": "llamaba",
+   "v4_scribe": 102.84,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 106.7,
+   "v4_s": 103.422,
+   "palabra": "llamaba (fin)",
+   "v4_scribe": 103.42,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 106.8,
+   "v4_s": 103.522,
+   "palabra": "revisita",
+   "v4_scribe": 103.52,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 107.44,
+   "v4_s": 104.162,
+   "palabra": "revisita (fin)",
+   "v4_scribe": 104.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 107.82,
+   "v4_s": 104.542,
+   "palabra": "y",
+   "v4_scribe": 104.56,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 107.88,
+   "v4_s": 104.602,
+   "palabra": "y (fin)",
+   "v4_scribe": 104.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 107.94,
+   "v4_s": 104.662,
+   "palabra": "servía",
+   "v4_scribe": 104.66,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 108.32,
+   "v4_s": 105.042,
+   "palabra": "servía (fin)",
+   "v4_scribe": 105.04,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 108.36,
+   "v4_s": 105.082,
+   "palabra": "para",
+   "v4_scribe": 105.08,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 108.52,
+   "v4_s": 105.242,
+   "palabra": "para (fin)",
+   "v4_scribe": 105.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 108.58,
+   "v4_s": 105.302,
+   "palabra": "saber",
+   "v4_scribe": 105.3,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 108.92,
+   "v4_s": 105.642,
+   "palabra": "saber (fin)",
+   "v4_scribe": 105.64,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 108.98,
+   "v4_s": 105.702,
+   "palabra": "cuántos",
+   "v4_scribe": 105.7,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 109.38,
+   "v4_s": 106.102,
+   "palabra": "cuántos (fin)",
+   "v4_scribe": 106.12,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 109.44,
+   "v4_s": 106.162,
+   "palabra": "tenían",
+   "v4_scribe": 106.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 109.78,
+   "v4_s": 106.502,
+   "palabra": "tenían (fin)",
+   "v4_scribe": 106.5,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 109.82,
+   "v4_s": 106.542,
+   "palabra": "que",
+   "v4_scribe": 106.54,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 109.92,
+   "v4_s": 106.642,
+   "palabra": "que (fin)",
+   "v4_scribe": 106.64,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 109.96,
+   "v4_s": 106.682,
+   "palabra": "pagar.",
+   "v4_scribe": 106.68,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 110.28,
+   "v4_s": 107.002,
+   "palabra": "pagar. (fin)",
+   "v4_scribe": 107.0,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 110.8,
+   "v4_s": 107.522,
+   "palabra": "Y",
+   "v4_scribe": 107.52,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 110.86,
+   "v4_s": 107.582,
+   "palabra": "Y (fin)",
+   "v4_scribe": 107.58,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 110.92,
+   "v4_s": 107.642,
+   "palabra": "la",
+   "v4_scribe": 107.64,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 110.98,
+   "v4_s": 107.702,
+   "palabra": "la (fin)",
+   "v4_scribe": 107.72,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 111.06,
+   "v4_s": 107.782,
+   "palabra": "revisita",
+   "v4_scribe": 107.78,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 111.64,
+   "v4_s": 108.362,
+   "palabra": "revisita (fin)",
+   "v4_scribe": 108.36,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 111.68,
+   "v4_s": 108.402,
+   "palabra": "descubrió",
+   "v4_scribe": 108.4,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 112.16,
+   "v4_s": 108.882,
+   "palabra": "descubrió (fin)",
+   "v4_scribe": 108.88,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 112.2,
+   "v4_s": 108.922,
+   "palabra": "el",
+   "v4_scribe": 108.94,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 112.3,
+   "v4_s": 109.022,
+   "palabra": "el (fin)",
+   "v4_scribe": 109.02,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 112.36,
+   "v4_s": 109.082,
+   "palabra": "truco.",
+   "v4_scribe": 109.08,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 112.68,
+   "v4_s": 109.402,
+   "palabra": "truco. (fin)",
+   "v4_scribe": 109.44,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 113.26,
+   "v4_s": 109.982,
+   "palabra": "Con",
+   "v4_scribe": 109.98,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 113.38,
+   "v4_s": 110.102,
+   "palabra": "Con (fin)",
+   "v4_scribe": 110.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 113.44,
+   "v4_s": 110.162,
+   "palabra": "ayuda",
+   "v4_scribe": 110.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 113.7,
+   "v4_s": 110.422,
+   "palabra": "ayuda (fin)",
+   "v4_scribe": 110.42,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 113.74,
+   "v4_s": 110.462,
+   "palabra": "de",
+   "v4_scribe": 110.46,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 113.84,
+   "v4_s": 110.562,
+   "palabra": "de (fin)",
+   "v4_scribe": 110.56,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 113.88,
+   "v4_s": 110.602,
+   "palabra": "caciques",
+   "v4_scribe": 110.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 114.4,
+   "v4_s": 111.122,
+   "palabra": "caciques (fin)",
+   "v4_scribe": 111.12,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 114.44,
+   "v4_s": 111.162,
+   "palabra": "y",
+   "v4_scribe": 111.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 114.48,
+   "v4_s": 111.202,
+   "palabra": "y (fin)",
+   "v4_scribe": 111.22,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 114.58,
+   "v4_s": 111.302,
+   "palabra": "curas,",
+   "v4_scribe": 111.3,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 114.94,
+   "v4_s": 111.662,
+   "palabra": "curas, (fin)",
+   "v4_scribe": 111.66,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 115.28,
+   "v4_s": 112.002,
+   "palabra": "los",
+   "v4_scribe": 112.0,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 115.38,
+   "v4_s": 112.102,
+   "palabra": "los (fin)",
+   "v4_scribe": 112.12,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 115.44,
+   "v4_s": 112.162,
+   "palabra": "corregidores",
+   "v4_scribe": 112.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 116.04,
+   "v4_s": 112.762,
+   "palabra": "corregidores (fin)",
+   "v4_scribe": 112.76,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 116.08,
+   "v4_s": 112.802,
+   "palabra": "llevaban",
+   "v4_scribe": 112.8,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 116.52,
+   "v4_s": 113.242,
+   "palabra": "llevaban (fin)",
+   "v4_scribe": 113.26,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 116.6,
+   "v4_s": 113.322,
+   "palabra": "dos",
+   "v4_scribe": 113.32,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 116.78,
+   "v4_s": 113.502,
+   "palabra": "dos (fin)",
+   "v4_scribe": 113.5,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 116.9,
+   "v4_s": 113.622,
+   "palabra": "cuentas",
+   "v4_scribe": 113.62,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 117.3,
+   "v4_s": 114.022,
+   "palabra": "cuentas (fin)",
+   "v4_scribe": 114.02,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 117.36,
+   "v4_s": 114.082,
+   "palabra": "para",
+   "v4_scribe": 114.08,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 117.52,
+   "v4_s": 114.242,
+   "palabra": "para (fin)",
+   "v4_scribe": 114.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 117.56,
+   "v4_s": 114.282,
+   "palabra": "ganar",
+   "v4_scribe": 114.28,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 117.82,
+   "v4_s": 114.542,
+   "palabra": "ganar (fin)",
+   "v4_scribe": 114.54,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 117.88,
+   "v4_s": 114.602,
+   "palabra": "más.",
+   "v4_scribe": 114.62,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 118.16,
+   "v4_s": 114.882,
+   "palabra": "más. (fin)",
+   "v4_scribe": 114.88,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 118.82,
+   "v4_s": 115.542,
+   "palabra": "En",
+   "v4_scribe": 115.54,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 118.92,
+   "v4_s": 115.642,
+   "palabra": "En (fin)",
+   "v4_scribe": 115.64,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 119.0,
+   "v4_s": 115.722,
+   "palabra": "una,",
+   "v4_scribe": 115.72,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 119.18,
+   "v4_s": 115.902,
+   "palabra": "una, (fin)",
+   "v4_scribe": 115.9,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 119.4,
+   "v4_s": 116.122,
+   "palabra": "anotaban",
+   "v4_scribe": 116.12,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 119.84,
+   "v4_s": 116.562,
+   "palabra": "anotaban (fin)",
+   "v4_scribe": 116.56,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 119.88,
+   "v4_s": 116.602,
+   "palabra": "a",
+   "v4_scribe": 116.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 119.92,
+   "v4_s": 116.642,
+   "palabra": "a (fin)",
+   "v4_scribe": 116.64,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 119.96,
+   "v4_s": 116.682,
+   "palabra": "los",
+   "v4_scribe": 116.68,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 120.1,
+   "v4_s": 116.822,
+   "palabra": "los (fin)",
+   "v4_scribe": 116.82,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 120.18,
+   "v4_s": 116.902,
+   "palabra": "indios",
+   "v4_scribe": 116.9,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 120.42,
+   "v4_s": 117.142,
+   "palabra": "indios (fin)",
+   "v4_scribe": 117.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 120.46,
+   "v4_s": 117.182,
+   "palabra": "que",
+   "v4_scribe": 117.18,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 120.56,
+   "v4_s": 117.282,
+   "palabra": "que (fin)",
+   "v4_scribe": 117.28,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 120.6,
+   "v4_s": 117.322,
+   "palabra": "cobraban.",
+   "v4_scribe": 117.32,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 121.08,
+   "v4_s": 117.802,
+   "palabra": "cobraban. (fin)",
+   "v4_scribe": 117.8,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 121.6,
+   "v4_s": 118.322,
+   "palabra": "En",
+   "v4_scribe": 118.32,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 121.68,
+   "v4_s": 118.402,
+   "palabra": "En (fin)",
+   "v4_scribe": 118.4,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 121.72,
+   "v4_s": 118.442,
+   "palabra": "la",
+   "v4_scribe": 118.44,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 121.82,
+   "v4_s": 118.542,
+   "palabra": "la (fin)",
+   "v4_scribe": 118.54,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 121.9,
+   "v4_s": 118.622,
+   "palabra": "otra,",
+   "v4_scribe": 118.62,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 122.14,
+   "v4_s": 118.862,
+   "palabra": "otra, (fin)",
+   "v4_scribe": 118.86,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 122.5,
+   "v4_s": 119.222,
+   "palabra": "a",
+   "v4_scribe": 119.22,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 122.54,
+   "v4_s": 119.262,
+   "palabra": "a (fin)",
+   "v4_scribe": 119.26,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 122.58,
+   "v4_s": 119.302,
+   "palabra": "los",
+   "v4_scribe": 119.3,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 122.7,
+   "v4_s": 119.422,
+   "palabra": "los (fin)",
+   "v4_scribe": 119.42,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 122.74,
+   "v4_s": 119.462,
+   "palabra": "que",
+   "v4_scribe": 119.46,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 122.82,
+   "v4_s": 119.542,
+   "palabra": "que (fin)",
+   "v4_scribe": 119.54,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 122.84,
+   "v4_s": 119.562,
+   "palabra": "declaraban",
+   "v4_scribe": 119.56,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 123.4,
+   "v4_s": 120.122,
+   "palabra": "declaraban (fin)",
+   "v4_scribe": 120.12,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 123.46,
+   "v4_s": 120.182,
+   "palabra": "ante",
+   "v4_scribe": 120.18,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 123.62,
+   "v4_s": 120.342,
+   "palabra": "ante (fin)",
+   "v4_scribe": 120.34,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 123.66,
+   "v4_s": 120.382,
+   "palabra": "las",
+   "v4_scribe": 120.38,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 123.78,
+   "v4_s": 120.502,
+   "palabra": "las (fin)",
+   "v4_scribe": 120.5,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 123.84,
+   "v4_s": 120.562,
+   "palabra": "cajas",
+   "v4_scribe": 120.56,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 124.14,
+   "v4_s": 120.862,
+   "palabra": "cajas (fin)",
+   "v4_scribe": 120.86,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 124.2,
+   "v4_s": 120.922,
+   "palabra": "reales.",
+   "v4_scribe": 120.92,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 124.66,
+   "v4_s": 121.382,
+   "palabra": "reales. (fin)",
+   "v4_scribe": 121.38,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 125.22,
+   "v4_s": 121.942,
+   "palabra": "La",
+   "v4_scribe": 121.96,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 125.3,
+   "v4_s": 122.022,
+   "palabra": "La (fin)",
+   "v4_scribe": 122.02,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 125.38,
+   "v4_s": 122.102,
+   "palabra": "segunda",
+   "v4_scribe": 122.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 125.8,
+   "v4_s": 122.522,
+   "palabra": "segunda (fin)",
+   "v4_scribe": 122.52,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 125.86,
+   "v4_s": 122.582,
+   "palabra": "era",
+   "v4_scribe": 122.58,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 126.0,
+   "v4_s": 122.722,
+   "palabra": "era (fin)",
+   "v4_scribe": 122.72,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 126.04,
+   "v4_s": 122.762,
+   "palabra": "más",
+   "v4_scribe": 122.78,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 126.24,
+   "v4_s": 122.962,
+   "palabra": "más (fin)",
+   "v4_scribe": 122.96,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 126.28,
+   "v4_s": 123.002,
+   "palabra": "corta.",
+   "v4_scribe": 123.0,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 126.62,
+   "v4_s": 123.342,
+   "palabra": "corta. (fin)",
+   "v4_scribe": 123.34,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 127.22,
+   "v4_s": 123.942,
+   "palabra": "La",
+   "v4_scribe": 123.94,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 127.3,
+   "v4_s": 124.022,
+   "palabra": "La (fin)",
+   "v4_scribe": 124.04,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 127.36,
+   "v4_s": 124.082,
+   "palabra": "diferencia",
+   "v4_scribe": 124.08,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 128.1,
+   "v4_s": 124.822,
+   "palabra": "diferencia (fin)",
+   "v4_scribe": 124.82,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 128.44,
+   "v4_s": 125.162,
+   "palabra": "se",
+   "v4_scribe": 125.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 128.54,
+   "v4_s": 125.262,
+   "palabra": "se (fin)",
+   "v4_scribe": 125.26,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 128.58,
+   "v4_s": 125.302,
+   "palabra": "la",
+   "v4_scribe": 125.3,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 128.68,
+   "v4_s": 125.402,
+   "palabra": "la (fin)",
+   "v4_scribe": 125.36,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 128.72,
+   "v4_s": 125.442,
+   "palabra": "quedaba",
+   "v4_scribe": 125.44,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 129.06,
+   "v4_s": 125.782,
+   "palabra": "quedaba (fin)",
+   "v4_scribe": 125.78,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 129.1,
+   "v4_s": 125.822,
+   "palabra": "el",
+   "v4_scribe": 125.82,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 129.18,
+   "v4_s": 125.902,
+   "palabra": "el (fin)",
+   "v4_scribe": 125.9,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 129.22,
+   "v4_s": 125.942,
+   "palabra": "corregidor.",
+   "v4_scribe": 125.94,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 129.84,
+   "v4_s": 126.562,
+   "palabra": "corregidor. (fin)",
+   "v4_scribe": 126.56,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 131.6,
+   "v4_s": 128.32,
+   "palabra": "La",
+   "v4_scribe": 128.32,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 131.68,
+   "v4_s": 128.4,
+   "palabra": "La (fin)",
+   "v4_scribe": 128.4,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 131.72,
+   "v4_s": 128.44,
+   "palabra": "venta",
+   "v4_scribe": 128.44,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 131.98,
+   "v4_s": 128.699,
+   "palabra": "venta (fin)",
+   "v4_scribe": 128.699,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 132.02,
+   "v4_s": 128.74,
+   "palabra": "de",
+   "v4_scribe": 128.74,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 132.14,
+   "v4_s": 128.86,
+   "palabra": "de (fin)",
+   "v4_scribe": 128.86,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 132.18,
+   "v4_s": 128.9,
+   "palabra": "cargos",
+   "v4_scribe": 128.9,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 132.54,
+   "v4_s": 129.28,
+   "palabra": "cargos (fin)",
+   "v4_scribe": 129.28,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 132.6,
+   "v4_s": 129.34,
+   "palabra": "duró",
+   "v4_scribe": 129.34,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 132.78,
+   "v4_s": 129.56,
+   "palabra": "duró (fin)",
+   "v4_scribe": 129.56,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 132.8,
+   "v4_s": 129.6,
+   "palabra": "hasta",
+   "v4_scribe": 129.6,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 133.1,
+   "v4_s": 129.919,
+   "palabra": "hasta (fin)",
+   "v4_scribe": 129.919,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 133.18,
+   "v4_s": 130.0,
+   "palabra": "1812,",
+   "v4_scribe": 130.0,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 134.42,
+   "v4_s": 131.2,
+   "palabra": "1812, (fin)",
+   "v4_scribe": 131.2,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 134.96,
+   "v4_s": 131.7,
+   "palabra": "más",
+   "v4_scribe": 131.7,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 135.1,
+   "v4_s": 131.86,
+   "palabra": "más (fin)",
+   "v4_scribe": 131.86,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 135.14,
+   "v4_s": 131.9,
+   "palabra": "de",
+   "v4_scribe": 131.9,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 135.28,
+   "v4_s": 132.04,
+   "palabra": "de (fin)",
+   "v4_scribe": 132.04,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 135.38,
+   "v4_s": 132.14,
+   "palabra": "100",
+   "v4_scribe": 132.14,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 135.66,
+   "v4_s": 132.44,
+   "palabra": "100 (fin)",
+   "v4_scribe": 132.44,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 135.74,
+   "v4_s": 132.52,
+   "palabra": "años",
+   "v4_scribe": 132.52,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 135.98,
+   "v4_s": 132.76,
+   "palabra": "años (fin)",
+   "v4_scribe": 132.76,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 136.02,
+   "v4_s": 132.8,
+   "palabra": "después",
+   "v4_scribe": 132.8,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 136.36,
+   "v4_s": 133.18,
+   "palabra": "después (fin)",
+   "v4_scribe": 133.18,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 136.38,
+   "v4_s": 133.22,
+   "palabra": "del",
+   "v4_scribe": 133.22,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 136.48,
+   "v4_s": 133.32,
+   "palabra": "del (fin)",
+   "v4_scribe": 133.32,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 136.58,
+   "v4_s": 133.4,
+   "palabra": "conde",
+   "v4_scribe": 133.4,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 136.8,
+   "v4_s": 133.64,
+   "palabra": "conde (fin)",
+   "v4_scribe": 133.64,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 136.84,
+   "v4_s": 133.68,
+   "palabra": "de",
+   "v4_scribe": 133.68,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 136.92,
+   "v4_s": 133.76,
+   "palabra": "de (fin)",
+   "v4_scribe": 133.76,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 136.96,
+   "v4_s": 133.8,
+   "palabra": "Cañete.",
+   "v4_scribe": 133.8,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 137.4,
+   "v4_s": 134.26,
+   "palabra": "Cañete. (fin)",
+   "v4_scribe": 134.26,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 137.88,
+   "v4_s": 134.72,
+   "palabra": "¿Y",
+   "v4_scribe": 134.72,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 137.98,
+   "v4_s": 134.96,
+   "palabra": "¿Y (fin)",
+   "v4_scribe": 134.96,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 140.34,
+   "v4_s": 136.38,
+   "palabra": "Se",
+   "v4_scribe": 136.38,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 140.4,
+   "v4_s": 136.44,
+   "palabra": "Se (fin)",
+   "v4_scribe": 136.44,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 140.44,
+   "v4_s": 136.48,
+   "palabra": "llamaba",
+   "v4_scribe": 136.48,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 140.82,
+   "v4_s": 136.84,
+   "palabra": "llamaba (fin)",
+   "v4_scribe": 136.84,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 140.92,
+   "v4_s": 136.94,
+   "palabra": "Francisco",
+   "v4_scribe": 136.94,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 141.54,
+   "v4_s": 137.56,
+   "palabra": "Francisco (fin)",
+   "v4_scribe": 137.56,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 141.62,
+   "v4_s": 137.66,
+   "palabra": "Núñez",
+   "v4_scribe": 137.66,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 141.94,
+   "v4_s": 137.98,
+   "palabra": "Núñez (fin)",
+   "v4_scribe": 137.98,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 141.98,
+   "v4_s": 138.02,
+   "palabra": "de",
+   "v4_scribe": 138.02,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 142.04,
+   "v4_s": 138.08,
+   "palabra": "de (fin)",
+   "v4_scribe": 138.08,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 142.08,
+   "v4_s": 138.12,
+   "palabra": "Villavicencio.",
+   "v4_scribe": 138.12,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 142.86,
+   "v4_s": 138.9,
+   "palabra": "Villavicencio. (fin)",
+   "v4_scribe": 138.9,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 143.3,
+   "v4_s": 139.36,
+   "palabra": "Su",
+   "v4_scribe": 139.36,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 143.38,
+   "v4_s": 139.42,
+   "palabra": "Su (fin)",
+   "v4_scribe": 139.42,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 143.46,
+   "v4_s": 139.5,
+   "palabra": "fortuna",
+   "v4_scribe": 139.5,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 143.9,
+   "v4_s": 139.9,
+   "palabra": "fortuna (fin)",
+   "v4_scribe": 139.9,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 143.94,
+   "v4_s": 139.94,
+   "palabra": "venía",
+   "v4_scribe": 139.94,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 144.24,
+   "v4_s": 140.22,
+   "palabra": "venía (fin)",
+   "v4_scribe": 140.22,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 144.28,
+   "v4_s": 140.26,
+   "palabra": "de",
+   "v4_scribe": 140.26,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 144.34,
+   "v4_s": 140.32,
+   "palabra": "de (fin)",
+   "v4_scribe": 140.32,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 144.38,
+   "v4_s": 140.36,
+   "palabra": "la",
+   "v4_scribe": 140.36,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 144.44,
+   "v4_s": 140.4,
+   "palabra": "la (fin)",
+   "v4_scribe": 140.4,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 144.52,
+   "v4_s": 140.48,
+   "palabra": "familia",
+   "v4_scribe": 140.48,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 144.86,
+   "v4_s": 140.84,
+   "palabra": "familia (fin)",
+   "v4_scribe": 140.84,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 144.88,
+   "v4_s": 140.88,
+   "palabra": "de",
+   "v4_scribe": 140.88,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 144.96,
+   "v4_s": 140.94,
+   "palabra": "de (fin)",
+   "v4_scribe": 140.94,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 145.0,
+   "v4_s": 140.98,
+   "palabra": "su",
+   "v4_scribe": 140.98,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 145.08,
+   "v4_s": 141.06,
+   "palabra": "su (fin)",
+   "v4_scribe": 141.06,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 145.14,
+   "v4_s": 141.14,
+   "palabra": "madre,",
+   "v4_scribe": 141.14,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 145.42,
+   "v4_s": 141.46,
+   "palabra": "madre, (fin)",
+   "v4_scribe": 141.46,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 145.84,
+   "v4_s": 141.86,
+   "palabra": "comerciantes",
+   "v4_scribe": 141.86,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 146.4,
+   "v4_s": 142.4,
+   "palabra": "comerciantes (fin)",
+   "v4_scribe": 142.4,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 146.46,
+   "v4_s": 142.46,
+   "palabra": "flamencos",
+   "v4_scribe": 142.46,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 146.98,
+   "v4_s": 142.94,
+   "palabra": "flamencos (fin)",
+   "v4_scribe": 142.94,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 147.02,
+   "v4_s": 143.0,
+   "palabra": "asentados",
+   "v4_scribe": 143.0,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 147.54,
+   "v4_s": 143.48,
+   "palabra": "asentados (fin)",
+   "v4_scribe": 143.48,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 147.58,
+   "v4_s": 143.52,
+   "palabra": "en",
+   "v4_scribe": 143.52,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 147.68,
+   "v4_s": 143.62,
+   "palabra": "en (fin)",
+   "v4_scribe": 143.62,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 147.74,
+   "v4_s": 143.68,
+   "palabra": "Sevilla.",
+   "v4_scribe": 143.68,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 148.14,
+   "v4_s": 144.1,
+   "palabra": "Sevilla. (fin)",
+   "v4_scribe": 144.1,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 148.82,
+   "v4_s": 144.9,
+   "palabra": "Antes",
+   "v4_scribe": 144.9,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 149.16,
+   "v4_s": 145.24,
+   "palabra": "Antes (fin)",
+   "v4_scribe": 145.24,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 149.22,
+   "v4_s": 145.32,
+   "palabra": "ya",
+   "v4_scribe": 145.32,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 149.28,
+   "v4_s": 145.4,
+   "palabra": "ya (fin)",
+   "v4_scribe": 145.4,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 149.3,
+   "v4_s": 145.42,
+   "palabra": "había",
+   "v4_scribe": 145.42,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 149.52,
+   "v4_s": 145.66,
+   "palabra": "había (fin)",
+   "v4_scribe": 145.66,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 149.56,
+   "v4_s": 145.7,
+   "palabra": "comprado",
+   "v4_scribe": 145.7,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 149.92,
+   "v4_s": 146.06,
+   "palabra": "comprado (fin)",
+   "v4_scribe": 146.06,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 149.96,
+   "v4_s": 146.08,
+   "palabra": "un",
+   "v4_scribe": 146.08,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 150.04,
+   "v4_s": 146.16,
+   "palabra": "un (fin)",
+   "v4_scribe": 146.16,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 150.08,
+   "v4_s": 146.2,
+   "palabra": "título",
+   "v4_scribe": 146.2,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 150.38,
+   "v4_s": 146.5,
+   "palabra": "título (fin)",
+   "v4_scribe": 146.5,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 150.4,
+   "v4_s": 146.54,
+   "palabra": "de",
+   "v4_scribe": 146.54,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 150.48,
+   "v4_s": 146.6,
+   "palabra": "de (fin)",
+   "v4_scribe": 146.6,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 150.54,
+   "v4_s": 146.66,
+   "palabra": "noble,",
+   "v4_scribe": 146.66,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 150.84,
+   "v4_s": 146.96,
+   "palabra": "noble, (fin)",
+   "v4_scribe": 146.96,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 151.2,
+   "v4_s": 147.38,
+   "palabra": "el",
+   "v4_scribe": 147.38,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 151.26,
+   "v4_s": 147.44,
+   "palabra": "el (fin)",
+   "v4_scribe": 147.44,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 151.3,
+   "v4_s": 147.48,
+   "palabra": "de",
+   "v4_scribe": 147.48,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 151.36,
+   "v4_s": 147.56,
+   "palabra": "de (fin)",
+   "v4_scribe": 147.56,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 151.48,
+   "v4_s": 147.66,
+   "palabra": "conde",
+   "v4_scribe": 147.66,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 151.74,
+   "v4_s": 147.92,
+   "palabra": "conde (fin)",
+   "v4_scribe": 147.92,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 151.78,
+   "v4_s": 147.96,
+   "palabra": "de",
+   "v4_scribe": 147.96,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 151.86,
+   "v4_s": 148.04,
+   "palabra": "de (fin)",
+   "v4_scribe": 148.04,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 151.9,
+   "v4_s": 148.08,
+   "palabra": "Cañete,",
+   "v4_scribe": 148.08,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 152.32,
+   "v4_s": 148.5,
+   "palabra": "Cañete, (fin)",
+   "v4_scribe": 148.5,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 152.74,
+   "v4_s": 149.04,
+   "palabra": "y",
+   "v4_scribe": 149.04,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 152.78,
+   "v4_s": 149.08,
+   "palabra": "y (fin)",
+   "v4_scribe": 149.08,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 152.86,
+   "v4_s": 149.14,
+   "palabra": "luego",
+   "v4_scribe": 149.14,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 153.16,
+   "v4_s": 149.44,
+   "palabra": "luego (fin)",
+   "v4_scribe": 149.44,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 153.46,
+   "v4_s": 149.74,
+   "palabra": "el",
+   "v4_scribe": 149.74,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 153.54,
+   "v4_s": 149.82,
+   "palabra": "el (fin)",
+   "v4_scribe": 149.82,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 153.58,
+   "v4_s": 149.86,
+   "palabra": "de",
+   "v4_scribe": 149.86,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 153.66,
+   "v4_s": 149.92,
+   "palabra": "de (fin)",
+   "v4_scribe": 149.92,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 153.7,
+   "v4_s": 149.96,
+   "palabra": "virrey",
+   "v4_scribe": 149.96,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 154.08,
+   "v4_s": 150.28,
+   "palabra": "virrey (fin)",
+   "v4_scribe": 150.28,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 154.52,
+   "v4_s": 151.26,
+   "palabra": "Pero",
+   "v4_scribe": 151.26,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 154.7,
+   "v4_s": 151.42,
+   "palabra": "Pero (fin)",
+   "v4_scribe": 151.42,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 154.84,
+   "v4_s": 151.56,
+   "palabra": "nunca",
+   "v4_scribe": 151.56,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 155.16,
+   "v4_s": 151.86,
+   "palabra": "nunca (fin)",
+   "v4_scribe": 151.86,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 155.2,
+   "v4_s": 151.9,
+   "palabra": "se",
+   "v4_scribe": 151.9,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 155.28,
+   "v4_s": 151.98,
+   "palabra": "se (fin)",
+   "v4_scribe": 151.98,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 155.34,
+   "v4_s": 152.04,
+   "palabra": "sentó",
+   "v4_scribe": 152.04,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 155.6,
+   "v4_s": 152.28,
+   "palabra": "sentó (fin)",
+   "v4_scribe": 152.28,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 155.64,
+   "v4_s": 152.3,
+   "palabra": "en",
+   "v4_scribe": 152.3,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 155.7,
+   "v4_s": 152.36,
+   "palabra": "en (fin)",
+   "v4_scribe": 152.36,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 155.74,
+   "v4_s": 152.4,
+   "palabra": "el",
+   "v4_scribe": 152.4,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 155.82,
+   "v4_s": 152.46,
+   "palabra": "el (fin)",
+   "v4_scribe": 152.46,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 155.88,
+   "v4_s": 152.52,
+   "palabra": "sillón.",
+   "v4_scribe": 152.52,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 156.24,
+   "v4_s": 152.86,
+   "palabra": "sillón. (fin)",
+   "v4_scribe": 152.86,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 156.84,
+   "v4_s": 153.5,
+   "palabra": "Murió",
+   "v4_scribe": 153.5,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 157.0,
+   "v4_s": 153.68,
+   "palabra": "Murió (fin)",
+   "v4_scribe": 153.68,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 157.04,
+   "v4_s": 153.7,
+   "palabra": "en",
+   "v4_scribe": 153.7,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 157.1,
+   "v4_s": 153.76,
+   "palabra": "en (fin)",
+   "v4_scribe": 153.76,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 157.14,
+   "v4_s": 153.8,
+   "palabra": "el",
+   "v4_scribe": 153.8,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 157.22,
+   "v4_s": 153.88,
+   "palabra": "el (fin)",
+   "v4_scribe": 153.88,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 157.26,
+   "v4_s": 153.92,
+   "palabra": "viaje",
+   "v4_scribe": 153.92,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 157.62,
+   "v4_s": 154.28,
+   "palabra": "viaje (fin)",
+   "v4_scribe": 154.28,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 157.9,
+   "v4_s": 154.7,
+   "palabra": "antes",
+   "v4_scribe": 154.7,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 158.14,
+   "v4_s": 154.92,
+   "palabra": "antes (fin)",
+   "v4_scribe": 154.92,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 158.16,
+   "v4_s": 154.96,
+   "palabra": "de",
+   "v4_scribe": 154.96,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 158.22,
+   "v4_s": 155.02,
+   "palabra": "de (fin)",
+   "v4_scribe": 155.02,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 158.24,
+   "v4_s": 155.04,
+   "palabra": "llegar",
+   "v4_scribe": 155.04,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 158.48,
+   "v4_s": 155.28,
+   "palabra": "llegar (fin)",
+   "v4_scribe": 155.28,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 158.5,
+   "v4_s": 155.3,
+   "palabra": "a",
+   "v4_scribe": 155.3,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 158.56,
+   "v4_s": 155.36,
+   "palabra": "a (fin)",
+   "v4_scribe": 155.36,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 158.6,
+   "v4_s": 155.4,
+   "palabra": "Lima.",
+   "v4_scribe": 155.4,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 158.86,
+   "v4_s": 155.66,
+   "palabra": "Lima. (fin)",
+   "v4_scribe": 155.66,
+   "fuente": "scribe (toma nueva)"
+  },
+  {
+   "v3_s": 159.42,
+   "v4_s": 156.24,
+   "palabra": "Cayó",
+   "v4_scribe": 156.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 159.66,
+   "v4_s": 156.48,
+   "palabra": "Cayó (fin)",
+   "v4_scribe": 156.48,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 159.7,
+   "v4_s": 156.52,
+   "palabra": "enfermo",
+   "v4_scribe": 156.52,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 160.22,
+   "v4_s": 157.04,
+   "palabra": "enfermo (fin)",
+   "v4_scribe": 157.04,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 160.24,
+   "v4_s": 157.06,
+   "palabra": "en",
+   "v4_scribe": 157.06,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 160.32,
+   "v4_s": 157.14,
+   "palabra": "en (fin)",
+   "v4_scribe": 157.14,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 160.36,
+   "v4_s": 157.18,
+   "palabra": "Acapulco",
+   "v4_scribe": 157.18,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 160.96,
+   "v4_s": 157.78,
+   "palabra": "Acapulco (fin)",
+   "v4_scribe": 157.78,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 161.62,
+   "v4_s": 158.44,
+   "palabra": "mientras",
+   "v4_scribe": 158.44,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 161.94,
+   "v4_s": 158.76,
+   "palabra": "mientras (fin)",
+   "v4_scribe": 158.76,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 161.98,
+   "v4_s": 158.8,
+   "palabra": "esperaba",
+   "v4_scribe": 158.8,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 162.44,
+   "v4_s": 159.26,
+   "palabra": "esperaba (fin)",
+   "v4_scribe": 159.26,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 162.48,
+   "v4_s": 159.3,
+   "palabra": "el",
+   "v4_scribe": 159.3,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 162.56,
+   "v4_s": 159.38,
+   "palabra": "el (fin)",
+   "v4_scribe": 159.38,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 162.6,
+   "v4_s": 159.42,
+   "palabra": "barco",
+   "v4_scribe": 159.42,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 162.88,
+   "v4_s": 159.7,
+   "palabra": "barco (fin)",
+   "v4_scribe": 159.7,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 162.9,
+   "v4_s": 159.72,
+   "palabra": "al",
+   "v4_scribe": 159.72,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 162.98,
+   "v4_s": 159.8,
+   "palabra": "al (fin)",
+   "v4_scribe": 159.8,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 163.06,
+   "v4_s": 159.88,
+   "palabra": "Perú.",
+   "v4_scribe": 159.86,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 163.3,
+   "v4_s": 160.12,
+   "palabra": "Perú. (fin)",
+   "v4_scribe": 160.12,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 164.2,
+   "v4_s": 161.02,
+   "palabra": "¿Era",
+   "v4_scribe": 161.02,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 164.4,
+   "v4_s": 161.22,
+   "palabra": "¿Era (fin)",
+   "v4_scribe": 161.22,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 164.48,
+   "v4_s": 161.3,
+   "palabra": "corrupto?",
+   "v4_scribe": 161.3,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 164.98,
+   "v4_s": 161.8,
+   "palabra": "corrupto? (fin)",
+   "v4_scribe": 161.8,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 165.8,
+   "v4_s": 162.62,
+   "palabra": "No",
+   "v4_scribe": 162.62,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 165.88,
+   "v4_s": 162.7,
+   "palabra": "No (fin)",
+   "v4_scribe": 162.7,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 165.92,
+   "v4_s": 162.74,
+   "palabra": "alcanzó",
+   "v4_scribe": 162.74,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 166.28,
+   "v4_s": 163.1,
+   "palabra": "alcanzó (fin)",
+   "v4_scribe": 163.1,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 166.3,
+   "v4_s": 163.12,
+   "palabra": "a",
+   "v4_scribe": 163.12,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 166.34,
+   "v4_s": 163.16,
+   "palabra": "a (fin)",
+   "v4_scribe": 163.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 166.38,
+   "v4_s": 163.2,
+   "palabra": "gobernar,",
+   "v4_scribe": 163.2,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 166.86,
+   "v4_s": 163.68,
+   "palabra": "gobernar, (fin)",
+   "v4_scribe": 163.68,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 167.34,
+   "v4_s": 164.16,
+   "palabra": "así",
+   "v4_scribe": 164.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 167.56,
+   "v4_s": 164.38,
+   "palabra": "así (fin)",
+   "v4_scribe": 164.38,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 167.66,
+   "v4_s": 164.48,
+   "palabra": "que",
+   "v4_scribe": 164.48,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 167.92,
+   "v4_s": 164.74,
+   "palabra": "que (fin)",
+   "v4_scribe": 164.74,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 167.98,
+   "v4_s": 164.8,
+   "palabra": "no",
+   "v4_scribe": 164.8,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 168.08,
+   "v4_s": 164.9,
+   "palabra": "no (fin)",
+   "v4_scribe": 164.9,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 168.14,
+   "v4_s": 164.96,
+   "palabra": "se",
+   "v4_scribe": 164.96,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 168.22,
+   "v4_s": 165.04,
+   "palabra": "se (fin)",
+   "v4_scribe": 165.04,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 168.26,
+   "v4_s": 165.08,
+   "palabra": "le",
+   "v4_scribe": 165.08,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 168.34,
+   "v4_s": 165.16,
+   "palabra": "le (fin)",
+   "v4_scribe": 165.16,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 168.38,
+   "v4_s": 165.2,
+   "palabra": "conoce",
+   "v4_scribe": 165.2,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 168.74,
+   "v4_s": 165.56,
+   "palabra": "conoce (fin)",
+   "v4_scribe": 165.56,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 168.78,
+   "v4_s": 165.6,
+   "palabra": "ningún",
+   "v4_scribe": 165.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 169.06,
+   "v4_s": 165.88,
+   "palabra": "ningún (fin)",
+   "v4_scribe": 165.88,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 169.16,
+   "v4_s": 165.98,
+   "palabra": "robo.",
+   "v4_scribe": 165.96,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 169.42,
+   "v4_s": 166.24,
+   "palabra": "robo. (fin)",
+   "v4_scribe": 166.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 170.06,
+   "v4_s": 166.88,
+   "palabra": "Lo",
+   "v4_scribe": 166.88,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 170.14,
+   "v4_s": 166.96,
+   "palabra": "Lo (fin)",
+   "v4_scribe": 166.96,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 170.2,
+   "v4_s": 167.02,
+   "palabra": "único",
+   "v4_scribe": 167.02,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 170.46,
+   "v4_s": 167.28,
+   "palabra": "único (fin)",
+   "v4_scribe": 167.28,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 170.58,
+   "v4_s": 167.4,
+   "palabra": "seguro",
+   "v4_scribe": 167.4,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 171.02,
+   "v4_s": 167.84,
+   "palabra": "seguro (fin)",
+   "v4_scribe": 167.84,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 171.26,
+   "v4_s": 168.08,
+   "palabra": "es",
+   "v4_scribe": 168.08,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 171.38,
+   "v4_s": 168.2,
+   "palabra": "es (fin)",
+   "v4_scribe": 168.2,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 171.42,
+   "v4_s": 168.24,
+   "palabra": "lo",
+   "v4_scribe": 168.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 171.48,
+   "v4_s": 168.3,
+   "palabra": "lo (fin)",
+   "v4_scribe": 168.3,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 171.54,
+   "v4_s": 168.36,
+   "palabra": "que",
+   "v4_scribe": 168.36,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 171.66,
+   "v4_s": 168.48,
+   "palabra": "que (fin)",
+   "v4_scribe": 168.48,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 171.7,
+   "v4_s": 168.52,
+   "palabra": "pagó",
+   "v4_scribe": 168.52,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 172.0,
+   "v4_s": 168.82,
+   "palabra": "pagó (fin)",
+   "v4_scribe": 168.82,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 172.32,
+   "v4_s": 169.14,
+   "palabra": "y",
+   "v4_scribe": 169.14,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 172.36,
+   "v4_s": 169.18,
+   "palabra": "y (fin)",
+   "v4_scribe": 169.18,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 172.42,
+   "v4_s": 169.24,
+   "palabra": "el",
+   "v4_scribe": 169.24,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 172.5,
+   "v4_s": 169.32,
+   "palabra": "el (fin)",
+   "v4_scribe": 169.32,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 172.6,
+   "v4_s": 169.42,
+   "palabra": "título",
+   "v4_scribe": 169.42,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 172.94,
+   "v4_s": 169.76,
+   "palabra": "título (fin)",
+   "v4_scribe": 169.76,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 173.0,
+   "v4_s": 169.82,
+   "palabra": "que",
+   "v4_scribe": 169.82,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 173.08,
+   "v4_s": 169.9,
+   "palabra": "que (fin)",
+   "v4_scribe": 169.88,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 173.1,
+   "v4_s": 169.92,
+   "palabra": "le",
+   "v4_scribe": 169.92,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 173.2,
+   "v4_s": 170.02,
+   "palabra": "le (fin)",
+   "v4_scribe": 170.02,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 173.22,
+   "v4_s": 170.04,
+   "palabra": "dieron,",
+   "v4_scribe": 170.04,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 173.56,
+   "v4_s": 170.38,
+   "palabra": "dieron, (fin)",
+   "v4_scribe": 170.38,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 174.5,
+   "v4_s": 171.32,
+   "palabra": "por",
+   "v4_scribe": 171.32,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 174.6,
+   "v4_s": 171.42,
+   "palabra": "por (fin)",
+   "v4_scribe": 171.42,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 174.66,
+   "v4_s": 171.48,
+   "palabra": "tan",
+   "v4_scribe": 171.48,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 174.82,
+   "v4_s": 171.64,
+   "palabra": "tan (fin)",
+   "v4_scribe": 171.64,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 174.92,
+   "v4_s": 171.74,
+   "palabra": "solo",
+   "v4_scribe": 171.74,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 175.2,
+   "v4_s": 172.02,
+   "palabra": "solo (fin)",
+   "v4_scribe": 172.02,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 175.62,
+   "v4_s": 172.44,
+   "palabra": "250",
+   "v4_scribe": 172.44,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 176.46,
+   "v4_s": 173.28,
+   "palabra": "250 (fin)",
+   "v4_scribe": 173.28,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 176.5,
+   "v4_s": 173.32,
+   "palabra": "000",
+   "v4_scribe": 173.34,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 176.66,
+   "v4_s": 173.48,
+   "palabra": "000 (fin)",
+   "v4_scribe": 173.48,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 176.78,
+   "v4_s": 173.6,
+   "palabra": "pesos.",
+   "v4_scribe": 173.6,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 177.22,
+   "v4_s": 174.04,
+   "palabra": "pesos. (fin)",
+   "v4_scribe": 174.04,
+   "fuente": "desfase del montaje"
+  },
+  {
+   "v3_s": 179.304,
+   "v4_s": 176.144,
+   "palabra": "(fin del archivo, ffprobe)"
+  }
+ ]
+}
