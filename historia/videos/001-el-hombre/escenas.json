@@ -2185,6 +2185,19 @@
       "entra": "corte"
      },
      {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v13/cuadro-s03-hacienda-pucp.png",
+      "x": 970.67,
+      "y": 295.69,
+      "w": 1777.78,
+      "sombra": false,
+      "ventana": {
+       "desde": 4.967,
+       "pico": 5.467,
+       "hasta": 5.967
+      }
+     },
+     {
       "tipo": "caja",
       "x": 1440,
       "y": 330,
@@ -3434,6 +3447,32 @@
       "entra": "aparece",
       "dura": 0.35,
       "sale": 23.0
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v13/cuadro-s05-mar-almacen.png",
+      "x": 6458.77,
+      "y": 527.17,
+      "w": 1654.69,
+      "sombra": false,
+      "ventana": {
+       "desde": 21.617,
+       "pico": 21.967,
+       "hasta": 22.267
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v13/cuadro-s05-almacen-escritorio.png",
+      "x": 7745.68,
+      "y": 533.77,
+      "w": 1781.34,
+      "sombra": false,
+      "ventana": {
+       "desde": 21.833,
+       "pico": 22.133,
+       "hasta": 22.483
+      }
      }
     ],
     "camara": [

@@ -509,6 +509,20 @@ s05 = {"obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24}, "giro": 
        "sfx": [{"en": peo + 0.1, "nombre": "lapiz", "volumen": 0.35}, {"en": W(s, 6, "inflado") + 2.2, "nombre": "golpe", "volumen": 0.3}, {"en": tes + 0.2, "nombre": "hoja", "volumen": 0.3}],
        "rotulos": [rot(W(s, 6, "enriquecieran"), "tira", "DEUDA INFLADA · M. CUETO, PRÓLOGO, P. 18", 110, 110, hasta=tes - 0.2)]}
 
+# Cuadros intermedios (Gerson, 2026-12-12: «hay que inventarse frames intermedios… repetir esos pasos aumentando frames
+# intermedios»). Cada uno es la vista de la cámara en un cuadro del paneo, redibujada en fal.ai (nano-banana/edit) para que la
+# junta sea un solo lugar, y recortada a una franja alrededor de la junta (alfa con borde suave). Va en el mundo, sin
+# profundidad, donde la cámara miraba en ese cuadro (x, y = centro de la vista; w = 1920 / escala), y solo se ve en su
+# ventana. Las otras nueve vistas pedidas no cambiaron la junta o metieron errores (un segundo Sacré-Cœur): no se usan.
+def cuadro(src, t, cx, cy, ce, antes=0.45, despues=0.45):
+    return {"tipo": "imagen", "src": H + "v13/" + src, "x": round(cx, 2), "y": round(cy, 2), "w": round(1920 / ce, 2),
+            "sombra": False, "ventana": {"desde": round(t - antes, 3), "pico": round(t, 3), "hasta": round(t + despues, 3)}}
+# s03: la junta hacienda / PUCP (cuadro 164 = 1,067 s después de que arranca el carrusel); va debajo de las fichas
+s03["capas"].insert(5, cuadro("cuadro-s03-hacienda-pucp.png", sale + 1.0667, 970.67, 295.69, 1.08, 0.5, 0.5))
+# s05: mar → almacén (pilar de piedra) y almacén → escritorio (poste de madera), cuadros 659 y 664 del viaje a la mesa
+s05["capas"] += [cuadro("cuadro-s05-mar-almacen.png", luj - 0.0333, 6458.77, 527.17, 1.16034, 0.35, 0.3),
+                 cuadro("cuadro-s05-almacen-escritorio.png", luj + 0.1333, 7745.68, 533.77, 1.07784, 0.3, 0.35)]
+
 # ───────── s06 · París o Nueva York; la regresión (tramo de datos); la máxima autoridad ─────────
 s = "s06"
 ny, kl, reg = W(s, 2, "nueva york"), W(s, 3, "herbert"), V.f(s, 5)["desde"] - 0.25

@@ -65,6 +65,11 @@ const conClase = (c: C): boolean => c.tipo === 'texto' && !!c.clase && c.entra =
 const presencia = (t: number, c: C) => {
   const k = c.entra === 'corte' ? (t >= c.en ? 1 : 0) : tramo(t, c.en, c.dura, c.entra === 'cae' ? 'tenso' : c.peso);
   const s = c.sale === undefined ? 0 : tramo(t, c.sale, SALIDA, 'natural');
+  if (c.ventana) {
+    const v = c.ventana;
+    const kv = tramo(t, v.desde, v.pico - v.desde, 'natural') * (1 - tramo(t, v.pico, v.hasta - v.pico, 'natural'));
+    return { k: kv, s, visible: kv > 0.001 && s < 1 };
+  }
   return { k, s, visible: t >= c.en - 0.001 && s < 1 };
 };
 
@@ -235,7 +240,7 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
   if (c.flota) { dx += c.flota.amp * Math.sin(t * c.flota.vel * 2 * Math.PI + c.x * 0.01); dy += 0.4 * c.flota.amp * Math.sin(t * c.flota.vel * 1.3 * 2 * Math.PI); rot += c.flota.giro * Math.sin(t * c.flota.vel * 2 * Math.PI); }
   if (conClase(c) && c.clase === 'fecha') dx += (c.desde === 'der' ? 24 : -24) * (1 - tramo(t, c.en, ENTRADA.fecha, 'ligero'));
   if (conClase(c) && c.clase === 'cifra') dy += asienta(t, c.en + ENTRADA.cifra, 2, 18, 9);
-  const opac = c.opacidad * (conClase(c) ? 1 : c.entra === 'corte' ? k : clamp(k * 1.6)) * (1 - s);
+  const opac = c.opacidad * (conClase(c) ? 1 : c.entra === 'corte' || c.ventana ? k : clamp(k * 1.6)) * (1 - s);
   const fo = (c.foco ?? []).reduce((a: number, f: C) => Math.max(a, tramo(t, f.en, 0.35, 'natural') * (f.hasta === undefined ? 1 : 1 - tramo(t, f.hasta, 0.5, 'natural'))), 0);
   let nivel = 1;
   for (const a of c.apaga ?? []) nivel = mix(nivel, a.nivel, tramo(t, a.en, a.dura, 'natural'));

@@ -80,6 +80,12 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
     fija: z.boolean().default(false),
     en: z.number().default(0),
     sale: z.number().optional(),
+    /**
+     * Cuadro intermedio de un paneo (Gerson, 2026-12-12: «hay que inventarse frames intermedios»): la capa solo se ve
+     * entre `desde` y `hasta`, entera en `pico` y fundida a cada lado. Es la vista redibujada de ese instante del viaje, puesta
+     * donde la cámara mira en `pico`, para que las juntas de las imágenes no se vean en el paso.
+     */
+    ventana: z.object({ desde: z.number(), pico: z.number(), hasta: z.number() }).optional(),
     /** Cómo llega: aparece, cae (desde arriba, se asienta), entra de un lado, crece, o se escribe (tiza). */
     entra: z.enum(['aparece', 'cae', 'izq', 'der', 'abajo', 'arriba', 'crece', 'corte']).default('aparece'),
     dura: z.number().positive().default(0.6),

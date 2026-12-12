@@ -376,3 +376,24 @@ con el color igualado y fundidos de 6 cuadros a la entrada y 18 a la salida. El 
 Clip crudo en R2: `fal/kling-costa-piscina-prueba.mp4`. Renders para Gerson en `historia/out/prologo-costuras/kling-*.mp4`, fuera
 de git. **Decisión de Gerson (2026-12-12): descartado**, igual que Happy Wan: «no me gusta ninguno… vamos a trabajar con la forma
 tradicional, frame a frame». Se vuelve a los cuadros intermedios inventados en el mismo estilo, y ahora más numerosos.
+
+### Frame a frame con más cuadros intermedios (2026-12-12; Gerson: «Sí, las 12»)
+
+Kling y Happy Wan quedan descartados. Se vuelve a los pasos de v12 y se suman dos cosas:
+
+1. **Giro de cámara, sin créditos.** `giro` en la Mesa (s02, s03, s05, s06): mientras la cámara corre de lado, el mundo
+   se inclina en perspectiva hacia donde va, hasta 6°, según la velocidad del paneo. Al llegar vuelve a 0. Se suma al
+   obturador de 90°, que ya daba submuestras intermedias.
+2. **Cuadros intermedios redibujados.** Se sacaron 12 vistas limpias (sin grado, grano, viñeta ni rótulos), dos por
+   transición, en los cuadros donde la cámara lleva 1/3 y 2/3 del recorrido (en s03, en las juntas más duras del carrusel).
+   Se redibujaron con `nano-banana/edit`. Resultado honesto:
+   - 9 de 12 volvieron casi iguales al original: la junta seguía igual. Una (París) metió un segundo Sacré-Cœur.
+   - 5 reintentos, con la franja de la junta desenfocada para obligar a pintarla. Sirvieron dos: mar → almacén (un pilar
+     de piedra) y almacén → escritorio (un poste de madera). Los otros tres (Costa Verde → piscina y el cielo de
+     París → Nueva York) devolvieron la franja borrosa.
+   - Quedan **3 cuadros intermedios**, recortados a una franja alrededor de la junta con borde suave: hacienda → PUCP (s03),
+     mar → almacén y almacén → escritorio (s05). Están en `v13/` y se ven solo en su `ventana` (campo nuevo de la Mesa).
+     Los 17 resultados de fal están en R2, en `fal/intermedio-*.png`.
+   - Siguen pendientes: la junta Costa Verde → piscina (s02) y los bordes borrosos del cielo París → Nueva York (s06).
+
+Gasto por tarifa: 17 × $0,0398 ≈ $0,68. Acumulado del video, sin verificar contra el cargo de fal: **≈ $1,71 de $7**.

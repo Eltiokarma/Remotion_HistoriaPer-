@@ -7071,6 +7071,91 @@
       "bytes": 1921914,
       "subido": "2026-12-12"
     },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/intermedio-s02_256.png": {
+      "sha256": "2f24e67585dd4b4d4b336c0b9e7e1e947e7420db7291cd87a7df3bf78bd18870",
+      "bytes": 1870675,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/intermedio-s02_270-b.png": {
+      "sha256": "6e33eed1420cac814aa87389d7eaa6ee5a3228580ad7428c1b5aa46de4ad8b31",
+      "bytes": 1840711,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/intermedio-s02_270.png": {
+      "sha256": "d5921939240d5a65adf0b66d5c30d0f39af0101a4a63b7439bb6fcae7bd22cea",
+      "bytes": 1905807,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/intermedio-s02_411.png": {
+      "sha256": "b317c094584b08d815c5afd34fa10e4e64c1664c1c79089e4be333edffea790d",
+      "bytes": 1685322,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/intermedio-s02_416.png": {
+      "sha256": "865f42d616a11e66f5335a825eb11a5d5cacd33fa9d76ac75c1cf7f0425c9996",
+      "bytes": 1744076,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/intermedio-s03_164.png": {
+      "sha256": "98b551d1cda0c80a0016f48c566145dbdd16cd0494da1564518c125c3fc5f21f",
+      "bytes": 2225084,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/intermedio-s03_263.png": {
+      "sha256": "d73d295bc33fb998ed2401eb965e5989863fd861b41e992c0dc3f09dc344da15",
+      "bytes": 2165183,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/intermedio-s05_377.png": {
+      "sha256": "13adbf11ace0e1b1165cf9ad16d1eb584ac4ab768d2be17f5d700ecb9c34c12a",
+      "bytes": 1891942,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/intermedio-s05_382.png": {
+      "sha256": "481804133f763bb179fa414100a343a5386f01bcdbcc65925eafb74db564f95c",
+      "bytes": 1889727,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/intermedio-s05_659-b.png": {
+      "sha256": "fd7c76c3460c01141a90d2a23d7e336679d558ff597173fc9515dde485a92561",
+      "bytes": 1986156,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/intermedio-s05_659.png": {
+      "sha256": "f912209f28a49f94f17689800642583858eae579ead15a65a5e4ac0b1440ddcc",
+      "bytes": 1796783,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/intermedio-s05_664-b.png": {
+      "sha256": "9fff300bd5c01d6b17d781c7f5c3f2be06bc1291cab22734fe68c2775b0fd098",
+      "bytes": 1682179,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/intermedio-s05_664.png": {
+      "sha256": "252f97abae97da668a7a89698c3c8f5f094b0264050ae44c829d29a1674be805",
+      "bytes": 1688863,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/intermedio-s06_348-b.png": {
+      "sha256": "a430a8d502bf82c166a94739236ec72c77fd048a4e5afb571303faa46d08d509",
+      "bytes": 1374530,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/intermedio-s06_348.png": {
+      "sha256": "abb50dd7a87090ab246a730977e211c216dbaca69087876698430c8a809c56fd",
+      "bytes": 1561530,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/intermedio-s06_355-b.png": {
+      "sha256": "88e05c69a6a417102057ab70908bd6d73987ba3d02abb6768f7eaf437525bd27",
+      "bytes": 1444691,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/intermedio-s06_355.png": {
+      "sha256": "89f21f37ade5f88ea9855237c66a688dd2f8649569695cfcf77fa2f99cae4a2d",
+      "bytes": 1475724,
+      "subido": "2026-12-12"
+    },
     "public/videos/001-el-hombre/imagenes/higgsfield/fal/kling-costa-piscina-prueba.mp4": {
       "sha256": "69040db726dd5bd6edcf718ff2b53052df65adcb2be4898dc03608b5dec1398e",
       "bytes": 31627837,
@@ -7384,6 +7469,21 @@
     "public/videos/001-el-hombre/imagenes/higgsfield/v12/puente-costa-verde.png": {
       "sha256": "9f08f26e84f209bc63ab83c01e3ca2bd0315a8aea06277c00195e9278019898e",
       "bytes": 5970062,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v13/cuadro-s03-hacienda-pucp.png": {
+      "sha256": "c9d9f4e2bd1119d4c5a49f1d52328ec949e42cb4442a93fdb0a12d881da5c693",
+      "bytes": 4544157,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v13/cuadro-s05-almacen-escritorio.png": {
+      "sha256": "20a562e1ab51e6b3cd1b7024d07d679c7f19a1042d0f1464abcdc6b8d0aed39f",
+      "bytes": 3230304,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v13/cuadro-s05-mar-almacen.png": {
+      "sha256": "689ddb8ca947b1416e729f7adef39cdfb24a099977642c5f1caa097b3b86557d",
+      "bytes": 3842504,
       "subido": "2026-12-12"
     },
     "public/videos/001-el-hombre/imagenes/higgsfield/v9/lima-2000-transicion.mp4": {
