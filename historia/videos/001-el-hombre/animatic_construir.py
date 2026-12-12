@@ -793,20 +793,24 @@ for r_, i in enumerate(orden):
     viaje = 26 + 0.45 * dist + rnd.uniform(0, 14)
     grieta = 6 + 0.07 * dist
     parte = round(ROMPE + 0.06 * r_ + rnd.uniform(0, 0.1), 2)
-    g10.append(capa_mapa(DEPS[i]["src"], round(GRIETA, 2), dura=1.0, sale=round(APAGA_PERU + 0.025 * r_, 2), sale_dura=1.5,
-                         mueve=[{"en": round(GRIETA + 0.2, 2), "dura": round(parte - GRIETA - 0.2, 2), "x": round(960 + ux_ * grieta), "y": round(540 + uy_ * grieta), "peso": "natural"},
-                                {"en": parte, "dura": 1.9, "x": round(960 + ux_ * viaje), "y": round(540 + uy_ * viaje), "peso": "solemne"}]))
+    mv_ = [{"en": round(GRIETA + 0.2, 2), "dura": round(parte - GRIETA - 0.2, 2), "x": round(960 + ux_ * grieta), "y": round(540 + uy_ * grieta), "peso": "natural"},
+           {"en": parte, "dura": 1.9, "x": round(960 + ux_ * viaje), "y": round(540 + uy_ * viaje), "peso": "solemne"}]
+    sale_ = dict(sale=round(APAGA_PERU + 0.3 + 0.025 * r_, 2), sale_dura=1.5)
+    g10.append(capa_mapa(DEPS[i]["src"], round(GRIETA, 2), dura=1.0, mueve=mv_, **sale_))
+    # desde el 16 (Gerson): el Perú también enrojece, como las pérdidas de antes, mientras se aparta y se desvanece
+    g10.append(capa_mapa(DEPS[i]["src"].replace(".svg", "-roja.svg"), round(APAGA_PERU, 2), dura=0.6, mueve=mv_, **sale_))
 g10 += lab
 g10 += [txt("EL VIRREINATO DEL PERÚ", 1640, 190, 560, 0.5, 24, "papel", "mono", respaldo=True, sale=1.9),
         txt(["LA REPÚBLICA", "DESDE 1821"], 1640, 190, 560, 6.4, 24, "papel", "mono", respaldo=True, sale=7.8)]
 # el tarjetón del próximo episodio (los carteles finales, como en el Cierre): a la izquierda, centrado en el tercio
 VZ = 2.5
-g10 += [txt("PRÓXIMO", 560, 430, 500, VZ, 26, "ocre", "mono"),
-        {"tipo": "caja", "x": 560, "y": 462, "w": 170, "h": 2, "color": "ocre", "en": VZ + 0.1, "entra": "izq", "dura": 0.5},
-        txt("1758", 560, 545, 500, VZ + 0.2, 120, "papel", "titulo"),
-        txt("Huancavelica · La plata y el mercurio", 560, 640, 700, VZ + 0.4, 38, "papel", "libro")]
+# Gerson (2026-12-12): el título grande es el tema, «La plata y el mercurio»; abajo, el lugar y el año.
+g10 += [txt("PRÓXIMO", 560, 380, 500, VZ, 26, "ocre", "mono"),
+        {"tipo": "caja", "x": 560, "y": 412, "w": 170, "h": 2, "color": "ocre", "en": VZ + 0.1, "entra": "izq", "dura": 0.5},
+        txt(["La plata", "y el mercurio"], 560, 540, 760, VZ + 0.2, 96, "papel", "titulo"),
+        txt("Huancavelica · 1758", 560, 690, 700, VZ + 0.4, 38, "papel", "libro")]
 s10 = {"capas": g10, "camara": [], "fondo": "#1c1b19"}
-s10["riel"] = riel(1740, en=0.2, mueve=[(en_ - 0.1, 0.9, ano) for _, en_, ano, _, _ in PERDIDAS[1:]])
+# s10 sin riel (Gerson, 2026-12-12): el riel es para la explicación, no para el cierre; cada pérdida lleva su año en su cartel.
 
 # ───────── rótulos tipeados → riel y carteles (Gerson, 2026-12-12: «todo el video: usar el timeline y carteles en vez del
 # texto inferior tipeado a la izquierda», con alineacion-visual) ─────────

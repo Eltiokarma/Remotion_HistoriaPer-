@@ -142,6 +142,7 @@ def slug(n):
 departamentos = []
 for n, g in sorted(DEP.items()):
     svg(f"dep-{slug(n)}.svg", [pieza(g, OCRE)])
+    svg(f"dep-{slug(n)}-roja.svg", [pieza(g, PERDIDA)])  # desde el 16, el Perú también se vuelve pérdida
     a, b, c, d = g.bounds
     (x0, y0), (x1, y1) = pxy(a, d), pxy(c, b)
     cx, cy = pxy(g.centroid.x, g.centroid.y)

@@ -7676,9 +7676,19 @@
       "bytes": 1982,
       "subido": "2026-12-12"
     },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-amazonas-roja.svg": {
+      "sha256": "80b291fd513badc36ef97d9899d211a04f63884c78e09f4557c80f0333a446a5",
+      "bytes": 2469,
+      "subido": "2026-12-12"
+    },
     "public/videos/001-el-hombre/imagenes/mapa/dep-amazonas.svg": {
       "sha256": "f9ea693396ebf60d895605b5a109750768223cd24f33af29e3e1d25a05a0e1ef",
       "bytes": 2469,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-ancash-roja.svg": {
+      "sha256": "dc4a6be2f1bed1211e4b53049d877eff5f16c42588acf627c85ae0c37b003e75",
+      "bytes": 1941,
       "subido": "2026-12-12"
     },
     "public/videos/001-el-hombre/imagenes/mapa/dep-ancash.svg": {
@@ -7686,9 +7696,19 @@
       "bytes": 1941,
       "subido": "2026-12-12"
     },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-apurimac-roja.svg": {
+      "sha256": "4330398e919707ea28e881ba2d3ffe60fe658af0578db5076bb7d4bf087bcf72",
+      "bytes": 1501,
+      "subido": "2026-12-12"
+    },
     "public/videos/001-el-hombre/imagenes/mapa/dep-apurimac.svg": {
       "sha256": "db45a3015f4307f088bb6cc7012727a214bf934146bb332c8171ab51f4fa8aed",
       "bytes": 1501,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-arequipa-roja.svg": {
+      "sha256": "e032a78c531ca7a1ec5f9a8d6237c35303f9ecf7772428170e25bc69876b1e6c",
+      "bytes": 3035,
       "subido": "2026-12-12"
     },
     "public/videos/001-el-hombre/imagenes/mapa/dep-arequipa.svg": {
@@ -7696,9 +7716,19 @@
       "bytes": 3035,
       "subido": "2026-12-12"
     },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-ayacucho-roja.svg": {
+      "sha256": "937eea1f38e406bf785e194d4fe8621c71daef94aa773668abd2c5e21dc61ae5",
+      "bytes": 3412,
+      "subido": "2026-12-12"
+    },
     "public/videos/001-el-hombre/imagenes/mapa/dep-ayacucho.svg": {
       "sha256": "fb926dc7ef3a8ed19d827043afb48af2e65ce9e6406e06fc8c2eb23c0bea16df",
       "bytes": 3412,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-cajamarca-roja.svg": {
+      "sha256": "33bc10422f2b643f3dfdc6ec6ec4208e05f106b20be902280f5d48957d1367d1",
+      "bytes": 2897,
       "subido": "2026-12-12"
     },
     "public/videos/001-el-hombre/imagenes/mapa/dep-cajamarca.svg": {
@@ -7706,9 +7736,19 @@
       "bytes": 2897,
       "subido": "2026-12-12"
     },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-cusco-roja.svg": {
+      "sha256": "e869ac27cc0d33d1faad13ffd4d5be3492252b8e9fc465744037719332d4b429",
+      "bytes": 3932,
+      "subido": "2026-12-12"
+    },
     "public/videos/001-el-hombre/imagenes/mapa/dep-cusco.svg": {
       "sha256": "34def8c3554df0a552cb023b32f4841f3016783d2da841ebcc985b22b9650a72",
       "bytes": 3932,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-huancavelica-roja.svg": {
+      "sha256": "71cd6232e3dd62efc69d15597ac3fa96408dc5cef17d4179a71bb092842d17d5",
+      "bytes": 2138,
       "subido": "2026-12-12"
     },
     "public/videos/001-el-hombre/imagenes/mapa/dep-huancavelica.svg": {
@@ -7716,9 +7756,19 @@
       "bytes": 2138,
       "subido": "2026-12-12"
     },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-huanuco-roja.svg": {
+      "sha256": "5e2f436c9e49030e2b7d3e5d7d1927a4a425956498d01f0279481a4aef9b01e6",
+      "bytes": 2242,
+      "subido": "2026-12-12"
+    },
     "public/videos/001-el-hombre/imagenes/mapa/dep-huanuco.svg": {
       "sha256": "a853c8e50afda7a5edc9bc4c877fba8ff1039b1998103fa25e0928505154a4eb",
       "bytes": 2242,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-ica-roja.svg": {
+      "sha256": "86da6e807313f980600e6a64e47f31e80f2519994798de606a1a33fa8e4b1683",
+      "bytes": 1982,
       "subido": "2026-12-12"
     },
     "public/videos/001-el-hombre/imagenes/mapa/dep-ica.svg": {
@@ -7726,9 +7776,19 @@
       "bytes": 1982,
       "subido": "2026-12-12"
     },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-junin-roja.svg": {
+      "sha256": "32bb1ef8f290e7a319f14a5fcd7e91e3277957509d651e32bdf734a5cc2f2844",
+      "bytes": 2177,
+      "subido": "2026-12-12"
+    },
     "public/videos/001-el-hombre/imagenes/mapa/dep-junin.svg": {
       "sha256": "f36f96862dbbdf43e7213ff85d447e442bf5ae167a34cfe43e820e6b66f82e36",
       "bytes": 2177,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-la-libertad-roja.svg": {
+      "sha256": "50316f3c06b622fc3f3e78d53ab1e0d963cec9a78b656d0cc8362d716324af3d",
+      "bytes": 2662,
       "subido": "2026-12-12"
     },
     "public/videos/001-el-hombre/imagenes/mapa/dep-la-libertad.svg": {
@@ -7736,9 +7796,19 @@
       "bytes": 2662,
       "subido": "2026-12-12"
     },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-lambayeque-roja.svg": {
+      "sha256": "cfcebc66f193df249a94199b7b79c07157286494004778e2bb5b73c02e156915",
+      "bytes": 1271,
+      "subido": "2026-12-12"
+    },
     "public/videos/001-el-hombre/imagenes/mapa/dep-lambayeque.svg": {
       "sha256": "5075d76b768ea21aa34492e692ad914e0e47764af2f13981842f48fa9e035526",
       "bytes": 1271,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-lima-roja.svg": {
+      "sha256": "85a135bfc34ac295f91c76aea92b3f9fcb1d377c9130f675fe9438d278ef59c3",
+      "bytes": 2266,
       "subido": "2026-12-12"
     },
     "public/videos/001-el-hombre/imagenes/mapa/dep-lima.svg": {
@@ -7746,9 +7816,19 @@
       "bytes": 2266,
       "subido": "2026-12-12"
     },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-loreto-roja.svg": {
+      "sha256": "471fe5541a08152b65573f8b4aec269ae08925d76b7391261fd10f691aa54830",
+      "bytes": 7657,
+      "subido": "2026-12-12"
+    },
     "public/videos/001-el-hombre/imagenes/mapa/dep-loreto.svg": {
       "sha256": "ba1a6457adb6e93ef96ffb0da605bceac0153c3ef4d49852c5643d3b009e396a",
       "bytes": 7657,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-madre-de-dios-roja.svg": {
+      "sha256": "adb8e13ebef57546a77e19ff032f336cfa79f0f18b7f613de5bc6bbf9039bf00",
+      "bytes": 2021,
       "subido": "2026-12-12"
     },
     "public/videos/001-el-hombre/imagenes/mapa/dep-madre-de-dios.svg": {
@@ -7756,9 +7836,19 @@
       "bytes": 2021,
       "subido": "2026-12-12"
     },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-moquegua-roja.svg": {
+      "sha256": "9c2b4ffb00a5545249723ce14002aad8c628f6bae023326988a1b71ba791d36c",
+      "bytes": 1592,
+      "subido": "2026-12-12"
+    },
     "public/videos/001-el-hombre/imagenes/mapa/dep-moquegua.svg": {
       "sha256": "6e25d7cc675630cda1d4b010b7ad4f42a7871419b0ec25c5ea443de706713aec",
       "bytes": 1592,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-pasco-roja.svg": {
+      "sha256": "5fd3d96f74c6a9b593e46202232b1943361935d3cf0b2f17d0bbc9c8a1fc5fb6",
+      "bytes": 1332,
       "subido": "2026-12-12"
     },
     "public/videos/001-el-hombre/imagenes/mapa/dep-pasco.svg": {
@@ -7766,9 +7856,19 @@
       "bytes": 1332,
       "subido": "2026-12-12"
     },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-piura-roja.svg": {
+      "sha256": "927b9b9c3c668ae538d8e67e36575549e8e264da6466997aae816d5911a79a06",
+      "bytes": 1907,
+      "subido": "2026-12-12"
+    },
     "public/videos/001-el-hombre/imagenes/mapa/dep-piura.svg": {
       "sha256": "cefddfe46858bcfa984c117a9bb94997968ff4f81134baad223c303a42eb400b",
       "bytes": 1907,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-puno-roja.svg": {
+      "sha256": "25c063e179cc18985d862107641d4ed595736f685a483e3a99afd1852a070706",
+      "bytes": 3100,
       "subido": "2026-12-12"
     },
     "public/videos/001-el-hombre/imagenes/mapa/dep-puno.svg": {
@@ -7776,9 +7876,19 @@
       "bytes": 3100,
       "subido": "2026-12-12"
     },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-san-martin-roja.svg": {
+      "sha256": "a0060c833a3326af6f53813e4b420932a37d330153773aada2efa944d68294b0",
+      "bytes": 2307,
+      "subido": "2026-12-12"
+    },
     "public/videos/001-el-hombre/imagenes/mapa/dep-san-martin.svg": {
       "sha256": "969105dd37a31a0fd049238bbd410a76e35b1dd713750ab49a4f31bd03d5f212",
       "bytes": 2307,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-tacna-roja.svg": {
+      "sha256": "b96a6a13b91c51e7d6d0fe7299bdc3e7a7d0be637f4b59d05dd37ffa7c172b01",
+      "bytes": 1449,
       "subido": "2026-12-12"
     },
     "public/videos/001-el-hombre/imagenes/mapa/dep-tacna.svg": {
@@ -7786,9 +7896,19 @@
       "bytes": 1449,
       "subido": "2026-12-12"
     },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-tumbes-roja.svg": {
+      "sha256": "d51502b1009e2f3b1444cfd66c80fbf6273e102228765931972cdf7343677aea",
+      "bytes": 1103,
+      "subido": "2026-12-12"
+    },
     "public/videos/001-el-hombre/imagenes/mapa/dep-tumbes.svg": {
       "sha256": "de6451b1af7572eced87012b911cee42dbfa2ffe6c1e93e67b64c4124b89108a",
       "bytes": 1103,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/mapa/dep-ucayali-roja.svg": {
+      "sha256": "2688becf468786e4ae3a5c710153d21b4ed384c4e698a4806e885f799c0f3708",
+      "bytes": 4738,
       "subido": "2026-12-12"
     },
     "public/videos/001-el-hombre/imagenes/mapa/dep-ucayali.svg": {

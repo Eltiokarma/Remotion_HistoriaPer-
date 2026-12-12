@@ -7183,8 +7183,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.0,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7200,7 +7198,38 @@
         "y": 600,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.3,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-tacna-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 2.49,
+        "x": 967,
+        "y": 551,
+        "peso": "natural"
+       },
+       {
+        "en": 15.09,
+        "dura": 1.9,
+        "x": 1001,
+        "y": 600,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.3,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7212,8 +7241,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.02,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7229,7 +7256,38 @@
         "y": 480,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.32,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-tumbes-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 2.52,
+        "x": 952,
+        "y": 530,
+        "peso": "natural"
+       },
+       {
+        "en": 15.12,
+        "dura": 1.9,
+        "x": 913,
+        "y": 480,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.32,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7241,8 +7299,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.05,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7258,7 +7314,38 @@
         "y": 599,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.35,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-moquegua-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 2.56,
+        "x": 967,
+        "y": 550,
+        "peso": "natural"
+       },
+       {
+        "en": 15.16,
+        "dura": 1.9,
+        "x": 1000,
+        "y": 599,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.35,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7270,8 +7357,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.07,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7287,7 +7372,38 @@
         "y": 490,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.38,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-piura-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 2.59,
+        "x": 952,
+        "y": 531,
+        "peso": "natural"
+       },
+       {
+        "en": 15.19,
+        "dura": 1.9,
+        "x": 913,
+        "y": 490,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.38,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7299,8 +7415,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.1,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7316,7 +7430,38 @@
         "y": 582,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.4,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-puno-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 2.73,
+        "x": 969,
+        "y": 547,
+        "peso": "natural"
+       },
+       {
+        "en": 15.33,
+        "dura": 1.9,
+        "x": 1009,
+        "y": 582,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.4,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7328,8 +7473,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.12,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7345,7 +7488,38 @@
         "y": 474,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.43,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-loreto-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 2.75,
+        "x": 961,
+        "y": 529,
+        "peso": "natural"
+       },
+       {
+        "en": 15.35,
+        "dura": 1.9,
+        "x": 967,
+        "y": 474,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.43,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7357,8 +7531,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.15,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7374,7 +7546,38 @@
         "y": 492,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.45,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-lambayeque-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 2.84,
+        "x": 952,
+        "y": 533,
+        "peso": "natural"
+       },
+       {
+        "en": 15.44,
+        "dura": 1.9,
+        "x": 907,
+        "y": 492,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.45,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7386,8 +7589,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.18,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7403,7 +7604,38 @@
         "y": 480,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.48,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-amazonas-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 2.89,
+        "x": 955,
+        "y": 530,
+        "peso": "natural"
+       },
+       {
+        "en": 15.49,
+        "dura": 1.9,
+        "x": 929,
+        "y": 480,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.48,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7415,8 +7647,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.2,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7432,7 +7662,38 @@
         "y": 591,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.5,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-arequipa-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 2.9,
+        "x": 965,
+        "y": 550,
+        "peso": "natural"
+       },
+       {
+        "en": 15.5,
+        "dura": 1.9,
+        "x": 986,
+        "y": 591,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.5,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7444,8 +7705,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.23,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7461,7 +7720,38 @@
         "y": 499,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.53,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-cajamarca-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 3.02,
+        "x": 953,
+        "y": 532,
+        "peso": "natural"
+       },
+       {
+        "en": 15.62,
+        "dura": 1.9,
+        "x": 925,
+        "y": 499,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.53,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7473,8 +7763,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.25,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7490,7 +7778,38 @@
         "y": 557,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.55,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-madre-de-dios-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 3.01,
+        "x": 969,
+        "y": 543,
+        "peso": "natural"
+       },
+       {
+        "en": 15.61,
+        "dura": 1.9,
+        "x": 1018,
+        "y": 557,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.55,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7502,8 +7821,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.27,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7519,7 +7836,38 @@
         "y": 591,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.57,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-apurimac-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 3.15,
+        "x": 965,
+        "y": 548,
+        "peso": "natural"
+       },
+       {
+        "en": 15.75,
+        "dura": 1.9,
+        "x": 993,
+        "y": 591,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.57,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7531,8 +7879,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.3,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7548,7 +7894,38 @@
         "y": 502,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.6,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-la-libertad-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 3.17,
+        "x": 953,
+        "y": 534,
+        "peso": "natural"
+       },
+       {
+        "en": 15.77,
+        "dura": 1.9,
+        "x": 917,
+        "y": 502,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.6,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7560,8 +7937,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.32,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7577,7 +7952,38 @@
         "y": 576,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.62,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-cusco-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 3.25,
+        "x": 967,
+        "y": 546,
+        "peso": "natural"
+       },
+       {
+        "en": 15.85,
+        "dura": 1.9,
+        "x": 1002,
+        "y": 576,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.62,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7589,8 +7995,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.35,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7606,7 +8010,38 @@
         "y": 486,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.65,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-san-martin-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 3.29,
+        "x": 957,
+        "y": 532,
+        "peso": "natural"
+       },
+       {
+        "en": 15.89,
+        "dura": 1.9,
+        "x": 938,
+        "y": 486,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.65,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7618,8 +8053,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.38,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7635,7 +8068,38 @@
         "y": 589,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.68,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-ayacucho-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 3.33,
+        "x": 963,
+        "y": 549,
+        "peso": "natural"
+       },
+       {
+        "en": 15.93,
+        "dura": 1.9,
+        "x": 975,
+        "y": 589,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.68,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7647,8 +8111,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.4,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7664,7 +8126,38 @@
         "y": 597,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.7,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-ica-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 3.42,
+        "x": 959,
+        "y": 549,
+        "peso": "natural"
+       },
+       {
+        "en": 16.02,
+        "dura": 1.9,
+        "x": 954,
+        "y": 597,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.7,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7676,8 +8169,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.43,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7693,7 +8184,38 @@
         "y": 520,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.73,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-ancash-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 3.5,
+        "x": 953,
+        "y": 536,
+        "peso": "natural"
+       },
+       {
+        "en": 16.1,
+        "dura": 1.9,
+        "x": 920,
+        "y": 520,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.73,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7705,8 +8227,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.45,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7722,7 +8242,38 @@
         "y": 582,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.75,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-huancavelica-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 3.53,
+        "x": 961,
+        "y": 548,
+        "peso": "natural"
+       },
+       {
+        "en": 16.13,
+        "dura": 1.9,
+        "x": 964,
+        "y": 582,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.75,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7734,8 +8285,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.48,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7751,7 +8300,38 @@
         "y": 515,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.78,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-ucayali-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 3.58,
+        "x": 967,
+        "y": 536,
+        "peso": "natural"
+       },
+       {
+        "en": 16.18,
+        "dura": 1.9,
+        "x": 1002,
+        "y": 515,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.78,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7763,8 +8343,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.5,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7780,7 +8358,38 @@
         "y": 570,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.8,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-lima-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 3.68,
+        "x": 954,
+        "y": 545,
+        "peso": "natural"
+       },
+       {
+        "en": 16.28,
+        "dura": 1.9,
+        "x": 925,
+        "y": 570,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.8,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7792,8 +8401,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.52,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7809,7 +8416,38 @@
         "y": 508,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.82,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-huanuco-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 3.74,
+        "x": 956,
+        "y": 534,
+        "peso": "natural"
+       },
+       {
+        "en": 16.34,
+        "dura": 1.9,
+        "x": 937,
+        "y": 508,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.82,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7821,8 +8459,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.55,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7838,7 +8474,38 @@
         "y": 581,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.85,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-junin-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 3.81,
+        "x": 962,
+        "y": 546,
+        "peso": "natural"
+       },
+       {
+        "en": 16.41,
+        "dura": 1.9,
+        "x": 973,
+        "y": 581,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.85,
+      "sale_dura": 1.5
      },
      {
       "tipo": "imagen",
@@ -7850,8 +8517,6 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 1.0,
-      "sale": 16.57,
-      "sale_dura": 1.5,
       "mueve": [
        {
         "en": 12.6,
@@ -7867,7 +8532,38 @@
         "y": 512,
         "peso": "solemne"
        }
-      ]
+      ],
+      "sale": 16.88,
+      "sale_dura": 1.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/mapa/dep-pasco-roja.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 16.0,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.6,
+      "mueve": [
+       {
+        "en": 12.6,
+        "dura": 3.79,
+        "x": 957,
+        "y": 535,
+        "peso": "natural"
+       },
+       {
+        "en": 16.39,
+        "dura": 1.9,
+        "x": 942,
+        "y": 512,
+        "peso": "solemne"
+       }
+      ],
+      "sale": 16.88,
+      "sale_dura": 1.5
      },
      {
       "tipo": "texto",
@@ -8014,7 +8710,7 @@
       "tipo": "texto",
       "texto": "PRÓXIMO",
       "x": 560,
-      "y": 430,
+      "y": 380,
       "w": 500,
       "en": 2.5,
       "size": 26,
@@ -8024,7 +8720,7 @@
      {
       "tipo": "caja",
       "x": 560,
-      "y": 462,
+      "y": 412,
       "w": 170,
       "h": 2,
       "color": "ocre",
@@ -8034,20 +8730,23 @@
      },
      {
       "tipo": "texto",
-      "texto": "1758",
+      "texto": [
+       "La plata",
+       "y el mercurio"
+      ],
       "x": 560,
-      "y": 545,
-      "w": 500,
+      "y": 540,
+      "w": 760,
       "en": 2.7,
-      "size": 120,
+      "size": 96,
       "color": "papel",
       "fuente": "titulo"
      },
      {
       "tipo": "texto",
-      "texto": "Huancavelica · La plata y el mercurio",
+      "texto": "Huancavelica · 1758",
       "x": 560,
-      "y": 640,
+      "y": 690,
       "w": 700,
       "en": 2.9,
       "size": 38,
@@ -8056,193 +8755,7 @@
      }
     ],
     "camara": [],
-    "fondo": "#1c1b19",
-    "riel": {
-     "linea": {
-      "desde": 1740,
-      "hasta": 2015,
-      "px_por_ano": 100,
-      "tramos": [
-       {
-        "id": "t1",
-        "desde": 1750,
-        "hasta": 1820,
-        "titulo": "I · La plata y el mercurio"
-       },
-       {
-        "id": "t2",
-        "desde": 1821,
-        "hasta": 1849,
-        "titulo": "II · El botín de la independencia"
-       },
-       {
-        "id": "t3",
-        "desde": 1849,
-        "hasta": 1859,
-        "titulo": "III · El guano"
-       },
-       {
-        "id": "t4",
-        "desde": 1860,
-        "hasta": 1879,
-        "titulo": "IV · El guano monopolizado y las obras"
-       },
-       {
-        "id": "t5",
-        "desde": 1879,
-        "hasta": 1884,
-        "titulo": "V · La guerra perdida"
-       },
-       {
-        "id": "t6",
-        "desde": 1884,
-        "hasta": 1895,
-        "titulo": "VI · Los ferrocarriles por la deuda"
-       },
-       {
-        "id": "t7",
-        "desde": 1895,
-        "hasta": 1931,
-        "titulo": "VII · Los empréstitos de la modernización"
-       },
-       {
-        "id": "t8",
-        "desde": 1931,
-        "hasta": 1963,
-        "titulo": "VIII · Los pactos secretos"
-       },
-       {
-        "id": "t9",
-        "desde": 1963,
-        "hasta": 1990,
-        "titulo": "IX · El contrabando y las empresas del Estado"
-       },
-       {
-        "id": "t10",
-        "desde": 1990,
-        "hasta": 2000,
-        "titulo": "X · El Estado capturado"
-       },
-       {
-        "id": "ep",
-        "desde": 2000,
-        "hasta": 2012,
-        "titulo": "Epílogo"
-       }
-      ],
-      "hitos": [
-       {
-        "id": "h-cuenta",
-        "fecha": "1820",
-        "hasta": 2000,
-        "carril": "arriba",
-        "piezas": [],
-        "ancla_voz": "Desde mil ochocientos veinte",
-        "fuente": "Q., apéndice, p. 554",
-        "rotulo": "LA CUENTA · 1820–2000"
-       },
-       {
-        "id": "h-colonia",
-        "fecha": "1750",
-        "hasta": 1820,
-        "carril": "arriba",
-        "piezas": [],
-        "ancla_voz": "viene desde la colonia",
-        "fuente": "Q., cap. 1",
-        "rotulo": "COLONIA"
-       },
-       {
-        "id": "h-ny",
-        "fecha": "2012",
-        "hasta": null,
-        "carril": "abajo",
-        "piezas": [],
-        "ancla_voz": "Nueva York",
-        "fuente": "Q., prólogo, p. 21; nota de los editores",
-        "rotulo": "NUEVA YORK"
-       },
-       {
-        "id": "h-muere",
-        "fecha": "2013-01",
-        "hasta": null,
-        "carril": "abajo",
-        "piezas": [],
-        "ancla_voz": "Murió en enero de dos mil trece",
-        "fuente": "Histórica XXXVII.1, p. 158",
-        "rotulo": "ENERO DE 2013"
-       },
-       {
-        "id": "h-libro",
-        "fecha": "2013-05",
-        "hasta": null,
-        "carril": "abajo",
-        "piezas": [],
-        "ancla_voz": "El libro salió en mayo",
-        "fuente": "créditos: «Primera edición: Lima, mayo de 2013»",
-        "rotulo": "MAYO DE 2013"
-       },
-       {
-        "id": "h-nace",
-        "fecha": "1956",
-        "hasta": null,
-        "carril": "abajo",
-        "piezas": [],
-        "ancla_voz": "Nació en Lima, en mil novecientos cincuenta y seis",
-        "fuente": "Q., prólogo, p. 15",
-        "rotulo": "LIMA · 1956"
-       }
-      ]
-     },
-     "en": 0.2,
-     "cursor": {
-      "ano": 1740,
-      "mueve": [
-       {
-        "en": 3.3,
-        "dura": 0.9,
-        "ano": 1776,
-        "peso": "solemne"
-       },
-       {
-        "en": 4.9,
-        "dura": 0.9,
-        "ano": 1798,
-        "peso": "solemne"
-       },
-       {
-        "en": 7.5,
-        "dura": 0.9,
-        "ano": 1883,
-        "peso": "solemne"
-       },
-       {
-        "en": 8.9,
-        "dura": 0.9,
-        "ano": 1909,
-        "peso": "solemne"
-       },
-       {
-        "en": 10.3,
-        "dura": 0.9,
-        "ano": 1922,
-        "peso": "solemne"
-       },
-       {
-        "en": 11.7,
-        "dura": 0.9,
-        "ano": 1929,
-        "peso": "solemne"
-       }
-      ]
-     },
-     "rotulos": [],
-     "memoria": {
-      "marcas": [],
-      "cuentas": []
-     },
-     "tenue": [],
-     "oculto": []
-    }
+    "fondo": "#1c1b19"
    },
    "audio": {
     "musica": {
