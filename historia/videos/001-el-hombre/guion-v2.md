@@ -370,13 +370,13 @@ Es el puente al Ep. 1. «Intentó limpiarla. Y perdió.» viene del 000 (ESC 10)
 **Cambio:** de «vamos a leerlo» a «el libro empieza con un honesto que pierde».
 
 **VO:**
-El libro empieza en Huancavelica, en mil setecientos cincuenta y ocho. [PAUSA 0,6s] Ahí estaba la única mina importante de mercurio de América, un metal fundamental para refinar la plata. [PAUSA 1s] Ese año llega a gobernar la provincia un marino español, Antonio de Ulloa. [PAUSA 1s] Intentó limpiarla. [PAUSA 0,5s] Y perdió. [PAUSA 2s]
+El libro empieza en Huancavelica, en mil setecientos cincuenta y ocho. [PAUSA 0,6s] Ahí estaba la única mina importante de mercurio de América, un metal fundamental para refinar la plata. [PAUSA 1s] Ese año llega a gobernar la provincia un marino español, Antonio de Ulloa. [PAUSA 1s] Intentó acabar con la corrupción. [PAUSA 0,5s] Y perdió. [PAUSA 2s]
 
 **Imagen:**
 - «Huancavelica»: un perfil de cordillera y un punto rojo que baja hasta el pueblo (`pesado`; el motivo es llegar al lugar). Ficha `HUANCAVELICA · NOVIEMBRE DE 1758 · ≈ 3600 M S. N. M.`.
 - «mercurio… la plata»: una gota de mercurio, con temblor de líquido, que se vuelve una barra de plata (`natural`).
 - «Antonio de Ulloa»: su ficha, `ANTONIO DE ULLOA · CAPITÁN DE NAVÍO · GOBERNADOR DE HUANCAVELICA, 1758–1764`. El medallón se redibuja a mano, en vector, desde un retrato de dominio público, y si no hay, va una silueta [VERIFICAR]. Nunca una cara generada con IA, tampoco a partir del retrato.
-- «Intentó limpiarla.»: la mina en grabado, quieta.
+- «Intentó acabar con la corrupción.» (antes «Intentó limpiarla.»; Gerson, 2026-12-12): la mina en grabado, quieta.
 - «Y perdió.»: corte a negro de 10 cuadros. Lo pide el diagnóstico (§8: no se pierde).
 
 **Sonido:** viento de altura; la gota; en «Y perdió», todo se corta con el negro.

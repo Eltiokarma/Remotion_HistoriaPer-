@@ -5305,7 +5305,7 @@
    "id": "s09",
    "seccion": "Huancavelica, 1758",
    "componente": "Mesa",
-   "duracion_s": 19.69,
+   "duracion_s": 20.57,
    "cola_s": 0.6,
    "intensidad": 4,
    "cambio": "de «vamos a leerlo» a «el libro empieza con un honesto que pierde»",
@@ -5384,7 +5384,7 @@
         "dura": 0.01
        },
        {
-        "en": 18.71,
+        "en": 19.59,
         "nivel": 0.55,
         "dura": 1.0
        }

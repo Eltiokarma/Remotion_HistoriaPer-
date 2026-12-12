@@ -579,7 +579,7 @@
   ]
  },
  "s09": {
-  "duracion": 19.69,
+  "duracion": 20.57,
   "frases": [
    {
     "texto": "El libro empieza en Huancavelica, en mil setecientos cincuenta y ocho.",
@@ -600,15 +600,15 @@
     "cubre": 1.0
    },
    {
-    "texto": "Intentó limpiarla.",
+    "texto": "Intentó acabar con la corrupción.",
     "desde": 16.98,
-    "hasta": 17.94,
+    "hasta": 18.82,
     "cubre": 1.0
    },
    {
     "texto": "Y perdió.",
-    "desde": 18.72,
-    "hasta": 19.2,
+    "desde": 19.6,
+    "hasta": 20.08,
     "cubre": 1.0
    }
   ]
