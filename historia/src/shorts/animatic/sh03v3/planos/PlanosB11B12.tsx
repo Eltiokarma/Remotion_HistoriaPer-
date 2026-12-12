@@ -495,7 +495,7 @@ export const PlanosB11B12: React.FC<{ f: number }> = ({ f }) => {
 
 /* ═════════════════════ sonido de 150–179,3 s ═════════════════════ */
 /**
- * Música propia del tramo (en el árbol, la música temporal baja a −60 dB en el cuadro 2620: después de los 87 s no suena nada).
+ * Música propia del tramo (en el árbol, la pista TEMPORAL del hueco, `HUECO` en ArbolSh03, se cruza con la cama al entrar).
  * - Cama: 001/s06-puente (re menor, quieta; −18,5 LUFS en sus primeros 12 s), a −19,5 dB → ≈ −38 LUFS, 22 dB bajo la voz.
  * - El tema del canal (001/s07-tema, re menor; el tema «solo al final», §1.3) entra en «mientras esperaba» y su último ataque
  *   (15,42 s de la pista, medido) cae en «pesos» (176,78 s, cuadro 5303): la cadencia del guion. Bajo la voz a −24 dB (≈ −38
@@ -514,9 +514,12 @@ const FIN_VOZ_4 = v4DeV3(BR.finVoz);
 const FIN_4 = DURACION_V4;
 export const SonidoB11B12: React.FC = () => (
   <>
-    <Sequence from={CAMA_4} durationInFrames={TEMA_4 + 60 - CAMA_4} layout="none" name="música b11b12 · cama">
+    {/* auditoría de sonido V4 (2026-12-12): la cama se iba en TEMA_4+6…+60 y el tema abre callado (−18 LUFS sus primeros 3 s, −13
+        desde el segundo 3,0 de la pista, medido): la música caía 5 dB (−37 → −42 LUFS momentáneo) justo en la pausa de 160,1–161,0 s.
+        Ahora la cama se sostiene hasta que el tema se llena (TEMA_4+84 = 2,8 s) y se va en 36 cuadros. Las dos son de re menor. */}
+    <Sequence from={CAMA_4} durationInFrames={TEMA_4 + 120 - CAMA_4} layout="none" name="música b11b12 · cama">
       <Audio src={staticFile(CAMA)} trimBefore={14}
-        volume={(f) => db(interpolate(f, [0, 18, TEMA_4 + 6 - CAMA_4, TEMA_4 + 60 - CAMA_4], [-60, -19.5, -19.5, -60], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }))} />
+        volume={(f) => db(interpolate(f, [0, 18, TEMA_4 + 84 - CAMA_4, TEMA_4 + 120 - CAMA_4], [-60, -19.5, -19.5, -60], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }))} />
     </Sequence>
     <Sequence from={TEMA_4} durationInFrames={FIN_4 - TEMA_4} layout="none" name="música b11b12 · tema">
       <Audio src={staticFile(TEMA)}
