@@ -50,7 +50,7 @@ Estados: **listo** = tiene fuente y puede ir a pantalla · **verificar** = falta
 | mapa (Karma 12-12) | Virreinato del Perú · 1696 / límites aproximados | listo | 2,6 | 350 (cartela) | P0 · cartela, 0–2,6 s | audiencias antes de 1717, Venezuela fuera: biblia, Registro 2026-12-12 · mapa (extensión APROXIMADA, [VERIFICAR] contra mapa histórico); 1696: Q p. 71 n. 25 |
 | etiqueta del precio (Karma 12-12) | ≈ US$ 9 millones* | listo | 1,0 | 600 (tira) | P2 · 5,27 s y R10 · ≈ 175 s | cálculo: biblia, Registro 2026-12-12 · conversión |
 | nota de pantalla (Karma 12-12) | *valor de su plata al precio / de hoy (dic. 2026) [R10: + «: ≈ S/ 31 millones»] | listo | 2,8 (P2–P3: 3,5 s en pantalla) · 3,8 (R10: 3,9 s, quieta hasta el final) | 936 (banda) | P2–P3 · 5,73–8,8 s; R10 · 175,4 s → final | método de Karma; plata 43,7–45,1 USD/oz; 3,472 S/ por US$ (SUNAT 10-12-2026, Expreso) |
-| Cañete (R9, Karma 12-12) | virrey del Perú / título comprado | listo | 1,8 | ≈ 540 (etiqueta chica) | R9 · «título» 172,6 s, bajo «conde de Cañete» | TEMPUS p. 59; Q p. 71 |
+| Cañete (R9, Karma 12-12) | virrey del Perú / cargo comprado | listo | 1,8 | ≈ 540 (etiqueta chica) | R9 · «título» 172,6 s, bajo «conde de Cañete» | TEMPUS p. 59; Q p. 71 |
 | Cañete apagado | ¿Era corrupto? (B11B12) | listo | 1,0 | 477 | R6–R7 · «corrupto» 164,48 s | la voz; plan_animacion_v3 §2.12 e I3: la pregunta del giro (excepción `texto-repite-voz` declarada) |
 
 Notas:

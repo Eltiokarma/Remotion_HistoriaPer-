@@ -127,7 +127,7 @@ const SillonConPrecio: React.FC<{ S: { x: number; y: number; s: number }; luz?: 
 /* ─────────── la etiqueta chica del título (la misma familia que la del precio: tira, punta y ojal) ─────────── */
 const TIT = { l1: 'conde de Cañete', l2: 'título comprado', tam1: 46, tam2: 34, padX: 22 };
 /** Karma 12-12: la segunda etiqueta, la del cargo de virrey, en el mismo estilo (R9) */
-const TIT_VIRREY = { ...TIT, l1: 'virrey del Perú' };
+const TIT_VIRREY = { ...TIT, l1: 'virrey del Perú', l2: 'cargo comprado' }; // Karma 12-12: el virreinato fue un cargo, no un título
 const TIT_W = TIT.padX * 2 + TIT.l1.length * TIT.tam1 * 0.6;
 const TIT_H = 120;
 /** origen = el ojal (donde ata el hilo); el cuerpo de la tira sale hacia +x */
@@ -441,7 +441,7 @@ const R8: React.FC<{ f: number }> = ({ f }) => {
 const R9C = comercianteEn(2.3, { x: 360, y: 900 });
 const R9_GOL = R9C.a.mundo(GOLILLA);
 const R9_OJAL: Pt = { x: R9_GOL.x + 130, y: R9_GOL.y + 220 };
-/** Karma 12-12: debajo, del mismo hilo de la golilla, «virrey del Perú · título comprado» (el segundo título que compró) */
+/** Karma 12-12: debajo, del mismo hilo de la golilla, «virrey del Perú · cargo comprado» (el cargo que compró) */
 const R9_OJAL2: Pt = { x: R9_GOL.x + 150, y: R9_GOL.y + 410 };
 const R9: React.FC<{ f: number }> = ({ f }) => {
   const velo = 1 - tramo(f, BR.titulo2, 8, 'natural');
