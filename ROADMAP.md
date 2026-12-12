@@ -12,7 +12,7 @@ Actualizado: **2026-12-11**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **114** · 🔄 en curso: **16** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **115** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -171,9 +171,10 @@ gantt
   Vista previa del Ep. 2 con la música v4 (720p, menos de 50 MB) :done, e2vistam4, 2026-12-05, 2d
   Ep. 3 fusionado (Ep. 3 v7 + Ep. 4 v3, ≈ 20 min) · V0 de Dirección actos, cortes, curva y biblia :done, ep3fusionv0, 2026-12-11, 1d
   Ep. 3 fusionado · V0b las sillas y el guion fusionado v1 :done, ep3fusionv0b, 2026-12-11, 1d
+  Ep. 3 fusionado · V1 la tira en grises :done, ep3fusionv1, 2026-12-12, 1d
 ```
 
-Sin fecha (32): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
+Sin fecha (33): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `ep3-fusion-v2` (⏳ pendiente).
 
 ## Tareas
 
@@ -1164,6 +1165,19 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Cerrada por Dirección con fe del Escribano en los cinco actos. Guion de 2427 palabras, ≈ 19:20 estimado sin voz. Siguiente: V1 (tira) y V2 (acto piloto III con voz de trabajo para que Gerson lo oiga). Sin merge a main sin Gerson.
   - Evidencia: [003-la-deuda-defraudada/guion-fusion-v1.md](historia/videos/003-la-deuda-defraudada/guion-fusion-v1.md) · [V0b-episodio/decision.md](historia/videos/003-la-deuda-defraudada/flujo/vueltas/V0b-episodio/decision.md)
+- [x] **Ep. 3 fusionado · V1: la tira en grises** `ep3-fusion-v1` — ✅ hecho
+  - Entregable: historia/videos/003-la-deuda-defraudada/flujo/vueltas/V1-episodio/ (tira: 69 miniaturas y una hoja por acto; Pantalla, Estructura, Enseñar; decisión).
+  - Depende de: `ep3-fusion-v0b`
+  - Prevista: — · Real: 2026-12-12
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Pasa con condición: la tira cuenta a medias (4 de 9 eslabones enteros con la voz tapada); las correcciones del acto III van a V2, las demás a la V3 de cada acto. Sin merge a main sin Gerson.
+  - Evidencia: [tira/tira.md](historia/videos/003-la-deuda-defraudada/flujo/vueltas/V1-episodio/tira/tira.md) · [V1-episodio/decision.md](historia/videos/003-la-deuda-defraudada/flujo/vueltas/V1-episodio/decision.md)
+- [ ] **Ep. 3 fusionado · V2: acto piloto III con voz de trabajo** `ep3-fusion-v2` — ⏳ pendiente
+  - Entregable: Acto III (s07–s09) con voz de trabajo del clon, animatic en el motor y música temporal; para que Gerson lo oiga (s01 + acto III).
+  - Depende de: `ep3-fusion-v1`
+  - Prevista: — · Real: null
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Piezas que faltan para el piloto: balanzas (vector propio), postal del Támesis y variante de la carta a Murrieta.
 
 ## Máquinas
 

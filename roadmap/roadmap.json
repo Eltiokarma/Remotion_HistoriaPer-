@@ -4153,6 +4153,57 @@
         "maquina": null
       },
       "nota": "Cerrada por Dirección con fe del Escribano en los cinco actos. Guion de 2427 palabras, ≈ 19:20 estimado sin voz. Siguiente: V1 (tira) y V2 (acto piloto III con voz de trabajo para que Gerson lo oiga). Sin merge a main sin Gerson."
+    },
+    {
+      "id": "ep3-fusion-v1",
+      "fase": "e2",
+      "titulo": "Ep. 3 fusionado · V1: la tira en grises",
+      "entregable": "historia/videos/003-la-deuda-defraudada/flujo/vueltas/V1-episodio/ (tira: 69 miniaturas y una hoja por acto; Pantalla, Estructura, Enseñar; decisión).",
+      "estado": "hecho",
+      "depende_de": [
+        "ep3-fusion-v0b"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-12",
+        "fin": "2026-12-12"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/flujo/vueltas/V1-episodio/tira/tira.md",
+        "historia/videos/003-la-deuda-defraudada/flujo/vueltas/V1-episodio/decision.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Pasa con condición: la tira cuenta a medias (4 de 9 eslabones enteros con la voz tapada); las correcciones del acto III van a V2, las demás a la V3 de cada acto. Sin merge a main sin Gerson."
+    },
+    {
+      "id": "ep3-fusion-v2",
+      "fase": "e2",
+      "titulo": "Ep. 3 fusionado · V2: acto piloto III con voz de trabajo",
+      "entregable": "Acto III (s07–s09) con voz de trabajo del clon, animatic en el motor y música temporal; para que Gerson lo oiga (s01 + acto III).",
+      "estado": "pendiente",
+      "depende_de": [
+        "ep3-fusion-v1"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": null,
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Piezas que faltan para el piloto: balanzas (vector propio), postal del Támesis y variante de la carta a Murrieta."
     }
   ]
 }
