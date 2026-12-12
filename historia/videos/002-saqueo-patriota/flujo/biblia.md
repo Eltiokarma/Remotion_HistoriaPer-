@@ -8,8 +8,8 @@
 - **Vuelta actual:** **V1 · tira** del episodio (empezó el 2026-12-12, pedido de Gerson). Encargo: `vueltas/V1-episodio/encargo.md`.
   La V0 de diagnóstico está cerrada y aprobada.
 - **Guion vigente:** **`guion-v8.md`, aprobada por Gerson el 2026-12-12** con «siendo Castilla presidente»; las otras dos frases
-  suyas quedan como estaban. Tiene fe (`vueltas/V0-episodio/cotejo_v8_2026-12-11.md`). La voz grabada sigue siendo la v7: hay que
-  regrabar s01–s05 y s07–s09.
+  suyas quedan como estaban. Tiene fe (`vueltas/V0-episodio/cotejo_v8_2026-12-11.md`). La voz grabada sigue siendo la v7, en
+  Higgsfield: se regraban las 10 escenas en ElevenLabs (permiso de Gerson del 2026-12-12), por acto, desde V2.
 - **Puerta V0:** pasa con condiciones; Gerson aprobó la v8 el 2026-12-12. Revisada otra vez contra el manual de largos nuevo
   (`vueltas/V0-episodio/revision_manual_2026-12-12.md`).
 - **Siguiente encargo:** **V1 · tira** del episodio con las piezas que ya existen, más los cinco retratos y la bandera que bloquea
