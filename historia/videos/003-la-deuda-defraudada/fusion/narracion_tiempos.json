@@ -122,5 +122,995 @@
     "cubre": 1.0
    }
   ]
+ },
+ "s04": {
+  "duracion": 85.351,
+  "frases": [
+   {
+    "texto": "Aquel reclamo fuera de plazo era el de Ignacia Novoa de Arredondo.",
+    "desde": 0.3,
+    "hasta": 3.96,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En mil ochocientos cincuenta y dos, ella reclamaba por una hacienda expropiada.",
+    "desde": 4.58,
+    "hasta": 8.58,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Entre los bienes de la hacienda, ella incluía a quinientas personas esclavizadas.",
+    "desde": 9.64,
+    "hasta": 14.08,
+    "cubre": 0.9166666666666666
+   },
+   {
+    "texto": "En el Perú la esclavitud todavía era legal, y se abolió recién en mil ochocientos cincuenta y cuatro.",
+    "desde": 14.62,
+    "hasta": 19.96,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El intermediario era Domingo Elías, uno de los capitalistas más importantes del país.",
+    "desde": 21.46,
+    "hasta": 26.44,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Manejaba asuntos de Novoa a cambio de una comisión, un acuerdo que Quiroz considera legítimo.",
+    "desde": 26.96,
+    "hasta": 32.0,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Pidió que el gobierno reconociera entre quinientos mil y seiscientos mil pesos.",
+    "desde": 32.48,
+    "hasta": 36.36,
+    "cubre": 0.8333333333333334
+   },
+   {
+    "texto": "Echenique le dijo en persona a Elías que ese reclamo no había cumplido el plazo oficial.",
+    "desde": 37.56,
+    "hasta": 42.88,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Días después, el gobierno aprobó el expediente",
+    "desde": 44.08,
+    "hasta": 46.84,
+    "cubre": 1.0
+   },
+   {
+    "texto": "por novecientos cuarenta y ocho mil quinientos pesos en vales.",
+    "desde": 47.84,
+    "hasta": 51.3,
+    "cubre": 0.9
+   },
+   {
+    "texto": "¿Qué pasó entre el no y el sí?",
+    "desde": 51.3,
+    "hasta": 55.44,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Participó el general Juan Crisóstomo Torrico, un ministro en quien Echenique confiaba.",
+    "desde": 56.14,
+    "hasta": 60.68,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Torrico le aseguró a Novoa que el reclamo solo se aprobaría si él intervenía.",
+    "desde": 61.18,
+    "hasta": 65.3,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Lo sabemos por Elías, que más tarde lo contó en una carta a Echenique.",
+    "desde": 66.5,
+    "hasta": 69.961,
+    "cubre": 1.0
+   },
+   {
+    "texto": "¿Y cuánto le llegó a Novoa?",
+    "desde": 70.961,
+    "hasta": 72.621,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Ella probablemente recibió alrededor de ciento ochenta mil pesos, también en vales.",
+    "desde": 73.261,
+    "hasta": 77.961,
+    "cubre": 0.9166666666666666
+   },
+   {
+    "texto": "Según Quiroz, el gobierno no hizo nada para llevar a juicio a los involucrados en la trama que denunció Elías.",
+    "desde": 79.461,
+    "hasta": 85.041,
+    "cubre": 1.0
+   }
+  ],
+  "nota_silencio": "Silencio deliberado tras «en vales.»: la toma lo dejó en ≈ 4,2 s; Dirección recortó 2,0 s de aire (52,4–54,4 s) para dejarlo en ≈ 2,2 s (CLAUDE §6: 1,5–3 s). Tiempos posteriores corridos −2,0 s."
+ },
+ "s14": {
+  "duracion": 80.93,
+  "frases": [
+   {
+    "texto": "Los que tenían vales y bonos protestaron.",
+    "desde": 0.3,
+    "hasta": 2.46,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Decían que un vale era como un billete: quien lo compró no tenía por qué perder.",
+    "desde": 2.98,
+    "hasta": 7.56,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Una de sus peticiones llegó al gobierno en enero de mil ochocientos cincuenta y siete.",
+    "desde": 8.76,
+    "hasta": 12.88,
+    "cubre": 1.0
+   },
+   {
+    "texto": "La encabezaban tres de ellos, y el primer nombre era Jígan, probablemente el mismo del canje de los dos millones.",
+    "desde": 13.4,
+    "hasta": 19.84,
+    "cubre": 0.95
+   },
+   {
+    "texto": "Los diplomáticos de Gran Bretaña y de Francia respaldaron a los que tenían vales y bonos.",
+    "desde": 21.04,
+    "hasta": 25.42,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Barcos de guerra ingleses y franceses estaban listos para intervenir.",
+    "desde": 25.94,
+    "hasta": 29.34,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Según Quiroz, aceptar lo que pedían los extranjeros era probablemente lo único que Castilla podía hacer para seguir en el poder.",
+    "desde": 29.94,
+    "hasta": 36.68,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Elías, que se oponía a restaurar los vales, ya había tenido que dejar el ministerio por la presión.",
+    "desde": 37.88,
+    "hasta": 43.0,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En marzo de mil ochocientos cincuenta y siete, Castilla y el Congreso dieron otra ley.",
+    "desde": 44.2,
+    "hasta": 49.24,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Restauró todos los acuerdos sobre bonos y canjes que se habían suspendido.",
+    "desde": 49.84,
+    "hasta": 53.64,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Quiroz la llama una ley de tabla rasa, porque a los especuladores y funcionarios que se beneficiaron, en los hechos, los absolvía.",
+    "desde": 54.24,
+    "hasta": 61.52,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Entonces, ¿cómo se le quita la mancha a una deuda?",
+    "desde": 63.86,
+    "hasta": 67.439,
+    "cubre": 1.0
+   },
+   {
+    "texto": "La junta encontró el fraude.",
+    "desde": 68.98,
+    "hasta": 70.24,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Pero los vales ya habían cambiado de manos.",
+    "desde": 70.8,
+    "hasta": 72.84,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Buena parte ya eran bonos de Londres.",
+    "desde": 73.3,
+    "hasta": 75.08,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y detrás tenían diplomáticos y barcos de guerra.",
+    "desde": 75.56,
+    "hasta": 78.3,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y una ley lo restauró todo.",
+    "desde": 78.84,
+    "hasta": 80.6,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s02": {
+  "duracion": 115.95,
+  "frases": [
+   {
+    "texto": "Esa deuda que creció no era un préstamo nuevo: eran papeles viejos.",
+    "desde": 0.3,
+    "hasta": 4.74,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Eran reclamos, los papeles con los que la gente le cobraba al Estado deudas de la guerra de independencia, y a veces de la colonia.",
+    "desde": 5.28,
+    "hasta": 12.48,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Imagina que, durante la guerra, el ejército se llevó el ganado de tu hacienda.",
+    "desde": 13.48,
+    "hasta": 17.6,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El Estado quedó debiéndote esas reses, y el reclamo era el papel con el que se las cobrabas.",
+    "desde": 18.06,
+    "hasta": 23.18,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Durante décadas, esos reclamos casi no valieron nada.",
+    "desde": 24.38,
+    "hasta": 27.46,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Hasta que llegó el guano.",
+    "desde": 28.0,
+    "hasta": 28.98,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Era el excremento de las aves marinas de las islas de Chincha, frente a Pisco, y en Gran Bretaña se compraba como abono.",
+    "desde": 29.48,
+    "hasta": 35.56,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Sacar el guano exigía muchos brazos.",
+    "desde": 36.56,
+    "hasta": 38.72,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En las islas trabajaban jornaleros libres, pero también presos, personas esclavizadas e inmigrantes chinos sometidos a trabajo forzoso.",
+    "desde": 39.14,
+    "hasta": 46.9,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El dueño de esos depósitos era el Estado, y vender el guano le dio una riqueza repentina.",
+    "desde": 48.4,
+    "hasta": 53.84,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En mil ochocientos cuarenta y nueve, el Perú acordó reanudar los pagos de su deuda con los acreedores de Londres.",
+    "desde": 54.84,
+    "hasta": 60.44,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y con el dinero del guano también podía atender a quienes le cobraban dentro del país: la deuda interna.",
+    "desde": 60.8,
+    "hasta": 66.1,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Por eso el guano les puso precio a esos reclamos viejos.",
+    "desde": 66.6,
+    "hasta": 69.8,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En mil ochocientos cincuenta, el gobierno de Ramón Castilla dictó una ley para ordenar la deuda interna.",
+    "desde": 71.3,
+    "hasta": 76.6,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El dueño de un reclamo presentaba sus documentos en una carpeta, el expediente, y el gobierno decidía qué suma le reconocía.",
+    "desde": 77.02,
+    "hasta": 83.94,
+    "cubre": 1.0
+   },
+   {
+    "texto": "A esa operación se le llamó consolidación.",
+    "desde": 84.32,
+    "hasta": 86.8,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Cada reclamo tenía un plazo oficial para aprobarse.",
+    "desde": 87.8,
+    "hasta": 90.46,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El reclamo que movía aquel intermediario no lo cumplió.",
+    "desde": 90.84,
+    "hasta": 93.7,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Si el gobierno aprobaba el reclamo, entregaba un vale: un papel en el que el Estado se comprometía a pagar esa suma, con intereses.",
+    "desde": 94.7,
+    "hasta": 101.62,
+    "cubre": 1.0
+   },
+   {
+    "texto": "No era plata en la mano, pero se podía vender.",
+    "desde": 102.0,
+    "hasta": 104.2,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En mil ochocientos cincuenta y uno, asumió la presidencia José Rufino Echenique.",
+    "desde": 105.4,
+    "hasta": 109.58,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Según el historiador Alfonso Quiroz, había gastado en la elección mucho más de lo que podía ganar en el cargo.",
+    "desde": 109.98,
+    "hasta": 115.62,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s03": {
+  "duracion": 58.69,
+  "frases": [
+   {
+    "texto": "La idea de la consolidación era buena, y Quiroz lo reconoce.",
+    "desde": 0.3,
+    "hasta": 3.7,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Un Estado que paga lo que debe recupera la confianza de quienes podrían prestarle: eso es el crédito público.",
+    "desde": 4.2,
+    "hasta": 10.54,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Pero la ley dejó dos huecos.",
+    "desde": 11.74,
+    "hasta": 13.4,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El primero: no fijaba reglas claras para reconocer reclamos mal sustentados.",
+    "desde": 13.86,
+    "hasta": 18.26,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El segundo: no precisaba los criterios para traspasarlos de una persona a otra.",
+    "desde": 18.72,
+    "hasta": 23.24,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Por esos huecos entró el especulador, alguien que compra barato pensando en cobrar caro.",
+    "desde": 24.24,
+    "hasta": 29.04,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Si el reclamo era el tuyo, el del ganado, el especulador te lo compraba por muy poco.",
+    "desde": 29.52,
+    "hasta": 33.94,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Después, con ayuda de un funcionario, conseguía que el Estado lo reconociera por una suma muchas veces mayor.",
+    "desde": 34.36,
+    "hasta": 40.18,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Para Quiroz, eso tiene un nombre: corrupción.",
+    "desde": 41.18,
+    "hasta": 43.82,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Es el mal uso del poder público por camarillas de funcionarios que se ponen de acuerdo con intereses privados.",
+    "desde": 44.26,
+    "hasta": 49.66,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Entonces, el guano les puso precio a los reclamos viejos, y por los huecos de la ley se metieron quienes sabían cobrarlos.",
+    "desde": 50.86,
+    "hasta": 58.32,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s05": {
+  "duracion": 54.63,
+  "frases": [
+   {
+    "texto": "El de Novoa no fue el único expediente con favores.",
+    "desde": 0.3,
+    "hasta": 3.1,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Unas cartas muestran a uno de los que los pedían: el mariscal Antonio Gutiérrez de la Fuente.",
+    "desde": 3.64,
+    "hasta": 9.02,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En enero de mil ochocientos cincuenta y dos, le escribió al ministro de Hacienda, Manuel de Mendiburu.",
+    "desde": 10.02,
+    "hasta": 14.9,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Mendiburu tenía pendientes de firma unos vales que, según la carta, eran de otros dos hombres.",
+    "desde": 15.5,
+    "hasta": 20.78,
+    "cubre": 1.0
+   },
+   {
+    "texto": "La Fuente le pedía un favor: «me los firmara de preferencia».",
+    "desde": 21.34,
+    "hasta": 24.62,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En junio le escribió otra vez.",
+    "desde": 25.82,
+    "hasta": 27.36,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Se refería a lo que quedaba de un expediente, que había salido con la firma de uno de aquellos dos hombres.",
+    "desde": 27.86,
+    "hasta": 32.8,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y fue directo:",
+    "desde": 33.24,
+    "hasta": 33.92,
+    "cubre": 1.0
+   },
+   {
+    "texto": "«Estos cuarenta mil y pico de pesos me pertenecen a mí exclusivamente».",
+    "desde": 34.92,
+    "hasta": 38.98,
+    "cubre": 0.9166666666666666
+   },
+   {
+    "texto": "En mil ochocientos cincuenta y cinco, un grabado de Lima retrató a Torrico en una carroza tirada por gallinazos.",
+    "desde": 40.18,
+    "hasta": 45.76,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Torrico va fumando un cigarro carísimo que, para Quiroz, representa los millones de pesos repartidos por tramas corruptas de la consolidación.",
+    "desde": 46.34,
+    "hasta": 54.28,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s06": {
+  "duracion": 65.53,
+  "frases": [
+   {
+    "texto": "Hubo dos plazos para aprobar reclamos en mil ochocientos cincuenta y dos: uno en junio y otro en octubre.",
+    "desde": 0.3,
+    "hasta": 6.36,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En los meses previos a esos plazos se procesaron los expedientes más fraudulentos.",
+    "desde": 6.96,
+    "hasta": 11.44,
+    "cubre": 1.0
+   },
+   {
+    "texto": "De esos veinticuatro millones, aproximadamente dieciséis de cada cien pesos fueron directamente a funcionarios corruptos y a sus secuaces.",
+    "desde": 12.64,
+    "hasta": 21.14,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Unos años después, casi todos los vales que aún faltaba pagar estaban en manos de unos cuantos comerciantes y especuladores.",
+    "desde": 21.82,
+    "hasta": 28.56,
+    "cubre": 1.0
+   },
+   {
+    "texto": "La red de corrupción de la consolidación conectó a varias docenas de personas.",
+    "desde": 30.06,
+    "hasta": 34.12,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En esa época había una palabra para señalar a los vinculados con la corrupción o el robo político.",
+    "desde": 34.64,
+    "hasta": 39.64,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Con ella se conoció a esta red: los consolidados.",
+    "desde": 40.14,
+    "hasta": 43.32,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En el pie del grabado de su libro, Quiroz llama a Torrico «Cabecilla de los consolidados».",
+    "desde": 44.82,
+    "hasta": 49.82,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Así se infló la deuda.",
+    "desde": 51.02,
+    "hasta": 52.46,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Los especuladores, con ayuda de capitalistas y funcionarios, consiguieron que el Estado reconociera reclamos viejos por sumas muy superiores a lo que habían costado.",
+    "desde": 52.96,
+    "hasta": 61.64,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y los vales no se quedaron en Lima.",
+    "desde": 63.14,
+    "hasta": 65.18,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s07": {
+  "duracion": 48.13,
+  "frases": [
+   {
+    "texto": "Echenique le escribió en septiembre de mil ochocientos cincuenta y dos a la casa de comercio Murrieta, de Londres.",
+    "desde": 0.3,
+    "hasta": 6.24,
+    "cubre": 1.0
+   },
+   {
+    "texto": "La carta recomendaba a un hombre: Mendiburu, el ministro al que La Fuente le pidió firmar «de preferencia».",
+    "desde": 6.88,
+    "hasta": 13.3,
+    "cubre": 0.8888888888888888
+   },
+   {
+    "texto": "Echenique lo envió a Londres en mil ochocientos cincuenta y tres, con dos encargos.",
+    "desde": 14.3,
+    "hasta": 18.52,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Uno era renegociar el arreglo de mil ochocientos cuarenta y nueve con los acreedores de Londres.",
+    "desde": 19.16,
+    "hasta": 23.86,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El otro es el que importa aquí.",
+    "desde": 24.44,
+    "hasta": 26.12,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Tenía que ver con los vales: cambiar parte de la deuda de adentro, la interna, por deuda nueva de afuera, la externa.",
+    "desde": 27.12,
+    "hasta": 34.06,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Desde mil ochocientos cuarenta y nueve, el Perú volvía a pagar en Londres, y allá había recuperado su crédito público.",
+    "desde": 35.26,
+    "hasta": 41.7,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Un bono era una promesa de pago, como el vale, pero de la deuda externa, y se cobraba en Londres.",
+    "desde": 42.32,
+    "hasta": 47.82,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s09": {
+  "duracion": 63.11,
+  "frases": [
+   {
+    "texto": "Con esa diferencia, el negocio estaba en tener los vales antes del canje.",
+    "desde": 0.3,
+    "hasta": 4.7,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Después llegaron los contratos grandes, con dos casas que vendían el guano del Estado.",
+    "desde": 5.9,
+    "hasta": 10.58,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Esas casas habían juntado vales antes de firmar, y ganaron cuando esos vales subieron de precio.",
+    "desde": 11.28,
+    "hasta": 16.62,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Según Quiroz, con esos y otros contratos de canje, cerca de la mitad de los veinticuatro millones se volvió deuda externa, en silencio.",
+    "desde": 17.24,
+    "hasta": 25.44,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En el papel, el Estado pagaba menos interés, porque el bono rendía menos que el vale.",
+    "desde": 26.64,
+    "hasta": 31.32,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Pero, para Quiroz, el Estado comprometía así su crédito público en Londres.",
+    "desde": 31.76,
+    "hasta": 36.32,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Lo comprometía para pagar una deuda creada en gran parte con deshonestidad en su propia administración.",
+    "desde": 36.76,
+    "hasta": 42.12,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y esos canjes hacían más difícil investigarla y anularla después.",
+    "desde": 42.68,
+    "hasta": 46.52,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el Estado debía pagar enteros.",
+    "desde": 47.72,
+    "hasta": 55.0,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Quiroz llama a esos canjes un lavado: se diseñaron para que los vales manchados por su origen salieran limpios, como bonos.",
+    "desde": 55.7,
+    "hasta": 62.76,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s10": {
+  "duracion": 48.99,
+  "frases": [
+   {
+    "texto": "Pero alguien habló.",
+    "desde": 0.3,
+    "hasta": 1.22,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En agosto de mil ochocientos cincuenta y tres, Domingo Elías publicó dos cartas en El Comercio contra la consolidación.",
+    "desde": 1.94,
+    "hasta": 8.2,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Era el mismo que movió el reclamo de Novoa, y conocía el negocio por dentro.",
+    "desde": 8.86,
+    "hasta": 12.84,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Elías sostenía que la consolidación no beneficiaba a los reclamantes originales, sino a los que especulaban con los vales.",
+    "desde": 13.84,
+    "hasta": 20.1,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y el gobierno apresó a Elías, que, al salir, encabezó una revolución contra Echenique.",
+    "desde": 20.62,
+    "hasta": 25.46,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Según Quiroz, el estudio de la documentación oficial confirmó el grueso de las denuncias de Elías.",
+    "desde": 26.58,
+    "hasta": 31.5,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Elías no denunciaba desde afuera.",
+    "desde": 32.7,
+    "hasta": 34.44,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Él mismo movía expedientes por comisión, y Echenique le había quitado el contrato para cargar el guano.",
+    "desde": 34.94,
+    "hasta": 40.1,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Su denuncia traía información y también defendía sus intereses.",
+    "desde": 40.66,
+    "hasta": 44.04,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y a Elías todavía le faltaba aparecer en esa lista de pagos.",
+    "desde": 45.24,
+    "hasta": 48.64,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s11": {
+  "duracion": 40.43,
+  "frases": [
+   {
+    "texto": "Pero el que denunció llegó al poder.",
+    "desde": 0.3,
+    "hasta": 2.6,
+    "cubre": 1.0
+   },
+   {
+    "texto": "La revolución se volvió una guerra civil en casi todo el país.",
+    "desde": 3.76,
+    "hasta": 7.2,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En mil ochocientos cincuenta y cinco, cayó Echenique y volvió Castilla, el de la ley de consolidación.",
+    "desde": 7.82,
+    "hasta": 13.28,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Elías, el que había estado preso, fue su ministro de Hacienda.",
+    "desde": 13.9,
+    "hasta": 17.32,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En un libro publicado ese mismo año en Nueva York, Echenique defendió la consolidación: sostenía que miles de familias se habían beneficiado con ella.",
+    "desde": 18.52,
+    "hasta": 26.76,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Quiroz lo llama una cínica pretensión.",
+    "desde": 27.34,
+    "hasta": 29.8,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En plena guerra, Castilla había decretado la libertad de las personas esclavizadas.",
+    "desde": 31.0,
+    "hasta": 35.5,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Según Quiroz, lo hizo para ganar respaldo popular y para reclutar soldados.",
+    "desde": 36.04,
+    "hasta": 40.12,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s12": {
+  "duracion": 61.03,
+  "frases": [
+   {
+    "texto": "Ya en el poder, el nuevo gobierno indemnizó a los antiguos dueños, con trescientos pesos por cada persona liberada.",
+    "desde": 0.3,
+    "hasta": 6.86,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En total les entregó casi ocho millones de pesos, la mayor parte en vales nuevos.",
+    "desde": 7.36,
+    "hasta": 12.08,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En esa lista de pagos hay un renglón con el nombre del nuevo ministro de Hacienda.",
+    "desde": 13.46,
+    "hasta": 17.46,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Domingo Elías, el tercer antiguo dueño más importante, recibió ciento once mil pesos en vales.",
+    "desde": 17.96,
+    "hasta": 23.68,
+    "cubre": 0.9333333333333333
+   },
+   {
+    "texto": "Algunos antiguos dueños incluyeron a personas que ya habían muerto, o inflaron las cifras.",
+    "desde": 25.18,
+    "hasta": 29.96,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y esos vales se pagaron puntualmente: hacia mil ochocientos sesenta, ya se pagaban casi por su suma escrita.",
+    "desde": 30.44,
+    "hasta": 36.34,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Según Quiroz, Castilla y Elías pagaban así favores políticos, para asegurar el respaldo de la élite al nuevo gobierno, a costa del Estado.",
+    "desde": 37.0,
+    "hasta": 44.9,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Entonces, para Quiroz, el nuevo gobierno repetía en otra forma lo que Elías había denunciado: favores del Estado para un grupo pequeño.",
+    "desde": 46.1,
+    "hasta": 54.62,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y esta vez Elías estaba de los dos lados: entre los que pagaban y entre los que cobraban.",
+    "desde": 55.62,
+    "hasta": 60.74,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s13": {
+  "duracion": 35.83,
+  "frases": [
+   {
+    "texto": "Aun así, se investigó.",
+    "desde": 0.3,
+    "hasta": 1.96,
+    "cubre": 1.0
+   },
+   {
+    "texto": "La junta de mil ochocientos cincuenta y cinco hizo una investigación exhaustiva, y al principio la respaldaron el gobierno y el Congreso.",
+    "desde": 2.54,
+    "hasta": 9.94,
+    "cubre": 1.0
+   },
+   {
+    "texto": "La junta encontró algo más de doce millones de pesos en expedientes irregulares o ilegales: más de la mitad de los veinticuatro.",
+    "desde": 10.54,
+    "hasta": 18.06,
+    "cubre": 1.0
+   },
+   {
+    "texto": "A fines de mil ochocientos cincuenta y seis, una ley suspendió el pago de los vales fraudulentos.",
+    "desde": 19.26,
+    "hasta": 24.1,
+    "cubre": 1.0
+   },
+   {
+    "texto": "También detuvo, por un tiempo, los canjes por bonos.",
+    "desde": 24.62,
+    "hasta": 27.46,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Algunas personas fueron llevadas a juicio, pero muchas ya habían huido del país, entre ellas Torrico, Echenique y Mendiburu.",
+    "desde": 28.06,
+    "hasta": 35.5,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s15": {
+  "duracion": 78.57,
+  "frases": [
+   {
+    "texto": "En el libro de Quiroz, nadie de esta historia aparece condenado.",
+    "desde": 0.3,
+    "hasta": 3.98,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Para Quiroz, eso no cierra el caso: la prueba del historiador no es la del juez.",
+    "desde": 4.5,
+    "hasta": 9.14,
+    "cubre": 1.0
+   },
+   {
+    "texto": "La del historiador trabaja con probabilidades, y la falta de una sentencia no quiere decir que no haya habido corrupción.",
+    "desde": 9.64,
+    "hasta": 15.98,
+    "cubre": 1.0
+   },
+   {
+    "texto": "¿Cuánto costó la corrupción de esos años?",
+    "desde": 17.48,
+    "hasta": 19.72,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Según la estimación de Quiroz, en la década de mil ochocientos cincuenta costó el doble que en la de mil ochocientos cuarenta.",
+    "desde": 20.4,
+    "hasta": 26.72,
+    "cubre": 1.0
+   },
+   {
+    "texto": "La ley de mil ochocientos cincuenta y siete tampoco cerró el asunto.",
+    "desde": 28.22,
+    "hasta": 31.54,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Según Quiroz, al restaurar esa deuda, reforzó una costumbre: compañías extranjeras que compraban a funcionarios para ganar contratos del guano cada vez mayores.",
+    "desde": 32.04,
+    "hasta": 41.14,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En mil ochocientos sesenta y nueve, el Perú firmó uno de esos contratos con la casa Dreyfus.",
+    "desde": 42.34,
+    "hasta": 47.04,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Con ese contrato y sus socios de París, Dreyfus llegaría a controlar casi como un monopolio el grueso de las finanzas del Perú.",
+    "desde": 47.5,
+    "hasta": 54.18,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Para que se ratificara, Dreyfus hizo entrar como accionistas a peruanos interesados en defenderlo.",
+    "desde": 55.38,
+    "hasta": 60.38,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Entre ellos estaba un hermano de Torrico.",
+    "desde": 60.82,
+    "hasta": 63.06,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y estaba Nicanor González, al que Quiroz cuenta entre los que facilitaron el desvío de fondos públicos en los años de la consolidación.",
+    "desde": 64.26,
+    "hasta": 71.12,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En su libro, lo llama el viejo consolidado.",
+    "desde": 71.62,
+    "hasta": 74.34,
+    "cubre": 1.0
+   },
+   {
+    "texto": "La cuenta sigue abierta.",
+    "desde": 76.34,
+    "hasta": 78.18,
+    "cubre": 1.0
+   }
+  ]
  }
 }
