@@ -28,6 +28,66 @@ El trabajo avanza por **vueltas sobre una sola pieza**, no por fases.
 - **Cómo se comprueba.** En V0 cada tarjeta declara su anclaje (qué contexto mínimo da y en qué segundo). En la prueba de
   Karma (V2) se ve el short **suelto**, sin los anteriores, y la pregunta es: «¿sé dónde estoy y me quedo hasta el final?»
 
+## Regla de Karma: la chicha del guion y de la narración (2026-12-12)
+
+> «Haz una lista de todo lo que aprendimos, desde el guión inicial que me propusiste hasta el guión final que yo corregí…
+> Es imprescindible que se haga de esta forma, con este contenido, con esta chicha, con esta forma de narrar. Y hasta cierto
+> punto eso se tiene que repetir en los videos largos porque es la esencia.»
+
+Salió de sh03 (Ep. 1), que pasó de 54 s en V1 a 2:59 en V3 con el guion corregido y en parte dictado por Karma. El antes y el
+después, frase por frase, está en `ep1/sh03/v1/voz_trabajo.txt` y `ep1/sh03/v3/voz_trabajo.txt`; el porqué de cada cambio, en
+`ep1/sh03/v3/guion_apertura.md` §8 y `guion_resto.md` §9–12. **Es regla fija de todo short.**
+
+### Qué decir
+
+1. **Anclar.** Lugar y año en la primera frase, sobre un mapa de la época, y zoom hasta la ciudad donde pasa.
+   V1: «Perú, 1696» sobre un sillón. Final: mapa del virreinato → Lima → sillón.
+2. **Decir el puente en voz alta.** El motivo («por qué alguien pagaría eso») no se deja para que el espectador lo deduzca.
+   V1 saltaba de «paga 250 000 por ser virrey» a «Debajo, el corregidor cobraba». Final: «Pagar por ese cargo tenía su
+   lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.»
+3. **Sobreexplicar.** Cada cargo o concepto dice qué es y qué hace, en palabras simples, la primera vez que aparece: el virrey
+   gobierna «en nombre del rey de España»; el corregidor «hacía de juez, castigaba y podía desterrar»; las cajas reales son
+   «el tesoro del rey»; la revisita es «un recuento»; los criollos son «hijos de españoles nacidos en América»; «eximía» es «los
+   que no tenían que pagar», y se dice quiénes. En TikTok hay que explicarse de más.
+4. **La cadena completa, sin huecos.** El esquema se cuenta de arriba abajo, paso a paso: quién paga, a quién, quién cobra,
+   hasta dónde sube la plata («hasta las cajas reales») y dónde se pierde. V1 nunca decía adónde iba la plata.
+5. **Una promesa antes de la respuesta.** «Pero en el camino, alguien se quedaba con una parte» abre la pregunta que el golpe
+   contesta mucho después. Sin promesa, la explicación larga se cae.
+6. **Exagerar el tono, nunca los datos.** Lo deducido se dice como deducción («quien lo compraba esperaba…») y no se carga a
+   una persona si la fuente no lo dice. Lo que la fuente no respalda no entra aunque suene bien: «formas más turbias» de
+   conseguir el virreinato, «muy corrupto», la enfermedad de la que murió.
+7. **Las palabras de la fuente, con su filo.** «Flamencos», «donativo», «revisita», «el pueblo vencido en la conquista» (Quiroz
+   p. 75): se prefiere la palabra del documento a un sinónimo suavizado; Karma eligió la frase dura sobre la eufemística.
+8. **Nombres y títulos exactos.** «El conde de Cañete» es un título que compró, no un lugar ni un apellido: siempre el título
+   completo, nunca «Cañete» solo para la persona. El nombre propio se dice cuando el remate lo pide.
+9. **El remate humano.** Responde lo que el público quiere saber al final: quién era, de dónde venía su plata, de qué murió, si
+   era corrupto y cuánto. Lo que no se sabe se dice con honestidad («no alcanzó a gobernar, así que no se le conoce ningún
+   robo»). Cierra el anillo con la imagen y la cifra del comienzo («Por tan solo doscientos cincuenta mil pesos»).
+10. **Una idea por frase, y que el sujeto sea claro.** «El corregidor cobraba incluso…», no «Cobraba incluso…» después de
+    hablar del cargo. El término clave se repite igual, sin sinónimos.
+
+### Cómo decirlo
+
+11. **El silencio va después del golpe**, como resonancia, no antes. Lo que prepara el golpe es la música que se retira y la
+    imagen que se detiene.
+12. **Pausas de lectura donde la imagen trabaja** (1–1,5 s tras el puente y tras las fichas), y aire antes de la última frase.
+13. **La duración la manda la explicación.** Un short puede durar 2–3 min si cada segundo explica; no se recorta lo que hace
+    entender. Se estima a ~5,8 sílabas por segundo (lo medido en la voz V3), no por palabras.
+14. **Frenar con la etiqueta, no con la velocidad.** En `eleven_v4` el parámetro `speed` no cambia nada (medido): las frases
+    que se aceleran se frenan con `[slow]` y se regeneran por tramo. Se mide el ritmo por frase en sílabas por segundo.
+
+### Cómo se trabaja
+
+15. **Karma puede dictar.** Su versión es la base; el Escribano solo corrige norma y ritmo y marca cada cambio con su porqué.
+16. **Skills del guion:** taller de Mairena (ángulo, escena, dato, giro, cierre) y después Escribano completo; la narración
+    (emoción, pausas, música, efectos) con audiovisión 1 y 2. Cada silla deja escrito qué tomó de cada skill.
+17. **El texto lo aprueba Karma antes de generar la voz**, y la voz antes de animar.
+18. **La imagen sigue a la frase.** Plan plano por plano antes de construir; un cambio visible cada 3 s o menos; cada oración
+    (o grupo de 2–3) con su imagen y sin cortes que rompan la explicación; nada en pantalla antes de que la voz lo diga; el
+    fondo responde a un porqué; los personajes se distinguen por su silueta. Skills de SVG, color, tipografía, alineación,
+    diseño y animación y estructura visual cargados **y comprobados en el registro de cada agente**. Se renderiza en bloques
+    de 15 s y Karma ve cada uno.
+
 ## 1. Los artefactos
 
 Todo vive en `historia/videos/shorts/<serie>/<short>/`, por ejemplo `shorts/ep1/sh06/`.
