@@ -30,7 +30,7 @@ del gancho) y n.º 5 (cierre del acto IV). El resto son ajustes menores que Dire
 
 **Condición para cualquier cambio aceptado** (NIVEL_EP1 A2 y A3): pasa por el Escribano contra Quiroz **antes** de la toma, y se
 rehace `tiempos.json` desde las pausas del guion, porque una frase de más o de menos desalinea las pausas sin aviso. Si entran
-todos los de este archivo, el guion queda en ≈ 2445 palabras (medido sobre las propuestas: +18), bajo el techo de 2500.
+todos los de este archivo, el guion queda en ≈ 2436 palabras (contado sobre las propuestas: +9), bajo el techo de 2500.
 
 ---
 
@@ -61,7 +61,7 @@ Para que nadie lo «mejore» antes de grabar:
   «el Estado» de la frase anterior. Oída, lo último que nombra la voz es «Quiroz», y el verbo pegado a él suena a «Quiroz
   comprometía». Es la frase que dice el **precio** del lavado para el país, el eslabón 5 que Enseñar marcó en V0b; si se oye
   torcida, el acto piloto pierde su porqué. Además son 23 palabras con el verbo lejos de su sujeto.
-- **Propone** (dos frases, el término clave «crédito público» igual; 13 + 15 palabras):
+- **Propone** (dos frases, el término clave «crédito público» igual; 13 + 16 palabras, +6):
   > Pero, para Quiroz, el Estado comprometía así su crédito público en Londres. [PAUSA 0,3s] Lo comprometía para pagar una deuda
   > creada en gran parte con deshonestidad en su propia administración. [PAUSA 0,5s]
   
@@ -155,7 +155,7 @@ Para que nadie lo «mejore» antes de grabar:
   > Entonces, para Quiroz, el nuevo gobierno repetía en otra forma lo que Elías había denunciado: favores del Estado para un grupo
   > pequeño. [PAUSA 1s] Y esta vez Elías estaba de los dos lados: entre los que pagaban y entre los que cobraban. [PAUSA 2s]
   
-  22 + 17 palabras (+13). Lo sostienen dos frases que la voz ya dijo: «Castilla y Elías pagaban así favores políticos» (s12 ¶2,
+  22 + 18 palabras (+14). Lo sostienen dos frases que la voz ya dijo: «Castilla y Elías pagaban así favores políticos» (s12 ¶2,
   Q, p. 182) y «Domingo Elías… recibió ciento once mil pesos en vales» (s12 ¶1, Q, p. 182). No agrega un hecho: los junta.
 - **A quién afecta.** Escribano (fe: la frase es una inferencia de dos afirmaciones de la misma página; si la juzga más fuerte que
   Quiroz, queda solo el primer cambio, sin comas de más), Sonido (toma s12; el respiro de +3 s de la yuxtaposición queda después),
@@ -174,11 +174,11 @@ Para que nadie lo «mejore» antes de grabar:
 | 6 | s02 ¶7 «Cada reclamo tenía un plazo oficial para aprobarse.» | Plataforma (V0b, 3.3) marcó 0:55–4:40 como el tramo de más riesgo: el caso del gancho pasa ≈ 3:45 sin volver. Esta frase es el lugar natural para tocarlo sin contarlo | «Cada reclamo tenía un plazo oficial para aprobarse. [PAUSA 0,6s] El que movía aquel intermediario no lo cumplió. [PAUSA 1s]» (+8; Q, p. 171, n. 112: «no había cumplido el plazo oficial») | Plataforma (bucle 3 vivo a ≈ 2:15), Sonido (s02), Escribano, Pantalla (el reloj vencido del gancho puede volver un segundo) | historia / ritmo | No | observado |
 | 7 | s07 ¶2–¶3 | «Mil ochocientos cuarenta y nueve» dos veces en 30 s («el arreglo de 1849» y «Desde 1849») | ¶3: «Desde ese arreglo, el Perú volvía a pagar en Londres, y allá había recuperado su crédito público.» (−3) | Sonido (s07), Pantalla y Animación (el ancla «Desde mil ochocientos cuarenta y nueve» pasa a «Desde ese arreglo»; el hito 1849 sigue en pantalla) | ritmo | No | medido (repetición) |
 | 8 | s11 ¶2 | La defensa de Echenique es la costura más visible de la fusión: entra de la v7 entre Elías ministro y el decreto, y repite el año de ¶1 («en un libro de mil ochocientos cincuenta y cinco») | «En un libro publicado ese mismo año en Nueva York, Echenique defendió la consolidación: sostenía que miles de familias se habían beneficiado con ella.» (23, igual que ahora). Nueva York sale de la fuente del propio guion (*Vindicación*, Nueva York, 1855); el lugar le da escena y prepara el «huido del país» de s13 | Escribano (fe del lugar de edición), Sonido (s11), Pantalla (el folio del libro puede llevar `NUEVA YORK, 1855`) | historia | No | observado |
-| 9 | s05 ¶1 «Unas cartas muestran a uno de los que pedían favores…» | «Carta» se oye en s04 (Elías), s05 (La Fuente, dos), s07 (Murrieta) y s10 (El Comercio, dos): siete cartas de cuatro personas en ocho minutos. «Unas cartas muestran» además es verbo de informe | «El mariscal Antonio Gutiérrez de la Fuente también los pedía, y lo dejó por escrito.» (15 por 16). Las cartas se nombran recién en ¶2 y ¶3, con su fecha | Sonido (s05), Pantalla (la ficha del mariscal entra con su nombre, igual) | ritmo / adorno | No | medido (cuenta de «carta») |
+| 9 | s05 ¶1 «Unas cartas muestran a uno de los que pedían favores…» | «Carta» se oye en s04 (Elías), s05 (La Fuente, dos), s07 (Murrieta) y s10 (El Comercio, dos): siete cartas de cuatro personas en ocho minutos. «Unas cartas muestran» además es verbo de informe | «El mariscal Antonio Gutiérrez de la Fuente también los pedía, y lo dejó por escrito.» (15 por 17). Las cartas se nombran recién en ¶2 y ¶3, con su fecha | Sonido (s05), Pantalla (la ficha del mariscal entra con su nombre, igual) | ritmo / adorno | No | medido (cuenta de «carta») |
 | 10 | s04 ¶6 «…lo contó en una carta a Echenique.» | Oída, «una carta a Echenique» suena privada; en s10 son cartas publicadas en *El Comercio* y en el gancho «denunció el negocio en un periódico». Sin una palabra, el oído no une las tres | «Lo sabemos por Elías, que más tarde lo contó en una carta pública a Echenique.» (+1; Q, n. 114) | Escribano, Sonido (s04) | historia | No | observado |
 | 11 | s10 ¶1 «Pero alguien habló.» | Después de los canjes «en silencio», la voz salta atrás a agosto de 1853 sin marcarlo; si los contratos de las casas son posteriores a las cartas, el oído entiende que Elías denunció el lavado | Si el Escribano confirma que las cartas (agosto de 1853) son anteriores a los contratos de Uribarren y Montané: «Pero alguien ya había hablado.» Si no, queda igual. El retorno «en silencio» → «habló» se conserva en los dos casos | Escribano (cronología: Q, pp. 172 y 180), Sonido (s10) | verdad (cronología) | No | sin ver (fechas de los contratos no cotejadas por Texto) |
 | 12 | s01 ¶6 «Poco después, su nombre aparece en una lista de pagos…» | Entre la prisión (tras las cartas de agosto de 1853) y la lista de la indemnización (1855–1856) pasan unos dos años: «poco» puede decir más que el libro. Y el presente «aparece» después del pretérito «lo metieron» se oye como salto | «Después, su nombre aparece en una lista de pagos del propio Estado.» (−1). Si el Escribano da «poco después» por bueno, queda | Escribano, Plataforma (el bucle 4 no cambia) | verdad | No | sin ver (fechas sin cotejar por Texto) |
-| 13 | s12 ¶1 «Ya en el poder, el nuevo gobierno indemnizó…» | «Ya en el poder» sobra: un gobierno nuevo ya está en el poder | «El nuevo gobierno indemnizó a los antiguos dueños: trescientos pesos por cada persona liberada.» (−4) | Sonido (s12) | ritmo | No | observado |
+| 13 | s12 ¶1 «Ya en el poder, el nuevo gobierno indemnizó…» | «Ya en el poder» sobra: un gobierno nuevo ya está en el poder | «El nuevo gobierno indemnizó a los antiguos dueños: trescientos pesos por cada persona liberada.» (−5) | Sonido (s12) | ritmo | No | observado |
 | 14 | s10 ¶4 «Y a Elías todavía le faltaba aparecer en esa lista de pagos.» | «Le faltaba aparecer» suena a meta personal de Elías | «Y todavía faltaba que su nombre apareciera en esa lista de pagos.» (−1) | Sonido (s10), Plataforma (reenganche del bucle 4) | adorno | No | observado |
 | 15 | s08 ¶2, s15 ¶1 · «Quiroz» | 23 «Quiroz» y 6 «Quiroz llama…» en la voz: la fórmula se oye como plantilla (el problema que CLAUDE §0 nombra). Ninguna cautela del autor sale con estos dos cambios | s08: «Para Quiroz, fue una especulación muy rentable.» (−2). s15 ¶1: «Eso, para él, no cierra el caso: la prueba del historiador no es la del juez.» (−0; «él» = Quiroz, nombrado en la frase anterior) | Escribano (atribución intacta), Sonido (s08, s15) | ritmo | No | medido |
 | 16 | s06 ¶3 «La red de corrupción de la consolidación conectó…» | Tres «de» seguidos; «corrupción» se dice otra vez en la frase siguiente | «La red de la consolidación conectó a varias docenas de personas.» (−2) | Sonido (s06) | adorno | No | observado |
@@ -208,7 +208,7 @@ que la sigue lo deja anclado al especulador de s03.
   vale de mil pesos; IV, los ciento once mil de Elías; V, el viejo consolidado. Sí.
 - **Cada sección cierra con un «entonces»:** I (s03), III (s09), IV (s12) y el eco (s14). II cierra con «Así se infló la deuda»,
   que hace la misma función. Sí.
-- **Frases de ≤ 25 palabras:** sí (medido). Con las propuestas, la más larga queda en 23.
+- **Frases de ≤ 25 palabras:** sí (medido). Ninguna propuesta pasa de 23; la más larga del guion sigue siendo la de 25 de s02 ¶1, que no se toca.
 - **NIVEL_EP1 A1** (eco exacto de la pregunta en el clímax): sí, s14 ¶5. **A2** (toda frase nueva pasa por el Escribano antes de
   grabarse): vale para cada cambio de este archivo. **A4** (las tres preguntas del acta, «¿Qué hizo?», «¿Cuánto dinero se
   llevó?», «¿Qué le pasó?»): la voz no las dice; las actas de este episodio están solo en pantalla. Pregunta para Dirección, no
