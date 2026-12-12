@@ -5,16 +5,16 @@ import { Sfx } from '../../../components/audio/Sfx';
 import { fuente } from '../../../estilo/fuentes';
 import { textura } from '../../../estilo/recursos';
 import { TINTA, PLUMA } from '../../tinta/estilo';
-import { FlechaFlujo } from '../../tinta/Flechas';
+import { FlechaFlujo, puntosCurva } from '../../tinta/Flechas';
 import { camaraEn, type Encuadre, type Pt } from '../../tinta/mundo/camara';
 import { cerrada } from '../../tinta/Pluma';
-import { LAVADO, Lima, PUERTA } from './Lima';
+import { LAVADO, Lima } from './Lima';
 import { MapaVirreinato } from './MapaVirreinato';
 import { B, ENCUADRES, FPS, MAPA, MOVIMIENTOS } from './beats';
 import { Dibujo, Letrero, Trazo } from './Dibujo';
 import {
   aMundo, BOLSA_CAJA, BOLSA_NUDO, bolsa, CANETE, CANETE_CAJA, canete, CONTORNO, corona, CORONA_CAJA, CORONA_EN, CORREGIDOR,
-  CORREGIDOR_CAJA, corregidor, FIGURA_CAJA, figura, figuraColoca, FILA, filaX, hilo, NUDO, PAPEL_MANO, puntaTronco, RAMA_CORONA,
+  CORREGIDOR_CAJA, corregidor, FIGURA_CAJA, figura, figuraColoca, FILA, filaX, hilo, NUDO, PAPEL_MANO, RAMA_CORONA,
   SILLON, SILLON_CAJA, SILLON_PANEL, SILLON_REFLEJO, sillon, TRONCO, VARA, variacion, type Colocacion,
 } from './piezas';
 
@@ -42,20 +42,6 @@ const mezcla = (a: string, b: string, k: number) => {
 const matriz = (c: Colocacion) => `matrix(${c.ex} 0 0 ${c.ey} ${c.tx} ${c.ty})`;
 /** salida de un rótulo: `micro` (4 c, ligero) */
 const sale = (f: number, desde: number) => tramo(f, desde, 4, 'ligero');
-
-/* ───────────── el tronco: dónde cruza la muralla (A12 se detiene ahí; C1 termina el resto) ───────────── */
-const FRAC_PUERTA = (() => {
-  const N = 600;
-  let acc = 0, prev = puntaTronco(0), hasta = 0, mejor = Infinity;
-  for (let i = 1; i <= N; i++) {
-    const p = puntaTronco(i / N);
-    acc += Math.hypot(p.x - prev.x, p.y - prev.y);
-    const d = Math.hypot(p.x - PUERTA.x, p.y - PUERTA.y);
-    if (d < mejor) { mejor = d; hasta = acc; }
-    prev = p;
-  }
-  return hasta / acc;
-})();
 
 /* ───────────── etiqueta del precio (pantalla, colgada de la cresta del sillón) ───────────── */
 /**
@@ -86,8 +72,11 @@ const Etiqueta: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
   const ang = ETIQUETA.ang + asienta(f / FPS, B.desinfla / FPS, 4, 9, 3.4);
   const w = ETQ_ANCHO;
   const k = escritoPrecio(f);
+  // aparece cuando el medallón ya la contiene entera (antes la recortaba su borde)
+  const aparece = tramo(f, B.etiqueta, 8, 'ligero');
+  if (aparece <= 0.002) return null;
   return (
-    <g>
+    <g opacity={aparece}>
       <path d={`M${cresta.x} ${cresta.y} Q${cresta.x - 8} ${ojal.y + 30} ${ojal.x} ${ojal.y}`} fill="none" stroke={TINTA.tinta} strokeWidth={3} />
       <g transform={`translate(${ojal.x} ${ojal.y}) rotate(${ang.toFixed(3)})`}>
         <path d={`M4 0 L-20 -36 L${-w} -36 L${-w} 36 L-20 36 Z`} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={4} strokeLinejoin="round" />
@@ -110,8 +99,8 @@ const Etiqueta: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
 /* ───────────── las dos fichas del cargo de virrey (plan §2.1): diseñadas en E2, ancladas al mundo, a tamaño de pantalla ───────────── */
 const FICHA = { w: 604, h: 140, tam: 44 };
 const FICHAS = [
-  { id: 1, x: 332, y: 224, rot: -1.5, l1: 'Comprado a la Corona', l2: 'un comerciante, 1696', cae: B.ficha1 },
-  { id: 2, x: 332, y: 380, rot: 1, l1: 'Premio por servir al rey', l2: 'Castelldosrius, 1702', cae: B.ficha2 },
+  { id: 1, x: 332, y: 224, rot: -1.5, l1: 'Comprado a la Corona', l2: '1696', cae: B.ficha1 },
+  { id: 2, x: 332, y: 380, rot: 1, l1: 'Premio del rey', l2: 'Castelldosrius, 1702', cae: B.ficha2 },
 ].map((fi) => ({ ...fi, mundo: aMundoDesde({ x: fi.x, y: fi.y }, ENCUADRES.E2) }));
 
 const Fichas: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
@@ -121,7 +110,8 @@ const Fichas: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
       {FICHAS.map((fi) => {
         const p = aPantalla(fi.mundo, cam);
         const chinche = { x: p.x + FICHA.w / 2, y: p.y + 22 };
-        const kChinche = tramo(f, B.chinches + (fi.id - 1) * 3, 4, 'tenso');
+        // la chinche entra con su ficha: se clava en el cuadro en que la ficha toca
+        const kChinche = tramo(f, fi.cae - 2, 4, 'tenso');
         // cae desde 40 px arriba (tenso, 6 c) y toca en su beat; se aplasta como papel desde la chinche
         const cae = tramo(f, fi.cae - 6, 6, 'tenso');
         const g = impacto(t, fi.cae / FPS, 0.025);
@@ -136,7 +126,7 @@ const Fichas: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
                 <text x={24} y={122} fontFamily={fuente.maquina} fontSize={FICHA.tam} fill={TINTA.sombra}>{fi.l2}</text>
               </g>
             ) : null}
-            {/* la chinche: se clava antes (B3, vacía) y queda encima de la ficha */}
+            {/* la chinche: se clava con la ficha y queda encima */}
             {kChinche > 0.002 ? (
               <g transform={`translate(${chinche.x} ${chinche.y}) scale(${mix(1.8, 1, kChinche).toFixed(3)})`} opacity={clamp(kChinche * 3)}>
                 <circle cx={2} cy={3} r={8} fill={TINTA.sombra} opacity={0.4} />
@@ -156,8 +146,20 @@ const Fichas: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
 const HILOS = [
   { i: 3, r: 0 }, { i: 2, r: 3 }, { i: 4, r: 5 }, { i: 1, r: 7 }, { i: 5, r: 8 }, { i: 0, r: 10 }, { i: 6, r: 11 },
 ] as const;
-/** la bolsa punteada (A10): la misma bolsa, corrida 190 u de su dibujo (≈ 99 u de mundo) hacia el sillón */
-const PUNTEADA_DX = 190;
+/* ───────────── el puente (A9–A13): la plata sube, vuelve y crece; la ponen los de abajo ───────────── */
+/** la bolsa que vuelve: sale del asiento del sillón (base en el borde del asiento) y baja al suelo, delante del comerciante */
+const VUELVE_DE = { x: 600, y: 367 };
+const VUELVE_A = { x: 360, y: 660 };
+const VUELVE_SAGITA = -110;
+const VUELVE_CAMINO = puntosCurva(VUELVE_DE, VUELVE_A, VUELVE_SAGITA);
+/** la bolsa dibujada en su base (450, 1300) a escala de Cañete (0,52) */
+const BOLSA_ESC = 0.52;
+/** los funcionarios de abajo: el corregidor (reflejado) a escala 0,5, con el sombrero en y 880, fuera de la muralla */
+const FUNC_X = [300, 600, 900] as const;
+const FUNC_Y = 880;
+const funcColoca = (x: number): Colocacion => ({ tx: x + 0.5 * 516, ty: FUNC_Y - 0.5 * 615, ex: -0.5, ey: 0.5 });
+/** las flechas de plata: de encima de cada sombrero a debajo de «virrey» */
+const SUBE = FUNC_X.map((x, i) => ({ desde: { x, y: FUNC_Y - 22 }, hasta: { x: 540 + 60 * i, y: 592 }, sagita: [24, 0, -24][i] }));
 
 const Mundo: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
   const t = f / FPS;
@@ -174,12 +176,16 @@ const Mundo: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
   const nudoSrc = { x: BOLSA_NUDO.x, y: 1300 - (1300 - BOLSA_NUDO.y) * by };
   const nudo = aMundo(CANETE, nudoSrc.x, nudoSrc.y + bolsaY);
   const kPlata = tramo(f, B.plata, B.plataDura, 'pesado');
-  // A10–A11 · la bolsa punteada: lo que esperaba recuperar; «y más» la agranda un tercio desde su base
-  const kPunt = tramo(f, B.punteada, 10, 'ligero');
-  const crece = 1 + tramo(f, B.punteadaCrece, 10, 'natural') / 3;
-  // A12 + C1 · el tronco: del pie del sillón a la puerta de la muralla (pesado 14 c); en «Debajo» termina de bajar mientras la
-  // cámara baja (mismo peso que M3, la punta llega cuando la cámara frena)
-  const kTronco = FRAC_PUERTA * tramo(f, B.tronco, B.troncoDura, 'pesado') + (1 - FRAC_PUERTA) * tramo(f, B.debajo + 36, 61, 'solemne');
+  // A10–A11 · la bolsa que espera recuperar: punteada en el asiento («esperaba»), baja al comerciante por su flecha
+  // («recuperar», pesado 20 c) y crece ×1,8 en «más» (natural 12 c, se pasa y vuelve)
+  const kVuelve = tramo(f, B.vuelve, 10, 'ligero');
+  const kViaja = tramo(f, B.viaja, B.viajaDura, 'pesado');
+  const enCamino = VUELVE_CAMINO[Math.round(kViaja * (VUELVE_CAMINO.length - 1))];
+  const crece = 1 + 0.8 * tramo(f, B.mas, 12, 'natural') + asienta(t, (B.mas + 12) / FPS, 0.06, 18, 8) * tramo(f, B.mas, 12, 'natural');
+  // A12 · los funcionarios y sus flechas; A13 · el puente se apaga mientras la cámara sube (M2)
+  const kPuenteSale = tramo(f, B.puenteSale, 20, 'natural');
+  // C1 · el tronco: del pie del sillón al corregidor, entero mientras la cámara baja (mismo peso que M3; la punta llega al frenar)
+  const kTronco = tramo(f, B.tronco, B.troncoDura, 'solemne');
   // B2 · la corona y su rama
   const kCorona = tramo(f, B.corona, 12, 'natural');
   const kRama = tramo(f, B.rama, 10, 'ligero');
@@ -217,7 +223,7 @@ const Mundo: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
         </g>
       ) : null}
 
-      {/* A12 · tronco (rama de arista, 4 px de pantalla al llegar; 6 px en el tramo de la ciudad) */}
+      {/* C1 · tronco (rama de arista) */}
       <Trazo d={TRONCO} k={kTronco} ancho={5 / s} />
 
       {/* B2 · la rama de la corona al respaldo y la corona */}
@@ -233,20 +239,45 @@ const Mundo: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
         <path d={SILLON_REFLEJO} fill={TINTA.medio} opacity={0.55 * (1 - luz)} />
       </g>
 
-      {/* P4 · Cañete, su bolsa y la bolsa punteada */}
+      {/* P4 · Cañete y su bolsa */}
       <g transform={matriz(CANETE)}>
         <Dibujo id="sh3v3-canete" elems={canete} k={kCanete} esc={s * CANETE.ey} caja={CANETE_CAJA} />
         <g transform={`translate(0 ${bolsaY}) translate(${BOLSA_NUDO.x} 1300) scale(${bx.toFixed(4)} ${by.toFixed(4)}) translate(${-BOLSA_NUDO.x} -1300)`}>
           <Dibujo id="sh3v3-bolsa" elems={bolsa} k={kBolsa} esc={s * CANETE.ey * Math.sqrt(bx * by)} caja={BOLSA_CAJA} />
         </g>
-        {kPunt > 0.002 ? (
-          <g transform={`translate(${367 + PUNTEADA_DX} 1300) scale(${crece.toFixed(4)}) translate(${-367 - PUNTEADA_DX} -1300) translate(${PUNTEADA_DX} 0)`}>
-            <Trazo d={bolsa[1].d} k={kPunt} ancho={4 / (s * CANETE.ey * crece)} color={TINTA.sombra}
-              guion={`${12 / (s * CANETE.ey * crece)} ${9 / (s * CANETE.ey * crece)}`} />
-            <Trazo d={bolsa[3].d} k={kPunt} ancho={4 / (s * CANETE.ey * crece)} color={TINTA.sombra} />
-          </g>
-        ) : null}
       </g>
+
+      {/* A9–A13 · el puente: funcionarios, su plata que sube al virrey y la bolsa que vuelve al comerciante */}
+      {kPuenteSale < 0.999 ? (
+        <g opacity={1 - kPuenteSale}>
+          {FUNC_X.map((x, i) => {
+            const k = tramo(f, B.funcionarios + B.funcionariosRetrasos[i], 12, 'natural');
+            const c = funcColoca(x);
+            return (
+              <g key={i} transform={matriz(c)}>
+                <Dibujo id={`sh3v3-func-${i}`} elems={corregidor} k={k} esc={s * c.ey} caja={CORREGIDOR_CAJA} />
+              </g>
+            );
+          })}
+          {SUBE.map((a, i) => (
+            <FlechaFlujo key={i} id={`sh3v3-sube-${i}`} desde={a.desde} hasta={a.hasta} sagita={a.sagita}
+              k={tramo(f, B.subePlata + 3 * i, B.subePlataDura, 'pesado')} color={TINTA.tinta} relleno={TINTA.luz}
+              contorno={4} anchoCinta={18} escala={1 / s} lienzo={MUNDO} />
+          ))}
+          <FlechaFlujo id="sh3v3-vuelve" desde={{ x: VUELVE_DE.x, y: VUELVE_DE.y - 40 }} hasta={VUELVE_CAMINO[78]}
+            sagita={VUELVE_SAGITA * 0.8} k={kViaja} color={TINTA.sombra} relleno={TINTA.papel} contorno={3} anchoCinta={12}
+            escala={1 / s} lienzo={MUNDO} punteada />
+        </g>
+      ) : null}
+      {kVuelve > 0.002 ? (
+        <g transform={`translate(${enCamino.x.toFixed(2)} ${enCamino.y.toFixed(2)}) scale(${(BOLSA_ESC * crece).toFixed(4)}) translate(-450 -1300)`}
+          opacity={clamp(kVuelve * 2)}>
+          <path d={bolsa[1].d} fill={TINTA.luz} opacity={0.7} />
+          <Trazo d={bolsa[1].d} k={kVuelve} ancho={4 / (s * BOLSA_ESC * crece)} color={TINTA.tinta}
+            guion={`${12 / (s * BOLSA_ESC * crece)} ${9 / (s * BOLSA_ESC * crece)}`} />
+          <Trazo d={bolsa[3].d} k={kVuelve} ancho={4 / (s * BOLSA_ESC * crece)} color={TINTA.tinta} />
+        </g>
+      ) : null}
 
       {/* C1–C3 · corregidor, vara y coronita */}
       <g transform={matriz(CORREGIDOR)}>
@@ -305,13 +336,15 @@ const Mundo: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
 /* ───────────── rótulos anclados al mundo (tamaño de pantalla constante; sin filtro de pluma) ───────────── */
 /** tres cuerpos (plan §3): 64 cartela · 52 lugar y cargo nuevo · 44 dato y nota */
 const LIMA_EN = aMundoDesde({ x: 790, y: 1090 }, ENCUADRES.E2);
+const INVERSION_EN = aMundoDesde({ x: 40, y: 270 }, ENCUADRES.E1b);
 const Rotulos: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
   const p = (x: number, y: number) => aPantalla({ x, y }, cam);
   const comerciante = p(150, 512);
-  // «virrey»: bajo el asiento, a 24 px a la derecha del tronco (que baja desde el pie en A12). A la izquierda chocaba con
-  // «un comerciante» en E1b (render 1, c 240)
+  // «virrey»: centrado bajo el asiento; las flechas de plata de los funcionarios llegan justo debajo de la palabra
   const pie = p(600, 512);
-  const virreyX = pie.x + 24;
+  // «inversión»: sobre la cabeza del comerciante, a la izquierda de la flecha de plata que subió (diseñado en E1b)
+  const inv = p(INVERSION_EN.x, INVERSION_EN.y);
+  const func = p(600, 1097);
   const lima = p(LIMA_EN.x, LIMA_EN.y);
   const rey = p(CORONA_EN.x, CORONA_EN.y - 100);
   const corr = p(440, 1005);
@@ -323,8 +356,12 @@ const Rotulos: React.FC<{ f: number; cam: Encuadre }> = ({ f, cam }) => {
     <g>
       <Letrero id="sh3v3-canete" texto="un comerciante" x={comerciante.x} y={comerciante.y + 64} tam={44} em={7.849} halo
         k={tramo(f, B.caneteRotulo, 12, 'ligero')} sale={sale(f, B.caneteSale)} />
-      <Letrero id="sh3v3-virrey" texto="virrey" x={virreyX} y={pie.y + 64} tam={44} em={3.468} halo
+      <Letrero id="sh3v3-virrey" texto="virrey" x={pie.x} y={pie.y + 64} tam={44} em={3.468} ancla="middle" halo
         k={tramo(f, B.virrey, 8, 'ligero')} sale={sale(f, B.debajo)} />
+      <Letrero id="sh3v3-inversion" texto="inversión" x={inv.x} y={inv.y} tam={52} em={5.3} familia={fuente.imprentaItalica} halo
+        k={tramo(f, B.inversion, 10, 'ligero')} sale={sale(f, B.puenteSale)} />
+      <Letrero id="sh3v3-func" texto="funcionarios" x={func.x} y={func.y + 58} tam={44} em={6.9} ancla="middle" halo
+        k={tramo(f, B.funcionarios + 6, 12, 'ligero')} sale={sale(f, B.puenteSale)} />
       <Letrero id="sh3v3-lima" texto="Lima" x={lima.x} y={lima.y} tam={52} em={2.068} familia={fuente.imprentaItalica} halo
         k={tramo(f, B.lima, 10, 'ligero')} sale={sale(f, B.chinches)} />
       <Letrero id="sh3v3-rey" texto="rey de España" x={rey.x} y={rey.y} tam={44} em={6.958} ancla="middle" halo
@@ -374,8 +411,8 @@ export const ArbolSh03: React.FC = () => {
   const conMapa = mapaOp > 0.002;
   const conMundo = frame >= B.iris;
   const enIris = conMundo && frame < B.iris2 + B.iris2Dura;
-  // el anillo de tinta del medallón se apaga cuando ya no hay mapa afuera
-  const anilloOp = 1 - tramo(frame, B.iris + 36, 18, 'ligero');
+  // el anillo de tinta del medallón queda mientras haya mapa afuera y se apaga con él: el borde es siempre tinta contra mapa
+  const anilloOp = 1 - tramo(frame, B.mapaSale, B.mapaSaleDura, 'natural');
   const mundo = (
     <g>
       <g transform={`translate(${CENTRO_SH.x} ${CENTRO_SH.y}) scale(${cam.s.toFixed(5)}) translate(${(-cam.cx).toFixed(3)} ${(-cam.cy).toFixed(3)})`}>
