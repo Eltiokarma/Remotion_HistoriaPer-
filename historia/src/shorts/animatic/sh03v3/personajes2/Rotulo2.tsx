@@ -104,7 +104,7 @@ export const ROTULOS2: Rotulo2[] = [
   { de: 'bolsa', texto: '250 000 pesos', beat: 'A7 · «250» 4,50 s (en la etiqueta del sillón)', fuente: 'biblia', estado: 'listo' },
   { de: 'sitial', texto: 'virrey', beat: 'A8 · «virrey» 6,30 s', fuente: 'la voz; el sillón es símbolo (su forma, [VERIFICAR])', estado: 'listo' },
   { de: 'Lima', texto: 'Lima', beat: 'B1 · «Lima» 17,20 s (v3e: plano P7, hilo al palacio)', fuente: 'la voz; plan_animacion_v3 §1 (A1–B1: «Lima» se rotula cuando la voz lo dice)', estado: 'listo' },
-  { de: 'bolsa vacía', texto: 'inversión', beat: '«lógica» 8,84 s (v3e: plano P4, hilo a la bolsa vacía)', fuente: 'concepto, no dato: revisión del coordinador en b1b2.md (2026-12-12), la compra del cargo como inversión que se espera recuperar (la voz, 9,86–12,8 s)', estado: 'listo' },
+  { de: 'sitial (P4)', texto: 'inversión', beat: '«lógica» 8,84 s (v3e: plano P4; Karma 12-12: sin bolsa, el hilo va al sitial del palacio)', fuente: 'concepto, no dato: revisión del coordinador en b1b2.md (2026-12-12), la compra del cargo como inversión que se espera recuperar (la voz, 9,86–12,8 s)', estado: 'listo' },
   { de: 'corona', texto: 'rey de España', beat: 'B2 · «rey» 19,68 s', fuente: 'la voz; Corona de España', estado: 'listo' },
   { de: 'libro', texto: 'COBRÓ · DECLARÓ', beat: 'F15 / F17 · 119,40 s y 122,84 s (cabeceras)', fuente: 'dos cuentas, Q p. 68', estado: 'listo' },
   { de: 'monedas', texto: '4 a 9 pesos al año', beat: 'C13 · «cuatro» 45,32 s (v3e: plano Q8, hilo al cuenco)', fuente: 'Q pp. 67-68 («entre cuatro y nueve pesos»); guion_apertura §8.2; la v1 y la v2 ya lo rotulaban', estado: 'listo' },
@@ -122,5 +122,10 @@ export const ROTULOS2: Rotulo2[] = [
   { de: 'ficha', texto: 'comerciantes flamencos', linea2: 'Sevilla', beat: 'B9B10 T10 · «comerciantes» 145,83 s · «Sevilla» 147,73 s', fuente: 'TEMPUS p. 59 (biblia.md)', estado: 'listo' },
   // B11B12 (150–179,3 s, planos/PlanosB11B12.tsx)
   { de: 'Cañete apagado', texto: 'Acapulco · 20 de abril de 1697', beat: 'R5 · «Acapulco» 160,36 s (ficha a máquina; la fecha se escribe desde 161,07 s). Reemplaza en pantalla a «† Acapulco / 20 de abril de 1697»', fuente: 'biblia (2026-12-12, TEMPUS p. 59: «cayó enfermo y falleció el 20 de abril de 1697» en Acapulco)', estado: 'listo' },
+  // Karma 12-12 (videos/shorts/ep1/sh03/v3/correcciones_karma_1212.md)
+  { de: 'mapa', texto: 'Virreinato del Perú · 1696', linea2: 'límites aproximados', beat: 'P0 · cartela del mapa, 0–2,6 s (la voz nueva dirá «Virreinato del Perú, mil seiscientos noventa y seis»)', fuente: 'audiencias antes de 1717 y Venezuela fuera: biblia, Registro 2026-12-12 · mapa (extensión APROXIMADA; [VERIFICAR] contra un mapa histórico con fuente); 1696: Q p. 71 n. 25', estado: 'listo' },
+  { de: 'etiqueta del precio', texto: '≈ US$ 9 millones*', beat: 'P2 · 5,27 s (tras el golpe de la etiqueta) y R10 · ≈ 175 s («doscientos»)', fuente: 'cálculo en biblia, Registro 2026-12-12 · conversión (25,56 g de plata fina por peso × 250 000; plata 43,7–45,1 USD/oz, 10–12 dic. 2026)', estado: 'listo' },
+  { de: 'nota (pantalla)', texto: '*valor de su plata al precio', linea2: 'de hoy (dic. 2026)', beat: 'P2–P3 · 5,73–8,8 s; R10 · 175,4 s hasta el final, con «: ≈ S/ 31 millones»', fuente: 'método de Karma (12-12); tipo de cambio 3,472 SUNAT 10-12-2026 (Expreso); biblia, Registro 2026-12-12 · conversión', estado: 'listo' },
+  { de: 'Cañete (R9)', texto: 'virrey del Perú', linea2: 'título comprado', beat: 'R9 · «título» 172,6 s (etiqueta debajo de «conde de Cañete»)', fuente: 'TEMPUS p. 59 («250.000 pesos a cambio de ser nombrado virrey del Perú»); Q p. 71 (contrato privado con la Corona)', estado: 'listo' },
   { de: 'Cañete apagado', texto: '¿Era corrupto?', beat: 'R6–R7 · «corrupto» 164,48 s', fuente: 'la voz; plan_animacion_v3 §2.12 y I3 (la pregunta del giro: excepción `texto-repite-voz` declarada)', estado: 'listo' },
 ];

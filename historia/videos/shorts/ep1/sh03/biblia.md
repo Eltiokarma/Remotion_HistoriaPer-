@@ -206,3 +206,49 @@ V1: el gancho sobre Cañete y la escena sostenida en el libro del corregidor; vi
       dónde venía su fortuna.
   - **El remate final y su duración** están en `v3/guion_resto.md` §10. El short dura unos 2:42–2:46 (estimado). Pasa los
     2:30 aprobados, y hay recortes propuestos en §10.7.
+- 2026-12-12 · **Correcciones de imagen de Karma (V3e; informe `v3/correcciones_karma_1212.md`).** Datos nuevos en pantalla y
+  sus fuentes. Esta sesión **no pudo abrir páginas** (la red solo deja el buscador): todo lo que sigue se vio en los resúmenes
+  del buscador, no leído a texto completo, y así se marca.
+  - **Mapa · extensión del virreinato en 1696.**
+    - Antes de 1717 el virreinato del Perú comprendía las audiencias de Panamá, Santa Fe, Quito, Lima y Charcas; en 1717 se
+      desgajó el de Nueva Granada con Santa Fe, Quito y Panamá. Visto en el buscador: Wikipedia, «Viceroyalty of Peru»
+      (https://en.wikipedia.org/wiki/Viceroyalty_of_Peru) y LibreTexts, «El virreinato del Perú». Para citarlo en serio falta
+      una fuente académica leída: **[VERIFICAR]** con Andrien, *Crisis y decadencia. El virreinato del Perú en el siglo XVII*
+      (BCRP, 2020; https://www.bcrp.gob.pe/docs/Publicaciones/libros/2020/crisis-y-decadencia-el-virreinato-del-peru-en-el-siglo-xvii.pdf).
+    - Chile: audiencia en Santiago desde 1609, con gobernador y capitán general propio, dentro del virreinato (buscador,
+      mismas fuentes).
+    - Buenos Aires: audiencia creada en 1661 (Río de la Plata, Paraguay y Tucumán), extinguida por real cédula del 31-12-1671,
+      cumplida el 26-10-1672; sus pleitos volvieron a Charcas (buscador: Wikipedia, «Real Audiencia of Buenos Aires»).
+    - Venezuela: bajo la audiencia de Santo Domingo hasta 1717 (y otra vez 1723–1739), no del Perú (buscador: Wikipedia,
+      «Province of Venezuela»; Boletín de la Academia Nacional de la Historia, Caracas, 1986). El vínculo con Nueva España es
+      indirecto, por esa audiencia.
+    - **Cómo se dibuja (inferido, no dato):** unión de los países actuales Panamá, Colombia, Ecuador, Perú, Bolivia, Paraguay,
+      Chile, Argentina y Uruguay sobre Natural Earth 1:50 m (dominio público, `world-atlas/countries-50m`, ISC). Es una
+      **aproximación**: las fronteras de hoy no son las de 1696. Patagonia, el Chaco y la Amazonía entran como jurisdicción
+      reclamada, no ocupada. La frontera con el Brasil portugués era difusa (Tordesillas en el papel; bandeirantes y misiones en
+      la práctica; la Colonia del Sacramento portuguesa desde 1680): se dibuja punteada y desvanecida. En pantalla, «límites
+      aproximados». **[VERIFICAR]** el contorno contra un mapa histórico con fuente antes del render final.
+  - **Bandera de la nave · Cruz de Borgoña.** Aspa roja de troncos nudosos sobre blanco, usada por la Monarquía Hispánica como
+    enseña militar y naval desde comienzos del s. XVI hasta comienzos del XVIII (buscador: Wikipedia, «Cross of Burgundy»;
+    FOTW, «Spain: Cross of Burgundy flag», https://www.fotw.info/flags/es_brgdy.html, que la da en fortalezas navales en los
+    s. XVI–XVII; AESVM, «La cruz de Borgoña», que cita pinturas de combates navales, p. ej. Loef, 1640). **Cautela:** también
+    se usaban banderas blancas con el escudo real y, en algunas pinturas, la cruz sobre fondo azul; no hay fuente que diga qué
+    bandera llevaba cada tipo de nave en 1696. La Cruz de Borgoña es la convención más citada, no un dato de esta nave.
+  - **Conversión de los 250 000 pesos (método de Karma: valor de su plata a precio de hoy).**
+    - Peso de a ocho: 8 reales; el real, a 67 por marco de Castilla (230,0465 g) = 3,4335 g → 27,468 g por peso. Ley de
+      11 dineros 4 granos = 268/288 = 0,93056. Plata fina: 27,468 × 0,93056 = **25,561 g** (estándar de la pragmática de
+      Medina del Campo, 1497; vigente hasta la reforma de 1728). Visto en el buscador: Wikipedia, «Spanish real» (67 por marco,
+      0,9306) y artículos de la UCM y de *Studia Historica* (talla de 67 piezas, 11 dineros 4 granos). **[VERIFICAR]** contra
+      el texto de la pragmática o un estudio numismático leído (no se pudo abrir ninguno).
+    - 250 000 × 25,561 g = **6 390 kg** = **205 449 onzas troy** (31,1035 g).
+    - Plata, USD por onza troy: 43,7 (Kitco, 12-12-2026, el dato de Karma; esta sesión no pudo abrirlo); 43,93 (Fortune,
+      11-12-2026, dato de Karma); 44,61 (Trading Economics, 10-12-2026) y 45,10 (Fortune, 10-12-2026), vistos en el buscador.
+      → **8,98 a 9,27 millones de dólares**: «≈ US$ 9 millones».
+    - Soles: 3,472 S/ por dólar (venta, SUNAT, 10-12-2026, según *Expreso*; el del 11 o 12 no apareció) → **31,2 a 32,2
+      millones**: «≈ S/ 31 millones» (con 43,7 USD/oz; con 45,1 serían 32).
+    - **Cautelas:** (1) **[VERIFICAR]** que los 250 000 pesos de TEMPUS p. 59 sean pesos de a ocho (corrientes) y no pesos
+      ensayados o escudos: con otra unidad la cifra cambia (en Lima circulaba también el peso ensayado de 450 maravedís, contra
+      272 del de a ocho). (2) Es el valor de la plata metálica, no el poder de compra de 1696. (3) La plata acuñada en Potosí
+      tras el fraude de 1649 se reformó en 1652; no se sabe con qué moneda se pagó.
+  - «virrey del Perú · título comprado» (R9): TEMPUS p. 59 («250.000 pesos a cambio de ser nombrado virrey del Perú»); Q p. 71.
+    El virreinato es un cargo y no un título nobiliario; «título» es la palabra de la voz y Karma lo pidió así.

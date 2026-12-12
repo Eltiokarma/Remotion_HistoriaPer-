@@ -32,7 +32,7 @@ Estados: **listo** = tiene fuente y puede ir a pantalla · **verificar** = falta
 | bolsa | 250 000 pesos | listo | 1,0 | 446 | A7 · «250» 4,50 s (en la etiqueta del sillón) | biblia |
 | sitial | virrey | listo | 1,0 | 227 | A8 · «virrey» 6,30 s | la voz; el sillón es símbolo (su forma, [VERIFICAR]) |
 | Lima | Lima | listo | 1,0 | 165 | B1 · «Lima» 17,20 s (v3e: plano P7, hilo al palacio) | la voz; plan_animacion_v3 §1 (A1–B1: «Lima» se rotula cuando la voz lo dice) |
-| bolsa vacía | inversión | listo | 1,0 | 321 | «lógica» 8,84 s (v3e: plano P4, hilo a la bolsa vacía) | concepto, no dato: revisión del coordinador en b1b2.md (2026-12-12): la compra del cargo como inversión que se espera recuperar (la voz, 9,86–12,8 s) |
+| sitial (P4) | inversión | listo | 1,0 | 321 | «lógica» 8,84 s (v3e: plano P4; Karma 12-12: sin bolsa, hilo al sitial del palacio) | concepto, no dato: revisión del coordinador en b1b2.md (2026-12-12): la compra del cargo como inversión que se espera recuperar (la voz, 9,86–12,8 s) |
 | corona | rey de España | listo | 1,0 | 446 | B2 · «rey» 19,68 s | la voz; Corona de España |
 | libro | COBRÓ · DECLARÓ | listo | 1,0 | 508 | F15 / F17 · 119,40 s y 122,84 s (cabeceras) | dos cuentas, Q p. 68 |
 | monedas | 4 a 9 pesos al año | listo | 1,1 | 601 | C13 · «cuatro» 45,32 s (v3e: plano Q8, hilo al cuenco) | Q pp. 67-68 («entre cuatro y nueve pesos»); guion_apertura §8.2; la v1 y la v2 ya lo rotulaban |
@@ -47,6 +47,10 @@ Estados: **listo** = tiene fuente y puede ir a pantalla · **verificar** = falta
 | comerciante (B9B10) | Francisco Núñez / de Villavicencio | listo | 1,8 | 508 | B9B10 T8 · «Francisco» 140,93 s | TEMPUS p. 59; Q p. 71 n. 25 |
 | ficha (B9B10) | comerciantes flamencos / Sevilla | listo | 1,7 | 860 (ficha) | B9B10 T10 · «comerciantes» 145,83 s | TEMPUS p. 59 |
 | Cañete apagado | Acapulco · 20 de abril de 1697 (B11B12) | listo | 1,8 | 836 (ficha de 44) | R5 · «Acapulco» 160,36 s; la fecha se escribe desde 161,07 s | biblia (2026-12-12): TEMPUS p. 59, «cayó enfermo y falleció el 20 de abril de 1697», en Acapulco |
+| mapa (Karma 12-12) | Virreinato del Perú · 1696 / límites aproximados | listo | 2,6 | 350 (cartela) | P0 · cartela, 0–2,6 s | audiencias antes de 1717, Venezuela fuera: biblia, Registro 2026-12-12 · mapa (extensión APROXIMADA, [VERIFICAR] contra mapa histórico); 1696: Q p. 71 n. 25 |
+| etiqueta del precio (Karma 12-12) | ≈ US$ 9 millones* | listo | 1,0 | 600 (tira) | P2 · 5,27 s y R10 · ≈ 175 s | cálculo: biblia, Registro 2026-12-12 · conversión |
+| nota de pantalla (Karma 12-12) | *valor de su plata al precio / de hoy (dic. 2026) [R10: + «: ≈ S/ 31 millones»] | listo | 2,8 (P2–P3: 3,5 s en pantalla) · 3,8 (R10: 3,9 s, quieta hasta el final) | 936 (banda) | P2–P3 · 5,73–8,8 s; R10 · 175,4 s → final | método de Karma; plata 43,7–45,1 USD/oz; 3,472 S/ por US$ (SUNAT 10-12-2026, Expreso) |
+| Cañete (R9, Karma 12-12) | virrey del Perú / título comprado | listo | 1,8 | ≈ 540 (etiqueta chica) | R9 · «título» 172,6 s, bajo «conde de Cañete» | TEMPUS p. 59; Q p. 71 |
 | Cañete apagado | ¿Era corrupto? (B11B12) | listo | 1,0 | 477 | R6–R7 · «corrupto» 164,48 s | la voz; plan_animacion_v3 §2.12 e I3: la pregunta del giro (excepción `texto-repite-voz` declarada) |
 
 Notas:
