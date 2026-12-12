@@ -1,0 +1,429 @@
+[
+ {
+  "id": "s00.p1",
+  "afirmacion": "En Londres, en 1822, el Perú en guerra firma un préstamo: promete devolver 100 y recibe 75.",
+  "pieza": "V_BANCO: casa-bancaria-noche, obj-22-contrato-emprestito, obj-12-monedas, «£1 200 000», barras 100 y 75; mapa Natural Earth; abajo «LONDRES · EL PRÉSTAMO»",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s00.p2",
+  "afirmacion": "La pregunta queda escrita y quieta: ¿cuán endeudado nace un país que acaba de independizarse?",
+  "pieza": "ficha PREG (la pregunta a pantalla, quieta)",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s00.p3",
+  "afirmacion": "En Lima, el nuevo gobierno confisca las haciendas de los fieles a España, en nombre de la causa patriota.",
+  "pieza": "V_LIMA: valle-costa-central, hacienda-portada-capilla, sello «CONFISCADA», «EN NOMBRE DE LA CAUSA PATRIOTA»; medallón Quiroz",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s00.p4",
+  "afirmacion": "De los dos préstamos llega solo la mitad, y en 1826 el Perú deja de pagar.",
+  "pieza": "fichas MITAD («1822 + 1825: LLEGA LA MITAD») e IMPAGO · 1826; gato chistera-moneda",
+  "afirma": "a medias",
+  "boceto": null
+ },
+ {
+  "id": "s01.p1",
+  "afirmacion": "El préstamo de 1822 tiene historia: la cámara vuelve por el riel dos años, hasta 1820.",
+  "pieza": "viaje de cámara por el riel 1825 → 1821; ninguna pieza nueva",
+  "afirma": "a medias",
+  "boceto": "bocetos/s01.p1.svg"
+ },
+ {
+  "id": "s01.p2",
+  "afirmacion": "En 1820 San Martín desembarca en la costa del Perú con un ejército venido de Chile.",
+  "pieza": "medallón San Martín; V_BAHIA: bahia-desierta-costa-sur, transporte-tropas-1820, bandera chilena-1817, «8 DE SEPTIEMBRE DE 1820 · DESEMBARCA»; tira VIRREINATO",
+  "afirma": "a medias",
+  "boceto": "bocetos/s01.p2.svg"
+ },
+ {
+  "id": "s01.p3",
+  "afirmacion": "La Serna depone al virrey Pezuela; San Martín entra en Lima y proclama una independencia que falta ganar.",
+  "pieza": "EP1/PEZUELA con sello DEPUESTO, EP1/LASERNA, flecha «LO DEPONE, 1821»; LIMA21 lima-desde-rimac «LIMA · 28 DE JULIO DE 1821»",
+  "afirma": "a medias",
+  "boceto": null
+ },
+ {
+  "id": "s01.p4",
+  "afirmacion": "La caja del Estado ya está vacía: el virreinato saca préstamos, voluntarios o forzados, a los comerciantes de Lima.",
+  "pieza": "fichas ERARIO21 («EL ERARIO · LA CAJA DEL ESTADO») y ELITE («PRÉSTAMOS VOLUNTARIOS O FORZADOS»); flecha de despojo",
+  "afirma": "a medias",
+  "boceto": null
+ },
+ {
+  "id": "s01.p5",
+  "afirmacion": "Dos deudas, dos carriles: arriba la de afuera, Londres; abajo la de adentro, el Perú.",
+  "pieza": "tiras CARRIL_A «AFUERA · LONDRES» y CARRIL_B «ADENTRO · EL PERÚ» sobre el riel",
+  "afirma": "sí",
+  "boceto": "bocetos/londres.svg"
+ },
+ {
+  "id": "s01.p6",
+  "afirmacion": "El Perú hereda de la colonia más de catorce millones de pesos de deuda, y era legítima.",
+  "pieza": "LEGAJO papeles-deuda + ficha DEUDA14; medallón Quiroz",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s01.p7",
+  "afirmacion": "Se suman reclamos contra el Estado, sin pagar, por unos siete millones de pesos más.",
+  "pieza": "ficha RECLAMOS7 «+ UNOS 7 MILLONES DE PESOS»",
+  "afirma": "a medias",
+  "boceto": null
+ },
+ {
+  "id": "s01.p8",
+  "afirmacion": "El país nace con dos deudas: la de adentro viene de la colonia y la guerra; la de afuera empieza en Londres.",
+  "pieza": "«EL CAMINO: DE 1820 A 1849»; cuervo con galleta",
+  "afirma": "a medias",
+  "boceto": "bocetos/londres.svg"
+ },
+ {
+  "id": "s02.p1",
+  "afirmacion": "Los jefes toman lo que hay; a cada uno se le harán tres preguntas.",
+  "pieza": "velo negro con «¿QUÉ HIZO?», «¿CUÁNTO DINERO SE LLEVÓ?», «¿QUÉ LE PASÓ?»; antes, plano a San Martín y al erario",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s02.p2",
+  "afirmacion": "San Martín y Monteagudo expropian a la élite de Lima; los vecinos protestan; a Monteagudo lo expulsan en 1822.",
+  "pieza": "medallón MONTEAGUDO con expresiones y sello EXPULSADO · 1822; tira EXPROPIA; ficha VECINOS + vecino-protesta-1822; ficha IGLESIAS; acta",
+  "afirma": "a medias",
+  "boceto": "bocetos/s02.p2.svg"
+ },
+ {
+  "id": "s02.p3",
+  "afirmacion": "El secuestro: el Estado embarga haciendas y casas de realistas, valoradas en unos dos millones de pesos.",
+  "pieza": "tira SECUESTRO; V_VALLE: valle-costa-central, 5 haciendas con sello-lacre, «SECUESTRADAS: ≈ 2 MILLONES», «REALISTAS = FIELES A ESPAÑA»",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s02.p4",
+  "afirmacion": "Las haciendas no se venden y terminan entregadas a oficiales que piden recompensa.",
+  "pieza": "obj-61-letrero-se-vende; oficial-reclama ×2 (ciclo v7)",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s02.p5",
+  "afirmacion": "La cuenta: el dueño pierde, el Estado no cobra, el oficial se queda con la tierra.",
+  "pieza": "«1 · TOMAR», «2 · NO VENDER», «3 · PREMIAR» sobre el valle; las haciendas se corren",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s02.p6",
+  "afirmacion": "Ahora el premio es una hacienda, y la recibe el oficial Echenique.",
+  "pieza": "ficha OFICIALES PREMIADOS; medallón ECHENIQUE (busto de 1851); flecha",
+  "afirma": "a medias",
+  "boceto": "bocetos/s02.p6.svg"
+ },
+ {
+  "id": "s02.p7",
+  "afirmacion": "Cochrane, jefe de la flota de la expedición, se apropia de la plata en barras; Quiroz no da el monto.",
+  "pieza": "medallón silueta Cochrane; V_COCHRANE: mar-franja, fragata-escuadra-chilena, bandera chilena-1817, barras-plata-apiladas, «COCHRANE · JEFE DE LA FLOTA CHILENA»; acta «NO CONSTA EN EL LIBRO»",
+  "afirma": "a medias",
+  "boceto": "bocetos/s02.p7.svg"
+ },
+ {
+  "id": "s02.p8",
+  "afirmacion": "Quiroz le pone nombre a todo esto: saqueo patriota.",
+  "pieza": "velo con «SAQUEO PATRIOTA · ASÍ LO LLAMÓ ALFONSO W. QUIROZ»",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s03.p1",
+  "afirmacion": "En 1824 el cónsul de Estados Unidos llama invasores a los que vinieron a proclamar la libertad.",
+  "pieza": "medallón TUDOR (Sully, póstumo, PD); tira CARTA_TUDOR «CARTA DEL 3 DE MAYO DE 1824: LLAMA “INVASORES” A SAN MARTÍN»",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s03.p2",
+  "afirmacion": "Bolívar sigue el mismo camino: confisca los bienes de los refugiados del Callao y la plata de las iglesias.",
+  "pieza": "medallón BOLÍVAR con sello RECOMPENSADO · 1826; V_CALLAO: real-felipe-desde-mar, espanola-guerra-1785, «BOLÍVAR CONFISCA BIENES», obj-49-caliz-candelero; CONGRESO26; acta",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s03.p3",
+  "afirmacion": "Al que perdió algo le queda un reclamo o un billete; el Estado emite más y pierde el crédito.",
+  "pieza": "recibo-prestamo-forzoso; T_RECLAMO; billete-gobierno ×4 en pila; T_BILLETE; T_SINRESP «MÁS BILLETES, SIN RESPALDO»; mano-cierra-cofre",
+  "afirma": "a medias",
+  "boceto": "bocetos/s03.p3.svg"
+ },
+ {
+  "id": "s03.p4",
+  "afirmacion": "Quiroz ve una costumbre: tapar el saqueo con deuda pública, que pagará la gente común, más cara.",
+  "pieza": "PILA papeles-deuda; T_PILA; ficha GENTE «LA GENTE COMÚN»; Quiroz; silencio de 2 s",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s03.p5",
+  "afirmacion": "Lo que se tomó en nombre de la patria no desapareció: se volvió deuda.",
+  "pieza": "velo con «LO QUE SE TOMÓ EN NOMBRE DE LA PATRIA / SE VOLVIÓ DEUDA»",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s04.p1",
+  "afirmacion": "Sin crédito adentro, se vuelve a Londres en 1822: dos enviados de San Martín negocian con el banquero Kinder.",
+  "pieza": "V_CITY: city-tamesis-1822, paquebote-1822, britanica-mercante; medallones García del Río y Paroissien; tira ENVIADOS; silueta Kinder con chistera; flecha contrato",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s04.p2",
+  "afirmacion": "Kinder vende el préstamo en bonos: un papel de cien libras que se compra y se vende, al seis por ciento.",
+  "pieza": "V_BONO: city-calle-lluvia, bono-viejo-1822, «£100», caballero-compra-bono (ciclo)",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s04.p3",
+  "afirmacion": "Llegan 75 y se deben 100: un abogado de la Corona británica declara el contrato nulo en la práctica, por usura.",
+  "pieza": "barras (cajas), «6 % AL AÑO SOBRE LOS 100», obj-11-pagina-periodico como sustituto del abogado, «USURA = INTERÉS EXCESIVO»",
+  "afirma": "no",
+  "boceto": "bocetos/s04.p3.svg"
+ },
+ {
+  "id": "s04.p4",
+  "afirmacion": "Paroissien negocia con Kinder por el Perú y a la vez hace negocios privados con el mismo Kinder.",
+  "pieza": "flecha «NEGOCIOS PRIVADOS» sobre la del contrato (Paroissien–Kinder); tira IMPROPIOS; gato con pluma, cuervo",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s04.p5",
+  "afirmacion": "El Congreso aprueba el préstamo en 1823; acusan a Riva-Agüero de pedir cien mil pesos y tierras; La Fuente lo acusa.",
+  "pieza": "ficha CONGRESO23; medallón Riva-Agüero; medallón La Fuente 1825; flechas «100 000 PESOS Y TIERRAS» y «ESPANTOSA DILAPIDACIÓN»",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s05.p1",
+  "afirmacion": "En 1825 se firma un segundo préstamo con Kinder; Robertson lo contrata cobrando una comisión del dos por ciento.",
+  "pieza": "ficha CONTRATO25; silueta Robertson; flecha «COMISIÓN: 2 %»",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s05.p2",
+  "afirmacion": "Kinder no entrega lo convenido: la mitad se va en comisiones e intereses, y lo que llega se malgasta.",
+  "pieza": "V_MITAD: casa-bancaria-noche, obj-12-monedas ×3, barras; Quiroz; gato con moneda escondida; ficha OFI_BOL al cierre",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s05.p3",
+  "afirmacion": "A fines de 1825 se desploma la bolsa de Londres; en 1826 el Perú deja de pagar y sus bonos caen a treinta.",
+  "pieza": "V_PATIO: city-patio-corredores (patio anónimo), barras del precio, «EL PRECIO DEL BONO PERUANO», «IMPAGO · 1826», corredor-desplome; tira A30 al empezar p4",
+  "afirma": "a medias",
+  "boceto": null
+ },
+ {
+  "id": "s05.p4",
+  "afirmacion": "Sin sueldo, los diplomáticos peruanos se vuelven acreedores de su propio Estado y se enriquecen con comisiones.",
+  "pieza": "ficha OLMEDO («OLMEDO Y PAREDES», sin foto); tira A30; tira SUELDOS «SIN SUELDO: ACREEDORES DE SU PROPIO ESTADO»; cuervo",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s05.p5",
+  "afirmacion": "Queda en Londres una deuda de cerca de 1 800 000 libras, y la bolsa se cierra para el Perú hasta los años cuarenta.",
+  "pieza": "durante el párrafo: Quiroz con «SEGÚN QUIROZ: SE ENRIQUECEN…» (del párrafo anterior); DEUDA18 y «BOLSA CERRADA 1826 → 1849» entran en p6",
+  "afirma": "no",
+  "boceto": "bocetos/s05.p5.svg"
+ },
+ {
+  "id": "s05.p6",
+  "afirmacion": "Queda abierta la pregunta: ¿con qué iba a pagar el Perú, y quién iba a cobrar por arreglarla?",
+  "pieza": "ficha DEUDA18; «BOLSA CERRADA PARA EL PERÚ · 1826 → 1849»; la pregunta a pantalla",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s06.p1",
+  "afirmacion": "Mientras tanto, los barcos de guerra británicos sacan del Perú veintisiete millones de dólares en plata y oro.",
+  "pieza": "silueta Ricketts; tira CARRIL_M «POR MAR»; V_MAR: mar-franja-mosaico, barcos de guerra británicos sin pabellón, mercantes con bandera francesa y de EE. UU., «27 MILLONES…»",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s06.p2",
+  "afirmacion": "La plata piña, sin sellar, se vende al comerciante y sale en un barco de guerra sin pagar impuesto.",
+  "pieza": "red-pescado-sin-nudo; plata-pina-cono; T_PINA; ficha IMPUESTO; mano-recibe-monedas; bergantin-guerra-britanico; T_BARCO «SALE SIN PAGAR NADA»; flechas",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s06.p3",
+  "afirmacion": "El comerciante Witt despacha sesenta mil dólares de plata piña para Gibbs, en contrabando hacia un barco de guerra.",
+  "pieza": "fichas WITT y GIBBS25; V_AREQUIPA: arequipa-volcan-camino, recua-plata-pina, arriero-camina; V_MUELLE: fondo-callao-noche, fragata-de-popa-noche, obj-53-bote-remos; flecha «60 000 DÓLARES»",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s06.p4",
+  "afirmacion": "El prefecto La Fuente protege el contrabando en Arequipa y junta al menos doscientos mil pesos.",
+  "pieza": "tira PREFECTO; silueta Barrère; la-fuente-manoso; ficha FORTUNA «AL MENOS 200 000 PESOS»; flecha «INFORME DE 1831»",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s06.p5",
+  "afirmacion": "Mientras el Perú deja de pagar en Londres, la plata sale por mar protegida por quienes debían detenerla.",
+  "pieza": "ficha LEY_ADUANA «PENA DE MUERTE» con sello «RARA VEZ»",
+  "afirma": "a medias",
+  "boceto": "bocetos/s06.p5.svg"
+ },
+ {
+  "id": "s07.p1",
+  "afirmacion": "En las islas está con qué pagar: el guano, excremento de aves marinas, un abono rico.",
+  "pieza": "V_ISLAS: islas-guaneras, piquero, pelícano, guanay, «GUANO = EXCREMENTO DE LAS AVES MARINAS», obj-54-frasco-laboratorio",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s07.p2",
+  "afirmacion": "En 1840 Gamarra y Castilla dan el primer contrato del guano a una sociedad; paga la centésima parte de la deuda.",
+  "pieza": "medallones Gamarra y Castilla; fichas CONTRATO40, SOCIOS, QUIROS_LON; medallón Quirós con sello SIN PENA REGISTRADA; ERARIO40; flecha",
+  "afirma": "a medias",
+  "boceto": "bocetos/s07.p2.svg"
+ },
+ {
+  "id": "s07.p3",
+  "afirmacion": "Un diplomático de Estados Unidos calcula que el guano deja en Inglaterra al menos cincuenta por ciento de ganancia.",
+  "pieza": "durante el párrafo: Quirós y el erario del párrafo anterior; silueta Pickett y ficha G50 entran 2 s después",
+  "afirma": "no",
+  "boceto": "bocetos/s07.p3.svg"
+ },
+ {
+  "id": "s07.p4",
+  "afirmacion": "Hubo sobornos a las más altas autoridades: Vidal recuerda el dinero que le ofrecía un agente de la sociedad.",
+  "pieza": "sobre-apreton (no el fajo de billetes); medallón Vidal; Quiroz «SOBORNOS A LAS MÁS ALTAS AUTORIDADES»; sorpresa del gato",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s07.p5",
+  "afirmacion": "Por fin había con qué pagar, y el primer contrato fue a un antiguo socio del banquero de los préstamos.",
+  "pieza": "acta de Quirós con sello SIN PENA REGISTRADA; silueta Fonseca y flecha «SOBORNO OFRECIDO» (del párrafo anterior)",
+  "afirma": "a medias",
+  "boceto": null
+ },
+ {
+  "id": "s08.p1",
+  "afirmacion": "El Estado encarga la venta del guano a consignatarios que cobran comisión y le adelantan dinero.",
+  "pieza": "V_CONSIG: islas-guaneras, barco-guanero-1840, esquema ESTADO → CONSIGNATARIO → COMPRADORES con flechas, «COBRA COMISIÓN…», «ADELANTO = …»",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s08.p2",
+  "afirmacion": "Los adelantos cobran hasta el uno por ciento al mes: doce al año, el doble que Londres.",
+  "pieza": "«HASTA 1 % DE INTERÉS AL MES · SEGÚN QUIROZ», barras; tira SOBORNAR",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s08.p3",
+  "afirmacion": "Desde 1842 el consignatario mayor es Gibbs, la misma casa para la que Witt despachaba plata.",
+  "pieza": "ficha GIBBS42 «CASA ANTONY GIBBS»",
+  "afirma": "a medias",
+  "boceto": null
+ },
+ {
+  "id": "s08.p4",
+  "afirmacion": "El que vende el guano lleva las cuentas y además le presta al gobierno: pocos incentivos para ser honesto.",
+  "pieza": "tiras SOMB1 «VENDE Y LLEVA LAS CUENTAS / Y ADEMÁS LE PRESTA» e INCENT",
+  "afirma": "a medias",
+  "boceto": null
+ },
+ {
+  "id": "s08.p5",
+  "afirmacion": "Un diplomático cuenta que, de cada cien pesos de guano, veinticinco se pagan con papel que vale cinco.",
+  "pieza": "medallón Clay (1853, PD); V_CLAY: fondo-mesa-expediente, «DE CADA 100 PESOS DE GUANO», barras, «DICE 25 · VALE ≈ 5», papeles-deuda, «EL ESTADO RECIBE: 75 MÁS 5, 80»",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s08.p6",
+  "afirmacion": "El guano se gasta antes de venderse, y el que lo vende es el que le presta al Estado.",
+  "pieza": "tarjeta «EL QUE VENDE EL GUANO ES EL QUE PRESTA · GIBBS: CONTINÚA EN EL EP. 4»",
+  "afirma": "a medias",
+  "boceto": null
+ },
+ {
+  "id": "s09.p1",
+  "afirmacion": "Castilla, ya presidente, encarga a dos comisionados arreglar la deuda de Londres; firman en enero de 1849.",
+  "pieza": "medallón OSMA (identidad sin verificar) con sello; silueta Barreda; tira ENCARGO",
+  "afirma": "a medias",
+  "boceto": "bocetos/s09.p1.svg"
+ },
+ {
+  "id": "s09.p2",
+  "afirmacion": "Los bonos viejos se cambian por nuevos, intereses incluidos: la deuda llega a casi el doble de lo contratado.",
+  "pieza": "V_CANJE: casa-bancaria-vacia, bono-viejo-1822 y 1825 → bono-nuevo-1849, «≈ £3 600 000», «CASI EL DOBLE DE LO PRESTADO», «SE PAGA CON LA MITAD DEL GUANO…»",
+  "afirma": "a medias",
+  "boceto": "bocetos/s09.p2.svg"
+ },
+ {
+  "id": "s09.p3",
+  "afirmacion": "Los comisionados piden a Gibbs una comisión para ellos; eligen a Murrieta y cobran por arreglar la deuda.",
+  "pieza": "fichas GIBBS49 y MURRIETA; tiras SOLOSI y DUPLICAN; flechas «“PREMIO” NO REVELADO»; gato y cuervo",
+  "afirma": "a medias",
+  "boceto": null
+ },
+ {
+  "id": "s09.p4",
+  "afirmacion": "Quiroz calcula lo que costó la corrupción: cuatro de cada diez pesos del gasto colonial; catorce de cada diez después.",
+  "pieza": "V_CUENTA: fondo-mesa-historiador, barras 41 % y 139 %, «PASA DE 10: INCLUYE COSTOS INDIRECTOS»; Quiroz",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s09.p5",
+  "afirmacion": "¿Alguien pagó? Contra Kinder, los diplomáticos solo ven un juicio en Inglaterra, y lo llaman un mal mayor.",
+  "pieza": "ficha ACTA_KINDER con sello SIN PENA REGISTRADA; pregunta a pantalla; flecha de denuncia",
+  "afirma": "a medias",
+  "boceto": null
+ },
+ {
+  "id": "s09.p6",
+  "afirmacion": "A La Fuente lo destituyen en 1831 por peculado, vuelve como ministro y en 1843 se sospecha que huyó con dinero.",
+  "pieza": "medallón LA FUENTE (foto de vejez, Courret) con sellos DESTITUIDO · 1831 y MINISTRO DE HACIENDA; tiras PECULADO y SOSPECHA",
+  "afirma": "a medias",
+  "boceto": "bocetos/s09.p6.svg"
+ },
+ {
+  "id": "s09.p7",
+  "afirmacion": "Hubo excepciones, pocas: La Mar devuelve a su dueño la hacienda con que lo premiaron.",
+  "pieza": "medallón La Mar (foto 2012, CC BY-SA [VERIFICAR]) con sello DEVOLVIÓ LA HACIENDA; hacienda-vina-lagar (sin nombre); tira CORRECTA",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s09.p8",
+  "afirmacion": "Afuera el Perú debe casi el doble de lo contratado; adentro siguen los papeles sin valor, y una ley de 1850 abre el pago.",
+  "pieza": "ficha ARREGLADO «LONDRES» con sello ARREGLADO · 1849; OTRAPILA papeles-deuda; NORECON «LA DEUDA DE ADENTRO»; billete-gobierno ×3; LEY50; la pregunta en eco",
+  "afirma": "sí",
+  "boceto": null
+ },
+ {
+  "id": "s09.p9",
+  "afirmacion": "Próximo episodio: quién tenía esos papeles el día que empezaron a valer.",
+  "pieza": "«PRÓXIMO · 1850», «LA DEUDA DEFRAUDADA», pregunta; ley-1850-documento con «RAMÓN CASTILLA» y «RECREACIÓN»; tarjeta Echenique 13 800 pesos; gato y cuervo arrastran la bolsa",
+  "afirma": "sí",
+  "boceto": null
+ }
+]
