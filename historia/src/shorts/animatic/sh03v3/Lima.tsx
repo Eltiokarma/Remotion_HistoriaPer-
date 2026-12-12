@@ -1,276 +1,228 @@
 import { useMemo } from 'react';
+import { clamp } from '../../../direction/anim';
 import { azar, semillaDe } from '../../../direction/azar';
 import { TINTA } from '../../tinta/estilo';
-import { puntaTronco } from './piezas';
+import { FONDO2 } from './personajes2/Personaje2';
+import { catmull, HORQUETA, muro, MURO_ALTO, polilinea, PUERTA, RAMALES, SITIAL, type Pt } from './mundo3';
 
 /**
- * Fondo de Lima a fines del siglo XVII, en tinta y contraste suave (bloque1_v2_diseno.md §3 y §5). Vista de pájaro desde el sur:
- * arriba lo lejano (el mar al oeste, el cerro San Cristóbal, el Rímac), abajo lo cercano (la plaza, el damero, la muralla con
- * su puerta y las huertas). Vive en coordenadas de MUNDO (el mismo mundo del árbol, de x −620 a 1720 y de y −260 a 935): el
- * sillón queda delante del palacio y el tronco sale de Lima por la puerta de la muralla.
+ * Fondo de Lima, v3d: el ESTILO PLANO del elenco aprobado (`personajes2/`). Masas de un solo valor con un solo contorno del
+ * mismo grosor en todo (2 px de pantalla), sobre el ocre del canal. Sin achurado, sin aguada, sin filtros.
  *
- * Es una RECONSTRUCCIÓN ESQUEMÁTICA: torres, baluartes, puerta y portales son formas genéricas, no documentales; ninguna iglesia
- * se nombra. Datos de época y su estado en `bloque1_v2_diseno.md` §5 (los [VERIFICAR] van a fuentes).
+ * Por qué cada masa (auditoría `auditoria_b1b2.md` §1; el informe `b1b2_v3d.md` §2 lo detalla):
+ *  - cielo: aire para la corona y las fichas (B2–B5). Lo más claro: lo más lejos.
+ *  - cerro: el pico detrás del sitial lo eleva (forma) y dice «Lima, con su cerro» sin rótulo.
+ *  - palacio: «el sitial está en el palacio del virrey» (B1 «Arriba, en Lima»). Portada y balcón genéricos [VERIFICAR].
+ *  - plaza: el suelo del poder, donde está el sitial.
+ *  - dos filas de manzanas: alcanzan para decir «ciudad»; detrás del comerciante dan valor medio contra su ropa clara.
+ *  - muralla y puerta: «aquí termina Lima», la frontera entre arriba y abajo (A12, C1). Le tapa al comerciante la cadera.
+ *  - el camino real y sus tres ramales: «los de abajo» y dónde están (A12); es el conducto por el que sube la plata y baja el
+ *    mando (C1). Se DIBUJA con «cobrándoles» (13,04 s): no está antes de que la voz hable de los de abajo.
+ *  - tres pueblos, uno por ramal: el destino de cada ramal (iglesia y casas genéricas, sin nombre).
+ * Lo que se fue: el río y las huertas (no responden a nada en 0–30 s; los surcos quedan para «pueblo vencido», C12).
  *
- * Valores: mezclas del papel con el medio (misma familia de matiz que la hoja S). Rango del fondo 159–234 de gris; las figuras
- * se quedan con la tinta (36). Lejos más claro, cerca más oscuro (perspectiva atmosférica). Lo sorteado sale de `azar` con semilla;
- * todo lo demás se calcula. Los grosores van en px de PANTALLA: se dividen por `s` (escala de la cámara).
+ * Escala de valor de lejos a cerca (gris 0–255, medido en el render): cielo ≈ 205 · cerro ≈ 190 · palacio y plaza ≈ 185–195 ·
+ * manzanas ≈ 171 · muralla ≈ 140–125 · campo ≈ 160. Nada más oscuro que 120: la tinta (36) queda para las figuras del poder.
+ * Lo sorteado sale de `azar` con semilla. Los grosores van en px de PANTALLA (se dividen por `s`).
  */
-
 const hex = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
-/** mezcla en sRGB codificado, redondeada a hex (las cifras medidas de §3 son de estos hex) */
-const tono = (a: string, b: string, k: number) =>
+export const tono = (a: string, b: string, k: number) =>
   '#' + hex(a).map((v, i) => Math.round(v + (hex(b)[i] - v) * k).toString(16).padStart(2, '0')).join('').toUpperCase();
 
+/** compatibilidad: los lavados de la v3 (mapa y contorno de la provincia de los bloques siguientes) */
 export const LAVADO = {
-  /** #D6CAB7 · gris 203 · 1,13:1 con el papel — lo lejano */
   l1: tono(TINTA.papel, TINTA.medio, 0.22),
-  /** #CEBEA9 · gris 192 · 1,27:1 — techos y fachadas */
   l2: tono(TINTA.papel, TINTA.medio, 0.42),
-  /** #C3B099 · gris 179 · 1,47:1 — líneas del fondo */
   l3: tono(TINTA.papel, TINTA.medio, 0.65),
 } as const;
 
+const O = FONDO2.ocre, L = TINTA.luz, T = TINTA.tinta;
+/** la escala de valor del fondo (lejos → cerca) */
+export const FONDO3 = {
+  ocre: O,
+  cielo: tono(O, L, 0.46),
+  cerroLejos: tono(O, L, 0.32),
+  cerro: tono(O, L, 0.2),
+  palacio: tono(O, L, 0.34),
+  portada: tono(O, T, 0.2),
+  plaza: tono(O, L, 0.26),
+  manzana: O,
+  techo: tono(O, T, 0.14),
+  muro: tono(O, T, 0.26),
+  muroFrente: tono(O, T, 0.36),
+  campo: tono(O, T, 0.05),
+  camino: tono(O, L, 0.62),
+  caminoBorde: tono(O, T, 0.3),
+  puebloMuro: tono(O, L, 0.44),
+  puebloTecho: tono(O, T, 0.3),
+  /** el único contorno del fondo, más claro lejos y más oscuro cerca (perspectiva de valor) */
+  lineaLejos: tono(O, T, 0.28),
+  lineaMedia: tono(O, T, 0.42),
+  lineaCerca: tono(O, T, 0.56),
+} as const;
+
+const X0 = -700, X1 = 1780, Y0 = -700, Y1 = 2300;
 const f1 = (n: number) => Math.round(n * 10) / 10;
 const M = (pts: [number, number][], cierra = true) => 'M' + pts.map(([x, y]) => `${f1(x)} ${f1(y)}`).join('L') + (cierra ? 'Z' : '');
+const rect = (x: number, y: number, w: number, h: number) => `M${f1(x)} ${f1(y)}h${f1(w)}v${f1(h)}h${f1(-w)}Z`;
 
-/** borde de la muralla (arco: lo más cercano al centro, los extremos se van hacia el norte) */
-export const muro = (x: number) => 845 - 0.00011 * (x - 520) ** 2;
-/** el río Rímac: línea media */
-const rio = (x: number) => 318 + 10 * Math.sin(x / 260);
-const X0 = -620, X1 = 1720;
+/** los caminos: el tronco (puerta → horqueta) y cada ramal hasta su pueblo, como polilíneas suaves */
+export const CAMINO_TRONCO: Pt[] = catmull([{ x: PUERTA.x, y: PUERTA.y + MURO_ALTO - 6 }, { x: 562, y: 790 }, HORQUETA], 10);
+export const CAMINO_RAMAL = RAMALES.map((r) => catmull([...r.via, r.pueblo], 12));
 
-/** la puerta: donde el tronco cruza la muralla (se busca sobre la curva del tronco) */
-export const PUERTA = (() => {
-  let mejor = { x: 355, y: 842, d: Infinity };
-  for (let i = 0; i <= 400; i++) {
-    const p = puntaTronco(i / 400);
-    const d = Math.abs(p.y - muro(p.x));
-    if (d < mejor.d) mejor = { x: p.x, y: muro(p.x), d };
+/** un pueblo esquemático: plaza clara, iglesia con torre y tres casas. Origen = el centro de la plaza; `e` = escala */
+const pueblo = (o: Pt, e: number, a: ReturnType<typeof azar>) => {
+  const P = (x: number, y: number): [number, number] => [o.x + x * e, o.y + y * e];
+  const plaza = M([P(-70, -8), P(70, -8), P(84, 22), P(-84, 22)]);
+  const iglesia = M([P(-40, -70), P(40, -70), P(40, -8), P(-40, -8)]) + M([P(-48, -70), P(0, -100), P(48, -70)]);
+  const torre = M([P(46, -130), P(74, -130), P(74, -8), P(46, -8)]) + M([P(42, -130), P(60, -152), P(78, -130)]);
+  const puerta = `M${f1(o.x - 10 * e)} ${f1(o.y - 8 * e)}v${f1(-26 * e)}a${f1(10 * e)} ${f1(10 * e)} 0 0 1 ${f1(20 * e)} 0v${f1(26 * e)}Z`;
+  let casas = '', techos = '';
+  for (const [dx, lado] of [[-110, -1], [-150, -1], [120, 1]] as const) {
+    const w = a.rango(36, 48), h = a.rango(24, 32), x = dx + (lado < 0 ? -w / 2 : 0), y = -8 - h + a.rango(4, 14);
+    casas += M([P(x, y), P(x + w, y), P(x + w, y + h), P(x, y + h)]);
+    techos += M([P(x - 4, y), P(x + w / 2, y - 16), P(x + w + 4, y)]);
   }
-  return { x: mejor.x, y: mejor.y };
-})();
-
-type Geo = {
-  mar: string; marAchurado: string; costa: string;
-  lejos: string; cerro: string; cerroAchurado: string;
-  rioD: string; rioBordes: string; rioOndas: string;
-  palacio: string; palacioDetalle: string; balcones: string;
-  plaza: string; iglesia: string; iglesiaDetalle: string; portales: string; arcos: string;
-  techos: string; frentes: string; patios: string; torres: string; torresDetalle: string;
-  muroCara: string; muroFrente: string; muroLinea: string; baluartes: string; puerta: string; puertaVano: string;
-  chacras: string; surcos: string; arboles: string; caminoD: string;
+  return { plaza, iglesia, torre, puerta, casas, techos };
 };
 
-const geometria = (): Geo => {
-  const a = azar(semillaDe('sh03-lima'));
-
-  // ── el mar al oeste, hasta la raya del horizonte (y 170) ──
-  const costaPts: [number, number][] = [[205, 170], [150, 196], [70, 222], [-40, 246], [-200, 270], [-400, 288], [X0, 300]];
-  const mar = M([[X0, 170], ...costaPts]);
-  const marAchurado = Array.from({ length: 14 }, (_, i) => 176 + i * 9)
-    .map((y) => {
-      // la línea llega hasta la costa a esa altura
-      let xc = X0;
-      for (let j = 0; j < costaPts.length - 1; j++) {
-        const [xa, ya] = costaPts[j], [xb, yb] = costaPts[j + 1];
-        if ((y - ya) * (y - yb) <= 0) xc = xa + ((y - ya) / (yb - ya || 1)) * (xb - xa);
-      }
-      return y <= 300 ? `M${X0} ${y}H${f1(xc - 6)}` : '';
-    }).join('');
-  const costa = M(costaPts, false);
-
-  // ── cerros lejanos a la derecha y el cerro San Cristóbal ──
-  const lejosPts: [number, number][] = [[880, 300], [930, 232], [1060, 168], [1180, 196], [1320, 140], [1460, 178], [1600, 120], [X1, 150], [X1, 300]];
-  const lejos = M(lejosPts);
-  const cerroPts: [number, number][] = [[340, 306], [430, 262], [520, 168], [610, 90], [690, 44], [742, 52], [800, 104], [900, 176], [1010, 236], [1130, 272], [1240, 300]];
+const geometria = () => {
+  const a = azar(semillaDe('sh03-lima-v3d'));
+  // ── el cerro lejano y el cerro con el pico detrás del sitial
+  const lejos = M([[X0, 300], [-200, 236], [60, 214], [260, 250], [420, 232], [520, 262], [980, 248], [1180, 206], [1420, 236], [X1, 214], [X1, 320], [X0, 320]]);
+  const cerroPts: [number, number][] = [[430, 330], [540, 260], [640, 190], [SITIAL.x, 148], [800, 186], [930, 250], [1060, 300], [1140, 330]];
   const cerro = M(cerroPts);
-  // achurado del lado en sombra (la luz viene de arriba a la izquierda): trazos cortos paralelos a la pendiente
-  const cerroAchurado = Array.from({ length: 26 }, (_, i) => {
-    const x = 752 + i * 17 + a.rango(-4, 4);
-    // altura de la ladera en x (interpolada sobre el contorno)
-    let yl = 300;
-    for (let j = 0; j < cerroPts.length - 1; j++) {
-      const [xa, ya] = cerroPts[j], [xb, yb] = cerroPts[j + 1];
-      if (x >= xa && x <= xb) yl = ya + ((x - xa) / (xb - xa)) * (yb - ya);
-    }
-    const y0 = yl + 16 + a.rango(0, 10), largo = a.rango(26, 70);
-    return y0 + largo < 300 ? `M${f1(x)} ${f1(y0)}l${f1(largo * 0.42)} ${f1(largo)}` : '';
-  }).join('');
-
-  // ── el Rímac ──
-  const arriba: [number, number][] = [], abajo: [number, number][] = [];
-  for (let x = X0; x <= X1; x += 40) { arriba.push([x, rio(x) - 17]); abajo.push([x, rio(x) + 17]); }
-  const rioD = M([...arriba, ...abajo.reverse()]);
-  const rioBordes = M(arriba, false) + M([...abajo].reverse(), false);
-  const rioOndas = Array.from({ length: 22 }, (_, i) => {
-    const x = X0 + 60 + i * 104 + a.rango(-20, 20), y = rio(x) + a.rango(-7, 7);
-    return `M${f1(x)} ${f1(y)}h${f1(a.rango(24, 46))}`;
-  }).join('');
-
-  // ── el palacio del virrey, al norte de la plaza (detrás del sillón) ──
-  const palacio = M([[300, 422], [930, 422], [930, 506], [300, 506]]);
-  const palacioDetalle = 'M300 438H930' + Array.from({ length: 4 }, (_, i) => `M${380 + i * 160} 506v-26a16 16 0 0 1 32 0v26`).join('');
-  const balcones = Array.from({ length: 14 }, (_, i) => `M${312 + i * 44} 448h24v24h-24Z`).join('');
-
-  // ── la plaza mayor, la iglesia del lado este y los portales del oeste (formas genéricas) ──
-  const plaza = M([[300, 514], [930, 514], [968, 652], [262, 652]]);
-  const iglesia = M([[944, 470], [1080, 470], [1080, 646], [944, 646]])
-    + M([[950, 470], [950, 372], [992, 372], [992, 470]]) + M([[1032, 470], [1032, 372], [1074, 372], [1074, 470]]);
-  const iglesiaDetalle = 'M950 372a21 18 0 0 1 42 0M1032 372a21 18 0 0 1 42 0M971 354v-14M1053 354v-14'
-    + 'M992 520a20 20 0 0 1 40 0v52h-40Z' + 'M950 400h42M1032 400h42';
-  const portales = M([[120, 520], [292, 520], [292, 612], [120, 612]]);
-  const arcos = Array.from({ length: 5 }, (_, i) => `M${128 + i * 33} 612v-28a12 12 0 0 1 24 0v28`).join('');
-
-  // ── el damero: manzanas con patio y su cara sur, en filas hasta la muralla ──
-  let techos = '', frentes = '', patios = '';
-  const cuadras: { x: number; y: number; w: number }[] = [];
-  const filas = [514, 600, 686, 772];
-  for (const [fi, y0] of filas.entries()) {
-    let x = X0 + a.rango(-60, 0) + fi * 37;
-    while (x < X1) {
-      const w = a.rango(104, 132), h = 56;
-      const enPlaza = x + w > 240 && x < 1000 && y0 < 655;
-      const enPalacio = y0 < 510;
-      const fuera = y0 + h + 18 > muro(x) - 8 || y0 + h + 18 > muro(x + w) - 8;
-      if (!enPlaza && !enPalacio && !fuera) {
-        techos += M([[x, y0], [x + w, y0], [x + w, y0 + h], [x, y0 + h]]);
-        frentes += M([[x, y0 + h], [x + w, y0 + h], [x + w, y0 + h + 14], [x, y0 + h + 14]]);
-        patios += M([[x + 24, y0 + 14], [x + w - 24, y0 + 14], [x + w - 24, y0 + h - 12], [x + 24, y0 + h - 12]]);
-        cuadras.push({ x, y: y0, w });
-      }
-      x += w + a.rango(18, 24);
+  // ── el palacio detrás del sitial: fachada, portada con arco y un balcón corrido [VERIFICAR la fachada de 1696]
+  const palacio = rect(500, 326, 440, 150);
+  const cornisa = `M500 344H940`;
+  const ventanas = Array.from({ length: 6 }, (_, i) => i).filter((i) => i !== 2 && i !== 3)
+    .map((i) => rect(526 + i * 66, 372, 26, 40)).join('');
+  const portada = `M${SITIAL.x - 56} 476V398a56 50 0 0 1 112 0V476Z`;
+  const balcon = rect(SITIAL.x - 96, 356, 192, 16);
+  // ── la plaza, delante del palacio
+  const plaza = M([[470, 476], [970, 476], [1010, 560], [430, 560]]);
+  // ── dos filas de manzanas a cada lado de la plaza, y dos torres lejanas en el horizonte de la ciudad
+  let manzanas = '', techos = '';
+  for (const [fila, y0] of [[0, 488], [1, 600]] as const) {
+    for (let x = X0 + fila * 40; x < X1; x += a.rango(150, 176)) {
+      const w = a.rango(110, 130), h = 70;
+      const enPlaza = x + w > 410 && x < 1030 && y0 < 560;
+      if (enPlaza || y0 + h > muro(x) - 6 || y0 + h > muro(x + w) - 6) continue;
+      manzanas += rect(x, y0 + 14, w, h - 14);
+      techos += rect(x, y0, w, 14);
     }
   }
-  // cinco torres repartidas con semilla entre las manzanas (ninguna con nombre)
-  const lugares = [0.14, 0.33, 0.52, 0.71, 0.88].map((u) => cuadras[Math.min(cuadras.length - 1, Math.floor(u * cuadras.length + a.rango(-2, 2)))]);
-  let torres = '', torresDetalle = '';
-  for (const c of lugares) {
-    if (!c) continue;
-    const tx = c.x + c.w * a.rango(0.2, 0.7), alto = a.rango(52, 78);
-    torres += M([[tx, c.y + 6], [tx, c.y + 6 - alto], [tx + 22, c.y + 6 - alto], [tx + 22, c.y + 6]]);
-    torresDetalle += `M${f1(tx)} ${f1(c.y + 6 - alto)}a11 10 0 0 1 22 0M${f1(tx + 11)} ${f1(c.y - 4 - alto)}v-10M${f1(tx + 6)} ${f1(c.y + 20 - alto)}h10v14h-10Z`;
-  }
-
-  // ── la muralla (1684–1687 [VERIFICAR]) con baluartes y la puerta por donde sale el tronco ──
+  const torres = [[200, 330], [1110, 336]].map(([x, y]) => rect(x, y, 34, 150 - (y - 330)) + M([[x - 4, y], [x + 17, y - 26], [x + 38, y]])).join('');
+  const caserio = M([[X0, 480], [X0, 400], [-300, 400], [-300, 372], [40, 372], [40, 392], [480, 392], [480, 480]]) +
+    M([[960, 480], [960, 396], [1300, 396], [1300, 380], [X1, 380], [X1, 480]]);
+  // ── la muralla (1684–1687 [VERIFICAR]) con baluartes y la puerta
   const cara: [number, number][] = [], base: [number, number][] = [], frente: [number, number][] = [];
-  for (let x = X0; x <= X1; x += 20) { cara.push([x, muro(x)]); base.push([x, muro(x) + 16]); frente.push([x, muro(x) + 34]); }
+  for (let x = X0; x <= X1; x += 20) { cara.push([x, muro(x)]); base.push([x, muro(x) + 22]); frente.push([x, muro(x) + MURO_ALTO]); }
   const muroCara = M([...cara, ...[...base].reverse()]);
   const muroFrente = M([...base, ...[...frente].reverse()]);
-  const muroLinea = M(cara, false);
   let baluartes = '';
-  for (let x = X0 + 110; x < X1; x += 205) {
-    if (Math.abs(x - PUERTA.x) < 90) continue;
+  for (let x = X0 + 130; x < X1; x += 240) {
+    if (Math.abs(x - PUERTA.x) < 120) continue;
     const y = muro(x);
-    baluartes += M([[x - 38, y + 16], [x - 44, y + 46], [x, y + 74], [x + 44, y + 46], [x + 38, y + 16]]);
+    baluartes += M([[x - 36, y + 20], [x - 42, y + 44], [x, y + 70], [x + 42, y + 44], [x + 36, y + 20]]);
   }
   const px = PUERTA.x, py = PUERTA.y;
-  const puerta = M([[px - 34, py - 30], [px + 34, py - 30], [px + 34, py + 34], [px - 34, py + 34]]) + M([[px - 40, py - 30], [px, py - 52], [px + 40, py - 30]]);
-  const puertaVano = `M${f1(px - 16)} ${f1(py + 34)}v-34a16 16 0 0 1 32 0v34Z`;
-
-  // ── huertas fuera de la muralla: chacras con surcos, árboles y el camino que sale de la puerta hacia el sur ──
-  // (punto 1: llenan la mitad de abajo del cuadro en E1 sin competir: lavado 1 y líneas en lavado 3, y se desvanecen en y 1000–1110)
-  const camino = (y: number) => PUERTA.x + (y - PUERTA.y) * -0.12;
-  let chacras = '', surcos = '', arboles = '';
-  for (let x = X0 + 10; x < X1; x += a.rango(138, 162)) {
-    let y = muro(x) + 58 + a.rango(0, 14);
-    let fila = 0;
-    while (y < 1300) {
-      const w = a.rango(112, 134), h = a.rango(40, 50);
-      const libre = Math.abs(x + w / 2 - camino(y + h / 2)) > w / 2 + 26;
-      if (libre && y + h > muro(x) + 50 && y + h > muro(x + w) + 50) {
-        chacras += M([[x, y], [x + w, y], [x + w, y + h], [x, y + h]]);
-        const diagonal = (fila + Math.round(x / 150)) % 2 === 0;
-        for (let k = 1; k < 4; k++) {
-          surcos += diagonal
-            ? `M${f1(x + (k * w) / 4 - 10)} ${f1(y + h - 6)}l20 ${f1(-(h - 12))}`
-            : `M${f1(x + 8)} ${f1(y + (k * h) / 4)}h${f1(w - 16)}`;
-        }
-      }
-      if (a.n() < 0.35) {
-        const ax = x + a.rango(0, w), ay = y + h + 9, r = a.rango(7, 11);
-        if (Math.abs(ax - camino(ay)) > 30) arboles += `M${f1(ax - r)} ${f1(ay)}a${f1(r)} ${f1(r)} 0 1 0 ${f1(2 * r)} 0a${f1(r)} ${f1(r)} 0 1 0 ${f1(-2 * r)} 0Z`;
-      }
-      y += h + a.rango(16, 22);
-      fila++;
-    }
-  }
-  const caminoD = M([[camino(PUERTA.y + 34) - 16, PUERTA.y + 34], [camino(1320) - 20, 1320], [camino(1320) + 20, 1320], [camino(PUERTA.y + 34) + 16, PUERTA.y + 34]]);
-
-  return {
-    mar, marAchurado, costa, lejos, cerro, cerroAchurado, rioD, rioBordes, rioOndas, palacio, palacioDetalle, balcones, plaza,
-    iglesia, iglesiaDetalle, portales, arcos, techos, frentes, patios, torres, torresDetalle, muroCara, muroFrente, muroLinea,
-    baluartes, puerta, puertaVano, chacras, surcos, arboles, caminoD,
-  };
+  const puerta = M([[px - 38, py - 34], [px + 38, py - 34], [px + 38, py + MURO_ALTO], [px - 38, py + MURO_ALTO]]) + M([[px - 46, py - 34], [px, py - 60], [px + 46, py - 34]]);
+  const vano = `M${px - 17} ${py + MURO_ALTO}v-40a17 17 0 0 1 34 0v40Z`;
+  // ── el campo fuera de la muralla (de la cara para abajo: tapa al comerciante de la cadera abajo)
+  const campo = M([...cara, [X1, Y1], [X0, Y1]]);
+  // ── los pueblos
+  const pueblos = RAMALES.map((r) => ({ id: r.id, ...pueblo(r.pueblo, r.id === 'C' ? 0.95 : 0.8, a) }));
+  return { lejos, cerro, palacio, cornisa, ventanas, portada, balcon, plaza, manzanas, techos, torres, caserio, muroCara, muroFrente, baluartes, puerta, vano, campo, pueblos };
 };
 
-/** Lima en el mundo. `s` = escala de la cámara (los grosores se dan en px de pantalla). */
+/** la región por encima de la cara de la muralla: recorta al comerciante (la muralla le tapa la cadera) */
+export const SOBRE_MURO = (() => {
+  const pts: [number, number][] = [];
+  for (let x = X0; x <= X1; x += 20) pts.push([x, muro(x) + 2]);
+  return M([[X0, Y0], [X1, Y0], ...[...pts].reverse()]);
+})();
+
+/** Lima en el mundo, de lo lejano a la plaza (detrás de las figuras). `s` = escala de la cámara. */
 export const Lima: React.FC<{ s: number }> = ({ s }) => {
   const g = useMemo(geometria, []);
   const w = (px: number) => px / s;
-  const linea = (d: string, color: string, px: number, extra?: React.SVGProps<SVGPathElement>) => (
-    <path d={d} fill="none" stroke={color} strokeWidth={w(px)} strokeLinecap="round" strokeLinejoin="round" {...extra} />
+  const con = (d: string, relleno: string, linea: string) => (
+    <g>
+      <path d={d} fill={relleno} />
+      <path d={d} fill="none" stroke={linea} strokeWidth={w(2)} strokeLinejoin="round" strokeLinecap="round" />
+    </g>
   );
   return (
     <g>
-      <defs>
-        <linearGradient id="sh3v3-lima-g" gradientUnits="userSpaceOnUse" x1={0} y1={1190} x2={0} y2={1320}>
-          <stop offset={0} stopColor="#fff" stopOpacity={1} />
-          <stop offset={1} stopColor="#fff" stopOpacity={0} />
-        </linearGradient>
-        <mask id="sh3v3-lima" maskUnits="userSpaceOnUse" x={X0} y={-300} width={X1 - X0} height={1700}>
-          <rect x={X0} y={-300} width={X1 - X0} height={1700} fill="url(#sh3v3-lima-g)" />
-        </mask>
-      </defs>
-      <g mask="url(#sh3v3-lima)">
-        {/* lejos: el mar al oeste y los cerros */}
-        {linea(g.marAchurado, LAVADO.l3, 1.4)}
-        {linea(g.costa, LAVADO.l3, 1.8)}
-        {linea(`M${X0} 170H205`, LAVADO.l3, 1.6)}
-        <path d={g.lejos} fill={LAVADO.l1} opacity={0.7} />
-        {linea(g.lejos.replace(/L1720 300Z$/, ''), LAVADO.l3, 1.4)}
-        <path d={g.cerro} fill={LAVADO.l1} />
-        {linea(g.cerro.replace(/Z$/, ''), LAVADO.l3, 2)}
-        {linea(g.cerroAchurado, LAVADO.l3, 1.5)}
-        {/* el Rímac, en luz: lo más claro del fondo */}
-        <path d={g.rioD} fill={TINTA.luz} />
-        {linea(g.rioBordes, LAVADO.l3, 1.5)}
-        {linea(g.rioOndas, LAVADO.l3, 1.3)}
-        {/* el palacio, la plaza, la iglesia y los portales */}
-        <path d={g.palacio} fill={LAVADO.l2} />
-        <path d={g.balcones} fill={LAVADO.l3} />
-        {linea(g.palacio + g.palacioDetalle, LAVADO.l3, 1.6)}
-        <path d={g.plaza} fill={TINTA.luz} />
-        {linea(g.plaza, LAVADO.l3, 1.6)}
-        <path d={g.iglesia} fill={LAVADO.l2} />
-        {linea(g.iglesia + g.iglesiaDetalle, TINTA.medio, 1.6)}
-        <path d={g.portales} fill={LAVADO.l2} />
-        {linea(g.portales + g.arcos, LAVADO.l3, 1.6)}
-        {/* el damero */}
-        <path d={g.frentes} fill={LAVADO.l3} />
-        <path d={g.techos} fill={LAVADO.l2} />
-        <path d={g.patios} fill={LAVADO.l1} />
-        {linea(g.techos, LAVADO.l3, 1.4)}
-        <path d={g.torres} fill={LAVADO.l2} />
-        {linea(g.torres + g.torresDetalle, TINTA.medio, 1.5)}
-        {/* la muralla, lo más cercano: líneas en medio */}
-        <path d={g.muroFrente} fill={LAVADO.l3} />
-        <path d={g.muroCara} fill={LAVADO.l2} />
-        <path d={g.baluartes} fill={LAVADO.l2} />
-        {linea(g.baluartes, TINTA.medio, 1.6)}
-        {linea(g.muroLinea, TINTA.medio, 2)}
-        <path d={g.puerta} fill={LAVADO.l2} />
-        <path d={g.puertaVano} fill={LAVADO.l3} />
-        {linea(g.puerta + g.puertaVano, TINTA.medio, 1.6)}
-        {/* las huertas */}
-        <path d={g.chacras} fill={LAVADO.l1} />
-        {linea(g.chacras, LAVADO.l3, 1.3)}
-        {linea(g.surcos, LAVADO.l3, 1.3)}
-        <path d={g.caminoD} fill={TINTA.luz} />
-        {linea(g.caminoD, LAVADO.l3, 1.4)}
-        <path d={g.arboles} fill={LAVADO.l1} />
-        {linea(g.arboles, LAVADO.l3, 1.3)}
-      </g>
+      <rect x={X0} y={Y0} width={X1 - X0} height={Y1 - Y0} fill={FONDO3.cielo} />
+      {con(g.lejos, FONDO3.cerroLejos, FONDO3.lineaLejos)}
+      {con(g.cerro, FONDO3.cerro, FONDO3.lineaLejos)}
+      {con(g.caserio, FONDO3.manzana, FONDO3.lineaMedia)}
+      {con(g.torres, FONDO3.manzana, FONDO3.lineaMedia)}
+      {con(g.palacio, FONDO3.palacio, FONDO3.lineaMedia)}
+      <path d={g.cornisa} stroke={FONDO3.lineaMedia} strokeWidth={w(2)} />
+      {con(g.ventanas, FONDO3.portada, FONDO3.lineaMedia)}
+      {con(g.balcon, FONDO3.portada, FONDO3.lineaMedia)}
+      {con(g.portada, FONDO3.portada, FONDO3.lineaMedia)}
+      {con(g.plaza, FONDO3.plaza, FONDO3.lineaMedia)}
+      {con(g.manzanas, FONDO3.manzana, FONDO3.lineaMedia)}
+      {con(g.techos, FONDO3.techo, FONDO3.lineaMedia)}
+    </g>
+  );
+};
+
+/**
+ * Lo que va DELANTE del comerciante: la muralla, el campo, el camino y los pueblos (le tapan la cadera). `camino` 0–1: el tronco
+ * del camino y después los tres ramales se dibujan desde la puerta; `pueblos` 0–1 por ramal (en el orden de `RAMALES`): el
+ * pueblo entra cuando su ramal llega.
+ */
+export const LimaFrente: React.FC<{ s: number; camino: number; pueblos: number[] }> = ({ s, camino, pueblos }) => {
+  const g = useMemo(geometria, []);
+  const w = (px: number) => px / s;
+  const con = (d: string, relleno: string, linea: string) => (
+    <g>
+      <path d={d} fill={relleno} />
+      <path d={d} fill="none" stroke={linea} strokeWidth={w(2)} strokeLinejoin="round" strokeLinecap="round" />
+    </g>
+  );
+  const kTronco = clamp(camino / 0.35);
+  const kRamal = clamp((camino - 0.3) / 0.7);
+  const via = (pts: Pt[], k: number, key: string) => (k > 0.002 ? (
+    <g key={key}>
+      <path d={polilinea(pts)} fill="none" stroke={FONDO3.caminoBorde} strokeWidth={22} strokeLinecap="round" strokeLinejoin="round"
+        pathLength={1} strokeDasharray={k < 0.999 ? `${k} 1` : undefined} />
+      <path d={polilinea(pts)} fill="none" stroke={FONDO3.camino} strokeWidth={22 - w(4)} strokeLinecap="round" strokeLinejoin="round"
+        pathLength={1} strokeDasharray={k < 0.999 ? `${k} 1` : undefined} />
+    </g>
+  ) : null);
+  return (
+    <g>
+      <path d={g.campo} fill={FONDO3.campo} />
+      {via(CAMINO_TRONCO, kTronco, 'tronco')}
+      {CAMINO_RAMAL.map((pts, i) => via(pts, kRamal, `r${i}`))}
+      {g.pueblos.map((p, i) => {
+        const k = pueblos[i] ?? 0;
+        if (k <= 0.002) return null;
+        const r = RAMALES[i];
+        // el pueblo crece desde su plaza (natural): aparece cuando su ramal llega
+        return (
+          <g key={p.id} opacity={clamp(k * 2)} transform={`translate(${r.pueblo.x} ${r.pueblo.y}) scale(${(0.85 + 0.15 * k).toFixed(4)}) translate(${-r.pueblo.x} ${-r.pueblo.y})`}>
+            {con(p.plaza, FONDO3.camino, FONDO3.lineaCerca)}
+            {con(p.casas, FONDO3.puebloMuro, FONDO3.lineaCerca)}
+            {con(p.techos, FONDO3.puebloTecho, FONDO3.lineaCerca)}
+            {con(p.iglesia, FONDO3.puebloMuro, FONDO3.lineaCerca)}
+            {con(p.torre, FONDO3.puebloMuro, FONDO3.lineaCerca)}
+            {con(p.puerta, FONDO3.puebloTecho, FONDO3.lineaCerca)}
+          </g>
+        );
+      })}
+      {/* la muralla, encima del arranque del camino */}
+      {con(g.muroFrente, FONDO3.muroFrente, FONDO3.lineaCerca)}
+      {con(g.muroCara, FONDO3.muro, FONDO3.lineaCerca)}
+      {con(g.baluartes, FONDO3.muro, FONDO3.lineaCerca)}
+      {con(g.puerta, FONDO3.muro, FONDO3.lineaCerca)}
+      {con(g.vano, FONDO3.muroFrente, FONDO3.lineaCerca)}
     </g>
   );
 };
