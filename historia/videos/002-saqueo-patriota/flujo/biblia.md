@@ -5,8 +5,8 @@
 
 ## Estado (lo primero que leen la otra cuenta y Gerson)
 
-- **Vuelta actual:** **V1 · tira** del episodio (empezó el 2026-12-12, pedido de Gerson). Encargo: `vueltas/V1-episodio/encargo.md`.
-  La V0 de diagnóstico está cerrada y aprobada.
+- **Vuelta actual:** V1 · tira **cerrada** el 2026-12-12: pasa con condiciones (`vueltas/V1-episodio/decision.md`). **Acto piloto: el acto 1**
+  (s00–s01). Siguiente: **V2 · acto 1**, con la voz en ElevenLabs, el plan de animación, el montaje y el render de revisión.
 - **Guion vigente:** **`guion-v8.md`, aprobada por Gerson el 2026-12-12** con «siendo Castilla presidente»; las otras dos frases
   suyas quedan como estaban. Tiene fe (`vueltas/V0-episodio/cotejo_v8_2026-12-11.md`). La voz grabada sigue siendo la v7, en
   Higgsfield: se regraban las 10 escenas en ElevenLabs (permiso de Gerson del 2026-12-12), por acto, desde V2.
@@ -253,4 +253,5 @@ Ver `vueltas/V0-episodio/decision.md`, sección «Para Gerson».
 | 2026-12-12 | V0 | **Gerson** aprueba la v8 con «siendo Castilla presidente»; «Hubo excepciones, pero pocas» y la línea de Echenique quedan como estaban | Gerson | — |
 | 2026-12-12 | V0 | **Gerson:** imágenes con fal.ai (no Higgsfield por ahora), voz en ElevenLabs, y la lección de los paneos del prólogo. Por eso se regraban las 10 escenas | Gerson | — |
 | 2026-12-12 | V0 | **Gerson:** permiso para regrabar las 10 escenas en ElevenLabs; pedido permanente del render de revisión por acto (960 × 540); sin prueba con personas por ahora; fusión a `main` | Gerson; FLUJO §11, puntos 3 y 4 | — |
+| 2026-12-12 | V1 | La tira pasa con condiciones. Las filas que no afirman se rehacen en el plan de animación de su acto. Acto piloto: el 1. Rojo de las flechas de dinero solo para la culpa. La curva declarada se mantiene (s05 se sube en el montaje). Orden de V3: actos 2, 3, 4 y 5 | FLUJO §4 V1 y §6; Enseñar y Texto | Estructura (piloto, el 4) |
 | 2026-12-12 | V0 | Segunda revisión contra el manual nuevo (ritmo visual, plan de animación, render de revisión): Animación declara las quietudes; el acto piloto lleva plan de animación antes del montaje | FLUJO §4 y §6 (11-dic, 22:52) | — |

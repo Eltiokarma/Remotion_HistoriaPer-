@@ -182,3 +182,61 @@ Estimado = v8 a 140 palabras por minuto con pausas. Cuadro = segundo del episodi
 | s09.p7 | 5 | 28 | 4.4 | 21:44,5–22:00,9 | 17:03,2 (30696) |
 | s09.p8 | 5 | 99 | 11.4 | 22:00,9–22:54,7 | 17:47,7 (32032) |
 | s09.p9 | 5 | 5 | 0 | 22:54,7–22:56,9 | 18:00,6 (32418) |
+
+## v1b (pedido de Dirección, 2026-12-12)
+
+Se cambiaron dos cosas. La v1 se conserva igual: `tira_v1*.jpg`, `cuadros/` y `tiempos_v1.json` no cambiaron (comprobado con
+md5 y `cmp`).
+
+1. **Los bocetos se toman de la ruta de `tablero_imagen.json`.** `armar_tira.py` lee la ruta del campo `boceto` (por ejemplo,
+   `bocetos/londres.svg`). Si la fila no tiene ruta, sigue buscando `bocetos/<fila>.png` o `.svg`.
+   - Si la ruta es un `.svg`, usa el `.png` del mismo nombre que dejó Imagen al lado. En esta máquina, ImageMagick no tiene
+     delegado SVG (`convert` falla) y no hay `rsvg-convert`. Solo se intenta convertir si falta el PNG.
+   - Así entra `londres` en **s01.p5 y s01.p8**.
+   - Quedan **16 filas con boceto**: s01.p1, s01.p2, s01.p5, s01.p8, s02.p2, s02.p6, s02.p7, s03.p3, s04.p3, s05.p5, s06.p5,
+     s07.p2, s07.p3, s09.p1, s09.p2 y s09.p6. Ninguna queda como hueco «BOCETO PENDIENTE».
+2. **Cuadros de cierre.** En el último párrafo de cada escena (10 filas), el cuadro va 0,5 s después del fin de la voz.
+   - El fin de la voz es la última palabra de `voz_palabras.json` que no pasa del `hasta` de la frase + 0,3 s.
+   - Si ese instante cae dentro de una toma de `props.tomas` (segundos de escena), se usa el último instante asentado: 2 cuadros
+     antes del `en` de la toma.
+   - Se comprobó que ningún cuadro nuevo cae dentro de una toma.
+   - Los cuadros nuevos están en `cuadros_v1b/<fila>.png`. La v1b usa primero `cuadros_v1b/` y después `cuadros/`.
+   - **s01.p8 y s05.p5** tienen cuadro nuevo o boceto, pero en la tira manda el boceto. El cuadro del motor queda en su carpeta.
+
+| Fila | Fin de la voz | Cuadro v1 | Cuadro v1b (cuadro del episodio) | Regla |
+|---|---|---|---|---|
+| s00.p4 | 0:39,0 | 0:42,8 | 0:39,5 (1185) | v1b: 0,5 s después del fin de la voz |
+| s01.p8 | 2:34,7 | 2:39,0 | 2:35,2 (4655) | v1b: 0,5 s después del fin de la voz |
+| s02.p8 | 4:30,4 | 4:32,9 | 4:30,9 (8128) | v1b: 0,5 s después del fin de la voz |
+| s03.p5 | 5:58,3 | 6:02,3 | 5:58,3 (10750) | v1b: 0,5 s después de la voz caía en la toma en 85.24 s (viaje por el riel de 1825 a 1824: el salto se recorre); último instante asentado antes de que arranque |
+| s04.p5 | 7:37,6 | 7:41,6 | 7:37,7 (13732) | v1b: 0,5 s después de la voz caía en la toma en 95.16 s (composición, esquema B: respiro: tres escalones (Congreso, Riva-Agüero); último instante asentado antes de que arranque |
+| s05.p6 | 9:08,1 | 9:13,9 | 9:08,7 (16460) | v1b: 0,5 s después del fin de la voz |
+| s06.p5 | 11:01,9 | 11:05,5 | 11:02,4 (19871) | v1b: 0,5 s después del fin de la voz |
+| s07.p5 | 12:37,9 | 12:42,4 | 12:38,4 (22751) | v1b: 0,5 s después del fin de la voz |
+| s08.p6 | 14:24,6 | 14:28,6 | 14:24,7 (25941) | v1b: 0,5 s después de la voz caía en la toma en 102.04 s (vista del tramo 1840-1848: el contrato de 1840, la barra de Gibbs, que); último instante asentado antes de que arranque |
+| s09.p9 | 17:51,3 | 18:00,6 | 17:51,8 (32154) | v1b: 0,5 s después del fin de la voz |
+
+**s02.p3 a s02.p5: se dejan como están.** Las tomas de s02 lo confirman: la cámara entra en V_VALLE a los 45,13 s, con una toma
+de 0,89 s («entra en la foto "LA COSTA CENTRAL · HACIENDAS SEC…"»). Otra toma la saca a los 46,02 s, con 0,95 s («va a lo que
+nombra la voz: SECUESTRO»). La medición es de Enseñar. Es el montaje real: el cuadro no se movió y la nota queda para las
+sillas que revisan.
+
+**Comandos y tiempos (reloj de pared, misma máquina):**
+
+| Paso | Comando (desde `historia/`) | Segundos |
+|---|---|---|
+| Tiempos | `python3 videos/002-saqueo-patriota/flujo/vueltas/V1-episodio/tiempos_v1.py` (escribe `tiempos_v1.json`, igual que antes, y `tiempos_v1b.json`) | `null` (no se tomó el reloj en esta corrida; la de v1 tardó 0,05) |
+| Cuadros | `node scripts/cuadros_episodio.mjs 002-saqueo-patriota <crudos_b> 0.0333333 --escala 0.33334 --n 1185,4655,8128,10750,13732,16460,19871,22751,25941,32154 --reusar` | 23,4 (10 cuadros, paquete reutilizado; el motor no cambió desde la base) |
+| Grises a 360 px | `cuadros_v1b/` | 0,13 |
+| Tira | `python3 videos/002-saqueo-patriota/flujo/vueltas/V1-episodio/armar_tira.py v1b` | 0,31 |
+
+- Los 10 renders salieron bien (código 0) y no falló ninguno.
+- **Salidas:**
+  - `tira_v1b.jpg`
+  - `tira_v1b_acto1.jpg` … `tira_v1b_acto5.jpg`
+  - `tiempos_v1b.json`
+  - `cuadros_v1b/` (10 PNG)
+- **Rearmar:** `python3 …/armar_tira.py v1b` arma la v1b y `python3 …/armar_tira.py` arma la v1. Antes de la v1b, la v1 tomaba
+  los bocetos solo por nombre de fila.
+- **Observado:** el cierre de s03.p5 ahora muestra la tarjeta «LO QUE SE TOMÓ EN NOMBRE DE LA PATRIA SE VOLVIÓ DEUDA», y el
+  de s09.p9, el cartel del próximo episodio con el gato. En la v1 caían en el viaje de salida (s03) y en la cola (s09).

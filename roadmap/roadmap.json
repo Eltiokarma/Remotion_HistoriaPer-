@@ -4078,6 +4078,33 @@
       }
     },
     {
+      "id": "e2-v1-tira",
+      "fase": "e2",
+      "titulo": "Ep. 2: V1 · tira del episodio en grises (flujo de los largos)",
+      "entregable": "historia/videos/002-saqueo-patriota/flujo/vueltas/V1-episodio/: 61 cuadros del motor en grises, 16 bocetos de Imagen (sin generar nada), la tira por acto (v1 y v1b), las notas de Estructura, Enseñar, Pantalla, Texto y Escribano, y la decisión: pasa con condiciones; acto piloto, el 1. Bloqueos que pasan a la vuelta de cada acto: E2 (acto 1), A2 y E1 (acto 2), A1 y E3 (acto 5).",
+      "estado": "hecho",
+      "depende_de": [
+        "e2-v0-largos"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-12",
+        "fin": "2026-12-12"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/flujo/vueltas/V1-episodio/decision.md",
+        "historia/videos/002-saqueo-patriota/flujo/vueltas/V1-episodio/pieza.md",
+        "historia/videos/002-saqueo-patriota/flujo/vueltas/V1-episodio/tira_v1b.jpg"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      }
+    },
+    {
       "id": "e2-v8-regrabar",
       "fase": "e2",
       "titulo": "Ep. 2: regrabar la voz de la v8 en ElevenLabs («Joder Jolines», eleven_v4), las 10 escenas, por acto",

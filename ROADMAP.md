@@ -12,7 +12,7 @@ Actualizado: **2026-12-11**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **113** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **114** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -170,6 +170,7 @@ gantt
   Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md) riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones :done, e2nivelep1, 2026-12-05, 1d
   Vista previa del Ep. 2 con la música v4 (720p, menos de 50 MB) :done, e2vistam4, 2026-12-05, 2d
   Ep. 2 V0 de diagnóstico con el flujo de los largos (biblia y guion v8) :done, e2v0largos, 2026-12-11, 2d
+  Ep. 2 V1 · tira del episodio en grises (flujo de los largos) :done, e2v1tira, 2026-12-12, 1d
 ```
 
 Sin fecha (33): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `e2-v8-regrabar` (⏳ pendiente).
@@ -1156,6 +1157,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-11 → 2026-12-12
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [flujo/biblia.md](historia/videos/002-saqueo-patriota/flujo/biblia.md) · [V0-episodio/decision.md](historia/videos/002-saqueo-patriota/flujo/vueltas/V0-episodio/decision.md) · [002-saqueo-patriota/guion-v8.md](historia/videos/002-saqueo-patriota/guion-v8.md) · [V0-episodio/revision_manual_2026-12-12.md](historia/videos/002-saqueo-patriota/flujo/vueltas/V0-episodio/revision_manual_2026-12-12.md)
+- [x] **Ep. 2: V1 · tira del episodio en grises (flujo de los largos)** `e2-v1-tira` — ✅ hecho
+  - Entregable: historia/videos/002-saqueo-patriota/flujo/vueltas/V1-episodio/: 61 cuadros del motor en grises, 16 bocetos de Imagen (sin generar nada), la tira por acto (v1 y v1b), las notas de Estructura, Enseñar, Pantalla, Texto y Escribano, y la decisión: pasa con condiciones; acto piloto, el 1. Bloqueos que pasan a la vuelta de cada acto: E2 (acto 1), A2 y E1 (acto 2), A1 y E3 (acto 5).
+  - Depende de: `e2-v0-largos`
+  - Prevista: — · Real: 2026-12-12
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [V1-episodio/decision.md](historia/videos/002-saqueo-patriota/flujo/vueltas/V1-episodio/decision.md) · [V1-episodio/pieza.md](historia/videos/002-saqueo-patriota/flujo/vueltas/V1-episodio/pieza.md) · [V1-episodio/tira_v1b.jpg](historia/videos/002-saqueo-patriota/flujo/vueltas/V1-episodio/tira_v1b.jpg)
 - [ ] **Ep. 2: regrabar la voz de la v8 en ElevenLabs («Joder Jolines», eleven_v4), las 10 escenas, por acto** `e2-v8-regrabar` — ⏳ pendiente
   - Entregable: Una toma por escena, en ElevenLabs por regla de Gerson (2026-12-12), de las 10 escenas: las tomas de hoy son del clon de Higgsfield, y mezclarlas cambiaría el timbre en las costuras. Cada toma cotejada contra la v8, con −16 LUFS y un salto de tono menor a 2 semitonos en las costuras. Primero el acto piloto. Solo en un acto con fe (acta_fe_v8_2026-12-12.md: los cinco la tienen).
   - Depende de: `e2-v0-largos`

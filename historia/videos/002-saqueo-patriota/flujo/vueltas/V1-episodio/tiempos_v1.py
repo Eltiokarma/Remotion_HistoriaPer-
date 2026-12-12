@@ -22,6 +22,7 @@ AQUI = Path(__file__).resolve().parent
 EP = AQUI.parents[2]
 PPM = 140
 ANTES = 0.3
+DESPUES = 0.5  # v1b
 
 
 def parrafos(guion):
@@ -91,7 +92,7 @@ def main():
     total_est = t
 
     # Motor: voz v7, frases de narracion_tiempos repartidas por párrafo de la v7
-    mot, f0, avisos = {}, 0, []
+    mot, motb, f0, avisos = {}, {}, 0, []
     for sid in sorted(escenas):
         e = escenas[sid]
         n = math.ceil(round((e["duracion_s"] + sum(r["dura"] for r in (e.get("voz_respiros") or [])) + e["cola_s"]) * fps * 1000) / 1000)
@@ -133,6 +134,26 @@ def main():
             mot[fid] = {"inicio_s": round(f0 / fps + ini, 2), "fin_voz_s": round(f0 / fps + fin, 2),
                         "siguiente_s": round(f0 / fps + sig, 2), "cuadro_s": round((f0 + frame_escena) / fps, 3),
                         "cuadro_frame_episodio": f0 + frame_escena, "cuadro_frame_escena": frame_escena}
+            # v1b (Dirección, 2026-12-12): en el último párrafo de la escena, el cuadro va 0,5 s después del fin de la voz;
+            # si eso cae dentro de una toma de cámara (props.tomas, en segundos de escena), el último instante asentado
+            # antes de que arranque esa toma (2 cuadros antes de su `en`).
+            b = dict(mot[fid], regla_cuadro="v1: 0,3 s antes del párrafo siguiente")
+            if sig_mp3 is None:
+                ult = [x["h"] for x in vp[sid] if x["d"] <= frs[-1]["hasta"] + 0.3]
+                fin_b = voz_a_escena(e, ult[-1] if ult else frs[-1]["hasta"])
+                cb = fin_b + DESPUES
+                regla = "v1b: 0,5 s después del fin de la voz"
+                for tm in (e.get("props", {}).get("tomas") or []):
+                    if tm["en"] - 2 / fps <= cb <= tm["en"] + tm["dura"]:
+                        cb = tm["en"] - 2 / fps
+                        regla = (f"v1b: 0,5 s después de la voz caía en la toma en {tm['en']} s ({tm.get('motivo', '')[:70]}); "
+                                 "último instante asentado antes de que arranque")
+                        break
+                fb = min(int(round(cb * fps)), n - 1)
+                b.update({"fin_voz_s": round(f0 / fps + fin_b, 2), "cuadro_s": round((f0 + fb) / fps, 3),
+                          "cuadro_frame_episodio": f0 + fb, "cuadro_frame_escena": fb, "regla_cuadro": regla,
+                          "cuadro_v1_s": mot[fid]["cuadro_s"]})
+            motb[fid] = b
         f0 += n
 
     filas = []
@@ -151,6 +172,11 @@ def main():
         "filas": filas,
     }
     (AQUI / "tiempos_v1.json").write_text(json.dumps(salida, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    # v1b: el mismo archivo con los cuadros de cierre corregidos (tiempos_v1.json queda como estaba)
+    salida_b = dict(salida, nota=salida["nota"] + " v1b: en el último párrafo de cada escena, cuadro 0,5 s después del fin de la voz "
+                    "o, si cae en una toma de cámara, el último instante asentado antes de ella.",
+                    filas=[dict(f, motor_v7=motb.get(f["id"])) for f in filas])
+    (AQUI / "tiempos_v1b.json").write_text(json.dumps(salida_b, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("filas", len(filas), "estimado", round(total_est, 1), "s; motor", round(f0 / fps, 1), "s; avisos", len(avisos))
     for a in avisos:
         print(" ", a)

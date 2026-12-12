@@ -1,0 +1,1301 @@
+{
+ "nota": "V1 del Ep. 2. estimado_v8: guion-v8.md a 140 palabras/min + pausas escritas, párrafos encadenados sin colas. motor_v7: voz v7 (narracion_tiempos.json → tiempo de escena con voz_respiros) y escenas encadenadas como cuadros_episodio.mjs; cuadro_s = 0,3 s antes del párrafo siguiente. Escrito por tiempos_v1.py. v1b: en el último párrafo de cada escena, cuadro 0,5 s después del fin de la voz o, si cae en una toma de cámara, el último instante asentado antes de ella.",
+ "ppm": 140,
+ "total_estimado_v8_s": 1376.89,
+ "total_motor_s": 1080.9,
+ "fps": 30,
+ "avisos": [],
+ "filas": [
+  {
+   "id": "s00.p1",
+   "escena": "s00",
+   "acto": 1,
+   "estimado_v8": {
+    "palabras": 29,
+    "habla_s": 12.43,
+    "pausas_s": 2.1,
+    "inicio_s": 0.0,
+    "fin_s": 14.53
+   },
+   "motor_v7": {
+    "inicio_s": 0.0,
+    "fin_voz_s": 12.02,
+    "siguiente_s": 13.22,
+    "cuadro_s": 12.933,
+    "cuadro_frame_episodio": 388,
+    "cuadro_frame_escena": 388,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s00.p2",
+   "escena": "s00",
+   "acto": 1,
+   "estimado_v8": {
+    "palabras": 9,
+    "habla_s": 3.86,
+    "pausas_s": 1.0,
+    "inicio_s": 14.53,
+    "fin_s": 19.39
+   },
+   "motor_v7": {
+    "inicio_s": 13.22,
+    "fin_voz_s": 16.24,
+    "siguiente_s": 17.22,
+    "cuadro_s": 16.933,
+    "cuadro_frame_episodio": 508,
+    "cuadro_frame_escena": 508,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s00.p3",
+   "escena": "s00",
+   "acto": 1,
+   "estimado_v8": {
+    "palabras": 38,
+    "habla_s": 16.29,
+    "pausas_s": 1.6,
+    "inicio_s": 19.39,
+    "fin_s": 37.27
+   },
+   "motor_v7": {
+    "inicio_s": 17.22,
+    "fin_voz_s": 29.42,
+    "siguiente_s": 30.54,
+    "cuadro_s": 30.233,
+    "cuadro_frame_episodio": 907,
+    "cuadro_frame_escena": 907,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s00.p4",
+   "escena": "s00",
+   "acto": 1,
+   "estimado_v8": {
+    "palabras": 24,
+    "habla_s": 10.29,
+    "pausas_s": 3.9,
+    "inicio_s": 37.27,
+    "fin_s": 51.46
+   },
+   "motor_v7": {
+    "inicio_s": 30.54,
+    "fin_voz_s": 39.0,
+    "siguiente_s": 43.1,
+    "cuadro_s": 39.5,
+    "cuadro_frame_episodio": 1185,
+    "cuadro_frame_escena": 1185,
+    "regla_cuadro": "v1b: 0,5 s después del fin de la voz",
+    "cuadro_v1_s": 42.8
+   }
+  },
+  {
+   "id": "s01.p1",
+   "escena": "s01",
+   "acto": 1,
+   "estimado_v8": {
+    "palabras": 14,
+    "habla_s": 6.0,
+    "pausas_s": 1.0,
+    "inicio_s": 51.46,
+    "fin_s": 58.46
+   },
+   "motor_v7": {
+    "inicio_s": 43.1,
+    "fin_voz_s": 47.2,
+    "siguiente_s": 48.12,
+    "cuadro_s": 47.833,
+    "cuadro_frame_episodio": 1435,
+    "cuadro_frame_escena": 142,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s01.p2",
+   "escena": "s01",
+   "acto": 1,
+   "estimado_v8": {
+    "palabras": 41,
+    "habla_s": 17.57,
+    "pausas_s": 2.0,
+    "inicio_s": 58.46,
+    "fin_s": 78.03
+   },
+   "motor_v7": {
+    "inicio_s": 48.12,
+    "fin_voz_s": 60.94,
+    "siguiente_s": 62.04,
+    "cuadro_s": 61.733,
+    "cuadro_frame_episodio": 1852,
+    "cuadro_frame_escena": 559,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s01.p3",
+   "escena": "s01",
+   "acto": 1,
+   "estimado_v8": {
+    "palabras": 60,
+    "habla_s": 25.71,
+    "pausas_s": 3.5,
+    "inicio_s": 78.03,
+    "fin_s": 107.24
+   },
+   "motor_v7": {
+    "inicio_s": 62.04,
+    "fin_voz_s": 83.38,
+    "siguiente_s": 84.9,
+    "cuadro_s": 84.6,
+    "cuadro_frame_episodio": 2538,
+    "cuadro_frame_escena": 1245,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s01.p4",
+   "escena": "s01",
+   "acto": 1,
+   "estimado_v8": {
+    "palabras": 44,
+    "habla_s": 18.86,
+    "pausas_s": 2.8,
+    "inicio_s": 107.24,
+    "fin_s": 128.9
+   },
+   "motor_v7": {
+    "inicio_s": 84.9,
+    "fin_voz_s": 100.38,
+    "siguiente_s": 102.06,
+    "cuadro_s": 101.767,
+    "cuadro_frame_episodio": 3053,
+    "cuadro_frame_escena": 1760,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s01.p5",
+   "escena": "s01",
+   "acto": 1,
+   "estimado_v8": {
+    "palabras": 34,
+    "habla_s": 14.57,
+    "pausas_s": 2.0,
+    "inicio_s": 128.9,
+    "fin_s": 145.47
+   },
+   "motor_v7": {
+    "inicio_s": 102.06,
+    "fin_voz_s": 113.08,
+    "siguiente_s": 113.94,
+    "cuadro_s": 113.633,
+    "cuadro_frame_episodio": 3409,
+    "cuadro_frame_escena": 2116,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s01.p6",
+   "escena": "s01",
+   "acto": 1,
+   "estimado_v8": {
+    "palabras": 47,
+    "habla_s": 20.14,
+    "pausas_s": 1.6,
+    "inicio_s": 145.47,
+    "fin_s": 167.21
+   },
+   "motor_v7": {
+    "inicio_s": 113.94,
+    "fin_voz_s": 129.42,
+    "siguiente_s": 130.32,
+    "cuadro_s": 130.033,
+    "cuadro_frame_episodio": 3901,
+    "cuadro_frame_escena": 2608,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s01.p7",
+   "escena": "s01",
+   "acto": 1,
+   "estimado_v8": {
+    "palabras": 21,
+    "habla_s": 9.0,
+    "pausas_s": 2.0,
+    "inicio_s": 167.21,
+    "fin_s": 178.21
+   },
+   "motor_v7": {
+    "inicio_s": 130.32,
+    "fin_voz_s": 135.84,
+    "siguiente_s": 137.72,
+    "cuadro_s": 137.433,
+    "cuadro_frame_episodio": 4123,
+    "cuadro_frame_escena": 2830,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s01.p8",
+   "escena": "s01",
+   "acto": 1,
+   "estimado_v8": {
+    "palabras": 54,
+    "habla_s": 23.14,
+    "pausas_s": 5.8,
+    "inicio_s": 178.21,
+    "fin_s": 207.16
+   },
+   "motor_v7": {
+    "inicio_s": 137.72,
+    "fin_voz_s": 154.68,
+    "siguiente_s": 159.27,
+    "cuadro_s": 155.167,
+    "cuadro_frame_episodio": 4655,
+    "cuadro_frame_escena": 3362,
+    "regla_cuadro": "v1b: 0,5 s después del fin de la voz",
+    "cuadro_v1_s": 158.967
+   }
+  },
+  {
+   "id": "s02.p1",
+   "escena": "s02",
+   "acto": 2,
+   "estimado_v8": {
+    "palabras": 34,
+    "habla_s": 14.57,
+    "pausas_s": 2.0,
+    "inicio_s": 207.16,
+    "fin_s": 223.73
+   },
+   "motor_v7": {
+    "inicio_s": 159.27,
+    "fin_voz_s": 172.05,
+    "siguiente_s": 173.01,
+    "cuadro_s": 172.7,
+    "cuadro_frame_episodio": 5181,
+    "cuadro_frame_escena": 403,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s02.p2",
+   "escena": "s02",
+   "acto": 2,
+   "estimado_v8": {
+    "palabras": 57,
+    "habla_s": 24.43,
+    "pausas_s": 6.2,
+    "inicio_s": 223.73,
+    "fin_s": 254.36
+   },
+   "motor_v7": {
+    "inicio_s": 173.01,
+    "fin_voz_s": 195.33,
+    "siguiente_s": 199.33,
+    "cuadro_s": 199.033,
+    "cuadro_frame_episodio": 5971,
+    "cuadro_frame_escena": 1193,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s02.p3",
+   "escena": "s02",
+   "acto": 2,
+   "estimado_v8": {
+    "palabras": 33,
+    "habla_s": 14.14,
+    "pausas_s": 4.1,
+    "inicio_s": 254.36,
+    "fin_s": 272.6
+   },
+   "motor_v7": {
+    "inicio_s": 199.33,
+    "fin_voz_s": 211.39,
+    "siguiente_s": 213.89,
+    "cuadro_s": 213.6,
+    "cuadro_frame_episodio": 6408,
+    "cuadro_frame_escena": 1630,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s02.p4",
+   "escena": "s02",
+   "acto": 2,
+   "estimado_v8": {
+    "palabras": 48,
+    "habla_s": 20.57,
+    "pausas_s": 2.2,
+    "inicio_s": 272.6,
+    "fin_s": 295.37
+   },
+   "motor_v7": {
+    "inicio_s": 213.89,
+    "fin_voz_s": 229.83,
+    "siguiente_s": 230.73,
+    "cuadro_s": 230.433,
+    "cuadro_frame_episodio": 6913,
+    "cuadro_frame_escena": 2135,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s02.p5",
+   "escena": "s02",
+   "acto": 2,
+   "estimado_v8": {
+    "palabras": 24,
+    "habla_s": 10.29,
+    "pausas_s": 3.0,
+    "inicio_s": 295.37,
+    "fin_s": 308.66
+   },
+   "motor_v7": {
+    "inicio_s": 230.73,
+    "fin_voz_s": 238.15,
+    "siguiente_s": 240.69,
+    "cuadro_s": 240.4,
+    "cuadro_frame_episodio": 7212,
+    "cuadro_frame_escena": 2434,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s02.p6",
+   "escena": "s02",
+   "acto": 2,
+   "estimado_v8": {
+    "palabras": 27,
+    "habla_s": 11.57,
+    "pausas_s": 3.3,
+    "inicio_s": 308.66,
+    "fin_s": 323.53
+   },
+   "motor_v7": {
+    "inicio_s": 240.69,
+    "fin_voz_s": 250.33,
+    "siguiente_s": 252.17,
+    "cuadro_s": 251.867,
+    "cuadro_frame_episodio": 7556,
+    "cuadro_frame_escena": 2778,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s02.p7",
+   "escena": "s02",
+   "acto": 2,
+   "estimado_v8": {
+    "palabras": 53,
+    "habla_s": 22.71,
+    "pausas_s": 4.4,
+    "inicio_s": 323.53,
+    "fin_s": 350.64
+   },
+   "motor_v7": {
+    "inicio_s": 252.17,
+    "fin_voz_s": 263.31,
+    "siguiente_s": 266.33,
+    "cuadro_s": 266.033,
+    "cuadro_frame_episodio": 7981,
+    "cuadro_frame_escena": 3203,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s02.p8",
+   "escena": "s02",
+   "acto": 2,
+   "estimado_v8": {
+    "palabras": 10,
+    "habla_s": 4.29,
+    "pausas_s": 3.5,
+    "inicio_s": 350.64,
+    "fin_s": 358.43
+   },
+   "motor_v7": {
+    "inicio_s": 266.33,
+    "fin_voz_s": 270.45,
+    "siguiente_s": 273.17,
+    "cuadro_s": 270.933,
+    "cuadro_frame_episodio": 8128,
+    "cuadro_frame_escena": 3350,
+    "regla_cuadro": "v1b: 0,5 s después del fin de la voz",
+    "cuadro_v1_s": 272.867
+   }
+  },
+  {
+   "id": "s03.p1",
+   "escena": "s03",
+   "acto": 2,
+   "estimado_v8": {
+    "palabras": 24,
+    "habla_s": 10.29,
+    "pausas_s": 3.0,
+    "inicio_s": 358.43,
+    "fin_s": 371.71
+   },
+   "motor_v7": {
+    "inicio_s": 273.17,
+    "fin_voz_s": 281.79,
+    "siguiente_s": 284.29,
+    "cuadro_s": 284.0,
+    "cuadro_frame_episodio": 8520,
+    "cuadro_frame_escena": 325,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s03.p2",
+   "escena": "s03",
+   "acto": 2,
+   "estimado_v8": {
+    "palabras": 85,
+    "habla_s": 36.43,
+    "pausas_s": 7.3,
+    "inicio_s": 371.71,
+    "fin_s": 415.44
+   },
+   "motor_v7": {
+    "inicio_s": 284.29,
+    "fin_voz_s": 313.75,
+    "siguiente_s": 318.43,
+    "cuadro_s": 318.133,
+    "cuadro_frame_episodio": 9544,
+    "cuadro_frame_escena": 1349,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s03.p3",
+   "escena": "s03",
+   "acto": 2,
+   "estimado_v8": {
+    "palabras": 65,
+    "habla_s": 27.86,
+    "pausas_s": 4.1,
+    "inicio_s": 415.44,
+    "fin_s": 447.4
+   },
+   "motor_v7": {
+    "inicio_s": 318.43,
+    "fin_voz_s": 339.57,
+    "siguiente_s": 341.57,
+    "cuadro_s": 341.267,
+    "cuadro_frame_episodio": 10238,
+    "cuadro_frame_escena": 2043,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s03.p4",
+   "escena": "s03",
+   "acto": 2,
+   "estimado_v8": {
+    "palabras": 27,
+    "habla_s": 11.57,
+    "pausas_s": 2.6,
+    "inicio_s": 447.4,
+    "fin_s": 461.57
+   },
+   "motor_v7": {
+    "inicio_s": 341.57,
+    "fin_voz_s": 350.35,
+    "siguiente_s": 352.73,
+    "cuadro_s": 352.433,
+    "cuadro_frame_episodio": 10573,
+    "cuadro_frame_escena": 2378,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s03.p5",
+   "escena": "s03",
+   "acto": 2,
+   "estimado_v8": {
+    "palabras": 15,
+    "habla_s": 6.43,
+    "pausas_s": 4.0,
+    "inicio_s": 461.57,
+    "fin_s": 472.0
+   },
+   "motor_v7": {
+    "inicio_s": 352.73,
+    "fin_voz_s": 358.29,
+    "siguiente_s": 362.63,
+    "cuadro_s": 358.333,
+    "cuadro_frame_episodio": 10750,
+    "cuadro_frame_escena": 2555,
+    "regla_cuadro": "v1b: 0,5 s después de la voz caía en la toma en 85.24 s (viaje por el riel de 1825 a 1824: el salto se recorre); último instante asentado antes de que arranque",
+    "cuadro_v1_s": 362.333
+   }
+  },
+  {
+   "id": "s04.p1",
+   "escena": "s04",
+   "acto": 3,
+   "estimado_v8": {
+    "palabras": 41,
+    "habla_s": 17.57,
+    "pausas_s": 5.1,
+    "inicio_s": 472.0,
+    "fin_s": 494.67
+   },
+   "motor_v7": {
+    "inicio_s": 362.63,
+    "fin_voz_s": 380.45,
+    "siguiente_s": 382.65,
+    "cuadro_s": 382.367,
+    "cuadro_frame_episodio": 11471,
+    "cuadro_frame_escena": 592,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s04.p2",
+   "escena": "s04",
+   "acto": 3,
+   "estimado_v8": {
+    "palabras": 49,
+    "habla_s": 21.0,
+    "pausas_s": 2.7,
+    "inicio_s": 494.67,
+    "fin_s": 518.37
+   },
+   "motor_v7": {
+    "inicio_s": 382.65,
+    "fin_voz_s": 397.45,
+    "siguiente_s": 398.95,
+    "cuadro_s": 398.667,
+    "cuadro_frame_episodio": 11960,
+    "cuadro_frame_escena": 1081,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s04.p3",
+   "escena": "s04",
+   "acto": 3,
+   "estimado_v8": {
+    "palabras": 64,
+    "habla_s": 27.43,
+    "pausas_s": 5.3,
+    "inicio_s": 518.37,
+    "fin_s": 551.1
+   },
+   "motor_v7": {
+    "inicio_s": 398.95,
+    "fin_voz_s": 421.41,
+    "siguiente_s": 423.53,
+    "cuadro_s": 423.233,
+    "cuadro_frame_episodio": 12697,
+    "cuadro_frame_escena": 1818,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s04.p4",
+   "escena": "s04",
+   "acto": 3,
+   "estimado_v8": {
+    "palabras": 27,
+    "habla_s": 11.57,
+    "pausas_s": 4.1,
+    "inicio_s": 551.1,
+    "fin_s": 566.77
+   },
+   "motor_v7": {
+    "inicio_s": 423.53,
+    "fin_voz_s": 433.75,
+    "siguiente_s": 436.75,
+    "cuadro_s": 436.467,
+    "cuadro_frame_episodio": 13094,
+    "cuadro_frame_escena": 2215,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s04.p5",
+   "escena": "s04",
+   "acto": 3,
+   "estimado_v8": {
+    "palabras": 65,
+    "habla_s": 27.86,
+    "pausas_s": 5.7,
+    "inicio_s": 566.77,
+    "fin_s": 600.33
+   },
+   "motor_v7": {
+    "inicio_s": 436.75,
+    "fin_voz_s": 457.59,
+    "siguiente_s": 461.93,
+    "cuadro_s": 457.733,
+    "cuadro_frame_episodio": 13732,
+    "cuadro_frame_escena": 2853,
+    "regla_cuadro": "v1b: 0,5 s después de la voz caía en la toma en 95.16 s (composición, esquema B: respiro: tres escalones (Congreso, Riva-Agüero); último instante asentado antes de que arranque",
+    "cuadro_v1_s": 461.633
+   }
+  },
+  {
+   "id": "s05.p1",
+   "escena": "s05",
+   "acto": 3,
+   "estimado_v8": {
+    "palabras": 34,
+    "habla_s": 14.57,
+    "pausas_s": 4.0,
+    "inicio_s": 600.33,
+    "fin_s": 618.9
+   },
+   "motor_v7": {
+    "inicio_s": 461.93,
+    "fin_voz_s": 477.35,
+    "siguiente_s": 478.35,
+    "cuadro_s": 478.067,
+    "cuadro_frame_episodio": 14342,
+    "cuadro_frame_escena": 484,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s05.p2",
+   "escena": "s05",
+   "acto": 3,
+   "estimado_v8": {
+    "palabras": 53,
+    "habla_s": 22.71,
+    "pausas_s": 5.6,
+    "inicio_s": 618.9,
+    "fin_s": 647.21
+   },
+   "motor_v7": {
+    "inicio_s": 478.35,
+    "fin_voz_s": 499.13,
+    "siguiente_s": 500.69,
+    "cuadro_s": 500.4,
+    "cuadro_frame_episodio": 15012,
+    "cuadro_frame_escena": 1154,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s05.p3",
+   "escena": "s05",
+   "acto": 3,
+   "estimado_v8": {
+    "palabras": 42,
+    "habla_s": 18.0,
+    "pausas_s": 4.6,
+    "inicio_s": 647.21,
+    "fin_s": 669.81
+   },
+   "motor_v7": {
+    "inicio_s": 500.69,
+    "fin_voz_s": 515.71,
+    "siguiente_s": 519.39,
+    "cuadro_s": 519.1,
+    "cuadro_frame_episodio": 15573,
+    "cuadro_frame_escena": 1715,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s05.p4",
+   "escena": "s05",
+   "acto": 3,
+   "estimado_v8": {
+    "palabras": 25,
+    "habla_s": 10.71,
+    "pausas_s": 3.5,
+    "inicio_s": 669.81,
+    "fin_s": 684.03
+   },
+   "motor_v7": {
+    "inicio_s": 519.39,
+    "fin_voz_s": 530.09,
+    "siguiente_s": 533.15,
+    "cuadro_s": 532.867,
+    "cuadro_frame_episodio": 15986,
+    "cuadro_frame_escena": 2128,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s05.p5",
+   "escena": "s05",
+   "acto": 3,
+   "estimado_v8": {
+    "palabras": 31,
+    "habla_s": 13.29,
+    "pausas_s": 2.5,
+    "inicio_s": 684.03,
+    "fin_s": 699.81
+   },
+   "motor_v7": {
+    "inicio_s": 533.15,
+    "fin_voz_s": 542.17,
+    "siguiente_s": 544.15,
+    "cuadro_s": 543.867,
+    "cuadro_frame_episodio": 16316,
+    "cuadro_frame_escena": 2458,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s05.p6",
+   "escena": "s05",
+   "acto": 3,
+   "estimado_v8": {
+    "palabras": 16,
+    "habla_s": 6.86,
+    "pausas_s": 4.0,
+    "inicio_s": 699.81,
+    "fin_s": 710.67
+   },
+   "motor_v7": {
+    "inicio_s": 544.15,
+    "fin_voz_s": 548.15,
+    "siguiente_s": 554.23,
+    "cuadro_s": 548.667,
+    "cuadro_frame_episodio": 16460,
+    "cuadro_frame_escena": 2602,
+    "regla_cuadro": "v1b: 0,5 s después del fin de la voz",
+    "cuadro_v1_s": 553.933
+   }
+  },
+  {
+   "id": "s06.p1",
+   "escena": "s06",
+   "acto": 4,
+   "estimado_v8": {
+    "palabras": 68,
+    "habla_s": 29.14,
+    "pausas_s": 5.2,
+    "inicio_s": 710.67,
+    "fin_s": 745.01
+   },
+   "motor_v7": {
+    "inicio_s": 554.23,
+    "fin_voz_s": 578.69,
+    "siguiente_s": 581.15,
+    "cuadro_s": 580.867,
+    "cuadro_frame_episodio": 17426,
+    "cuadro_frame_escena": 799,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s06.p2",
+   "escena": "s06",
+   "acto": 4,
+   "estimado_v8": {
+    "palabras": 53,
+    "habla_s": 22.71,
+    "pausas_s": 4.3,
+    "inicio_s": 745.01,
+    "fin_s": 772.03
+   },
+   "motor_v7": {
+    "inicio_s": 581.15,
+    "fin_voz_s": 600.15,
+    "siguiente_s": 602.13,
+    "cuadro_s": 601.833,
+    "cuadro_frame_episodio": 18055,
+    "cuadro_frame_escena": 1428,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s06.p3",
+   "escena": "s06",
+   "acto": 4,
+   "estimado_v8": {
+    "palabras": 65,
+    "habla_s": 27.86,
+    "pausas_s": 7.9,
+    "inicio_s": 772.03,
+    "fin_s": 807.79
+   },
+   "motor_v7": {
+    "inicio_s": 602.13,
+    "fin_voz_s": 624.61,
+    "siguiente_s": 630.13,
+    "cuadro_s": 629.833,
+    "cuadro_frame_episodio": 18895,
+    "cuadro_frame_escena": 2268,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s06.p4",
+   "escena": "s06",
+   "acto": 4,
+   "estimado_v8": {
+    "palabras": 54,
+    "habla_s": 23.14,
+    "pausas_s": 5.6,
+    "inicio_s": 807.79,
+    "fin_s": 836.53
+   },
+   "motor_v7": {
+    "inicio_s": 630.13,
+    "fin_voz_s": 650.15,
+    "siguiente_s": 654.21,
+    "cuadro_s": 653.9,
+    "cuadro_frame_episodio": 19617,
+    "cuadro_frame_escena": 2990,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s06.p5",
+   "escena": "s06",
+   "acto": 4,
+   "estimado_v8": {
+    "palabras": 21,
+    "habla_s": 9.0,
+    "pausas_s": 4.0,
+    "inicio_s": 836.53,
+    "fin_s": 849.53
+   },
+   "motor_v7": {
+    "inicio_s": 654.21,
+    "fin_voz_s": 661.87,
+    "siguiente_s": 665.83,
+    "cuadro_s": 662.367,
+    "cuadro_frame_episodio": 19871,
+    "cuadro_frame_escena": 3244,
+    "regla_cuadro": "v1b: 0,5 s después del fin de la voz",
+    "cuadro_v1_s": 665.533
+   }
+  },
+  {
+   "id": "s07.p1",
+   "escena": "s07",
+   "acto": 4,
+   "estimado_v8": {
+    "palabras": 42,
+    "habla_s": 18.0,
+    "pausas_s": 3.6,
+    "inicio_s": 849.53,
+    "fin_s": 871.13
+   },
+   "motor_v7": {
+    "inicio_s": 665.83,
+    "fin_voz_s": 679.35,
+    "siguiente_s": 682.17,
+    "cuadro_s": 681.867,
+    "cuadro_frame_episodio": 20456,
+    "cuadro_frame_escena": 481,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s07.p2",
+   "escena": "s07",
+   "acto": 4,
+   "estimado_v8": {
+    "palabras": 94,
+    "habla_s": 40.29,
+    "pausas_s": 11.6,
+    "inicio_s": 871.13,
+    "fin_s": 923.01
+   },
+   "motor_v7": {
+    "inicio_s": 682.17,
+    "fin_voz_s": 718.99,
+    "siguiente_s": 721.27,
+    "cuadro_s": 720.967,
+    "cuadro_frame_episodio": 21629,
+    "cuadro_frame_escena": 1654,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s07.p3",
+   "escena": "s07",
+   "acto": 4,
+   "estimado_v8": {
+    "palabras": 20,
+    "habla_s": 8.57,
+    "pausas_s": 3.0,
+    "inicio_s": 923.01,
+    "fin_s": 934.59
+   },
+   "motor_v7": {
+    "inicio_s": 721.27,
+    "fin_voz_s": 730.17,
+    "siguiente_s": 731.17,
+    "cuadro_s": 730.867,
+    "cuadro_frame_episodio": 21926,
+    "cuadro_frame_escena": 1951,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s07.p4",
+   "escena": "s07",
+   "acto": 4,
+   "estimado_v8": {
+    "palabras": 51,
+    "habla_s": 21.86,
+    "pausas_s": 3.0,
+    "inicio_s": 934.59,
+    "fin_s": 959.44
+   },
+   "motor_v7": {
+    "inicio_s": 731.17,
+    "fin_voz_s": 748.65,
+    "siguiente_s": 750.67,
+    "cuadro_s": 750.367,
+    "cuadro_frame_episodio": 22511,
+    "cuadro_frame_escena": 2536,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s07.p5",
+   "escena": "s07",
+   "acto": 4,
+   "estimado_v8": {
+    "palabras": 25,
+    "habla_s": 10.71,
+    "pausas_s": 4.5,
+    "inicio_s": 959.44,
+    "fin_s": 974.66
+   },
+   "motor_v7": {
+    "inicio_s": 750.67,
+    "fin_voz_s": 757.87,
+    "siguiente_s": 762.73,
+    "cuadro_s": 758.367,
+    "cuadro_frame_episodio": 22751,
+    "cuadro_frame_escena": 2776,
+    "regla_cuadro": "v1b: 0,5 s después del fin de la voz",
+    "cuadro_v1_s": 762.433
+   }
+  },
+  {
+   "id": "s08.p1",
+   "escena": "s08",
+   "acto": 5,
+   "estimado_v8": {
+    "palabras": 59,
+    "habla_s": 25.29,
+    "pausas_s": 3.6,
+    "inicio_s": 974.66,
+    "fin_s": 1003.54
+   },
+   "motor_v7": {
+    "inicio_s": 762.73,
+    "fin_voz_s": 783.49,
+    "siguiente_s": 785.13,
+    "cuadro_s": 784.833,
+    "cuadro_frame_episodio": 23545,
+    "cuadro_frame_escena": 663,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s08.p2",
+   "escena": "s08",
+   "acto": 5,
+   "estimado_v8": {
+    "palabras": 45,
+    "habla_s": 19.29,
+    "pausas_s": 2.9,
+    "inicio_s": 1003.54,
+    "fin_s": 1025.73
+   },
+   "motor_v7": {
+    "inicio_s": 785.13,
+    "fin_voz_s": 801.73,
+    "siguiente_s": 802.71,
+    "cuadro_s": 802.4,
+    "cuadro_frame_episodio": 24072,
+    "cuadro_frame_escena": 1190,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s08.p3",
+   "escena": "s08",
+   "acto": 5,
+   "estimado_v8": {
+    "palabras": 22,
+    "habla_s": 9.43,
+    "pausas_s": 3.0,
+    "inicio_s": 1025.73,
+    "fin_s": 1038.16
+   },
+   "motor_v7": {
+    "inicio_s": 802.71,
+    "fin_voz_s": 809.99,
+    "siguiente_s": 812.49,
+    "cuadro_s": 812.2,
+    "cuadro_frame_episodio": 24366,
+    "cuadro_frame_escena": 1484,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s08.p4",
+   "escena": "s08",
+   "acto": 5,
+   "estimado_v8": {
+    "palabras": 42,
+    "habla_s": 18.0,
+    "pausas_s": 3.5,
+    "inicio_s": 1038.16,
+    "fin_s": 1059.66
+   },
+   "motor_v7": {
+    "inicio_s": 812.49,
+    "fin_voz_s": 827.15,
+    "siguiente_s": 829.19,
+    "cuadro_s": 828.9,
+    "cuadro_frame_episodio": 24867,
+    "cuadro_frame_escena": 1985,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s08.p5",
+   "escena": "s08",
+   "acto": 5,
+   "estimado_v8": {
+    "palabras": 69,
+    "habla_s": 29.57,
+    "pausas_s": 5.5,
+    "inicio_s": 1059.66,
+    "fin_s": 1094.73
+   },
+   "motor_v7": {
+    "inicio_s": 829.19,
+    "fin_voz_s": 850.51,
+    "siguiente_s": 857.59,
+    "cuadro_s": 857.3,
+    "cuadro_frame_episodio": 25719,
+    "cuadro_frame_escena": 2837,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s08.p6",
+   "escena": "s08",
+   "acto": 5,
+   "estimado_v8": {
+    "palabras": 21,
+    "habla_s": 9.0,
+    "pausas_s": 4.0,
+    "inicio_s": 1094.73,
+    "fin_s": 1107.73
+   },
+   "motor_v7": {
+    "inicio_s": 857.59,
+    "fin_voz_s": 864.61,
+    "siguiente_s": 868.87,
+    "cuadro_s": 864.7,
+    "cuadro_frame_episodio": 25941,
+    "cuadro_frame_escena": 3059,
+    "regla_cuadro": "v1b: 0,5 s después de la voz caía en la toma en 102.04 s (vista del tramo 1840-1848: el contrato de 1840, la barra de Gibbs, que); último instante asentado antes de que arranque",
+    "cuadro_v1_s": 868.567
+   }
+  },
+  {
+   "id": "s09.p1",
+   "escena": "s09",
+   "acto": 5,
+   "estimado_v8": {
+    "palabras": 32,
+    "habla_s": 13.71,
+    "pausas_s": 2.4,
+    "inicio_s": 1107.73,
+    "fin_s": 1123.84
+   },
+   "motor_v7": {
+    "inicio_s": 868.87,
+    "fin_voz_s": 880.85,
+    "siguiente_s": 881.83,
+    "cuadro_s": 881.533,
+    "cuadro_frame_episodio": 26446,
+    "cuadro_frame_escena": 380,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s09.p2",
+   "escena": "s09",
+   "acto": 5,
+   "estimado_v8": {
+    "palabras": 72,
+    "habla_s": 30.86,
+    "pausas_s": 4.9,
+    "inicio_s": 1123.84,
+    "fin_s": 1159.6
+   },
+   "motor_v7": {
+    "inicio_s": 881.83,
+    "fin_voz_s": 904.33,
+    "siguiente_s": 907.01,
+    "cuadro_s": 906.7,
+    "cuadro_frame_episodio": 27201,
+    "cuadro_frame_escena": 1135,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s09.p3",
+   "escena": "s09",
+   "acto": 5,
+   "estimado_v8": {
+    "palabras": 111,
+    "habla_s": 47.57,
+    "pausas_s": 8.2,
+    "inicio_s": 1159.6,
+    "fin_s": 1215.37
+   },
+   "motor_v7": {
+    "inicio_s": 907.01,
+    "fin_voz_s": 939.95,
+    "siguiente_s": 944.21,
+    "cuadro_s": 943.9,
+    "cuadro_frame_episodio": 28317,
+    "cuadro_frame_escena": 2251,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s09.p4",
+   "escena": "s09",
+   "acto": 5,
+   "estimado_v8": {
+    "palabras": 69,
+    "habla_s": 29.57,
+    "pausas_s": 5.2,
+    "inicio_s": 1215.37,
+    "fin_s": 1250.14
+   },
+   "motor_v7": {
+    "inicio_s": 944.21,
+    "fin_voz_s": 968.17,
+    "siguiente_s": 970.77,
+    "cuadro_s": 970.467,
+    "cuadro_frame_episodio": 29114,
+    "cuadro_frame_escena": 3048,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s09.p5",
+   "escena": "s09",
+   "acto": 5,
+   "estimado_v8": {
+    "palabras": 29,
+    "habla_s": 12.43,
+    "pausas_s": 3.5,
+    "inicio_s": 1250.14,
+    "fin_s": 1266.07
+   },
+   "motor_v7": {
+    "inicio_s": 970.77,
+    "fin_voz_s": 983.31,
+    "siguiente_s": 984.87,
+    "cuadro_s": 984.567,
+    "cuadro_frame_episodio": 29537,
+    "cuadro_frame_escena": 3471,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s09.p6",
+   "escena": "s09",
+   "acto": 5,
+   "estimado_v8": {
+    "palabras": 75,
+    "habla_s": 32.14,
+    "pausas_s": 6.3,
+    "inicio_s": 1266.07,
+    "fin_s": 1304.51
+   },
+   "motor_v7": {
+    "inicio_s": 984.87,
+    "fin_voz_s": 1004.97,
+    "siguiente_s": 1009.55,
+    "cuadro_s": 1009.233,
+    "cuadro_frame_episodio": 30277,
+    "cuadro_frame_escena": 4211,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s09.p7",
+   "escena": "s09",
+   "acto": 5,
+   "estimado_v8": {
+    "palabras": 28,
+    "habla_s": 12.0,
+    "pausas_s": 4.4,
+    "inicio_s": 1304.51,
+    "fin_s": 1320.91
+   },
+   "motor_v7": {
+    "inicio_s": 1009.55,
+    "fin_voz_s": 1019.73,
+    "siguiente_s": 1023.51,
+    "cuadro_s": 1023.2,
+    "cuadro_frame_episodio": 30696,
+    "cuadro_frame_escena": 4630,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s09.p8",
+   "escena": "s09",
+   "acto": 5,
+   "estimado_v8": {
+    "palabras": 99,
+    "habla_s": 42.43,
+    "pausas_s": 11.4,
+    "inicio_s": 1320.91,
+    "fin_s": 1374.74
+   },
+   "motor_v7": {
+    "inicio_s": 1023.51,
+    "fin_voz_s": 1063.01,
+    "siguiente_s": 1068.05,
+    "cuadro_s": 1067.733,
+    "cuadro_frame_episodio": 32032,
+    "cuadro_frame_escena": 5966,
+    "regla_cuadro": "v1: 0,3 s antes del párrafo siguiente"
+   }
+  },
+  {
+   "id": "s09.p9",
+   "escena": "s09",
+   "acto": 5,
+   "estimado_v8": {
+    "palabras": 5,
+    "habla_s": 2.14,
+    "pausas_s": 0,
+    "inicio_s": 1374.74,
+    "fin_s": 1376.89
+   },
+   "motor_v7": {
+    "inicio_s": 1068.05,
+    "fin_voz_s": 1071.29,
+    "siguiente_s": 1080.9,
+    "cuadro_s": 1071.8,
+    "cuadro_frame_episodio": 32154,
+    "cuadro_frame_escena": 6088,
+    "regla_cuadro": "v1b: 0,5 s después del fin de la voz",
+    "cuadro_v1_s": 1080.6
+   }
+  }
+ ]
+}

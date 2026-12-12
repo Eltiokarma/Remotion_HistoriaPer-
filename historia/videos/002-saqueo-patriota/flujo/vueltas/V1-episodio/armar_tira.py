@@ -72,12 +72,39 @@ def svg_a_png(svg):
     raise RuntimeError(f"no pude pasar {svg.name} a PNG (falta rsvg-convert o el delegado SVG de ImageMagick)")
 
 
-def boceto_de(fid):
+def abrir_boceto(p):
+    """Un PNG se abre tal cual. Un SVG: primero el PNG del mismo nombre que deja Imagen al lado (en esta máquina ImageMagick no
+    tiene delegado SVG y no hay rsvg-convert); si no está, se intenta convertir."""
+    if p.suffix.lower() == ".svg":
+        png = p.with_suffix(".png")
+        return a_gris(Image.open(png) if png.exists() else svg_a_png(p))
+    return a_gris(Image.open(p))
+
+
+def boceto_de(fid, rutas):
+    """El boceto de una fila: la ruta que da tablero_imagen.json en su campo `boceto` (p. ej. bocetos/londres.svg, que sirve a
+    s01.p5 y s01.p8) o, si no hay ruta, bocetos/<fila>.png o .svg."""
+    if fid in rutas:
+        p = (AQUI / rutas[fid]).resolve()
+        if p.exists() or p.with_suffix(".png").exists():
+            return abrir_boceto(p)
+        return None
     for ext in (".png", ".svg"):
         p = AQUI / "bocetos" / f"{fid}{ext}"
         if p.exists():
             return a_gris(svg_a_png(p) if ext == ".svg" else Image.open(p))
     return None
+
+
+def rutas_de_imagen():
+    """{fila: ruta} de los campos `boceto` de tablero_imagen.json que traen una ruta a un archivo (.png o .svg)."""
+    p = AQUI / "tablero_imagen.json"
+    if not p.exists():
+        return {}
+    d = json.loads(p.read_text(encoding="utf-8"))
+    filas = d.get("filas", d) if isinstance(d, dict) else d
+    return {f["id"]: f["boceto"].strip() for f in filas if isinstance(f, dict) and isinstance(f.get("boceto"), str)
+            and re.search(r"\.(png|svg)$", f["boceto"].strip(), re.I)}
 
 
 def pendientes_de_imagen():
@@ -96,13 +123,13 @@ def pendientes_de_imagen():
     return out
 
 
-def celda(fila, pendientes, avisos):
+def celda(fila, pendientes, avisos, rutas, carpetas):
     fid = fila["id"]
     est = fila["estimado_v8"]
     c = Image.new("L", (ANCHO, ALTO + PIE), FONDO)
     d = ImageDraw.Draw(c)
-    b = boceto_de(fid)
-    cuadro_p = AQUI / "cuadros" / f"{fid}.png"
+    b = boceto_de(fid, rutas)
+    cuadro_p = next((AQUI / c / f"{fid}.png" for c in carpetas if (AQUI / c / f"{fid}.png").exists()), AQUI / "cuadros" / f"{fid}.png")
     cuadro = a_gris(Image.open(cuadro_p)) if cuadro_p.exists() else None
     if b is not None:
         c.paste(b, (0, 0))
@@ -125,7 +152,7 @@ def celda(fila, pendientes, avisos):
     return c, b is not None
 
 
-def hoja(filas, columnas, titulo, pendientes, avisos):
+def hoja(filas, columnas, titulo, pendientes, avisos, rutas, carpetas):
     filas_n = (len(filas) + columnas - 1) // columnas
     W = MARGEN + columnas * (ANCHO + MARGEN)
     H = 44 + filas_n * (ALTO + PIE + MARGEN) + MARGEN
@@ -133,25 +160,32 @@ def hoja(filas, columnas, titulo, pendientes, avisos):
     ImageDraw.Draw(im).text((MARGEN, 10), titulo, font=F_TIT, fill=0)
     bocetos = 0
     for i, f in enumerate(filas):
-        c, es_b = celda(f, pendientes, avisos)
+        c, es_b = celda(f, pendientes, avisos, rutas, carpetas)
         bocetos += es_b
         im.paste(c, (MARGEN + (i % columnas) * (ANCHO + MARGEN), 44 + (i // columnas) * (ALTO + PIE + MARGEN)))
     return im, bocetos
 
 
 def main():
-    d = json.loads((AQUI / "tiempos_v1.json").read_text(encoding="utf-8"))
+    # python3 armar_tira.py        → tira_v1*.jpg  (cuadros/)
+    # python3 armar_tira.py v1b    → tira_v1b*.jpg (cuadros_v1b/ primero, después cuadros/; tiempos de tiempos_v1b.json)
+    ver = sys.argv[1] if len(sys.argv) > 1 else "v1"
+    tiempos = AQUI / f"tiempos_{ver}.json"
+    d = json.loads((tiempos if tiempos.exists() else AQUI / "tiempos_v1.json").read_text(encoding="utf-8"))
+    carpetas = [f"cuadros_{ver}", "cuadros"] if ver != "v1" else ["cuadros"]
     filas = d["filas"]
+    rutas = rutas_de_imagen()
     pendientes = pendientes_de_imagen()
     avisos = []
-    tit = "EP. 2 · SAQUEO PATRIOTA · V1 · TIRA EN GRISES · bajo cada cuadro: fila y segundos estimados sobre la v8 (140 p/min + pausas)"
-    im, nb = hoja(filas, COLUMNAS_TOTAL, tit, pendientes, avisos)
-    im.save(AQUI / "tira_v1.jpg", quality=88)
+    tit = f"EP. 2 · SAQUEO PATRIOTA · {ver.upper()} · TIRA EN GRISES · bajo cada cuadro: fila y segundos estimados sobre la v8 (140 p/min + pausas)"
+    im, nb = hoja(filas, COLUMNAS_TOTAL, tit, pendientes, avisos, rutas, carpetas)
+    im.save(AQUI / f"tira_{ver}.jpg", quality=88)
     for a, nombre in ACTOS.items():
         fa = [f for f in filas if f["acto"] == a]
-        ima, _ = hoja(fa, COLUMNAS_ACTO, f"EP. 2 · V1 · {nombre} · {len(fa)} filas", pendientes, [])
-        ima.save(AQUI / f"tira_v1_acto{a}.jpg", quality=88)
-    print(f"tira_v1.jpg {im.size}; bocetos integrados: {nb}; pendientes según tablero_imagen.json: {len(pendientes)}")
+        ima, _ = hoja(fa, COLUMNAS_ACTO, f"EP. 2 · {ver.upper()} · {nombre} · {len(fa)} filas", pendientes, [], rutas, carpetas)
+        ima.save(AQUI / f"tira_{ver}_acto{a}.jpg", quality=88)
+    print(f"tira_{ver}.jpg {im.size}; bocetos integrados: {nb}; con ruta en tablero_imagen.json: {len(rutas)}; "
+          f"pendientes según tablero_imagen.json: {len(pendientes)}")
     for x in sorted(set(avisos)):
         print(" ", x)
 

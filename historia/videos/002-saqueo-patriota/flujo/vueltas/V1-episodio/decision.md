@@ -44,6 +44,21 @@
 | Imagen · la silueta de Osma por código, a R2 | Se aplica: se hace por código, no se genera | regla de Gerson (sin Higgsfield); §1.1·5 | Imagen, V3 del acto 5 |
 | Imagen · Londres entre 0:43 y 6:02 | Se aplica su tarjeta en el carril de AFUERA (V_BANCO, «LONDRES 1822 · 100 → 75»), que se enciende en s01.p1, s01.p5, s01.p8 y s03.p3 | Plataforma V0 (bucle de riesgo alto) | Imagen y Animación, desde el acto 1 |
 
+## Comprobación de la v1b
+
+Dirección miró `tira_v1b_acto1.jpg` y `tira_v1b_acto5.jpg` sola:
+
+- **Londres** ya está en s01.p5 y s01.p8. Los dos carriles, AFUERA · LONDRES y ADENTRO · EL PERÚ, se leen sin voz. Falta la
+  palabra **DEUDA** en cada carril: es E2, y se hace en el plan del piloto.
+- **s03.p5** muestra ahora el cierre del acto 2 («LO QUE SE TOMÓ… SE VOLVIÓ DEUDA») y **s09.p9**, el cartel del episodio siguiente.
+- **Siguen sin contar:**
+  - s00.p2 (la pregunta no está en el cuadro) y s01.p3 (el plano abierto). No son cierres, así que el cambio de cuadro no los
+    tocó. Entran en el plan del piloto como huecos.
+  - s09.p8: el eco y las dos pilas en un plano del riel entero. Va al acto 5.
+- **Revisar en el acto 5:** el boceto de s09.p1 dice «CASTILLA, PRESIDENTE, ENCARGA EL ARREGLO», y el Escribano no lo nombró. Lo
+  coteja antes de montar.
+- **La puerta no cambia:** pasa con condiciones, y el piloto es el acto 1.
+
 ## Puerta
 
 - **¿Con la voz tapada, la tira cuenta?** → **a medias.** Los actos 3 y 4 sí. Los actos 1, 2 y 5 a medias, y en los tres la causa
