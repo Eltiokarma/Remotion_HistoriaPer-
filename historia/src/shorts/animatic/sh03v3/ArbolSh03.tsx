@@ -431,6 +431,7 @@ const capasFondo = (f: number, cam: { k: number; moviendo: boolean }) => {
 /* ───────────── sonido ───────────── */
 /** V4 (Karma 12-12): la voz de `videos/shorts/ep1/sh03/v4/voz/`, mono a 80 kb/s (1,76 MB; Remotion no sigue enlaces simbólicos) */
 const VOZ = 'shorts/ep1/sh03/animatic_v4/sh03_v4_voz.mp3';
+const VOZ_GANANCIA = Math.pow(10, 0.5 / 20);
 /** temp: 001/s05-aprender-a-medir (fa mayor, «calma, medida», −17,4 LUFS); la pista trae 0,45 s mudos al empezar */
 const MUSICA = 'videos/001-el-hombre/musica/s05-aprender-a-medir.mp3';
 const MUSICA_DESDE = 14;
@@ -560,7 +561,8 @@ export const ArbolSh03: React.FC = () => {
       </svg>
       {/* el grano, encima de todo y fijo */}
       <Img src={textura.grano(0)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: 0.05, mixBlendMode: 'multiply', pointerEvents: 'none' }} />
-      <Audio src={staticFile(VOZ)} volume={1} />
+      {/* +0,5 dB: la copia a 80 kb/s mide −16,5 LUFS (la segunda codificación baja 0,5 dB; medido con ebur128): vuelve a −16 */}
+      <Audio src={staticFile(VOZ)} volume={VOZ_GANANCIA} />
       <Audio src={staticFile(MUSICA)} trimBefore={MUSICA_DESDE} volume={nivelMusica} />
       <MusicaHueco />
       {/* A3 · tic del disco · A7 · bolsa sorda en «pesos» · B4–B5 · una chinche por ficha */}
