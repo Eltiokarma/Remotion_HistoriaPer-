@@ -12,7 +12,7 @@ las cuentas de un libro»; commit 718f182) y pidió lo mismo para el resto:
 **Lo que no se mueve:**
 - el golpe, «La diferencia se la quedaba el corregidor.», con el silencio C1 antes (1,62 s, el único silencio deliberado) y el
   respiro C2 después (1,16 s);
-- el remate de Cañete, «El conde de Cañete nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima.».
+- el remate del conde de Cañete, «El conde de Cañete nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima.».
 
 No se vuelve a explicar lo que ya explicó la apertura: virrey, corregidor, tributo y cajas reales.
 
@@ -53,7 +53,7 @@ de §4.
 >
 > *(C2: respiro de 1,16 s)*
 >
-> La venta de cargos duró hasta mil ochocientos doce, **más de cien años después de Cañete.** ¿Y el comerciante que compró el
+> La venta de cargos duró hasta mil ochocientos doce, **más de cien años después del conde de Cañete.** ¿Y el comerciante que compró el
 > virreinato? **Se llamaba Francisco de Villavicencio, y tenía un título: conde de Cañete.** El conde de Cañete nunca se sentó en
 > el sillón. Murió en el viaje, antes de llegar a Lima.
 
@@ -70,7 +70,7 @@ En las fuentes, Q es Quiroz 2013, por página, y S es Seminario 2016, por folio 
 | ¿Qué era «sacárselo a la fuerza»? | «se lo sacaban igual: con amenazas o por la fuerza» | «La extorsión y la fuerza eran usadas para extraer el pago de quienes no podían hacerlo» (Q p. 68). «Con amenazas» traduce *extorsión*. **No se dice cómo** (golpes, cárcel, embargo): Quiroz no lo detalla, y no se inventa |
 | ¿Qué fue la revisión de fines de la década de 1720, quién la hizo y para qué? | «A fines de la década de 1720, con el virrey Castelfuerte, un militar estricto, se volvió a contar a los indios. Ese recuento se llamaba revisita, y servía para saber cuántos tenían que pagar.» | «Este registro ilegal de los tributarios indios ya había sido revelado por una revisita efectuada durante el gobierno del virrey marqués de Castelfuerte a finales del decenio de 1720» (Q p. 68). «José de Armendariz, marqués de Castelfuerte (1724-1736), un militar estricto» (Q p. 96). Qué es una revisita y para qué servía: las visitas se hacían «para establecer una tasa justa», y sus listas separaban a los tributarios de los que no pagaban (S folio 445). **Cautela:** Quiroz dice que la revisita se hizo *durante el gobierno* de Castelfuerte, no que él la ordenara. Por eso la voz dice «con el virrey Castelfuerte» y no «Castelfuerte mandó» |
 | ¿Cómo funcionaba la doble cuenta, paso por paso? | 1. Cobraba de más, incluso a los exentos. 2. Llevaba dos cuentas. 3. En una anotaba a los que cobraba. 4. En la otra, a los que declaraba ante las cajas reales. 5. La segunda era más corta. 6. La diferencia se la quedaba él (el golpe) | «Con la complicidad de caciques y curas, los corregidores reportaban oficialmente un menor número de indios contribuyentes y se apropiaban de la diferencia entre el monto del tributo cobrado y el monto oficialmente declarado» (Q p. 68). Que la plata se debía a «las cajas reales» está en la misma página |
-| ¿Qué significa que la venta de cargos durara hasta 1812? | «La venta de cargos duró hasta 1812, más de cien años después de Cañete» | «La persistente práctica de la venta de oficios sería abolida solo en 1812» (Q p. 72). La cuenta da 1812 − 1696 = 116 años. Se tradujo la cifra a algo que se imagina (`historia/CLAUDE.md` §8), sin otra fecha nueva. **Queda fuera de la voz:** «Solo a partir de 1750 la Corona empezó a reemplazar los oficios venales con puestos asalariados» (Q p. 71). Sería la sexta cifra del tramo, y el tope del canal es 6 nombres y cifras nuevos por minuto. Puede ir como rótulo en la regla de tinta |
+| ¿Qué significa que la venta de cargos durara hasta 1812? | «La venta de cargos duró hasta 1812, más de cien años después del conde de Cañete» | «La persistente práctica de la venta de oficios sería abolida solo en 1812» (Q p. 72). La cuenta da 1812 − 1696 = 116 años. Se tradujo la cifra a algo que se imagina (`historia/CLAUDE.md` §8), sin otra fecha nueva. **Queda fuera de la voz:** «Solo a partir de 1750 la Corona empezó a reemplazar los oficios venales con puestos asalariados» (Q p. 71). Sería la sexta cifra del tramo, y el tope del canal es 6 nombres y cifras nuevos por minuto. Puede ir como rótulo en la regla de tinta |
 | ¿Quién era el conde de Cañete? | «Se llamaba Francisco de Villavicencio, y tenía un título: conde de Cañete» | «El comerciante Francisco de Villavicencio, conde de Cañete, compró el cargo de virrey del Perú en 250.000 pesos, pero falleció antes de llegar a Lima» (Q p. 71, n. 25) |
 | ¿Qué pasó en su viaje? | El remate, sin cambios: «Murió en el viaje, antes de llegar a Lima» | Q p. 71, n. 25. Que murió en **1697** está verificado fuera del libro (biblia: Domínguez Ortiz 1965, que cita la n. 25), pero no entra en la voz: sería otra cifra y el remate no se toca. **[VERIFICAR], fuera de la voz:** el lugar de la muerte (un buscador da Acapulco y el 20 de abril; el Escribano no lo encontró en las fuentes) |
 
@@ -89,7 +89,7 @@ En las fuentes, Q es Quiroz 2013, por página, y S es Seminario 2016, por folio 
 2. **Escena.** El libro de cuentas del corregidor, con sus dos columnas, COBRÓ y DECLARÓ (plan de V2). A su lado, la fila de
    hombres de la apertura, ahora con los exentos dentro: un muchacho, un anciano, un hombre con muleta y el cacique.
 3. **El dato que se pesa.** Los exentos tienen edad: menos de 18, más de 55. Se miden con el cuerpo: un muchacho, un abuelo. El
-   otro dato es el tiempo: más de cien años de venta después de Cañete.
+   otro dato es el tiempo: más de cien años de venta después del conde de Cañete.
 4. **El giro.** «Y la revisita descubrió el truco». Hasta ahí, el corregidor actúa sin testigos; desde ahí, alguien lo cuenta.
    El golpe sigue siendo el pico, y el giro solo lo prepara.
 5. **El cierre.** Sigue siendo «antes de llegar a Lima». Para que llegue ganado, antes se dice quién era: un comerciante con
@@ -142,7 +142,7 @@ En las fuentes, Q es Quiroz 2013, por página, y S es Seminario 2016, por folio 
 | R9 | «En la otra, a los que declaraban.» | «…a los que declaraban ante las cajas reales.» | 9.3: «declarar» pedía su complemento (¿ante quién?). Se usa «cajas reales» sin volver a explicarlo, porque la apertura ya lo hizo |
 | R10 | «La segunda era más corta.» | Igual | Prepara el golpe. No se toca |
 | R11 | Golpe, C1 y C2 | Igual | — |
-| R12 | «La venta de cargos duró hasta 1812.» | «…, más de cien años después de Cañete.» | `historia/CLAUDE.md` §8: la cifra se traduce a algo que se imagina |
+| R12 | «La venta de cargos duró hasta 1812.» | «…, más de cien años después del conde de Cañete.» | `historia/CLAUDE.md` §8: la cifra se traduce a algo que se imagina |
 | R13 | — | «Se llamaba Francisco de Villavicencio, y tenía un título: conde de Cañete.» | 2, composición: el cierre necesita a la persona. Los dos puntos dejan el título al final, para enlazar con «El conde de Cañete nunca…» |
 | R14 | Remate | Igual | — |
 
@@ -204,7 +204,7 @@ marcadas), el resto de V1 da 37,2 s. Medido, duró 38,0 s. El factor de correcci
 **Si hubiera que recortar sin tocar el golpe ni el remate**, se pueden quitar tres cosas:
 - la glosa de los criollos (unos 2,5 s);
 - la frase «Ese recuento se llamaba revisita…»: la palabra revisita quedaría sin presentar (unos 4,8 s);
-- «más de cien años después de Cañete» (unos 1,5 s).
+- «más de cien años después del conde de Cañete» (unos 1,5 s).
 
 ## 7. Beats visuales nuevos (resumen para el constructor)
 
@@ -213,7 +213,7 @@ Los tiempos son relativos al inicio del resto. Se suman al final de la apertura,
 | Seg. | Ancla | Qué pasa | Rótulo |
 |---|---|---|---|
 | 0,1–2,3 | «se vendía» | Beat 15 de V2: la etiqueta gemela cae sobre el corregidor | «en venta desde 1678» |
-| 2,8–9,3 | «criollos ricos» | Junto a la etiqueta, una bolsa como la de Cañete, más chica: el mismo gesto un piso más abajo | «criollos» |
+| 2,8–9,3 | «criollos ricos» | Junto a la etiqueta, una bolsa como la del conde de Cañete, más chica: el mismo gesto un piso más abajo | «criollos» |
 | 9,9–15,0 | «recuperar» + pausa | La bolsa punteada de la apertura, también más chica, junto al corregidor | — |
 | 15,0–27,2 | «eximía» · la lista | En la fila entran, en cascada y sin acentos, un muchacho, un anciano, un hombre con muleta y el cacique. Las flechas de plata salen también de ellos | «exentos: menores de 18 · mayores de 55» |
 | 27,8–32,6 | «amenazas o por la fuerza» + pausa | La vara del corregidor se inclina hacia la fila. Ninguna figura cae y no hay violencia dibujada | — |
@@ -229,10 +229,170 @@ Los tiempos son relativos al inicio del resto. Se suman al final de la apertura,
 ## 8. Lo que queda abierto
 
 - **[VERIFICAR] fuera de la voz:**
-  - el lugar y el día de la muerte de Cañete;
+  - el lugar y el día de la muerte del conde de Cañete;
   - el año de la supresión de las encomiendas (1718 o 1720), heredado de la apertura;
   - el formato y el largo máximo de un Short antes de publicar.
 - **Pendiente de Karma:** la opción A o B del tributo, en la apertura.
 - **Excepciones de duración**, en §6.
 - **Antes de generar la voz:** quitar las llaves, convertir `[PAUSA n]` y `[SILENCIO n]` en cortes de la toma, y oír las
   etiquetas de tono. `[curious]` y `[thoughtful]` son hipótesis.
+
+## 9. Cambios de Karma 2026-12-12
+
+Karma aprobó el short completo, de unos 2:18 a 2:30, sin partirlo ni recortarlo. Sus palabras:
+
+> «El guión debe de ir así: "En la otra, a los que declaraban ante las cajas reales. La segunda era más corta. La diferencia se la
+> quedaba el corregidor. [silencio 1,6 s] La venta de cargos duró hasta mil ochocie...." además Cañete es un lugar, por eso no
+> tendrías que llamarlo como un sustantivo de persona propia […]. Y sí, en el guion habría que corregir lo que te estoy diciendo
+> ahí arriba, y esto de que tienes que llamarlo por siempre conde de Cañete, y explicar de qué murió. Y si era corrupto o no, y si
+> era muy corrupto o no. Entonces abajo no debería decir años después de Cañete, sino años después del conde de Cañete. Y abajo
+> tendrías que decir, se llamaba Francisco de Villavicencio y nunca se sentó en el sillón. Murió en el viaje antes de llegar a Lima
+> y explicas de qué murió. Y después, si es que era corrupto o no, para ver si da. Está bien, 2 minutos 18, 2 minutos 30, está bien
+> para un buen video.»
+
+Esta sección manda sobre §1, §5, §6 y §7 donde choquen. El texto vigente, con sus marcas, está en `voz_trabajo.txt`.
+
+### 9.1 El texto nuevo, de «La segunda era más corta» al final
+
+> La segunda era más corta. La diferencia se la quedaba el corregidor.
+>
+> *(silencio de 1,6 s: la resonancia del golpe)*
+>
+> La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. ¿Y el comerciante que compró
+> el virreinato? Se llamaba Francisco de Villavicencio, era el conde de Cañete, y nunca se sentó en el sillón. Murió en el viaje,
+> antes de llegar a Lima. *[VERIFICAR, no se dice todavía: «Cayó enfermo en Acapulco, en México, mientras esperaba el barco al
+> Perú.»]* *(pausa de 0,8 s)* ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. Lo único seguro es lo que
+> pagó: doscientos cincuenta mil pesos por ese sillón.
+
+### 9.2 El golpe sin silencio antes: qué lo prepara ahora (audiovision)
+
+**Lo que cambió:**
+- El silencio de 1,6 s pasa de antes del golpe a después.
+- **El C2 viejo (1,16 s) sale.** Era un respiro después del golpe, y ahora ese lugar lo ocupa el silencio. Dos pausas seguidas, una
+  muda y otra con música, se leerían como un corte técnico y no como una decisión. Además, el aire de después del golpe ya lo da
+  el silencio. La música vuelve al terminar el silencio, en una nota, que es la función que tenía C2.
+
+**Qué prepara el golpe ahora:**
+- **La música se retira por capas** (audiovision cap. 6: suspensión).
+  - Con «descubrió el truco» empieza a adelgazar.
+  - Con «En la otra…» pierde el pulso.
+  - Queda una sola nota tenida, más baja, bajo «La segunda era más corta».
+- **La pluma se detiene antes en DECLARÓ, y después no suena nada más.** Retirar un sonido que ya estaba establecido produce más
+  ausencia que no haberlo puesto (H10).
+- **Un tramo laxo antes del encuentro.** Antes de la frase del golpe no hay ningún acento, así que el golpe es el único punto de
+  sincronización fuerte del tramo. La fuerza de un golpe sincronizado depende del régimen suelto que lo precede (audiovision
+  cap. 10, *Persona*; H15). El arco rojo llega con «corregidor».
+- **La pausa entre «más corta» y el golpe queda en la normal**, de unos 0,5 s. Así lo dictó Karma: la frase cae sin espera.
+- **`[slow]` en el golpe** frena la voz para que la frase pese por sí misma. Es una hipótesis de eleven_v4, hay que oírla.
+
+**El silencio como resonancia:**
+- La nota tenida **se corta en seco al terminar la frase**. Ese corte es el segundo encuentro, y lo que sigue es silencio absoluto
+  (audiovision §3.8: el silencio se construye retirando un sonido establecido).
+- La imagen del golpe se queda quieta durante los 1,6 s, con el arco rojo entero.
+- Sigue siendo el único silencio deliberado del short (regla del canal §6). Sigue siendo el pico, porque es el único lugar donde
+  la música desaparece del todo y el único acento rojo.
+
+**Para el constructor:** la quietud de C1 del plan de V2 (nada se mueve) pasa a después del golpe. Antes del golpe, lo único que
+se mueve es la copia que se detiene.
+
+### 9.3 Siempre «el conde de Cañete»
+
+Cañete es un lugar. Para la persona se dice siempre «el conde de Cañete», en la voz y en pantalla.
+
+| Dónde | Antes | Ahora |
+|---|---|---|
+| Voz | «más de cien años después de Cañete» | «más de cien años después del conde de Cañete» |
+| Voz | «tenía un título: conde de Cañete. El conde de Cañete nunca se sentó…» | «era el conde de Cañete, y nunca se sentó…» |
+| Ficha de la apertura (`guion_apertura.md` §8.2 y §8.8) | «Comprado a la Corona · Cañete, década de 1690» | «Comprado a la Corona · el conde de Cañete, década de 1690» |
+| Rótulos y beats de este documento | «la de Cañete» | «la del conde de Cañete» |
+
+En la voz no quedan usos sueltos de «Cañete»: lo comprobé con grep. El rótulo de V1, «el conde de Cañete», ya iba bien.
+
+### 9.4 De qué murió: lo que se encontró
+
+| Dato | Fuente | Estado |
+|---|---|---|
+| Murió antes de llegar a Lima | Q p. 71, n. 25: «falleció antes de llegar a Lima» | **Documentado**, va en la voz |
+| Murió en 1697 | Biblia, verificado el 2026-12-11 con Domínguez Ortiz (1965), que es la fuente que cita la n. 25 | Documentado, pero fuera de la voz para no sumar otra cifra |
+| **Cayó enfermo en Acapulco mientras esperaba embarcarse en la Armada del Mar del Sur rumbo al Callao, y murió el 20 de abril de 1697** | Un artículo académico de *TEMPUS. Revista en Historia General* (Universidad de Antioquia): https://revistas.udea.edu.co/index.php/tempus/article/download/329711/20786075/ . Lo vi solo en el resumen del buscador, porque el servidor no está permitido en la red de esta sesión. Coincide con el «un buscador da Acapulco y el 20 de abril» que la biblia ya tenía | **[VERIFICAR].** No se dice hasta leer el artículo y anotar autor y página. La frase está lista en `voz_trabajo.txt`, entre llaves |
+| La enfermedad concreta | — | **No documentada.** Ninguna fuente encontrada dice qué enfermedad fue. La voz no la inventa |
+| Fecha de muerte «?-1696» | Ficha de autoridad del Archivo General de Indias en PARES: https://pares.mcu.es/ParesBusquedas20/catalogo/autoridad/157321 , vista solo en el buscador | Choca con 1697. Es un índice de catálogo, con signo de pregunta. Hay que resolverlo con el artículo de TEMPUS o con Domínguez Ortiz |
+| Una divulgación dice que partió de Acapulco en febrero de 1697 | Libros y Lanzas, «El virrey que lo empeñó todo para nada» (https://librosylanzas.com/el-virrey-que-lo-empeno-todo-para-nada/) | **No se usa.** Es divulgación y contradice al artículo académico, que lo pone esperando en Acapulco |
+| «Murió en el viaje de Acapulco a Paita» | Wikipedia en inglés, artículo del duque de la Palata | **No se usa.** Parece una confusión de fechas o de persona |
+
+**Una frase honesta mientras no se verifique la causa:** la voz se queda en «Murió en el viaje, antes de llegar a Lima», que es lo
+documentado. Si el artículo de TEMPUS confirma lo de Acapulco, se agrega la frase marcada. Esa frase dice «cayó enfermo» y no una
+enfermedad. «Murió en el viaje» sigue siendo cierto: venía de España y murió en México, en camino al Perú.
+
+**Para leer el artículo** hay que permitir en la red de la sesión `revistas.udea.edu.co` y, si se quiere el registro del AGI,
+`pares.mcu.es`. No se pudo abrir ninguno de los dos.
+
+### 9.5 ¿Era corrupto?, y cuánto
+
+**Lo documentado:**
+- Compró el cargo de virrey en 250 000 pesos (Q p. 71, n. 25), mediante «un contrato privado con la Corona» (Q p. 71).
+- Quiroz llama «práctica venal» a la venta de cargos (p. 70), pero la que vendía era la Corona misma: comprar era legal entonces.
+  Esto último es una inferencia del hecho de que vendía la Corona.
+- No gobernó: murió antes de llegar (Q p. 71, n. 25).
+
+**Lo que no se encontró:**
+- Ningún robo, deuda, comercio ilícito ni plan de ganancia atribuido a él en Quiroz, en Seminario ni en las búsquedas.
+- La cautela de la biblia sigue en pie: «No suponer que Cañete habría cobrado».
+- Una divulgación (Libros y Lanzas) dice que empeñó casi todos sus bienes para comprar el cargo. No es una fuente sólida y no se
+  usa.
+- Un registro del AGI, visto solo en el buscador, ordena que pase a Tierra Firme y dice cómo pagarle 120 000 pesos escudos a
+  Francisco de Grillo (Indiferente, 513, L. 4, ff. 70v-72r: https://pares.mcu.es/ParesBusquedas20/catalogo/description/13105090 ).
+  No se sabe si eso es parte del pago del cargo o un préstamo. Queda como [VERIFICAR] y fuera de la voz.
+
+**La frase de la voz:** «¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. Lo único seguro es lo que
+pagó: doscientos cincuenta mil pesos por ese sillón.»
+- No lo llama corrupto ni inocente. Dice lo que se sabe y lo que no.
+- «Muy corrupto» no entra: no hay fuente.
+- La ironía del cierre se apoya en el hecho: pagó por un sillón que no usó.
+
+### 9.6 Taller y Escribano sobre el remate
+
+**Taller:**
+- **Cierre elegido antes de escribir: «sillón».** El anillo se cierra con el objeto del cuadro 0 y con la cifra de la primera
+  frase, 250 000. Es un retorno con cambio: al principio era el precio de un cargo, al final es el precio de un sillón vacío.
+- **Giro:** «¿Era corrupto?». Es la pregunta que el espectador ya se está haciendo después de 2 minutos de corrupción.
+- **Prueba del cierre tapado:** sin la última frase, el párrafo queda en «no se le conoce ningún robo», que absuelve. La última
+  frase devuelve el peso al hecho de que compró el cargo.
+
+**Escribano:**
+
+| # | Karma | Queda | Porqué |
+|---|---|---|---|
+| K12 | «años después de Cañete» | «después del conde de Cañete» | Pedido de Karma: Cañete es un lugar |
+| K13 | «se llamaba Francisco de Villavicencio y nunca se sentó en el sillón» | «Se llamaba Francisco de Villavicencio, era el conde de Cañete, y nunca se sentó en el sillón.» | Conserva la frase de Karma. «Era el conde de Cañete» une el nombre con el título que se oyó en la apertura y en 1812. La coma antes de «y» cierra la serie de tres miembros, porque el último lleva otro verbo (§10.3). 16 palabras |
+| K14 | «y explicas de qué murió» | La frase de Acapulco, en [VERIFICAR] | Escala 1, verdad: sin la fuente leída no entra |
+| K15 | «si era corrupto o no, y si era muy corrupto» | «¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo.» | Escala 1: lo que las fuentes permiten. «Así que» dice la consecuencia (§9.1) |
+| K16 | — | «Lo único seguro es lo que pagó: doscientos cincuenta mil pesos por ese sillón.» | El cierre en «sillón», agudo y firme (§9.5). Los dos puntos dejan la cifra y el objeto al final |
+
+**Largo de las frases:** 5 · 7 | 18 · 7 · 16 · 9 · (12 en VERIFICAR) | 2 · 12 · 14. Ninguna pasa de 25 palabras.
+
+### 9.7 Marcas nuevas (audiovision)
+
+| Dónde | Marca | Por qué |
+|---|---|---|
+| Antes del golpe | `{MÚSICA: se retira el pulso; queda una sola nota tenida}`, `{SFX: la pluma se detiene; después, nada}` | Suspensión: se retira lo establecido (cap. 6, H10) |
+| Golpe | `[slow]`, `{GOLPE: el arco rojo llega con «corregidor»; la nota se corta en seco}` | Un solo encuentro fuerte después de un tramo laxo (H15) |
+| Después del golpe | `[SILENCIO 1.6]` | La resonancia; es el único silencio del short |
+| 1812 | `{MÚSICA: vuelve en una nota, con fundido}`, `[calm]` | Hace lo que hacía C2, ahora después del silencio |
+| La pregunta y el nombre | `[curious]` · `[calm]` | Sin cambios |
+| Muerte | `{SFX: ninguno}` | Por respeto, y para no fijar con el sonido una causa que no se conoce (audiovision-2, BF27) |
+| Antes de «¿Era corrupto?» | `[PAUSA 0.8]`, `[thoughtful]` | La pausa separa el hecho (la muerte) del juicio. El tono es de razonar, como en el puente |
+| Cierre | `[calm]`, `{MÚSICA: cierra con cadencia en «sillón»}` | Pocos segundos deciden si algo suena a cierre (BF32): la cadencia cae en la última palabra, sobre el sillón vacío |
+
+### 9.8 Duración nueva (estimada, sin voz)
+
+| Tramo | Duración |
+|---|---|
+| Resto, sin la frase en [VERIFICAR] | unos 91 s (89,2 s por sílabas, × 1,02 de la calibración con V1) |
+| Resto, con la frase de Acapulco | unos 96 s |
+| Apertura | 54–58 s |
+| **Short entero, sin la frase de Acapulco** | **unos 145–149 s (2:25 a 2:29)** |
+| **Short entero, con la frase de Acapulco** | **unos 150–154 s (2:30 a 2:34)**, en el borde de lo que aprobó Karma |
+
+Respecto de la versión anterior, salen C2 (−1,2 s) y el silencio antes del golpe (−1,1 s neto). Entran el remate nuevo y la
+pregunta por la corrupción (+11 s).

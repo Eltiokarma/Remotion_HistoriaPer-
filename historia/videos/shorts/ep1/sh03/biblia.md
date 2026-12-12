@@ -169,3 +169,19 @@ V1: el gancho sobre Cañete y la escena sostenida en el libro del corregidor; vi
   - El golpe, C1, C2 y el remate no cambian.
   - **Duración estimada:** el resto dura unos 82 s; el short, unos 136–140 s. Las excepciones las deciden Karma y Dirección.
   - **Pendiente de Karma:** la opción A o B del tributo.
+- 2026-12-12 · **Cambios de Karma** (aprueba el short completo, de 2:18 a 2:30; detalle en `v3/guion_resto.md` §9).
+  - **El golpe:** el silencio de 1,6 s pasa a ir después de «La diferencia se la quedaba el corregidor», como resonancia. El
+    C2 sale. Ahora prepara el golpe la música, que se retira hasta quedar en una nota, y la pluma, que se detiene.
+  - **Nombre:** a la persona se la llama siempre «el conde de Cañete», en la voz y en las fichas.
+  - **Remate:** «Se llamaba Francisco de Villavicencio, era el conde de Cañete, y nunca se sentó en el sillón. Murió en el
+    viaje, antes de llegar a Lima. ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. Lo único seguro
+    es lo que pagó: doscientos cincuenta mil pesos por ese sillón.»
+  - **[VERIFICAR] la causa de la muerte.** Un artículo de *TEMPUS* (Universidad de Antioquia) dice que cayó enfermo en
+    Acapulco mientras esperaba embarcarse al Callao y que murió el 20 de abril de 1697. Solo se vio en el buscador: el host no
+    está permitido en esta sesión. La enfermedad concreta no está documentada.
+  - **[VERIFICAR] la fecha.** La ficha del AGI en PARES dice «?-1696» y choca con 1697.
+  - **[VERIFICAR] la orden del AGI** de pagarle 120 000 pesos escudos a Francisco de Grillo (Indiferente, 513, L. 4,
+    ff. 70v-72r): no se sabe si es parte del pago del cargo.
+  - **Corrupción:** no se le conoce ninguna fuera de comprar el cargo, que era legal porque lo vendía la Corona (p. 71).
+    «Muy corrupto» no entra.
+  - **Duración del short:** unos 2:25–2:29 sin la frase de Acapulco y unos 2:30–2:34 con ella.
