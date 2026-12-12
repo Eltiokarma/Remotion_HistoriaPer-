@@ -252,7 +252,7 @@ relaciones. Pantalla = (mundo − C)·s + (540, 940). Grosores de `TINTA`: silue
 
 - **Fuentes:** tributo del rey, S folio 83 y Q p. 69; «indios vencidos», Q p. 75; 4 a 9 pesos, Q p. 67.
 - **Respeto (innegociable):** los siete hombres están de pie, erguidos, con alto que varía ±5 % alrededor de la escala 0,92 (Karma, 2026-12-12; `filaTributarios`), con manos a los
-  costados. Sin cadenas, sin armas, sin cabezas gachas, sin rostro triste dibujado. «Vencido» lo dice el **suelo**: bajo
+  costados. Sin cadenas, sin armas, sin cabezas gachas, sin llanto ni caricatura de tristeza; el ceño preocupado sí se dibuja (Karma, 2026-12-12). «Vencido» lo dice el **suelo**: bajo
   sus pies se traza la tierra de su provincia con surcos de chacra (5 trazos paralelos de 2,5 u, `natural` 24 c). La
   tierra sigue siendo de ellos; el tributo sale de ahí.
 - **Fila:** 11 puestos (paso 68 u, x 200–880, pie y 1690): puestos 1–7 adultos, 8–11 libres para los exentos. Cascada
