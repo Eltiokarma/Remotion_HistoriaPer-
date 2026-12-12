@@ -103,6 +103,8 @@ export const ROTULOS2: Rotulo2[] = [
   { de: 'Cañete apagado', texto: '† Acapulco', linea2: '20 de abril de 1697', beat: 'I1–I2 · «Acapulco» 160,36 s (ficha)', fuente: 'biblia (guion_resto §2)', estado: 'listo' },
   { de: 'bolsa', texto: '250 000 pesos', beat: 'A7 · «250» 4,50 s (en la etiqueta del sillón)', fuente: 'biblia', estado: 'listo' },
   { de: 'sitial', texto: 'virrey', beat: 'A8 · «virrey» 6,30 s', fuente: 'la voz; el sillón es símbolo (su forma, [VERIFICAR])', estado: 'listo' },
+  { de: 'Lima', texto: 'Lima', beat: 'B1 · «Lima» 17,20 s (v3e: plano P7, hilo al palacio)', fuente: 'la voz; plan_animacion_v3 §1 (A1–B1: «Lima» se rotula cuando la voz lo dice)', estado: 'listo' },
+  { de: 'bolsa vacía', texto: 'inversión', beat: '«lógica» 8,84 s (v3e: plano P4, hilo a la bolsa vacía)', fuente: 'concepto, no dato: revisión del coordinador en b1b2.md (2026-12-12), la compra del cargo como inversión que se espera recuperar (la voz, 9,86–12,8 s)', estado: 'listo' },
   { de: 'corona', texto: 'rey de España', beat: 'B2 · «rey» 19,68 s', fuente: 'la voz; Corona de España', estado: 'listo' },
   { de: 'libro', texto: 'COBRÓ · DECLARÓ', beat: 'F15 / F17 · 119,40 s y 122,84 s (cabeceras)', fuente: 'dos cuentas, Q p. 68', estado: 'listo' },
   { de: 'padrón', texto: 'revisita', linea2: 'recuento de indios', beat: 'F7 · «revisita» 106,80 s', fuente: 'Q p. 68; qué es una visita, S f. 445', estado: 'listo' },

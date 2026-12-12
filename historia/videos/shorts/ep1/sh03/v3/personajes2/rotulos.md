@@ -31,33 +31,11 @@ Estados: **listo** = tiene fuente y puede ir a pantalla · **verificar** = falta
 | Cañete apagado | † Acapulco / 20 de abril de 1697 | listo | 1,8 | 496 | I1–I2 · «Acapulco» 160,36 s (ficha) | biblia (guion_resto §2) |
 | bolsa | 250 000 pesos | listo | 1,0 | 446 | A7 · «250» 4,50 s (en la etiqueta del sillón) | biblia |
 | sitial | virrey | listo | 1,0 | 227 | A8 · «virrey» 6,30 s | la voz; el sillón es símbolo (su forma, [VERIFICAR]) |
+| Lima | Lima | listo | 1,0 | 165 | B1 · «Lima» 17,20 s (v3e: plano P7, hilo al palacio) | la voz; plan_animacion_v3 §1 (A1–B1: «Lima» se rotula cuando la voz lo dice) |
+| bolsa vacía | inversión | listo | 1,0 | 321 | «lógica» 8,84 s (v3e: plano P4, hilo a la bolsa vacía) | concepto, no dato: revisión del coordinador en b1b2.md (2026-12-12): la compra del cargo como inversión que se espera recuperar (la voz, 9,86–12,8 s) |
 | corona | rey de España | listo | 1,0 | 446 | B2 · «rey» 19,68 s | la voz; Corona de España |
 | libro | COBRÓ · DECLARÓ | listo | 1,0 | 508 | F15 / F17 · 119,40 s y 122,84 s (cabeceras) | dos cuentas, Q p. 68 |
 | padrón | revisita / recuento de indios | listo | 1,6 | 472 | F7 · «revisita» 106,80 s | Q p. 68; qué es una visita, S f. 445 |
-node:internal/process/promises:394
-    triggerUncaughtException(err, true /* fromPromise */);
-    ^
-
-TypeError: Failed to parse URL from /compartido/fuentes/SpecialElite-Regular.ttf
-    at node:internal/deps/undici/undici:15456:13
-    at async loadFont (/home/user/Remotion_HistoriaPer-/historia/node_modules/@remotion/fonts/dist/cjs/load-font.js:18:26) {
-  [cause]: TypeError: Invalid URL
-      at new URL (node:internal/url:818:25)
-      at new Request (node:internal/deps/undici/undici:10034:25)
-      at fetch (node:internal/deps/undici/undici:10763:25)
-      at fetch (node:internal/deps/undici/undici:15454:10)
-      at fetch (node:internal/bootstrap/web/exposed-window-or-worker:75:12)
-      at Object.fetchFontData (/home/user/Remotion_HistoriaPer-/historia/node_modules/remotion/dist/cjs/font-face-registry.js:11:21)
-      at loadFont (/home/user/Remotion_HistoriaPer-/historia/node_modules/@remotion/fonts/dist/cjs/load-font.js:18:60)
-      at cargar (/home/user/Remotion_HistoriaPer-/historia/src/estilo/fuentes.ts:7:3)
-      at <anonymous> (/home/user/Remotion_HistoriaPer-/historia/src/estilo/fuentes.ts:9:1)
-      at Object.<anonymous> (/home/user/Remotion_HistoriaPer-/historia/src/estilo/fuentes.ts:39:1) {
-    code: 'ERR_INVALID_URL',
-    input: '/compartido/fuentes/SpecialElite-Regular.ttf'
-  }
-}
-
-Node.js v22.23.5
 
 Notas:
 
