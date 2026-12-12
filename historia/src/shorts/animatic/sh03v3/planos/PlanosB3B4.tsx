@@ -375,15 +375,22 @@ const Q8: React.FC<{ f: number }> = ({ f }) => {
   const codo: Pt = { x: muneca.x + 900 * Math.cos(dirBrazo), y: muneca.y + 900 * Math.sin(dirBrazo) - 260 };
   const boca = puno8Mundo(BOCA8, g);
   const kRot = tramo(f, CUATRO_REAL + 2, 10, 'ligero');
+  // auditoría de color (v4/auditoria_color.md §H1): la manga y la chuspa del que paga son la mayor masa clara del cuadro y se
+  // llevaban la mirada (39 % del pico de saliencia, medido) mientras la voz dice la cifra; la cifra tenía 0 %. Cuando cae la
+  // cuarta moneda, el que ya pagó se retira a medio valor (sigue claro: «claro quien paga») y quedan la palma, las monedas y el
+  // rótulo. Solo opacidad: no cambia ningún tiempo.
+  const pago = 1 - 0.5 * tramo(f, CAE8[3] + DURA_CAE8, 12, 'natural');
   const ancho = 16 * SM * 2;
   return (
     <g>
       <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.campo} /></Fondo>
       {/* la manga clara del que paga, con el puño de tinta del unku (como en el elenco) */}
-      <line x1={codo.x} y1={codo.y} x2={muneca.x} y2={muneca.y} stroke={TINTA.tinta} strokeWidth={ancho + 10} strokeLinecap="round" />
-      <line x1={codo.x} y1={codo.y} x2={muneca.x} y2={muneca.y} stroke={TINTA.luz} strokeWidth={ancho} strokeLinecap="round" />
-      <g transform={`translate(${PUNO8.x} ${PUNO8.y}) rotate(${g.toFixed(3)}) scale(${SM})`}>
-        <FiguraPlana fig={{ piezas: [...CHUSPA8, ...puno], anclas: {} }} />
+      <g opacity={pago < 0.999 ? pago : undefined}>
+        <line x1={codo.x} y1={codo.y} x2={muneca.x} y2={muneca.y} stroke={TINTA.tinta} strokeWidth={ancho + 10} strokeLinecap="round" />
+        <line x1={codo.x} y1={codo.y} x2={muneca.x} y2={muneca.y} stroke={TINTA.luz} strokeWidth={ancho} strokeLinecap="round" />
+        <g transform={`translate(${PUNO8.x} ${PUNO8.y}) rotate(${g.toFixed(3)}) scale(${SM})`}>
+          <FiguraPlana fig={{ piezas: [...CHUSPA8, ...puno], anclas: {} }} />
+        </g>
       </g>
       {/* las monedas en el aire: de la boca de la chuspa a la palma, girando (calladas: el sonido no tapa la cifra) */}
       {CAE8.map((c0, i) => {

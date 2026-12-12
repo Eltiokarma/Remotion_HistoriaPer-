@@ -31,7 +31,7 @@ const FPS = 30;
 /* ═════════════════════ tiempos: cortes y palabras (voz/palabras.json, cuadro = round(s × 30)) ═════════════════════ */
 export const INICIO_B11B12 = 4500;
 export const PLANOS1112 = {
-  R1: [4500, 4580], R2: [4580, 4636], R3: [4636, 4705], R4: [4705, 4783], R5: [4783, 4926],
+  R1: [4500, 4597], R2: [4597, 4636], R3: [4636, 4705], R4: [4705, 4783], R5: [4783, 4926],
   R6: [4926, 4974], R7: [4974, 5102], R8: [5102, 5170], R9: [5170, 5235], R10: [5235, 5379],
 } as const;
 type IdR = keyof typeof PLANOS1112;
@@ -39,11 +39,12 @@ const planoR = (f: number): IdR => (Object.keys(PLANOS1112) as IdR[]).find((k) =
 
 /** palabras que disparan algo dentro de los planos */
 export const BR = {
-  titulo: 4502, conde: 4544, canete: 4570, virrey: 4611, sento: 4660, sillon: 4676, viaje: 4718, llegar: 4747, lima: 4758,
+  titulo: 4502, conde: 4544, canete: 4557, virrey: 4611, sento: 4660, sillon: 4676, viaje: 4718, llegar: 4747, lima: 4758,
   acapulco: 4811, fecha: 4832, barco: 4878, peru: 4892, corrupto: 4934, gobernar: 4991, conoce: 5051, robo: 5075, pago: 5151, titulo2: 5178,
   por: 5235, pesos: 5303, finVoz: 5317,
-  /** Karma 12-12: la conversión entra con «doscientos» (≈ 5250, estimado de la V3: lo reajusta el paso de la voz nueva) */
-  conversion: 5250,
+  /** Karma 12-12: la conversión entra con «doscientos» («250» V3 175,62 s = V4 172,44 s). Auditoría de dirección (2026-12-12):
+   *  en 5250 caía en «solo», 0,61 s antes de la cifra (medido con palabras.json): se leía «≈ US$ 9 millones» antes de oír el precio */
+  conversion: 5269,
 } as const;
 
 /* ═════════════════════ piezas comunes ═════════════════════ */
@@ -174,6 +175,9 @@ const Punteado: React.FC<{ id: string; d: string; k: number; ancho?: number }> =
 const arcoD = (a: Pt, b: Pt, alto: number) => `M${a.x.toFixed(1)} ${a.y.toFixed(1)}Q${((a.x + b.x) / 2).toFixed(1)} ${(Math.min(a.y, b.y) - alto).toFixed(1)} ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
 
 /* ═════════════════════ R1 · «título de noble, el de conde de Cañete» (PP, ocre) ═════════════════════ */
+/* Auditoría de dirección (2026-12-12): la línea 2, «título comprado», empezaba en el FIN de «Cañete» (4570) y terminaba de
+   escribirse en el cuadro del corte (4580): nunca se veía entera. Ahora empieza en «Cañete» (V3 151,90 s = 4557) y el corte a R2
+   pasa de 4580 a 4597, 0,47 s antes de «virrey»: «título comprado» (15 c, 0,9 s a 17 c/s) queda entero 1,0 s. */
 const R1C = comercianteEn(2.7, { x: 290, y: 940 });
 const R1_GOL = R1C.a.mundo(GOLILLA);
 const R1_OJAL: Pt = { x: R1_GOL.x + 150, y: R1_GOL.y + 450 };
@@ -198,8 +202,9 @@ const R1: React.FC<{ f: number }> = ({ f }) => {
 
 /* ═════════════════════ R2 · «y luego, el de virrey» (el sillón apagado se enciende, rima con P3) ═════════════════════ */
 const S_R2 = { x: 540, y: 1500, s: 2.1 };
-/** V4: fin de «Perú» (150,48–150,98 s) en cuadros V3: el rótulo termina de escribirse con la palabra */
-const PERU_V4 = v3DeV4s(150.9);
+/** V4: fin de «Perú» (152,51–153,01 s; 150,48–150,98 antes de los silencios del 12-12, +2,033 s) en cuadros V3: el rótulo
+ *  termina de escribirse con la palabra */
+const PERU_V4 = v3DeV4s(152.933);
 const R2: React.FC<{ f: number }> = ({ f }) => {
   const luz = tramo(f, BR.virrey, 10, 'natural');
   const cresta = { x: S_R2.x, y: S_R2.y - 556 * S_R2.s };
@@ -411,6 +416,10 @@ const R7: React.FC<{ f: number }> = ({ f }) => {
         <Obj fig={LIBRO7_CERRADO} x={LIBRO7.x} y={LIBRO7.y} s={LIBRO7.s} op={1 - kAbre} />
         <Obj fig={LIBRO7_FIG} x={LIBRO7.x} y={LIBRO7.y} s={LIBRO7.s} op={kAbre} />
         {kRecuadro > 0.002 ? <path d={rec} fill="none" stroke={TINTA.rojo} strokeWidth={7} strokeLinejoin="round" pathLength={1} strokeDasharray={`${kRecuadro} 1`} /> : null}
+        {/* auditoría de color (v4/auditoria_color.md §H2): el arco y el punto cruzan el traje negro, donde el rojo da 2,37:1 contra
+            la tinta (medido); con la orla de luz debajo, como en el golpe (PlanosB9B10), da 5,42:1 contra la orla */}
+        {kArco > 0.002 ? <path d={arco} fill="none" stroke={TINTA.luz} strokeWidth={15} strokeLinecap="round" pathLength={1} strokeDasharray={`${kArco} 1`} /> : null}
+        {kArco > 0.97 ? <circle cx={pecho.x} cy={pecho.y} r={14} fill={TINTA.luz} /> : null}
         {kArco > 0.002 ? <path d={arco} fill="none" stroke={TINTA.rojo} strokeWidth={7} strokeLinecap="round" pathLength={1} strokeDasharray={`${kArco} 1`} /> : null}
         {kArco > 0.97 ? <circle cx={pecho.x} cy={pecho.y} r={10} fill={TINTA.rojo} /> : null}
       </g>
@@ -465,7 +474,8 @@ const R10: React.FC<{ f: number }> = ({ f }) => {
   // el único movimiento de cámara del tramo: hacia el cojín vacío, y se detiene en «pesos»
   const e = 1 + 0.06 * tramo(f, BR.por, BR.pesos - BR.por, 'solemne');
   // Karma 12-12: «≈ US$ 9 millones*» cuelga de la etiqueta mientras la voz dice la cifra; la nota (con soles) queda quieta hasta
-  // el último cuadro: 5262–5379 = 3,9 s para 64 caracteres (3,8 s a 17 c/s). Fuera del grupo con empuje: no se mueve
+  // el último cuadro: 5289–5380 = 3,0 s para 64 caracteres (auditoría 12-12: entra con «doscientos»; los primeros 47, «*valor de su
+  // plata al precio de hoy (dic. 2026)», ya se leyeron en P2: lo nuevo es «≈ S/ 31 millones», 16 c en 3,0 s). Fuera del grupo con empuje: no se mueve
   return (
     <>
     <g transform={`translate(${CENTRO10.x} ${CENTRO10.y}) scale(${e.toFixed(5)}) translate(${-CENTRO10.x} ${-CENTRO10.y})`}>

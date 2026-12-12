@@ -137,3 +137,25 @@ Hubo seis tomas, tres por tramo. Todas tienen el texto completo y ningún evento
   audible. Si se nota, la salida es regenerar desde las tomas, pero las de V3 no se guardaron.
 - **Las tomas nuevas no están en R2.** Están en el scratchpad de la sesión, como las de V3. Si hace falta rehacer el
   montaje, se pueden regenerar con los pedidos de `generacion.json`, aunque no saldrían idénticas.
+
+## Silencios añadidos (auditoría de dirección, 2026-12-12)
+
+Con la voz V4 había tres tramos de voz de más de 25 s sin una pausa de párrafo de 1 s o más (22–72 s, 94–127 s y 128–176 s;
+`historia/CLAUDE.md` §8). Se alargaron cinco pausas **en la onda**, sin regenerar: silencio digital insertado en el punto de menor
+energía de cada pausa (−71 a −82 dBFS), un número entero de cuadros cada uno. Total **+2,433 s (73 cuadros)**: la voz pasa de
+176,144 a **178,573 s** (ffprobe), la composición de 5285 a **5358 cuadros**.
+
+| Después de | Antes de | Pausa antes → ahora (s) | Por qué |
+|---|---|---|---|
+| «desterrar.» | «Y abajo de todo» | 0,60 → 1,07 | el tercer escalón (arriba · debajo · abajo de todo) llega con aire, como los otros dos |
+| «parte.» | «Y el cargo de corregidor» | 0,76 → 1,49 | cambio de párrafo del guion: respiro de párrafo |
+| «pagar.» | «Y la revisita descubrió» | 0,52 → 1,05 | el giro del párrafo |
+| «Sevilla.» | «Antes ya había comprado» | 0,80 → 1,10 | de la familia al título |
+| «Perú.» | «¿Era corrupto?» | 0,90 → 1,30 | fin del párrafo de Acapulco ([PAUSA 0.8]) |
+
+- `sh03_v4_voz.mp3` se volvió a codificar a 128 kb/s desde la decodificación de la anterior (tercera generación MP3 en lo que no
+  cambió) con +0,5 dB: la codificación baja 0,5 LU y así sigue en −16,0 LUFS, pico −2,0 dBFS. La copia de `public/` (80 kb/s) sale
+  de la misma onda sin ganancia y mide −16,5 LUFS, como antes (la composición le suma +0,5 dB).
+- `palabras.json`, `tiempos.json` y `mapa_v3_a_v4.json` llevan los tiempos ya desplazados (no se volvió a transcribir: el desplazamiento
+  es exacto, comprobado por correlación con la onda anterior, ≤ 2 muestras). El mapa lista los puntos en `silencios_añadidos`.
+  `cotejo.json` y `generacion.json` siguen con los tiempos de antes de los silencios.
