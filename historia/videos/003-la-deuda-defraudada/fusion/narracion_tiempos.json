@@ -1,0 +1,126 @@
+{
+ "s01": {
+  "duracion": 52.79,
+  "frases": [
+   {
+    "texto": "El presidente del Perú le dice en persona a un intermediario que el reclamo que mueve está fuera de plazo.",
+    "desde": 0.3,
+    "hasta": 6.1,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Días después, el gobierno aprueba ese reclamo por mucho más de lo pedido.",
+    "desde": 6.68,
+    "hasta": 10.9,
+    "cubre": 1.0
+   },
+   {
+    "texto": "¿Cómo se infló la deuda justo cuando, gracias al guano, por fin había con qué pagarla?",
+    "desde": 11.36,
+    "hasta": 16.36,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y aquel reclamo no fue un caso suelto.",
+    "desde": 17.56,
+    "hasta": 19.7,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En un año, la deuda que el Estado reconocía dentro del país pasó de cinco a veinticuatro millones de pesos.",
+    "desde": 20.22,
+    "hasta": 26.66,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Años después, una junta del Estado revisó esa deuda: más de la mitad salió de reclamos irregulares o ilegales.",
+    "desde": 27.86,
+    "hasta": 34.4,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Una ley suspendió el pago.",
+    "desde": 34.96,
+    "hasta": 36.18,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Menos de tres meses después, otra ley lo restauró todo.",
+    "desde": 36.68,
+    "hasta": 39.8,
+    "cubre": 1.0
+   },
+   {
+    "texto": "¿Cómo se le quita la mancha a una deuda?",
+    "desde": 40.8,
+    "hasta": 42.78,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y a ese intermediario, cuando denunció el negocio en un periódico, lo metieron preso.",
+    "desde": 43.98,
+    "hasta": 48.16,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Poco después, su nombre aparece en una lista de pagos del propio Estado.",
+    "desde": 48.66,
+    "hasta": 52.48,
+    "cubre": 1.0
+   }
+  ]
+ },
+ "s08": {
+  "duracion": 35.55,
+  "frases": [
+   {
+    "texto": "Pongamos un vale de mil pesos.",
+    "desde": 0.3,
+    "hasta": 2.66,
+    "cubre": 0.8333333333333334
+   },
+   {
+    "texto": "En el mercado, ese vale se vendía por unos cuatrocientos.",
+    "desde": 3.36,
+    "hasta": 6.8,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Un bono de mil pesos, en cambio, pronto llegó a venderse por casi mil.",
+    "desde": 7.48,
+    "hasta": 11.22,
+    "cubre": 0.8571428571428571
+   },
+   {
+    "texto": "Ahora imagina que el Estado te recibe el vale y te entrega un bono por la misma suma escrita.",
+    "desde": 12.88,
+    "hasta": 17.74,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Tus cuatrocientos pesos se vuelven casi mil.",
+    "desde": 18.22,
+    "hasta": 20.38,
+    "cubre": 0.8571428571428571
+   },
+   {
+    "texto": "Un canje así, de vales por bonos, ya se había firmado antes de ese viaje.",
+    "desde": 21.88,
+    "hasta": 26.28,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El Estado contrató con Joseph Jígan dos millones en vales por dos millones en bonos.",
+    "desde": 26.9,
+    "hasta": 31.44,
+    "cubre": 0.9333333333333333
+   },
+   {
+    "texto": "Quiroz llama a ese negocio una especulación muy rentable.",
+    "desde": 32.02,
+    "hasta": 35.24,
+    "cubre": 1.0
+   }
+  ]
+ }
+}
