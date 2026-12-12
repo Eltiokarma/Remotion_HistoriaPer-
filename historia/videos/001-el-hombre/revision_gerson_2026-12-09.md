@@ -311,3 +311,30 @@ donde la cámara se desplaza cuadro a cuadro las imágenes queden bien pegadas y
      desde el último cuadro del acercamiento: **12 créditos**, más de lo que hay.
   3. **Piscina → archivo** queda como un barrido rápido (1,75 s), porque llega con Cueto. Hacerlo más lento le quita tiempo de
      lectura al rótulo del nadador: lo decide Gerson.
+
+### Del 1:00 en adelante (corrección de Gerson, 2026-12-12)
+
+Gerson corrigió el encargo: hasta el minuto 1 está bien; de ahí en adelante, mejorar las transiciones cuadro a cuadro, sin
+desechar lo avanzado. Lo de s02, de arriba, queda. Se siguió con todos los desplazamientos de cámara del Prólogo.
+
+- **s03, el carrusel vertical (1:28–1:35).** Cada tramo pisaba al de abajo con una rampa pareja de 150 px, y la gente del borde
+  quedaba translúcida: la pareja de la plaza sobre el campo petrolero, los soldados y los sauces. Ahora el borde de abajo de cada tramo
+  corta por una costura horizontal que sigue la imagen (`diseno/costuras_s03.py`, v11 en R2). En la costura, los tramos se
+  diferencian 0,10–0,16, contra 0,16–0,25 en la franja entera. Revisado a tamaño real y en los cuadros 150–330 de la escena: la pareja
+  tiene pies y sombra, y los soldados caminan sobre tierra. El viaje llega a ~31 px por cuadro y lleva el mismo obturador.
+- **s05, biblioteca → mar → mesa (2:16 y 2:25).** Los puentes aparecían y se iban con la cámara quieta, y su borde se fundía 250 px
+  dentro de la vista: los estantes velaban la ventana de la biblioteca, y la baranda del balcón y la pared del cuarto quedaban en
+  el borde con la cámara asentada en la isla y en la mesa. La biblioteca y el mar tienen paralaje, así que no hay costura fija que
+  los pegue. Ahora cada puente es opaco solo entre las dos vistas en reposo, con su costura justo fuera del cuadro
+  (`diseno/costuras_s05_s06.py`). Con la cámara quieta, el cuadro queda limpio. En el barrido, el paso a cada lugar es un corte, con
+  obturador.
+- **s06, París → Nueva York (2:58).** Se probó lo mismo y quedó peor: el puente es cielo y Nueva York empieza con edificios, así que el
+  corte se ve como una pared. Vuelve al fundido ancho de v9, que se lee como bruma, y suma solo el obturador.
+- **Cómo se midió.** Cuadros de cada paneo renderizados antes y después a media escala, comparados de a pares. Comparación en movimiento,
+  sin sonido: `historia/out/prologo-costuras/s03-s05-s06-antes-despues.mp4` (fuera de git; 22 s). `validar`, `typecheck` y `reglas`,
+  sin errores.
+- **Lo que queda y pide generar** (saldo 8,02 créditos; cotizado sin gastar):
+  1. Extender la piscina a la izquierda, para la unión Costa Verde → piscina: **1 crédito** (`gpt_image_2_6`).
+  2. Rehacer el puente biblioteca → mar con una edición de la misma imagen: hoy repite estantes y balcón después de la biblioteca,
+     su baranda termina contra el mar y su horizonte está ~130 px más alto que el del mar. **1 crédito** (`gpt_image_2_6`).
+  3. El amanecer continuo del estudio (0:44,5), que Gerson ya dio por bueno: 12 créditos, sin urgencia.

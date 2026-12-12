@@ -162,4 +162,7 @@ Se sube a R2 en la misma sesión (historia/CLAUDE.md §1.1·5).
   con un borde corto. La costura no cae dentro del cuadro mientras la cámara reposa. Una capa con paralaje no se pega fija a un
   puente: hay que prolongarla para que su borde termine en algo, como el final de una tribuna. Un paneo que pasa de ~40 px por
   cuadro se ve a saltos aunque las costuras estén bien: lleva `obturador` (90°, una submuestra cada 3 px).
-
+  Cuando el lugar vecino tiene paralaje, o cuando el puente se ve con la cámara quieta, el puente va opaco solo entre las dos
+  vistas en reposo y corta justo fuera del cuadro (s05). Al revés, cuando un lado es cielo y el otro una ciudad que empieza con
+  edificios, el corte queda como una pared y el fundido ancho, que se lee como bruma, es mejor (s06): se decide mirando los
+  cuadros de a pares, no por regla.

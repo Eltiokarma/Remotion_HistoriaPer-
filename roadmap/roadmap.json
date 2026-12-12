@@ -4338,8 +4338,8 @@
     {
       "id": "p-prologo-costuras-2026-12-12",
       "fase": "e1",
-      "titulo": "Prólogo, primer minuto y paneo de s02: costuras que siguen la imagen y obturador en los paneos rápidos",
-      "entregable": "historia/videos/001-el-hombre/diseno/costuras_s02.py, imagenes/higgsfield/v11/puente-*.png (R2), `obturador` en la Mesa; comparación historia/out/prologo-costuras/s02-paneo-antes-despues.mp4 (fuera de git)",
+      "titulo": "Prólogo del 1:00 en adelante: costuras que siguen la imagen y obturador en los paneos (s02, s03, s05, s06)",
+      "entregable": "historia/videos/001-el-hombre/diseno/costuras_s02.py, costuras_s03.py, costuras_s05_s06.py; imagenes/higgsfield/v11/ (R2); `obturador` en la Mesa; comparaciones en historia/out/prologo-costuras/ (fuera de git)",
       "estado": "hecho",
       "depende_de": [
         "p-prologo-muestra-0a2-2026-12-11"
@@ -4359,7 +4359,7 @@
         "render_s": null,
         "maquina": "contenedor de la sesión en la nube (4 núcleos, 15 GB)"
       },
-      "nota": "Sin gastar créditos: el RGB de los puentes no cambia; solo el alfa, por la costura de menor diferencia, que en la costura es la mitad que en el solape entero. El paneo llega a 124 px/cuadro (Lima → piscina) y ~244 (piscina → archivo), medido con correlación de fase: obturador de 90° con hasta 24 submuestras. Pendiente, con costo cotizado (saldo 8,02 créditos): extender la piscina a la izquierda (1 crédito, gpt_image_2_6) y el amanecer continuo del estudio (12 créditos, Happy Wan 6 s). Sin aprobar por Gerson."
+      "nota": "Gerson corrigió el encargo: el 0:00–1:00 está bien; de ahí en adelante. Sin gastar créditos: solo cambia el alfa de los puentes y tramos, cortado por la costura de menor diferencia. s02 y s03: la diferencia en la costura es la mitad que en el solape. s05: el puente queda opaco solo entre las vistas en reposo. s06 vuelve al fundido de v9 (el corte quedaba como una pared). Obturador de 90° en s02, s03, s05 y s06; paneos medidos con correlación de fase, hasta 124 px por cuadro (s02). Pendiente, cotizado con saldo de 8,02: piscina extendida (1 crédito) y puente biblioteca → mar rehecho (1 crédito, gpt_image_2_6). Sin aprobar por Gerson."
     }
   ]
 }

@@ -7301,6 +7301,11 @@
       "bytes": 10605259,
       "subido": "2026-12-09"
     },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v11/puente-biblioteca-mar.png": {
+      "sha256": "ab5aafc4f8d87d784625f41806ac22d3314c789e9af33aa330fc533d508be8e9",
+      "bytes": 6208030,
+      "subido": "2026-12-12"
+    },
     "public/videos/001-el-hombre/imagenes/higgsfield/v11/puente-costa-verde.png": {
       "sha256": "58788df1bb2373e678ee3e5f46b926facaa2714f27b4cd4ff6a86080495e30bb",
       "bytes": 6803084,
@@ -7309,6 +7314,11 @@
     "public/videos/001-el-hombre/imagenes/higgsfield/v11/puente-lima-avenida.png": {
       "sha256": "831e1352eaaca98e7232d5828e9646e2d35978e13b9589335d73118284307138",
       "bytes": 6829397,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v11/puente-mar-mesa.png": {
+      "sha256": "e89cde7aaf800e830824e302069a80733a5d7dfc87e91b8117c2608f55a39f13",
+      "bytes": 6504124,
       "subido": "2026-12-12"
     },
     "public/videos/001-el-hombre/imagenes/higgsfield/v11/puente-miraflores.png": {

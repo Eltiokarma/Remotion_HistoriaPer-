@@ -74,7 +74,12 @@ def celdas_puente(grupos, puentes):
     for k, g in enumerate(grupos):
         out += mover(g, S2 * k)
     for k, (src, en, sale) in enumerate(puentes):
-        out.append(img(V9 + src, 960 + S2 * k + CELDA, 540, 2600, round(en, 2), sombra=False, entra="aparece", dura=0.35, sale=round(sale, 2)))
+        # v11 (2026-12-12): opaco solo entre las dos vistas en reposo, con costuras que siguen la imagen justo fuera del cuadro
+        # (diseno/costuras_s05_s06.py): ya no vela el lugar ni queda una baranda en el borde con la cámara quieta
+        # salvo París → Nueva York: ahí el puente es cielo y Nueva York empieza con edificios; el fundido ancho de v9 se lee como
+        # bruma y el corte quedaba como una pared (comparado cuadro a cuadro, 2026-12-12)
+        v = V9 if src == "puente-paris-ny-cielo.png" else H + "v11/"
+        out.append(img(v + src, 960 + S2 * k + CELDA, 540, 2600, round(en, 2), sombra=False, entra="aparece", dura=0.35, sale=round(sale, 2)))
     return out
 
 
@@ -489,7 +494,7 @@ g5c = [mesa(),
        # la tesis cae en la mesa libre (tercio derecho bajo), no sobre los lujos; su título de tres renglones más chico, para que quepa
        # en la etiqueta de la portada (Gerson, 2026-12-08: se salía y quedaba tachado por el borde)
        libro("tesis", 1000, 790, 280, tes - 0.3, ["LA CONSOLIDACIÓN", "DE LA DEUDA", "INTERNA PERUANA"], "TESIS · PUCP · 1980", entra="cae", escala_titulo=0.06)]
-s05 = {"capas": celdas_puente([g5a, g5b, g5c], [("puente-biblioteca-mar.png", W(s, 2) - 0.85, W(s, 2) + 1.0), ("puente-mar-mesa.png", luj - 0.85, luj + 1.0)]),
+s05 = {"obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24}, "capas": celdas_puente([g5a, g5b, g5c], [("puente-biblioteca-mar.png", W(s, 2) - 0.85, W(s, 2) + 1.0), ("puente-mar-mesa.png", luj - 0.85, luj + 1.0)]),
        "camara": [cam(0.3, 0, 9.0, 1100, 520, 1.16, "solemne"), cam(W(s, 2) - 0.8, 2, 1.8, 960, 540, 1.0), cam(W(s, 2) + 1.1, 2, 7.9, 1060, 520, 1.25, "solemne"), cam(luj - 0.8, 4, 1.8)],
        "sfx": [{"en": peo + 0.1, "nombre": "lapiz", "volumen": 0.35}, {"en": W(s, 6, "inflado") + 2.2, "nombre": "golpe", "volumen": 0.3}, {"en": tes + 0.2, "nombre": "hoja", "volumen": 0.3}],
        "rotulos": [rot(W(s, 6, "enriquecieran"), "tira", "DEUDA INFLADA · M. CUETO, PRÓLOGO, P. 18", 110, 110, hasta=tes - 0.2)]}
@@ -506,7 +511,7 @@ g6b = [fondo(V9 + "ny-1980.png", nivel=0.85, w=2000),
        medallon(QUIROZ_B, 600, 700, 220, ny + 1.75, etiqueta=eti(["COLUMBIA UNIVERSITY", "NUEVA YORK"], ny + 2.15)),
        medallon(H3 + "medallon-silueta-anciano.png", 1300, 700, 200, kl, etiqueta=eti(["HERBERT S. KLEIN", "HISTORIADOR · LE OFRECE UNA BECA"], kl + 0.3)),
        ]
-s06_main = {"capas": celdas_puente([g6a, g6b], [("puente-paris-ny-cielo.png", ny - 0.75, ny + 1.7)]),
+s06_main = {"obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24}, "capas": celdas_puente([g6a, g6b], [("puente-paris-ny-cielo.png", ny - 0.75, ny + 1.7)]),
             "camara": [cam(0.3, 0, 9.0, 1000, 500, 1.14, "solemne"), cam(ny - 0.7, 2, 2.4), cam(ny + 1.8, 2, 7.8, 960, 560, 1.12, "solemne")],
             "rotulos": [rot(W(s, 0, "comienzos"), "ficha", "COMIENZOS DE LOS AÑOS OCHENTA", 110, 110, hasta=ny - 0.4),
                         rot(W(s, 4, "cuantitativa"), "tira", ["HISTORIA CUANTITATIVA", "EL PASADO CON NÚMEROS"], 110, 110, hasta=reg)]}

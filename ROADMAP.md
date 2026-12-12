@@ -117,7 +117,7 @@ gantt
   Prólogo 0 00–1 27 (revisión de Gerson del 2026-12-09, puntos 1 y 3–6) riel de la serie, vuelta a la mesa, Lima de 1956 desde una foto real, tres puentes a la piscina y el archivo nuevo :done, pprologorevgersontimelinelima20261209, 2026-12-09, 1d
   Prólogo 0 00–3 00 segunda opinión de la revisión de Gerson del 2026-12-09 y vista de revisión :done, pprologorevgersonvista20261209, 2026-12-09, 1d
   Prólogo 0 00–2 00 muestra en baja resolución con las tomas marcadas (nueva, anterior, falta) :done, pprologomuestra0a220261211, 2026-12-11, 1d
-  Prólogo, primer minuto y paneo de s02 costuras que siguen la imagen y obturador en los paneos rápidos :done, pprologocosturas20261212, 2026-12-12, 1d
+  Prólogo del 1 00 en adelante costuras que siguen la imagen y obturador en los paneos (s02, s03, s05, s06) :done, pprologocosturas20261212, 2026-12-12, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -750,12 +750,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 255 s en contenedor de la sesión en la nube (4 núcleos, 15 GB); 3600 cuadros a escala 0,5, medido con time · tokens ¿?
   - Nota: Sin generar nada en Higgsfield: se usa lo que dejó la rama claude/optimistic-mayer-m6r5mu (estudio y amanecer con Happy Wan, Lima 1956, tres puentes, archivo y cinco tramos de s03 en v10). Siguen las tomas anteriores en s00 (objetos), la mesa del cierre de s01 y la piscina. Faltan el amanecer continuo (queda el fundido de 1 s) y la casona de s03 (fuera del carrusel). Voz a −16,3 LUFS integrados. Para que Gerson decida si el estilo sirve.
   - Evidencia: [001-el-hombre/revision_gerson_2026-12-09.md](historia/videos/001-el-hombre/revision_gerson_2026-12-09.md)
-- [x] **Prólogo, primer minuto y paneo de s02: costuras que siguen la imagen y obturador en los paneos rápidos** `p-prologo-costuras-2026-12-12` — ✅ hecho
-  - Entregable: historia/videos/001-el-hombre/diseno/costuras_s02.py, imagenes/higgsfield/v11/puente-*.png (R2), `obturador` en la Mesa; comparación historia/out/prologo-costuras/s02-paneo-antes-despues.mp4 (fuera de git)
+- [x] **Prólogo del 1:00 en adelante: costuras que siguen la imagen y obturador en los paneos (s02, s03, s05, s06)** `p-prologo-costuras-2026-12-12` — ✅ hecho
+  - Entregable: historia/videos/001-el-hombre/diseno/costuras_s02.py, costuras_s03.py, costuras_s05_s06.py; imagenes/higgsfield/v11/ (R2); `obturador` en la Mesa; comparaciones en historia/out/prologo-costuras/ (fuera de git)
   - Depende de: `p-prologo-muestra-0a2-2026-12-11`
   - Prevista: — · Real: 2026-12-12
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Sin gastar créditos: el RGB de los puentes no cambia; solo el alfa, por la costura de menor diferencia, que en la costura es la mitad que en el solape entero. El paneo llega a 124 px/cuadro (Lima → piscina) y ~244 (piscina → archivo), medido con correlación de fase: obturador de 90° con hasta 24 submuestras. Pendiente, con costo cotizado (saldo 8,02 créditos): extender la piscina a la izquierda (1 crédito, gpt_image_2_6) y el amanecer continuo del estudio (12 créditos, Happy Wan 6 s). Sin aprobar por Gerson.
+  - Nota: Gerson corrigió el encargo: el 0:00–1:00 está bien; de ahí en adelante. Sin gastar créditos: solo cambia el alfa de los puentes y tramos, cortado por la costura de menor diferencia. s02 y s03: la diferencia en la costura es la mitad que en el solape. s05: el puente queda opaco solo entre las vistas en reposo. s06 vuelve al fundido de v9 (el corte quedaba como una pared). Obturador de 90° en s02, s03, s05 y s06; paneos medidos con correlación de fase, hasta 124 px por cuadro (s02). Pendiente, cotizado con saldo de 8,02: piscina extendida (1 crédito) y puente biblioteca → mar rehecho (1 crédito, gpt_image_2_6). Sin aprobar por Gerson.
   - Evidencia: [001-el-hombre/revision_gerson_2026-12-09.md](historia/videos/001-el-hombre/revision_gerson_2026-12-09.md)
 
 ### Episodio 0·3 · La deuda defraudada

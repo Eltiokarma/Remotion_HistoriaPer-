@@ -239,6 +239,10 @@ entre el puente y lo que tiene debajo, buscada con programación dinámica y con
 al 0,62. Hecho con `diseno/costuras_s02.py` y subido a R2. Recreaciones ilustradas; licencia de la herramienta **[VERIFICAR]**,
 como las de v10.
 
+Con el mismo método (solo el alfa, sin generar): `v11/s03-3-reforma`, `s03-4-talara`, `s03-5-tanquetas` y `s03-6-palacio`
+(`diseno/costuras_s03.py`), y `v11/puente-biblioteca-mar` y `puente-mar-mesa` (`diseno/costuras_s05_s06.py`), que vienen de los
+PNG de v10 y v9 registrados arriba.
+
 `capas/lima-calles.png` no se toca: la sigue usando s04 (la otra conversación).
 
 **Retratos que no se pudieron conseguir (2026-12-08).** No hay foto libre de **Félix Denegri Luna** (1919–1998, según Wikidata), **Herbert S. Klein** ni **Franklin Pease**. La única de **Fernand Braudel** en Commons (Jerry Bauer, 1988, solapa de un libro, 434 × 563 px) tiene un pedido de borrado. Siguen como silueta sin rasgos (lección I2) hasta que Gerson dé una foto para redibujar.

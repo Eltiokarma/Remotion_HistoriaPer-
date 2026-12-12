@@ -2994,6 +2994,12 @@
     "pregunta": 42.8
    },
    "props": {
+    "obturador": {
+     "angulo": 90,
+     "umbral": 16,
+     "paso": 3,
+     "max": 24
+    },
     "capas": [
      {
       "tipo": "imagen",
@@ -3392,7 +3398,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v9/puente-biblioteca-mar.png",
+      "src": "imagenes/higgsfield/v11/puente-biblioteca-mar.png",
       "x": 2960,
       "y": 540,
       "w": 2600,
@@ -3404,7 +3410,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v9/puente-mar-mesa.png",
+      "src": "imagenes/higgsfield/v11/puente-mar-mesa.png",
       "x": 6960,
       "y": 540,
       "w": 2600,
@@ -3541,6 +3547,12 @@
     "giro": 51.38
    },
    "props": {
+    "obturador": {
+     "angulo": 90,
+     "umbral": 16,
+     "paso": 3,
+     "max": 24
+    },
     "capas": [
      {
       "tipo": "imagen",
