@@ -243,6 +243,13 @@ Con el mismo método (solo el alfa, sin generar): `v11/s03-3-reforma`, `s03-4-ta
 (`diseno/costuras_s03.py`), y `v11/puente-biblioteca-mar` y `puente-mar-mesa` (`diseno/costuras_s05_s06.py`), que vienen de los
 PNG de v10 y v9 registrados arriba.
 
+**v12 (2026-12-12): retoques en fal.ai, aprobados por Gerson.** Los insumos son imágenes propias de este episodio: los montajes de
+los puentes v11 y de la piscina, generados antes en Higgsfield. Los retoques se pidieron con la cuenta fal.ai de Gerson y valen
+los términos de uso de cada modelo para salidas generadas: `nano-banana/edit` (Google) y `bria/expand`. Bria declara haber
+entrenado solo con datos con licencia comercial. [VERIFICAR] los términos comerciales vigentes de nano-banana en fal.ai. Los
+archivos son `fal/costa-verde-retoque.png`, `fal/piscina-expand.png` y `fal/biblioteca-mar-retoque.png`. De ellos salen, por
+script, `v12/puente-costa-verde.png`, `v12/piscina-recinto-ext.png` y `v12/puente-biblioteca-mar.png`.
+
 `capas/lima-calles.png` no se toca: la sigue usando s04 (la otra conversación).
 
 **Retratos que no se pudieron conseguir (2026-12-08).** No hay foto libre de **Félix Denegri Luna** (1919–1998, según Wikidata), **Herbert S. Klein** ni **Franklin Pease**. La única de **Fernand Braudel** en Commons (Jerry Bauer, 1988, solapa de un libro, 434 × 563 px) tiene un pedido de borrado. Siguen como silueta sin rasgos (lección I2) hasta que Gerson dé una foto para redibujar.

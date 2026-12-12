@@ -1638,14 +1638,14 @@
       "en": 0,
       "entra": "corte",
       "semilla": 123,
-      "z": -0.7749999999999999
+      "z": -0.6
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/capas/piscina-recinto.png",
-      "x": 6960,
+      "src": "imagenes/higgsfield/v12/piscina-recinto-ext.png",
+      "x": 6705,
       "y": 540,
-      "w": 2040,
+      "w": 2550,
       "en": 0,
       "id": "fondo",
       "sombra": false,
@@ -1657,7 +1657,7 @@
         "dura": 0.01
        }
       ],
-      "z": -0.35
+      "z": 0
      },
      {
       "tipo": "texto",
@@ -1817,7 +1817,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v11/puente-costa-verde.png",
+      "src": "imagenes/higgsfield/v12/puente-costa-verde.png",
       "x": 5600,
       "y": 540,
       "w": 2600,
@@ -1825,7 +1825,7 @@
       "sombra": false,
       "entra": "aparece",
       "dura": 0.35,
-      "sale": 10.36,
+      "sale": 10.86,
       "apaga": [
        {
         "en": 0,
@@ -3398,7 +3398,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v11/puente-biblioteca-mar.png",
+      "src": "imagenes/higgsfield/v12/puente-biblioteca-mar.png",
       "x": 2960,
       "y": 540,
       "w": 2600,

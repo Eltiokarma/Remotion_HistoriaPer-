@@ -166,3 +166,12 @@ Se sube a R2 en la misma sesión (historia/CLAUDE.md §1.1·5).
   vistas en reposo y corta justo fuera del cuadro (s05). Al revés, cuando un lado es cielo y el otro una ciudad que empieza con
   edificios, el corte queda como una pared y el fundido ancho, que se lee como bruma, es mejor (s06): se decide mirando los
   cuadros de a pares, no por regla.
+- **2026-12-12 · Juntas que no se pegan: se retocan o se tapan (Gerson aprobó el retoque en fal.ai).** Cuando dos puentes
+  dibujan cosas distintas en el mismo lugar (dos acantilados a distinta distancia), ninguna costura las une: se arma el montaje
+  en reposo, se retoca entero en fal.ai (`nano-banana/edit`, «une las juntas en un solo dibujo») y se toma solo la franja de
+  la junta, con el color igualado (`001-el-hombre/diseno/costa_verde_v12.py`). `flux-pro/v1/fill` con una máscara vertical
+  inventó viñetas, faroles y una segunda piscina. Lo que tiene paralaje y debe empalmar con un puente se deja sin paralaje y se
+  extiende hasta un borde que termina en algo (`bria/expand`: la tribuna termina en un muro). Y cuando los horizontes no
+  coinciden y la paralaje impide alinearlos, la junta se tapa con un objeto en primer plano, el pilar del balcón en
+  `biblioteca_mar_v12.py`. Ojo con mezclar contra píxeles vacíos: una rampa sobre una zona sin imagen deja una raya oscura que
+  solo se ve en el render.

@@ -78,7 +78,8 @@ def celdas_puente(grupos, puentes):
         # (diseno/costuras_s05_s06.py): ya no vela el lugar ni queda una baranda en el borde con la cámara quieta
         # salvo París → Nueva York: ahí el puente es cielo y Nueva York empieza con edificios; el fundido ancho de v9 se lee como
         # bruma y el corte quedaba como una pared (comparado cuadro a cuadro, 2026-12-12)
-        v = V9 if src == "puente-paris-ny-cielo.png" else H + "v11/"
+        # biblioteca → mar, de v12 (diseno/biblioteca_mar_v12.py): el balcón termina en un pilar que tapa la junta de horizontes
+        v = V9 if src == "puente-paris-ny-cielo.png" else H + ("v12/" if src == "puente-biblioteca-mar.png" else "v11/")
         out.append(img(v + src, 960 + S2 * k + CELDA, 540, 2600, round(en, 2), sombra=False, entra="aparece", dura=0.35, sale=round(sale, 2)))
     return out
 
@@ -272,7 +273,10 @@ g2a = [fondo(G3 + "fondo-mesa-expediente.png", x=round(CX0, 1), y=round(CY0, 1),
        medallon(QUIROZ, MX, MY, round(420 / E0), 0.2, mueve=[{"en": lima - 0.45, "dura": 0.8, "x": MX2, "y": MY2, "escala": 0.62}], sale=Z0 + 0.8,
                 etiqueta=eti(["ALFONSO W. QUIROZ NORRIS", "HISTORIADOR · 1956–2013"], 0.6, hasta=lima - 0.5, size=round(24 / E0), margen=round(14 / E0))),
        ]
-g2b = [*vivo(H + "capas/piscina-recinto.png", cielo=H + "capas/cielo-lima.png", aves=(3, 120, 120, 30, 11)),
+# v12 (2026-12-12): la piscina sin paralaje (z = 0): con z −0,35 se corría por debajo del puente de la Costa Verde y la junta
+# se deslizaba en el paneo (el «rectángulo que patina»); quieta, el puente v12 la continúa por la izquierda
+# y extendida 510 px a la izquierda (bria/expand en fal.ai): la tribuna termina en un muro y el puente llega a su esquina
+g2b = [*vivo(H + "v12/piscina-recinto-ext.png", cielo=H + "capas/cielo-lima.png", aves=(3, 120, 120, 30, 11), z=0, x=960 - 255, w=2550),
        txt(["NADADOR DE COMPETENCIA", "PERÚ · INFANTIL Y JUVENIL"], 1350, 300, 640, P1 + 0.05, 30, "papel", "mono", respaldo=True),
        ]
 # el archivo a 0,62 (el de antes iba a 0,5, que dejaba gris la sala nueva junto al puente): bajo, para que Cueto, el libro
@@ -291,7 +295,7 @@ g2c = [fondo(V10 + "archivo-lima.png", apaga=[{"en": 0, "nivel": 0.62, "dura": 0
 PW, SOL = 2600, 960
 cx1 = 1980 - SOL + PW / 2
 PUENTES = [("puente-lima-avenida.png", cx1, J - 0.2, 0.7, P1), ("puente-miraflores.png", cx1 + PW - SOL, P0, 0.35, P1),
-           ("puente-costa-verde.png", cx1 + 2 * (PW - SOL), P0, 0.35, P1 - 0.5)]
+           ("puente-costa-verde.png", cx1 + 2 * (PW - SOL), P0, 0.35, P1)]
 assert abs(cx1 + 2 * (PW - SOL) + PW / 2 - SOL - (PIS_X + 960 - 1020)) < 1, "los puentes no llegan a la piscina"
 ARC0, ARCD = cue - 1.75, 1.75             # el paneo al archivo: llega con Cueto
 # v11 (2026-12-12): los mismos puentes con costuras que siguen la imagen (diseno/costuras_s02.py) en vez de la rampa de 960 px
@@ -299,7 +303,9 @@ ARC0, ARCD = cue - 1.75, 1.75             # el paneo al archivo: llega con Cueto
 # su filtro queda en 0,8 como la piscina (antes, 0,68 parejo: un escalón de luz en cada borde)
 V11 = H + "v11/"
 capas2 = (mover(g2a, 0) + mover(g2b, PIS_X) + mover(g2c, ARC_X)
-          + [img(V11 + f, round(x), 540, PW, round(en, 2), sombra=False, entra="aparece", dura=d, sale=round(sa, 2), apaga=NIVEL_LIMA) for f, x, en, d, sa in PUENTES]
+          # la Costa Verde, de v12 (diseno/costa_verde_v12.py): la junta con el malecón retocada en fal.ai, un solo acantilado
+          + [img((H + "v12/" if f == "puente-costa-verde.png" else V11) + f, round(x), 540, PW, round(en, 2), sombra=False, entra="aparece",
+                 dura=d, sale=round(sa, 2), apaga=NIVEL_LIMA) for f, x, en, d, sa in PUENTES]
           + [img(V11 + "puente-piscina-archivo.png", 960 + PIS_X + CELDA, 540, 2600, round(ARC0 - 0.05, 2), sombra=False, entra="aparece", dura=0.35,
                  sale=round(ARC0 + ARCD, 2), apaga=NIVEL_LIMA)])
 assert ARC0 - P1 - 0.3 > 0.4, f"no queda respiro en la piscina: {ARC0 - P1:.2f} s"

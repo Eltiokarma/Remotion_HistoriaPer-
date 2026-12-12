@@ -7061,6 +7061,21 @@
       "bytes": 5096576,
       "subido": "2026-11-29"
     },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/biblioteca-mar-retoque.png": {
+      "sha256": "ab959caae44b5678fc4f6b099f459aec518976a3d010e91ea47dfd7f40417402",
+      "bytes": 2058593,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/costa-verde-retoque.png": {
+      "sha256": "ab2bff57174f2c767022d79e6d5f1c5449376881228a798b35a097f8b492caac",
+      "bytes": 1921914,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/fal/piscina-expand.png": {
+      "sha256": "1fbfc22a5a921f48147ab6c993173a01dc07df098c393f246822e285668e621b",
+      "bytes": 6296147,
+      "subido": "2026-12-12"
+    },
     "public/videos/001-el-hombre/imagenes/higgsfield/isla-guano-completa.png": {
       "sha256": "36140a430963f813058d348eca5af676f46f854c99a352caba6e4b4e5384fbd0",
       "bytes": 3665078,
@@ -7349,6 +7364,21 @@
     "public/videos/001-el-hombre/imagenes/higgsfield/v11/s03-6-palacio.png": {
       "sha256": "018b4c45bb3d4606d1ef731f63573fb8db2dc5f9157a516afbc06bc1d62070a6",
       "bytes": 10648907,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v12/piscina-recinto-ext.png": {
+      "sha256": "8dc6e9ab432807ab7110ad91ae88394b3a9a2c704823e9f0cccb1391fd131f7a",
+      "bytes": 8406004,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v12/puente-biblioteca-mar.png": {
+      "sha256": "25708f75746a9194d94e66c5cc4b89363906c2554ea1f3c7aae35f2e57bc5939",
+      "bytes": 6079488,
+      "subido": "2026-12-12"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/v12/puente-costa-verde.png": {
+      "sha256": "9f08f26e84f209bc63ab83c01e3ca2bd0315a8aea06277c00195e9278019898e",
+      "bytes": 5970062,
       "subido": "2026-12-12"
     },
     "public/videos/001-el-hombre/imagenes/higgsfield/v9/lima-2000-transicion.mp4": {

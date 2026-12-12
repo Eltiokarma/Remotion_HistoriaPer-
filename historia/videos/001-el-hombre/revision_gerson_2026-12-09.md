@@ -338,3 +338,29 @@ desechar lo avanzado. Lo de s02, de arriba, queda. Se siguió con todos los desp
   2. Rehacer el puente biblioteca → mar con una edición de la misma imagen: hoy repite estantes y balcón después de la biblioteca,
      su baranda termina contra el mar y su horizonte está ~130 px más alto que el del mar. **1 crédito** (`gpt_image_2_6`).
   3. El amanecer continuo del estudio (0:44,5), que Gerson ya dio por bueno: 12 créditos, sin urgencia.
+
+### Retoques en fal.ai (aprobados por Gerson el 2026-12-12: «Aprueba los tres»)
+
+Higgsfield no se usa por ahora. El tope es de $7 para este video. Se recotizó en fal.ai y Gerson aprobó tres arreglos
+(el amanecer del estudio queda fuera). Gasto estimado por tarifa: **≈ $0,68**. Se cuenta así: flux fill, 7 llamadas de ~1,15 MP
+a $0,05/MP, ≈ $0,40; nano-banana/edit, 6 imágenes a $0,04, $0,24; bria/expand, $0,04. fal no devolvió el cargo exacto, así que
+la cifra no está verificada.
+
+1. **Malecón → Costa Verde (1:08).** En v11, el acantilado salía dos veces y la playa quedaba como una culebra. Se armó el
+   montaje en reposo y se retocó en `nano-banana/edit`; de ahí se toma solo la franja de la junta (x 4740–5300 de mundo), con el
+   color igualado y bordes de 60 px. Resultado: un solo acantilado, y el camino sale del malecón. `diseno/costa_verde_v12.py`,
+   `v12/puente-costa-verde.png`. Antes se probaron cuatro rellenos con `flux-pro/v1/fill` y se descartaron: hacían viñetas
+   enmarcadas, un farol gigante y una segunda piscina.
+2. **Costa Verde → piscina (1:09).** La piscina pasa a z = 0 en s02: con paralaje, se deslizaba bajo el puente. Se extendió
+   510 px a la izquierda con `bria/expand`: la tribuna termina en un muro de concreto con su torre de luz. El puente llega hasta
+   la esquina del muro con un borde duro, y en el cielo con una rampa de 120 px. `v12/piscina-recinto-ext.png`. Ya no queda
+   el «rectángulo que patina» ni el borde lechoso. La vista en reposo de la piscina no cambia.
+3. **Biblioteca → mar (2:16).** Los horizontes difieren ~130 px y la paralaje no deja alinearlos, así que la junta se tapa:
+   el balcón termina en un pilar de piedra en primer plano, tomado del retoque de `nano-banana/edit`, y detrás aparece el mar
+   abierto. `diseno/biblioteca_mar_v12.py`, `v12/puente-biblioteca-mar.png`. Los estantes repetidos del puente quedan: el
+   retoque no los quitó, y se leen como una sala larga.
+
+Escena: `Mesa` ahora descarta una capa sin profundidad solo si sus bordes están lejos de la cámara, no solo su lugar. La
+piscina extendida asoma desde el lugar vecino, y antes salía negra en algunas submuestras del obturador.
+Comprobado con cuadros de s02 (256–340) y s05 (352–412) a media escala. `validar`, `typecheck` y `reglas`, sin errores.
+Los originales de fal están en R2 (`fal/costa-verde-retoque.png`, `fal/piscina-expand.png`, `fal/biblioteca-mar-retoque.png`).
