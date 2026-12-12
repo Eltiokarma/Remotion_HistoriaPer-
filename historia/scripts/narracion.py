@@ -2,6 +2,20 @@
 
     python scripts/narracion.py 001-el-hombre            → todas las escenas
     python scripts/narracion.py 001-el-hombre s02 s03    → solo esas
+    python scripts/narracion.py 003-la-deuda-defraudada --config videos/003-la-deuda-defraudada/fusion/narracion.json
+                                                         → otra configuración (y sus «rutas»): una versión nueva
+                                                           convive con la vigente sin pisarla
+    python scripts/narracion.py <video> --config … --seco → no llama a ElevenLabs: comprueba y muestra los pedidos
+
+Opciones (todas opcionales; sin ellas, todo queda como siempre):
+    --config RUTA       narracion.json a usar (por defecto videos/<video>/narracion.json)
+    --provisional RUTA  tiempos de referencia (por defecto public/videos/<video>/voz-provisional/tiempos.json)
+    --tomas DIR         tomas crudas (por defecto public/videos/<video>/voz-pruebas/tomas)
+    --voz DIR           escenas terminadas (por defecto public/videos/<video>/voz)
+    --tiempos RUTA      tiempos reales (por defecto videos/<video>/narracion_tiempos.json)
+    --seco              corrida en seco: ningún pedido, ningún archivo escrito
+Las cuatro rutas también pueden venir en el narracion.json, en «rutas» (relativas a historia/); la línea de comandos
+manda sobre ellas.
 
 Lee videos/<video>/narracion.json (voz, modelo, ajustes, el texto de cada frase con sus etiquetas de
 emoción y los «cortes»: dónde se parte la toma porque el guion pide una pausa larga) y la voz
@@ -246,9 +260,10 @@ def frases_en_la_toma(x, frases, tmp):
     return out, sm.ratio()
 
 
-def escena(video, s, cfg, prov):
+def escena(video, s, cfg, prov, rutas=None):
     H = RAIZ / "public" / "videos" / video
-    tomas = H / "voz-pruebas" / "tomas"
+    rutas = rutas or {}
+    tomas = rutas.get("tomas") or H / "voz-pruebas" / "tomas"
     tomas.mkdir(parents=True, exist_ok=True)
     fr_prov = prov[s]["frases"]
     textos = cfg["frases"][s]
@@ -307,8 +322,8 @@ def escena(video, s, cfg, prov):
         f["hasta"] = round(f["hasta"] + lead, 3)
     wav = Path("/tmp") / f"narracion-{s}.wav"
     escribir(x, wav)
-    dst = H / "voz" / f"{s}.mp3"
-    dst.parent.mkdir(exist_ok=True)
+    dst = (rutas.get("voz") or H / "voz") / f"{s}.mp3"
+    dst.parent.mkdir(parents=True, exist_ok=True)
     # sin normalizar por escena: el nivel ya es el común del episodio (nivelar)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-c:a", "libmp3lame", "-b:a", "128k", str(dst)], check=True)
     dur = len(x) / SR
@@ -320,16 +335,88 @@ def escena(video, s, cfg, prov):
     return {"duracion": round(dur, 3), "frases": [{"texto": fr_guion[i]["texto"], **f} for i, f in enumerate(pos)]}
 
 
-def main(video, escenas):
+def rutas_de(video, cfg, opciones):
+    """Rutas de esta corrida: las de siempre, o las de «rutas» del narracion.json, o las de la línea de comandos."""
+    H = RAIZ / "public" / "videos" / video
+    r = {"provisional": H / "voz-provisional" / "tiempos.json", "tomas": H / "voz-pruebas" / "tomas", "voz": H / "voz",
+         "tiempos": RAIZ / "videos" / video / "narracion_tiempos.json"}
+    for k, v in (cfg.get("rutas") or {}).items():
+        r[k] = RAIZ / v
+    for k in r:
+        if opciones.get(k):
+            r[k] = Path(opciones[k]).resolve()
+    return r
+
+
+def en_seco(video, cfg, prov, escenas, rutas):
+    """Lo que se pediría, sin pedir nada: tramos, caracteres y destinos. Falla si narracion.json y los tiempos de
+    referencia no tienen las mismas escenas y el mismo número de frases (NIVEL_EP1 A3: si no, las pausas no se aplican)."""
+    errores = []
+    print(f"voz {cfg['voz']} · {cfg['modelo']} · {cfg.get('voice_settings')} · respiro_minimo {cfg.get('respiro_minimo', RESPIRO)}")
+    for k, v in rutas.items():
+        print(f"  {k:12} {v.relative_to(RAIZ) if v.is_relative_to(RAIZ) else v}")
+    for s in escenas:
+        textos = [x if isinstance(x, str) else x[0] for x in cfg["frases"][s]]
+        if s not in prov:
+            errores.append(f"{s}: no está en los tiempos de referencia")
+            continue
+        if len(prov[s]["frases"]) != len(textos):
+            errores.append(f"{s}: {len(textos)} frases en narracion.json y {len(prov[s]['frases'])} en los tiempos de referencia")
+        cortes = sorted(cfg.get("cortes", {}).get(s, {}).items(), key=lambda kv: int(kv[0]))
+        tramos, ini = [], 0
+        for fin, pausa in [(int(k), v) for k, v in cortes] + [(len(textos) - 1, None)]:
+            tramos.append((ini, fin, pausa))
+            ini = fin + 1
+        for n, (a, b, pausa) in enumerate(tramos):
+            texto = " ".join(textos[a:b + 1])
+            ya = (rutas["tomas"] / f"{s}-toma{n}.mp3").exists()
+            print(f"{s}-toma{n}: frases {a}–{b}, {len(texto)} caracteres" + (f", después {pausa} s de aire" if pausa else "")
+                  + (" · YA EXISTE (no se regeneraría)" if ya else ""))
+    if errores:
+        raise SystemExit("en seco, con errores:\n  " + "\n  ".join(errores))
+    print(f"en seco: {len(escenas)} escena(s) listas; nada se pidió ni se escribió")
+
+
+def main(video, escenas, opciones=None):
+    opciones = opciones or {}
     V = RAIZ / "videos" / video
-    cfg = json.loads((V / "narracion.json").read_text(encoding="utf-8"))
-    prov = json.loads((RAIZ / "public" / "videos" / video / "voz-provisional" / "tiempos.json").read_text(encoding="utf-8"))
-    salida = V / "narracion_tiempos.json"
+    config = Path(opciones["config"]).resolve() if opciones.get("config") else V / "narracion.json"
+    cfg = json.loads(config.read_text(encoding="utf-8"))
+    rutas = rutas_de(video, cfg, opciones)
+    prov = json.loads(rutas["provisional"].read_text(encoding="utf-8"))
+    escenas = escenas or list(cfg["frases"])
+    if opciones.get("seco"):
+        return en_seco(video, cfg, prov, escenas, rutas)
+    salida = rutas["tiempos"]
     tiempos = json.loads(salida.read_text(encoding="utf-8")) if salida.exists() else {}
-    for s in escenas or list(cfg["frases"]):
-        tiempos[s] = escena(video, s, cfg, prov)
+    for s in escenas:
+        tiempos[s] = escena(video, s, cfg, prov, rutas)
         salida.write_text(json.dumps(tiempos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+def argumentos(args):
+    """Posicionales (video y escenas) como siempre; opciones --config, --provisional, --tomas, --voz, --tiempos, --seco."""
+    if not args or args[0] in ("-h", "--help"):
+        print(__doc__)
+        raise SystemExit(0)
+    pos, op, i = [], {}, 0
+    while i < len(args):
+        a = args[i]
+        if a == "--seco":
+            op["seco"] = True
+        elif a in ("--config", "--provisional", "--tomas", "--voz", "--tiempos"):
+            if i + 1 >= len(args):
+                raise SystemExit(f"{a} necesita una ruta")
+            op[a[2:]] = args[i + 1]
+            i += 1
+        elif a.startswith("--"):
+            raise SystemExit(f"opción desconocida: {a} (ver --help)")
+        else:
+            pos.append(a)
+        i += 1
+    return pos[0], pos[1:], op
+
+
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2:])
+    video, escenas, opciones = argumentos(sys.argv[1:])
+    main(video, escenas, opciones)

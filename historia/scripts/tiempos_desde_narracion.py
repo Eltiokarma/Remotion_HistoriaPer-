@@ -1,6 +1,8 @@
 """Tiempos de referencia de la narración, sin voz provisional.
 
     python scripts/tiempos_desde_narracion.py 003-la-deuda-defraudada
+    python scripts/tiempos_desde_narracion.py 003-la-deuda-defraudada --config videos/003-la-deuda-defraudada/fusion/narracion.json
+        → lee esa configuración y escribe en su «rutas.provisional» (o en --salida RUTA), sin tocar la de siempre
 
 narracion.py necesita public/videos/<video>/voz-provisional/tiempos.json para saber cuánto debe
 respirar la voz entre frases. Cuando no hay voz provisional (Piper no está en todas las máquinas),
@@ -23,8 +25,9 @@ def limpio(texto):
     return re.sub(r"\[[^\]]*\]\s*", "", texto).strip()
 
 
-def main(video):
-    cfg = json.loads((RAIZ / "videos" / video / "narracion.json").read_text(encoding="utf-8"))
+def main(video, config=None, destino=None):
+    config = Path(config).resolve() if config else RAIZ / "videos" / video / "narracion.json"
+    cfg = json.loads(config.read_text(encoding="utf-8"))
     salida = {}
     for s, frases in cfg["frases"].items():
         t, lista = AIRE_INICIAL, []
@@ -34,7 +37,12 @@ def main(video):
             lista.append({"desde": round(t, 2), "hasta": round(t + dur, 2), "texto": limpio(texto)})
             t += dur + pausa
         salida[s] = {"duracion": round(t, 2), "frases": lista}
-    destino = RAIZ / "public" / "videos" / video / "voz-provisional" / "tiempos.json"
+    if destino:
+        destino = Path(destino).resolve()
+    elif (cfg.get("rutas") or {}).get("provisional"):
+        destino = RAIZ / cfg["rutas"]["provisional"]
+    else:
+        destino = RAIZ / "public" / "videos" / video / "voz-provisional" / "tiempos.json"
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(json.dumps(salida, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     total = sum(v["duracion"] for v in salida.values())
@@ -42,4 +50,6 @@ def main(video):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    a = sys.argv[1:]
+    op = {k: a[a.index(k) + 1] for k in ("--config", "--salida") if k in a}
+    main(a[0], op.get("--config"), op.get("--salida"))
