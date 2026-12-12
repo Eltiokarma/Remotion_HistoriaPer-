@@ -508,24 +508,26 @@ export const PlanosB11B12: React.FC<{ f: number }> = ({ f }) => {
  * Música propia del tramo (en el árbol, la pista TEMPORAL del hueco, `HUECO` en ArbolSh03, se cruza con la cama al entrar).
  * - Cama: 001/s06-puente (re menor, quieta; −18,5 LUFS en sus primeros 12 s), a −19,5 dB → ≈ −38 LUFS, 22 dB bajo la voz.
  * - El tema del canal (001/s07-tema, re menor; el tema «solo al final», §1.3) entra en «mientras esperaba» y su último ataque
- *   (15,42 s de la pista, medido) cae en «pesos» (176,78 s, cuadro 5303): la cadencia del guion. Bajo la voz a −24 dB (≈ −38
+ *   (15,42 s de la pista, medido) cae en «pesos» (V3 5303 → V4 5281, 176,02 s): la cadencia del guion. Bajo la voz a −24 dB (≈ −38
  *   LUFS); cuando la voz termina (5317) sube a −15 dB y el tema se apaga solo; un fundido de 12 cuadros al final.
  * Un solo efecto: el papel de la etiqueta del título al asentarse. La muerte, Acapulco y el rojo no se sonorizan.
  */
 const CAMA = 'videos/001-el-hombre/musica/s06-puente.mp3';
 const TEMA = 'videos/001-el-hombre/musica/s07-tema.mp3';
 const db = (x: number) => Math.pow(10, x / 20);
-const TEMA_DESDE = Math.round(BR.pesos - 15.42 * FPS);
 /* V4 (retiempo.ts): la cama y el tema se programan en cuadros V3 y suenan en su cuadro V4; las curvas de volumen van en cuadros
    V4. El tema entra y cadencia en el tramo de desfase constante (−3,180 s): su último ataque sigue cayendo en «pesos». */
 const CAMA_4 = v4DeV3(INICIO_B11B12);
-const TEMA_4 = v4DeV3(TEMA_DESDE);
+/* auditoría de sonido (2026-12-12): con los silencios añadidos a la voz, `v4DeV3(TEMA_DESDE)` deja el tema ANTES del silencio de
+   162,76 s y su último ataque caía 0,41 s antes de «pesos» (175,62 contra 176,02 s). El tema corre a tiempo real: se cuenta hacia
+   atrás desde «pesos» en V4. */
+const TEMA_4 = v4DeV3(BR.pesos) - Math.round(15.42 * FPS);
 const FIN_VOZ_4 = v4DeV3(BR.finVoz);
 const FIN_4 = DURACION_V4;
 export const SonidoB11B12: React.FC = () => (
   <>
     {/* auditoría de sonido V4 (2026-12-12): la cama se iba en TEMA_4+6…+60 y el tema abre callado (−18 LUFS sus primeros 3 s, −13
-        desde el segundo 3,0 de la pista, medido): la música caía 5 dB (−37 → −42 LUFS momentáneo) justo en la pausa de 160,1–161,0 s.
+        desde el segundo 3,0 de la pista, medido): la música caía 5 dB (−37 → −42 LUFS momentáneo) justo en la pausa de «Acapulco» (160,1–161,0 s de la voz de antes de los silencios del 12-12).
         Ahora la cama se sostiene hasta que el tema se llena (TEMA_4+84 = 2,8 s) y se va en 36 cuadros. Las dos son de re menor. */}
     <Sequence from={CAMA_4} durationInFrames={TEMA_4 + 120 - CAMA_4} layout="none" name="música b11b12 · cama">
       <Audio src={staticFile(CAMA)} trimBefore={14}

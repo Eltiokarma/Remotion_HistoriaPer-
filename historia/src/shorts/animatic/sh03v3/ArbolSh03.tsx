@@ -446,11 +446,14 @@ const RESPIRO_ESPANA = { sube: Math.round(CORTE.v4Desde * FPS) + 2, baja: Math.r
 /**
  * El relevo de la temporal a la pista del hueco (auditoría de sonido V4, 2026-12-12). Antes la temporal se apagaba en 2462–2522
  * (82,1–84,1 s, a mitad de «los mayores de 55») y no entraba nada hasta 4384: 62 s sin música. Ahora las dos se cruzan con un
- * fundido de potencia constante de 3,2 s (BIBLIOTECA §5: 3–7 s, empezando en pulso): empieza en un pulso de la temporal
- * (84,78 s; pista 85,25 s, extrapolado de `musica/rejillas.json`, período 0,82 s) y termina cuando la voz retoma «Al que no podía
- * pagar» (87,96 s), con un compás de la pista nueva cayendo justo ahí. La temporal sigue sonando hasta ahí (la pista dura 90,98 s).
+ * fundido de potencia constante de 3,57 s (BIBLIOTECA §5: 3–7 s, empezando en pulso) que termina cuando la voz retoma «Al que no
+ * podía pagar» (V3 2737 → 89,16 s con la voz de los silencios del 12-12, por `retiempo.ts`), con un compás de la pista nueva cayendo
+ * justo ahí, y empieza 107 cuadros antes (85,60 s), en un pulso de la temporal (pista 86,07 s: la temporal corre a tiempo real desde el
+ * cuadro 0 con 14 cuadros recortados; pulsos extrapolados de `musica/rejillas.json`, período 0,82 s). La temporal dura 90,98 s.
+ * Si la voz se vuelve a mover, el pulso de partida puede quedar fuera de pulso (≤ 0,4 s): recalcular `RELEVO_CUADROS`.
  */
-const RELEVO = { desde: 2543, hasta: 2639 };
+const RELEVO_CUADROS = 107;
+const RELEVO = { desde: v4DeV3(2737) - RELEVO_CUADROS, hasta: v4DeV3(2737) };
 const MUSICA_PUNTOS: [number, number][] = [
   [0, BAJO_DB], [v4DeV3(443), BAJO_DB], [v4DeV3(458), PRESENTE_DB], [v4DeV3(486), PRESENTE_DB], [v4DeV3(500), BAJO_DB],
   [RESPIRO_ESPANA.sube, BAJO_DB], [RESPIRO_ESPANA.sube + 10, PRESENTE_DB], [RESPIRO_ESPANA.baja, PRESENTE_DB], [RESPIRO_ESPANA.baja + 12, BAJO_DB],
@@ -469,24 +472,25 @@ const nivelMusica = (f: number): number => {
  * EL HUECO DE MÚSICA · pista TEMPORAL hasta que llegue la de Suno que Karma va a encargar (auditoría de sonido V4, 2026-12-12).
  * Es `ep1-cierre_v1` (Suno de Gerson, «chacona cansada», do mayor, ≈ 58 BPM), leída del montaje ya hecho del Ep. 1
  * (`005…/musica/s10-m3a.mp3`, 128 kb/s, ya en git: no se agrega ningún MP3). En ese montaje la chacona sola va de 8,24 s a 104 s
- * (segundo de la pista original = segundo del montaje + 22,31, `005…/musica_v3.json`); se usa de 11,74 a 74,4 s, lejos del
+ * (segundo de la pista original = segundo del montaje + 22,31, `005…/musica_v3.json`); se usa de 11,36 a ≈ 75 s, lejos del
  * cruce con aprender-a-medir (2,7–8,2 s) y de mascotas (114,9 s). Se eligió por familia: cierre ↔ aprender-a-medir 0,97 de croma
  * (BIBLIOTECA, «familia plana-sol/do», la misma de la cama s06-puente y del tema); `ep1-recorrido_v1` es de la familia de mi menor
  * y cruzaba dos veces de familia. El montaje ya trae el ducking del Ep. 1 (−36,8 LUFS en el tramo, medido): va a −2 dB → ≈ −38,8 LUFS,
  * como la temporal (−36,7) y la cama (−37,8); a −0,5 dB quedaba 18,8–19,7 dB bajo la voz en 80–100 s y 120–140 s (medido en el
  * render de audio), por debajo de los 20 dB de §6.
- * - Entra con el relevo (cuadros 2543–2639, potencia constante); el compás de la chacona (pista 37,23 s) cae en «Al que» (87,96 s).
+ * - Entra con el relevo (cuadros 2568–2675, potencia constante); el compás de la chacona (pista 37,23 s = montaje 14,92 s) cae en
+ *   «Al que» (89,16 s): `trimBefore` = 14,92 s − 107 cuadros.
  * - EL SILENCIO DELIBERADO (§6): tras «la diferencia se la quedaba el corregidor» (el dato más fuerte, el único rojo) la voz para
- *   1,76 s (126,56–128,32 s) con la imagen terminada y quieta. La música se RETIRA ahí (8 cuadros de salida que acaban con
+ *   1,76 s (V3 3895–3948 → 128,29–130,05 s) con la imagen terminada y quieta. La música se RETIRA ahí (8 cuadros de salida que acaban con
  *   «corregidor») y vuelve con «La venta de cargos» (18 cuadros). Es el único tramo sin música del short.
- * - Sale cruzándose con la cama del cierre, que entra en 4384 (146,13 s) con 18 cuadros: la chacona baja en 36 cuadros.
+ * - Sale cruzándose con la cama del cierre, que entra en V3 4500 (→ 4445, 148,15 s) con 18 cuadros: la chacona baja en 36 cuadros.
  */
-const SILENCIO = { sale: 3789, calla: 3797, vuelve: 3850, llena: 3868 };
+const SILENCIO = { sale: v4DeV3(3895) - 8, calla: v4DeV3(3895), vuelve: v4DeV3(3948), llena: v4DeV3(3948) + 18 };
 export const HUECO = {
   desde: RELEVO.desde,
   hasta: v4DeV3(4500) + 36,
   pista: 'videos/005-la-plata-y-el-mercurio/musica/s10-m3a.mp3' as string | null,
-  trimBefore: 352,
+  trimBefore: Math.round(14.923 * FPS) - RELEVO_CUADROS,
   db: -2,
 };
 const MusicaHueco: React.FC = () => {
@@ -494,7 +498,7 @@ const MusicaHueco: React.FC = () => {
   const dura = HUECO.hasta - HUECO.desde;
   const cama = v4DeV3(4500);
   return (
-    <Sequence from={HUECO.desde} durationInFrames={dura} layout="none" name="música · hueco 85–147 s (TEMPORAL: ep1-cierre_v1)">
+    <Sequence from={HUECO.desde} durationInFrames={dura} layout="none" name="música · hueco 86–149 s (TEMPORAL: ep1-cierre_v1)">
       <Audio src={staticFile(HUECO.pista)} trimBefore={HUECO.trimBefore}
         volume={(fl) => {
           const f = fl + HUECO.desde;
