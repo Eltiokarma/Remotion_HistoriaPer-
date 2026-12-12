@@ -386,13 +386,13 @@ const Camino: React.FC<{ f: number; final?: boolean }> = ({ f, final }) => {
   const k = final ? 1 : tramo(f, BQ.plata, 40, 'pesado');
   const kLados = SUBE_LADOS.map((_, i) => (final ? 1 : tramo(f, BQ.plata + 4 + 4 * i, 22, 'pesado')));
   const kDesvio = final ? tramo(f, BQ.alguien, 20, 'ligero') : 0;
-  const ancho = final ? mix(22, 10, tramo(f, BQ.quedaba, 22, 'natural')) : 22;
+  const ancho = final ? mix(22, 8, tramo(f, BQ.quedaba, 22, 'natural')) : 22;
   return (
     <g>
       <FondoProvincias />
       {PROV.map((p, i) => <path key={i} d={contornoProv(p.c, i)} fill="none" stroke={TINTA.sombra} strokeWidth={7} strokeDasharray="22 14" strokeLinecap="round" />)}
       {SUBE_LADOS.map((d, i) => <Cinta key={i} d={d} k={kLados[i]} ancho={12} punta={kLados[i] < 0.999} />)}
-      <Cinta d={DESVIO} k={kDesvio} ancho={10} />
+      <Cinta d={DESVIO} k={kDesvio} ancho={14} />
       {final ? (
         <g>
           <Cinta d={SUBE} a={0} k={PARTE + 0.002} ancho={22} punta={false} />
@@ -526,8 +526,8 @@ export const PlanosB3B4: React.FC<{ f: number }> = ({ f }) => {
 export const SonidoB3B4: React.FC = () => (
   <>
     <Sfx nombre="golpe" en={(BQ.castigaba + 6) / FPS} fps={FPS} volumen={0.22} />
-    <Sfx nombre="monedas" en={(CAE8[0] + DURA_CAE8) / FPS} fps={FPS} volumen={0.28} dura={1.4} />
+    <Sfx nombre="monedas" en={(CAE8[0] + DURA_CAE8) / FPS} fps={FPS} volumen={0.16} dura={1.4} />
     <Sfx nombre="higgsfield/17-monedas-bolsa-b" en={(BQ.cobraba + 4) / FPS} fps={FPS} volumen={0.18} dura={0.8} />
-    <Sfx nombre="higgsfield/36-pluma-a" en={BQ.anotada / FPS} fps={FPS} volumen={0.25} dura={2.0} />
+    <Sfx nombre="higgsfield/36-pluma-a" en={BQ.anotada / FPS} fps={FPS} volumen={0.1} dura={2.0} />
   </>
 );
