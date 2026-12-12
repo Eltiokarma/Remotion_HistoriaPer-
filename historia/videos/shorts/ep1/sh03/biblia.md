@@ -185,3 +185,24 @@ V1: el gancho sobre Cañete y la escena sostenida en el libro del corregidor; vi
   - **Corrupción:** no se le conoce ninguna fuera de comprar el cargo, que era legal porque lo vendía la Corona (p. 71).
     «Muy corrupto» no entra.
   - **Duración del short:** unos 2:25–2:29 sin la frase de Acapulco y unos 2:30–2:34 con ella.
+- 2026-12-12 · **El artículo de TEMPUS** (Universidad de Antioquia,
+  https://revistas.udea.edu.co/index.php/tempus/article/download/329711/20786075/135152). **Leído por otra sesión, citas
+  textuales;** esta sesión no puede abrirlo. Faltan el autor y el título exactos.
+  - **El nombre completo:** «Francisco José Núñez de Villavicencio y Sandier» (p. 59). En la voz va «Francisco Núñez de
+    Villavicencio»; Quiroz escribe «Francisco de Villavicencio» (p. 71, n. 25).
+  - **Su fortuna:** «Sus caudales procedían, por rama materna, de comerciantes de origen flamenco asentados en Sevilla, lo cual
+    supuso una buena fuente de crédito para conseguir ambos nombramientos» (p. 59).
+  - **El título comprado:** «en 1668 consiguió por esta vía el título de conde de Cañete de Pinar» (p. 59); «por esta vía» es
+    la compra.
+  - **El precio:** «a modo de donativo, 250.000 pesos a cambio de ser nombrado virrey del Perú» (p. 59).
+  - **La muerte:** «Mientras Núñez de Villavicencio permanecía en Acapulco para embarcar en la Armada del Mar del Sur rumbo al
+    Callao, cayó enfermo y falleció el 20 de abril de 1697» (p. 59). No dice la enfermedad.
+  - **El sillón:** «nunca ocupó el asiento virreinal» (p. 78).
+  - **Resueltos:** el [VERIFICAR] del lugar y el día de la muerte (Acapulco, 20 de abril de 1697) y el del 1696 de la ficha
+    del AGI (1697 manda).
+  - **Sigue abierto:**
+    - **[VERIFICAR]** el año del título: 1668 según TEMPUS, 1688 según un resumen de Wikipedia; no va en la voz.
+    - El rubro del comerciante: **no está documentado** en Quiroz, Seminario, la biblia ni TEMPUS. La voz no lo dice; dice de
+      dónde venía su fortuna.
+  - **El remate final y su duración** están en `v3/guion_resto.md` §10. El short dura unos 2:42–2:46 (estimado). Pasa los
+    2:30 aprobados, y hay recortes propuestos en §10.7.

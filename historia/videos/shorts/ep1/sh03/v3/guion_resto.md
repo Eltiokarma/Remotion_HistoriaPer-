@@ -396,3 +396,114 @@ pagó: doscientos cincuenta mil pesos por ese sillón.»
 
 Respecto de la versión anterior, salen C2 (−1,2 s) y el silencio antes del golpe (−1,1 s neto). Entran el remate nuevo y la
 pregunta por la corrupción (+11 s).
+
+## 10. El remate con el artículo de TEMPUS (2026-12-12)
+
+**Fuente.** El artículo es de *TEMPUS. Revista en Historia General* (Universidad de Antioquia):
+https://revistas.udea.edu.co/index.php/tempus/article/download/329711/20786075/135152
+- **Leído por otra sesión, citas textuales.** Esta sesión no puede abrir el servidor.
+- El autor y el título exactos del artículo quedan por anotar en la biblia.
+
+Karma: «Conforme, tienes que pasarle eso. Y también decir comerciante de qué era.» Esta sección manda sobre §9.1 y §9.4 a §9.6
+donde choquen.
+
+### 10.1 El texto final del remate
+
+> ¿Y el comerciante que compró el virreinato? Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su
+> madre, comerciantes de Flandes asentados en Sevilla. Antes ya había comprado un título de noble: conde de Cañete. Pero nunca se
+> sentó en el sillón. Murió en el viaje, antes de llegar a Lima: cayó enfermo en Acapulco, en México, mientras esperaba el barco
+> al Perú. *(pausa de 0,8 s)* ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. Lo único seguro es lo
+> que pagó, y el nombre que le dieron: donativo, como si fuera un regalo al rey. Un regalo de doscientos cincuenta mil pesos, a
+> cambio de ese sillón.
+
+En pantalla: «Francisco Núñez de Villavicencio, conde de Cañete» y «Acapulco · 20 de abril de 1697».
+
+### 10.2 Cada frase, con su fuente
+
+| Frase | Fuente | Nota |
+|---|---|---|
+| «Se llamaba Francisco Núñez de Villavicencio» | TEMPUS p. 59: «Francisco José Núñez de Villavicencio y Sandier». Quiroz (p. 71, n. 25) lo llama «Francisco de Villavicencio» | **Forma corta para la voz:** nombre y primer apellido completo. Es fiel a las dos fuentes y no suena a otro Villavicencio. El nombre completo va en la biblia |
+| «Su fortuna venía de la familia de su madre, comerciantes de Flandes asentados en Sevilla» | TEMPUS p. 59: «Sus caudales procedían, por rama materna, de comerciantes de origen flamenco asentados en Sevilla, lo cual supuso una buena fuente de crédito para conseguir ambos nombramientos» | Responde «comerciante de qué» con lo que hay (10.3). «De Flandes» en lugar de «flamencos»: quien llega de TikTok oye «flamenco» como el baile |
+| «Antes ya había comprado un título de noble: conde de Cañete» | TEMPUS p. 59: «en 1668 consiguió por esta vía el título de conde de Cañete de Pinar»; «por esta vía» es la compra | El año no va en la voz. Hay un [VERIFICAR] sobre el año (10.4) |
+| «Pero nunca se sentó en el sillón» | TEMPUS p. 78: «nunca ocupó el asiento virreinal»; Q p. 71, n. 25 | El «pero» corrige lo que se espera: compró dos cosas y no usó la segunda |
+| «Murió en el viaje, antes de llegar a Lima: cayó enfermo en Acapulco, en México, mientras esperaba el barco al Perú» | TEMPUS p. 59: «Mientras Núñez de Villavicencio permanecía en Acapulco para embarcar en la Armada del Mar del Sur rumbo al Callao, cayó enfermo y falleció el 20 de abril de 1697»; Q p. 71, n. 25 | **Queda resuelto el [VERIFICAR] de la muerte.** No se dice la enfermedad, porque no la nombra ninguna fuente. El año 1697 va en el rótulo y no en la voz (10.5) |
+| «¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo» | §9.5 | Sin cambios |
+| «…el nombre que le dieron: donativo, como si fuera un regalo al rey. Un regalo de doscientos cincuenta mil pesos, a cambio de ese sillón» | TEMPUS p. 59: ofreció a la Corona, «a modo de donativo, 250.000 pesos a cambio de ser nombrado virrey del Perú» | Es el giro irónico. La palabra técnica *donativo* entra presentada («como si fuera un regalo al rey»), y la frase siguiente la desmiente con la cifra y el «a cambio» de la fuente. Cierra en «sillón» |
+
+### 10.3 Comerciante de qué: lo que se encontró
+
+- **Quiroz** (p. 71, n. 25) solo dice «El comerciante Francisco de Villavicencio». No dice el rubro.
+- **Seminario 2016** no lo menciona: se buscó «Villavicencio», «Cañete», «flamenco» y «Flandes».
+- **La biblia** solo trae «un comerciante».
+- **TEMPUS** (p. 59) dice de dónde venía su fortuna, la rama materna de comerciantes flamencos de Sevilla, pero no qué comerciaba.
+
+**No está documentado el rubro, y la voz no lo inventa.** La frase dice de dónde venía su plata, que es lo que sí se sabe. Tampoco
+contradice a Quiroz: la apertura sigue diciendo «Un comerciante paga…», y el remate explica de qué familia de comerciantes venía.
+
+**Dónde va: en el remate y no en la apertura.** La apertura ya es larga, y la frase pertenece a la pregunta «¿Y el comerciante…?»,
+que es donde el espectador quiere saber quién era.
+
+### 10.4 Taller y Escribano
+
+**Taller:**
+- **Ángulo del remate:** un hombre que compraba lo que quería ser. Compró primero el título de noble y después el cargo, y no
+  alcanzó a usar el segundo. Es la misma cadena del short, la del cargo comprado, aplicada a la persona.
+- **Enumeración con rumbo:** el dinero de la madre, después el título comprado, después el cargo comprado, y al final el sillón
+  vacío.
+- **Retorno con cambio:** «regalo» se dice dos veces. La primera es el nombre oficial; la segunda, con la cifra al lado, es ironía.
+  Y la cifra del cierre es la de la primera frase del short.
+- **Prueba del cierre tapado:** sin «a cambio de ese sillón», la frase del regalo queda sin desmentir. El cierre está ganado.
+
+**Escribano:**
+
+| # | Propuesta del coordinador | Queda | Porqué |
+|---|---|---|---|
+| T1 | «Antes ya había comprado su título: conde de Cañete.» | «…un título de noble: conde de Cañete.» | Ley 4: *título* solo puede oírse como título de estudios; «de noble» lo presenta |
+| T2 | «Y nunca se sentó en el sillón: mientras esperaba en Acapulco el barco al Perú, cayó enfermo y murió.» | «Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima: cayó enfermo en Acapulco, en México, mientras esperaba el barco al Perú.» | Conserva la frase aprobada de Karma, «Murió en el viaje, antes de llegar a Lima», y la explica después de los dos puntos. «En México» ubica Acapulco. Separar el sillón de la muerte deja que «sillón» cierre su propia oración, porque el sillón vuelve al final. 21 palabras |
+| T3 | «donativo» | «el nombre que le dieron: donativo, como si fuera un regalo al rey» | Ley 4: la palabra técnica entra presentada |
+| T4 | — | «Su fortuna venía de la familia de su madre…» | «Caudales» y «rama materna» se dicen con palabras de todos los días |
+
+**Largo de las frases:** 7 · 6 · 15 · 11 · 7 · 21 | 2 · 12 · 21 · 12. Ninguna pasa de 25 palabras.
+
+**[VERIFICAR], fuera de la voz:** el año del título.
+- TEMPUS da 1668, según la cita de la otra sesión.
+- Un resumen de buscador de Wikipedia («Condado de Cañete del Pinar») da 1688.
+- No afecta a la voz, que no dice el año.
+
+### 10.5 Cifras
+
+El tope del canal es de 6 nombres y cifras nuevos por minuto.
+- En el último minuto del short ya entran 1812, Francisco Núñez de Villavicencio, Acapulco y Sevilla. Los 250 000 se repiten,
+  no son nuevos.
+- Por eso 1697 va en el rótulo y no en la voz.
+- 1668 no va en ninguna parte hasta resolver el [VERIFICAR].
+
+### 10.6 Marcas (audiovision)
+
+| Dónde | Marca | Por qué |
+|---|---|---|
+| «Pero nunca se sentó» | `[serious]` | Es el giro del remate; el tono baja sin dramatizar |
+| La muerte | `{SFX: ninguno}`, rótulo con lugar y fecha | Por respeto. El rótulo lleva la fecha para que la voz no cargue otra cifra |
+| «regalo al rey» → «Un regalo de…» | `{MÚSICA: se queda en una nota bajo «regalo»}` | La música no acompaña la ironía con un gesto cómico, porque delataría el chiste (audiovision-2, BF36). La nota quieta deja que la cifra lo diga |
+| «sillón» | `{MÚSICA: cierra con cadencia}` | Cierre en la última palabra (BF32) |
+
+### 10.7 Duración nueva (estimada, sin voz)
+
+| Tramo | Duración |
+|---|---|
+| Resto | 105,4 s por sílabas, × 1,02 = **unos 107,5 s** |
+| Apertura | 54–58 s |
+| **Short entero** | **unos 162–166 s (2:42 a 2:46)** |
+
+**Pasa en unos 12 a 16 s los 2:30 que aprobó Karma.** Las frases nuevas del remate suman unos 12 s. No recorté nada, porque
+Karma pidió agregar estos datos.
+
+Si hay que volver a 2:30, propongo estos recortes, sin tocar el golpe ni el cierre:
+
+| Recorte | Ahorro |
+|---|---|
+| «Su fortuna venía de la familia de su madre…» | unos 5,3 s |
+| «Ese recuento se llamaba revisita…» (§6) | unos 4,8 s |
+| La glosa de los criollos | unos 2,5 s |
+| «en México» | unos 0,5 s |
+| «más de cien años después del conde de Cañete» | unos 1,5 s |
