@@ -78,7 +78,9 @@ export const mapaPiezas = (ps: Pieza[], f: (p: P) => P): Pieza[] => ps.map((pz) 
 
 /* ───────────────────────── rig ───────────────────────── */
 
-export type TipoMano = 'abierta' | 'agarra' | 'relajada' | 'cuenco' | 'oculta';
+/** `sostiene` (nueva, 3.ª vuelta): la mano que sujeta un objeto plano por el canto, con los dedos DETRÁS (la masa va antes del
+ * objeto) y el pulgar delante, sobre la tapa (la última pieza, encima). Es la del cura con el breviario. */
+export type TipoMano = 'abierta' | 'agarra' | 'relajada' | 'cuenco' | 'oculta' | 'sostiene';
 /**
  * Ángulos de pantalla del brazo y del antebrazo, giro de la mano, `escorzo` (0–1: el antebrazo que viene hacia la cámara se
  * acorta) y tipo de mano. `tipo2` y `cruce` los pone `mezclaRig`: durante el cruce se ven las dos manos, `tipo` con opacidad
@@ -169,6 +171,17 @@ export const mano = (nombre: string, w: P, a: number, lado: 1 | -1, tipo: TipoMa
     piezas.push({ nombre: `${nombre}-pulgar`, valor: 'luz', formas: [cap(L(6, 15), 8, L(34, 17), 7.2)] });
     return piezas;
   }
+  if (tipo === 'sostiene') {
+    // dorso de la mano visto de canto: palma y dedos juntos en una masa recta y redondeada (los dedos se esconden detrás del
+    // objeto), dos líneas cortas de nudillos, y el pulgar extendido por delante, casi paralelo a los dedos (sujeta, no aprieta)
+    piezas.push({
+      nombre: `${nombre}-dedos`, valor: 'luz',
+      formas: [forma([L(-2, -15), L(22, -18), L(46, -17), L(62, -12), L(70, -2), L(68, 8), L(58, 14), L(36, 17), L(14, 17), L(-2, 15)])],
+      lineas: [linea([L(36, -14), L(39, -4)], { ancho: 0.65 }), linea([L(48, -13), L(51, -3)], { ancho: 0.65 })],
+    });
+    piezas.push({ nombre: `${nombre}-pulgar`, valor: 'luz', formas: [cap(L(10, 13), 8.4, L(30, 21), 7.4), cap(L(30, 21), 7.4, L(50, 22), 6.4)] });
+    return piezas;
+  }
   if (tipo === 'relajada') {
     // mano relajada en «manopla»: palma y dedos juntos en una masa que se curva, con las separaciones de los dedos en la punta
     // y el pulgar suelto a lo largo. Se lee como mano a 360 px (cuatro cápsulas paralelas se leían como garra).
@@ -218,13 +231,26 @@ const CABEZA: Record<Vista, Nodo[]> = {
 };
 
 /** Nodos del contorno de la cabeza ya colocados en el centro `c` (las esquinas siguen siendo esquinas). */
-export const cabezaNodos = (v: Vista, c: P): Nodo[] => CABEZA[v].map((n) => (Array.isArray(n) ? suma(c, n) : esq(suma(c, n.p))));
+export const cabezaNodos = (v: Vista, c: P, ancho = 1, quijada = 1): Nodo[] => {
+  // `ancho` escala la cabeza en x; `quijada` solo la parte de abajo (y > 10): cara más ancha o más afilada
+  const k = ([x, y]: P): P => suma(c, [x * ancho * (y > 10 ? 1 + (quijada - 1) * Math.min(1, (y - 10) / 40) : 1), y]);
+  return CABEZA[v].map((n) => (Array.isArray(n) ? k(n) : esq(k(n.p))));
+};
 
 /** Centro de la cabeza en coordenadas de la figura, por vista. */
 export const CENTRO_CABEZA: Record<Vista, P> = { tres: [6, -92], frente: [0, -92], perfil: [2, -92] };
 
-export const cara = (c: P, k: Cara, vista: Vista, arrugas = false): Linea[] => {
+/**
+ * Rasgos que distinguen a una persona de otra con la misma expresión (opcionales; sin ellos, la cara de siempre).
+ * `nariz` −1…1 (corta → larga), `ojos` separación extra en u, `boca` ancho extra en u, `edad` 18–55: desde 32 los surcos de la
+ * nariz a la boca, desde 44 las patas de gallo y una arruga de frente (si la frente no la tapa el chullo: `frente` = false).
+ */
+export type Rasgos = { nariz?: number; ojos?: number; boca?: number; edad?: number; frente?: boolean };
+
+export const cara = (c: P, k: Cara, vista: Vista, arrugas = false, rs: Rasgos = {}): Linea[] => {
   const out: Linea[] = [];
+  const nz = rs.nariz ?? 0, dOjo = rs.ojos ?? 0, dBoca = rs.boca ?? 0, edad = rs.edad ?? 0;
+  const surcos = edad >= 32, patas = edad >= 44, frenteL = edad >= 44 && rs.frente !== false;
   const ceja = (o: P, s: number, largoEx = 13) => {
     const yIn = o[1] - 16 + k.cejaIn, yEx = o[1] - 16 + k.cejaEx;
     const xIn = o[0] - s * 5, xEx = o[0] + s * largoEx;
@@ -250,20 +276,26 @@ export const cara = (c: P, k: Cara, vista: Vista, arrugas = false): Linea[] => {
   };
   if (vista === 'tres') {
     const F = suma(c, [14, 6]);
-    [suma(F, [-18, -4]), suma(F, [16, -4])].forEach((o, i) => { ojo(o, i === 0 ? 5.4 : 4.8); ceja(o, i === 0 ? -1 : 1); });
+    [suma(F, [-18 - dOjo, -4]), suma(F, [16 + dOjo * 0.6, -4])].forEach((o, i) => { ojo(o, i === 0 ? 5.4 : 4.8); ceja(o, i === 0 ? -1 : 1); });
     if (k.ceño > 0.02) out.push(linea([[F[0] - 2, F[1] - 22], [F[0] - 1, F[1] - 13]], { ancho: 0.7 }));
-    out.push(linea([[F[0] + 5, F[1] - 2], [F[0] + 13, F[1] + 13], [F[0] + 5, F[1] + 16]], { ancho: 0.9 }));
-    boca(suma(F, [2, 31]), 12);
+    out.push(linea([[F[0] + 5, F[1] - 2], [F[0] + 13 + nz * 2, F[1] + 13 + nz * 3], [F[0] + 5, F[1] + 16 + nz * 3]], { ancho: 0.9 }));
+    boca(suma(F, [2, 31 + nz]), 12 + dBoca);
+    if (surcos) out.push(linea([suma(F, [-10, 14]), suma(F, [-13, 24])], { ancho: 0.55 }), linea([suma(F, [16, 15]), suma(F, [18, 25])], { ancho: 0.55 }));
+    if (patas) out.push(linea([suma(F, [-28, -6]), suma(F, [-33, -8])], { ancho: 0.5 }), linea([suma(F, [-28, 0]), suma(F, [-33, 2])], { ancho: 0.5 }));
+    if (frenteL) out.push(linea([suma(F, [-22, -28]), suma(F, [-4, -30]), suma(F, [14, -28])], { ancho: 0.5 }));
     if (arrugas) {
       out.push(linea([suma(F, [-26, -30]), suma(F, [-6, -33]), suma(F, [14, -30])], { ancho: 0.6 }));
       out.push(linea([suma(F, [-12, 22]), suma(F, [-14, 30])], { ancho: 0.6 }), linea([suma(F, [16, 22]), suma(F, [18, 30])], { ancho: 0.6 }));
     }
   } else if (vista === 'frente') {
     const F = suma(c, [0, 6]);
-    [suma(F, [-17, -4]), suma(F, [17, -4])].forEach((o, i) => { ojo(o, 5.1); ceja(o, i === 0 ? -1 : 1, 11); });
+    [suma(F, [-17 - dOjo, -4]), suma(F, [17 + dOjo, -4])].forEach((o, i) => { ojo(o, 5.1); ceja(o, i === 0 ? -1 : 1, 11); });
     if (k.ceño > 0.02) out.push(linea([[F[0], F[1] - 22], [F[0], F[1] - 13]], { ancho: 0.7 }));
-    out.push(linea([[F[0] + 1, F[1] + 1], [F[0] + 4, F[1] + 13], [F[0] - 3, F[1] + 15]], { ancho: 0.9 }));
-    boca(suma(F, [0, 30]), 11);
+    out.push(linea([[F[0] + 1, F[1] + 1], [F[0] + 4 + nz, F[1] + 13 + nz * 3], [F[0] - 3, F[1] + 15 + nz * 3]], { ancho: 0.9 }));
+    boca(suma(F, [0, 30 + nz]), 11 + dBoca);
+    if (surcos) out.push(linea([suma(F, [-11, 14]), suma(F, [-15, 25])], { ancho: 0.55 }), linea([suma(F, [11, 14]), suma(F, [15, 25])], { ancho: 0.55 }));
+    if (patas) out.push(...[-1, 1].flatMap((q) => [linea([suma(F, [q * 27, -7]), suma(F, [q * 32, -9])], { ancho: 0.5 }), linea([suma(F, [q * 27, -1]), suma(F, [q * 32, 1])], { ancho: 0.5 })]));
+    if (frenteL) out.push(linea([suma(F, [-16, -30]), suma(F, [0, -32]), suma(F, [16, -30])], { ancho: 0.5 }));
     if (arrugas) {
       out.push(linea([suma(F, [-18, -32]), suma(F, [0, -35]), suma(F, [18, -32])], { ancho: 0.6 }));
       out.push(linea([suma(F, [-15, 20]), suma(F, [-17, 30])], { ancho: 0.6 }), linea([suma(F, [15, 20]), suma(F, [17, 30])], { ancho: 0.6 }));
@@ -389,87 +421,135 @@ export const sombrero = (H0: P, t: Sombrero, vista: Vista): Pieza[] => {
 };
 
 /**
- * CHULLO (decisión de Karma; su fecha en 1690–1720 es [VERIFICAR], ver README). Forma de la referencia: copa redondeada que
- * cubre la cabeza, orejeras triangulares, borde ribeteado, pompón arriba y dos trenzas con borla que cuelgan de las orejeras.
- * El tejido de cuadros concéntricos se traduce a UNA fila de rombos de tinta con su centro claro (se lee a 360 px); el único
- * acento de color es el ribete en ocre. `vaiven` (grados) mece las trenzas.
+ * Opciones del chullo (todas opcionales; sin ellas sale el chullo de la fila).
+ * `cerca`: la vista cercana (cabeza y hombros): la franja lleva rombos anidados como el tejido de la referencia y una segunda
+ * fila de rombos en la copa. `franja`: el motivo tejido de la franja lejana (0 = zigzag, 1 = rombos chicos, 2 = dos rayas con
+ * puntos), para que cada tributario tenga el suyo. `trenza`: largo de las trenzas (1 = normal). `alto`: cuánto sube la copa.
+ */
+export type OpcionesChullo = { cerca?: boolean; franja?: 0 | 1 | 2; trenza?: number; alto?: number };
+
+/**
+ * CHULLO (decisión de Karma; su fecha en 1690–1720 es [VERIFICAR], ver README). Tercera versión (2026-12-12, pedido de Karma:
+ * «parece casco o corona a tamaño de celular»). Lo que hace que se lea como GORRO TEJIDO y no como casco:
+ * - copa blanda que se ajusta a la cabeza (6–10 u por encima del cráneo, no una cúpula rígida) y un borde que BAJA hasta las
+ *   cejas;
+ * - copa y orejeras son UNA sola pieza: las orejeras salen de la copa y bajan sobre las orejas hasta la quijada (antes eran
+ *   triángulos sueltos con marco ocre: leían como carrilleras de casco);
+ * - sin banda ocre (el borde ocre sobre el fondo ocre dibujaba un ala); el ribete es una línea doble de tinta con puntadas;
+ * - el motivo es UNA franja tejida simple (zigzag); los rombos anidados quedan para la vista cercana (`cerca`);
+ * - pompón chico y lanudo (borde festoneado), no una esfera con brillo (leía como joya de corona).
  * `atras` va antes de la cabeza (la orejera y la trenza del lado lejano); `adelante`, después del pelo.
  */
-export const chullo = (H0: P, vista: Vista, vaiven: number): { atras: Pieza[]; adelante: Pieza[] } => {
+export const chullo = (H0: P, vista: Vista, vaiven: number, op: OpcionesChullo = {}): { atras: Pieza[]; adelante: Pieza[] } => {
   const R = desde(H0);
   const r1 = (p: P) => R([p])[0];
-  type Orejera = { a: P; b: P; punta: P };
-  let copa: P[], banda: { arriba: P[]; abajo: P[] }, oreLejos: Orejera | null, oreCerca: Orejera[], rombos: P[], pompon: P, esc = 1;
+  const kt = op.trenza ?? 1, alto = op.alto ?? 0;
+  // contorno de la pieza (copa + orejeras) relativo al centro de la cabeza; `borde` = la línea de abajo (frente y orejeras),
+  // de un extremo de orejera al otro, sobre la que van el ribete y las trenzas; `puntas` = dónde cuelgan las trenzas
+  let copa: Nodo[], borde: P[], puntas: P[], franja: { y: (x: number) => number; x0: number; x1: number }, pompon: P;
+  let lejos: { nodos: Nodo[]; punta: P } | null = null;
+  const up = (y: number) => y - alto;
   if (vista === 'frente') {
-    copa = [[-54, -20], [-56, -48], [-40, -72], [0, -80], [40, -72], [56, -48], [54, -20]];
-    banda = { arriba: [[-54, -30], [-28, -38], [0, -40], [28, -38], [54, -30]], abajo: [[54, -18], [28, -26], [0, -28], [-28, -26], [-54, -18]] };
-    oreLejos = null;
-    oreCerca = [{ a: [-56, -22], b: [-38, -24], punta: [-50, 30] }, { a: [38, -24], b: [56, -22], punta: [50, 30] }];
-    rombos = [[-36, -52], [-12, -58], [12, -58], [36, -52]];
-    pompon = [0, -84];
+    // las orejeras dejan ver la mejilla: su borde interior va por x ±44 (el contorno de la cara está en ±48)
+    borde = [[-48, 36], [-45, 12], [-43, -10], [-24, -23], [0, -26], [24, -23], [43, -10], [45, 12], [48, 36]];
+    copa = [esq([-48, 36]), [-56, 14], [-57, -18], [-55, -44], [-42, up(-68)], [-20, up(-81)], [0, up(-84)], [20, up(-81)], [42, up(-68)],
+      [55, -44], [57, -18], [56, 14], esq([48, 36]), [45, 12], [43, -10], [24, -23], [0, -26], [-24, -23], [-43, -10], [-45, 12]];
+    puntas = [[-48, 36], [48, 36]];
+    franja = { y: (x) => -46 + Math.abs(x) * 0.08, x0: -56, x1: 56 };
+    pompon = [0, up(-92)];
   } else if (vista === 'perfil') {
-    copa = [[-54, -14], [-56, -46], [-36, -72], [4, -80], [38, -66], [48, -40], [46, -30]];
-    banda = { arriba: [[-54, -24], [-20, -34], [20, -40], [47, -38]], abajo: [[46, -26], [18, -28], [-20, -22], [-54, -12]] };
-    oreLejos = null;
-    oreCerca = [{ a: [-34, -24], b: [-4, -28], punta: [-16, 34] }];
-    rombos = [[-30, -50], [-4, -58], [22, -56]];
-    pompon = [-4, -84];
+    borde = [[-14, 40], [-2, 12], [4, -16], [24, -26], [47, -30]];
+    copa = [esq([-14, 40]), [-32, 16], [-52, 0], [-60, -24], [-56, -50], [-38, up(-74)], [-4, up(-88)], [28, up(-80)], [46, -56], [49, -40],
+      esq([47, -30]), [24, -26], [4, -16], [-2, 12]];
+    puntas = [[-14, 40]];
+    franja = { y: (x) => -46 + x * 0.06, x0: -58, x1: 48 };
+    pompon = [-6, up(-93)];
   } else {
-    copa = [[-54, -16], [-56, -46], [-36, -72], [6, -80], [42, -68], [54, -42], [52, -26]];
-    banda = { arriba: [[-54, -26], [-22, -36], [14, -42], [53, -36]], abajo: [[52, -24], [14, -30], [-22, -24], [-54, -14]] };
-    oreLejos = { a: [40, -30], b: [54, -28], punta: [52, 22] };
-    oreCerca = [{ a: [-50, -18], b: [-22, -24], punta: [-38, 32] }];
-    rombos = [[-38, -50], [-14, -58], [12, -60], [36, -54]];
-    pompon = [4, -84];
-    esc = 1;
+    // tres cuartos (mira a +x): la orejera cercana cubre la oreja (-30, 10); la lejana asoma detrás de la mejilla
+    // el borde interior de la orejera cercana va por detrás del ojo (x −24), justo delante de la oreja (−30, 10)
+    borde = [[-38, 38], [-26, 14], [-22, -12], [-2, -25], [26, -28], [52, -24]];
+    copa = [esq([-38, 38]), [-50, 16], [-57, -10], [-58, -40], [-42, up(-68)], [-8, up(-83)], [24, up(-79)], [46, up(-60)], [54, -40],
+      esq([52, -24]), [26, -28], [-2, -25], [-22, -12], [-26, 14]];
+    puntas = [[-38, 38]];
+    lejos = { nodos: [esq([44, -30]), [56, -22], [58, 4], esq([56, 30]), [48, 8], [46, -12]], punta: [56, 30] };
+    franja = { y: (x) => -46 + Math.abs(x - 4) * 0.07, x0: -58, x1: 54 };
+    pompon = [2, up(-92)];
   }
-  void esc;
-  // orejera: triángulo de luz con su ribete en ocre (forma exterior ocre, interior luz) y un rombo
-  const orejera = (o: Orejera, nombre: string): Pieza[] => {
-    const a = r1(o.a), b = r1(o.b), pt = r1(o.punta);
-    const ext = forma([esq(a), esq(b), mezcla(b, pt, 0.55), esq(pt), mezcla(a, pt, 0.55)]);
-    const cen: P = [(a[0] + b[0] + pt[0]) / 3, (a[1] + b[1] + pt[1]) / 3 + 2];
-    const enc = (p: P, k: number): P => mezcla(p, cen, k);
-    const int = forma([esq(enc(a, 0.3)), esq(enc(b, 0.3)), esq(enc(pt, 0.3))]);
-    const rb = suma(cen, [0, -2]);
-    return [
-      { nombre: `${nombre}-ribete`, valor: 'ocre', formas: [ext] },
-      { nombre: `${nombre}`, valor: 'luz', formas: [int], sinContorno: true,
-        lineas: [{ segs: forma([esq([rb[0], rb[1] - 7]), esq([rb[0] + 5, rb[1]]), esq([rb[0], rb[1] + 7]), esq([rb[0] - 5, rb[1]])]), cerrado: true, lleno: 'tinta', ancho: 0 }] },
-    ];
-  };
-  // trenza: cordón de tinta de la punta de la orejera hacia abajo, y la borla
-  const trenza = (o: Orejera, nombre: string, s: number): Pieza[] => {
-    const pt = r1(o.punta);
+  const ext = (nodos: Nodo[]) => forma(nodos.map((n) => (Array.isArray(n) ? r1(n) : esq(r1(n.p)))));
+
+  // trenza: cordón trenzado de la punta de la orejera hacia abajo y la borla; `s` mece al revés en cada lado
+  const trenza = (pt0: P, nombre: string, s: number): Pieza[] => {
+    const pt = r1(pt0);
     const g = 90 + vaiven * s;
-    const m = pol(pt, 34, g + 4 * s), f = pol(m, 34, g - 2 * s);
-    const lados = [-1, 1].map((q) => pol(f, 9, g + 90 * q));
+    const m = pol(pt, 32 * kt, g + 4 * s), f = pol(m, 32 * kt, g - 3 * s);
     const fin = pol(f, 30, g);
+    const lados = [-1, 1].map((q) => pol(f, 9, g + 90 * q));
     return [
-      { nombre: `${nombre}-trenza`, valor: 'tinta', formas: [cap(pt, 3.6, m, 3.4), cap(m, 3.4, f, 3.2)],
-        lineas: [0.25, 0.5, 0.75].map((t) => { const q = mezcla(pt, f, t); return linea([pol(q, 3, g + 140), pol(q, 3, g - 40)], { color: 'luz', ancho: 0.5 }); }) },
-      { nombre: `${nombre}-borla`, valor: 'tinta', formas: [forma([pol(f, 5, g + 90), esq(pol(lados[1], 14, g)), pol(fin, 6, g + 90), pol(fin, 6, g - 90), esq(pol(lados[0], 14, g)), pol(f, 5, g - 90)])],
-        lineas: [-1, 0, 1].map((q) => linea([pol(pol(f, 10, g), 3 * q, g + 90), pol(pol(fin, -3, g), 6 * q, g + 90)], { color: 'luz', ancho: 0.5 })) },
+      { nombre: `${nombre}-trenza`, valor: 'tinta', formas: [cap(pt, 4, m, 3.6), cap(m, 3.6, f, 3.4)],
+        lineas: [0.2, 0.4, 0.6, 0.8].map((t) => { const q = mezcla(pt, f, t); return linea([pol(q, 3.2, g + 140), pol(q, 3.2, g - 40)], { color: 'luz', ancho: 0.5 }); }) },
+      { nombre: `${nombre}-borla`, valor: 'tinta',
+        formas: [forma([pol(f, 4, g + 90), esq(pol(lados[1], 15, g)), pol(fin, 7, g + 90), pol(fin, 7, g - 90), esq(pol(lados[0], 15, g)), pol(f, 4, g - 90)])],
+        lineas: [-1, 0, 1].map((q) => linea([pol(pol(f, 11, g), 3 * q, g + 90), pol(pol(fin, -3, g), 6 * q, g + 90)], { color: 'luz', ancho: 0.5 })) },
     ];
   };
-  const atras: Pieza[] = oreLejos ? [...trenza(oreLejos, 'chullo-lejos', 1), ...orejera(oreLejos, 'chullo-orejera-lejos')] : [];
-  const p = pompon;
+
+  // motivos tejidos (líneas y rellenos dentro de la copa)
+  const L: Linea[] = [];
+  // de cerca, la franja sube 7 u: la raya de abajo no puede tocar el borde de la frente
+  const fy = (x: number) => franja.y(x) - (op.cerca ? 7 : 0);
+  const raya = (dy: number) => {
+    const xs = Array.from({ length: 9 }, (_, i) => franja.x0 + 4 + ((franja.x1 - franja.x0 - 8) * i) / 8);
+    return linea(R(xs.map((x) => [x, fy(x) + dy] as P)), { ancho: 0.7 });
+  };
+  const rombo = (c: P, w: number, h: number, v: Valor) => ({ segs: forma([esq([c[0], c[1] - h]), esq([c[0] + w, c[1]]), esq([c[0], c[1] + h]), esq([c[0] - w, c[1]])]), cerrado: true, lleno: v, ancho: 0 } as Linea);
+  if (op.cerca) {
+    // vista cercana: la franja ancha con rombos ANIDADOS (rombo de tinta, anillo de luz, centro de tinta), como el tejido de la ref
+    L.push(raya(-14), raya(13));
+    const n = vista === 'frente' ? 5 : 4;
+    for (let i = 0; i < n; i++) {
+      const x = franja.x0 + 12 + ((franja.x1 - franja.x0 - 24) * i) / (n - 1);
+      const c = r1([x, fy(x)]);
+      L.push(rombo(c, 10, 11, 'tinta'), rombo(c, 6, 6.6, 'luz'), rombo(c, 2.6, 2.9, 'tinta'));
+    }
+    // segunda fila, más arriba y más chica: medios rombos que siguen la curva de la copa
+    for (let i = 0; i < n - 1; i++) {
+      const x = franja.x0 + 12 + ((franja.x1 - franja.x0 - 24) * (i + 0.5)) / (n - 1);
+      const c = r1([x * 0.8, fy(x) - 24 - Math.abs(x) * 0.08]);
+      L.push(rombo(c, 6, 7, 'tinta'), rombo(c, 2.4, 2.8, 'luz'));
+    }
+  } else {
+    // franja tejida simple: dos rayas finas y, entre ellas, el motivo de cada uno
+    L.push(raya(-8), raya(8));
+    const m = op.franja ?? 0;
+    const n = 9;
+    const xs = Array.from({ length: n }, (_, i) => franja.x0 + 6 + ((franja.x1 - franja.x0 - 12) * i) / (n - 1));
+    if (m === 0) L.push(linea(R(xs.map((x, i) => [x, fy(x) + (i % 2 ? 4.5 : -4.5)] as P)), { ancho: 0.8 }));
+    else if (m === 1) xs.filter((_, i) => i % 2 === 1).forEach((x) => L.push(rombo(r1([x, fy(x)]), 4.5, 5, 'tinta')));
+    else xs.forEach((x) => L.push(punto(r1([x, fy(x)]), 2.2)));
+  }
+  // ribete de punto elástico, solo de cerca: puntadas cortas perpendiculares al borde (frente y orejeras), cada ~7 u. Una línea
+  // continua paralela al borde se leía como visera de casco (probado: 2.ª ronda), por eso no se dibuja.
+  if (op.cerca) {
+    for (let i = 0; i < borde.length - 1; i++) {
+      const a = borde[i], b = borde[i + 1];
+      const t = resta(b, a), l = Math.hypot(t[0], t[1]) || 1, nn: P = [t[1] / l, -t[0] / l]; // hacia adentro de la pieza
+      const n = Math.max(1, Math.round(l / 7));
+      for (let j = 0; j < n; j++) {
+        const q = mezcla(a, b, (j + 0.5) / n);
+        L.push(linea(R([suma(q, [nn[0] * 2.5, nn[1] * 2.5]), suma(q, [nn[0] * 8, nn[1] * 8])]), { ancho: 0.5 }));
+      }
+    }
+  }
+
+  // pompón lanudo: borde festoneado (12 lóbulos), en tinta
+  const pc = r1(pompon);
+  const lob = Array.from({ length: 14 }, (_, i) => pol(pc, i % 2 ? 7.5 : 11, (360 * i) / 14 - 90));
+
+  const atras: Pieza[] = lejos ? [...trenza(lejos.punta, 'chullo-lejos', 1), { nombre: 'chullo-orejera-lejos', valor: 'luz', formas: [ext(lejos.nodos)] }] : [];
   const adelante: Pieza[] = [
-    {
-      nombre: 'chullo-copa', valor: 'luz', formas: [forma(R(copa))],
-      lineas: rombos.flatMap((c) => {
-        const q = r1(c);
-        const rombo = (w: number, h: number) => forma([esq([q[0], q[1] - h]), esq([q[0] + w, q[1]]), esq([q[0], q[1] + h]), esq([q[0] - w, q[1]])]);
-        return [{ segs: rombo(9, 11), cerrado: true, lleno: 'tinta' as Valor, ancho: 0 }, { segs: rombo(3.6, 4.4), cerrado: true, lleno: 'luz' as Valor, ancho: 0 }];
-      }),
-    },
-    { nombre: 'chullo-ribete', valor: 'ocre', formas: [forma([...R(banda.arriba), ...R(banda.abajo)])] },
-    ...oreCerca.flatMap((o, i) => [...orejera(o, `chullo-orejera${i}`)]),
-    ...oreCerca.flatMap((o, i) => trenza(o, `chullo-cerca${i}`, i === 0 ? -1 : 1)),
-    {
-      nombre: 'chullo-pompon', valor: 'tinta', formas: [conExtremos(circulo(r1(p), 11))],
-      lineas: [-50, -90, -130].map((g) => linea([pol(r1(p), 3, g), pol(r1(p), 8, g)], { color: 'luz', ancho: 0.55 })),
-    },
+    { nombre: 'chullo-pompon', valor: 'tinta', formas: [forma(lob)] },
+    { nombre: 'chullo-copa', valor: 'luz', formas: [ext(copa)], lineas: L },
+    ...puntas.flatMap((pt, i) => trenza(pt, `chullo-cerca${i}`, i === 0 ? -1 : 1)),
   ];
   return { atras, adelante };
 };

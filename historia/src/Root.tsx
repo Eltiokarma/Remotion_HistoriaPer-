@@ -13,7 +13,7 @@ import { FOJAS_EP1 } from './shorts/ep1/registro';
 import { HojaEstilo } from './shorts/tinta/HojaEstilo';
 import { HojaPersonajes } from './shorts/animatic/sh03v3/personajes/HojaPersonajes';
 import { CuadroSh03Estilo, HojaEstilo2 } from './shorts/animatic/sh03v3/personajes2/HojaEstilo2';
-import { CuadroFila2, CuadroPaga2, Hojas2 } from './shorts/animatic/sh03v3/personajes2/Hojas2';
+import { CuadroChulloCerca2, CuadroFila2, CuadroPaga2, Hojas2 } from './shorts/animatic/sh03v3/personajes2/Hojas2';
 import { AnimaticShort } from './shorts/animatic/AnimaticShort';
 import { ANIMATICS } from './shorts/animatic/registro';
 import { duracionAnimatic } from './shorts/animatic/tipos';
@@ -89,6 +89,8 @@ export const RemotionRoot: React.FC = () => (
       <Still id="hoja-sh03-elenco-objetos" component={Hojas2} defaultProps={{ hoja: 'objetos' as const }} width={1080} height={2100} />
       <Still id="cuadro-sh03-paga-v2" component={CuadroPaga2} width={540} height={960} />
       <Still id="cuadro-sh03-fila" component={CuadroFila2} width={540} height={960} />
+      <Still id="cuadro-sh03-fila-rejilla" component={CuadroFila2} defaultProps={{ rejilla: true }} width={540} height={960} />
+      <Still id="cuadro-sh03-chullo-cerca" component={CuadroChulloCerca2} width={540} height={960} />
     </Folder>
     {/* todas las escenas reutilizables con datos de muestra, editables desde el panel de props */}
     <Folder name="catalogo">

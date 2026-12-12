@@ -10,8 +10,9 @@ import {
   ang, brazoFK, cap, cara, CADERA, CENTRO_CABEZA, chullo, circulo, conExtremos, desde, elipse, esq, forma, girar, linea, mano,
   mapa, mapaPiezas, mezcla, mezclaRig, orejaEncima, orejas, pelo, pol, punto, reloj, sombrero, suma, SUELO,
   type Brazo, type Cara, type Figura2, type Linea, type P, type Pelo, type Pieza, type Rig, type Seg, type Sombrero, type TipoMano,
-  type Valor, type Vista, cabezaNodos,
+  type Valor, type Vista, cabezaNodos, type OpcionesChullo, type Rasgos,
 } from './figura';
+import { azar } from '../../../../direction/azar';
 
 export type Tipo2 =
   | 'comerciante' | 'corregidor' | 'funcionario' | 'castelfuerte' | 'cura'
@@ -26,6 +27,17 @@ export type Opciones2 = {
   entero?: boolean;
   /** el cura sostiene el breviario */
   libro?: boolean;
+  /* ── 3.ª vuelta (todas opcionales; sin ellas, la figura de antes) ── */
+  /** el chullo: vista cercana con rombos (`cerca`), motivo de la franja, largo de trenzas, alto de la copa */
+  chullo?: OpcionesChullo;
+  /** rasgos de la persona: ancho de la cabeza y de la quijada, nariz, ojos, boca y edad aparente (18–55) */
+  rostro?: Rasgos & { ancho?: number; quijada?: number };
+  /** dónde va la chuspa del tributario: en la cadera con su tira (por defecto) o colgada de la mano de adelante */
+  chuspa?: 'cadera' | 'mano';
+  /** la yacolla: con dos listas finas (por defecto) o con una franja ancha en el borde */
+  yacolla?: 'listas' | 'franja';
+  /** mechones de pelo negro que asoman bajo el chullo */
+  peloBajo?: boolean;
 };
 
 type Cuello = 'golilla' | 'corbatin' | 'alzacuello' | 'ninguno';
@@ -209,7 +221,7 @@ export const figura2 = (tipo: Tipo2, r: Rig, o: Opciones2 = {}): Figura2 => {
 
   // ── pelo de atrás, orejera lejana del chullo
   const pel = pelo(H0, c.pelo, vista);
-  const chu = c.sombrero === 'chullo' ? chullo(H0, vista, r.vaiven ?? 0) : null;
+  const chu = c.sombrero === 'chullo' ? chullo(H0, vista, r.vaiven ?? 0, o.chullo) : null;
   if (pel.atras.length) cuerpo.push(...enCab([{ nombre: 'pelo-atras', valor: pel.valor, formas: [pel.atras] }]));
   if (chu) cuerpo.push(...enCab(chu.atras));
   cuerpo.push({ nombre: 'cuello', valor: 'luz', formas: [cap([2, -44], 20, [0, 2], 21)] });
@@ -270,17 +282,20 @@ export const figura2 = (tipo: Tipo2, r: Rig, o: Opciones2 = {}): Figura2 => {
   if (c.yacolla) cuerpo.push(...brazo('I', bI, 'arriba'), ...brazo('D', bD, 'arriba'));
   else if (atrasLado) cuerpo.push(...brazo('I', bI));
 
-  if (c.chuspa) {
-    // tira de la chuspa: del hombro de atrás a la cadera de adelante; la chuspa listada con flecos (Guaman Poma)
-    cuerpo.push({ nombre: 'tira', valor: 'tinta', formas: [cap([-58, 24 + hy], 5, [64, 316], 5)] });
-    const ch: P = [64, 336];
-    const R = desde(ch);
-    const vacia = (o.monedas ?? 0) === 0 && r.hombros < -4;
-    cuerpo.push({
+  /** la chuspa listada con flecos (Guaman Poma), con la boca en `ch` */
+  const chuspaP = (ch: P, vacia: boolean, k = 1): Pieza => {
+    const R = (ps: P[]) => ps.map(([x, y]) => suma(ch, [x * k, y * k]));
+    return {
       nombre: 'chuspa', valor: 'luz',
       formas: [forma(R(vacia ? [[-30, -6], [30, -6], [28, 52], [-28, 52]] : [[-32, -6], [32, -6], [36, 50], [0, 62], [-36, 50]]).map((p, i) => (i < 2 ? esq(p) : p)))],
       lineas: [10, 22, 34].map((y) => linea(R([[-32, y], [32, y]]), { ancho: 1.3 })),
-    });
+    };
+  };
+  const chuspaMano = c.chuspa && o.chuspa === 'mano';
+  if (c.chuspa && !chuspaMano) {
+    // tira de la chuspa: del hombro de atrás a la cadera de adelante
+    cuerpo.push({ nombre: 'tira', valor: 'tinta', formas: [cap([-58, 24 + hy], 5, [64, 316], 5)] });
+    cuerpo.push(chuspaP([64, 336], (o.monedas ?? 0) === 0 && r.hombros < -4));
   }
   if (c.yacolla) {
     // yacolla: manta sobre los hombros anudada ALTA en el pecho; debajo del nudo se ve el unku (antes se comía el pecho)
@@ -288,7 +303,11 @@ export const figura2 = (tipo: Tipo2, r: Rig, o: Opciones2 = {}): Figura2 => {
     cuerpo.push({
       // en LUZ (Gerson: la masa negra es solo del corregidor); la manta se lee por su contorno y dos listas en tinta
       nombre: 'yacolla', valor: 'luz',
-      lineas: [linea([[-117, 104], [-108, 124], [-54, 80]], { ancho: 0.9 }), linea([[117, 100], [108, 120], [64, 76]], { ancho: 0.9 })],
+      lineas: o.yacolla === 'franja'
+        // franja ancha de tinta a lo largo del borde y una lista fina adentro: otra manta, no la misma con otro nudo
+        ? [linea([[-119, 92], [-110, 116], [-58, 74], [-24, 46]], { ancho: 2.6 }), linea([[119, 88], [110, 112], [66, 70], [36, 46]], { ancho: 2.6 }),
+          linea([[-116, 70], [-100, 96], [-60, 62]], { ancho: 0.7 }), linea([[116, 66], [100, 92], [64, 58]], { ancho: 0.7 })]
+        : [linea([[-117, 104], [-108, 124], [-54, 80]], { ancho: 0.9 }), linea([[117, 100], [108, 120], [64, 76]], { ancho: 0.9 })],
       formas: [forma([[-26, -6], [-74, -2 + hy], [-112, 20 + hy], [-124, 62 + hy], [-122, 116], esq([-112, 138]), [-48, 84], esq(nudo), [62, 80], esq([112, 130]), [122, 108], [124, 62 + hy], [112, 20 + hy], [74, -2 + hy], [26, -6]])],
     });
     cuerpo.push({ nombre: 'nudo', valor: 'tinta', formas: [forma([suma(nudo, [-11, -9]), suma(nudo, [11, -11]), suma(nudo, [13, 9]), suma(nudo, [-9, 11])])], lineas: [linea([suma(nudo, [-6, 2]), suma(nudo, [6, -2])], { color: 'luz', ancho: 0.7 })] });
@@ -306,9 +325,9 @@ export const figura2 = (tipo: Tipo2, r: Rig, o: Opciones2 = {}): Figura2 => {
   const cabeza: Pieza[] = [];
   const descubierta = c.sombrero === 'ninguno' || c.sombrero === 'bonete';
   if (descubierta && !orejaEncima(vista)) cabeza.push(...orejas(H0, vista));
-  cabeza.push({ nombre: 'cabeza', valor: 'luz', formas: [forma(cabezaNodos(vista, H0))] });
+  cabeza.push({ nombre: 'cabeza', valor: 'luz', formas: [forma(cabezaNodos(vista, H0, o.rostro?.ancho ?? 1, o.rostro?.quijada ?? 1))] });
   if (descubierta && orejaEncima(vista) && c.pelo !== 'melena' && c.pelo !== 'peluca') cabeza.push(...orejas(H0, vista));
-  cabeza.push({ nombre: 'cara', valor: 'luz', formas: [], lineas: cara(H0, r.cara, vista, c.arrugas) });
+  cabeza.push({ nombre: 'cara', valor: 'luz', formas: [], lineas: cara(H0, r.cara, vista, c.arrugas, { ...o.rostro, frente: o.rostro?.frente ?? c.sombrero !== 'chullo' }) });
   if (pel.adelante.length) cabeza.push({ nombre: 'pelo-adelante', valor: pel.valor, formas: [pel.adelante], lineas: pel.lineas });
   if (c.bigote) {
     // bigote y perilla: convención de retrato de autoridad del XVII (sin fuente de este corregidor: neutro)
@@ -318,6 +337,15 @@ export const figura2 = (tipo: Tipo2, r: Rig, o: Opciones2 = {}): Figura2 => {
       linea([suma(F, [8, 21]), suma(F, [14, 22]), suma(F, [20, 18])], { ancho: 1.3 }),
     ] });
     cabeza.push({ nombre: 'perilla', valor: 'tinta', formas: [forma([suma(F, [-1, 42]), suma(F, [7, 42]), suma(F, [5, 53]), suma(F, [2, 54])])] });
+  }
+  if (chu && o.peloBajo) {
+    // mechones negros bajo el borde del chullo (a la altura de la sien): una masa de tinta que el borde tapa por arriba
+    const R = desde(H0);
+    const mech: P[][] = vista === 'frente'
+      ? [[[-44, -26], [-20, -30], [-24, -18], [-32, -14], [-40, -2]], [[44, -26], [20, -30], [24, -18], [32, -14], [40, -2]]]
+      : vista === 'perfil' ? [[[2, -26], [30, -30], [24, -20], [10, -16], [4, -6]]]
+        : [[[-12, -26], [16, -32], [12, -22], [0, -16], [-10, -8]], [[30, -32], [52, -28], [44, -18], [34, -20]]];
+    cabeza.push({ nombre: 'pelo-bajo', valor: 'tinta', formas: mech.map((m) => forma(R(m))) });
   }
   if (chu) cabeza.push(...chu.adelante);
   else cabeza.push(...sombrero(H0, c.sombrero, vista));
@@ -364,24 +392,48 @@ export const figura2 = (tipo: Tipo2, r: Rig, o: Opciones2 = {}): Figura2 => {
       } else ad.push(...todo(m));
     }
   } else if (tipo === 'castelfuerte') {
-    // la espada al cinto (lado de atrás) con la mano apoyada en la empuñadura; la otra, relajada adelante
-    const G: P = [-70, 232];
-    ad.push({ nombre: 'vaina', valor: 'tinta', formas: [cap(G, 7, [-150, 560], 6)] });
-    ad.push({ nombre: 'guarda', valor: 'luz', formas: [forma([suma(G, [-22, -4]), suma(G, [20, -10]), suma(G, [22, -2]), suma(G, [-20, 6])]), conExtremos(elipse(suma(G, [-1, 2]), 9, 9))] });
-    ad.push({ nombre: 'puño-espada', valor: 'tinta', formas: [cap(suma(G, [2, -6]), 5, suma(G, [16, -40]), 5)] });
-    ad.push({ nombre: 'pomo-espada', valor: 'luz', formas: [conExtremos(circulo(suma(G, [18, -46]), 7))] });
-    ad.push(...todo(manoDe('I', bI, r.I)));
+    // la espada al cinto con la mano de atrás apoyada en la empuñadura; la otra, relajada adelante. 3.ª vuelta (Karma: «casi
+    // no se ve»): la espada sale del PUÑO (sigue a la mano al animar), con la empuñadura hacia arriba y adelante y la vaina hacia
+    // atrás y abajo, que sale de la silueta de la casaca. Tinta sobre tinta → filete de luz (`halo`) en vaina y puño; la
+    // guarda (concha y gavilanes), el pomo, la boquilla y la contera en luz.
+    const mI = manoDe('I', bI, r.I);
+    const F = anclas.puñoI;
+    const aI = ang(bI.E, bI.W) + r.I.mano;
+    const th = aI - 90; // eje de la empuñadura: perpendicular a los nudillos (como la vara)
+    const G = pol(F, -52, th), pomo = pol(F, 32, th), vainaFin = pol(G, 320, th + 180);
+    anclas.espada = G; anclas.vaina = vainaFin;
+    ad.push({ nombre: 'vaina', valor: 'tinta', formas: [cap(G, 8.5, vainaFin, 7)], halo: true,
+      lineas: [linea([pol(G, 40, th + 180 - 3.5), pol(G, 40, th + 180 + 3.5)], { color: 'luz', ancho: 1.4 })] });
+    ad.push({ nombre: 'boquilla', valor: 'luz', formas: [cap(pol(G, 16, th + 180), 9.6, pol(G, 30, th + 180), 9.2)] });
+    ad.push({ nombre: 'contera', valor: 'luz', formas: [cap(pol(vainaFin, -26, th + 180), 8.2, vainaFin, 7.6)] });
+    ad.push({ nombre: 'puño-espada', valor: 'tinta', formas: [cap(G, 5.5, pomo, 5)], halo: true });
+    // guarda: gavilanes (la cruz) y la concha, debajo del puño y separada de él: es lo que dice «espada» y no «bastón»
+    ad.push({ nombre: 'guarda', valor: 'luz', formas: [cap(pol(G, 30, th + 90), 6, pol(G, 30, th - 90), 6), conExtremos(elipse(pol(G, -3, th), 17, 10, th + 90))] });
+    ad.push(...mI.sin);
+    ad.push({ nombre: 'pomo-espada', valor: 'luz', formas: [conExtremos(circulo(pomo, 9))] });
+    ad.push(...mI.pulgar);
     ad.push(...brazo('D', bD), ...todo(manoDe('D', bD, r.D)));
   } else if (tipo === 'cura') {
     ad.push(...brazo('I', bI), ...brazo('D', bD));
     const mI = manoDe('I', bI, r.I), mD = manoDe('D', bD, r.D);
     if (o.libro) {
-      // breviario: tapa en tinta con el canto de las hojas en luz, sostenido por las dos manos
-      const B = mezcla(anclas.palmaI, anclas.palmaD, 0.5);
+      // breviario (3.ª vuelta: las manos parecían garras): el libro va ENTRE las dos manos, sujeto por los cantos. Los dedos
+      // quedan detrás (la masa de la mano va antes del libro) y los pulgares delante, sobre la tapa. El ancho del libro sale de la
+      // distancia entre las muñecas, así lo sostienen siempre. Tapa en tinta con filete de luz (separa del negro de la sotana),
+      // el canto de las hojas en luz abajo y a la derecha, la cruz y la cinta de registro en luz.
+      const wI = pol(bI.W, 6, ang(bI.E, bI.W)), wD = pol(bD.W, 6, ang(bD.E, bD.W));
+      const B = mezcla(wI, wD, 0.5);
+      const gB = ang(wI, wD);
+      const hw = Math.max(26, Math.hypot(wD[0] - wI[0], wD[1] - wI[1]) / 2 - 40), hh = 46;
+      const Q = (x: number, y: number): P => girar(suma(B, [x, y]), B, gB);
       anclas.breviario = B;
       ad.push(...mI.sin, ...mD.sin);
-      ad.push({ nombre: 'breviario', valor: 'tinta', formas: [forma([esq(suma(B, [-30, -26])), esq(suma(B, [30, -30])), esq(suma(B, [32, 10])), esq(suma(B, [-28, 14]))])],
-        lineas: [linea([suma(B, [-24, 8]), suma(B, [28, 4])], { color: 'luz', ancho: 1.2 }), linea([suma(B, [-2, -20]), suma(B, [-2, 0])], { color: 'luz', ancho: 0.8 }), linea([suma(B, [-10, -12]), suma(B, [6, -12])], { color: 'luz', ancho: 0.8 })] });
+      ad.push({ nombre: 'breviario-hojas', valor: 'luz', formas: [forma([esq(Q(-hw + 4, -hh + 6)), esq(Q(hw + 5, -hh + 6)), esq(Q(hw + 5, hh + 6)), esq(Q(-hw + 4, hh + 6))])],
+        lineas: [linea([Q(-hw + 8, hh + 2.5), Q(hw + 2, hh + 2.5)], { ancho: 0.5 }), linea([Q(hw + 2, -hh + 9), Q(hw + 2, hh + 2)], { ancho: 0.5 })] });
+      ad.push({ nombre: 'breviario', valor: 'tinta', halo: true, formas: [forma([esq(Q(-hw, -hh)), esq(Q(hw, -hh)), esq(Q(hw, hh)), esq(Q(-hw, hh))])],
+        lineas: [linea([Q(0, -hh * 0.55), Q(0, -hh * 0.05)], { color: 'luz', ancho: 1.1 }), linea([Q(-hw * 0.32, -hh * 0.38), Q(hw * 0.32, -hh * 0.38)], { color: 'luz', ancho: 1.1 }),
+          linea([Q(-hw + 7, -hh + 7), Q(hw - 7, -hh + 7), Q(hw - 7, hh - 7), Q(-hw + 7, hh - 7), Q(-hw + 7, -hh + 7)].map((p) => p), { color: 'luz', ancho: 0.45 })] });
+      ad.push({ nombre: 'breviario-cinta', valor: 'luz', formas: [cap(Q(hw * 0.3, hh - 2), 3, Q(hw * 0.36, hh + 26), 2.6)] });
       ad.push(...mI.pulgar, ...mD.pulgar);
     } else ad.push(...todo(mI), ...todo(mD));
   } else {
@@ -417,6 +469,14 @@ export const figura2 = (tipo: Tipo2, r: Rig, o: Opciones2 = {}): Figura2 => {
       ad.push({ nombre: 'muleta', valor: 'tinta', formas: [cap(A, 5.5, pie, 5), cap(suma(A, [-30, -6]), 8, suma(A, [30, 6]), 8), cap([F[0] - 16, F[1]], 4.5, [F[0] + 16, F[1] + 2], 4.5)] });
       anclas.muleta = pie;
       ad.push(...brazo('D', bD, parte), ...todo(mD));
+    } else if (chuspaMano) {
+      // la chuspa colgada de la mano de adelante (la lleva para pagar): el cordón sale del puño y la bolsa cuelga debajo
+      const F = anclas.puñoD;
+      const boca = suma(F, [0, 46]);
+      ad.push(...brazo('I', bI, parte), ...todo(mI), ...brazo('D', bD, parte), ...mD.sin);
+      ad.push({ nombre: 'chuspa-cordon', valor: 'tinta', formas: [cap(suma(F, [-8, 4]), 3, suma(boca, [-14, -4]), 3), cap(suma(F, [8, 4]), 3, suma(boca, [14, -4]), 3)] });
+      ad.push(chuspaP(boca, false, 0.9), ...mD.pulgar);
+      anclas.chuspa = boca;
     } else {
       ad.push(...brazo('I', bI, parte), ...todo(mI), ...brazo('D', bD, parte), ...todo(mD));
     }
@@ -492,12 +552,12 @@ export const POSES2: Record<Tipo2, Record<string, Rig>> = {
   },
   castelfuerte: {
     /** F3: militar estricto: la mano en la empuñadura, el mentón alto */
-    quieto: { hombros: 0, cabeza: -4, baja: 0, D: br(86, 150, -10, 'relajada', 0.7), I: br(104, 60, 40, 'agarra', 0.55),
+    quieto: { hombros: 0, cabeza: -4, baja: 0, D: br(80, 100, -10, 'relajada', 0.8), I: br(104, 60, -30, 'agarra', 0.55),
       cara: { ...CARA0, cejaIn: 4, cejaEx: -2, boca: -2, ceño: 1 } },
   },
   cura: {
     /** F12: las manos con el breviario */
-    quieto: { hombros: 0, cabeza: 6, baja: 2, D: br(98, 196, -20, 'relajada', 0.55), I: br(82, -16, 20, 'relajada', 0.55),
+    quieto: { hombros: 0, cabeza: 6, baja: 2, D: br(85, 105, 80, 'sostiene', 0.36), I: br(95, 62, -67, 'sostiene', 0.49),
       cara: { ...CARA0, parpado: 0.25, cejaIn: 1, cejaEx: 1, boca: 0 } },
   },
   tributario: {
@@ -533,3 +593,57 @@ export const rigDe2 = (t: Tipo2, pose: string): Rig => POSES2[t][pose] ?? POSES2
 export const entrePoses2 = (t: Tipo2, a: string, b: string, k: number): Rig => mezclaRig(rigDe2(t, a), rigDe2(t, b), Math.max(0, Math.min(1, k)));
 
 void circulo; void mapa;
+
+/* ───────────────────────── la fila: personas distintas, con semilla ───────────────────────── */
+
+/** Un tributario de la fila con su rig, sus opciones y su escala (1 = alto de referencia; multiplicar a la `s` del cuadro). */
+export type Variante2 = { rig: Rig; opciones: Opciones2; escala: number; edad: number };
+
+/**
+ * `n` tributarios distintos para la fila (3.ª vuelta, pedido de Karma: «son clones»). Todo sale de `azar(semilla)`: el mismo
+ * dibujo en cada render. Varían el alto (de −5 % a +5 %, repartido), la cara (ancho, quijada, nariz, ojos, boca), la expresión dentro de «cansado,
+ * no vencido», la postura (hombros, cabeza, peso sobre una cadera), la edad aparente (repartida entre 18 y 55: arrugas y
+ * ojeras desde los 32 y 44), el motivo del chullo, el largo y el vaivén de las trenzas y el pelo bajo el chullo. El PRIMERO (índice
+ * 0, el que va a pagar) lleva la chuspa en la mano y OTRO, elegido por la semilla, la yacolla con franja ancha. Sin caricatura: los rangos son chicos a propósito.
+ * `base` = la pose de partida (`fila`, de frente y entera; vale también `quieto`).
+ */
+export const filaTributarios = (n = 5, semilla = 1696, base = 'fila'): Variante2[] => {
+  const a = azar(semilla);
+  const orden = <T,>(xs: T[]) => xs.map((x) => ({ x, k: a.n() })).sort((p, q) => p.k - q.k).map((p) => p.x);
+  // edades repartidas en el rango (cantidad fija, no probabilidad): una por tramo, barajadas
+  const edades = orden(Array.from({ length: n }, (_, i) => Math.round(18 + ((55 - 18) * (i + a.rango(0.15, 0.85))) / n)));
+  // altos repartidos de −5 % a +5 % (cantidad fija: sorteados uno por uno salían todos juntos, 0,943–0,977), con ±0,8 % de juego
+  const altos = orden(Array.from({ length: n }, (_, i) => (n > 1 ? -0.05 + (0.1 * i) / (n - 1) : 0) + a.rango(-0.008, 0.008)));
+  const idx = orden(Array.from({ length: n }, (_, i) => i));
+  // la chuspa en la mano, el primero de la fila (el que va a pagar); la franja, otro elegido por la semilla
+  const conChuspa = 0, conFranja = idx.find((i) => i !== 0) ?? 0;
+  const r0 = rigDe2('tributario', base);
+  return Array.from({ length: n }, (_, i) => {
+    const r = azar(semilla * 31 + i * 7919);
+    const edad = edades[i];
+    const viejo = (edad - 18) / 37; // 0 joven → 1 mayor
+    const D: Brazo = { ...r0.D, hombro: r0.D.hombro + r.rango(-4, 3) };
+    const I: Brazo = { ...r0.I, hombro: r0.I.hombro + r.rango(-3, 4) };
+    if (i === conChuspa) Object.assign(D, { tipo: 'agarra', mano: -90, codo: r0.D.codo - 6, escorzo: 0.92 });
+    const rig: Rig = {
+      ...r0, D, I,
+      hombros: r.rango(-3, 3) + viejo * 2,
+      cabeza: r.rango(-4, 6) + viejo * 3, baja: r.rango(0, 5) + viejo * 3,
+      inclina: r.rango(-2.2, 2.2),
+      vaiven: r.rango(-9, 9),
+      cara: {
+        ...r0.cara,
+        cejaIn: r.rango(-6, 0), cejaEx: r.rango(-1, 3), boca: r.rango(-4.5, -0.5), torcida: r.rango(-2, 2),
+        parpado: r.rango(0, 0.2) + viejo * 0.2, ojeras: viejo > 0.7 ? 0.5 : 0, ceño: r.n() < 0.3 ? 1 : 0,
+      },
+    };
+    const opciones: Opciones2 = {
+      chullo: { franja: (i % 3) as 0 | 1 | 2, trenza: r.rango(0.82, 1.18), alto: r.rango(-2, 7) },
+      rostro: { ancho: r.rango(0.94, 1.06), quijada: r.rango(0.9, 1.1), nariz: r.rango(-1, 1), ojos: r.rango(-1.8, 1.8), boca: r.rango(-2, 2), edad },
+      peloBajo: edad < 40 && r.n() < 0.6,
+      ...(i === conChuspa ? { chuspa: 'mano' as const } : {}),
+      ...(i === conFranja ? { yacolla: 'franja' as const } : {}),
+    };
+    return { rig, opciones, escala: 1 + altos[i], edad };
+  });
+};
