@@ -4,7 +4,8 @@ Karma rechazó las figuras de `../personajes/` por poco claras (cuerpos de muñe
 manos en bola, achurado sucio, grises que se confunden) y pasó tres referencias de estilo de terceros. Esto es **una prueba de
 estilo para aprobar**, no el elenco: tres personajes, medio cuerpo, con cara y manos, en su pose quieta y su pose-gesto. Todo
 es SVG por código (`historia/src/shorts/animatic/sh03v3/personajes2/`); no hay imágenes de IA. `../personajes/` queda intacto
-como «antes». **Estado: revisión visual del agente; falta la aprobación de Karma.**
+como «antes». **Estado: revisión visual del agente; falta la aprobación de Karma.** La segunda vuelta (correcciones, chullo, elenco
+completo, objetos y rótulos) está en **§8**.
 
 | Archivo | Qué es |
 |---|---|
@@ -160,3 +161,80 @@ Se conservan los del README de `../personajes/` (certeza del rasgo visual, no de
 - La cabeza es siempre de tres cuartos mirando a +x; de frente o de perfil no existe todavía.
 - 0 avisos de curvas no se alcanzó (§4).
 - No se probó sobre el fondo de Lima ni con cámara; tampoco los otros 7 personajes.
+
+## 8. Segunda vuelta (2026-12-12): correcciones, chullo, elenco, objetos y rótulos
+
+**Estado: render técnico correcto y revisión visual del agente (dos vueltas por hoja). No aprobado por Karma ni por Gerson.**
+Código nuevo en `src/shorts/animatic/sh03v3/personajes2/`: `figura.ts` (núcleo: rig, manos, cabezas en tres vistas, pelo,
+sombreros, chullo), `elenco.ts` (los 10 tipos, sus poses y `figura2`), `objetos2.ts`, `Rotulo2.tsx`, `Hojas2.tsx`.
+`../personajes/` no se tocó. Las imágenes «antes» de esta vuelta (las JPG de la prueba aprobada) quedaron en el scratchpad de
+la sesión, `antes_v2/`; aquí siguen `hoja_estilo*.jpg` y `cuadro_540x960*.jpg` como registro de la prueba.
+
+| Archivo | Qué es | Still |
+|---|---|---|
+| `hoja_elenco.jpg` (+ `_gris`, `_360`) | Los 12 del elenco con su rótulo de pantalla a escala del short | `hoja-sh03-elenco-elenco` |
+| `hoja_poses.jpg` (+ `_gris`, `_360`) | 14 poses con su beat, cabezas en tres vistas y el cruce de manos quieto → paga | `hoja-sh03-elenco-poses` |
+| `hoja_objetos.jpg` (+ `_gris`, `_360`) | Bolsa (llena, abierta, vacía, punteada), sitial apagado/encendido, corona y coronita, libro de dos cuentas, padrón | `hoja-sh03-elenco-objetos` |
+| `cuadro_540x960_v2.jpg` (+ `_gris`, `_360`) | El cuadro corregido: el comerciante (luz) paga, el corregidor cobra | `cuadro-sh03-paga-v2` |
+| `cuadro_fila_540x960.jpg` (+ `_gris`, `_360`) | La fila con chullo (5 tributarios) y un exento (el anciano, apartado 40 px) | `cuadro-sh03-fila` |
+| `rotulos.md` | Cada rótulo: texto, beat, fuente, estado y lectura a 17 c/s | — |
+
+### 8.1 Qué se corrigió (de §7)
+
+| Problema de la prueba | Corrección | Cómo se comprobó |
+|---|---|---|
+| Comerciante en tinta, compitiendo con el corregidor | Comerciante en **luz** (ropilla y mangas), detalles en tinta (puños, botones, copa) | observado en las hojas y en `_gris` |
+| Corregidor «columna negra» que domina | Capa más angosta (±112–116 u), encuadre s 1,12 en el cuadro | observado |
+| Vara fuera del área segura | La vara cae en x ≈ 890 de 1080 en `cuadro_540x960_v2` (≤ 936) | observado en el PNG |
+| Vara invisible sobre la capa (tinta sobre tinta) | Filete de luz alrededor de la vara (`halo`): el intervalo separa figura y fondo | observado en «amenaza» y «golpea» |
+| La yacolla se come el pecho | Nudo alto (y 34), puntas cortas, el unku visible debajo; y la yacolla en **luz** con dos listas, para que la masa negra sea solo del poder | observado |
+| Puño sobre la vara en pinza | Puño de una sola masa con nudillos, tres líneas de dedos y el pulgar encima | observado; a 360 px se lee como puño, no como mano |
+| Mano relajada sin forma | Mitón con líneas de dedos y pulgar | observado, todavía floja (ver 8.5) |
+| Salto de mano y de bolsa al mezclar poses | Cruce corto de tipo de mano (k 0,42–0,58 con suavizado, las dos manos con opacidad cruzada) y la bolsa como parámetro `bolsa` 0 → 1 que interpola la forma (14 nodos) y viaja del puño a la palma | fila «cruce» de `hoja_poses.jpg`: 7 instantes, la bolsa no salta |
+| Cabeza solo de tres cuartos | Cabezas de frente y de perfil (la fila y el cacique van de frente; el perfil no lo pide el plan, queda disponible) | `hoja_poses.jpg`, fila de cabezas |
+| Fondo | Ocre del canal `#C2A878` en todo; la paleta no cambió | — |
+
+### 8.2 Contrastes (medido, luminancia relativa WCAG; grises recodificados 36 · 234 · 171)
+
+| Par | Razón | Lectura |
+|---|---|---|
+| luz `#F1E9DA` / tinta `#2A231C` | 12,84:1 | el contorno y los detalles se leen siempre |
+| tinta / ocre `#C2A878` | 6,76:1 | el corregidor (y la vara) contra el fondo |
+| luz / ocre | 1,90:1 | **bajo**: el comerciante y los andinos se separan del fondo por el contorno de tinta, no por su valor |
+
+En `hoja_elenco_gris.jpg` el corregidor, el funcionario, Castelfuerte y el cura son las únicas masas oscuras (observado). La
+regla «masa negra solo para el corregidor» se cumplió en el par comerciante–corregidor y en los andinos (yacolla en luz); el
+funcionario, el virrey y el cura siguen en tinta porque son el mismo poder (inferido: es una decisión a confirmar).
+
+### 8.3 Auditoría de curvas (medido, `auditoria.ts`, ahora con los 10 tipos y los objetos)
+
+0 «casi liso» en todas las figuras y objetos; «manija larga» solo 1 en el corregidor (la capa). Siguen avisos de «extremo sin
+punto» (7 a 67 por pose) y «casi recta» (31 a 88): salen sobre todo de piezas giradas después del pase `reloj` (cabeza
+girada, figura inclinada, vara rotada), donde los extremos ya no caen en nodos. No se llegó a 0 avisos. El anciano es el peor
+(67 · 88): arrugas y bastón. Objetos: corona, libros y padrón con 0 extremos sin punto; el sitial 4; la coronita 4.
+
+### 8.4 Rasgos de época y su certeza (nuevos)
+
+| Rasgo | Fuente | Certeza |
+|---|---|---|
+| **Chullo** del tributario (copa redondeada, orejeras, ribete, pompón, trenzas con borlas, rombos) | **decisión de Karma, fecha [VERIFICAR]**. El tejido de punto llega con los españoles y el chullo con orejeras está documentado después; Guaman Poma (1615) dibuja otros tocados para el Collao. Nunca va en un rótulo | baja como dato de 1696; es elección de estilo |
+| Tricornio, peluca, casaca y espada de Castelfuerte (1724-1736) | moda militar de corte de principios del XVIII, general | media-alta |
+| Bonete y sotana del cura | general | alta |
+| Vara de mando del cacique, banda de tocapu | vara: plan v3 §2.6; tocapu: Guaman Poma, sin folio | media; rótulo [VERIFICAR] |
+| Muleta en T, bastón | genéricos | neutro |
+| Talega y vara corta del funcionario | inferido para distinguirlo del corregidor; sin fuente | baja |
+| Sitial | símbolo del cargo; su forma [VERIFICAR] | baja |
+| Corona real cerrada con orbe y cruz | convención general de la Corona de España | media |
+
+### 8.5 Lo que no convence
+
+- **Rombos del chullo a 360 px**: en la hoja completa reducida a 360 no se leen (observado en `hoja_elenco_360.jpg`); en el
+  cuadro de la fila, con la cabeza a ~40 px, apenas. Leerlos pide la cabeza a ≥ 70 px en el short.
+- **La fila es idéntica**: cinco tributarios iguales salvo la cabeza y el vaivén de las trenzas; falta variar alto y gesto.
+- **El cura** con las manos cruzadas sobre el breviario: las manos parecen garras. **La mano relajada** sigue floja.
+- **Golpea el suelo**: la vara cruza toda la capa en diagonal y el pomo sube por encima de la cabeza; se lee, pero es largo.
+- **La amenaza** quedó en 12°, no en los 18° del plan: a 18° la vara pasaba detrás de la cabeza.
+- **Castelfuerte**: la espada casi no se ve; la peluca en luz se confunde con la cara a 360 px.
+- **Cañete apagado** se lee como silueta punteada, pero sin cara no se sabe que es el comerciante salvo por la copa.
+- La auditoría de curvas no llega a 0 (8.3).
+- Los objetos no se probaron dentro de un cuadro del short (solo en la hoja).

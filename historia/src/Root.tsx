@@ -13,6 +13,7 @@ import { FOJAS_EP1 } from './shorts/ep1/registro';
 import { HojaEstilo } from './shorts/tinta/HojaEstilo';
 import { HojaPersonajes } from './shorts/animatic/sh03v3/personajes/HojaPersonajes';
 import { CuadroSh03Estilo, HojaEstilo2 } from './shorts/animatic/sh03v3/personajes2/HojaEstilo2';
+import { CuadroFila2, CuadroPaga2, Hojas2 } from './shorts/animatic/sh03v3/personajes2/Hojas2';
 import { AnimaticShort } from './shorts/animatic/AnimaticShort';
 import { ANIMATICS } from './shorts/animatic/registro';
 import { duracionAnimatic } from './shorts/animatic/tipos';
@@ -82,6 +83,12 @@ export const RemotionRoot: React.FC = () => (
         <Still key={h} id={`hoja-sh03-estilo-${h}`} component={HojaEstilo2} defaultProps={{ hoja: h }} width={1080} height={h === 'rig' ? 1180 : 1920} />
       ))}
       <Still id="cuadro-sh03-estilo" component={CuadroSh03Estilo} width={540} height={960} />
+      {/* elenco de sh03 en el estilo aprobado (personajes2, 2.ª vuelta): videos/shorts/ep1/sh03/v3/personajes2/README.md */}
+      <Still id="hoja-sh03-elenco-elenco" component={Hojas2} defaultProps={{ hoja: 'elenco' as const }} width={1080} height={2560} />
+      <Still id="hoja-sh03-elenco-poses" component={Hojas2} defaultProps={{ hoja: 'poses' as const }} width={1080} height={2500} />
+      <Still id="hoja-sh03-elenco-objetos" component={Hojas2} defaultProps={{ hoja: 'objetos' as const }} width={1080} height={2100} />
+      <Still id="cuadro-sh03-paga-v2" component={CuadroPaga2} width={540} height={960} />
+      <Still id="cuadro-sh03-fila" component={CuadroFila2} width={540} height={960} />
     </Folder>
     {/* todas las escenas reutilizables con datos de muestra, editables desde el panel de props */}
     <Folder name="catalogo">
