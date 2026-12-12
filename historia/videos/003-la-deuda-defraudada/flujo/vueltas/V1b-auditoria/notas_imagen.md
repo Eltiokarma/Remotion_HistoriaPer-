@@ -45,8 +45,8 @@ Lo demás de esta nota sale de los documentos, sin ver: lo marco **sin ver** don
   Higgsfield con GPT Image 2.6). Por `CLAUDE.md` («las pruebas de herramientas nuevas van en `historia/laboratorio/`») y FLUJO §5
   (paso 5: «una hoja de prueba […] junto a su pariente»), va primero **una hoja de prueba en el laboratorio** con su pariente al
   lado y las medidas del Ep. 1, y una fila nueva en `HERRAMIENTAS.md`. Ver §2.
-- **Uniones que piden cuidado de paneo:** cinco, en §4. La única que encadena dos fondos es **postal → mapa** (s06 ¶6 → s07 ¶3), y
-  se resuelve con un punto de anclaje común, no con un barrido.
+- **Uniones que piden cuidado de paneo:** siete, en §4. La única que encadena dos fondos es **postal → mapa** (s06 ¶6 → s07 ¶3), y
+  se resuelve con un punto de anclaje común, no con un barrido; dos más van con corte seco.
 
 ---
 
@@ -60,18 +60,18 @@ Rutas abreviadas como en `imagen.md` (todas bajo `public/`): `E3:` = `videos/003
 |---|---|---|---|---|---|---|
 | 1 | **Balanza de mercado** (un solo modelo, ×2 instancias) | s08 ¶1, s09 ¶3 (miniatura), s14 ¶5 (eco) | **Vector propio** (decisión de V1; ver §3.1) | SVG, `viewBox 0 0 1200 1500`; capas separadas: pie y fiel, cruz (brazo), dos platos | `E1:v8/pila-pesos-plata.png` (trama); `E3:v5/utileria/vale.png` (tinta) | FALTA |
 | 2 | **Pesas de 400 y de 1000** (contrapesos) | s08 ¶1 | **Vector propio**, mismo archivo que 1 | SVG, en la misma escala que la balanza | ídem | FALTA |
-| 3 | **Postal del Támesis hacia 1853** | s01 ¶… (franja), s06 ¶6, s07 ¶3, s14 ¶5 | **fal.ai** (o grabado de época de dominio público, ver §3.2) + marco de postal **por programa** | Vista 3072 × 2048 (3:2), opaca; el marco con borde de sticker y alfa lo pone el programa | `E2:fondos/city-tamesis-1822.jpg`; `E1:capas/londres/londres-sin-cielo.png` (sin ver) | FALTA |
+| 3 | **Postal del Támesis hacia 1853** | s01 (franja de promesas), s06 ¶6, s07 ¶3, s14 ¶5 | **fal.ai** (o grabado de época de dominio público, ver §3.2) + marco de postal **por programa** | Vista 3072 × 2048 (3:2), opaca; el marco con borde de sticker y alfa lo pone el programa | `E2:fondos/city-tamesis-1822.jpg`; `E1:capas/londres/londres-sin-cielo.png` (sin ver) | FALTA |
 | 4 | **Barco de guerra británico, 1857** | s14 ¶2, s14 ¶5 | **fal.ai, condicional** a verificar el aparejo (§3.3) | Recorte con alfa, ≥ 2048 px de ancho, sin borde (el sticker lo pone el programa al clavarlo) | `E2:recortes/barcos/fragata-guerra-britanica.png`; barcos del propio `fondo-chincha-plano.jpg` | FALTA |
 | 5 | **Barco de guerra francés, 1857** | s14 ¶2, s14 ¶5 | **fal.ai, condicional** (§3.3) | ídem | `CX:barcos/fragata-francesa-costado.png` | FALTA |
 | 6 | **Libro de cuentas abierto, cenital** | s12 ¶1–¶2 (plano cercano) | **fal.ai** (`libro-abierto.png` no da: 777 px y aspecto escolar) | ≥ 3072 px de ancho, alfa | `CX:recortes/libro-abierto.png` (forma), `E3:v5/utileria/vale.png` (trama) | FALTA |
 | 7 | **Libro de cuentas cerrado** | s12 ¶3, hoja IV del corcho | **fal.ai** (misma sesión que 6, con 6 de referencia) | ≥ 2048 px, alfa | 6 | FALTA |
 | 8 | **Borde del libro con un renglón encerrado** | s01 ¶6, s10 ¶4 | **Programa**: recorte de 6 (esquina de la página derecha) + renglón encerrado en rojo por el motor | Recorte de 6 con alfa | 6 | FALTA (sale de 6) |
 | 9 | **Vale de manumisión** | s12 ¶2 | **fal.ai** | ≥ 2048 px de alto (vertical), alfa | `E3:v5/utileria/vale.png` (tiene que distinguirse de él) | FALTA |
-| 10 | **Carta a Murrieta** (variante) | s07 ¶1 | **Programa primero**; fal.ai si no alcanza (§3.6) | ≥ 2048 px, alfa | `E3:higgsfield/obj-19-carta-1852.png` | REHACER |
-| 11 | **Elías sin banda** | s04 ¶3 → s15 (10 miniaturas) | **Programa primero** (recorte); fal.ai (edición) si no alcanza (§3.7) | Medallón 1024² con alfa | `E3:retratos/medallon-elias.png`, `E3:retratos/commons-Domingo_Elias.jpg` | REHACER |
-| 12 | **Caras de los consolidados** | s06 ¶3 | **Programa**: medallones que ya existen, atenuados (§3.8) | — | — | EXISTE (se compone) |
-| 13 | **Bono de Londres corregido** (hallazgo nuevo) | s07 ¶3, s08, s09, s14 ¶1 y ¶5 | **fal.ai (edición)**, o programa que tape la viñeta (§3.9) | 1349 × 795 o más, alfa | `CX:recortes/bono-londres.png` | REHACER |
-| 14 | **El Atlántico de s08–s09** | s08 ¶1 – s09 ¶3 | **Programa**: el mapa que existe, atenuado; fal.ai (edición) solo si la rosa de los vientos compite (§3.10) | 3840 × 2160, opaco | `fondo-mapa-ruta-1825.jpg` | EXISTE (se adapta) |
+| 10 | **Carta a Murrieta** (variante) | s07 ¶1 | **Programa primero**; fal.ai si no alcanza (§3.7) | ≥ 2048 px, alfa | `E3:higgsfield/obj-19-carta-1852.png` | REHACER |
+| 11 | **Elías sin banda** | s04 ¶3 → s15 (10 miniaturas) | **Programa primero** (recorte); fal.ai (edición) si no alcanza (§3.8) | Medallón 1024² con alfa | `E3:retratos/medallon-elias.png`, `E3:retratos/commons-Domingo_Elias.jpg` | REHACER |
+| 12 | **Caras de los consolidados** | s06 ¶3 | **Programa**: medallones que ya existen, atenuados (§3.9) | — | — | EXISTE (se compone) |
+| 13 | **Bono de Londres corregido** (hallazgo nuevo) | s07 ¶3, s08, s09, s14 ¶1 y ¶5 | **fal.ai (edición)**, o programa que tape la viñeta (§3.10) | 1349 × 795 o más, alfa | `CX:recortes/bono-londres.png` | REHACER |
+| 14 | **El Atlántico de s08–s09** | s08 ¶1 – s09 ¶3 | **Programa**: el mapa que existe, atenuado; fal.ai (edición) solo si la rosa de los vientos compite (§3.11) | 3840 × 2160, opaco | `fondo-mapa-ruta-1825.jpg` | EXISTE (se adapta) |
 
 Lo demás que V0b daba por faltante o por rehacer ya tiene con qué hacerse en R2 sin generar (informe de la junta, hojas de ley,
 vale endosado, manos anónimas de s03): no entra en esta lista.
