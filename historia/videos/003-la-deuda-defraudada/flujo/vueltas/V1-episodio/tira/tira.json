@@ -1,0 +1,2028 @@
+[
+ {
+  "esc": 1,
+  "p": 1,
+  "palabras": 36,
+  "respiro": 0,
+  "silencio": 0,
+  "seg": 17.2,
+  "voz": 17.2,
+  "texto": "El presidente del Perú le dice en persona a un intermediario que el reclamo que gestiona ante el Estado está fuera de plazo.  Días después, el gobierno aprueba ese reclamo por mucho más de lo pedido.",
+  "af": "El presidente y el intermediario sin nombre, a los lados; al centro, la carpeta APROBADO con el hueco de la cifra y el reloj vencido.",
+  "sust": "reclamo",
+  "verbo": "aprobar",
+  "esquema": "A",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "echenique",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
+    null
+   ],
+   [
+    "silueta",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830-chistera.png",
+    null
+   ],
+   [
+    "carpeta",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carpeta-cerrada.png",
+    null
+   ],
+   [
+    "reloj",
+    "public/compartido/imagenes/expediente/recortes/reloj-bolsillo.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 1,
+  "p": 2,
+  "palabras": 16,
+  "respiro": 3.5,
+  "silencio": 0,
+  "seg": 11.1,
+  "voz": 7.6,
+  "texto": "¿Cómo se infló la deuda justo cuando, gracias al guano, por fin había con qué pagarla?",
+  "af": "La primera pregunta en tiza junto al saco de guano iluminado: la deuda creció cuando por fin había con qué pagar.",
+  "sust": "guano",
+  "verbo": "inflarse",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "saco",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/saco-guano-abierto.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 1
+ },
+ {
+  "esc": 1,
+  "p": 3,
+  "palabras": 28,
+  "respiro": 6.5,
+  "silencio": 0,
+  "seg": 19.9,
+  "voz": 13.4,
+  "texto": "Y aquel reclamo no fue un caso suelto.  En un año, la deuda que el Estado reconocía dentro del país pasó de cinco a veinticuatro millones de pesos.",
+  "af": "Dos pilas de vales a la misma escala, 5 y 24 millones; el rojo subraya la de 24.",
+  "sust": "pila",
+  "verbo": "crecer",
+  "esquema": "B",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "pila",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/pila-vales.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 1,
+  "p": 4,
+  "palabras": 34,
+  "respiro": 0,
+  "silencio": 0,
+  "seg": 16.3,
+  "voz": 16.3,
+  "texto": "Años después, una junta del Estado revisó esa deuda: más de la mitad salió de reclamos irregulares o ilegales.  Una ley suspendió el pago.  Menos de tres meses después, otra ley lo restauró todo.",
+  "af": "El informe de la junta marca más de la mitad de la pila; al lado, dos hojas de ley: una suspende, otra restaura.",
+  "sust": "ley",
+  "verbo": "restaurar",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "carpetaab",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carpeta-abierta.png",
+    null
+   ],
+   [
+    "folio",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/folio-reclamo.png",
+    null
+   ],
+   [
+    "pila",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/pila-vales.png",
+    null
+   ],
+   [
+    "hojaley",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/hoja-ley.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 1,
+  "p": 5,
+  "palabras": 9,
+  "respiro": 0,
+  "silencio": 0,
+  "seg": 4.3,
+  "voz": 4.3,
+  "texto": "¿Cómo se le quita la mancha a una deuda?",
+  "af": "La segunda pregunta, clavada en una nota amarilla del mismo corcho, donde volverá a contestarse.",
+  "sust": "nota",
+  "verbo": "clavar",
+  "esquema": "A",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "nota",
+    "public/compartido/imagenes/expediente/corcho/papeles/nota-amarilla.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 1
+ },
+ {
+  "esc": 1,
+  "p": 6,
+  "palabras": 27,
+  "respiro": 1.5,
+  "silencio": 0,
+  "seg": 14.4,
+  "voz": 12.9,
+  "texto": "Y a ese intermediario, cuando denunció el negocio en un periódico, lo metieron preso.  Poco después, su nombre aparece en una lista de pagos del propio Estado.",
+  "af": "Al intermediario sin nombre le cae una flecha de castigo, PRESO; al lado, un renglón encerrado en rojo de un libro de pagos.",
+  "sust": "intermediario",
+  "verbo": "apresar",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "silueta",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830-chistera.png",
+    null
+   ]
+  ],
+  "bocetos": [
+   "libro de cuentas (lote C)"
+  ],
+  "motor": 2
+ },
+ {
+  "esc": 2,
+  "p": 1,
+  "palabras": 37,
+  "respiro": 2.0,
+  "silencio": 0,
+  "seg": 19.7,
+  "voz": 17.7,
+  "texto": "Esa deuda que creció no era un préstamo nuevo: eran papeles viejos.  Eran reclamos, los papeles con los que la gente le cobraba al Estado deudas de la guerra de independencia, y a veces de la colonia.",
+  "af": "La pila de 1852 se abre en papeles viejos: un reclamo solo sobre la Mesa, de la guerra de independencia.",
+  "sust": "reclamo",
+  "verbo": "cobrar",
+  "esquema": "A",
+  "fondo": "mesa",
+  "piezas": [
+   [
+    "folio",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/folio-reclamo.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 1
+ },
+ {
+  "esc": 2,
+  "p": 2,
+  "palabras": 32,
+  "respiro": 2.5,
+  "silencio": 0,
+  "seg": 17.8,
+  "voz": 15.3,
+  "texto": "Imagina que, durante la guerra, el ejército se llevó el ganado de tu hacienda.  El Estado quedó debiéndote esas reses, y el reclamo era el papel con el que se las cobrabas.",
+  "af": "El ganado sale del cuadro y en su lugar queda el papel: el reclamo es lo que el Estado te debe por él.",
+  "sust": "ganado",
+  "verbo": "deber",
+  "esquema": "C",
+  "fondo": "mesa",
+  "piezas": [
+   [
+    "ganado",
+    "public/compartido/imagenes/expediente/figuras/v7/ganado-camina/ganado-camina-01.png",
+    null
+   ],
+   [
+    "folio",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/folio-reclamo.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 2,
+  "p": 3,
+  "palabras": 36,
+  "respiro": 2.0,
+  "silencio": 0,
+  "seg": 19.2,
+  "voz": 17.2,
+  "texto": "Durante décadas, esos reclamos casi no valieron nada.  Hasta que llegó el guano.  Era el excremento de las aves marinas de las islas de Chincha, frente a Pisco, y en Gran Bretaña se compraba como abono.",
+  "af": "El reclamo gastado no vale nada hasta que aparece el mapa de las islas de Chincha: el guano.",
+  "sust": "guano",
+  "verbo": "llegar",
+  "esquema": "C",
+  "fondo": "chincha",
+  "piezas": [
+   [
+    "billete",
+    "public/compartido/imagenes/expediente/recortes/billete-gobierno.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 1
+ },
+ {
+  "esc": 2,
+  "p": 4,
+  "palabras": 24,
+  "respiro": 3.0,
+  "silencio": 0,
+  "seg": 14.5,
+  "voz": 11.5,
+  "texto": "Sacar el guano exigía muchos brazos.  En las islas trabajaban jornaleros libres, pero también presos, personas esclavizadas e inmigrantes chinos sometidos a trabajo forzoso.",
+  "af": "Palas y cargas en las islas: muchos brazos, libres y forzados, sin un rótulo sobre ninguna figura.",
+  "sust": "brazos",
+  "verbo": "cargar",
+  "esquema": "B",
+  "fondo": "chincha",
+  "piezas": [
+   [
+    "pala",
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt-v4/ciclos/chincha-pala/01-reposo.png",
+    "RESERVA"
+   ],
+   [
+    "chino",
+    "public/compartido/imagenes/expediente/figuras/v7/chino-carga/chino-carga-01.png",
+    null
+   ]
+  ],
+  "bocetos": [
+   "embarque (R2: chincha-embarque)"
+  ],
+  "motor": 0
+ },
+ {
+  "esc": 2,
+  "p": 5,
+  "palabras": 67,
+  "respiro": 3.5,
+  "silencio": 0,
+  "seg": 35.5,
+  "voz": 32.0,
+  "texto": "El dueño de esos depósitos era el Estado, y vender el guano le dio una riqueza repentina.  En mil ochocientos cuarenta y nueve, el Perú acordó reanudar los pagos de su deuda con los acreedores de Londres.  Y con el dinero del guano también podía atender a quienes le cobraban dentro del país: la deuda interna.  Por eso el guano les puso precio a esos reclamos viejos.",
+  "af": "Junto al saco de guano, los folios de reclamo pasan de gris a ocre, uno por uno: el guano les puso precio.",
+  "sust": "folios",
+  "verbo": "valer",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "saco",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/saco-guano-abierto.png",
+    null
+   ],
+   [
+    "folio",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/folio-reclamo.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 2,
+  "p": 6,
+  "palabras": 45,
+  "respiro": 3.0,
+  "silencio": 0,
+  "seg": 24.5,
+  "voz": 21.5,
+  "texto": "En mil ochocientos cincuenta, el gobierno de Ramón Castilla dictó una ley para ordenar la deuda interna.  El dueño de un reclamo presentaba sus documentos en una carpeta, el expediente, y el gobierno decidía qué suma le reconocía.  A esa operación se le llamó consolidación.",
+  "af": "Castilla, la ley de 1850 y la carpeta del expediente en fila: el reclamo entra y el gobierno decide la suma.",
+  "sust": "ley",
+  "verbo": "consolidar",
+  "esquema": "B",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "castilla",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castilla.png",
+    null
+   ],
+   [
+    "hojaley",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/hoja-ley.png",
+    null
+   ],
+   [
+    "carpeta",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carpeta-cerrada.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 2,
+  "p": 7,
+  "palabras": 8,
+  "respiro": 1.5,
+  "silencio": 0,
+  "seg": 5.3,
+  "voz": 3.8,
+  "texto": "Cada reclamo tenía un plazo oficial para aprobarse.",
+  "af": "El reloj se queda sobre la carpeta: cada reclamo tiene un plazo oficial.",
+  "sust": "plazo",
+  "verbo": "vencer",
+  "esquema": "A",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "carpeta",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carpeta-cerrada.png",
+    null
+   ],
+   [
+    "reloj",
+    "public/compartido/imagenes/expediente/recortes/reloj-bolsillo.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 1
+ },
+ {
+  "esc": 2,
+  "p": 8,
+  "palabras": 34,
+  "respiro": 3.0,
+  "silencio": 0,
+  "seg": 19.3,
+  "voz": 16.3,
+  "texto": "Si el gobierno aprobaba el reclamo, entregaba un vale: un papel en el que el Estado se comprometía a pagar esa suma, con intereses.  No era plata en la mano, pero se podía vender.",
+  "af": "Reclamo, expediente y vale en fila: el reclamo aprobado se vuelve un papel del Estado que se puede vender.",
+  "sust": "vale",
+  "verbo": "vender",
+  "esquema": "B",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "folio",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/folio-reclamo.png",
+    null
+   ],
+   [
+    "carpeta",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carpeta-cerrada.png",
+    null
+   ],
+   [
+    "vale",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/vale.png",
+    null
+   ],
+   [
+    "quiroz",
+    "public/videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 2,
+  "p": 9,
+  "palabras": 32,
+  "respiro": 3.5,
+  "silencio": 0,
+  "seg": 18.8,
+  "voz": 15.3,
+  "texto": "En mil ochocientos cincuenta y uno asumió la presidencia José Rufino Echenique.  Según el historiador Alfonso Quiroz, había gastado en la elección mucho más de lo que podía ganar en el cargo.",
+  "af": "Echenique, presidente desde 1851, recibe una flecha de dinero de las casas del guano: préstamos personales.",
+  "sust": "presidente",
+  "verbo": "deber",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "levita",
+    "public/compartido/imagenes/expediente/recortes/cuerpo-levita.png",
+    null
+   ],
+   [
+    "echenique",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 3,
+  "p": 1,
+  "palabras": 30,
+  "respiro": 2.0,
+  "silencio": 0,
+  "seg": 16.3,
+  "voz": 14.3,
+  "texto": "La idea de la consolidación era buena, y Quiroz lo reconoce.  Un Estado que paga lo que debe recupera la confianza de quienes podrían prestarle: eso es el crédito público.",
+  "af": "Un circuito cerrado, préstamo, pago y confianza: así se ve el crédito público.",
+  "sust": "crédito",
+  "verbo": "pagar",
+  "esquema": "A",
+  "fondo": "papel",
+  "piezas": [],
+  "bocetos": [],
+  "motor": 7
+ },
+ {
+  "esc": 3,
+  "p": 2,
+  "palabras": 30,
+  "respiro": 2.5,
+  "silencio": 0,
+  "seg": 16.8,
+  "voz": 14.3,
+  "texto": "Pero la ley dejó dos huecos.  El primero: no fijaba reglas claras para reconocer reclamos mal sustentados.  El segundo: no precisaba los criterios para traspasarlos de una persona a otra.",
+  "af": "Dos llaves sobre la hoja de la ley: dos huecos, uno para reconocer reclamos y otro para traspasarlos.",
+  "sust": "huecos",
+  "verbo": "abrir",
+  "esquema": "A",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "hojaley",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/hoja-ley.png",
+    null
+   ],
+   [
+    "llave",
+    "public/compartido/imagenes/expediente/recortes/llave-caja-real.png",
+    "VER CORONA"
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 3,
+  "p": 3,
+  "palabras": 49,
+  "respiro": 4.0,
+  "silencio": 0,
+  "seg": 27.4,
+  "voz": 23.4,
+  "texto": "Por esos huecos entró el especulador, alguien que compra barato pensando en cobrar caro.  Si el reclamo era el tuyo, el del ganado, el especulador te lo compraba por muy poco.  Después, con ayuda de un funcionario, conseguía que el Estado lo reconociera por una suma muchas veces mayor.",
+  "af": "Cuatro manos en escalera: el primer dueño vende barato, el especulador compra, otro mueve el expediente y un funcionario aprueba.",
+  "sust": "especulador",
+  "verbo": "comprar",
+  "esquema": "B",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "vende",
+    "public/compartido/imagenes/expediente/figuras/v7/vende-reclamo/vende-reclamo-01.png",
+    null
+   ],
+   [
+    "bolsa",
+    "public/compartido/imagenes/expediente/recortes/bolsa-monedas.png",
+    null
+   ],
+   [
+    "compra",
+    "public/compartido/imagenes/expediente/figuras/v7/compra-reclamo/compra-reclamo-01.png",
+    null
+   ],
+   [
+    "intermediario",
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-tramite/intermediario-tramite-01.png",
+    null
+   ],
+   [
+    "funcionario",
+    "public/compartido/imagenes/expediente/figuras/v7/funcionario-aprueba/funcionario-aprueba-01.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 4
+ },
+ {
+  "esc": 3,
+  "p": 4,
+  "palabras": 26,
+  "respiro": 2.5,
+  "silencio": 0,
+  "seg": 14.9,
+  "voz": 12.4,
+  "texto": "Para Quiroz, eso tiene un nombre: corrupción.  Es el mal uso del poder público por camarillas de funcionarios que se ponen de acuerdo con intereses privados.",
+  "af": "La definición en la pizarra, con el medallón de Quiroz: funcionarios coludidos con intereses privados.",
+  "sust": "corrupción",
+  "verbo": "coludirse",
+  "esquema": "C",
+  "fondo": "papel",
+  "piezas": [
+   [
+    "quiroz",
+    "public/videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 1
+ },
+ {
+  "esc": 3,
+  "p": 5,
+  "palabras": 22,
+  "respiro": 3.0,
+  "silencio": 0,
+  "seg": 13.5,
+  "voz": 10.5,
+  "texto": "Entonces, el guano les puso precio a los reclamos viejos, y por los huecos de la ley se metieron quienes sabían cobrarlos.",
+  "af": "El corcho del acto I entero: guano, ley con huecos, manos y la carpeta aprobada, unidos por hilos.",
+  "sust": "corcho",
+  "verbo": "meterse",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "saco",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/saco-guano-abierto.png",
+    null
+   ],
+   [
+    "hojaley",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/hoja-ley.png",
+    null
+   ],
+   [
+    "llave",
+    "public/compartido/imagenes/expediente/recortes/llave-caja-real.png",
+    "VER CORONA"
+   ],
+   [
+    "compra",
+    "public/compartido/imagenes/expediente/figuras/v7/compra-reclamo/compra-reclamo-01.png",
+    null
+   ],
+   [
+    "carpeta",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carpeta-cerrada.png",
+    null
+   ],
+   [
+    "pila",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/pila-vales.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 4,
+  "p": 1,
+  "palabras": 24,
+  "respiro": 2.5,
+  "silencio": 0,
+  "seg": 14.0,
+  "voz": 11.5,
+  "texto": "Aquel reclamo fuera de plazo era el de Ignacia Novoa de Arredondo.  En mil ochocientos cincuenta y dos, ella reclamaba por una hacienda expropiada.",
+  "af": "La carpeta aprobada del gancho recibe un nombre: Novoa, silueta sin rasgos, reclama por una hacienda.",
+  "sust": "reclamo",
+  "verbo": "reclamar",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "novoa_sil",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/siluetas/medallon-silueta-novoa-presenta.png",
+    null
+   ],
+   [
+    "carpeta",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carpeta-cerrada.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 4,
+  "p": 2,
+  "palabras": 30,
+  "respiro": 3.0,
+  "silencio": 0,
+  "seg": 17.3,
+  "voz": 14.3,
+  "texto": "Entre los bienes de la hacienda, ella incluía a quinientas personas esclavizadas.  En el Perú la esclavitud todavía era legal, y se abolió recién en mil ochocientos cincuenta y cuatro.",
+  "af": "Un solo renglón, aparte y sin montos cerca: quinientas personas esclavizadas; arriba, 1854, la abolición.",
+  "sust": "personas esclavizadas",
+  "verbo": "contarse",
+  "esquema": "A",
+  "fondo": "papel",
+  "piezas": [
+   [
+    "folio",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/folio-reclamo.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 4,
+  "p": 3,
+  "palabras": 40,
+  "respiro": 2.5,
+  "silencio": 0,
+  "seg": 21.6,
+  "voz": 19.1,
+  "texto": "El intermediario era Domingo Elías, uno de los capitalistas más importantes del país.  Manejaba asuntos de Novoa a cambio de una comisión, un acuerdo que Quiroz considera legítimo.  Pidió que el gobierno reconociera entre quinientos mil y seiscientos mil pesos.",
+  "af": "La silueta del gancho recibe cara y nombre, Domingo Elías, y pide entre 500 000 y 600 000 pesos.",
+  "sust": "Elías",
+  "verbo": "pedir",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "elias",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-elias.png",
+    "REHACER: BANDA"
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 4,
+  "p": 4,
+  "palabras": 33,
+  "respiro": 0,
+  "silencio": 2.0,
+  "seg": 17.8,
+  "voz": 15.8,
+  "texto": "Echenique le dijo en persona a Elías que ese reclamo no había cumplido el plazo oficial.  Días después, el gobierno aprobó el expediente  por novecientos cuarenta y ocho mil quinientos pesos en vales.",
+  "af": "La cifra llena el hueco del sello, 948 500 pesos en vales, y queda sola durante el silencio.",
+  "sust": "sello",
+  "verbo": "aprobar",
+  "esquema": "A",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "carpeta",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carpeta-cerrada.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 4,
+  "p": 5,
+  "palabras": 34,
+  "respiro": 3.0,
+  "silencio": 0,
+  "seg": 19.3,
+  "voz": 16.3,
+  "texto": "¿Qué pasó entre el no y el sí?  Participó el general Juan Crisóstomo Torrico, un ministro en quien Echenique confiaba.  Torrico le aseguró a Novoa que el reclamo solo se aprobaría si él intervenía.",
+  "af": "Torrico, ministro de Guerra, y una flecha de favor que llega a la carpeta entre el no y el sí.",
+  "sust": "Torrico",
+  "verbo": "intervenir",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "torrico",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-torrico.png",
+    null
+   ],
+   [
+    "carpeta",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carpeta-cerrada.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 4,
+  "p": 6,
+  "palabras": 14,
+  "respiro": 2.0,
+  "silencio": 0,
+  "seg": 8.7,
+  "voz": 6.7,
+  "texto": "Lo sabemos por Elías, que más tarde lo contó en una carta a Echenique.",
+  "af": "Una carta doblada, sin fecha ni periódico, junto al acta de Elías: él lo contó.",
+  "sust": "carta",
+  "verbo": "contar",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "elias",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-elias.png",
+    "REHACER: BANDA"
+   ],
+   [
+    "carta_elias",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carta-elias.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 0
+ },
+ {
+  "esc": 4,
+  "p": 7,
+  "palabras": 18,
+  "respiro": 3.0,
+  "silencio": 0,
+  "seg": 11.6,
+  "voz": 8.6,
+  "texto": "¿Y cuánto le llegó a Novoa?  Ella probablemente recibió alrededor de ciento ochenta mil pesos, también en vales.",
+  "af": "Pedido, aprobado y recibido en escalera, a escala del monto: el papel de Novoa, 180 000, es el más chico.",
+  "sust": "parte chica",
+  "verbo": "recibir",
+  "esquema": "B",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "folio",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/folio-reclamo.png",
+    null
+   ],
+   [
+    "carpeta",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carpeta-cerrada.png",
+    null
+   ],
+   [
+    "recibo",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/recibo-novoa.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 4,
+  "p": 8,
+  "palabras": 20,
+  "respiro": 3.0,
+  "silencio": 0,
+  "seg": 12.6,
+  "voz": 9.6,
+  "texto": "Según Quiroz, el gobierno no hizo nada para llevar a juicio a los involucrados en la trama que denunció Elías.",
+  "af": "Sobre el acta de Novoa cae el sello CONTINÚA: el gobierno no llevó a juicio a nadie.",
+  "sust": "acta",
+  "verbo": "quedar impune",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "cartulina",
+    "public/compartido/imagenes/expediente/corcho/papeles/cartulina-a.png",
+    null
+   ],
+   [
+    "novoa",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-novoa.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 1
+ },
+ {
+  "esc": 5,
+  "p": 1,
+  "palabras": 27,
+  "respiro": 2.0,
+  "silencio": 0,
+  "seg": 14.9,
+  "voz": 12.9,
+  "texto": "El de Novoa no fue el único expediente con favores.  Unas cartas muestran a uno de los que pedían favores: el mariscal Antonio Gutiérrez de la Fuente.",
+  "af": "Otro rostro entra al corcho: el mariscal La Fuente, con su acta y una acusación de 1831.",
+  "sust": "mariscal",
+  "verbo": "pedir",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "lafuente",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-fuente.png",
+    null
+   ],
+   [
+    "cartulina",
+    "public/compartido/imagenes/expediente/corcho/papeles/cartulina-a.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 5,
+  "p": 2,
+  "palabras": 44,
+  "respiro": 2.0,
+  "silencio": 0,
+  "seg": 23.0,
+  "voz": 21.0,
+  "texto": "En enero de mil ochocientos cincuenta y dos le escribió al ministro de Hacienda, Manuel de Mendiburu.  Mendiburu tenía pendientes de firma unos vales que, según la carta, eran de otros dos hombres.  La Fuente le pedía un favor: «me los firmara de preferencia».",
+  "af": "La carta de enero, con un solo fragmento subrayado, va del mariscal al ministro Mendiburu: firmar de preferencia.",
+  "sust": "carta",
+  "verbo": "firmar",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "carta1852",
+    "public/videos/003-la-deuda-defraudada/imagenes/higgsfield/obj-19-carta-1852.png",
+    null
+   ],
+   [
+    "mendiburu",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-mendiburu.png",
+    "HACIA 1879"
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 5,
+  "p": 3,
+  "palabras": 42,
+  "respiro": 3.0,
+  "silencio": 0,
+  "seg": 23.1,
+  "voz": 20.1,
+  "texto": "En junio le escribió otra vez.  Se refería a lo que quedaba de un expediente, que había salido con la firma de uno de aquellos dos hombres.  Y fue directo:  «Estos cuarenta mil y pico de pesos me pertenecen a mí exclusivamente».",
+  "af": "Las dos cartas del mismo mariscal, lado a lado: en junio, cuarenta mil pesos «me pertenecen a mí exclusivamente».",
+  "sust": "cartas",
+  "verbo": "pertenecer",
+  "esquema": "A",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "carta1852",
+    "public/videos/003-la-deuda-defraudada/imagenes/higgsfield/obj-19-carta-1852.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 5,
+  "p": 4,
+  "palabras": 19,
+  "respiro": 6.0,
+  "silencio": 0,
+  "seg": 15.1,
+  "voz": 9.1,
+  "texto": "En mil ochocientos cincuenta y cinco, un grabado de Lima retrató a Torrico en una carroza tirada por gallinazos.",
+  "af": "El grabado de 1855 entero: Torrico en una carroza tirada por gallinazos; Lima ya se burlaba.",
+  "sust": "grabado",
+  "verbo": "retratar",
+  "esquema": "A",
+  "fondo": "papel",
+  "piezas": [
+   [
+    "grabado",
+    "public/videos/003-la-deuda-defraudada/imagenes/grabado-1855-gratitud-de-los-gallinazos.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 1
+ },
+ {
+  "esc": 5,
+  "p": 5,
+  "palabras": 21,
+  "respiro": 3.0,
+  "silencio": 0,
+  "seg": 13.0,
+  "voz": 10.0,
+  "texto": "Torrico va fumando un cigarro carísimo que, para Quiroz, representa los millones de pesos repartidos por tramas corruptas de la consolidación.",
+  "af": "La cámara llega al cigarro de Torrico: un lujo que representa los millones repartidos.",
+  "sust": "cigarro",
+  "verbo": "repartir",
+  "esquema": "C",
+  "fondo": "papel",
+  "piezas": [
+   [
+    "grabado",
+    "public/videos/003-la-deuda-defraudada/imagenes/grabado-1855-gratitud-de-los-gallinazos.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 1
+ },
+ {
+  "esc": 6,
+  "p": 1,
+  "palabras": 32,
+  "respiro": 2.5,
+  "silencio": 0,
+  "seg": 17.8,
+  "voz": 15.3,
+  "texto": "Hubo dos plazos para aprobar reclamos en mil ochocientos cincuenta y dos: uno en junio y otro en octubre.  En los meses previos a esos plazos se procesaron los expedientes más fraudulentos.",
+  "af": "Expedientes apilados ante dos plazos de 1852, junio y octubre: los más fraudulentos llegan justo antes.",
+  "sust": "plazos",
+  "verbo": "apurar",
+  "esquema": "B",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "carpeta",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carpeta-cerrada.png",
+    null
+   ],
+   [
+    "reloj",
+    "public/compartido/imagenes/expediente/recortes/reloj-bolsillo.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 6,
+  "p": 2,
+  "palabras": 39,
+  "respiro": 3.0,
+  "silencio": 0,
+  "seg": 21.6,
+  "voz": 18.6,
+  "texto": "De esos veinticuatro millones, aproximadamente dieciséis de cada cien pesos fueron directamente a funcionarios corruptos y a sus secuaces.  Unos años después, casi todos los vales que aún faltaba pagar estaban en manos de unos cuantos comerciantes y especuladores.",
+  "af": "Sobre la pila de 24 millones, una regla de cien casillas con dieciséis en tinta; los vales quedan en pocas manos.",
+  "sust": "regla",
+  "verbo": "desviar",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "pila",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/pila-vales.png",
+    null
+   ],
+   [
+    "tenedor",
+    "public/compartido/imagenes/expediente/figuras/v7/tenedor-vales/tenedor-vales-01.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 6,
+  "p": 3,
+  "palabras": 40,
+  "respiro": 3.5,
+  "silencio": 0,
+  "seg": 22.6,
+  "voz": 19.1,
+  "texto": "La red de corrupción de la consolidación conectó a varias docenas de personas.  En su tiempo había una palabra para señalar a los vinculados con la corrupción o el robo político.  Con ella se conoció a esta red: los consolidados.",
+  "af": "La palabra del episodio, sola y quieta a pantalla completa: los consolidados.",
+  "sust": "los consolidados",
+  "verbo": "nombrar",
+  "esquema": "A",
+  "fondo": "papel",
+  "piezas": [],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 6,
+  "p": 4,
+  "palabras": 16,
+  "respiro": 3.0,
+  "silencio": 0,
+  "seg": 10.6,
+  "voz": 7.6,
+  "texto": "En el pie del grabado de su libro, Quiroz llama a Torrico «Cabecilla de los consolidados».",
+  "af": "Vuelve el grabado y se lee el pie de Quiroz: Torrico, «Cabecilla de los consolidados».",
+  "sust": "cabecilla",
+  "verbo": "encabezar",
+  "esquema": "A",
+  "fondo": "papel",
+  "piezas": [
+   [
+    "grabado",
+    "public/videos/003-la-deuda-defraudada/imagenes/grabado-1855-gratitud-de-los-gallinazos.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 6,
+  "p": 5,
+  "palabras": 29,
+  "respiro": 2.5,
+  "silencio": 0,
+  "seg": 16.4,
+  "voz": 13.9,
+  "texto": "Así se infló la deuda.  Los especuladores, con ayuda de capitalistas y funcionarios, consiguieron que el Estado reconociera reclamos viejos por sumas muy superiores a lo que habían costado.",
+  "af": "La cámara se abre: pila de 24, regla de 16 y acta de Torrico juntas. Así se infló la deuda.",
+  "sust": "deuda",
+  "verbo": "inflarse",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "pila",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/pila-vales.png",
+    null
+   ],
+   [
+    "cartulina",
+    "public/compartido/imagenes/expediente/corcho/papeles/cartulina-a.png",
+    null
+   ],
+   [
+    "torrico",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-torrico.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 6,
+  "p": 6,
+  "palabras": 8,
+  "respiro": 1.5,
+  "silencio": 0,
+  "seg": 5.3,
+  "voz": 3.8,
+  "texto": "Y los vales no se quedaron en Lima.",
+  "af": "Un vale sale de la pila y se detiene en el borde del corcho, donde asoma la postal de Londres.",
+  "sust": "vale",
+  "verbo": "salir",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "pila",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/pila-vales.png",
+    null
+   ],
+   [
+    "vale",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/vale.png",
+    null
+   ]
+  ],
+  "bocetos": [
+   "postal del Támesis (lote B)"
+  ],
+  "motor": 1
+ },
+ {
+  "esc": 7,
+  "p": 1,
+  "palabras": 37,
+  "respiro": 2.0,
+  "silencio": 0,
+  "seg": 19.7,
+  "voz": 17.7,
+  "texto": "Echenique le escribió en septiembre de mil ochocientos cincuenta y dos a la casa de comercio Murrieta, de Londres.  La carta recomendaba a un hombre: Mendiburu, el ministro al que La Fuente le pidió firmar «de preferencia».",
+  "af": "Echenique escribe a Murrieta, en Londres, y la flecha de favor apunta a Mendiburu, el de las cartas del mariscal.",
+  "sust": "recomendación",
+  "verbo": "recomendar",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "echenique",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
+    null
+   ],
+   [
+    "carta1852",
+    "public/videos/003-la-deuda-defraudada/imagenes/higgsfield/obj-19-carta-1852.png",
+    null
+   ],
+   [
+    "mendiburu",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-mendiburu.png",
+    "HACIA 1879"
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 7,
+  "p": 2,
+  "palabras": 59,
+  "respiro": 4.0,
+  "silencio": 0,
+  "seg": 32.2,
+  "voz": 28.2,
+  "texto": "Echenique lo envió a Londres en mil ochocientos cincuenta y tres, con dos encargos.  Uno era renegociar el arreglo de mil ochocientos cuarenta y nueve con los acreedores de Londres.  El otro es el que importa aquí.  Tenía que ver con los vales: cambiar parte de la deuda de adentro, la interna, por deuda nueva de afuera, la externa.",
+  "af": "Sobre la ruta Lima–Londres viajan dos sobres; el segundo encargo, subrayado: cambiar deuda interna por externa.",
+  "sust": "encargo",
+  "verbo": "cambiar",
+  "esquema": "B",
+  "fondo": "mapa",
+  "piezas": [
+   [
+    "mendiburu",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-mendiburu.png",
+    "HACIA 1879"
+   ],
+   [
+    "sobre",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/sobre-pago.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 4
+ },
+ {
+  "esc": 7,
+  "p": 3,
+  "palabras": 40,
+  "respiro": 5.0,
+  "silencio": 0,
+  "seg": 24.1,
+  "voz": 19.1,
+  "texto": "Desde mil ochocientos cuarenta y nueve, el Perú volvía a pagar en Londres, y allá había recuperado su crédito público.  Un bono era una promesa de pago, como el vale, pero de la deuda externa, y se cobraba en Londres.",
+  "af": "En el Atlántico, el vale y el bono quietos lado a lado: la misma promesa de pago, Lima contra Londres.",
+  "sust": "bono",
+  "verbo": "prometer",
+  "esquema": "A",
+  "fondo": "mapa",
+  "piezas": [
+   [
+    "vale",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/vale.png",
+    null
+   ],
+   [
+    "bono",
+    "public/compartido/imagenes/expediente/recortes/bono-londres.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 8,
+  "p": 1,
+  "palabras": 56,
+  "respiro": 6.0,
+  "silencio": 0,
+  "seg": 32.8,
+  "voz": 26.8,
+  "texto": "Pongamos un vale de mil pesos.  En el mercado, ese vale se vendía por unos cuatrocientos.  Un bono de mil pesos, en cambio, pronto llegó a venderse por casi mil.  Ahora imagina que el Estado te recibe el vale y te entrega un bono por la misma suma escrita.  Tus cuatrocientos pesos se vuelven casi mil.",
+  "af": "El mismo papel de mil pesos pesa distinto en dos balanzas de la misma escala: el vale, unos 400; el bono, casi 1000.",
+  "sust": "vale y bono",
+  "verbo": "valer",
+  "esquema": "A",
+  "fondo": "mesa",
+  "piezas": [
+   [
+    "vale",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/vale.png",
+    null
+   ],
+   [
+    "bono",
+    "public/compartido/imagenes/expediente/recortes/bono-londres.png",
+    null
+   ]
+  ],
+  "bocetos": [
+   "balanza (lote A)",
+   "balanza (lote A)"
+  ],
+  "motor": 3
+ },
+ {
+  "esc": 8,
+  "p": 2,
+  "palabras": 39,
+  "respiro": 0,
+  "silencio": 0,
+  "seg": 18.6,
+  "voz": 18.6,
+  "texto": "Un canje así, de vales por bonos, ya se había firmado antes de ese viaje.  El Estado contrató con Joseph Hegan dos millones en vales por dos millones en bonos.  Quiroz llama a ese negocio una especulación muy rentable.",
+  "af": "Hegan en su cartulina y dos fajos iguales de dos millones, vales y bonos, unidos por el arco del canje.",
+  "sust": "canje",
+  "verbo": "canjear",
+  "esquema": "C",
+  "fondo": "mesa",
+  "piezas": [
+   [
+    "hegan",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-hegan.png",
+    null
+   ],
+   [
+    "pila",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/pila-vales.png",
+    null
+   ],
+   [
+    "bono",
+    "public/compartido/imagenes/expediente/recortes/bono-londres.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 4
+ },
+ {
+  "esc": 9,
+  "p": 1,
+  "palabras": 63,
+  "respiro": 6.5,
+  "silencio": 0,
+  "seg": 36.6,
+  "voz": 30.1,
+  "texto": "Con esa diferencia, el negocio estaba en tener los vales antes del canje.  Después llegaron los contratos grandes, con dos casas que vendían el guano del Estado.  Esas casas habían juntado vales antes de firmar, y ganaron con la subida.  Según Quiroz, con esos y otros contratos de canje, cerca de la mitad de los veinticuatro millones se volvió deuda externa, en silencio.",
+  "af": "Una línea, FIRMA DEL CONTRATO, separa los vales juntados antes; el corrector rodea en ocre la mitad de la pila.",
+  "sust": "mitad",
+  "verbo": "volverse externa",
+  "esquema": "C",
+  "fondo": "mesa",
+  "piezas": [
+   [
+    "pila",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/pila-vales.png",
+    null
+   ],
+   [
+    "pliego_l",
+    "public/compartido/imagenes/expediente/recortes/pliego-lacrado.png",
+    null
+   ],
+   [
+    "pliego_a",
+    "public/compartido/imagenes/expediente/recortes/pliego-abierto.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 9,
+  "p": 2,
+  "palabras": 49,
+  "respiro": 2.0,
+  "silencio": 0,
+  "seg": 25.4,
+  "voz": 23.4,
+  "texto": "En el papel, el Estado pagaba menos interés, porque el bono rendía menos que el vale.  Pero, para Quiroz, comprometía su crédito público en Londres para pagar una deuda creada en gran parte con deshonestidad en su propia administración.  Y esos canjes hacían más difícil investigarla y anularla después.",
+  "af": "Bajo el vale 6 %, bajo el bono 4,5 %; pero un cordel ata el crédito público y una carpeta INVESTIGACIÓN se cierra.",
+  "sust": "crédito",
+  "verbo": "comprometer",
+  "esquema": "C",
+  "fondo": "mesa",
+  "piezas": [
+   [
+    "vale",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/vale.png",
+    null
+   ],
+   [
+    "bono",
+    "public/compartido/imagenes/expediente/recortes/bono-londres.png",
+    null
+   ],
+   [
+    "carpeta",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carpeta-cerrada.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 4
+ },
+ {
+  "esc": 9,
+  "p": 3,
+  "palabras": 42,
+  "respiro": 4.0,
+  "silencio": 0,
+  "seg": 24.1,
+  "voz": 20.1,
+  "texto": "Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el Estado debía pagar enteros.  Quiroz llama a esos canjes un lavado: se diseñaron para que los vales manchados por su origen salieran limpios, como bonos.",
+  "af": "Por un lado entran vales manchados, por el otro salen bonos limpios; LAVAR en tiza, y el cuervo se lleva una moneda.",
+  "sust": "lavado",
+  "verbo": "lavar",
+  "esquema": "B",
+  "fondo": "mesa",
+  "piezas": [
+   [
+    "vale",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/vale.png",
+    null
+   ],
+   [
+    "bono",
+    "public/compartido/imagenes/expediente/recortes/bono-londres.png",
+    null
+   ],
+   [
+    "cuervo",
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-moneda.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 10,
+  "p": 1,
+  "palabras": 37,
+  "respiro": 0,
+  "silencio": 0,
+  "seg": 17.7,
+  "voz": 17.7,
+  "texto": "Pero alguien habló.  En agosto de mil ochocientos cincuenta y tres, Domingo Elías publicó dos cartas en El Comercio contra la consolidación.  Era el mismo que movió el reclamo de Novoa, y conocía el negocio por dentro.",
+  "af": "El recorte de El Comercio, agosto de 1853, sale de Elías con una flecha de denuncia.",
+  "sust": "denuncia",
+  "verbo": "publicar",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "elias",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-elias.png",
+    "REHACER: BANDA"
+   ],
+   [
+    "periodico",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/periodico.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 10,
+  "p": 2,
+  "palabras": 49,
+  "respiro": 3.0,
+  "silencio": 0,
+  "seg": 26.4,
+  "voz": 23.4,
+  "texto": "Elías sostenía que la consolidación no beneficiaba a los reclamantes originales, sino a los que especulaban con los vales.  Y el gobierno apresó a Elías, que al salir encabezó una revolución contra Echenique.  Según Quiroz, el estudio de la documentación oficial confirmó el grueso de las denuncias de Elías.",
+  "af": "La flecha de castigo cae sobre el que denunció, LO APRESA, y de él sale otra: encabeza la revolución.",
+  "sust": "castigo",
+  "verbo": "apresar",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "elias",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-elias.png",
+    "REHACER: BANDA"
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 10,
+  "p": 3,
+  "palabras": 31,
+  "respiro": 6.0,
+  "silencio": 0,
+  "seg": 20.8,
+  "voz": 14.8,
+  "texto": "Elías no denunciaba desde afuera.  Él mismo movía expedientes por comisión, y Echenique le había quitado el contrato para cargar el guano.  Su denuncia traía información y también defendía sus intereses.",
+  "af": "Bajo la foto de Elías, dos notas: cobra comisión por expedientes y Echenique le quita el carguío del guano.",
+  "sust": "intereses",
+  "verbo": "defender",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "elias",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-elias.png",
+    "REHACER: BANDA"
+   ],
+   [
+    "pliego_a",
+    "public/compartido/imagenes/expediente/recortes/pliego-abierto.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 10,
+  "p": 4,
+  "palabras": 12,
+  "respiro": 0,
+  "silencio": 0,
+  "seg": 5.7,
+  "voz": 5.7,
+  "texto": "Y a Elías todavía le faltaba aparecer en esa lista de pagos.",
+  "af": "Vuelve el borde del libro de pagos, con su renglón encerrado en rojo y todavía ilegible.",
+  "sust": "lista",
+  "verbo": "faltar",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "elias",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-elias.png",
+    "REHACER: BANDA"
+   ]
+  ],
+  "bocetos": [
+   "libro de cuentas (lote C)"
+  ],
+  "motor": 1
+ },
+ {
+  "esc": 11,
+  "p": 1,
+  "palabras": 47,
+  "respiro": 2.0,
+  "silencio": 0,
+  "seg": 24.5,
+  "voz": 22.5,
+  "texto": "Pero el que denunció llegó al poder.  La revolución se volvió una guerra civil en casi todo el país.  En mil ochocientos cincuenta y cinco cayó Echenique y volvió Castilla, el de la ley de consolidación.  Elías, el que había estado preso, fue su ministro de Hacienda.",
+  "af": "Dos flechas a la misma altura sobre Elías: LO APRESA a un lado, MINISTRO DE HACIENDA al otro; Echenique cuelga torcido.",
+  "sust": "ministro",
+  "verbo": "llegar al poder",
+  "esquema": "A",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "elias",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-elias.png",
+    "REHACER: BANDA"
+   ],
+   [
+    "echenique",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
+    null
+   ],
+   [
+    "castilla",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castilla.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 11,
+  "p": 2,
+  "palabras": 29,
+  "respiro": 2.5,
+  "silencio": 0,
+  "seg": 16.4,
+  "voz": 13.9,
+  "texto": "Echenique defendió la consolidación en un libro de mil ochocientos cincuenta y cinco: sostenía que miles de familias se habían beneficiado con ella.  Quiroz lo llama una cínica pretensión.",
+  "af": "El libro de la defensa de 1855 dice «miles de familias»; al lado vuelven los vales en pocas manos.",
+  "sust": "defensa",
+  "verbo": "defender",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "libro1855",
+    "public/videos/003-la-deuda-defraudada/imagenes/higgsfield/obj-18-libro-1855.png",
+    null
+   ],
+   [
+    "tenedor",
+    "public/compartido/imagenes/expediente/figuras/v7/tenedor-vales/tenedor-vales-01.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 11,
+  "p": 3,
+  "palabras": 24,
+  "respiro": 2.0,
+  "silencio": 0,
+  "seg": 13.5,
+  "voz": 11.5,
+  "texto": "En plena guerra, Castilla había decretado la libertad de las personas esclavizadas.  Según Quiroz, lo hizo para ganar respaldo popular y para reclutar soldados.",
+  "af": "La hoja del decreto de Huancayo, 3 de diciembre de 1854, quieta: Castilla libera para ganar apoyo y soldados.",
+  "sust": "decreto",
+  "verbo": "liberar",
+  "esquema": "A",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "hojaley",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/hoja-ley.png",
+    null
+   ],
+   [
+    "castilla",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castilla.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 1
+ },
+ {
+  "esc": 12,
+  "p": 1,
+  "palabras": 65,
+  "respiro": 7.0,
+  "silencio": 0,
+  "seg": 38.1,
+  "voz": 31.1,
+  "texto": "Ya en el poder, el nuevo gobierno indemnizó a los antiguos dueños, con trescientos pesos por cada persona liberada.  En total les entregó casi ocho millones de pesos, la mayor parte en vales nuevos.  En esa lista de pagos hay un renglón con el nombre del nuevo ministro de Hacienda.  Domingo Elías, el tercer antiguo dueño más importante, recibió ciento once mil pesos en vales.",
+  "af": "En el libro de pagos de la indemnización, un renglón encerrado en rojo: Domingo Elías, 111 000 pesos en vales.",
+  "sust": "lista de pagos",
+  "verbo": "cobrar",
+  "esquema": "C",
+  "fondo": "mesa",
+  "piezas": [
+   [
+    "elias",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-elias.png",
+    "REHACER: BANDA"
+   ]
+  ],
+  "bocetos": [
+   "libro de cuentas, plano cercano (lote C)"
+  ],
+  "motor": 3
+ },
+ {
+  "esc": 12,
+  "p": 2,
+  "palabras": 55,
+  "respiro": 2.0,
+  "silencio": 0,
+  "seg": 28.3,
+  "voz": 26.3,
+  "texto": "Algunos antiguos dueños contaron a personas que ya habían muerto, o inflaron las cifras.  Y esos vales se pagaron puntualmente: hacia mil ochocientos sesenta, ya se pagaban casi por su suma escrita.  Según Quiroz, Castilla y Elías pagaban así favores políticos, para asegurar el respaldo de la élite al nuevo gobierno, a costa del Estado.",
+  "af": "Marcas de duda al margen del libro; el vale de manumisión, junto al de consolidación, se paga casi entero.",
+  "sust": "vales nuevos",
+  "verbo": "pagar",
+  "esquema": "C",
+  "fondo": "mesa",
+  "piezas": [
+   [
+    "vale",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/vale.png",
+    null
+   ]
+  ],
+  "bocetos": [
+   "libro de cuentas (lote C)",
+   "vale de manumisión (lote C)"
+  ],
+  "motor": 2
+ },
+ {
+  "esc": 12,
+  "p": 3,
+  "palabras": 26,
+  "respiro": 3.0,
+  "silencio": 0,
+  "seg": 15.4,
+  "voz": 12.4,
+  "texto": "Entonces, para Quiroz, el nuevo gobierno repetía, en otra forma, lo que Elías había denunciado en sus cartas.  Eran favores del Estado para un grupo pequeño.",
+  "af": "El recorte de 1853 y el libro de pagos de 1855, con la foto de Elías entre los dos: denunció y cobró.",
+  "sust": "Elías",
+  "verbo": "repetir",
+  "esquema": "A",
+  "fondo": "mesa",
+  "piezas": [
+   [
+    "periodico",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/periodico.png",
+    null
+   ],
+   [
+    "elias",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-elias.png",
+    "REHACER: BANDA"
+   ]
+  ],
+  "bocetos": [
+   "libro de cuentas cerrado (lote C)"
+  ],
+  "motor": 2
+ },
+ {
+  "esc": 13,
+  "p": 1,
+  "palabras": 46,
+  "respiro": 2.5,
+  "silencio": 0,
+  "seg": 24.5,
+  "voz": 22.0,
+  "texto": "Aun así, se investigó.  La junta de mil ochocientos cincuenta y cinco hizo una investigación exhaustiva, y al principio la respaldaron el gobierno y el Congreso.  La junta encontró unos doce millones de pesos en expedientes irregulares o ilegales: más de la mitad de los veinticuatro.",
+  "af": "Vuelve el informe de la junta y la marca roja cubre más de la mitad de la pila: doce millones irregulares.",
+  "sust": "junta",
+  "verbo": "encontrar",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "carpetaab",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carpeta-abierta.png",
+    null
+   ],
+   [
+    "folio",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/folio-reclamo.png",
+    null
+   ],
+   [
+    "pila",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/pila-vales.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 13,
+  "p": 2,
+  "palabras": 45,
+  "respiro": 4.5,
+  "silencio": 0,
+  "seg": 26.0,
+  "voz": 21.5,
+  "texto": "A fines de mil ochocientos cincuenta y seis, una ley suspendió el pago de los vales fraudulentos.  También detuvo, por un tiempo, los canjes por bonos.  Algunas personas fueron llevadas a juicio, pero muchas ya habían huido del país, entre ellas Torrico, Echenique y Mendiburu.",
+  "af": "La ley de 1856 suspende el pago, pero las tres fotos de los acusados cuelgan torcidas: huyeron antes del juicio.",
+  "sust": "acusados",
+  "verbo": "huir",
+  "esquema": "B",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "hojaley",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/hoja-ley.png",
+    null
+   ],
+   [
+    "torrico",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-torrico.png",
+    null
+   ],
+   [
+    "echenique",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
+    null
+   ],
+   [
+    "mendiburu",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-mendiburu.png",
+    "HACIA 1879"
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 14,
+  "p": 1,
+  "palabras": 58,
+  "respiro": 5.0,
+  "silencio": 0,
+  "seg": 32.7,
+  "voz": 27.7,
+  "texto": "Los que tenían vales y bonos protestaron.  Decían que un vale era como un billete: quien lo compró no tenía por qué perder.  Una de sus peticiones llegó al gobierno en enero de mil ochocientos cincuenta y siete.  La encabezaban tres de ellos, y el primer nombre era Hegan, probablemente el mismo del canje de los dos millones.",
+  "af": "El vale endosado pasa de mano en mano; la petición de 1857 la encabeza Hegan, el del canje de los dos millones.",
+  "sust": "petición",
+  "verbo": "protestar",
+  "esquema": "C",
+  "fondo": "mesa",
+  "piezas": [
+   [
+    "valerev",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/vale-reverso.png",
+    null
+   ],
+   [
+    "mano",
+    "public/compartido/imagenes/expediente/utileria/mano-tendida.png",
+    null
+   ],
+   [
+    "pliego_l",
+    "public/compartido/imagenes/expediente/recortes/pliego-lacrado.png",
+    null
+   ],
+   [
+    "hegan",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-hegan.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 14,
+  "p": 2,
+  "palabras": 47,
+  "respiro": 4.0,
+  "silencio": 0,
+  "seg": 26.5,
+  "voz": 22.5,
+  "texto": "Los diplomáticos de Gran Bretaña y de Francia respaldaron a los que tenían vales y bonos.  Barcos de guerra ingleses y franceses estaban listos para intervenir.  Según Quiroz, aceptar lo que pedían los extranjeros era probablemente lo único que Castilla podía hacer para seguir en el poder.",
+  "af": "Dos cartulinas de diplomáticos y barcos de guerra en el horizonte de las islas: la presión cae sobre Castilla.",
+  "sust": "barcos",
+  "verbo": "presionar",
+  "esquema": "C",
+  "fondo": "chinchaplano",
+  "piezas": [
+   [
+    "castilla",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castilla.png",
+    null
+   ]
+  ],
+  "bocetos": [
+   "barcos de guerra 1857 (lote B)"
+  ],
+  "motor": 3
+ },
+ {
+  "esc": 14,
+  "p": 3,
+  "palabras": 18,
+  "respiro": 4.0,
+  "silencio": 0,
+  "seg": 12.6,
+  "voz": 8.6,
+  "texto": "Elías, que se oponía a restaurar los vales, ya había tenido que dejar el ministerio por la presión.",
+  "af": "La flecha MINISTRO DE HACIENDA de Elías se tacha: ya se había ido antes de la ley.",
+  "sust": "Elías",
+  "verbo": "dejar el cargo",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "elias",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-elias.png",
+    "REHACER: BANDA"
+   ]
+  ],
+  "bocetos": [],
+  "motor": 1
+ },
+ {
+  "esc": 14,
+  "p": 4,
+  "palabras": 48,
+  "respiro": 0,
+  "silencio": 2.0,
+  "seg": 24.9,
+  "voz": 22.9,
+  "texto": "En marzo de mil ochocientos cincuenta y siete, Castilla y el Congreso dieron otra ley.  Restauró todos los acuerdos sobre bonos y canjes que se habían suspendido.  Quiroz la llama una ley de tabla rasa, porque en los hechos absolvía a los especuladores y funcionarios que se beneficiaron.",
+  "af": "La ley de 1857 cae sobre la pila; el rojo del corrector se borra y queda solo el sello ABSUELTO.",
+  "sust": "ley",
+  "verbo": "absolver",
+  "esquema": "A",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "pila",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/pila-vales.png",
+    null
+   ],
+   [
+    "hojaley",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/hoja-ley.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 14,
+  "p": 5,
+  "palabras": 44,
+  "respiro": 3.0,
+  "silencio": 0,
+  "seg": 24.0,
+  "voz": 21.0,
+  "texto": "Entonces, ¿cómo se le quita la mancha a una deuda?  La junta encontró el fraude.  Pero los vales ya habían cambiado de manos.  Buena parte ya eran bonos de Londres.  Y detrás tenían diplomáticos y barcos de guerra.  Y una ley lo restauró todo.",
+  "af": "La nota amarilla del gancho vuelve; la junta, los bonos, los barcos y la ley brillan uno por uno como respuesta.",
+  "sust": "respuesta",
+  "verbo": "restaurar",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "nota",
+    "public/compartido/imagenes/expediente/corcho/papeles/nota-amarilla.png",
+    null
+   ],
+   [
+    "carpetaab",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carpeta-abierta.png",
+    null
+   ],
+   [
+    "bono",
+    "public/compartido/imagenes/expediente/recortes/bono-londres.png",
+    null
+   ],
+   [
+    "hojaley",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/hoja-ley.png",
+    null
+   ]
+  ],
+  "bocetos": [
+   "barcos (lote B)"
+  ],
+  "motor": 1
+ },
+ {
+  "esc": 15,
+  "p": 1,
+  "palabras": 47,
+  "respiro": 2.5,
+  "silencio": 0,
+  "seg": 25.0,
+  "voz": 22.5,
+  "texto": "En el libro de Quiroz, nadie de esta historia aparece condenado.  Para Quiroz, eso no cierra el caso: la prueba del historiador no es la del juez.  La del historiador trabaja con probabilidades, y la falta de una sentencia no quiere decir que no haya habido corrupción.",
+  "af": "Dos actas con sus sellos, SIN PENA REGISTRADA y ASCENDIDO, junto a la pizarra: sin sentencia no quiere decir sin corrupción.",
+  "sust": "actas",
+  "verbo": "condenar",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "cartulina",
+    "public/compartido/imagenes/expediente/corcho/papeles/cartulina-a.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 15,
+  "p": 2,
+  "palabras": 29,
+  "respiro": 7.0,
+  "silencio": 0,
+  "seg": 20.9,
+  "voz": 13.9,
+  "texto": "¿Cuánto costó la corrupción de esos años?  Según la estimación de Quiroz, en la década de mil ochocientos cincuenta costó el doble que en la de mil ochocientos cuarenta.",
+  "af": "Dos pilas a la misma escala, 1840–1849 con 25 millones y 1850–1859 con 50: la década costó el doble.",
+  "sust": "pilas",
+  "verbo": "duplicar",
+  "esquema": "B",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "pila",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/pila-vales.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 3
+ },
+ {
+  "esc": 15,
+  "p": 3,
+  "palabras": 35,
+  "respiro": 2.0,
+  "silencio": 0,
+  "seg": 18.7,
+  "voz": 16.7,
+  "texto": "La ley de mil ochocientos cincuenta y siete tampoco cerró el asunto.  Según Quiroz, al restaurar esa deuda, reforzó una costumbre: compañías extranjeras que compraban a funcionarios para ganar contratos del guano cada vez mayores.",
+  "af": "Un hilo sale de la ley de 1857 hacia la derecha y el riel de fechas se estira hasta 1869.",
+  "sust": "riel",
+  "verbo": "seguir",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "hojaley",
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/hoja-ley.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 2
+ },
+ {
+  "esc": 15,
+  "p": 4,
+  "palabras": 69,
+  "respiro": 1.5,
+  "silencio": 0,
+  "seg": 34.5,
+  "voz": 33.0,
+  "texto": "En mil ochocientos sesenta y nueve, el Perú firmó uno de esos contratos con la casa Dreyfus.  Para que se ratificara, Dreyfus hizo entrar como accionistas a peruanos interesados en defenderlo.  Entre ellos estaba un hermano de Torrico.  Y estaba Nicanor González, al que Quiroz cuenta entre los que facilitaron el desvío de fondos públicos en los años de la consolidación.  En su libro, lo llama el viejo consolidado.",
+  "af": "La lista de accionistas de Dreyfus, renglón por renglón; el corrector subraya a Nicanor González y lo une a los consolidados.",
+  "sust": "lista",
+  "verbo": "firmar",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "lista",
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/carta-lista-abierta.png",
+    null
+   ],
+   [
+    "gonzalez",
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-nicanor-gonzalez.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 4
+ },
+ {
+  "esc": 15,
+  "p": 5,
+  "palabras": 29,
+  "respiro": 1.5,
+  "silencio": 0,
+  "seg": 15.4,
+  "voz": 13.9,
+  "texto": "Con ese contrato y sus socios de París, Dreyfus llegó a controlar casi como un monopolio el grueso de las finanzas del Perú.  Esa es la cuenta que sigue.",
+  "af": "La cita del control casi monopólico y las pruebas de imprenta que se cierran sobre el corcho: la cuenta sigue.",
+  "sust": "cuenta",
+  "verbo": "seguir",
+  "esquema": "C",
+  "fondo": "corcho",
+  "piezas": [
+   [
+    "pruebas",
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-pruebas-imprenta.png",
+    null
+   ]
+  ],
+  "bocetos": [],
+  "motor": 1
+ }
+]
