@@ -443,37 +443,66 @@ const PRESENTE_DB = -15.6;
  * (V4 21,01–22,14 s, cuadros 631–664) y vuelve a bajar con «Debajo».
  */
 const RESPIRO_ESPANA = { sube: Math.round(CORTE.v4Desde * FPS) + 2, baja: Math.round(CORTE.v4Hasta * FPS) - 6 };
+/**
+ * El relevo de la temporal a la pista del hueco (auditoría de sonido V4, 2026-12-12). Antes la temporal se apagaba en 2462–2522
+ * (82,1–84,1 s, a mitad de «los mayores de 55») y no entraba nada hasta 4384: 62 s sin música. Ahora las dos se cruzan con un
+ * fundido de potencia constante de 3,2 s (BIBLIOTECA §5: 3–7 s, empezando en pulso): empieza en un pulso de la temporal
+ * (84,78 s; pista 85,25 s, extrapolado de `musica/rejillas.json`, período 0,82 s) y termina cuando la voz retoma «Al que no podía
+ * pagar» (87,96 s), con un compás de la pista nueva cayendo justo ahí. La temporal sigue sonando hasta ahí (la pista dura 90,98 s).
+ */
+const RELEVO = { desde: 2543, hasta: 2639 };
 const MUSICA_PUNTOS: [number, number][] = [
   [0, BAJO_DB], [v4DeV3(443), BAJO_DB], [v4DeV3(458), PRESENTE_DB], [v4DeV3(486), PRESENTE_DB], [v4DeV3(500), BAJO_DB],
   [RESPIRO_ESPANA.sube, BAJO_DB], [RESPIRO_ESPANA.sube + 10, PRESENTE_DB], [RESPIRO_ESPANA.baja, PRESENTE_DB], [RESPIRO_ESPANA.baja + 12, BAJO_DB],
-  [v4DeV3(2560), BAJO_DB], [v4DeV3(2620), -60],
 ];
+/** potencia constante: la que sale lleva cos, la que entra sen (la suma de potencias queda en 1) */
+const cruce = (f: number, desde: number, hasta: number): number => Math.sin((Math.PI / 2) * interpolate(f, [desde, hasta], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }));
 const nivelMusica = (f: number): number => {
   const db = interpolate(f, MUSICA_PUNTOS.map((p) => p[0]), MUSICA_PUNTOS.map((p) => p[1]), { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
-  return Math.pow(10, db / 20);
+  if (f >= RELEVO.hasta) return 0;
+  // la pista empieza a sonar en el cuadro 0: 3 cuadros de entrada para que el primer cuadro no arranque en seco
+  const entrada = interpolate(f, [0, 3], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  return entrada * Math.pow(10, db / 20) * Math.cos((Math.PI / 2) * interpolate(f, [RELEVO.desde, RELEVO.hasta], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }));
 };
 
 /**
- * EL HUECO DE MÚSICA (pendiente: Karma está eligiendo la pista). La temporal se acaba en V3 ≈ 87 s y la cama del cierre entra en
- * V3 150 s. En cuadros V4 (calculados con `retiempo.ts`): la temporal baja de 2462 a 2522 (−60 dB desde 84,07 s) y la cama sube de
- * 4384 a 4402 (146,13–146,73 s): el hueco sin música es 2522–4384 (62,1 s). `HUECO` va de 2462 a 4402 para cruzarse con las dos.
- * Para que entre una pista basta poner su ruta (relativa a `public/`) en `pista`: se monta en ese tramo con fundidos de 18 cuadros
- * (se cruza con la temporal y con la cama), a `db` bajo la voz. `trimBefore` en cuadros, por si la pista trae silencio al empezar.
+ * EL HUECO DE MÚSICA · pista TEMPORAL hasta que llegue la de Suno que Karma va a encargar (auditoría de sonido V4, 2026-12-12).
+ * Es `ep1-cierre_v1` (Suno de Gerson, «chacona cansada», do mayor, ≈ 58 BPM), leída del montaje ya hecho del Ep. 1
+ * (`005…/musica/s10-m3a.mp3`, 128 kb/s, ya en git: no se agrega ningún MP3). En ese montaje la chacona sola va de 8,24 s a 104 s
+ * (segundo de la pista original = segundo del montaje + 22,31, `005…/musica_v3.json`); se usa de 11,74 a 74,4 s, lejos del
+ * cruce con aprender-a-medir (2,7–8,2 s) y de mascotas (114,9 s). Se eligió por familia: cierre ↔ aprender-a-medir 0,97 de croma
+ * (BIBLIOTECA, «familia plana-sol/do», la misma de la cama s06-puente y del tema); `ep1-recorrido_v1` es de la familia de mi menor
+ * y cruzaba dos veces de familia. El montaje ya trae el ducking del Ep. 1 (−36,8 LUFS en el tramo, medido): va a −2 dB → ≈ −38,8 LUFS,
+ * como la temporal (−36,7) y la cama (−37,8); a −0,5 dB quedaba 18,8–19,7 dB bajo la voz en 80–100 s y 120–140 s (medido en el
+ * render de audio), por debajo de los 20 dB de §6.
+ * - Entra con el relevo (cuadros 2543–2639, potencia constante); el compás de la chacona (pista 37,23 s) cae en «Al que» (87,96 s).
+ * - EL SILENCIO DELIBERADO (§6): tras «la diferencia se la quedaba el corregidor» (el dato más fuerte, el único rojo) la voz para
+ *   1,76 s (126,56–128,32 s) con la imagen terminada y quieta. La música se RETIRA ahí (8 cuadros de salida que acaban con
+ *   «corregidor») y vuelve con «La venta de cargos» (18 cuadros). Es el único tramo sin música del short.
+ * - Sale cruzándose con la cama del cierre, que entra en 4384 (146,13 s) con 18 cuadros: la chacona baja en 36 cuadros.
  */
+const SILENCIO = { sale: 3789, calla: 3797, vuelve: 3850, llena: 3868 };
 export const HUECO = {
-  desde: v4DeV3(2560),
-  hasta: v4DeV3(4500) + 18,
-  pista: null as string | null,
-  trimBefore: 0,
-  db: BAJO_DB,
+  desde: RELEVO.desde,
+  hasta: v4DeV3(4500) + 36,
+  pista: 'videos/005-la-plata-y-el-mercurio/musica/s10-m3a.mp3' as string | null,
+  trimBefore: 352,
+  db: -2,
 };
 const MusicaHueco: React.FC = () => {
   if (!HUECO.pista) return null;
   const dura = HUECO.hasta - HUECO.desde;
+  const cama = v4DeV3(4500);
   return (
-    <Sequence from={HUECO.desde} durationInFrames={dura} layout="none" name="música · hueco 84–147 s">
+    <Sequence from={HUECO.desde} durationInFrames={dura} layout="none" name="música · hueco 85–147 s (TEMPORAL: ep1-cierre_v1)">
       <Audio src={staticFile(HUECO.pista)} trimBefore={HUECO.trimBefore}
-        volume={(f) => Math.pow(10, interpolate(f, [0, 18, dura - 18, dura], [-60, HUECO.db, HUECO.db, -60], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) / 20)} />
+        volume={(fl) => {
+          const f = fl + HUECO.desde;
+          const entra = cruce(f, RELEVO.desde, RELEVO.hasta);
+          const baja = Math.cos((Math.PI / 2) * interpolate(f, [cama, HUECO.hasta], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }));
+          const silencio = 1 - interpolate(f, [SILENCIO.sale, SILENCIO.calla, SILENCIO.vuelve, SILENCIO.llena], [0, 1, 1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+          return Math.pow(10, HUECO.db / 20) * entra * baja * silencio;
+        }} />
     </Sequence>
   );
 };
