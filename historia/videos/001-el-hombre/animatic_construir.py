@@ -341,7 +341,9 @@ for alto_, pisa_ in zip(ALTOS, PISAS):
     borde += pisa_
     YT.append(borde - alto_ / 2)
     borde -= alto_
-g3 = [img(V10 + f + ".png", 960, round(YT[k], 1), 1920, 0, sombra=False, entra="corte") for k, f in enumerate(TRAMOS)]
+# v11 (2026-12-12): el borde de abajo de cada tramo corta por una costura que sigue la imagen (diseno/costuras_s03.py), no por
+# una rampa pareja: la gente del borde ya no queda translúcida. La Católica, que no pisa a nadie, sigue en v10
+g3 = [img((V10 if k == 0 else H + "v11/") + f + ".png", 960, round(YT[k], 1), 1920, 0, sombra=False, entra="corte") for k, f in enumerate(TRAMOS)]
 # los afiches, en pantalla (fijos), en escalón sobre la pared blanca a la derecha del balcón
 # cada afiche cae con su palabra, medida en la toma (palabras_P7.json), 0,12 s antes
 AF = [(1440, 330, "REFORMA AGRARIA", P(s, "reforma") - 0.12), (1440, 480, "NACIONALIZACIÓN", P(s, "empresas") - 0.12), (1440, 630, "UN PAÍS NUEVO", P(s, "país") - 0.12)]
@@ -364,7 +366,10 @@ FX, FY = round(SIL_X - (640 - 960) / 1.4), round(SIL_Y - (400 - 540) / 1.4)
 # despacio, va parejo a ~650 px/s (pico ~860, simulado con las mismas curvas de easings.ts) y frena en Velasco sin paradas.
 METAS = [round(560 + (FY - 560) * (i + 1) / 6) for i in range(5)]
 viaje = [cam(sale + 0.8 * i, 0, 3.5, 960, METAS[i], 1.08, "natural") for i in range(5)]
-s03 = {"capas": g3, "camara": [cam(W(s, 0), 0, round(sale - W(s, 0), 2), 980, 560, 1.08, "solemne"), *viaje,
+s03 = {"capas": g3,
+       # el viaje llega a ~31 px por cuadro: el mismo obturador que el paneo de s02
+       "obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24},
+       "camara": [cam(W(s, 0), 0, round(sale - W(s, 0), 2), 980, 560, 1.08, "solemne"), *viaje,
                                 cam(sale + 4.0, 0, round(llega - sale - 4.0, 2), FX, FY, 1.4, "solemne")],
        "sfx": [{"en": en + 0.5, "nombre": "afiche", "volumen": 0.35} for _, _, _, en in AF] + [{"en": W(s, 4, "trotskista") + 0.5, "nombre": "hoja", "volumen": 0.3}],
        "rotulos": [rot(W(s, 0, "universidad"), "ficha", ["PUCP · INGRESO 1974", "ENTRE LOS PRIMEROS PUESTOS"], 110, 110, hasta=P(s, "puestos") + 0.5),  # sale al cerrar su frase: no queda sobre la refinería ni las tanquetas

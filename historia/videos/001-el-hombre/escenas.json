@@ -2141,7 +2141,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v10/s03-3-reforma.png",
+      "src": "imagenes/higgsfield/v11/s03-3-reforma.png",
       "x": 960,
       "y": -390.0,
       "w": 1920,
@@ -2151,7 +2151,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v10/s03-4-talara.png",
+      "src": "imagenes/higgsfield/v11/s03-4-talara.png",
       "x": 960,
       "y": -1320.0,
       "w": 1920,
@@ -2161,7 +2161,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v10/s03-5-tanquetas.png",
+      "src": "imagenes/higgsfield/v11/s03-5-tanquetas.png",
       "x": 960,
       "y": -2034.0,
       "w": 1920,
@@ -2171,7 +2171,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v10/s03-6-palacio.png",
+      "src": "imagenes/higgsfield/v11/s03-6-palacio.png",
       "x": 960,
       "y": -2798.0,
       "w": 1920,
@@ -2311,6 +2311,12 @@
       "fija": true
      }
     ],
+    "obturador": {
+     "angulo": 90,
+     "umbral": 16,
+     "paso": 3,
+     "max": 24
+    },
     "camara": [
      {
       "en": 0.3,
