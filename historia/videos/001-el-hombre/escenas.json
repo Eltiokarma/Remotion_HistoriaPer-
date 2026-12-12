@@ -6306,49 +6306,7 @@
     "capas": [
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/capas/cielo-andino.png",
-      "x": 960,
-      "y": 540,
-      "w": 2700,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "z": -1.2,
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.8,
-        "dura": 0.01
-       }
-      ],
-      "mueve": [
-       {
-        "en": 0,
-        "dura": 70,
-        "x": 610,
-        "peso": "natural"
-       }
-      ]
-     },
-     {
-      "tipo": "aves",
-      "id": "fondo",
-      "x": 960,
-      "y": 160,
-      "w": 1920,
-      "h": 160,
-      "n": 2,
-      "vel": 14,
-      "size": 22,
-      "en": 0,
-      "entra": "corte",
-      "semilla": 162,
-      "z": -0.7749999999999999
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/capas/huancavelica-montes.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
       "x": 960,
       "y": 540,
       "w": 2040,
@@ -6359,21 +6317,49 @@
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.85,
+        "nivel": 0.55,
         "dura": 0.01
        },
        {
         "en": 19.59,
-        "nivel": 0.55,
+        "nivel": 0.35,
         "dura": 1.0
        }
       ],
-      "z": -0.35
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v14/grabado-huancavelica-1854.png",
+      "x": 600,
+      "y": 590,
+      "w": 580,
+      "en": 0.0,
+      "entra": "aparece",
+      "dura": 0.8,
+      "rot": -2.5,
+      "etiqueta": {
+       "texto": [
+        "MATRIZ DE SAN ANTONIO · HUANCAVELICA",
+        "GRABADO DE HERNDON Y GIBBON, 1854"
+       ],
+       "en": 1.2,
+       "lado": "abajo",
+       "size": 20,
+       "margen": 14,
+       "hasta": 6.54
+      }
      },
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-mercurio.png",
-      "x": 740,
+      "x": 1180,
       "y": 780,
       "w": 360,
       "en": 6.84,
@@ -6388,14 +6374,15 @@
        "en": 7.14,
        "lado": "arriba",
        "size": 24,
-       "margen": 14
+       "margen": 14,
+       "hasta": 14.85
       }
      },
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-barras-plata.png",
-      "x": 1080,
-      "y": 820,
+      "x": 1450,
+      "y": 760,
       "w": 300,
       "en": 10.14,
       "entra": "cae",
@@ -6404,9 +6391,9 @@
       "etiqueta": {
        "texto": "SIRVE PARA REFINAR LA PLATA",
        "en": 10.34,
-       "lado": "der",
+       "lado": "abajo",
        "size": 24,
-       "margen": 18
+       "margen": 14
       }
      },
      {
@@ -6461,9 +6448,9 @@
      {
       "en": 0.3,
       "dura": 16.0,
-      "x": 1060,
+      "x": 1000,
       "y": 540,
-      "escala": 1.2,
+      "escala": 1.1,
       "peso": "solemne"
      }
     ],

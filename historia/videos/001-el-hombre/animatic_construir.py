@@ -704,11 +704,16 @@ ul = W(s, 2, "antonio")
 # auditoría del Prólogo (2026-12-08, arbitraje cambio 3): con la cámara a ×1,2 sobre x 1060, la etiqueta del mercurio salía por la
 # izquierda (x≈40) y la de la plata quedaba debajo de la de Ulloa («…LA PLAT»). El mercurio y la plata se corren a la derecha y la
 # plata lleva su etiqueta a su lado, a la altura de las barras, lejos de la de Ulloa.
-g9 = [*vivo(H + "capas/huancavelica-montes.png", cielo=H + "capas/cielo-andino.png", aves=(2, 160, 160, 14, 22), apaga=[{"en": 0, "nivel": 0.85, "dura": 0.01}, {"en": W(s, 4, "perdió"), "nivel": 0.55, "dura": 1.0}]),
-      img(H + "obj-mercurio.png", 740, 780, 360, W(s, 1, "mercurio"), entra="cae", piso=True, z=0.1, etiqueta=eti(["MERCURIO", "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"], W(s, 1, "mercurio") + 0.3, "arriba")),
-      img(H + "obj-barras-plata.png", 1080, 820, 300, W(s, 1, "plata"), entra="cae", piso=True, z=0.1, etiqueta=eti("SIRVE PARA REFINAR LA PLATA", W(s, 1, "plata") + 0.2, "der", margen=18)),
+# v14 (Gerson, 2026-12-12: «foto de Huancavelica real, la más antigua posible, con nuestro formato»): el grabado de 1854 de
+# Herndon y Gibbon (dominio público), en sepia del canal y con borde de papel, sobre la madera, como la foto de s08. El mercurio,
+# la plata y Ulloa caen a su derecha; la luz baja con «perdió», como antes.
+g9 = [fondo(G3 + "fondo-mesa-expediente.png", apaga=[{"en": 0, "nivel": 0.55, "dura": 0.01}, {"en": W(s, 4, "perdió"), "nivel": 0.35, "dura": 1.0}]),
+      img(V14 + "grabado-huancavelica-1854.png", 600, 590, 580, 0.0, entra="aparece", dura=0.8, rot=-2.5,
+          etiqueta=eti(["MATRIZ DE SAN ANTONIO · HUANCAVELICA", "GRABADO DE HERNDON Y GIBBON, 1854"], 1.2, "abajo", hasta=W(s, 1, "mercurio") - 0.3, size=20)),
+      img(H + "obj-mercurio.png", 1180, 780, 360, W(s, 1, "mercurio"), entra="cae", piso=True, z=0.1, etiqueta=eti(["MERCURIO", "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"], W(s, 1, "mercurio") + 0.3, "arriba", hasta=ul)),
+      img(H + "obj-barras-plata.png", 1450, 760, 300, W(s, 1, "plata"), entra="cae", piso=True, z=0.1, etiqueta=eti("SIRVE PARA REFINAR LA PLATA", W(s, 1, "plata") + 0.2, "abajo")),
       medallon(H + "medallon-silueta-marino.png", 1480, 420, 320, ul, etiqueta=eti(["ANTONIO DE ULLOA", "MARINO · GOBERNADOR, 1758–1764"], ul + 0.3))]
-s09 = {"capas": g9, "sfx": [{"en": W(s, 1, "mercurio") + 0.35, "nombre": "gota", "volumen": 0.35}, {"en": W(s, 1, "plata") + 0.35, "nombre": "metal", "volumen": 0.25}], "camara": [{"en": 0.3, "dura": 16.0, "x": 1060, "y": 540, "escala": 1.2, "peso": "solemne"}],
+s09 = {"capas": g9, "sfx": [{"en": W(s, 1, "mercurio") + 0.35, "nombre": "gota", "volumen": 0.35}, {"en": W(s, 1, "plata") + 0.35, "nombre": "metal", "volumen": 0.25}], "camara": [{"en": 0.3, "dura": 16.0, "x": 1000, "y": 540, "escala": 1.1, "peso": "solemne"}],
        "rotulos": [rot(W(s, 0, "huancavelica"), "ficha", "HUANCAVELICA · 1758", 110, 110, hasta=ul - 0.3)]}
 
 # ───────── s10 · el Virreinato que se parte, hasta quedar en puntitos; y el próximo episodio ─────────

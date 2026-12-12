@@ -460,7 +460,7 @@ York en 13,67 s y la voz no se movió. Render: `historia/out/prologo-costuras/v1
 | 6:28–6:55 | Foto en el timeline y cámara 3D a la madera | La cuenta entra como fotografía con borde de papel, gira y la cámara baja a la mesa |
 | 6:55 | Cartel adelantado, precedido de «Quiroz calcula cuánto se robaron» | Hecho |
 | 7:08 | Transición en el timeline hacia 2013 | El riel viaja 2000 → 2013 («PRÓLOGO · 2013») |
-| 7:20–7:36 | Foto real de Huancavelica | **Pendiente**: el grabado de Herndon (1854, dominio público) no se pudo bajar de Wikimedia desde la sesión |
+| 7:20–7:36 | Foto real de Huancavelica | Grabado de Herndon y Gibbon, 1854 (Matriz de San Antonio; dominio público), en sepia con borde de papel sobre la madera; el mercurio, la plata y Ulloa a su lado, con sus carteles |
 | 7:36 | «intentó acabar con la corrupción y perdió» | Hecho (ElevenLabs) |
 | 7:39–7:58 | Mapa del Virreinato que se parte hasta quedar en puntitos | s10 nuevo, Natural Earth (dominio público): ocre lo que queda, rojo apagado lo que se pierde, con fecha y cartel por pérdida; dos etapas («EL VIRREINATO DEL PERÚ», «LA REPÚBLICA · DESDE 1821»); al final, puntitos y la tarjeta del próximo episodio |
 
