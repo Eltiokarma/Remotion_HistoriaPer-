@@ -4339,7 +4339,7 @@
       "id": "p-prologo-costuras-2026-12-12",
       "fase": "e1",
       "titulo": "Prólogo del 1:00 en adelante: costuras que siguen la imagen y obturador en los paneos (s02, s03, s05, s06)",
-      "entregable": "historia/videos/001-el-hombre/diseno/costuras_s02.py, costuras_s03.py, costuras_s05_s06.py; imagenes/higgsfield/v11/ (R2); `obturador` en la Mesa; comparaciones en historia/out/prologo-costuras/ (fuera de git); v12 (fal.ai): diseno/costa_verde_v12.py, diseno/biblioteca_mar_v12.py, imagenes/higgsfield/v12/ y fal/ (R2)",
+      "entregable": "historia/videos/001-el-hombre/diseno/costuras_s02.py, costuras_s03.py, costuras_s05_s06.py; imagenes/higgsfield/v11/ (R2); `obturador` en la Mesa; comparaciones en historia/out/prologo-costuras/ (fuera de git); v12 (fal.ai): diseno/costa_verde_v12.py, diseno/biblioteca_mar_v12.py, imagenes/higgsfield/v12/ y fal/ (R2); prueba Kling: fal/kling-costa-piscina-prueba.mp4 (R2)",
       "estado": "hecho",
       "depende_de": [
         "p-prologo-muestra-0a2-2026-12-11"
@@ -4359,7 +4359,7 @@
         "render_s": null,
         "maquina": "contenedor de la sesión en la nube (4 núcleos, 15 GB)"
       },
-      "nota": "Gerson corrigió el encargo: el 0:00–1:00 está bien; de ahí en adelante. Sin gastar créditos: solo cambia el alfa de los puentes y tramos, cortado por la costura de menor diferencia. s02 y s03: la diferencia en la costura es la mitad que en el solape. s05: el puente queda opaco solo entre las vistas en reposo. s06 vuelve al fundido de v9 (el corte quedaba como una pared). Obturador de 90° en s02, s03, s05 y s06; paneos medidos con correlación de fase, hasta 124 px por cuadro (s02). Después, con fal.ai (Higgsfield no se usa por ahora; tope de $7) y aprobados por Gerson («Aprueba los tres»): malecón → Costa Verde retocado (un solo acantilado), piscina sin paralaje y extendida con bria/expand (la tribuna termina en un muro) y el pilar que tapa la junta biblioteca → mar. Gasto estimado por tarifa: ≈ $0,68, sin confirmar contra el cargo de fal. El amanecer del estudio quedó fuera."
+      "nota": "Gerson corrigió el encargo: el 0:00–1:00 está bien; de ahí en adelante. Sin gastar créditos: solo cambia el alfa de los puentes y tramos, cortado por la costura de menor diferencia. s02 y s03: la diferencia en la costura es la mitad que en el solape. s05: el puente queda opaco solo entre las vistas en reposo. s06 vuelve al fundido de v9 (el corte quedaba como una pared). Obturador de 90° en s02, s03, s05 y s06; paneos medidos con correlación de fase, hasta 124 px por cuadro (s02). Después, con fal.ai (Higgsfield no se usa por ahora; tope de $7) y aprobados por Gerson («Aprueba los tres»): malecón → Costa Verde retocado (un solo acantilado), piscina sin paralaje y extendida con bria/expand (la tribuna termina en un muro) y el pilar que tapa la junta biblioteca → mar. Gasto estimado por tarifa: ≈ $0,68, sin confirmar contra el cargo de fal. El amanecer del estudio quedó fuera. Prueba de un clip de Kling 2.5 Turbo Pro (Costa Verde → piscina, $0,35; acumulado ≈ $1,03): mantiene el estilo pero no gira, es casi un deslizamiento lateral. Pendiente de la decisión de Gerson; no integrado."
     }
   ]
 }

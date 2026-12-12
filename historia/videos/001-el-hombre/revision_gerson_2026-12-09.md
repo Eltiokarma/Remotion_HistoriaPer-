@@ -364,3 +364,14 @@ Escena: `Mesa` ahora descarta una capa sin profundidad solo si sus bordes están
 piscina extendida asoma desde el lugar vecino, y antes salía negra en algunas submuestras del obturador.
 Comprobado con cuadros de s02 (256–340) y s05 (352–412) a media escala. `validar`, `typecheck` y `reglas`, sin errores.
 Los originales de fal están en R2 (`fal/costa-verde-retoque.png`, `fal/piscina-expand.png`, `fal/biblioteca-mar-retoque.png`).
+
+### Prueba de cuadros intermedios con Kling (2026-12-12, «probemos 1 con kling, si se ve muy ai slop, no lo usamos»)
+
+Gerson pidió más cuadros intermedios en las transiciones, como si la cámara se trasladara o girara en el espacio. Se probó
+**un solo clip**: `kling-video/v2.5-turbo/pro/image-to-video`, 5 s, $0,35 por tarifa. La imagen inicial es la vista de la Costa
+Verde (cámara en x 4900) y la final, la piscina en reposo (x 6960). Gasto estimado acumulado en fal: **≈ $1,03** de $7.
+Resultado: conserva el grabado sepia, sin deformaciones ni objetos inventados. Pero no gira: es casi un deslizamiento lateral, y la
+junta vertical entre la costa y la piscina se sigue viendo un instante. Para la prueba se insertó en s02 en los cuadros 114–205,
+con el color igualado y fundidos de 6 cuadros a la entrada y 18 a la salida. El rótulo y la viñeta vuelven con la imagen original.
+Clip crudo en R2: `fal/kling-costa-piscina-prueba.mp4`. Renders para Gerson en `historia/out/prologo-costuras/kling-*.mp4`, fuera
+de git. **Pendiente de Gerson:** usarlo y hacer las otras cinco (≈ $1,75 más), o descartarlo. No se integró en el código.
