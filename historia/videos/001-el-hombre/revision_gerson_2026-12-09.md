@@ -425,3 +425,13 @@ fuera de git. Gasto de esta ronda: $0. Acumulado del video, sin verificar contra
 2,4 s (72 cuadros) a 3,6 s (108), sin créditos y sin mover la voz: sale con «Quiroz, en cambio» (9,92 s), cuando París ya se
 dijo y terminó el acercamiento, y llega a 13,52 s, antes de que termine la frase (13,62 s). El medallón de Quiroz, el puente,
 el árbol y el rótulo de los ochenta se movieron con él. Render: `historia/out/prologo-costuras/v13c-s06-280-440.mp4`.
+
+**Más cielo entre París y Nueva York (2026-12-12; Gerson: «necesita más cielo, un frame más de cielo, para que no se sienta
+tan corto el salto»).** Sin créditos ni imágenes nuevas: el viaje va en tres tramos y dura 4,5 s.
+1. De París al cielo (1,8 s): la cámara se posa en una vista de solo cielo, con escala 1,08 y el avión entrando por arriba.
+2. Una deriva lenta sobre ese cielo (1,0 s).
+3. Del cielo a Nueva York (1,7 s).
+
+Sale al terminar el acercamiento a París (9,32 s) y llega a 13,82 s, con el fin de la frase de Nueva York. La voz no se
+movió; el medallón de Quiroz entra 0,25 s después de que termina la frase. Render:
+`historia/out/prologo-costuras/v13d-s06-270-450.mp4`.

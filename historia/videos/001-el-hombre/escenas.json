@@ -3689,7 +3689,7 @@
       "x": 4600,
       "y": 700,
       "w": 220,
-      "en": 13.57,
+      "en": 13.870000000000001,
       "entra": "crece",
       "peso": "ligero",
       "dura": 0.45,
@@ -3698,7 +3698,7 @@
         "COLUMBIA UNIVERSITY",
         "NUEVA YORK"
        ],
-       "en": 13.97,
+       "en": 14.27,
        "lado": "abajo",
        "size": 24,
        "margen": 14
@@ -3731,11 +3731,11 @@
       "x": 2960,
       "y": 540,
       "w": 2600,
-      "en": 9.87,
+      "en": 9.27,
       "sombra": false,
       "entra": "aparece",
       "dura": 0.35,
-      "sale": 13.52
+      "sale": 13.82
      },
      {
       "tipo": "imagen",
@@ -3743,11 +3743,11 @@
       "x": 4213.0,
       "y": 540,
       "w": 833.3,
-      "en": 9.87,
+      "en": 9.27,
       "sombra": false,
       "entra": "aparece",
       "dura": 0.35,
-      "sale": 13.52,
+      "sale": 13.82,
       "apaga": [
        {
         "en": 0,
@@ -3767,16 +3767,32 @@
       "peso": "solemne"
      },
      {
-      "en": 9.92,
-      "dura": 3.6,
+      "en": 9.32,
+      "dura": 1.8,
+      "x": 2860,
+      "y": 540,
+      "escala": 1.08,
+      "peso": "pesado"
+     },
+     {
+      "en": 11.12,
+      "dura": 1.0,
+      "x": 2915,
+      "y": 530,
+      "escala": 1.1,
+      "peso": "natural"
+     },
+     {
+      "en": 12.12,
+      "dura": 1.7,
       "x": 4960,
       "y": 540,
       "escala": 1,
       "peso": "pesado"
      },
      {
-      "en": 13.62,
-      "dura": 7.28,
+      "en": 13.92,
+      "dura": 6.98,
       "x": 4960,
       "y": 560,
       "escala": 1.12,
@@ -3790,7 +3806,7 @@
       "texto": "COMIENZOS DE LOS AÑOS OCHENTA",
       "x": 110,
       "y": 952,
-      "hasta": 10.22,
+      "hasta": 9.62,
       "caja": true,
       "abajo": 996,
       "alinea": "izquierda"
