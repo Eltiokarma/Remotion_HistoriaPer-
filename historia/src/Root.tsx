@@ -11,6 +11,7 @@ import { SHORTS } from './shorts/registro';
 import { Short } from './shorts/Short';
 import { FOJAS_EP1 } from './shorts/ep1/registro';
 import { HojaEstilo } from './shorts/tinta/HojaEstilo';
+import { HojaPersonajes } from './shorts/animatic/sh03v3/personajes/HojaPersonajes';
 import { AnimaticShort } from './shorts/animatic/AnimaticShort';
 import { ANIMATICS } from './shorts/animatic/registro';
 import { duracionAnimatic } from './shorts/animatic/tipos';
@@ -70,6 +71,10 @@ export const RemotionRoot: React.FC = () => (
       {/* hoja de estilo de tinta de la serie (Vuelta S): videos/shorts/ep1/S/README.md */}
       {([1, 2, 3] as const).map((h) => (
         <Still key={h} id={`hoja-tinta-${h}`} component={HojaEstilo} defaultProps={{ hoja: h }} width={1080} height={1920} />
+      ))}
+      {/* personajes de sh03 v3 (silla DIBUJO): videos/shorts/ep1/sh03/v3/personajes/README.md */}
+      {(['personajes', 'poses', 'esqueleto'] as const).map((h) => (
+        <Still key={h} id={`hoja-sh03-${h}`} component={HojaPersonajes} defaultProps={{ hoja: h }} width={1080} height={1920} />
       ))}
     </Folder>
     {/* todas las escenas reutilizables con datos de muestra, editables desde el panel de props */}
