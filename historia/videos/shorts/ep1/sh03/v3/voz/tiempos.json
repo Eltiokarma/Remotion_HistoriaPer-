@@ -1,8 +1,8 @@
 {
- "version": "V3 (2026-12-12): 8 tramos (7 escenas + golpe aparte), eleven_v4, ajuste B",
- "duracion_s": 176.431,
+ "version": "V3 corregida (2026-12-12): P7 partido en T7a y T7b (T7b regenerado), 0,9 s antes de «Por tan solo»; eleven_v4, ajuste B",
+ "duracion_s": 179.304,
  "palabras_dichas": 467,
- "pal_s_global_con_pausas": 2.68,
+ "pal_s_global_con_pausas": 2.64,
  "frases": [
   {
    "frase": "Perú, mil seiscientos noventa y seis.",
@@ -98,17 +98,17 @@
    "pal_s": 2.74,
    "sil_s": 4.93,
    "cubre": 1.0,
-   "pausa_despues": 0.6
+   "pausa_despues": 0.58
   },
   {
    "frase": "Y abajo de todo, cada indio varón adulto debía pagar un tributo.",
-   "ini": 35.48,
+   "ini": 35.46,
    "fin": 39.52,
-   "dur": 4.04,
+   "dur": 4.06,
    "palabras": 12,
    "sil": 24,
-   "pal_s": 2.97,
-   "sil_s": 5.94,
+   "pal_s": 2.96,
+   "sil_s": 5.91,
    "cubre": 1.0,
    "pausa_despues": 0.64
   },
@@ -163,14 +163,14 @@
   {
    "frase": "Desde mil seiscientos setenta y ocho, la Corona lo vendía, sobre todo a criollos ricos, hijos de españoles nacidos en América.",
    "ini": 63.24,
-   "fin": 70.72,
-   "dur": 7.48,
+   "fin": 70.7,
+   "dur": 7.46,
    "palabras": 21,
    "sil": 42,
-   "pal_s": 2.81,
-   "sil_s": 5.61,
+   "pal_s": 2.82,
+   "sil_s": 5.63,
    "cubre": 1.0,
-   "pausa_despues": 0.52
+   "pausa_despues": 0.54
   },
   {
    "frase": "Y el que lo compraba también esperaba recuperar su plata, cobrando en su provincia.",
@@ -398,65 +398,65 @@
    "pal_s": 4.46,
    "sil_s": 6.93,
    "cubre": 1.0,
-   "pausa_despues": 0.64
+   "pausa_despues": 0.56
   },
   {
    "frase": "Cayó enfermo en Acapulco, mientras esperaba el barco al Perú.",
-   "ini": 159.5,
-   "fin": 162.42,
-   "dur": 2.92,
+   "ini": 159.42,
+   "fin": 163.3,
+   "dur": 3.88,
    "palabras": 10,
    "sil": 22,
-   "pal_s": 3.42,
-   "sil_s": 7.53,
+   "pal_s": 2.58,
+   "sil_s": 5.67,
+   "cubre": 1.0,
+   "pausa_despues": 0.9
+  },
+  {
+   "frase": "¿Era corrupto?",
+   "ini": 164.2,
+   "fin": 164.98,
+   "dur": 0.78,
+   "palabras": 2,
+   "sil": 5,
+   "pal_s": 2.56,
+   "sil_s": 6.41,
    "cubre": 1.0,
    "pausa_despues": 0.82
   },
   {
-   "frase": "¿Era corrupto?",
-   "ini": 163.24,
-   "fin": 163.94,
-   "dur": 0.7,
-   "palabras": 2,
-   "sil": 5,
-   "pal_s": 2.86,
-   "sil_s": 7.14,
-   "cubre": 1.0,
-   "pausa_despues": 0.7
-  },
-  {
    "frase": "No alcanzó a gobernar, así que no se le conoce ningún robo.",
-   "ini": 164.64,
-   "fin": 167.68,
-   "dur": 3.04,
+   "ini": 165.8,
+   "fin": 169.42,
+   "dur": 3.62,
    "palabras": 12,
    "sil": 21,
-   "pal_s": 3.95,
-   "sil_s": 6.91,
+   "pal_s": 3.31,
+   "sil_s": 5.8,
    "cubre": 1.0,
-   "pausa_despues": 0.5
+   "pausa_despues": 0.64
   },
   {
    "frase": "Lo único seguro es lo que pagó y el título que le dieron.",
-   "ini": 168.18,
-   "fin": 171.38,
-   "dur": 3.2,
+   "ini": 170.06,
+   "fin": 173.56,
+   "dur": 3.5,
    "palabras": 13,
    "sil": 20,
-   "pal_s": 4.06,
-   "sil_s": 6.25,
+   "pal_s": 3.71,
+   "sil_s": 5.71,
    "cubre": 1.0,
-   "pausa_despues": 0.42
+   "pausa_despues": 0.94
   },
   {
    "frase": "Por tan solo doscientos cincuenta mil pesos.",
-   "ini": 171.8,
-   "fin": 174.32,
-   "dur": 2.52,
+   "ini": 174.5,
+   "fin": 177.22,
+   "dur": 2.72,
    "palabras": 7,
    "sil": 13,
-   "pal_s": 2.78,
-   "sil_s": 5.16,
+   "pal_s": 2.57,
+   "sil_s": 4.78,
    "cubre": 1.0
   }
  ],
@@ -549,14 +549,36 @@
    "dentro_de_tolerancia": true
   },
   {
+   "marca": "(corte de tramo T7a→T7b, sin marca)",
+   "despues_de": "Lima.",
+   "antes_de": "Cayó",
+   "objetivo_s": 0.5,
+   "inicio_s": 158.86,
+   "palabra_a_palabra_s": 0.56,
+   "silencio_medido_s": 0.512,
+   "silencio_desde_s": 158.883,
+   "dentro_de_tolerancia": true
+  },
+  {
    "marca": "[PAUSA 0.8]",
    "despues_de": "Perú.",
    "antes_de": "¿Era",
    "objetivo_s": 0.8,
-   "inicio_s": 162.42,
-   "palabra_a_palabra_s": 0.82,
-   "silencio_medido_s": 0.811,
-   "silencio_desde_s": 162.436,
+   "inicio_s": 163.3,
+   "palabra_a_palabra_s": 0.9,
+   "silencio_medido_s": 0.813,
+   "silencio_desde_s": 163.38,
+   "dentro_de_tolerancia": true
+  },
+  {
+   "marca": "(corrección de Karma, 2026-12-12)",
+   "despues_de": "dieron.",
+   "antes_de": "Por",
+   "objetivo_s": 0.9,
+   "inicio_s": 173.56,
+   "palabra_a_palabra_s": 0.94,
+   "silencio_medido_s": 0.913,
+   "silencio_desde_s": 173.57,
    "dentro_de_tolerancia": true
   }
  ],
@@ -591,7 +613,7 @@
    "palabras": 43,
    "pal_s_con_pausas_internas": 2.77,
    "pal_s_de_habla": 3.0,
-   "sil_s_de_habla": 5.72
+   "sil_s_de_habla": 5.73
   },
   "P5": {
    "ini": 76.58,
@@ -619,19 +641,19 @@
   },
   "P7": {
    "ini": 131.6,
-   "fin": 174.32,
+   "fin": 177.22,
    "palabras": 123,
-   "pal_s_con_pausas_internas": 2.88,
-   "pal_s_de_habla": 3.42,
-   "sil_s_de_habla": 6.25
+   "pal_s_con_pausas_internas": 2.7,
+   "pal_s_de_habla": 3.23,
+   "sil_s_de_habla": 5.9
   },
   "golpe_vs_promedio": {
-   "promedio_resto_pal_s": 3.16,
-   "promedio_resto_sil_s": 5.81,
+   "promedio_resto_pal_s": 3.12,
+   "promedio_resto_sil_s": 5.72,
    "golpe_pal_s": 2.67,
    "golpe_sil_s": 5.73,
-   "diferencia_sil_pct": -1.3,
-   "diferencia_pal_pct": -15.6,
+   "diferencia_sil_pct": 0.1,
+   "diferencia_pal_pct": -14.4,
    "nota": "por frase, de la primera a la última palabra (Scribe); sílabas = núcleos vocálicos del texto (aprox.)"
   }
  },
@@ -651,5 +673,5 @@
   },
   "fps": 30
  },
- "cola_s": 2.111
+ "cola_s": 2.084
 }

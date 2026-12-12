@@ -295,7 +295,7 @@
    {
     "toma": "T7_t1",
     "elegida": true,
-    "motivo": "elegida: ajuste B exacto. Acelera en el tramo de la muerte («Cayó enfermo en Acapulco…» 7,48 síl/s; «¿Era corrupto?» 7,35)",
+    "motivo": "elegida: ajuste B exacto. Acelera en el tramo de la muerte («Cayó enfermo en Acapulco…» 7,48 síl/s; «¿Era corrupto?» 7,35). En la corrección se usa solo hasta «…antes de llegar a Lima.» (tramo T7a)",
     "pedido": {
      "text": "[calm] La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. [curious] ¿Y el comerciante que compró el virreinato? [calm] Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete. Y luego, el de virrey. [serious] Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima. Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. [thoughtful] ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. [calm] Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos.",
      "model_id": "eleven_v4",
@@ -389,6 +389,80 @@
      5.12
     ]
    }
+  ],
+  "T7b": [
+   {
+    "toma": "T7b_t1",
+    "elegida": false,
+    "motivo": "descartada: texto del guion tal cual; «Cayó enfermo…» 6,55 síl/s y «¿Era corrupto?» 6,76, todavía rápidas",
+    "pedido": {
+     "text": "[serious] Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. [thoughtful] ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. [calm] Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. ¿Y el comerciante que compró el virreinato? Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete. Y luego, el de virrey. Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima."
+    },
+    "habla_s": 15.24,
+    "sil_s_por_frase": [
+     6.55,
+     6.76,
+     6.29,
+     6.17,
+     5.24
+    ]
+   },
+   {
+    "toma": "T7b_t2",
+    "elegida": true,
+    "motivo": "elegida: con [slow] agregado en las dos primeras frases; «Cayó enfermo…» 5,67 síl/s y «¿Era corrupto?» 6,41; el resto entre 5,65 y 5,80",
+    "pedido": {
+     "text": "[serious] [slow] Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. [thoughtful] [slow] ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. [calm] Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. ¿Y el comerciante que compró el virreinato? Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete. Y luego, el de virrey. Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima."
+    },
+    "habla_s": 17.34,
+    "sil_s_por_frase": [
+     5.67,
+     6.41,
+     5.8,
+     5.65,
+     4.81
+    ]
+   },
+   {
+    "toma": "T7b_t3",
+    "elegida": false,
+    "motivo": "descartada: mismo texto que t2; «¿Era corrupto?» se estira a 4,39 síl/s",
+    "pedido": {
+     "text": "[serious] [slow] Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. [thoughtful] [slow] ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. [calm] Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. ¿Y el comerciante que compró el virreinato? Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete. Y luego, el de virrey. Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima."
+    },
+    "habla_s": 17.22,
+    "sil_s_por_frase": [
+     5.73,
+     4.39,
+     5.65,
+     6.13,
+     5.2
+    ]
+   }
   ]
  },
  "montaje": {
@@ -401,8 +475,10 @@
    "T4→T5": 1.0,
    "T5→T6": 1.0,
    "T6→golpe (normal)": 0.5,
-   "golpe→T7 [SILENCIO]": 1.6,
-   "T7 interna Perú→¿Era": 0.8,
+   "golpe→T7a [SILENCIO]": 1.6,
+   "T7a→T7b (Lima→Cayó, sin marca)": 0.5,
+   "T7b interna Perú→¿Era": 0.8,
+   "T7b interna dieron→Por (Karma)": 0.9,
    "cola": 2.0
   },
   "mapa": [
@@ -476,21 +552,43 @@
     ]
    },
    {
-    "tramo": "T7",
-    "pausa_interna": "Perú. → ¿Era",
-    "silencio_original_s": 0.465,
-    "silencio_puesto_s": 0.8
-   },
-   {
-    "tramo": "T7",
+    "tramo": "T7a",
     "toma": "T7_t1",
     "ini_s": 131.503,
     "recorte_s": [
      0.055,
-     42.6
+     27.44
+    ]
+   },
+   {
+    "tramo": "T7b",
+    "pausa_interna": "dieron → por",
+    "silencio_original_s": 0.58,
+    "silencio_puesto_s": 0.9
+   },
+   {
+    "tramo": "T7b",
+    "pausa_interna": "Perú. → ¿Era",
+    "silencio_original_s": 0.69,
+    "silencio_puesto_s": 0.8
+   },
+   {
+    "tramo": "T7b",
+    "toma": "T7b_t2",
+    "ini_s": 159.388,
+    "recorte_s": [
+     0.02,
+     17.48
     ]
    }
   ],
   "master": "volume=+8.3 dB → alimiter a −2,2 dBFS sobremuestreado a 176,4 kHz → MP3 mono 128 kb/s (libmp3lame)"
+ },
+ "correccion_karma_2026_12_12": {
+  "pedido": "Karma aprobó la voz con dos correcciones: (2) partir el párrafo 7 y regenerar solo lo que acelera, para que «Cayó enfermo en Acapulco…» y «¿Era corrupto?» queden en unas 5,8–6,2 síl/s; (4) unos 0,9 s de aire entre «…el título que le dieron.» y «Por tan solo…». Lo demás no se toca.",
+  "corte": "P7 se parte antes de «Cayó enfermo en Acapulco». T7a es la toma T7_t1 recortada hasta «Lima.»; T7b se regeneró con previous_text = texto plano de T7a y sin next_text (es el final).",
+  "texto_T7b_guion": "[serious] Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. [thoughtful] ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. [calm] Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos.",
+  "etiquetas_agregadas": "la toma elegida (t2) lleva [slow] después de [serious] en «Cayó enfermo…» y después de [thoughtful] en «¿Era corrupto?»: sin ellas (t1) seguía a 6,55 y 6,76 síl/s; speed no tiene efecto en eleven_v4. El texto dicho es el del guion.",
+  "tramo_repetido": "[serious] se repite al inicio de T7b porque en el guion viene de «Pero nunca se sentó»"
  }
 }
