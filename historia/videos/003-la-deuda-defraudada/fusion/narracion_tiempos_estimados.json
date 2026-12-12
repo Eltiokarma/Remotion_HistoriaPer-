@@ -1,6 +1,6 @@
 {
  "s01": {
-  "duracion": 73.64,
+  "duracion": 68.28,
   "frases": [
    {
     "texto": "El presidente del Perú le dice en persona a un intermediario que el reclamo que mueve está fuera de plazo.",
@@ -15,57 +15,51 @@
     "cubre": 1.0
    },
    {
-    "texto": "¿Cómo se infló la deuda justo cuando, gracias al guano, por fin había con qué pagarla?",
+    "texto": "¿A dónde fue a parar el dinero que se ganó con la venta del guano?",
     "desde": 15.72,
-    "hasta": 22.6,
+    "hasta": 21.0,
     "cubre": 1.0
    },
    {
     "texto": "Y aquel reclamo no fue un caso suelto.",
-    "desde": 23.8,
-    "hasta": 26.84,
+    "desde": 22.2,
+    "hasta": 25.24,
     "cubre": 1.0
    },
    {
-    "texto": "En un año, la deuda que el Estado reconocía dentro del país pasó de cinco a veinticuatro millones de pesos.",
-    "desde": 27.24,
-    "hasta": 35.8,
+    "texto": "En un año, la deuda interna que el Estado reconocía dentro del país pasó de cinco a veinticuatro millones de pesos.",
+    "desde": 25.64,
+    "hasta": 34.84,
     "cubre": 1.0
    },
    {
     "texto": "Años después, una junta del Estado revisó esa deuda: más de la mitad salió de reclamos irregulares o ilegales.",
-    "desde": 37.0,
-    "hasta": 45.8,
+    "desde": 36.04,
+    "hasta": 44.84,
     "cubre": 1.0
    },
    {
     "texto": "Una ley suspendió el pago.",
-    "desde": 46.6,
-    "hasta": 48.68,
+    "desde": 45.64,
+    "hasta": 47.72,
     "cubre": 1.0
    },
    {
     "texto": "Menos de tres meses después, otra ley lo restauró todo.",
-    "desde": 49.18,
-    "hasta": 53.58,
-    "cubre": 1.0
-   },
-   {
-    "texto": "¿Cómo se le quita la mancha a una deuda?",
-    "desde": 54.58,
-    "hasta": 57.78,
+    "desde": 48.22,
+    "hasta": 52.62,
     "cubre": 1.0
    },
    {
     "texto": "Y a ese intermediario, cuando denunció el negocio en un periódico, lo metieron preso.",
-    "desde": 58.98,
-    "hasta": 65.78,
+    "desde": 53.62,
+    "hasta": 60.42,
     "cubre": 1.0
    },
    {
     "texto": "Poco después, su nombre aparece en una lista de pagos del propio Estado.",
-    "desde": 66.38,
-    "hasta": 72.14,
+    "desde": 61.02,
+    "hasta": 66.78,
     "cubre": 1.0
    }
   ]
@@ -279,108 +273,108 @@
   ]
  },
  "s04": {
-  "duracion": 117.84,
+  "duracion": 117.68,
   "frases": [
    {
-    "texto": "Aquel reclamo fuera de plazo era el de Ignacia Novoa de Arredondo.",
+    "texto": "Un ejemplo de esos reclamos es el de Ignacia Novoa de Arredondo.",
     "desde": 0.3,
-    "hasta": 5.58,
+    "hasta": 5.42,
     "cubre": 1.0
    },
    {
     "texto": "En mil ochocientos cincuenta y dos, ella reclamaba por una hacienda expropiada.",
-    "desde": 6.18,
-    "hasta": 12.5,
+    "desde": 6.02,
+    "hasta": 12.34,
     "cubre": 1.0
    },
    {
     "texto": "Entre los bienes de la hacienda, ella incluía a quinientas personas esclavizadas.",
-    "desde": 13.5,
-    "hasta": 19.98,
+    "desde": 13.34,
+    "hasta": 19.82,
     "cubre": 1.0
    },
    {
     "texto": "En el Perú la esclavitud todavía era legal, y se abolió recién en mil ochocientos cincuenta y cuatro.",
-    "desde": 20.48,
-    "hasta": 28.56,
+    "desde": 20.32,
+    "hasta": 28.4,
     "cubre": 1.0
    },
    {
     "texto": "El intermediario era Domingo Elías, uno de los capitalistas más importantes del país.",
-    "desde": 30.06,
-    "hasta": 36.86,
+    "desde": 29.9,
+    "hasta": 36.7,
     "cubre": 1.0
    },
    {
     "texto": "Manejaba asuntos de Novoa a cambio de una comisión, un acuerdo que Quiroz considera legítimo.",
-    "desde": 37.26,
-    "hasta": 44.7,
+    "desde": 37.1,
+    "hasta": 44.54,
     "cubre": 1.0
    },
    {
     "texto": "Pidió que el gobierno reconociera entre quinientos mil y seiscientos mil pesos.",
-    "desde": 45.2,
-    "hasta": 51.52,
+    "desde": 45.04,
+    "hasta": 51.36,
     "cubre": 1.0
    },
    {
     "texto": "Echenique le dijo en persona a Elías que ese reclamo no había cumplido el plazo oficial.",
-    "desde": 52.72,
-    "hasta": 59.76,
+    "desde": 52.56,
+    "hasta": 59.6,
     "cubre": 1.0
    },
    {
     "texto": "Días después, el gobierno aprobó el expediente",
-    "desde": 60.96,
-    "hasta": 64.64,
+    "desde": 60.8,
+    "hasta": 64.48,
     "cubre": 1.0
    },
    {
     "texto": "por novecientos cuarenta y ocho mil quinientos pesos en vales.",
-    "desde": 65.64,
-    "hasta": 70.6,
+    "desde": 65.48,
+    "hasta": 70.44,
     "cubre": 1.0
    },
    {
     "texto": "¿Qué pasó entre el no y el sí?",
-    "desde": 72.6,
-    "hasta": 75.0,
+    "desde": 72.44,
+    "hasta": 74.84,
     "cubre": 1.0
    },
    {
     "texto": "Participó el general Juan Crisóstomo Torrico, un ministro en quien Echenique confiaba.",
-    "desde": 75.5,
-    "hasta": 82.38,
+    "desde": 75.34,
+    "hasta": 82.22,
     "cubre": 1.0
    },
    {
     "texto": "Torrico le aseguró a Novoa que el reclamo solo se aprobaría si él intervenía.",
-    "desde": 82.78,
-    "hasta": 88.94,
+    "desde": 82.62,
+    "hasta": 88.78,
     "cubre": 1.0
    },
    {
     "texto": "Lo sabemos por Elías, que más tarde lo contó en una carta a Echenique.",
-    "desde": 90.14,
-    "hasta": 95.74,
+    "desde": 89.98,
+    "hasta": 95.58,
     "cubre": 1.0
    },
    {
     "texto": "¿Y cuánto le llegó a Novoa?",
-    "desde": 96.74,
-    "hasta": 98.9,
+    "desde": 96.58,
+    "hasta": 98.74,
     "cubre": 1.0
    },
    {
     "texto": "Ella probablemente recibió alrededor de ciento ochenta mil pesos, también en vales.",
-    "desde": 99.4,
-    "hasta": 106.04,
+    "desde": 99.24,
+    "hasta": 105.88,
     "cubre": 1.0
    },
    {
     "texto": "Según Quiroz, el gobierno no hizo nada para llevar a juicio a los involucrados en la trama que denunció Elías.",
-    "desde": 107.54,
-    "hasta": 116.34,
+    "desde": 107.38,
+    "hasta": 116.18,
     "cubre": 1.0
    }
   ]
@@ -457,7 +451,7 @@
   ]
  },
  "s06": {
-  "duracion": 91.38,
+  "duracion": 104.24,
   "frases": [
    {
     "texto": "Hubo dos plazos para aprobar reclamos en mil ochocientos cincuenta y dos: uno en junio y otro en octubre.",
@@ -520,9 +514,21 @@
     "cubre": 1.0
    },
    {
+    "texto": "Ahí fue a parar el dinero del guano.",
+    "desde": 86.08,
+    "hasta": 88.96,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Según Quiroz, la consolidación se diseñó para beneficiar a unos pocos con los recursos públicos del guano.",
+    "desde": 89.46,
+    "hasta": 97.94,
+    "cubre": 1.0
+   },
+   {
     "texto": "Y los vales no se quedaron en Lima.",
-    "desde": 86.58,
-    "hasta": 89.38,
+    "desde": 99.44,
+    "hasta": 102.24,
     "cubre": 1.0
    }
   ]
@@ -581,7 +587,7 @@
   ]
  },
  "s08": {
-  "duracion": 49.84,
+  "duracion": 60.2,
   "frases": [
    {
     "texto": "Pongamos un vale de mil pesos.",
@@ -614,21 +620,27 @@
     "cubre": 1.0
    },
    {
-    "texto": "Un canje así, de vales por bonos, ya se había firmado antes de ese viaje.",
+    "texto": "Un canje así, de vales por bonos, ya se había firmado antes de ese viaje, con el contratista Joseph Jígan.",
     "desde": 28.32,
-    "hasta": 34.16,
+    "hasta": 36.8,
     "cubre": 1.0
    },
    {
-    "texto": "El Estado contrató con Joseph Hegan dos millones en vales por dos millones en bonos.",
-    "desde": 34.76,
-    "hasta": 41.48,
+    "texto": "El Estado le entregó por adelantado dos millones en bonos.",
+    "desde": 37.4,
+    "hasta": 42.04,
+    "cubre": 1.0
+   },
+   {
+    "texto": "A cambio, Jígan le iría entregando dos millones en vales: al comienzo, solo quinientos mil, y el resto en dos años.",
+    "desde": 42.64,
+    "hasta": 51.84,
     "cubre": 1.0
    },
    {
     "texto": "Quiroz llama a ese negocio una especulación muy rentable.",
-    "desde": 42.28,
-    "hasta": 46.84,
+    "desde": 52.64,
+    "hasta": 57.2,
     "cubre": 1.0
    }
   ]
@@ -938,7 +950,7 @@
     "cubre": 1.0
    },
    {
-    "texto": "La encabezaban tres de ellos, y el primer nombre era Hegan, probablemente el mismo del canje de los dos millones.",
+    "texto": "La encabezaban tres de ellos, y el primer nombre era Jígan, probablemente el mismo del canje de los dos millones.",
     "desde": 18.96,
     "hasta": 28.0,
     "cubre": 1.0

@@ -49,7 +49,7 @@
   "s01": {
    "2": 3.5,
    "4": 6.5,
-   "10": 1.5
+   "9": 1.5
   },
   "s02": {
    "1": 2.0,
@@ -90,8 +90,8 @@
    "3": 3.0,
    "6": 3.5,
    "7": 3.0,
-   "9": 2.5,
-   "10": 1.5
+   "11": 2.5,
+   "12": 1.5
   },
   "s07": {
    "1": 2.0,
@@ -149,7 +149,7 @@
     0.6
    ],
    [
-    "[calm] [thoughtful] ¿Cómo se infló la deuda justo cuando, gracias al guano, por fin había con qué pagarla? [pause]",
+    "[calm] [thoughtful] ¿A dónde fue a parar el dinero que se ganó con la venta del guano? [pause]",
     1.2
    ],
    [
@@ -157,7 +157,7 @@
     0.4
    ],
    [
-    "En un año, la deuda que el Estado reconocía dentro del país pasó de cinco a veinticuatro millones de pesos. [pause]",
+    "En un año, la deuda interna que el Estado reconocía dentro del país pasó de cinco a veinticuatro millones de pesos. [pause]",
     1.2
    ],
    [
@@ -171,10 +171,6 @@
    [
     "Menos de tres meses después, otra ley lo restauró todo. [pause]",
     1.0
-   ],
-   [
-    "[calm] [thoughtful] ¿Cómo se le quita la mancha a una deuda? [pause]",
-    1.2
    ],
    [
     "[calm] Y a ese intermediario, cuando denunció el negocio en un periódico, lo metieron preso.",
@@ -323,7 +319,7 @@
   ],
   "s04": [
    [
-    "[calm] [serious] Aquel reclamo fuera de plazo era el de Ignacia Novoa de Arredondo.",
+    "[calm] [serious] Un ejemplo de esos reclamos es el de Ignacia Novoa de Arredondo.",
     0.6
    ],
    [
@@ -476,6 +472,14 @@
    ],
    [
     "Los especuladores, con ayuda de capitalistas y funcionarios, consiguieron que el Estado reconociera reclamos viejos por sumas muy superiores a lo que habían costado. [pause]",
+    1.0
+   ],
+   [
+    "Ahí fue a parar el dinero del guano.",
+    0.5
+   ],
+   [
+    "Según Quiroz, la consolidación se diseñó para beneficiar a unos pocos con los recursos públicos del guano. [pause]",
     1.5
    ],
    [
@@ -539,11 +543,15 @@
     1.5
    ],
    [
-    "[calm] [serious] Un canje así, de vales por bonos, ya se había firmado antes de ese viaje.",
+    "[calm] [serious] Un canje así, de vales por bonos, ya se había firmado antes de ese viaje, con el contratista Joseph Jígan.",
     0.6
    ],
    [
-    "El Estado contrató con Joseph Jígan dos millones en vales por dos millones en bonos.",
+    "El Estado le entregó por adelantado dos millones en bonos.",
+    0.6
+   ],
+   [
+    "A cambio, Jígan le iría entregando dos millones en vales: al comienzo, solo quinientos mil, y el resto en dos años.",
     0.8
    ],
    [

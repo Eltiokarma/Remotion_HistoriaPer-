@@ -1,6 +1,6 @@
 {
  "s01": {
-  "duracion": 66.34,
+  "duracion": 61.68,
   "frases": [
    {
     "desde": 0.3,
@@ -14,18 +14,18 @@
    },
    {
     "desde": 14.09,
-    "hasta": 20.25,
-    "texto": "¿Cómo se infló la deuda justo cuando, gracias al guano, por fin había con qué pagarla?"
+    "hasta": 19.86,
+    "texto": "¿A dónde fue a parar el dinero que se ganó con la venta del guano?"
    },
    {
-    "desde": 21.45,
-    "hasta": 24.52,
+    "desde": 21.06,
+    "hasta": 24.14,
     "texto": "Y aquel reclamo no fue un caso suelto."
    },
    {
-    "desde": 24.92,
+    "desde": 24.54,
     "hasta": 32.62,
-    "texto": "En un año, la deuda que el Estado reconocía dentro del país pasó de cinco a veinticuatro millones de pesos."
+    "texto": "En un año, la deuda interna que el Estado reconocía dentro del país pasó de cinco a veinticuatro millones de pesos."
    },
    {
     "desde": 33.82,
@@ -44,17 +44,12 @@
    },
    {
     "desde": 49.19,
-    "hasta": 52.65,
-    "texto": "¿Cómo se le quita la mancha a una deuda?"
-   },
-   {
-    "desde": 53.85,
-    "hasta": 59.24,
+    "hasta": 54.58,
     "texto": "Y a ese intermediario, cuando denunció el negocio en un periódico, lo metieron preso."
    },
    {
-    "desde": 59.84,
-    "hasta": 64.84,
+    "desde": 55.18,
+    "hasta": 60.18,
     "texto": "Poco después, su nombre aparece en una lista de pagos del propio Estado."
    }
   ]
@@ -240,7 +235,7 @@
    {
     "desde": 0.3,
     "hasta": 4.92,
-    "texto": "Aquel reclamo fuera de plazo era el de Ignacia Novoa de Arredondo."
+    "texto": "Un ejemplo de esos reclamos es el de Ignacia Novoa de Arredondo."
    },
    {
     "desde": 5.52,
@@ -385,7 +380,7 @@
   ]
  },
  "s06": {
-  "duracion": 75.58,
+  "duracion": 86.69,
   "frases": [
    {
     "desde": 0.3,
@@ -438,8 +433,18 @@
     "texto": "Los especuladores, con ayuda de capitalistas y funcionarios, consiguieron que el Estado reconociera reclamos viejos por sumas muy superiores a lo que habían costado."
    },
    {
-    "desde": 70.5,
-    "hasta": 73.58,
+    "desde": 70.0,
+    "hasta": 73.08,
+    "texto": "Ahí fue a parar el dinero del guano."
+   },
+   {
+    "desde": 73.58,
+    "hasta": 80.12,
+    "texto": "Según Quiroz, la consolidación se diseñó para beneficiar a unos pocos con los recursos públicos del guano."
+   },
+   {
+    "desde": 81.62,
+    "hasta": 84.69,
     "texto": "Y los vales no se quedaron en Lima."
    }
   ]
@@ -490,7 +495,7 @@
   ]
  },
  "s08": {
-  "duracion": 45.74,
+  "duracion": 54.42,
   "frases": [
    {
     "desde": 0.3,
@@ -519,17 +524,22 @@
    },
    {
     "desde": 26.34,
-    "hasta": 32.11,
-    "texto": "Un canje así, de vales por bonos, ya se había firmado antes de ese viaje."
+    "hasta": 34.03,
+    "texto": "Un canje así, de vales por bonos, ya se había firmado antes de ese viaje, con el contratista Joseph Jígan."
    },
    {
-    "desde": 32.71,
+    "desde": 34.63,
     "hasta": 38.48,
-    "texto": "El Estado contrató con Joseph Hegan dos millones en vales por dos millones en bonos."
+    "texto": "El Estado le entregó por adelantado dos millones en bonos."
    },
    {
-    "desde": 39.28,
-    "hasta": 42.74,
+    "desde": 39.08,
+    "hasta": 47.15,
+    "texto": "A cambio, Jígan le iría entregando dos millones en vales: al comienzo, solo quinientos mil, y el resto en dos años."
+   },
+   {
+    "desde": 47.95,
+    "hasta": 51.42,
     "texto": "Quiroz llama a ese negocio una especulación muy rentable."
    }
   ]
@@ -795,7 +805,7 @@
    {
     "desde": 17.02,
     "hasta": 24.71,
-    "texto": "La encabezaban tres de ellos, y el primer nombre era Hegan, probablemente el mismo del canje de los dos millones."
+    "texto": "La encabezaban tres de ellos, y el primer nombre era Jígan, probablemente el mismo del canje de los dos millones."
    },
    {
     "desde": 25.91,

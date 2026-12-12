@@ -24,3 +24,17 @@
 - **Gancho:** la pregunta entra a los 11,3 s (≤ 15 s).
 - **Para oír primero (Gerson):** s01 y el acto III (s07–s09) y, uno tras otro, el silencio de s04 y el de s14. «Hegan» en s08 y
   s14: si no suena bien al oído, se cambia la grafía y se regeneran solo esas dos tomas.
+
+## Notas de Gerson al oír la voz (2026-12-12) y tomas regeneradas
+
+| # | Al oír | Nota de Gerson | Cambio | Toma |
+|---|---|---|---|---|
+| 1 | 0:11 | Otra pregunta inicial | «¿A dónde fue a parar el dinero que se ganó con la venta del guano?»; «la deuda **interna** que el Estado reconocía dentro del país». Respuesta nueva en la ESC 6: «Ahí fue a parar el dinero del guano. Según Quiroz, la consolidación se diseñó para beneficiar a unos pocos con los recursos públicos del guano» (Q, p. 169) | s01, s06 |
+| 2 | 0:41 | Quitar esa pregunta | Sale «¿Cómo se le quita la mancha a una deuda?» de la ESC 1; queda solo en la ESC 14 (toma sin cambios) | s01 |
+| 3 | 1:46 | Poner el meme de Bugs Bunny | No cambia la voz (s02, «le dio una riqueza repentina»). El archivo no está en el repo, en R2 ni en el Drive con ese nombre: se le pidió a Gerson. Ojo de licencia (CLAUDE §1.1·3): personaje de Warner Bros. | — |
+| 4 | 3:48 | «Un ejemplo de esos reclamos es el de Ignacia Novoa» | Reemplaza «Aquel reclamo fuera de plazo era el de…» | s04 (toma 0) |
+| 5 | 8:28 | ¿Quién le da vales a quién? | «…con el contratista Joseph Hegan. El Estado le entregó por adelantado dos millones en bonos. A cambio, Hegan le iría entregando dos millones en vales: al comienzo, solo quinientos mil, y el resto en dos años.» (Q, p. 180, n. 143) | s08 |
+
+Duraciones nuevas: s01 48,6 s (la pregunta entra a los 11,3 s), s04 85,2 s (el silencio volvió a salir de ≈ 4,2 s y se recortó
+a 2,2 s, como la primera vez), s06 73,7 s, s08 42,8 s. Cotejo con scribe_v1: s01, s04 y s08 completas; «Hegan» se oye bien.
+Las tomas anteriores quedaron fuera del repo (scratchpad de la sesión). Voz completa: 937 s (15:37).

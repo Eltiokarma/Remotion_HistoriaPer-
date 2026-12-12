@@ -38,7 +38,8 @@ nuevos las escribe Texto en la V0b (ver «Siguiente encargo»).
   caso de Novoa (1853), el que va preso, el ministro de Hacienda (1855), el que cobra en la lista de pagos y el que ya deja su cargo
   antes de que se restauren los vales (marzo de 1857; Q, p. 186 y n. 157). La fusión gana esto: en el Ep. 3 solo era fuente y en el Ep. 4 llegaba sin pasado. Junto a
   él, **Echenique** (el presidente que dice «fuera de plazo» y huye) y **Novoa**, la reclamante que recibió una parte chica.
-- **Pregunta central** (antes de los 15 s): **«¿Cómo se infló esa deuda, y cómo se le quitó después la mancha?»** Dos mitades, una
+- **Pregunta central** (Gerson, 2026-12-12, al oír la voz; reemplaza la de abajo): **«¿A dónde fue a parar el dinero que se ganó con la venta del guano?»**, a los 11 s; se responde en la ESC 6 y se completa con los bonos de Londres (ESC 9 y 14). La pregunta de la mancha queda solo en la ESC 14.
+- *Anterior* (antes de los 15 s): «¿Cómo se infló esa deuda, y cómo se le quitó después la mancha?» Dos mitades, una
   por mitad del episodio. Junta la pregunta de la v7 («¿cómo se infló la deuda…?») y la de la v3 («¿cómo se le quita la mancha a
   una deuda?», aprobada). Arranca hacia los 12 s, después de las dos frases del caso de Novoa (como en la v7, el hecho va
   primero). **Se paga en:** la primera mitad en s06 (≈ 7:40, «Así se infló la deuda», frase de la v7); la segunda en s14
@@ -379,3 +380,4 @@ Resueltos el 2026-12-11 (ver «Registro de decisiones»). Abiertos:
 | 2026-12-12 | V1 | En pantalla se escriben `TABLA RASA`, `ESPECULADOR` y `CANJE`; «suma escrita» igual que la voz | Enseñar V1 | — |
 | 2026-12-12 | V1b | Auditoría conjunta de las diez sillas (pedido de Gerson); paquete final de voz con fe; regla de uniones contra el error del prólogo; imágenes que falten en fal.ai | `vueltas/V1b-auditoria/decision.md` | — |
 | 2026-12-12 | V2 | Voz de la fusión generada en ElevenLabs (15 tomas, ≈ 926 s); grafía de toma «Jígan» para Hegan; silencio de s04 recortado a 2,2 s | `vueltas/V1b-auditoria/voz_generada.md` | — |
+| 2026-12-12 | V2 | Notas de Gerson al oír la voz: pregunta central nueva «¿A dónde fue a parar el dinero que se ganó con la venta del guano?» (se responde en la ESC 6, Q, p. 169); sale la pregunta de la mancha de la ESC 1; s04 «Un ejemplo de esos reclamos…»; s08 aclara que el Estado da los bonos y Hegan los vales. Regeneradas s01, s04, s06 y s08 | Gerson | `vueltas/V1b-auditoria/voz_generada.md` |

@@ -1,235 +1,235 @@
 {
  "s01": {
-  "duracion": 52.79,
+  "duracion": 48.55,
   "frases": [
    {
     "texto": "El presidente del Perú le dice en persona a un intermediario que el reclamo que mueve está fuera de plazo.",
     "desde": 0.3,
-    "hasta": 6.1,
+    "hasta": 6.08,
     "cubre": 1.0
    },
    {
     "texto": "Días después, el gobierno aprueba ese reclamo por mucho más de lo pedido.",
     "desde": 6.68,
-    "hasta": 10.9,
+    "hasta": 10.96,
     "cubre": 1.0
    },
    {
-    "texto": "¿Cómo se infló la deuda justo cuando, gracias al guano, por fin había con qué pagarla?",
-    "desde": 11.36,
-    "hasta": 16.36,
-    "cubre": 1.0
+    "texto": "¿A dónde fue a parar el dinero que se ganó con la venta del guano?",
+    "desde": 11.92,
+    "hasta": 14.4,
+    "cubre": 0.9285714285714286
    },
    {
     "texto": "Y aquel reclamo no fue un caso suelto.",
-    "desde": 17.56,
-    "hasta": 19.7,
+    "desde": 15.6,
+    "hasta": 17.9,
     "cubre": 1.0
    },
    {
-    "texto": "En un año, la deuda que el Estado reconocía dentro del país pasó de cinco a veinticuatro millones de pesos.",
-    "desde": 20.22,
-    "hasta": 26.66,
+    "texto": "En un año, la deuda interna que el Estado reconocía dentro del país pasó de cinco a veinticuatro millones de pesos.",
+    "desde": 18.4,
+    "hasta": 25.52,
     "cubre": 1.0
    },
    {
     "texto": "Años después, una junta del Estado revisó esa deuda: más de la mitad salió de reclamos irregulares o ilegales.",
-    "desde": 27.86,
-    "hasta": 34.4,
+    "desde": 26.72,
+    "hasta": 33.3,
     "cubre": 1.0
    },
    {
     "texto": "Una ley suspendió el pago.",
-    "desde": 34.96,
-    "hasta": 36.18,
+    "desde": 33.82,
+    "hasta": 35.06,
     "cubre": 1.0
    },
    {
     "texto": "Menos de tres meses después, otra ley lo restauró todo.",
-    "desde": 36.68,
-    "hasta": 39.8,
-    "cubre": 1.0
-   },
-   {
-    "texto": "¿Cómo se le quita la mancha a una deuda?",
-    "desde": 40.8,
-    "hasta": 42.78,
+    "desde": 35.56,
+    "hasta": 38.72,
     "cubre": 1.0
    },
    {
     "texto": "Y a ese intermediario, cuando denunció el negocio en un periódico, lo metieron preso.",
-    "desde": 43.98,
-    "hasta": 48.16,
+    "desde": 39.72,
+    "hasta": 43.88,
     "cubre": 1.0
    },
    {
     "texto": "Poco después, su nombre aparece en una lista de pagos del propio Estado.",
-    "desde": 48.66,
-    "hasta": 52.48,
+    "desde": 44.34,
+    "hasta": 48.22,
     "cubre": 1.0
    }
   ]
  },
  "s08": {
-  "duracion": 35.55,
+  "duracion": 42.79,
   "frases": [
    {
     "texto": "Pongamos un vale de mil pesos.",
     "desde": 0.3,
-    "hasta": 2.66,
+    "hasta": 2.82,
     "cubre": 0.8333333333333334
    },
    {
     "texto": "En el mercado, ese vale se vendía por unos cuatrocientos.",
-    "desde": 3.36,
-    "hasta": 6.8,
+    "desde": 3.44,
+    "hasta": 6.66,
     "cubre": 1.0
    },
    {
     "texto": "Un bono de mil pesos, en cambio, pronto llegó a venderse por casi mil.",
-    "desde": 7.48,
-    "hasta": 11.22,
+    "desde": 7.36,
+    "hasta": 11.08,
     "cubre": 0.8571428571428571
    },
    {
     "texto": "Ahora imagina que el Estado te recibe el vale y te entrega un bono por la misma suma escrita.",
-    "desde": 12.88,
-    "hasta": 17.74,
+    "desde": 12.62,
+    "hasta": 17.36,
     "cubre": 1.0
    },
    {
     "texto": "Tus cuatrocientos pesos se vuelven casi mil.",
-    "desde": 18.22,
-    "hasta": 20.38,
+    "desde": 17.9,
+    "hasta": 20.16,
     "cubre": 0.8571428571428571
    },
    {
-    "texto": "Un canje así, de vales por bonos, ya se había firmado antes de ese viaje.",
-    "desde": 21.88,
-    "hasta": 26.28,
+    "texto": "Un canje así, de vales por bonos, ya se había firmado antes de ese viaje, con el contratista Joseph Jígan.",
+    "desde": 21.66,
+    "hasta": 27.54,
+    "cubre": 0.95
+   },
+   {
+    "texto": "El Estado le entregó por adelantado dos millones en bonos.",
+    "desde": 28.62,
+    "hasta": 31.54,
     "cubre": 1.0
    },
    {
-    "texto": "El Estado contrató con Joseph Jígan dos millones en vales por dos millones en bonos.",
-    "desde": 26.9,
-    "hasta": 31.44,
-    "cubre": 0.9333333333333333
+    "texto": "A cambio, Jígan le iría entregando dos millones en vales: al comienzo, solo quinientos mil, y el resto en dos años.",
+    "desde": 31.96,
+    "hasta": 38.88,
+    "cubre": 0.9047619047619048
    },
    {
     "texto": "Quiroz llama a ese negocio una especulación muy rentable.",
-    "desde": 32.02,
-    "hasta": 35.24,
+    "desde": 39.48,
+    "hasta": 42.52,
     "cubre": 1.0
    }
   ]
  },
  "s04": {
-  "duracion": 85.351,
+  "duracion": 85.15,
   "frases": [
    {
-    "texto": "Aquel reclamo fuera de plazo era el de Ignacia Novoa de Arredondo.",
+    "texto": "Un ejemplo de esos reclamos es el de Ignacia Novoa de Arredondo.",
     "desde": 0.3,
-    "hasta": 3.96,
+    "hasta": 3.94,
     "cubre": 1.0
    },
    {
     "texto": "En mil ochocientos cincuenta y dos, ella reclamaba por una hacienda expropiada.",
-    "desde": 4.58,
-    "hasta": 8.58,
+    "desde": 4.48,
+    "hasta": 8.52,
     "cubre": 1.0
    },
    {
     "texto": "Entre los bienes de la hacienda, ella incluía a quinientas personas esclavizadas.",
-    "desde": 9.64,
-    "hasta": 14.08,
+    "desde": 9.52,
+    "hasta": 14.0,
     "cubre": 0.9166666666666666
    },
    {
     "texto": "En el Perú la esclavitud todavía era legal, y se abolió recién en mil ochocientos cincuenta y cuatro.",
-    "desde": 14.62,
-    "hasta": 19.96,
+    "desde": 14.5,
+    "hasta": 19.72,
     "cubre": 1.0
    },
    {
     "texto": "El intermediario era Domingo Elías, uno de los capitalistas más importantes del país.",
-    "desde": 21.46,
-    "hasta": 26.44,
+    "desde": 21.22,
+    "hasta": 26.14,
     "cubre": 1.0
    },
    {
     "texto": "Manejaba asuntos de Novoa a cambio de una comisión, un acuerdo que Quiroz considera legítimo.",
-    "desde": 26.96,
-    "hasta": 32.0,
+    "desde": 26.64,
+    "hasta": 31.6,
     "cubre": 1.0
    },
    {
     "texto": "Pidió que el gobierno reconociera entre quinientos mil y seiscientos mil pesos.",
-    "desde": 32.48,
-    "hasta": 36.36,
+    "desde": 32.18,
+    "hasta": 36.2,
     "cubre": 0.8333333333333334
    },
    {
     "texto": "Echenique le dijo en persona a Elías que ese reclamo no había cumplido el plazo oficial.",
-    "desde": 37.56,
-    "hasta": 42.88,
+    "desde": 37.4,
+    "hasta": 42.72,
     "cubre": 1.0
    },
    {
     "texto": "Días después, el gobierno aprobó el expediente",
-    "desde": 44.08,
-    "hasta": 46.84,
+    "desde": 43.92,
+    "hasta": 46.66,
     "cubre": 1.0
    },
    {
     "texto": "por novecientos cuarenta y ocho mil quinientos pesos en vales.",
-    "desde": 47.84,
-    "hasta": 51.3,
+    "desde": 47.66,
+    "hasta": 51.12,
     "cubre": 0.9
    },
    {
     "texto": "¿Qué pasó entre el no y el sí?",
-    "desde": 51.3,
-    "hasta": 55.44,
+    "desde": 53.33,
+    "hasta": 55.22,
     "cubre": 1.0
    },
    {
     "texto": "Participó el general Juan Crisóstomo Torrico, un ministro en quien Echenique confiaba.",
-    "desde": 56.14,
-    "hasta": 60.68,
+    "desde": 55.94,
+    "hasta": 60.48,
     "cubre": 1.0
    },
    {
     "texto": "Torrico le aseguró a Novoa que el reclamo solo se aprobaría si él intervenía.",
-    "desde": 61.18,
-    "hasta": 65.3,
+    "desde": 60.98,
+    "hasta": 65.1,
     "cubre": 1.0
    },
    {
     "texto": "Lo sabemos por Elías, que más tarde lo contó en una carta a Echenique.",
-    "desde": 66.5,
-    "hasta": 69.961,
+    "desde": 66.3,
+    "hasta": 69.76,
     "cubre": 1.0
    },
    {
     "texto": "¿Y cuánto le llegó a Novoa?",
-    "desde": 70.961,
-    "hasta": 72.621,
+    "desde": 70.76,
+    "hasta": 72.42,
     "cubre": 1.0
    },
    {
     "texto": "Ella probablemente recibió alrededor de ciento ochenta mil pesos, también en vales.",
-    "desde": 73.261,
-    "hasta": 77.961,
+    "desde": 73.06,
+    "hasta": 77.76,
     "cubre": 0.9166666666666666
    },
    {
     "texto": "Según Quiroz, el gobierno no hizo nada para llevar a juicio a los involucrados en la trama que denunció Elías.",
-    "desde": 79.461,
-    "hasta": 85.041,
+    "desde": 79.26,
+    "hasta": 84.84,
     "cubre": 1.0
    }
   ],
-  "nota_silencio": "Silencio deliberado tras «en vales.»: la toma lo dejó en ≈ 4,2 s; Dirección recortó 2,0 s de aire (52,4–54,4 s) para dejarlo en ≈ 2,2 s (CLAUDE §6: 1,5–3 s). Tiempos posteriores corridos −2,0 s."
+  "nota_silencio": "Toma regenerada el 2026-12-12 (nota de Gerson: «Un ejemplo de esos reclamos…»). El silencio tras «en vales» salió de ≈ 4,2 s; Dirección recortó 2,0 s (52,2–54,2 s) para dejarlo en ≈ 2,2 s (regla: 1,5–3 s). Tiempos posteriores corridos −2,0 s."
  },
  "s14": {
   "duracion": 80.93,
@@ -618,72 +618,84 @@
   ]
  },
  "s06": {
-  "duracion": 65.53,
+  "duracion": 73.67,
   "frases": [
    {
     "texto": "Hubo dos plazos para aprobar reclamos en mil ochocientos cincuenta y dos: uno en junio y otro en octubre.",
     "desde": 0.3,
-    "hasta": 6.36,
+    "hasta": 6.28,
     "cubre": 1.0
    },
    {
     "texto": "En los meses previos a esos plazos se procesaron los expedientes más fraudulentos.",
-    "desde": 6.96,
-    "hasta": 11.44,
+    "desde": 6.86,
+    "hasta": 11.06,
     "cubre": 1.0
    },
    {
     "texto": "De esos veinticuatro millones, aproximadamente dieciséis de cada cien pesos fueron directamente a funcionarios corruptos y a sus secuaces.",
-    "desde": 12.64,
-    "hasta": 21.14,
+    "desde": 12.26,
+    "hasta": 20.9,
     "cubre": 1.0
    },
    {
     "texto": "Unos años después, casi todos los vales que aún faltaba pagar estaban en manos de unos cuantos comerciantes y especuladores.",
-    "desde": 21.82,
-    "hasta": 28.56,
+    "desde": 21.64,
+    "hasta": 28.26,
     "cubre": 1.0
    },
    {
     "texto": "La red de corrupción de la consolidación conectó a varias docenas de personas.",
-    "desde": 30.06,
-    "hasta": 34.12,
+    "desde": 29.76,
+    "hasta": 33.859,
     "cubre": 1.0
    },
    {
     "texto": "En esa época había una palabra para señalar a los vinculados con la corrupción o el robo político.",
-    "desde": 34.64,
-    "hasta": 39.64,
+    "desde": 34.38,
+    "hasta": 39.42,
     "cubre": 1.0
    },
    {
     "texto": "Con ella se conoció a esta red: los consolidados.",
-    "desde": 40.14,
-    "hasta": 43.32,
+    "desde": 39.92,
+    "hasta": 43.08,
     "cubre": 1.0
    },
    {
     "texto": "En el pie del grabado de su libro, Quiroz llama a Torrico «Cabecilla de los consolidados».",
-    "desde": 44.82,
-    "hasta": 49.82,
+    "desde": 44.58,
+    "hasta": 49.44,
     "cubre": 1.0
    },
    {
     "texto": "Así se infló la deuda.",
-    "desde": 51.02,
-    "hasta": 52.46,
+    "desde": 50.64,
+    "hasta": 52.0,
     "cubre": 1.0
    },
    {
     "texto": "Los especuladores, con ayuda de capitalistas y funcionarios, consiguieron que el Estado reconociera reclamos viejos por sumas muy superiores a lo que habían costado.",
-    "desde": 52.96,
-    "hasta": 61.64,
+    "desde": 52.46,
+    "hasta": 61.2,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Ahí fue a parar el dinero del guano.",
+    "desde": 62.2,
+    "hasta": 63.86,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Según Quiroz, la consolidación se diseñó para beneficiar a unos pocos con los recursos públicos del guano.",
+    "desde": 64.3,
+    "hasta": 69.72,
     "cubre": 1.0
    },
    {
     "texto": "Y los vales no se quedaron en Lima.",
-    "desde": 63.14,
-    "hasta": 65.18,
+    "desde": 71.22,
+    "hasta": 73.28,
     "cubre": 1.0
    }
   ]
