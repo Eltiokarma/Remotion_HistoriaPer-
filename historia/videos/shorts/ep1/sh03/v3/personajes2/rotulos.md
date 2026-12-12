@@ -40,6 +40,7 @@ Estados: **listo** = tiene fuente y puede ir a pantalla · **verificar** = falta
 | criollo | criollos ricos | listo | 1,0 | 477 | «criollos» 67,6 s (v3e: plano R4) | Q p. 70 («vendidos mayormente a criollos acaudalados»; paráfrasis, sin comillas) |
 | arca | cajas reales | listo | 1,0 | 415 | «cajas» 51,22 s (v3e: plano Q11, hilo al arca) | Q p. 68; Seminario 2016, f. 81 (los corregidores entregaban el tributo a las cajas reales); biblia |
 | padrón | revisita / recuento de indios | listo | 1,6 | 472 | F7 · «revisita» 106,80 s | Q p. 68; qué es una visita, S f. 445 |
+| regla (B7B8) | fines de la década / de 1720 | listo | 1,5 | 641 | F2 · «década» 97,54 s (v3e: plano R5, hilo a la llave 1725-1730) | «a finales del decenio de 1720», Q p. 68; guion_resto §10 |
 | regla (B9B10) | 1696 → 1812 | listo | 0,6 | — | B9B10 T5 · «1812» 133,17 s | 1812: Q p. 72; 1696: Q p. 71 n. 25 |
 | regla (B9B10) | 116 años | listo | 0,5 | — | B9B10 T6 · «cien» 135,37 s | cálculo 1812 − 1696 |
 | comerciante (B9B10) | el conde de Cañete | listo | 1,1 | 602 | B9B10 T6 · «conde» 136,57 s | Q p. 71 n. 25; guion_resto §9.3 |

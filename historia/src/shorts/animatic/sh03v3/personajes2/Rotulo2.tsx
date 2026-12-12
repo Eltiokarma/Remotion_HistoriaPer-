@@ -112,6 +112,8 @@ export const ROTULOS2: Rotulo2[] = [
   { de: 'criollo', texto: 'criollos ricos', beat: '«criollos» 67,6 s (v3e: plano R4)', fuente: 'Q p. 70 («vendidos mayormente a criollos acaudalados»; paráfrasis, sin comillas)', estado: 'listo' },
   { de: 'arca', texto: 'cajas reales', beat: '«cajas» 51,22 s (v3e: plano Q11, hilo al arca)', fuente: 'Q p. 68; Seminario 2016, f. 81 (los corregidores entregaban el tributo a las cajas reales); biblia', estado: 'listo' },
   { de: 'padrón', texto: 'revisita', linea2: 'recuento de indios', beat: 'F7 · «revisita» 106,80 s', fuente: 'Q p. 68; qué es una visita, S f. 445', estado: 'listo' },
+  // B7B8 (v3e, 90–120 s): la fecha de la revisita, en la regla del tiempo (plano R5)
+  { de: 'regla', texto: 'fines de la década', linea2: 'de 1720', beat: 'F2 · «década» 97,54 s (v3e: plano R5, hilo a la llave 1725-1730)', fuente: '«a finales del decenio de 1720», Q p. 68; guion_resto §10', estado: 'listo' },
   // B9B10 · bloques 9 y 10 (120–150 s), PlanosB9B10.tsx
   { de: 'regla', texto: '1696 → 1812', beat: 'B9B10 T5 · «1812» 133,17 s (extremos de la regla; 1696 ya escrito)', fuente: '1812: Q p. 72 (abolición de la venta de oficios); 1696: compra del virreinato, Q p. 71 n. 25 (biblia)', estado: 'listo' },
   { de: 'regla', texto: '116 años', beat: 'B9B10 T6 · «cien» 135,37 s (llave sobre la regla)', fuente: 'cálculo 1812 − 1696 (guion_resto §R12; Q p. 72 y p. 71 n. 25)', estado: 'listo' },

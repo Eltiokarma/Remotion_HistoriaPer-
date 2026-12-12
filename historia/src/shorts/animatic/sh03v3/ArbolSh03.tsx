@@ -7,6 +7,7 @@ import { PlanosB3B4, SonidoB3B4 } from './planos/PlanosB3B4';
 import { PlanosB5B6, SonidoB5B6 } from './planos/PlanosB5B6';
 import { INICIO_B11B12, PlanosB11B12, SonidoB11B12 } from './planos/PlanosB11B12'; // B11B12
 import { FIN_B9B10, INICIO_B9B10, PlanosB9B10, SonidoB9B10 } from './planos/PlanosB9B10'; // B9B10
+import { B7B8, PlanosB7B8, SonidoB7B8 } from './planos/PlanosB7B8'; // B7B8
 import { fuente } from '../../../estilo/fuentes';
 import { textura } from '../../../estilo/recursos';
 import { TINTA } from '../../tinta/estilo';
@@ -448,7 +449,8 @@ export const ArbolSh03: React.FC = () => {
   const iris = irisEn(frame);
   const mapaOp = 1 - tramo(frame, B.mapaSale, B.mapaSaleDura, 'natural');
   const conMapa = mapaOp > 0.002;
-  const conMundo = frame >= B.iris;
+  const enB7B8 = frame >= B7B8[0] && frame < B7B8[1]; // B7B8: 90–120 s es montaje de planos; el mundo viejo se oculta
+  const conMundo = frame >= B.iris && !enB7B8; // B7B8
   const enIris = conMundo && frame < B.iris2 + B.iris2Dura;
   const anilloOp = 1 - tramo(frame, B.mapaSale, B.mapaSaleDura, 'natural');
   const capas = capasFondo(frame, cam);
@@ -499,9 +501,10 @@ export const ArbolSh03: React.FC = () => {
         {frame < FIN_B2 ? <PlanosB1B2 f={frame} /> : null}
         {frame >= FIN_B2 && frame < FIN_B4 ? <PlanosB3B4 f={frame} /> : null}
         {frame >= FIN_B4 && frame < FIN_PLANOS ? <PlanosB5B6 f={frame} /> : null}
+        {enB7B8 ? <PlanosB7B8 f={frame} /> : null /* B7B8 */}
         {/* B11B12: desde 4500 no se dibujan el mapa ni el mundo viejo (lo reemplazan los planos del cierre) */}
-        {frame >= FIN_PLANOS && frame < INICIO_B11B12 && conMapa && !enB9B10 ? <MapaVirreinato f={frame} opacidad={mapaOp} /> : null}
-        {frame >= FIN_PLANOS && frame < INICIO_B11B12 && conMundo && !enB9B10 ? (
+        {frame >= FIN_PLANOS && frame < INICIO_B11B12 && conMapa && !enB9B10 && !enB7B8 ? <MapaVirreinato f={frame} opacidad={mapaOp} /> : null}
+        {frame >= FIN_PLANOS && frame < INICIO_B11B12 && conMundo && !enB9B10 && !enB7B8 ? (
           enIris ? (
             <g>
               <circle cx={iris.x} cy={iris.y} r={iris.r} fill={TINTA.papel} />
@@ -529,6 +532,8 @@ export const ArbolSh03: React.FC = () => {
       <SonidoB1B2 />
       {/* v3e · 30–60 s: sello, monedas en la mano, pluma (planos/PlanosB3B4.tsx) */}
       <SonidoB3B4 />
+      {/* B7B8 · 90–120 s: tic de la regla, hojas del padrón, pluma, tapa del libro (planos/PlanosB7B8.tsx) */}
+      <SonidoB7B8 />
       {/* B9B10 · 120–150 s: pluma, sello, roce del rojo, tic, bolsa, chinche (planos/PlanosB9B10.tsx) */}
       <SonidoB9B10 />
       {/* v3e · 60–90 s: la etiqueta en la vara, la bolsa que se vacía, monedas en las pausas (planos/PlanosB5B6.tsx) */}
