@@ -1,0 +1,496 @@
+{
+ "fecha": "2026-12-12",
+ "voz": "sku3dGbfu1taqEDqvHsQ (Joder Jolines)",
+ "modelo": "eleven_v4",
+ "ajuste": "B: stability 0.35, similarity_boost 0.8, style 0.35, language_code es",
+ "endpoint": "POST /v1/text-to-speech/{voz}?output_format=mp3_44100_192, por el proxy de la sesión",
+ "texto_fuente": "videos/shorts/ep1/sh03/v3/voz_trabajo.txt (aprobado por Karma el 2026-12-12)",
+ "preparacion": [
+  "se quitan las notas entre llaves {…}",
+  "las etiquetas de tono se mandan tal cual",
+  "cada párrafo es un tramo (una toma por escena); el golpe va aparte, como en V1",
+  "las [PAUSA n] de fin de párrafo y el [SILENCIO 1.6] son cortes de toma; las dos [PAUSA 0.8] internas (T3 tras «libro.», T7 tras «Perú.») se quitan del texto y se ajustan en el montaje sobre la misma toma",
+  "previous_text y next_text: el texto plano (sin etiquetas) del tramo vecino",
+  "el golpe lleva «[serious] [slow]»: en el guion «[serious]» viene de la frase anterior y la toma aparte lo perdería"
+ ],
+ "pausas_internas": {
+  "T3": {
+   "despues_de": "libro.",
+   "s": 0.8
+  },
+  "T7": {
+   "despues_de": "Perú.",
+   "s": 0.8
+  }
+ },
+ "tomas": {
+  "T1": [
+   {
+    "toma": "T1_t1",
+    "elegida": false,
+    "motivo": "descartada: el puente acelera («Pagar por ese cargo…» 6,91 síl/s; pausa antes de «Quien» 0,44 s)",
+    "pedido": {
+     "text": "[calm] [serious] Perú, mil seiscientos noventa y seis. Un comerciante paga doscientos cincuenta mil pesos por ser virrey. [thoughtful] Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "next_text": "Arriba, en Lima, el virrey gobernaba en nombre del rey de España. Era un cargo que se podía conseguir de más de una forma."
+    },
+    "habla_s": 14.2,
+    "sil_s_por_frase": [
+     4.1,
+     6.18,
+     6.91,
+     6.53
+    ]
+   },
+   {
+    "toma": "T1_t2",
+    "elegida": true,
+    "motivo": "elegida: puente a 6,63 y 6,53 síl/s, pausas propias de 0,60–0,68 s",
+    "pedido": {
+     "text": "[calm] [serious] Perú, mil seiscientos noventa y seis. Un comerciante paga doscientos cincuenta mil pesos por ser virrey. [thoughtful] Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "next_text": "Arriba, en Lima, el virrey gobernaba en nombre del rey de España. Era un cargo que se podía conseguir de más de una forma."
+    },
+    "habla_s": 14.66,
+    "sil_s_por_frase": [
+     4.13,
+     6.03,
+     6.63,
+     6.53
+    ]
+   }
+  ],
+  "T2": [
+   {
+    "toma": "T2_t1",
+    "elegida": false,
+    "motivo": "descartada: «Era un cargo…» a 7,09 síl/s",
+    "pedido": {
+     "text": "[calm] Arriba, en Lima, el virrey gobernaba en nombre del rey de España. Era un cargo que se podía conseguir de más de una forma.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "Perú, mil seiscientos noventa y seis. Un comerciante paga doscientos cincuenta mil pesos por ser virrey. Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.",
+     "next_text": "Debajo, en cada provincia, mandaba un corregidor. Era la autoridad del rey en su provincia: hacía de juez, castigaba y podía desterrar. Y abajo de todo, cada indio varón adulto debía pagar un tributo. Era lo que el rey les exigía a los indios, el pueblo vencido en la conquista: de cuatro a nueve pesos al año. El corregidor cobraba el tributo, y esa plata tenía que subir hasta las cajas reales, el tesoro del rey, e iba anotada en las cuentas de un libro. Pero en el camino, alguien se quedaba con una parte."
+    },
+    "habla_s": 7.58,
+    "sil_s_por_frase": [
+     5.21,
+     7.09
+    ]
+   },
+   {
+    "toma": "T2_t2",
+    "elegida": true,
+    "motivo": "elegida: la misma frase a 6,94 síl/s (diferencia chica)",
+    "pedido": {
+     "text": "[calm] Arriba, en Lima, el virrey gobernaba en nombre del rey de España. Era un cargo que se podía conseguir de más de una forma.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "Perú, mil seiscientos noventa y seis. Un comerciante paga doscientos cincuenta mil pesos por ser virrey. Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.",
+     "next_text": "Debajo, en cada provincia, mandaba un corregidor. Era la autoridad del rey en su provincia: hacía de juez, castigaba y podía desterrar. Y abajo de todo, cada indio varón adulto debía pagar un tributo. Era lo que el rey les exigía a los indios, el pueblo vencido en la conquista: de cuatro a nueve pesos al año. El corregidor cobraba el tributo, y esa plata tenía que subir hasta las cajas reales, el tesoro del rey, e iba anotada en las cuentas de un libro. Pero en el camino, alguien se quedaba con una parte."
+    },
+    "habla_s": 7.48,
+    "sil_s_por_frase": [
+     5.42,
+     6.94
+    ]
+   }
+  ],
+  "T3": [
+   {
+    "toma": "T3_t1",
+    "elegida": true,
+    "motivo": "elegida en la primera: «Pero en el camino» a 6,21 síl/s, sin aceleración frente a la frase anterior (6,13); la pausa propia antes de «Pero» era 0,43 s y se llevó a 0,80 en el montaje",
+    "pedido": {
+     "text": "[serious] Debajo, en cada provincia, mandaba un corregidor. Era la autoridad del rey en su provincia: hacía de juez, castigaba y podía desterrar. Y abajo de todo, cada indio varón adulto debía pagar un tributo. Era lo que el rey les exigía a los indios, el pueblo vencido en la conquista: de cuatro a nueve pesos al año. [calm] El corregidor cobraba el tributo, y esa plata tenía que subir hasta las cajas reales, el tesoro del rey, e iba anotada en las cuentas de un libro. [serious] Pero en el camino, alguien se quedaba con una parte.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "Arriba, en Lima, el virrey gobernaba en nombre del rey de España. Era un cargo que se podía conseguir de más de una forma.",
+     "next_text": "Y el cargo de corregidor también se vendía. Desde mil seiscientos setenta y ocho, la Corona lo vendía, sobre todo a criollos ricos, hijos de españoles nacidos en América. Y el que lo compraba también esperaba recuperar su plata, cobrando en su provincia."
+    },
+    "habla_s": 33.46,
+    "sil_s_por_frase": [
+     5.39,
+     4.93,
+     5.94,
+     5.37,
+     6.13,
+     6.21
+    ]
+   }
+  ],
+  "T4": [
+   {
+    "toma": "T4_t1",
+    "elegida": true,
+    "motivo": "elegida en la primera",
+    "pedido": {
+     "text": "[serious] Y el cargo de corregidor también se vendía. Desde mil seiscientos setenta y ocho, la Corona lo vendía, sobre todo a criollos ricos, hijos de españoles nacidos en América. [thoughtful] Y el que lo compraba también esperaba recuperar su plata, cobrando en su provincia.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "Debajo, en cada provincia, mandaba un corregidor. Era la autoridad del rey en su provincia: hacía de juez, castigaba y podía desterrar. Y abajo de todo, cada indio varón adulto debía pagar un tributo. Era lo que el rey les exigía a los indios, el pueblo vencido en la conquista: de cuatro a nueve pesos al año. El corregidor cobraba el tributo, y esa plata tenía que subir hasta las cajas reales, el tesoro del rey, e iba anotada en las cuentas de un libro. Pero en el camino, alguien se quedaba con una parte.",
+     "next_text": "El corregidor cobraba incluso a los que la ley eximía, es decir, a los que no tenían que pagar. Eran los menores de dieciocho, los mayores de cincuenta y cinco, los que tenían una discapacidad y los caciques, jefes de su comunidad. Al que no podía pagar, se lo sacaban igual: con amenazas o por la fuerza."
+    },
+    "habla_s": 15.54,
+    "sil_s_por_frase": [
+     5.0,
+     5.63,
+     6.31
+    ]
+   }
+  ],
+  "T5": [
+   {
+    "toma": "T5_t1",
+    "elegida": true,
+    "motivo": "elegida en la primera",
+    "pedido": {
+     "text": "[serious] El corregidor cobraba incluso a los que la ley eximía, es decir, a los que no tenían que pagar. Eran los menores de dieciocho, los mayores de cincuenta y cinco, los que tenían una discapacidad y los caciques, jefes de su comunidad. Al que no podía pagar, se lo sacaban igual: con amenazas o por la fuerza.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "Y el cargo de corregidor también se vendía. Desde mil seiscientos setenta y ocho, la Corona lo vendía, sobre todo a criollos ricos, hijos de españoles nacidos en América. Y el que lo compraba también esperaba recuperar su plata, cobrando en su provincia.",
+     "next_text": "A fines de la década de mil setecientos veinte, con el virrey Castelfuerte, un militar estricto, se volvió a contar a los indios. Ese recuento se llamaba revisita, y servía para saber cuántos tenían que pagar. Y la revisita descubrió el truco: con ayuda de caciques y curas, los corregidores llevaban dos cuentas para ganar más. En una anotaban a los indios que cobraban. En la otra, a los que declaraban ante las cajas reales. La segunda era más corta."
+    },
+    "habla_s": 19.24,
+    "sil_s_por_frase": [
+     5.48,
+     5.61,
+     5.24
+    ]
+   }
+  ],
+  "T6": [
+   {
+    "toma": "T6_t1",
+    "elegida": true,
+    "motivo": "elegida en la primera: Castelfuerte y revisita bien transcritos",
+    "pedido": {
+     "text": "[calm] A fines de la década de mil setecientos veinte, con el virrey Castelfuerte, un militar estricto, se volvió a contar a los indios. Ese recuento se llamaba revisita, y servía para saber cuántos tenían que pagar. [serious] Y la revisita descubrió el truco: con ayuda de caciques y curas, los corregidores llevaban dos cuentas para ganar más. En una anotaban a los indios que cobraban. En la otra, a los que declaraban ante las cajas reales. [serious] La segunda era más corta.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "El corregidor cobraba incluso a los que la ley eximía, es decir, a los que no tenían que pagar. Eran los menores de dieciocho, los mayores de cincuenta y cinco, los que tenían una discapacidad y los caciques, jefes de su comunidad. Al que no podía pagar, se lo sacaban igual: con amenazas o por la fuerza.",
+     "next_text": "La diferencia se la quedaba el corregidor."
+    },
+    "habla_s": 29.76,
+    "sil_s_por_frase": [
+     5.43,
+     5.16,
+     5.16,
+     6.64,
+     5.84,
+     6.43
+    ]
+   }
+  ],
+  "G": [
+   {
+    "toma": "G_t1",
+    "elegida": true,
+    "motivo": "elegida: ajuste B sin speed; 5,73 síl/s, con un corte propio de 0,34 s tras «diferencia»",
+    "pedido": {
+     "text": "[serious] [slow] La diferencia se la quedaba el corregidor.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "A fines de la década de mil setecientos veinte, con el virrey Castelfuerte, un militar estricto, se volvió a contar a los indios. Ese recuento se llamaba revisita, y servía para saber cuántos tenían que pagar. Y la revisita descubrió el truco: con ayuda de caciques y curas, los corregidores llevaban dos cuentas para ganar más. En una anotaban a los indios que cobraban. En la otra, a los que declaraban ante las cajas reales. La segunda era más corta.",
+     "next_text": "La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. ¿Y el comerciante que compró el virreinato? Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete. Y luego, el de virrey. Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima. Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos."
+    },
+    "habla_s": 2.62,
+    "sil_s_por_frase": [
+     5.73
+    ]
+   },
+   {
+    "toma": "G_t2",
+    "elegida": false,
+    "motivo": "prueba con speed 0.85 (como V1): 5,77 síl/s, mismo largo; speed no cambia nada en eleven_v4",
+    "pedido": {
+     "text": "[serious] [slow] La diferencia se la quedaba el corregidor.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35,
+      "speed": 0.85
+     },
+     "language_code": "es",
+     "previous_text": "A fines de la década de mil setecientos veinte, con el virrey Castelfuerte, un militar estricto, se volvió a contar a los indios. Ese recuento se llamaba revisita, y servía para saber cuántos tenían que pagar. Y la revisita descubrió el truco: con ayuda de caciques y curas, los corregidores llevaban dos cuentas para ganar más. En una anotaban a los indios que cobraban. En la otra, a los que declaraban ante las cajas reales. La segunda era más corta.",
+     "next_text": "La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. ¿Y el comerciante que compró el virreinato? Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete. Y luego, el de virrey. Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima. Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos."
+    },
+    "habla_s": 2.6,
+    "sil_s_por_frase": [
+     5.77
+    ]
+   },
+   {
+    "toma": "G_t3",
+    "elegida": false,
+    "motivo": "prueba con speed 0.7: 5,81 síl/s, mismo largo; confirma que eleven_v4 ignora speed",
+    "pedido": {
+     "text": "[serious] [slow] La diferencia se la quedaba el corregidor.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35,
+      "speed": 0.7
+     },
+     "language_code": "es",
+     "previous_text": "A fines de la década de mil setecientos veinte, con el virrey Castelfuerte, un militar estricto, se volvió a contar a los indios. Ese recuento se llamaba revisita, y servía para saber cuántos tenían que pagar. Y la revisita descubrió el truco: con ayuda de caciques y curas, los corregidores llevaban dos cuentas para ganar más. En una anotaban a los indios que cobraban. En la otra, a los que declaraban ante las cajas reales. La segunda era más corta.",
+     "next_text": "La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. ¿Y el comerciante que compró el virreinato? Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete. Y luego, el de virrey. Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima. Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos."
+    },
+    "habla_s": 2.58,
+    "sil_s_por_frase": [
+     5.81
+    ]
+   }
+  ],
+  "T7": [
+   {
+    "toma": "T7_t1",
+    "elegida": true,
+    "motivo": "elegida: ajuste B exacto. Acelera en el tramo de la muerte («Cayó enfermo en Acapulco…» 7,48 síl/s; «¿Era corrupto?» 7,35)",
+    "pedido": {
+     "text": "[calm] La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. [curious] ¿Y el comerciante que compró el virreinato? [calm] Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete. Y luego, el de virrey. [serious] Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima. Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. [thoughtful] ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. [calm] Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "La diferencia se la quedaba el corregidor."
+    },
+    "habla_s": 42.38,
+    "sil_s_por_frase": [
+     5.34,
+     6.84,
+     5.91,
+     6.2,
+     6.9,
+     4.55,
+     6.47,
+     6.86,
+     7.48,
+     7.35,
+     6.86,
+     6.17,
+     5.2
+    ]
+   },
+   {
+    "toma": "T7_t2",
+    "elegida": false,
+    "motivo": "descartada: misma aceleración (7,19 / 7,33 / 7,35 síl/s)",
+    "pedido": {
+     "text": "[calm] La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. [curious] ¿Y el comerciante que compró el virreinato? [calm] Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete. Y luego, el de virrey. [serious] Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima. Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. [thoughtful] ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. [calm] Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "La diferencia se la quedaba el corregidor."
+    },
+    "habla_s": 42.12,
+    "sil_s_por_frase": [
+     5.27,
+     6.91,
+     5.95,
+     6.44,
+     7.19,
+     4.76,
+     6.63,
+     6.73,
+     7.33,
+     7.35,
+     6.82,
+     6.29,
+     5.2
+    ]
+   },
+   {
+    "toma": "T7_t3",
+    "elegida": false,
+    "motivo": "descartada: speed 0.92, sin efecto (42,2 s de habla igual que t1); 7,43 síl/s en Acapulco",
+    "pedido": {
+     "text": "[calm] La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. [curious] ¿Y el comerciante que compró el virreinato? [calm] Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete. Y luego, el de virrey. [serious] Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima. Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. [thoughtful] ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. [calm] Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35,
+      "speed": 0.92
+     },
+     "language_code": "es",
+     "previous_text": "La diferencia se la quedaba el corregidor."
+    },
+    "habla_s": 42.08,
+    "sil_s_por_frase": [
+     5.27,
+     7.07,
+     6.1,
+     6.44,
+     6.59,
+     4.55,
+     6.79,
+     6.86,
+     7.43,
+     7.14,
+     7.0,
+     6.25,
+     5.12
+    ]
+   }
+  ]
+ },
+ "montaje": {
+  "script": "copiado de la sesión (montaje.py); los tramos se recortan donde la voz baja de −50 dBFS (medido después de la ganancia), y cada pausa es aire de la propia toma, bajado a −72 dBFS antes de la ganancia",
+  "silencios_s": {
+   "T1→T2": 1.5,
+   "T2→T3": 1.5,
+   "T3 interna libro→Pero": 0.8,
+   "T3→T4 (sin marca)": 0.7,
+   "T4→T5": 1.0,
+   "T5→T6": 1.0,
+   "T6→golpe (normal)": 0.5,
+   "golpe→T7 [SILENCIO]": 1.6,
+   "T7 interna Perú→¿Era": 0.8,
+   "cola": 2.0
+  },
+  "mapa": [
+   {
+    "tramo": "T1",
+    "toma": "T1_t2",
+    "ini_s": 0.0,
+    "recorte_s": [
+     0.01,
+     14.795
+    ]
+   },
+   {
+    "tramo": "T2",
+    "toma": "T2_t2",
+    "ini_s": 16.285,
+    "recorte_s": [
+     0.075,
+     7.62
+    ]
+   },
+   {
+    "tramo": "T3",
+    "pausa_interna": "libro. → Pero",
+    "silencio_original_s": 0.425,
+    "silencio_puesto_s": 0.8
+   },
+   {
+    "tramo": "T3",
+    "toma": "T3_t1",
+    "ini_s": 25.33,
+    "recorte_s": [
+     0.015,
+     33.54
+    ]
+   },
+   {
+    "tramo": "T4",
+    "toma": "T4_t1",
+    "ini_s": 59.929,
+    "recorte_s": [
+     0.015,
+     15.615
+    ]
+   },
+   {
+    "tramo": "T5",
+    "toma": "T5_t1",
+    "ini_s": 76.529,
+    "recorte_s": [
+     0.025,
+     19.32
+    ]
+   },
+   {
+    "tramo": "T6",
+    "toma": "T6_t1",
+    "ini_s": 96.824,
+    "recorte_s": [
+     0.07,
+     29.89
+    ]
+   },
+   {
+    "tramo": "G",
+    "toma": "G_t1",
+    "ini_s": 127.144,
+    "recorte_s": [
+     0.1,
+     2.86
+    ]
+   },
+   {
+    "tramo": "T7",
+    "pausa_interna": "Perú. → ¿Era",
+    "silencio_original_s": 0.465,
+    "silencio_puesto_s": 0.8
+   },
+   {
+    "tramo": "T7",
+    "toma": "T7_t1",
+    "ini_s": 131.503,
+    "recorte_s": [
+     0.055,
+     42.6
+    ]
+   }
+  ],
+  "master": "volume=+8.3 dB → alimiter a −2,2 dBFS sobremuestreado a 176,4 kHz → MP3 mono 128 kb/s (libmp3lame)"
+ }
+}

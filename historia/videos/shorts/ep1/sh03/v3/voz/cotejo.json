@@ -1,0 +1,23 @@
+{
+ "guion": "videos/shorts/ep1/sh03/v3/voz_trabajo.txt (sin llaves, sin etiquetas, sin pausas)",
+ "scribe": [
+  1.0,
+  []
+ ],
+ "coincidencia": {
+  "palabras_guion": 467,
+  "palabras_oidas": 467,
+  "iguales": 467,
+  "pct_sobre_guion": 100.0,
+  "ratio_difflib": 1.0
+ },
+ "eventos_de_audio": [],
+ "scribe_texto": "Perú, 1696. Un comerciante paga 250 000 pesos por ser virrey. Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata y más, cobrándoles a los funcionarios de abajo. Arriba, en Lima, el virrey gobernaba en nombre del rey de España. Era un cargo que se podía conseguir de más de una forma. Debajo, en cada provincia, mandaba un corregidor. Era la autoridad del rey en su provincia. Hacía de juez, castigaba y podía desterrar. Y abajo de todo, cada indio varón adulto debía pagar un tributo. Era lo que el rey les exigía a los indios, el pueblo vencido en la conquista, de 4 a 9 pesos al año. El corregidor cobraba el tributo y esa plata tenía que subir hasta las cajas reales, el tesoro del rey, e iba anotada en las cuentas de un libro. Pero en el camino, alguien se quedaba con una parte. Y el cargo de corregidor también se vendía. Desde 1678, la corona lo vendía, sobre todo a criollos ricos, hijos de españoles nacidos en América. Y el que lo compraba también esperaba recuperar su plata, cobrando en su provincia. El corregidor cobraba incluso a los que la ley eximía, es decir, a los que no tenían que pagar. Eran los menores de 18, los mayores de 55, los que tenían una discapacidad y los caciques, jefes de su comunidad. Al que no podía pagar, se lo sacaban igual, con amenazas o por la fuerza. A fines de la década de 1720, con el virrey Castelfuerte, un militar estricto, se volvió a contar a los indios. Ese recuento se llamaba revisita y servía para saber cuántos tenían que pagar. Y la revisita descubrió el truco. Con ayuda de caciques y curas, los corregidores llevaban dos cuentas para ganar más. En una, anotaban a los indios que cobraban. En la otra, a los que declaraban ante las cajas reales. La segunda era más corta. La diferencia se la quedaba el corregidor. La venta de cargos duró hasta 1812, más de 100 años después del conde de Cañete. ¿Y el comerciante que compró el virreinato? Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete, y luego el de virrey. Pero nunca se sentó en el sillón. Murió en el viaje antes de llegar a Lima. Cayó enfermo en Acapulco mientras esperaba el barco al Perú. ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. Lo único seguro es lo que pagó y el título que le dieron, por tan solo 250 000 pesos.",
+ "normalizacion": {
+  "LUFS": -16.0,
+  "LRA": 3.5,
+  "pico_dBTP": -2.4,
+  "medido_con": "ffmpeg ebur128=peak=true sobre el MP3 final"
+ },
+ "nota_normalizacion_cotejo": "se compara por sonido con tokens() de scripts/narracion.py (cifras a letras, z→s, v→b, sin tildes); «250 000» de Scribe se une en 250000 antes de comparar"
+}
