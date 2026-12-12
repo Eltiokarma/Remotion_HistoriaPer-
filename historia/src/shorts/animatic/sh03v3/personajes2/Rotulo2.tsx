@@ -110,4 +110,10 @@ export const ROTULOS2: Rotulo2[] = [
   { de: 'monedas', texto: '4 a 9 pesos al año', beat: 'C13 · «cuatro» 45,32 s (v3e: plano Q8, hilo al cuenco)', fuente: 'Q pp. 67-68 («entre cuatro y nueve pesos»); guion_apertura §8.2; la v1 y la v2 ya lo rotulaban', estado: 'listo' },
   { de: 'arca', texto: 'cajas reales', beat: '«cajas» 51,22 s (v3e: plano Q11, hilo al arca)', fuente: 'Q p. 68; Seminario 2016, f. 81 (los corregidores entregaban el tributo a las cajas reales); biblia', estado: 'listo' },
   { de: 'padrón', texto: 'revisita', linea2: 'recuento de indios', beat: 'F7 · «revisita» 106,80 s', fuente: 'Q p. 68; qué es una visita, S f. 445', estado: 'listo' },
+  // B9B10 · bloques 9 y 10 (120–150 s), PlanosB9B10.tsx
+  { de: 'regla', texto: '1696 → 1812', beat: 'B9B10 T5 · «1812» 133,17 s (extremos de la regla; 1696 ya escrito)', fuente: '1812: Q p. 72 (abolición de la venta de oficios); 1696: compra del virreinato, Q p. 71 n. 25 (biblia)', estado: 'listo' },
+  { de: 'regla', texto: '116 años', beat: 'B9B10 T6 · «cien» 135,37 s (llave sobre la regla)', fuente: 'cálculo 1812 − 1696 (guion_resto §R12; Q p. 72 y p. 71 n. 25)', estado: 'listo' },
+  { de: 'comerciante', texto: 'el conde de Cañete', beat: 'B9B10 T6 · «conde» 136,57 s', fuente: 'Q p. 71 n. 25; siempre «el conde de» (guion_resto §9.3)', estado: 'listo' },
+  { de: 'comerciante', texto: 'Francisco Núñez', linea2: 'de Villavicencio', beat: 'B9B10 T8 · «Francisco» 140,93 s → «Villavicencio» 142,87 s', fuente: 'TEMPUS p. 59; Q p. 71 n. 25 (la voz dice «Francisco de Villavicencio»; la pantalla da el nombre completo)', estado: 'listo' },
+  { de: 'ficha', texto: 'comerciantes flamencos', linea2: 'Sevilla', beat: 'B9B10 T10 · «comerciantes» 145,83 s · «Sevilla» 147,73 s', fuente: 'TEMPUS p. 59 (biblia.md)', estado: 'listo' },
 ];

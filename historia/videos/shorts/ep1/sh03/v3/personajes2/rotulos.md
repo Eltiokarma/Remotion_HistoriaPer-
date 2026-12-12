@@ -38,6 +38,11 @@ Estados: **listo** = tiene fuente y puede ir a pantalla · **verificar** = falta
 | monedas | 4 a 9 pesos al año | listo | 1,1 | 601 | C13 · «cuatro» 45,32 s (v3e: plano Q8, hilo al cuenco) | Q pp. 67-68 («entre cuatro y nueve pesos»); guion_apertura §8.2; la v1 y la v2 ya lo rotulaban |
 | arca | cajas reales | listo | 1,0 | 415 | «cajas» 51,22 s (v3e: plano Q11, hilo al arca) | Q p. 68; Seminario 2016, f. 81 (los corregidores entregaban el tributo a las cajas reales); biblia |
 | padrón | revisita / recuento de indios | listo | 1,6 | 472 | F7 · «revisita» 106,80 s | Q p. 68; qué es una visita, S f. 445 |
+| regla (B9B10) | 1696 → 1812 | listo | 0,6 | — | B9B10 T5 · «1812» 133,17 s | 1812: Q p. 72; 1696: Q p. 71 n. 25 |
+| regla (B9B10) | 116 años | listo | 0,5 | — | B9B10 T6 · «cien» 135,37 s | cálculo 1812 − 1696 |
+| comerciante (B9B10) | el conde de Cañete | listo | 1,1 | 602 | B9B10 T6 · «conde» 136,57 s | Q p. 71 n. 25; guion_resto §9.3 |
+| comerciante (B9B10) | Francisco Núñez / de Villavicencio | listo | 1,8 | 508 | B9B10 T8 · «Francisco» 140,93 s | TEMPUS p. 59; Q p. 71 n. 25 |
+| ficha (B9B10) | comerciantes flamencos / Sevilla | listo | 1,7 | 860 (ficha) | B9B10 T10 · «comerciantes» 145,83 s | TEMPUS p. 59 |
 
 Notas:
 
@@ -49,3 +54,4 @@ Notas:
   ahí se muestra achicado (observado).
 - Tope de pantalla (`COMPOSICION_PANTALLA.md`): no más de 2 rótulos nuevos a la vez ni 4 encendidos. Los dos cuadros de la
   entrega llevan 2 cada uno.
+- **B9B10** (bloques 9 y 10): «250 000 pesos» reaparece en T7 como etiqueta del brazo (misma fila `bolsa`). «La diferencia» no se rotula a propósito: el recuadro rojo la muestra y el silencio la sostiene. El año del título de conde ([VERIFICAR] 1668/1688) no sale.
