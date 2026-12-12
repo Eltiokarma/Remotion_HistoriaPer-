@@ -145,6 +145,13 @@ Detalle: `vueltas/V0-episodio/biblia_texto.md`.
 
   Detalle: `vueltas/V0-episodio/biblia_animacion.md`.
 
+- **Ritmo visual** (manual del 11-dic): un cambio en pantalla cada 3 s como máximo mientras habla la voz. **Hoy no se cumple:**
+  hay 65 huecos de más de 3 s (11 de más de 6 s), medidos sobre `escenas.json` y no vistos. 12 son quietudes declaradas y 52 los
+  llena el plan de animación de cada acto. **Quietudes declaradas:** los respiros, el silencio de s03, la quietud antes del golpe en
+  s09, las palabras clave (las tres preguntas, SAQUEO PATRIOTA, «LO QUE SE TOMÓ…» y la pregunta central) y el sentido de cada
+  párrafo (hasta 6 s). **Plan de animación por acto:** `vueltas/<vuelta>/plan_animacion.md`, antes de montar.
+  Detalle: `vueltas/V0-episodio/revision_manual_2026-12-12.md`.
+
 ## Pantalla
 
 - **Bloquea desde V2:** el rojo como letra sobre la cartela oscura o sobre el fondo da entre 1,97 y 2,63:1 (7 capas en s00, s03,
