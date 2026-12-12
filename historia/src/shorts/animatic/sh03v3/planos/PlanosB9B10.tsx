@@ -437,7 +437,9 @@ const T8: React.FC<{ f: number }> = ({ f }) => {
         <Plana id="b910-t8-com" fig={COM8.fig} c={C8} />
       </g>
       <Rotulo3 id="b910-t8-r" texto={ROT_NOMBRE.texto} linea2={ROT_NOMBRE.linea2} x={936 - medidaRotulo(ROT_NOMBRE.texto, ROT_NOMBRE.linea2).w} y={1520}
-        ancla={ancla} k={tramo(f, BT.francisco - 4, BT.villavicencio - BT.francisco + 4, 'ligero')} />
+        ancla={ancla} k={tramo(f, BT.francisco - 4, BT.villavicencio - 10 - BT.francisco + 4, 'ligero')} />
+      {/* auditoría 12-12: terminaba de escribirse en el fin de «Villavicencio» (4286) y el plano corta en 4299: 0,43 s entero para 33 c.
+          Termina en 4276 (a mitad de la palabra): 0,77 s entero, y 2,1 s en pantalla escribiéndose al paso de la voz */}
     </g>
   );
 };
