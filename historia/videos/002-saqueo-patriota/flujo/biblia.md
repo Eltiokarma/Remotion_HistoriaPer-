@@ -5,8 +5,8 @@
 
 ## Estado (lo primero que leen la otra cuenta y Gerson)
 
-- **Vuelta actual:** V0 de diagnóstico · episodio entero. Entró como entra el Ep. 3 (`FLUJO_LARGOS.md` §12), por pedido de Gerson
-  del 2026-12-11: no se reinició nada. El flujo dice «desde el Ep. 3»; el Ep. 2 es una excepción declarada.
+- **Vuelta actual:** **V1 · tira** del episodio (empezó el 2026-12-12, pedido de Gerson). Encargo: `vueltas/V1-episodio/encargo.md`.
+  La V0 de diagnóstico está cerrada y aprobada.
 - **Guion vigente:** **`guion-v8.md`, aprobada por Gerson el 2026-12-12** con «siendo Castilla presidente»; las otras dos frases
   suyas quedan como estaban. Tiene fe (`vueltas/V0-episodio/cotejo_v8_2026-12-11.md`). La voz grabada sigue siendo la v7: hay que
   regrabar s01–s05 y s07–s09.
