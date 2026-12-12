@@ -36,7 +36,8 @@ Sistema de la serie (`../mesa/solo_arbitraje.md` §1-2): la voz abre con lugar y
 - **Verificado (2026-12-11, fuera del libro):** el conde de Cañete del Pinar (Francisco José Núñez de Villavicencio) ofreció los 250 000 pesos en **1696** y murió en **1697** en el viaje, antes de llegar a Lima (un buscador da Acapulco y el 20 de abril; el Escribano no lo encontró en las fuentes, así que **no se dice el lugar**). Fuente: Domínguez Ortiz, «Un virreinato en venta» (1965), la que cita la n. 25 de Quiroz, y artículos que la siguen. En el short no se cita (Karma: dato menor sin cita en pantalla).
 - «Un comerciante»: la n. 25 dice «El comerciante Francisco de Villavicencio, conde de Cañete» (p. 71) [NUEVO-ESCRIBANO].
 - **Apertura V3 (2026-12-12, pedido de Karma; detalle en `v3/guion_apertura.md`):**
-- El puente «Quien compraba un cargo esperaba sacarle más de lo que costaba: se pagaba arriba y se cobraba abajo» es
+- El puente «Pagar tanto por un cargo tenía su lógica: quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los de
+  abajo» (segunda versión; antes, «Quien compraba un cargo esperaba sacarle más de lo que costaba») es
   **[INF]**, dicho como expectativa general y no de Cañete. Apoyo: carta anónima de 1662, la venta de oficios dañaba «pues
   aquel que compraba también vendía» (p. 103, paráfrasis de Quiroz); cargos vendidos «a criollos acaudalados e interesados»
   (p. 70); virreyes y el «beneficio privado que esperaban llevarse consigo» (p. 78, Aponte, 1622); Castelldosrius contaba «tal
@@ -116,3 +117,9 @@ V1: el gancho sobre Cañete y la escena sostenida en el libro del corregidor; vi
   `v3/guion_apertura.md` y `v3/voz_trabajo.txt`. El tramo nuevo dura unos 26 s (estimado, sin voz) y el short, unos 65 s:
   pasa los 45–60 s de la biblia y el contexto termina a unos 19,5 s. Las dos excepciones las decide Dirección con Karma.
   Pendiente: fe del Escribano y toma nueva.
+- 2026-12-12 · **Apertura V3, segunda versión** (Karma devolvió la primera: «le falta un poquito de explicación»). Reescrita con
+  taller-de-mairena (ángulo, escena, dato, giro, cierre) y pasada por escribidor-escribano (verdad, norma, ritmo; cambios E1–E9 en
+  `v3/guion_apertura.md` §7). Cada concepto con su imagen: el virrey gobierna en nombre del rey, el corregidor manda en la
+  provincia, el tributo es de 4 a 9 pesos al año por indio varón adulto. El puente sigue como inferencia general. Se aplica «El
+  corregidor cobraba incluso a los que la ley eximía». El tramo dura unos 35,5 s (estimado, sin voz) y el short, unos 75 s; el
+  contexto termina hacia los 26 s. Las dos excepciones las decide Dirección con Karma. Sin voz todavía.
