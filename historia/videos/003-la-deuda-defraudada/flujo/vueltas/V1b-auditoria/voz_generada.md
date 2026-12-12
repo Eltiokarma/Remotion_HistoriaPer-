@@ -49,3 +49,10 @@ Estado.» En s08 y s09 el sujeto de los canjes pasa a ser quien firma en nombre 
 entra en s09 «No fue una decisión del país. Según Quiroz, redes de autoridades corruptas y sus amigos usaron la deuda pública
 para sus propios intereses» (Q, p. 173; p. 188). El tablero de la s08 ya no dice que el país «recibe el ferrocarril» (Quiroz no
 lo dice). Tomas regeneradas: s08 52,1 s, s09 73,3 s, −16,0 LUFS.
+
+**Cuarta nota de Gerson (2026-12-12): la progresión 1849 → 1853.** La s02 suma, con sus palabras, «Desde entonces, en Londres
+volvieron a confiar en el Perú, y un papel que se emitiera allá valía casi lo que decía». En la s08 vuelve la fecha de Hegan,
+atada a los plazos de 1852 («En agosto de mil ochocientos cincuenta y dos, entre los dos plazos de la consolidación, Echenique ya
+había aprobado un canje así con Joseph Hegan, el contratista del ferrocarril de Tacna a Arica»), y en pantalla entra la línea de
+tiempo del acto III. «El contratista»: así lo llama Quiroz en agosto de 1852; según el Museo Ferroviario de Tacna, el contrato
+del ferrocarril es del 6 de agosto de 1852 [VERIFICAR]. Tomas regeneradas: s02 124,8 s, s08 55,0 s. Voz completa: 968 s.

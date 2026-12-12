@@ -56,11 +56,11 @@
    "3": 2.5,
    "6": 2.0,
    "8": 3.0,
-   "12": 3.5,
-   "15": 3.0,
-   "17": 1.5,
-   "19": 3.0,
-   "21": 3.5
+   "13": 3.5,
+   "16": 3.0,
+   "18": 1.5,
+   "20": 3.0,
+   "22": 3.5
   },
   "s03": {
    "1": 2.0,
@@ -225,6 +225,10 @@
    [
     "En mil ochocientos cuarenta y nueve, el Perú acordó reanudar los pagos de su deuda con los acreedores de Londres.",
     0.5
+   ],
+   [
+    "Desde entonces, en Londres volvieron a confiar en el Perú, y un papel que se emitiera allá valía casi lo que decía.",
+    0.6
    ],
    [
     "Y con el dinero del guano también podía atender a quienes le cobraban dentro del país: la deuda interna.",
@@ -547,11 +551,11 @@
     1.5
    ],
    [
-    "[calm] [serious] Un canje así ya lo había firmado el gobierno de Echenique antes de ese viaje, con Joseph Jígan, el contratista del ferrocarril de Tacna a Arica.",
+    "[calm] [serious] En agosto de mil ochocientos cincuenta y dos, entre los dos plazos de la consolidación, Echenique ya había aprobado un canje así con Joseph Jígan, el contratista del ferrocarril de Tacna a Arica.",
     0.6
    ],
    [
-    "En nombre del Estado, le entregaron por adelantado dos millones en bonos.",
+    "En nombre del Estado, le entregó por adelantado dos millones en bonos.",
     0.6
    ],
    [

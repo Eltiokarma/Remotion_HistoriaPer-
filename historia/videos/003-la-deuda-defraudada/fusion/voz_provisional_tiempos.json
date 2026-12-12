@@ -55,7 +55,7 @@
   ]
  },
  "s02": {
-  "duracion": 142.92,
+  "duracion": 151.98,
   "frases": [
    {
     "desde": 0.3,
@@ -114,57 +114,62 @@
    },
    {
     "desde": 72.75,
-    "hasta": 80.05,
+    "hasta": 81.21,
+    "texto": "Desde entonces, en Londres volvieron a confiar en el Perú, y un papel que se emitiera allá valía casi lo que decía."
+   },
+   {
+    "desde": 81.81,
+    "hasta": 89.12,
     "texto": "Y con el dinero del guano también podía atender a quienes le cobraban dentro del país: la deuda interna."
    },
    {
-    "desde": 80.65,
-    "hasta": 84.88,
+    "desde": 89.72,
+    "hasta": 93.95,
     "texto": "Por eso el guano les puso precio a esos reclamos viejos."
    },
    {
-    "desde": 86.38,
-    "hasta": 92.92,
+    "desde": 95.45,
+    "hasta": 101.98,
     "texto": "En mil ochocientos cincuenta, el gobierno de Ramón Castilla dictó una ley para ordenar la deuda interna."
    },
    {
-    "desde": 93.42,
-    "hasta": 101.5,
+    "desde": 102.48,
+    "hasta": 110.56,
     "texto": "El dueño de un reclamo presentaba sus documentos en una carpeta, el expediente, y el gobierno decidía qué suma le reconocía."
    },
    {
-    "desde": 102.0,
-    "hasta": 104.69,
+    "desde": 111.06,
+    "hasta": 113.75,
     "texto": "A esa operación se le llamó consolidación."
    },
    {
-    "desde": 105.69,
-    "hasta": 108.77,
+    "desde": 114.75,
+    "hasta": 117.83,
     "texto": "Cada reclamo tenía un plazo oficial para aprobarse."
    },
    {
-    "desde": 109.37,
-    "hasta": 112.83,
+    "desde": 118.43,
+    "hasta": 121.89,
     "texto": "El reclamo que movía aquel intermediario no lo cumplió."
    },
    {
-    "desde": 113.83,
-    "hasta": 123.06,
+    "desde": 122.89,
+    "hasta": 132.12,
     "texto": "Si el gobierno aprobaba el reclamo, entregaba un vale: un papel en el que el Estado se comprometía a pagar esa suma, con intereses."
    },
    {
-    "desde": 123.56,
-    "hasta": 127.41,
+    "desde": 132.62,
+    "hasta": 136.47,
     "texto": "No era plata en la mano, pero se podía vender."
    },
    {
-    "desde": 128.61,
-    "hasta": 133.22,
+    "desde": 137.67,
+    "hasta": 142.28,
     "texto": "En mil ochocientos cincuenta y uno, asumió la presidencia José Rufino Echenique."
    },
    {
-    "desde": 133.72,
-    "hasta": 141.42,
+    "desde": 142.78,
+    "hasta": 150.48,
     "texto": "Según el historiador Alfonso Quiroz, había gastado en la elección mucho más de lo que podía ganar en el cargo."
    }
   ]
@@ -495,7 +500,7 @@
   ]
  },
  "s08": {
-  "duracion": 66.95,
+  "duracion": 69.65,
   "frases": [
    {
     "desde": 0.3,
@@ -529,27 +534,27 @@
    },
    {
     "desde": 33.76,
-    "hasta": 43.76,
-    "texto": "Un canje así ya lo había firmado el gobierno de Echenique antes de ese viaje, con Joseph Jígan, el contratista del ferrocarril de Tacna a Arica."
+    "hasta": 46.45,
+    "texto": "En agosto de mil ochocientos cincuenta y dos, entre los dos plazos de la consolidación, Echenique ya había aprobado un canje así con Joseph Jígan, el contratista del ferrocarril de Tacna a Arica."
    },
    {
-    "desde": 44.36,
-    "hasta": 48.98,
-    "texto": "En nombre del Estado, le entregaron por adelantado dos millones en bonos."
+    "desde": 47.05,
+    "hasta": 51.67,
+    "texto": "En nombre del Estado, le entregó por adelantado dos millones en bonos."
    },
    {
-    "desde": 49.58,
-    "hasta": 57.65,
+    "desde": 52.27,
+    "hasta": 60.35,
     "texto": "A cambio, Jígan le iría entregando dos millones en vales: al comienzo, solo quinientos mil, y el resto en dos años."
    },
    {
-    "desde": 58.45,
-    "hasta": 60.76,
+    "desde": 61.15,
+    "hasta": 63.45,
     "texto": "Con ese negocio financió el ferrocarril."
    },
    {
-    "desde": 61.26,
-    "hasta": 63.95,
+    "desde": 63.95,
+    "hasta": 66.65,
     "texto": "Quiroz lo llama una especulación muy rentable."
    }
   ]
