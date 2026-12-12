@@ -4,6 +4,7 @@ import { Sfx } from '../../../components/audio/Sfx';
 import { PlanosB1B2, SonidoB1B2 } from './planos/PlanosB1B2';
 import { FIN_B2, FIN_PLANOS } from './planos/tiempos';
 import { PlanosB3B4, SonidoB3B4 } from './planos/PlanosB3B4';
+import { FIN_B9B10, INICIO_B9B10, PlanosB9B10, SonidoB9B10 } from './planos/PlanosB9B10'; // B9B10
 import { fuente } from '../../../estilo/fuentes';
 import { textura } from '../../../estilo/recursos';
 import { TINTA } from '../../tinta/estilo';
@@ -449,6 +450,7 @@ export const ArbolSh03: React.FC = () => {
   const enIris = conMundo && frame < B.iris2 + B.iris2Dura;
   const anilloOp = 1 - tramo(frame, B.mapaSale, B.mapaSaleDura, 'natural');
   const capas = capasFondo(frame, cam);
+  const enB9B10 = frame >= INICIO_B9B10 && frame < FIN_B9B10; // B9B10
   const kCamino = tramo(frame, B.camino, B.caminoDura, 'natural');
   // cada pueblo entra cuando su ramal llega (el ramal empieza al 30 % del camino y llega al 100 %)
   const pueblos = RAMALES.map((_, i) => tramo(frame, B.camino + B.caminoDura * 0.85 + [0, 2, 3][i], 8, 'natural'));
@@ -494,8 +496,8 @@ export const ArbolSh03: React.FC = () => {
             1800, el mundo de la v3d sin cambios */}
         {frame < FIN_B2 ? <PlanosB1B2 f={frame} /> : null}
         {frame >= FIN_B2 && frame < FIN_PLANOS ? <PlanosB3B4 f={frame} /> : null}
-        {frame >= FIN_PLANOS && conMapa ? <MapaVirreinato f={frame} opacidad={mapaOp} /> : null}
-        {frame >= FIN_PLANOS && conMundo ? (
+        {frame >= FIN_PLANOS && conMapa && !enB9B10 ? <MapaVirreinato f={frame} opacidad={mapaOp} /> : null}
+        {frame >= FIN_PLANOS && conMundo && !enB9B10 ? (
           enIris ? (
             <g>
               <circle cx={iris.x} cy={iris.y} r={iris.r} fill={TINTA.papel} />
@@ -509,6 +511,8 @@ export const ArbolSh03: React.FC = () => {
             </g>
           ) : mundo
         ) : null}
+        {/* B9B10 · 120–150 s: montaje de planos (planos/PlanosB9B10.tsx) */}
+        {enB9B10 ? <PlanosB9B10 f={frame} /> : null}
       </svg>
       {/* el grano, encima de todo y fijo */}
       <Img src={textura.grano(0)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: 0.05, mixBlendMode: 'multiply', pointerEvents: 'none' }} />
@@ -520,6 +524,8 @@ export const ArbolSh03: React.FC = () => {
       <SonidoB1B2 />
       {/* v3e · 30–60 s: sello, monedas en la mano, pluma (planos/PlanosB3B4.tsx) */}
       <SonidoB3B4 />
+      {/* B9B10 · 120–150 s: pluma, sello, roce del rojo, tic, bolsa, chinche (planos/PlanosB9B10.tsx) */}
+      <SonidoB9B10 />
     </AbsoluteFill>
   );
 };
