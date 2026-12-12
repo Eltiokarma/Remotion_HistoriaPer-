@@ -148,3 +148,24 @@ V1: el gancho sobre Cañete y la escena sostenida en el libro del corregidor; vi
   corregidor cobraba incluso a los que la ley eximía». El tramo dura unos 35,5 s (estimado, sin voz) y el short, unos 75 s; el
   contexto termina hacia los 26 s. Las dos excepciones las decide Dirección con Karma. Sin voz todavía.
 - 2026-12-12 · **Apertura V3, versión de Karma** (dictada por él; vigente). Sus frases quedan casi literales, con 11 correcciones del Escribano (K1–K11 en `v3/guion_apertura.md` §8.5). Los huecos que marcó se llenaron con fuente (§8.2), y las marcas de tono, pausa, música y efectos salen de audiovision y audiovision-2 (§8.6). El tramo dura unos 54–58 s y el short unos 93–97 s (estimado, sin voz); el contexto termina hacia los 54 s. Las dos excepciones las decide Karma con Dirección. Sin voz todavía.
+- 2026-12-12 · Karma aprueba la apertura completa, sin recortes, con su cierre «e iba anotada en las cuentas de un libro» (718f182).
+- 2026-12-12 · **El resto, con el mismo tratamiento** (`v3/guion_resto.md`). El texto completo está en `v3/voz_trabajo.txt`.
+  - **Fuentes nuevas:**
+    - venta del corregimiento desde 1678 a «criollos acaudalados» (p. 70);
+    - los exentos: menores de 18, mayores de 55, incapacidad física, caciques y monaguillos (pp. 67-68);
+    - el cacique como jefe de la comunidad (Seminario, folio 159, n. 3);
+    - «extorsión y fuerza» (p. 68);
+    - la revisita durante el gobierno de Castelfuerte (p. 68), «un militar estricto» (p. 96), y para qué servían las visitas
+      (Seminario, folio 445);
+    - la complicidad de caciques y curas (p. 68);
+    - 1812 (p. 72);
+    - «Francisco de Villavicencio, conde de Cañete» (p. 71, n. 25).
+  - **[INF]:** «el que lo compraba también esperaba recuperar su plata».
+  - **Fuera de la voz:**
+    - la epidemia de 1720 (Seminario, folio 406), porque nada la une a la revisita;
+    - 1750 (p. 71), por el tope de cifras;
+    - 1697;
+    - el lugar de la muerte, que queda como [VERIFICAR].
+  - El golpe, C1, C2 y el remate no cambian.
+  - **Duración estimada:** el resto dura unos 82 s; el short, unos 136–140 s. Las excepciones las deciden Karma y Dirección.
+  - **Pendiente de Karma:** la opción A o B del tributo.
