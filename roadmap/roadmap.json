@@ -4156,6 +4156,30 @@
         "render_s": null,
         "maquina": "contenedor"
       }
+    },
+    {
+      "id": "e1-sh10-guion-v1",
+      "fase": "f0",
+      "titulo": "Ep. 1 · short sh10 «El virrey endeudado» (1707): guion V1 con la regla de la chicha",
+      "entregable": "historia/videos/shorts/ep1/sh10/v1/: guion.md (texto, regla de la chicha punto por punto, cada dato con su página de Quiroz, taller de Mairena, pase del Escribano, marcas de audiovisión 1 y 2, duración estimada y recortes posibles) y voz_trabajo.txt con las marcas. Unos 2:57 estimados por sílabas (5,8 síl/s), sin voz generada. La biblia y el resto de los shorts siguen en la rama claude/busy-albattani-bi76pt.",
+      "estado": "bloqueado",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-12",
+        "fin": null
+      },
+      "bloqueo": "Esperando que Karma apruebe el texto antes de generar la voz (FLUJO_SHORTS.md, regla de la chicha, punto 17)",
+      "evidencia": [
+        "historia/videos/shorts/ep1/sh10/v1/guion.md",
+        "historia/videos/shorts/ep1/sh10/v1/voz_trabajo.txt"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      }
     }
   ]
 }
