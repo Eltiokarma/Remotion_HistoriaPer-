@@ -5,6 +5,7 @@ import { PlanosB1B2, SonidoB1B2 } from './planos/PlanosB1B2';
 import { FIN_B2, FIN_B4, FIN_PLANOS } from './planos/tiempos';
 import { PlanosB3B4, SonidoB3B4 } from './planos/PlanosB3B4';
 import { PlanosB5B6, SonidoB5B6 } from './planos/PlanosB5B6';
+import { INICIO_B11B12, PlanosB11B12, SonidoB11B12 } from './planos/PlanosB11B12'; // B11B12
 import { fuente } from '../../../estilo/fuentes';
 import { textura } from '../../../estilo/recursos';
 import { TINTA } from '../../tinta/estilo';
@@ -496,8 +497,9 @@ export const ArbolSh03: React.FC = () => {
         {frame < FIN_B2 ? <PlanosB1B2 f={frame} /> : null}
         {frame >= FIN_B2 && frame < FIN_B4 ? <PlanosB3B4 f={frame} /> : null}
         {frame >= FIN_B4 && frame < FIN_PLANOS ? <PlanosB5B6 f={frame} /> : null}
-        {frame >= FIN_PLANOS && conMapa ? <MapaVirreinato f={frame} opacidad={mapaOp} /> : null}
-        {frame >= FIN_PLANOS && conMundo ? (
+        {/* B11B12: desde 4500 no se dibujan el mapa ni el mundo viejo (lo reemplazan los planos del cierre) */}
+        {frame >= FIN_PLANOS && frame < INICIO_B11B12 && conMapa ? <MapaVirreinato f={frame} opacidad={mapaOp} /> : null}
+        {frame >= FIN_PLANOS && frame < INICIO_B11B12 && conMundo ? (
           enIris ? (
             <g>
               <circle cx={iris.x} cy={iris.y} r={iris.r} fill={TINTA.papel} />
@@ -511,6 +513,7 @@ export const ArbolSh03: React.FC = () => {
             </g>
           ) : mundo
         ) : null}
+        {frame >= INICIO_B11B12 ? <PlanosB11B12 f={frame} /> : null}{/* B11B12 */}
       </svg>
       {/* el grano, encima de todo y fijo */}
       <Img src={textura.grano(0)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: 0.05, mixBlendMode: 'multiply', pointerEvents: 'none' }} />
@@ -524,6 +527,8 @@ export const ArbolSh03: React.FC = () => {
       <SonidoB3B4 />
       {/* v3e · 60–90 s: la etiqueta en la vara, la bolsa que se vacía, monedas en las pausas (planos/PlanosB5B6.tsx) */}
       <SonidoB5B6 />
+      {/* B11B12 · 150–179,3 s: cama y tema del canal propios, el papel del título (planos/PlanosB11B12.tsx) */}
+      <SonidoB11B12 />
     </AbsoluteFill>
   );
 };

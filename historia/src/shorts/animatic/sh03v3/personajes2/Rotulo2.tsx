@@ -112,4 +112,7 @@ export const ROTULOS2: Rotulo2[] = [
   { de: 'criollo', texto: 'criollos ricos', beat: '«criollos» 67,6 s (v3e: plano R4)', fuente: 'Q p. 70 («vendidos mayormente a criollos acaudalados»; paráfrasis, sin comillas)', estado: 'listo' },
   { de: 'arca', texto: 'cajas reales', beat: '«cajas» 51,22 s (v3e: plano Q11, hilo al arca)', fuente: 'Q p. 68; Seminario 2016, f. 81 (los corregidores entregaban el tributo a las cajas reales); biblia', estado: 'listo' },
   { de: 'padrón', texto: 'revisita', linea2: 'recuento de indios', beat: 'F7 · «revisita» 106,80 s', fuente: 'Q p. 68; qué es una visita, S f. 445', estado: 'listo' },
+  // B11B12 (150–179,3 s, planos/PlanosB11B12.tsx)
+  { de: 'Cañete apagado', texto: 'Acapulco · 20 de abril de 1697', beat: 'R5 · «Acapulco» 160,36 s (ficha a máquina; la fecha se escribe desde 161,07 s). Reemplaza en pantalla a «† Acapulco / 20 de abril de 1697»', fuente: 'biblia (2026-12-12, TEMPUS p. 59: «cayó enfermo y falleció el 20 de abril de 1697» en Acapulco)', estado: 'listo' },
+  { de: 'Cañete apagado', texto: '¿Era corrupto?', beat: 'R6–R7 · «corrupto» 164,48 s', fuente: 'la voz; plan_animacion_v3 §2.12 y I3 (la pregunta del giro: excepción `texto-repite-voz` declarada)', estado: 'listo' },
 ];
