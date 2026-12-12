@@ -23,7 +23,7 @@ import { libro2, sitial2 } from '../personajes2/objetos2';
 import { FONDO2, FiguraPlana } from '../personajes2/Personaje2';
 import { aD } from '../personajes/geometria';
 import { Con, FondoSalon, M, R } from './fondos';
-import { Fondo, Moneda, Obj } from './PlanosB1B2';
+import { Conversion, Fondo, Moneda, NotaPlata, Obj } from './PlanosB1B2';
 
 const FPS = 30;
 
@@ -41,6 +41,8 @@ export const BR = {
   titulo: 4502, conde: 4544, canete: 4570, virrey: 4611, sento: 4660, sillon: 4676, viaje: 4718, llegar: 4747, lima: 4758,
   acapulco: 4811, fecha: 4832, barco: 4878, peru: 4892, corrupto: 4934, gobernar: 4991, conoce: 5051, robo: 5075, pago: 5151, titulo2: 5178,
   por: 5235, pesos: 5303, finVoz: 5317,
+  /** Karma 12-12: la conversión entra con «doscientos» (≈ 5250, estimado de la V3: lo reajusta el paso de la voz nueva) */
+  conversion: 5250,
 } as const;
 
 /* ═════════════════════ piezas comunes ═════════════════════ */
@@ -104,35 +106,37 @@ const EtiquetaPrecio: React.FC = () => (
   </g>
 );
 /** la pila y la etiqueta (giro: grados que se suman a la inclinación de la etiqueta) */
-const PilaYEtiqueta: React.FC<{ giro?: number }> = ({ giro = 0 }) => (
+const PilaYEtiqueta: React.FC<{ giro?: number; conv?: number }> = ({ giro = 0, conv = 0 }) => (
   <g>
     {PILA.map((p, i) => <Moneda key={i} x={p.x} y={p.y} />)}
-    <g transform={`translate(${ETQ.x} ${ETQ.y}) rotate(${(ETQ.rot + giro).toFixed(3)})`}><EtiquetaPrecio /></g>
+    <g transform={`translate(${ETQ.x} ${ETQ.y}) rotate(${(ETQ.rot + giro).toFixed(3)})`}><EtiquetaPrecio /><Conversion k={conv} e={1.35} /></g>
   </g>
 );
 const desdeP2 = (S: { x: number; y: number; s: number }) => `translate(${S.x} ${S.y}) scale(${S.s / S2.s}) translate(${-S2.x} ${-S2.y})`;
 
 /** El sillón (apagado o encendido) con la pila y la etiqueta, al pie `S`. `luz` = cuánto se encendió el tapiz. */
-const SillonConPrecio: React.FC<{ S: { x: number; y: number; s: number }; luz?: number }> = ({ S, luz = 1 }) => (
+const SillonConPrecio: React.FC<{ S: { x: number; y: number; s: number }; luz?: number; conv?: number }> = ({ S, luz = 1, conv = 0 }) => (
   <g>
     {luz < 0.999 ? <Obj fig={SITIAL_APAGADO} x={S.x} y={S.y} s={S.s} /> : null}
     <Obj fig={SITIAL_LUZ} x={S.x} y={S.y} s={S.s} op={luz} />
-    <g transform={desdeP2(S)}><PilaYEtiqueta /></g>
+    <g transform={desdeP2(S)}><PilaYEtiqueta conv={conv} /></g>
   </g>
 );
 
 /* ─────────── la etiqueta chica del título (la misma familia que la del precio: tira, punta y ojal) ─────────── */
 const TIT = { l1: 'conde de Cañete', l2: 'título comprado', tam1: 46, tam2: 34, padX: 22 };
+/** Karma 12-12: la segunda etiqueta, la del cargo de virrey, en el mismo estilo (R9) */
+const TIT_VIRREY = { ...TIT, l1: 'virrey del Perú' };
 const TIT_W = TIT.padX * 2 + TIT.l1.length * TIT.tam1 * 0.6;
 const TIT_H = 120;
 /** origen = el ojal (donde ata el hilo); el cuerpo de la tira sale hacia +x */
-const EtiquetaTitulo: React.FC<{ n1?: number; n2?: number }> = ({ n1 = TIT.l1.length, n2 = TIT.l2.length }) => (
+const EtiquetaTitulo: React.FC<{ n1?: number; n2?: number; T?: typeof TIT }> = ({ T = TIT, n1 = T.l1.length, n2 = T.l2.length }) => (
   <g strokeLinejoin="round">
     <path d={`M36 ${-TIT_H / 2}H${36 + TIT_W}V${TIT_H / 2}H36Z`} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} />
     <path d={`M42 ${-TIT_H / 2 + 10}L2 0L42 ${TIT_H / 2 - 10}`} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} />
     <circle cx={16} cy={0} r={7} fill={TINTA.tinta} />
-    {n1 > 0 ? <text x={36 + TIT.padX} y={-TIT_H / 2 + 14 + TIT.tam1 * 0.8} fontFamily={fuente.maquina} fontSize={TIT.tam1} fill={TINTA.tinta}>{TIT.l1.slice(0, n1)}</text> : null}
-    {n2 > 0 ? <text x={36 + TIT.padX} y={TIT_H / 2 - 18} fontFamily={fuente.maquina} fontSize={TIT.tam2} fill={TINTA.sombra}>{TIT.l2.slice(0, n2)}</text> : null}
+    {n1 > 0 ? <text x={36 + T.padX} y={-TIT_H / 2 + 14 + T.tam1 * 0.8} fontFamily={fuente.maquina} fontSize={T.tam1} fill={TINTA.tinta}>{T.l1.slice(0, n1)}</text> : null}
+    {n2 > 0 ? <text x={36 + T.padX} y={TIT_H / 2 - 18} fontFamily={fuente.maquina} fontSize={T.tam2} fill={TINTA.sombra}>{T.l2.slice(0, n2)}</text> : null}
   </g>
 );
 /** el hilo (con su comba) de la golilla al ojal */
@@ -141,14 +145,14 @@ const Hilo: React.FC<{ de: Pt; a: Pt; ancho?: number }> = ({ de, a, ancho = 4 })
   return <path d={`M${de.x.toFixed(1)} ${de.y.toFixed(1)}Q${cx.toFixed(1)} ${cy.toFixed(1)} ${a.x.toFixed(1)} ${a.y.toFixed(1)}`} fill="none" stroke={TINTA.tinta} strokeWidth={ancho} strokeLinecap="round" />;
 };
 /** La etiqueta del título colgada: hilo de `golilla` a `ojal`; `e` escala; `giro` en grados; `velo` 0–1 */
-const TituloColgado: React.FC<{ golilla: Pt; ojal: Pt; e: number; giro?: number; aplasta?: { sx: number; sy: number }; n1?: number; n2?: number; velo?: number }> = ({
-  golilla, ojal, e, giro = 0, aplasta = { sx: 1, sy: 1 }, n1, n2, velo = 0,
+const TituloColgado: React.FC<{ golilla: Pt; ojal: Pt; e: number; giro?: number; aplasta?: { sx: number; sy: number }; n1?: number; n2?: number; velo?: number; T?: typeof TIT }> = ({
+  golilla, ojal, e, giro = 0, aplasta = { sx: 1, sy: 1 }, n1, n2, velo = 0, T,
 }) => (
   <g>
     <Hilo de={golilla} a={ojal} ancho={Math.max(3, 4 * e)} />
     <circle cx={golilla.x} cy={golilla.y} r={6 * Math.max(0.6, e)} fill={TINTA.tinta} />
     <g transform={`translate(${ojal.x.toFixed(1)} ${ojal.y.toFixed(1)}) rotate(${giro.toFixed(3)}) scale(${(e * aplasta.sx).toFixed(4)} ${(e * aplasta.sy).toFixed(4)})`}>
-      <EtiquetaTitulo n1={n1} n2={n2} />
+      <EtiquetaTitulo n1={n1} n2={n2} T={T} />
       {velo > 0.002 ? <path d={`M0 ${-TIT_H / 2 - 6}H${42 + TIT_W}V${TIT_H / 2 + 6}H0Z`} fill={FONDO2.ocre} opacity={0.62 * velo} /> : null}
     </g>
   </g>
@@ -433,12 +437,18 @@ const R8: React.FC<{ f: number }> = ({ f }) => {
 const R9C = comercianteEn(2.3, { x: 360, y: 900 });
 const R9_GOL = R9C.a.mundo(GOLILLA);
 const R9_OJAL: Pt = { x: R9_GOL.x + 130, y: R9_GOL.y + 220 };
+/** Karma 12-12: debajo, del mismo hilo de la golilla, «virrey del Perú · título comprado» (el segundo título que compró) */
+const R9_OJAL2: Pt = { x: R9_GOL.x + 150, y: R9_GOL.y + 410 };
 const R9: React.FC<{ f: number }> = ({ f }) => {
   const velo = 1 - tramo(f, BR.titulo2, 8, 'natural');
+  // entra justo después de «título» (la primera sale del velo en 5178–5186; esta, 5180–5186): 1 rótulo nuevo, 2 encendidos.
+  // 31 caracteres a 17 c/s = 1,8 s: entra sin escribirse para que dure lo que se tarda en leer hasta el corte (5235)
+  const k2 = tramo(f, BR.titulo2 + 2, 6, 'ligero');
   return (
     <g>
       <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO2.ocre} /></Fondo>
       <Hueco id="v3e-r9-hueco" fig={R9C.a.fig} c={R9C.c} />
+      {k2 > 0.002 ? <g opacity={k2}><TituloColgado golilla={R9_GOL} ojal={R9_OJAL2} e={0.92} giro={4} T={TIT_VIRREY} /></g> : null}
       <TituloColgado golilla={R9_GOL} ojal={R9_OJAL} e={0.92} giro={8} velo={velo} />
     </g>
   );
@@ -450,11 +460,16 @@ const CENTRO10: Pt = { x: 540, y: 1000 };
 const R10: React.FC<{ f: number }> = ({ f }) => {
   // el único movimiento de cámara del tramo: hacia el cojín vacío, y se detiene en «pesos»
   const e = 1 + 0.06 * tramo(f, BR.por, BR.pesos - BR.por, 'solemne');
+  // Karma 12-12: «≈ US$ 9 millones*» cuelga de la etiqueta mientras la voz dice la cifra; la nota (con soles) queda quieta hasta
+  // el último cuadro: 5262–5379 = 3,9 s para 64 caracteres (3,8 s a 17 c/s). Fuera del grupo con empuje: no se mueve
   return (
+    <>
     <g transform={`translate(${CENTRO10.x} ${CENTRO10.y}) scale(${e.toFixed(5)}) translate(${-CENTRO10.x} ${-CENTRO10.y})`}>
       <Fondo><FondoSalon cx={S_R10.x} piso={S_R10.y} e={1.25} /></Fondo>
-      <SillonConPrecio S={S_R10} />
+      <SillonConPrecio S={S_R10} conv={tramo(f, BR.conversion, 8, 'ligero')} />
     </g>
+    <NotaPlata k={tramo(f, BR.conversion + 12, 8, 'ligero')} soles />
+    </>
   );
 };
 

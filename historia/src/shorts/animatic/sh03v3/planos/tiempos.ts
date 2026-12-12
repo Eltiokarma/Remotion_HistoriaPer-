@@ -62,6 +62,8 @@ export const BE = {
   manoEntra: 134, manoDura: 16,
   /** «250» 4,50: la etiqueta cae (tenso 9 c) y golpea en c 150 (5,0 s) */
   etiquetaCae: 141, etiquetaGolpe: 150,
+  /** Karma 12-12: «≈ US$ 9 millones*» cuelga de la etiqueta (ligero 8 c) cuando ya se asentó; la nota, 14 c después (no dos rótulos nuevos a la vez) */
+  conversion: 158,
   /** la bolsa se vuelca (llena: suena el saco) */
   vuelca: 151, vuelcaDura: 10,
   /** las monedas: salen de la boca con retrasos que se acortan; la primera toca en c 159 */

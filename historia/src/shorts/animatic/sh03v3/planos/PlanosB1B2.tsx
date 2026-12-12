@@ -77,12 +77,46 @@ const Etiqueta: React.FC<{ escribe?: number }> = ({ escribe = 1 }) => (
 );
 
 /** La pila quieta y la etiqueta asentada, en el lienzo de P2 (P3, P8 y P9 la dibujan con la escala de su sitial). */
-const PilaYEtiqueta: React.FC = () => (
+const PilaYEtiqueta: React.FC<{ conv?: number }> = ({ conv = 0 }) => (
   <g>
     {PILA.map((p, i) => <Moneda key={i} x={p.x} y={p.y} />)}
-    <g transform={`translate(${ETQ.x} ${ETQ.y}) rotate(${ETQ.rot})`}><Etiqueta /></g>
+    {/* en el sillón entero (escala 0,62 de P2) la tira va ×1,35 para que la cifra se lea a 540 × 960 (≈ 21 px de cuerpo) */}
+    <g transform={`translate(${ETQ.x} ${ETQ.y}) rotate(${ETQ.rot})`}><Etiqueta /><Conversion k={conv} e={1.35} /></g>
   </g>
 );
+
+/* ─────────── Karma 12-12: los 250 000 pesos a moneda de hoy (valor de su plata), con asterisco y su nota ─────────── */
+/**
+ * Cálculo y fuentes en `biblia.md` (Registro, 2026-12-12 · conversión): 250 000 pesos de a ocho × 25,56 g de plata fina
+ * (27,468 g de ley 0,9306, estándar de 1497) = 6 390 kg ≈ 205 400 onzas troy; × 43,7–45,1 USD/oz (10–12 dic. 2026) =
+ * 9,0–9,3 millones de dólares → «≈ US$ 9 millones». Soles: × 3,472 (SUNAT, 10 dic. 2026) ≈ 31–32 millones → «≈ S/ 31 millones».
+ */
+export const CONVERSION = { usd: '≈ US$ 9 millones*', nota: ['*valor de su plata al precio', 'de hoy (dic. 2026)'], soles: '≈ S/ 31 millones' } as const;
+/** la tira de la conversión, colgada bajo la etiqueta del precio (coordenadas de la etiqueta: origen arriba a la izquierda) */
+export const Conversion: React.FC<{ k: number; e?: number }> = ({ k, e = 1 }) => (k <= 0.002 ? null : (
+  <g opacity={k} transform={`translate(26 ${ETQ.h + 12 - 14 * (1 - k)}) scale(${e})`}>
+    <path d="M0 0H600V84H0Z" fill={TINTA.papel} stroke={TINTA.tinta} strokeWidth={4} strokeLinejoin="round" />
+    <text x={22} y={60} fontFamily={fuente.maquina} fontSize={54} fill={TINTA.tinta}>{CONVERSION.usd}</text>
+  </g>
+));
+/**
+ * La nota del asterisco: pantalla (1080 × 1920), abajo a la izquierda sobre una banda de papel. `soles` agrega la cifra en soles
+ * (solo en el plano final, donde queda quieta). Dura lo que tarda en leerse a 17 c/s (47 caracteres ≈ 2,8 s) o queda quieta.
+ */
+export const NotaPlata: React.FC<{ k: number; soles?: boolean; y?: number }> = ({ k, soles = false, y = 1720 }) => {
+  if (k <= 0.002) return null;
+  const lineas = soles ? [...CONVERSION.nota.slice(0, 1), `${CONVERSION.nota[1]}: ${CONVERSION.soles}`] : [...CONVERSION.nota];
+  // banda con el mismo aire arriba y abajo (18 px sobre la altura de mayúsculas, 18 bajo los descendentes)
+  const h = 74 + (lineas.length - 1) * 50;
+  return (
+    <g opacity={k}>
+      <rect x={72} y={y - 46} width={936} height={h} fill={TINTA.papel} opacity={0.94} />
+      {lineas.map((l, i) => (
+        <text key={i} x={96} y={y + i * 50} fontFamily={fuente.maquina} fontSize={40} fill={TINTA.tinta}>{l}</text>
+      ))}
+    </g>
+  );
+};
 /** del lienzo de P2 al de otro plano con el sitial en `S` (mismo pie, otra escala) */
 const desdeP2 = (S: { x: number; y: number; s: number }) => `translate(${S.x} ${S.y}) scale(${S.s / S2.s}) translate(${-S2.x} ${-S2.y})`;
 
@@ -215,9 +249,12 @@ const P2: React.FC<{ f: number }> = ({ f }) => {
       {f >= BE.etiquetaCae ? (
         <g transform={`translate(${ETQ.x} ${yEtq.toFixed(2)}) rotate(${giroEtq.toFixed(3)}) translate(${ETQ.w / 2} ${ETQ.h}) scale(${golpe.sx.toFixed(4)} ${golpe.sy.toFixed(4)}) translate(${-ETQ.w / 2} ${-ETQ.h})`}>
           <Etiqueta />
+          {/* Karma 12-12: la conversión baja a colgar de la etiqueta cuando ésta ya se asentó (1 rótulo nuevo) */}
+          <Conversion k={tramo(f, BE.conversion, 8, 'ligero')} />
         </g>
       ) : null}
       <ManoBolsa f={f} />
+      <NotaPlata k={tramo(f, BE.conversion + 14, 8, 'ligero')} />
     </g>
   );
 };
@@ -235,8 +272,10 @@ const P3: React.FC<{ f: number }> = ({ f }) => {
         <Fondo><FondoSalon cx={S3.x} piso={S3.y} e={1.25} /></Fondo>
         <Obj fig={SITIAL_APAGADO} x={S3.x} y={S3.y} s={S3.s} />
         <Obj fig={SITIAL_LUZ} x={S3.x} y={S3.y} s={S3.s} op={luz} />
-        <g transform={desdeP2(S3)}><PilaYEtiqueta /></g>
+        <g transform={desdeP2(S3)}><PilaYEtiqueta conv={1} /></g>
       </g>
+      {/* la nota sigue en el mismo sitio desde P2: 158–264 = 3,5 s para leer 47 caracteres (2,8 s a 17 c/s) */}
+      <NotaPlata k={1} />
       <Rotulo3 id="v3e-r-virrey" texto="virrey" x={S3.x - 113} y={216} ancla={{ x: cresta.x, y: cresta.y + 6 }} k={tramo(f, BE.virrey, 10, 'ligero')} />
     </g>
   );
