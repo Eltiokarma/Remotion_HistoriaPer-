@@ -11,3 +11,13 @@ El Perú le adelantaba a Hegan dos millones en bonos, cuyos intereses se pagarí
 Ese contrato se conserva, lleva la rúbrica de Echenique y tiene tres cláusulas que cambian la cuenta. Primero, el ferrocarril sería propiedad de Hegan por noventa y nueve años, hasta mil novecientos cincuenta y uno, y recién después pasaría al Estado. Mientras tanto, tendría terrenos del Estado, no pagaría contribuciones y podría traer a cuatrocientos trabajadores chinos. Segundo, por veinticinco años, el Estado le aseguraba una ganancia del seis y medio por ciento sobre los dos millones, unos ciento treinta mil pesos al año. Si el tren ganaba menos, la diferencia la tenía que poner el fisco. Tercero, Hegan podía vender sus derechos, y en septiembre de mil ochocientos cincuenta y tres los traspasó a una compañía de Londres. Para entonces el tren todavía no corría, y recién se inauguró en mil ochocientos cincuenta y siete.
 
 El tren no dio la ganancia asegurada, y el fisco tuvo que cubrir la diferencia año tras año. En mil ochocientos sesenta y tres, el propio gobierno escribió que ese déficit casi se había triplicado.
+
+---
+
+# ESC 9 — borrador para revisar por escrito
+
+El de Hegan fue el primer canje, y ya mostraba dónde estaba el negocio: en tener los vales antes de que se firmara el contrato. Después llegaron los contratos grandes, con dos casas que vendían el guano del Estado. Esas casas habían juntado vales antes de firmar, y ganaron cuando esos vales subieron de precio. Según Quiroz, con esos y otros contratos de canje, cerca de la mitad de los veinticuatro millones se volvió deuda externa, en silencio.
+
+Para Quiroz, los que firmaban esos canjes comprometían en Londres el crédito público del Perú. Lo comprometían para pagar una deuda creada en gran parte con deshonestidad en la propia administración, y con los canjes se hacía más difícil investigarla y anularla después. No lo decidió el país: según Quiroz, redes de autoridades corruptas y sus amigos usaron la deuda pública para sus propios intereses. A la cabeza de esos intereses, escribe, estaban el propio Echenique y la mayoría de sus ministros.
+
+Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el país tendría que pagar enteros, con el dinero del guano. Quiroz llama a esos canjes un lavado: se diseñaron para que los vales manchados por su origen salieran limpios, como bonos.
