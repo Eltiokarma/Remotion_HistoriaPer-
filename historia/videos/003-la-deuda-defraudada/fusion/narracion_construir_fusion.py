@@ -34,6 +34,9 @@ VIDEO = "003-la-deuda-defraudada"
 PAUSA_FIN_PARRAFO, PAUSA_DENTRO = 0.8, 0.35
 MARCA = re.compile(r"\[(PAUSA|SILENCIO) ([\d,\.]+)\s*s[^\]]*\]")
 ETIQUETA = re.compile(r"\[[a-z ]+\]")
+# Grafía solo para la toma (el guion no cambia). Probado el 2026-12-12 con la API y devuelto a texto con
+# scribe_v1: «Hegan» se oye «Higgins»; «Jígan» se oye «Heegan», la pronunciación del apellido. `[pause]` dio 1,56 s.
+GRAFIA_TOMA = {"Hegan": "Jígan"}
 PAUSE_TAG = True     # `[pause]` en las pausas de 1 s o más (formato de la v7); en False, como el Ep. 1 y el Ep. 2
 
 
@@ -75,7 +78,10 @@ def escena(crudo):
             for n, s in enumerate(sents):
                 ultima = n == len(sents) - 1
                 pa = (pausa if pausa is not None else PAUSA_FIN_PARRAFO) if ultima else PAUSA_DENTRO
-                fr.append([s.replace("*", "").strip(), pa])
+                s = s.replace("*", "").strip()
+                for a, b in GRAFIA_TOMA.items():
+                    s = re.sub(rf"\b{a}\b", b, s)
+                fr.append([s, pa])
                 if ultima and tipo == "SILENCIO":
                     cortes[len(fr) - 1] = pausa
         if et and len(fr) > inicio:
