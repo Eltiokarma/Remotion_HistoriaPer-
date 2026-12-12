@@ -5,7 +5,7 @@ manos en bola, achurado sucio, grises que se confunden) y pasó tres referencias
 estilo para aprobar**, no el elenco: tres personajes, medio cuerpo, con cara y manos, en su pose quieta y su pose-gesto. Todo
 es SVG por código (`historia/src/shorts/animatic/sh03v3/personajes2/`); no hay imágenes de IA. `../personajes/` queda intacto
 como «antes». **Estado: revisión visual del agente; falta la aprobación de Karma.** La segunda vuelta (correcciones, chullo, elenco
-completo, objetos y rótulos) está en **§8**.
+completo, objetos y rótulos) está en **§8**; la tercera (chullo tejido, fila variada, manos del cura y espada), en **§9**.
 
 | Archivo | Qué es |
 |---|---|
@@ -238,3 +238,86 @@ girada, figura inclinada, vara rotada), donde los extremos ya no caen en nodos. 
 - **Cañete apagado** se lee como silueta punteada, pero sin cara no se sabe que es el comerciante salvo por la copa.
 - La auditoría de curvas no llega a 0 (8.3).
 - Los objetos no se probaron dentro de un cuadro del short (solo en la hoja).
+
+## 9. Tercera vuelta (2026-12-12): chullo tejido, fila de personas distintas, manos del cura y espada
+
+**Estado: render técnico correcto y revisión visual del agente (de dos a seis rondas por pieza, cada una mirada a tamaño real,
+a 360 px y en gris). No aprobado por Karma ni por Gerson.** Pedido de Karma sobre §8.5. Las imágenes «antes» (las JPG de §8:
+`hoja_elenco*`, `hoja_poses*`, `cuadro_fila*`) quedaron en el scratchpad de la sesión, `antes_v3/`. La API que usa el
+constructor no cambió: mismos nombres, firmas, poses y anclas; todo lo nuevo es opcional y sin pasarlo sale lo de siempre
+(salvo el dibujo del chullo, la mano del cura y la espada, que son lo que se pidió cambiar).
+
+| Archivo | Qué es | Still |
+|---|---|---|
+| `cuadro_fila_540x960.jpg` (+ `_gris`, `_360`) | La fila recompuesta: cinco tributarios distintos en diagonal, el corregidor arriba y el exento aparte | `cuadro-sh03-fila` (con la rejilla de tercios: `cuadro-sh03-fila-rejilla`) |
+| `cuadro_chullo_cerca_540x960.jpg` (+ `_gris`, `_360`) | **Nuevo.** Cabeza y hombros con el chullo de cerca, donde los rombos sí se leen | `cuadro-sh03-chullo-cerca` |
+| `hoja_elenco.jpg` (+ `_gris`, `_360`) | Regenerada: chullo nuevo, cura con el breviario, Castelfuerte con la espada (tarjeta más alta) | `hoja-sh03-elenco-elenco` |
+| `hoja_poses.jpg` (+ `_gris`, `_360`) | Regenerada: chullo nuevo en las tres vistas, cura con el breviario | `hoja-sh03-elenco-poses` |
+
+### 9.1 Qué cambió
+
+| Pedido | Qué se hizo | Dónde |
+|---|---|---|
+| El chullo parece casco o corona a tamaño de celular | Copa blanda ajustada a la cabeza que baja hasta las cejas; copa y orejeras en **una sola pieza** (las orejeras bajan sobre las orejas hasta la quijada y dejan ver la mejilla); sin banda ocre (el ocre sobre el fondo ocre dibujaba un ala); pompón chico y lanudo (borde festoneado) en vez de esfera con brillo; los rombos pasan a **una franja tejida simple** de dos rayas con un motivo por persona (zigzag, rombos chicos o puntos) | `chullo()` en `figura.ts` |
+| Rombos solo en la vista cercana | `chullo: { cerca: true }`: la franja con rombos **anidados** (tinta, anillo de luz, centro de tinta) como la referencia, una fila de rombos chicos arriba y el **elástico** del borde en puntadas cortas | `OpcionesChullo`, `cuadro-sh03-chullo-cerca` |
+| Los cinco tributarios son clones | `filaTributarios(n, semilla)`: todo con `azar()`. Alto repartido de −5 % a +5 % (medido en la semilla 1696: 0,943–1,048); edades repartidas en 18–55 (35, 29, 49, 46 y 20 años); cara (ancho, quijada, nariz, separación de ojos, boca); expresión dentro de «cansado, no vencido»; postura (hombros, cabeza, peso sobre una cadera); surcos desde los 32 años y patas de gallo desde los 44; motivo del chullo, largo y vaivén de las trenzas; pelo negro bajo el chullo en dos de los jóvenes. El **primero** (el que va a pagar) lleva la **chuspa en la mano**; otro, la **yacolla con franja ancha** | `elenco.ts` (`Opciones2.rostro`, `chuspa`, `yacolla`, `peloBajo`, `chullo`); `cara(..., rasgos)` y `cabezaNodos(..., ancho, quijada)` en `figura.ts` |
+| Variante cercana con chullo grande | Cabeza y hombros a escala 3,1 (la cabeza mide ~1/3 del ancho, 124 px a 360) | `CuadroChulloCerca2` |
+| La mitad de arriba del cuadro de la fila, vacía | Esquema C (asimetría equilibrada) sobre la rejilla de tercios: la fila sube en **diagonal y en profundidad** desde abajo a la derecha (escala 0,82 → 0,60, suelo 1496 → 1240) hasta el tercio de arriba a la izquierda, donde está el **ancla**: el corregidor que cobra, cortado por su nivel (y 742, cerca del tercio 640). El exento, aparte a la derecha (plan E2). Los dos rótulos, con el borde derecho en x 936 (margen del área segura), en el aire que deja la diagonal. Todo dentro de x 96–936, y 216–1500 | `CuadroFila2` (prop `rejilla` para la comprobación) |
+| Manos del cura como garras | Mano nueva `sostiene`: dorso de canto, dedos juntos en una masa (van **detrás** del libro) y el pulgar **delante**, sobre la tapa. El libro va **entre** las dos manos y su ancho sale de la distancia entre las muñecas: lo sostienen siempre. Tapa en tinta con filete de luz, canto de las hojas, cruz y cinta en luz | `mano(..., 'sostiene')` en `figura.ts`; pose `cura.quieto` |
+| La espada de Castelfuerte casi no se ve | La espada sale del **puño** (lo sigue al animar): empuñadura hacia arriba y adelante con filete de luz, pomo en luz sobre el puño, **gavilanes y concha en luz** separados del puño (lo que dice «espada» y no «bastón»), vaina con filete de luz, boquilla y contera en luz, que **sale de la silueta** de la casaca hacia atrás y abajo. La otra mano se apartó (tapaba la guarda). En la hoja, la tarjeta se subió (cuello y 360, escala 1,1) porque cortaba la cadera | `elenco.ts`; anclas nuevas `espada`, `vaina` |
+
+Opciones nuevas, todas opcionales: `Opciones2.chullo`, `rostro`, `chuspa`, `yacolla`, `peloBajo`; tipo de mano `sostiene`;
+exportaciones nuevas `filaTributarios`, `Variante2`, `OpcionesChullo`, `Rasgos`, `CuadroChulloCerca2`; anclas nuevas
+`espada`, `vaina`, `chuspa`. Cambiaron los números de dos poses (`castelfuerte.quieto`: mano de la espada y la otra mano;
+`cura.quieto`: brazos y tipo de mano), no sus nombres.
+
+### 9.2 Contrastes y tamaños
+
+| Par o medida | Valor | Etiqueta |
+|---|---|---|
+| luz / tinta (rombos del chullo, guarda y pomo sobre la casaca, pulgares sobre la tapa) | 12,84:1 | medido (luminancia relativa) |
+| tinta / ocre (vaina fuera de la casaca, trenzas, pompón) | 6,76:1 | medido |
+| luz / ocre (copa del chullo contra el fondo) | 1,90:1: la separa el contorno, no el valor | medido |
+| Grises en `cuadro_chullo_cerca_540x960_gris.jpg`, zona de la copa | 171 (ocre) · 234 (luz) · 36 (tinta): tres valores separados ≥ 63 niveles | medido en el JPG |
+| Cabeza con chullo en la fila, a 360 px | 36–48 px de alto (de atrás hacia adelante) | medido (escala × 180 u) |
+| Cabeza con chullo en el cercano, a 360 px | ≈ 124 px | medido |
+| Alto de los cinco (semilla 1696) | 0,943 · 0,982 · 1,000 · 1,021 · 1,048 | medido |
+
+### 9.3 Lo que se vio en cada ronda (observado)
+
+1. Chullo de frente: ya se leía como gorro, pero la cara quedaba chica dentro de una capucha → copa más ceñida (±57, techo −84)
+   y orejeras que dejan ver la mejilla (borde interior en ±44).
+2. Chullo de tres cuartos roto: la línea doble del ribete se escalaba en x desde el centro y cruzaba la cara como una visera; la
+   raya de la franja tocaba el borde de la frente → ribete calculado por la normal y, al final, **sin línea continua** (se leía
+   como visera de casco): de cerca, solo puntadas cortas perpendiculares; la franja cercana sube 7 u.
+3. Fila: la primera recomposición (diagonal hacia la derecha) dejaba sin lugar al rótulo del exento → se reflejó: la fila sube
+   hacia la izquierda, al corregidor, y el aire de arriba a la derecha queda para los rótulos.
+4. El exento tocaba al primero de la fila → fila más chica y corrida; separación ≈ 36 px a 540.
+5. «indio tributario» salía del área segura (borde derecho en x ≈ 1029) → los dos rótulos con el borde derecho en 936; el
+   corregidor a x 270.
+6. Alturas sorteadas una por una: salieron todas juntas (0,943–0,977, todas bajo 1) → reparto fijo de −5 % a +5 %.
+7. La chuspa en la mano le tocó al del medio y la tapaba el de adelante → la lleva el primero de la fila.
+8. Espada: primero la tapaba el borde de la tarjeta; después se leía como bastón (la guarda bajo el puño y la otra mano) →
+   tarjeta más alta, guarda separada del puño y más grande, la otra mano a un costado.
+
+### 9.4 Lo que no convence (honesto)
+
+- **El chullo sigue siendo [VERIFICAR] como dato de 1696** (§8.4). Esta vuelta cambió cómo se lee, no su certeza.
+- **La franja tejida lejana no se lee a 360 px** (observado): a 36–48 px de cabeza solo queda una raya. Es a propósito (el
+  motivo era lo que se leía como joyas), pero los motivos distintos por persona solo se ven de cerca o en la hoja.
+- **La variación es sutil a 360 px** (observado): se notan el alto, la profundidad, la chuspa en la mano, la yacolla con franja,
+  el pelo bajo el chullo y las arrugas del mayor; los rasgos finos (nariz, ojos, boca) apenas. Los brazos siguen todos colgando
+  igual: la postura varía en hombros, cabeza y cadera, no en los brazos.
+- **Choque con el plan** (inferido): `plan_animacion_v3.md` C12 dice «del mismo alto entre sí»; Karma pidió ±4–6 %. Se hizo lo
+  de Karma; el plan hay que actualizarlo o decidir.
+- **El cuadro de la fila es una prueba de composición, no el plano del animatic**: el corregidor arriba con su «nivel» y la fila
+  en diagonal son una propuesta para el constructor; el plan pide 7 adultos y aquí hay 5 más el exento.
+- **La orejera de tres cuartos** tapa el borde de la cara del lado cercano; se lee como gorro con orejera, pero el ojo cercano
+  queda justo al lado del borde.
+- **La espada** se lee en la hoja y a tamaño de tarjeta; a 360 px de la hoja completa es una raya diagonal con un punto claro.
+  En un cuadro del short (Castelfuerte a medio cuerpo) debería bastar; no se probó en un cuadro.
+- **El breviario** cae a la altura de la cintura, no del pecho: los brazos cuelgan (el rig no permite subir el codo sin
+  escorzo extremo). Se lee como «sostiene el libro», no como «lee».
+- La auditoría de curvas sigue sin llegar a 0 (`auditoria.ts`, ahora con el cura con libro, el chullo cercano y los cinco de la
+  fila): 0 «casi liso» y 0 «manija larga» en todos; «extremo sin punto» 27–92 y «casi recta» 35–82 (los peores, los de la fila
+  con pelo bajo y chuspa en la mano: piezas giradas por la inclinación del cuerpo).
