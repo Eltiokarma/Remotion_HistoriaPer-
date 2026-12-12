@@ -27,10 +27,10 @@ const getTangentAtLength = (d: string, l: number): Pt => gtal(d, l) ?? { x: 1, y
 /* ═════════════════════ tiempos: cortes y palabras (voz/palabras.json, cuadro = round(s × 30)) ═════════════════════ */
 export const PLANOS34 = {
   Q1: [907, 955], Q2: [955, 1019], Q3: [1019, 1064], Q4: [1064, 1172], Q5: [1172, 1256], Q6: [1256, 1291], Q7: [1291, 1343],
-  Q8: [1343, 1421], Q9: [1421, 1484], Q10: [1484, 1537], Q11: [1537, 1612], Q12: [1612, 1691], Q13: [1691, 1800],
+  Q8: [1343, 1421], Q9: [1421, 1484], Q10: [1484, 1537], Q11: [1537, 1612], Q12: [1612, 1691], Q13: [1691, 1727], Q13b: [1727, 1800],
 } as const;
 type IdQ = keyof typeof PLANOS34;
-const planoQ = (f: number): IdQ => (Object.keys(PLANOS34) as IdQ[]).find((k) => f >= PLANOS34[k][0] && f < PLANOS34[k][1]) ?? 'Q13';
+const planoQ = (f: number): IdQ => (Object.keys(PLANOS34) as IdQ[]).find((k) => f >= PLANOS34[k][0] && f < PLANOS34[k][1]) ?? 'Q13b';
 
 /** palabras que disparan algo dentro de los planos */
 export const BQ = {
@@ -66,6 +66,16 @@ const Cinta: React.FC<{ d: string; k: number; a?: number; ancho?: number; punta?
     </g>
   );
 };
+
+/**
+ * El FLUJO de la plata dentro de una cinta (v3e·b5b6, Karma: «Q13 casi no se mueve»): puntos que suben por el trazado a velocidad
+ * constante (lineal: es un caudal, no un gesto). `sep` = distancia entre puntos (px), `vel` = px por cuadro.
+ */
+export const Flujo: React.FC<{ d: string; f: number; ancho?: number; sep?: number; vel?: number; op?: number }> = ({ d, f, ancho = 10, sep = 64, vel = 5, op = 0.75 }) =>
+  op <= 0.002 ? null : (
+    <path d={d} fill="none" stroke={TINTA.sombra} strokeWidth={ancho} strokeLinecap="round" strokeDasharray={`0.1 ${sep}`}
+      strokeDashoffset={(-(f * vel) % sep).toFixed(2)} opacity={op} />
+  );
 
 /** Un contorno de provincia que se traza (discontinuo, sombra), como en P10. */
 const ContornoTraza: React.FC<{ id: string; d: string; k: number }> = ({ id, d, k }) => (k <= 0.002 ? null : (
@@ -178,6 +188,8 @@ const FIG4 = FILA.map((v, k) => {
 const RETRASO4 = [0, 5, 9, 13, 16, 19, 21];
 const SUELO4 = { a: { x: lugar4(6).x - 110, y: lugar4(6).pie - 6 }, b: { x: lugar4(0).x + 140, y: lugar4(0).pie + 8 } };
 const ROT_TRIB = 'indio tributario';
+/** relleno de la silueta punteada: un paso más claro que el ocre (todavía no es nadie: no compite con el corregidor) */
+const SIL4 = FONDO3.cerro;
 const Q4: React.FC<{ f: number }> = ({ f }) => {
   const kSuelo = tramo(f, BQ.abajo, 24, 'solemne');
   const cab = FIG4[1].a.anclas.cabeza;
@@ -190,9 +202,18 @@ const Q4: React.FC<{ f: number }> = ({ f }) => {
       {kSuelo > 0.002 ? (
         <line x1={SUELO4.a.x} y1={SUELO4.a.y} x2={mix(SUELO4.a.x, SUELO4.b.x, kSuelo)} y2={mix(SUELO4.a.y, SUELO4.b.y, kSuelo)} stroke={TINTA.tinta} strokeWidth={6} strokeLinecap="round" />
       ) : null}
-      {[6, 5, 4, 3, 2, 1, 0].map((k) => (
-        <Plana key={k} id={`v3e-q4-t${k}`} fig={FIG4[k].a.fig} c={FIG4[k].c} k={tramo(f, BQ.indio + RETRASO4[k], 10, 'natural')} caja={[-300, 640]} />
-      ))}
+      {/* v3e·b5b6 (Karma: «35–37 s casi vacío»): desde «abajo» la fila ya está, como siluetas punteadas en el suelo que se
+          traza (los de abajo, todavía sin nombre); en «indio» cada una se llena con su persona, de adelante hacia atrás */}
+      {[6, 5, 4, 3, 2, 1, 0].map((k) => {
+        const kSil = tramo(f, PLANOS34.Q4[0] + (6 - k), 8, 'natural');
+        const kLleno = tramo(f, BQ.indio + RETRASO4[k], 10, 'natural');
+        return (
+          <g key={k}>
+            {kLleno < 0.999 ? <Plana id={`v3e-q4-s${k}`} fig={FIG4[k].a.fig} c={FIG4[k].c} k={kSil} caja={[-300, 640]} apagado fondo={SIL4} /> : null}
+            <Plana id={`v3e-q4-t${k}`} fig={FIG4[k].a.fig} c={FIG4[k].c} k={kLleno} caja={[-300, 640]} />
+          </g>
+        );
+      })}
       <Rotulo3 id="v3e-q4-r" texto={ROT_TRIB} x={936 - medidaRotulo(ROT_TRIB).w} y={600} ancla={{ x: cab.x + 20, y: cab.y - 60 }} k={tramo(f, BQ.indio + 5, 10, 'ligero')} />
     </g>
   );
@@ -263,87 +284,122 @@ const Q7: React.FC<{ f: number }> = ({ f }) => (
 
 /* ═════════════════════ Q8 · EL PICO: «de cuatro a nueve pesos al año» ═════════════════════ */
 /*
- * Rima con P2 (el precio): allí el comerciante vaciaba su bolsa sobre el sitial; aquí el de abajo vacía su chuspa en su propia
- * mano. Cuatro monedas llenas («cuatro») y cinco punteadas que completan el tope («nueve»): es un RANGO, no nueve monedas
- * (lo posible va punteado, como la bolsa esperada de P5). La mano en cuenco cede con cada una.
+ * Rima con P2 (el precio): allí el comerciante vaciaba su bolsa sobre el sitial; aquí el de abajo vacía su chuspa en la palma
+ * del que manda. Cuatro monedas llenas («cuatro») y cinco punteadas que completan el tope («nueve»): es un RANGO, no nueve
+ * monedas (lo posible va punteado, como la bolsa esperada de P5).
+ * v3e·b5b6 (Karma: «la mano parece un guante con rayas o un cepillo»): antes el puño tomaba la chuspa por el cuello y el cuerpo
+ * rayado con sus flecos subía por encima del puño, como un guante. Ahora (1) el puño del que paga toma la chuspa por el FONDO,
+ * con la manga clara que entra por la izquierda, y la chuspa cuelga debajo con la boca hacia la palma: se lee «mano que sostiene
+ * una bolsa boca abajo»; la chuspa lleva una sola franja de rombos y ningún fleco; (2) la que recibe es la PALMA DEL CORREGIDOR,
+ * del elenco (`mano` abierta, dedos simplificados), con su manga negra y el puño claro de la camisa, que entra por la derecha.
+ * Al final se cierra sobre las monedas (las toma), en la pausa después de «año».
+ * Sonido (Karma: «las monedas caen mientras la voz dice cuatro»): las monedas caen calladas; suena un solo tintineo entre
+ * «cuatro» y «a» (45,37 s) y otro cuando la palma se cierra, en la pausa (46,9 s). Ninguno sobre una sílaba tónica.
  */
+const Q8_0 = PLANOS34.Q8[0];
+/** la voz: «cua-» empieza en 44,94 s (c 1348, medido en la onda; whisper decía 45,32) y «nue-» en 45,66 s (c 1370) */
+const CUATRO_REAL = 1348;
 const SM = 3.4;
-/** la mano en cuenco, un poco más grande que el puño: está más cerca y es donde cae el dato */
-const SC = 4.0;
-const CUENCO_W: Pt = { x: 230, y: 1230 };
-const PILA_L = (i: number): P => [26 + (i % 2 ? 2 : -2), -22 - i * 8];
-const MONEDA_RX = 22, MONEDA_RY = 7.5;
-const CAE8 = [0, 3, 6, 9, 16, 19, 22, 25, 28].map((d) => PLANOS34.Q8[0] + 7 + d);
+/** la palma del corregidor: un poco más grande que el puño (está más cerca y es donde cae el dato) */
+const SC = 4.2;
+const PALMA8: Pt = { x: 640, y: 1330 };
+/** caídas: cuatro llenas después de «cua-» (llegan 1355–1361) y cinco punteadas con «nueve» (llegan 1373–1385) */
+const CAE8 = [0, 2, 4, 6, 18, 21, 24, 27, 30].map((d) => CUATRO_REAL + d);
 const DURA_CAE8 = 7;
-/** el puño que vuelca la chuspa: centro del agarre y giro (grados) */
-const PUNO8: Pt = { x: 610, y: 560 };
-const giro8 = (f: number) => mix(-100, -160, tramo(f, PLANOS34.Q8[0], 10, 'natural'));
-/** la chuspa en coordenadas del puño: el cuello en el agarre (0, 0), la boca hacia −y, el cuerpo hacia +y */
+/** la palma se cierra sobre las monedas en la pausa después de «año» (46,86 s) */
+const CIERRA8 = 1405;
+/** el puño del que paga (centro del agarre) y su giro: la chuspa pasa de acostada a boca abajo */
+const PUNO8: Pt = { x: 400, y: 470 };
+const giro8 = (f: number) => mix(-72, 18, tramo(f, Q8_0, 9, 'natural'));
+/** la chuspa en coordenadas del puño: el FONDO en el agarre (0, 0), el cuerpo cuelga hacia +y, la boca en +y */
 const CHUSPA8: Pieza[] = [
-  { nombre: 'boca', valor: 'luz', formas: [forma([esq([-14, -4]), esq([14, -4]), esq([24, -30]), esq([-24, -30])])] },
-  { nombre: 'cuerpo', valor: 'luz', formas: [forma([esq([-30, 10]), esq([30, 10]), [38, 70], [0, 86], [-38, 70]])],
-    lineas: [32, 46, 60].map((y) => linea([[-33, y], [33, y]], { ancho: 1.3 })) },
-  // los flecos del fondo de la chuspa (Guaman Poma): ahora quedan arriba, porque está volcada
-  { nombre: 'flecos', valor: 'luz', formas: [], lineas: [-24, -16, -8, 0, 8, 16, 24].map((x) => linea([[x, 82 - Math.abs(x) * 0.35], [x * 1.12, 98 - Math.abs(x) * 0.3]], { ancho: 0.9 })) },
+  { nombre: 'cuerpo', valor: 'luz', formas: [forma([[-30, -14], [30, -14], [36, 40], [30, 88], esq([22, 98]), esq([-22, 98]), [-30, 88], [-36, 40]])],
+    lineas: [
+      linea([[-34, 34], [34, 34]], { ancho: 1.1 }), linea([[-35, 58], [35, 58]], { ancho: 1.1 }),
+      // una franja de rombos entre las dos rayas (el tejido), no rayas sueltas: ya no se lee como dedos de guante
+      linea([[-30, 46], [-22, 38], [-14, 46], [-6, 38], [2, 46], [10, 38], [18, 46], [26, 38], [32, 44]].map(([x, y]) => [x, y] as P), { ancho: 0.9 }),
+    ] },
+  { nombre: 'boca', valor: 'luz', formas: [forma([esq([-22, 98]), esq([22, 98]), esq([28, 112]), esq([-28, 112])])] },
 ];
-const BOCA8: P = [0, -30];
+const BOCA8: P = [0, 112];
 const rotar = (p: P, g: number): P => { const a = (g * Math.PI) / 180; return [p[0] * Math.cos(a) - p[1] * Math.sin(a), p[0] * Math.sin(a) + p[1] * Math.cos(a)]; };
 const puno8Mundo = (p: P, g: number): Pt => { const q = rotar(p, g); return { x: PUNO8.x + SM * q[0], y: PUNO8.y + SM * q[1] }; };
 
-const MonedaL: React.FC<{ c: P; punteada?: boolean }> = ({ c, punteada }) => (
+const MONEDA_RX = 22, MONEDA_RY = 7.5;
+export const MonedaL: React.FC<{ c: P; punteada?: boolean; r?: number }> = ({ c, punteada, r = 1 }) => (
   <g>
-    <ellipse cx={c[0]} cy={c[1]} rx={MONEDA_RX} ry={MONEDA_RY} fill={TINTA.luz} fillOpacity={punteada ? 0.25 : 1} stroke={TINTA.tinta} strokeWidth={1.5}
+    <ellipse cx={c[0]} cy={c[1]} rx={MONEDA_RX * r} ry={MONEDA_RY * r} fill={TINTA.luz} fillOpacity={punteada ? 0.25 : 1} stroke={TINTA.tinta} strokeWidth={1.5}
       strokeDasharray={punteada ? '4 3' : undefined} />
-    {punteada ? null : <ellipse cx={c[0]} cy={c[1]} rx={MONEDA_RX * 0.55} ry={MONEDA_RY * 0.55} fill="none" stroke={TINTA.tinta} strokeWidth={0.9} />}
+    {punteada ? null : <ellipse cx={c[0]} cy={c[1]} rx={MONEDA_RX * 0.55 * r} ry={MONEDA_RY * 0.55 * r} fill="none" stroke={TINTA.tinta} strokeWidth={0.9} />}
   </g>
 );
+
+/**
+ * La PALMA DEL CORREGIDOR (elenco: `mano` abierta, palma arriba, dedos simplificados), con la manga negra y el puño claro de la
+ * camisa, entrando por la derecha. Coordenadas locales: la muñeca en (0, 0), los dedos hacia −x. `cierre` 0 → 1: la mano se
+ * cierra (abierta → relajada → puño) y las monedas quedan adentro. `pila` = monedas en la palma (`punteadas` desde la quinta).
+ */
+const PILA_PALMA = (i: number): P => [-24 + (i % 2 ? 2.5 : -2.5), -6 - i * 5.2];
+export const PalmaCorregidor: React.FC<{ id: string; x: number; y: number; s: number; pila?: number; punteadasDesde?: number; cierre?: number; rot?: number }> = ({
+  id, x, y, s, pila = 0, punteadasDesde = 99, cierre = 0, rot = 0,
+}) => {
+  const tipo = cierre < 0.34 ? 'abierta' : cierre < 0.67 ? 'relajada' : 'agarra';
+  const m = mano(`${id}-m`, [0, 0], 180, 1, tipo);
+  const manga: Pieza[] = [
+    { nombre: 'manga', valor: 'tinta', formas: [cap([14, 2], 19, [190, 22], 24)] },
+    { nombre: 'puño-camisa', valor: 'luz', formas: [cap([4, 1], 18.5, [15, 2], 19)] },
+  ];
+  return (
+    <g transform={`translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${rot}) scale(${s})`}>
+      <FiguraPlana fig={{ piezas: [...manga, ...m], anclas: {} }} />
+      {cierre < 0.34 ? Array.from({ length: pila }, (_, i) => <MonedaL key={i} c={PILA_PALMA(i)} punteada={i >= punteadasDesde} r={0.78} />) : null}
+    </g>
+  );
+};
+/** dónde cae la moneda i en la palma, en el mundo */
+const palmaMundo = (W: Pt, s: number, i: number): Pt => { const p = PILA_PALMA(i); return { x: W.x + s * p[0], y: W.y + s * p[1] }; };
 
 const Q8: React.FC<{ f: number }> = ({ f }) => {
   const t = f / FPS;
   const g = giro8(f);
   const llegadas = CAE8.map((c) => c + DURA_CAE8);
   const n = llegadas.filter((l) => f >= l).length;
-  // la mano cede con cada moneda (y queda un poco más abajo: pesa más)
-  const dy = 2.2 * n + llegadas.reduce((s, l) => s + (f >= l ? Math.abs(asienta(t, l / FPS, 9, 14, 9)) : 0), 0);
-  const W: Pt = { x: CUENCO_W.x, y: CUENCO_W.y + dy };
-  const cuenco = mano('v3e-q8-cuenco', [0, 0], 0, 1, 'cuenco');
-  const sinPulgar = cuenco.slice(0, -1), pulgarC = cuenco.slice(-1);
-  const brazoC: Pieza[] = [{ nombre: 'brazo-c', valor: 'luz', formas: [cap([-170, 70], 19, [2, 0], 15)] }];
-  // el puño y su antebrazo (sube hacia arriba a la derecha, fuera de cuadro)
+  // la palma cede con cada moneda (y queda un poco más abajo: pesa más)
+  const dy = 1.6 * n + llegadas.reduce((s, l) => s + (f >= l ? Math.abs(asienta(t, l / FPS, 7, 14, 9)) : 0), 0);
+  const kCierra = tramo(f, CIERRA8, 6, 'natural');
+  const W: Pt = { x: PALMA8.x, y: PALMA8.y + dy + 10 * kCierra };
+  // el puño del que paga y su manga clara (entra por la izquierda, desde fuera de cuadro)
   const puno = mano('v3e-q8-puno', [-24, 0], 0, -1, 'agarra');
-  const muneca = puno8Mundo([-24, 0], g);
-  const dirBrazo = ((g + 180 + 30) * Math.PI) / 180;
-  const codo: Pt = { x: muneca.x + 1400 * Math.cos(dirBrazo), y: muneca.y + 1400 * Math.sin(dirBrazo) };
+  const muneca = puno8Mundo([-26, 0], g);
+  const dirBrazo = ((g + 180) * Math.PI) / 180;
+  const codo: Pt = { x: muneca.x + 900 * Math.cos(dirBrazo), y: muneca.y + 900 * Math.sin(dirBrazo) - 260 };
   const boca = puno8Mundo(BOCA8, g);
-  const mundoCuenco = (p: P): Pt => ({ x: W.x + SC * p[0], y: W.y + SC * p[1] });
-  const kRot = tramo(f, BQ.cuatro, 10, 'ligero');
+  const kRot = tramo(f, CUATRO_REAL + 2, 10, 'ligero');
+  const ancho = 16 * SM * 2;
   return (
     <g>
       <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.campo} /></Fondo>
-      {/* el antebrazo del puño (detrás) */}
-      <line x1={codo.x} y1={codo.y} x2={muneca.x} y2={muneca.y} stroke={TINTA.tinta} strokeWidth={15 * SM * 2 + 8} strokeLinecap="round" />
-      <line x1={codo.x} y1={codo.y} x2={muneca.x} y2={muneca.y} stroke={TINTA.luz} strokeWidth={15 * SM * 2} strokeLinecap="round" />
+      {/* la manga clara del que paga, con el puño de tinta del unku (como en el elenco) */}
+      <line x1={codo.x} y1={codo.y} x2={muneca.x} y2={muneca.y} stroke={TINTA.tinta} strokeWidth={ancho + 10} strokeLinecap="round" />
+      <line x1={codo.x} y1={codo.y} x2={muneca.x} y2={muneca.y} stroke={TINTA.luz} strokeWidth={ancho} strokeLinecap="round" />
       <g transform={`translate(${PUNO8.x} ${PUNO8.y}) rotate(${g.toFixed(3)}) scale(${SM})`}>
         <FiguraPlana fig={{ piezas: [...CHUSPA8, ...puno], anclas: {} }} />
       </g>
-      {/* las monedas en el aire: de la boca de la chuspa al cuenco, girando */}
+      {/* las monedas en el aire: de la boca de la chuspa a la palma, girando (calladas: el sonido no tapa la cifra) */}
       {CAE8.map((c0, i) => {
         if (f < c0 || f >= c0 + DURA_CAE8) return null;
         const k = tramo(f, c0, DURA_CAE8, 'tenso');
-        const destino = mundoCuenco(PILA_L(i));
+        const destino = palmaMundo(W, SC, i);
         const x = mix(boca.x, destino.x, k), y = mix(boca.y, destino.y, k);
-        const ry = MONEDA_RY * SC * (0.4 + 2.2 * Math.abs(Math.sin(k * Math.PI * 1.6 + i)));
+        const rx = MONEDA_RX * 0.78 * SC;
+        const ry = MONEDA_RY * 0.78 * SC * (0.4 + 2.2 * Math.abs(Math.sin(k * Math.PI * 1.6 + i)));
         return (
-          <ellipse key={i} cx={x} cy={y} rx={MONEDA_RX * SC} ry={Math.min(MONEDA_RX * SC, ry)} fill={TINTA.luz} fillOpacity={i >= 4 ? 0.25 : 1}
+          <ellipse key={i} cx={x} cy={y} rx={rx} ry={Math.min(rx, ry)} fill={TINTA.luz} fillOpacity={i >= 4 ? 0.25 : 1}
             stroke={TINTA.tinta} strokeWidth={5} strokeDasharray={i >= 4 ? '14 10' : undefined} />
         );
       })}
-      <g transform={`translate(${W.x.toFixed(2)} ${W.y.toFixed(2)}) scale(${SC})`}>
-        <FiguraPlana fig={{ piezas: [...brazoC, ...sinPulgar], anclas: {} }} />
-        {llegadas.map((l, i) => (f >= l ? <MonedaL key={i} c={PILA_L(i)} punteada={i >= 4} /> : null))}
-        <FiguraPlana fig={{ piezas: pulgarC, anclas: {} }} />
-      </g>
-      <Rotulo3 id="v3e-q8-r" texto="4 a 9 pesos al año" x={240} y={1420} ancla={{ x: W.x + SC * 26, y: W.y + SC * 10 }} k={kRot} />
+      <PalmaCorregidor id="v3e-q8-palma" x={W.x} y={W.y} s={SC} pila={n} punteadasDesde={4} cierre={kCierra} />
+      <Rotulo3 id="v3e-q8-r" texto="4 a 9 pesos al año" x={96} y={1580} ancla={{ x: W.x - SC * 30, y: W.y + SC * 14 }} k={kRot} />
     </g>
   );
 };
@@ -354,9 +410,10 @@ const C9C = { x: 800, y: 560, s: 1.25, mira: -1 as const };
 const CORR9 = armar('corregidor', rigDe2('corregidor', 'cobra'), {}, C9C);
 const Q9: React.FC<{ f: number }> = ({ f }) => {
   const k = tramo(f, BQ.cobraba, 16, 'pesado');
-  const n = Math.max(0, Math.round(9 * (1 - tramo(f, BQ.cobraba + 2, 14, 'natural'))));
+  // v3e·b5b6: desde Q8 las monedas caen en la palma del corregidor; aquí se ve quién cobra: el que pagó queda con las manos
+  // vacías en cuenco y la cinta va de esas manos a la palma (la cuenta del año, no otra moneda)
   const v = FILA_TRES[0];
-  const a = armar('tributario', rigDe2('tributario', 'entrega'), { ...v.opciones, chuspa: 'cadera', monedas: n || undefined }, C9T);
+  const a = armar('tributario', rigDe2('tributario', 'entrega'), { ...v.opciones, chuspa: 'cadera' }, C9T);
   const desde = armar('tributario', rigDe2('tributario', 'entrega'), { ...v.opciones, chuspa: 'cadera', monedas: 9 }, C9T).anclas.monedas;
   const palma = CORR9.anclas.palmaD;
   return (
@@ -376,29 +433,48 @@ const Q9: React.FC<{ f: number }> = ({ f }) => {
 /* ═════════════════════ Q10 y Q13 · la plata sube por el camino (el encuadre de P10) ═════════════════════ */
 const SUBE = 'M560 1250C600 1000 510 700 540 420C552 330 540 260 540 160';
 const SUBE_LADOS = ['M280 700C330 600 470 520 540 420', 'M810 860C760 700 640 560 540 420'];
-const PARTE = 0.24;
-const DESVIO = (() => {
-  const L = getLength(SUBE);
-  const p = getPointAtLength(SUBE, PARTE * L);
-  return `M${p.x.toFixed(1)} ${p.y.toFixed(1)}C${(p.x - 160).toFixed(1)} ${(p.y + 10).toFixed(1)} ${(p.x - 360).toFixed(1)} ${(p.y - 40).toFixed(1)} -60 ${(p.y + 40).toFixed(1)}`;
-})();
 const Camino: React.FC<{ f: number; final?: boolean }> = ({ f, final }) => {
   const k = final ? 1 : tramo(f, BQ.plata, 40, 'pesado');
   const kLados = SUBE_LADOS.map((_, i) => (final ? 1 : tramo(f, BQ.plata + 4 + 4 * i, 22, 'pesado')));
-  const kDesvio = final ? tramo(f, BQ.alguien, 20, 'ligero') : 0;
-  const ancho = final ? mix(22, 8, tramo(f, BQ.quedaba, 22, 'natural')) : 22;
+  // v3e·b5b6: en Q13 («Pero en el camino») la cinta entera con su caudal; la rama y el adelgazamiento pasan a Q13b, de cerca
   return (
     <g>
       <FondoProvincias />
       {PROV.map((p, i) => <path key={i} d={contornoProv(p.c, i)} fill="none" stroke={TINTA.sombra} strokeWidth={7} strokeDasharray="22 14" strokeLinecap="round" />)}
       {SUBE_LADOS.map((d, i) => <Cinta key={i} d={d} k={kLados[i]} ancho={12} punta={kLados[i] < 0.999} />)}
-      <Cinta d={DESVIO} k={kDesvio} ancho={14} />
-      {final ? (
-        <g>
-          <Cinta d={SUBE} a={0} k={PARTE + 0.002} ancho={22} punta={false} />
-          <Cinta d={SUBE} a={PARTE} k={1} ancho={ancho} />
-        </g>
-      ) : <Cinta d={SUBE} k={k} ancho={22} />}
+      <Cinta d={SUBE} k={k} ancho={22} />
+      {final ? <Flujo d={SUBE} f={f} ancho={8} sep={56} vel={4} op={0.7} /> : null}
+    </g>
+  );
+};
+
+/* ═════════════════════ Q13b · «alguien se quedaba con una parte»: de cerca, en la horqueta ═════════════════════ */
+/*
+ * v3e·b5b6 (Karma: «Q13, 3,6 s, casi no se mueve»): Q13 se parte en «alguien». Q13 deja el camino entero con su caudal; Q13b
+ * se acerca al tramo del medio del camino, donde la cinta es ancha y se ven los puntos de plata que suben. En «alguien» una rama
+ * se despega a la izquierda y sale de cuadro (quien se la lleva no se ve: el golpe lo dirá mucho después); en «quedaba» la cinta
+ * de arriba se adelgaza y le llegan la mitad de los puntos. La acción es el caudal mismo, que no se detiene.
+ */
+const ABAJO13 = 'M560 2000C560 1640 520 1380 540 1150';
+const ARRIBA13 = 'M540 1150C556 860 528 440 540 -80';
+const RAMA13 = 'M540 1150C430 1110 250 1040 -110 1010';
+const Q13b: React.FC<{ f: number }> = ({ f }) => {
+  const kRama = tramo(f, BQ.alguien, 18, 'ligero');
+  const kFino = tramo(f, BQ.quedaba, 22, 'natural');
+  const anchoArriba = mix(96, 40, kFino);
+  return (
+    <g>
+      <Fondo>
+        <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.campo} />
+        <path d="M380 2000C380 1600 340 1300 380 1100C400 800 360 400 380 -40L700 -40C720 400 680 800 700 1100C720 1300 740 1600 740 2000Z" fill={FONDO3.camino} />
+        <path d="M380 2000C380 1600 340 1300 380 1100C400 800 360 400 380 -40M700 -40C720 400 680 800 700 1100C720 1300 740 1600 740 2000" fill="none" stroke={FONDO3.caminoBorde} strokeWidth={4} />
+      </Fondo>
+      <Cinta d={RAMA13} k={kRama} ancho={52} />
+      {kRama > 0.05 ? <Flujo d={RAMA13} f={f} ancho={12} sep={70} vel={6} op={clamp((kRama - 0.6) * 3) * 0.75} /> : null}
+      <Cinta d={ABAJO13} k={1} ancho={96} punta={false} />
+      <Flujo d={ABAJO13} f={f} ancho={16} sep={70} vel={6} />
+      <Cinta d={ARRIBA13} k={1} ancho={anchoArriba} punta={false} />
+      <Flujo d={ARRIBA13} f={f} ancho={mix(16, 12, kFino)} sep={mix(70, 140, kFino)} vel={6} />
     </g>
   );
 };
@@ -514,7 +590,8 @@ export const PlanosB3B4: React.FC<{ f: number }> = ({ f }) => {
     case 'Q10': return <Camino f={f} />;
     case 'Q11': return <Q11 f={f} />;
     case 'Q12': return <Q12 f={f} />;
-    default: return <Camino f={f} final />;
+    case 'Q13': return <Camino f={f} final />;
+    default: return <Q13b f={f} />;
   }
 };
 
@@ -526,7 +603,10 @@ export const PlanosB3B4: React.FC<{ f: number }> = ({ f }) => {
 export const SonidoB3B4: React.FC = () => (
   <>
     <Sfx nombre="golpe" en={(BQ.castigaba + 6) / FPS} fps={FPS} volumen={0.22} />
-    <Sfx nombre="monedas" en={(CAE8[0] + DURA_CAE8) / FPS} fps={FPS} volumen={0.16} dura={1.4} />
+    {/* v3e·b5b6: las monedas caen calladas; un tintineo entre «cuatro» y «a» (el primer golpe del archivo está a +0,1 s) y
+        otro cuando la palma se cierra, en la pausa después de «año». Ninguno sobre una sílaba tónica */}
+    <Sfx nombre="higgsfield/17-monedas-bolsa-b" en={45.27} fps={FPS} volumen={0.2} dura={0.35} />
+    <Sfx nombre="higgsfield/17-monedas-bolsa-b" en={(CIERRA8 + 1) / FPS - 0.1} fps={FPS} volumen={0.22} dura={0.4} />
     <Sfx nombre="higgsfield/17-monedas-bolsa-b" en={(BQ.cobraba + 4) / FPS} fps={FPS} volumen={0.18} dura={0.8} />
     <Sfx nombre="higgsfield/36-pluma-a" en={BQ.anotada / FPS} fps={FPS} volumen={0.1} dura={2.0} />
   </>
