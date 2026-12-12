@@ -30,7 +30,7 @@ const proyeccion = () => geoMercator().scale(MAPA.k0).center([MAPA.lima.lon, MAP
 
 export const zoomMapa = (f: number) => Math.exp(Math.log(MAPA.zoom) * tramo(f, B.mapaZoom, B.mapaZoomDura, 'solemne'));
 
-export const MapaVirreinato: React.FC<{ f: number }> = ({ f }) => {
+export const MapaVirreinato: React.FC<{ f: number; opacidad: number }> = ({ f, opacidad }) => {
   const geo = useMemo(() => {
     const p = proyeccion();
     const camino = geoPath(p);
@@ -46,12 +46,10 @@ export const MapaVirreinato: React.FC<{ f: number }> = ({ f }) => {
   const linea = tramo(f, B.regla + 2, 15, 'ligero');
   const tope = tramo(f, B.regla + 15, 4, 'ligero');
   const anillo = tramo(f, B.regla + 5, 9, 'ligero');
-  // M1b · el marcador de Lima late una vez cuando se escribe su nombre (el destino se anuncia)
-  const kLima = tramo(f, B.limaRotulo, 12, 'ligero');
-  const late = 1 + 0.25 * Math.sin(Math.PI * tramo(f, B.limaRotulo, 14, 'natural'));
+  // V3 (plan §1, A1): el anillo de Lima va sin nombre; «Lima» se rotula en 17,22, cuando la voz lo dice
   const marSale = tramo(f, B.mapaZoom + 10, 30, 'natural');
   return (
-    <g>
+    <g opacity={opacidad}>
       <defs>
         <pattern id="sh3v3-mar" width={12} height={12} patternUnits="userSpaceOnUse">
           <line x1={0} y1={6} x2={12} y2={6} stroke={LAVADO.l3} strokeWidth={1.6} />
@@ -69,10 +67,10 @@ export const MapaVirreinato: React.FC<{ f: number }> = ({ f }) => {
         <text x={geo.mar[0]} y={geo.mar[1]} fontFamily={fuente.imprentaItalica} fontSize={46 / z} fill={TINTA.sombra}
           opacity={1 - marSale} letterSpacing="0.08em">Mar del Sur</text>
       </g>
-      {/* Lima: el único lugar. Punto y anillo en tinta (el rojo se reserva para el golpe del bloque 3) */}
-      <circle cx={L.x} cy={L.y} r={MAPA.anillo * late} fill="none" stroke={TINTA.tinta} strokeWidth={4} />
+      {/* Lima: el único lugar, sin nombre todavía. Punto y anillo en tinta (el rojo se reserva para el golpe). Desde A5 el anillo
+          es el borde del medallón (ArbolSh03), así que aquí se deja de dibujar */}
+      {f < B.iris ? <circle cx={L.x} cy={L.y} r={MAPA.anillo} fill="none" stroke={TINTA.tinta} strokeWidth={4} /> : null}
       <circle cx={L.x} cy={L.y} r={MAPA.punto} fill={TINTA.tinta} />
-      <Letrero id="sh3v3-lima" texto="Lima" x={L.x + 40} y={L.y + 18} tam={52} em={2.068} familia={fuente.imprentaItalica} k={kLima} />
 
       {/* la cartela: título del mapa y la regla de 1696 */}
       <g>

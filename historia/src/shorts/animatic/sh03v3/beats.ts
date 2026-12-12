@@ -1,86 +1,123 @@
 import type { Encuadre, Movimiento } from '../../tinta/mundo/camara';
 
 /**
- * sh03 · animatic V3 · bloque 1 (cuadros 0–449), segunda versión (b). Beats en CUADROS a 30 fps, anclados a la palabra de
- * `videos/shorts/ep1/sh03/v1/voz/palabras.json` (Scribe, ±0,05 s). Diseño y razones: `videos/shorts/ep1/sh03/v2/bloque1_v2_diseno.md`
- * (abre con el mapa del virreinato, el zoom a Lima y el medallón; el fondo de Lima; los seis puntos flojos).
+ * sh03 · animatic V3 · voz final (`videos/shorts/ep1/sh03/v3/voz/sh03_v3_voz.mp3`, 179,304 s = 5379 cuadros a 30 fps).
+ * Beats en CUADROS, anclados a la palabra de `v3/voz/palabras.json` (Scribe, ±0,05 s), según la tabla de
+ * `v3/plan_animacion_v3.md` §1 (cuadro = round(s × 30)). Construidos los bloques 1 y 2 (A1–C2, cuadros 0–899) y C3–C4, que
+ * caen en 914 y 927. Lo que sigue (C5 en adelante) solo está retemporizado para que nada aparezca antes de su palabra: lo
+ * construyen los bloques siguientes (`v3/b1b2.md`).
  */
 export const FPS = 30;
 const c = (s: number) => Math.round(s * FPS);
 
+export const DURACION = 5379;
+
 export const B = {
-  // M0 · cuadro 0: el mapa del virreinato con su cartela; «Perú,» 0,12
-  // M1 · el acercamiento a Lima (×2,1 alrededor del punto de Lima), mientras la voz dice «1696»
+  /* ── Tramo A · el mapa y el precio (P1) ── */
+  // A2 · «1696» 0,94: acercamiento ×2,1 alrededor de Lima
   mapaZoom: 6,
   mapaZoomDura: 68,
-  // M1a · «1696.» 0,96 — el disco cae en la regla de la cartela (tic de sfx en c 29), la línea se traza, «1696» se escribe
-  disco: c(0.96),
-  regla: c(0.96),
+  // A3 · el disco cae en la regla de la cartela y toca en c 29 (tic); la línea se traza
+  disco: 29,
+  regla: c(0.94),
+  // A4 · «1696» se escribe bajo el disco
   reglaRotulo: c(1.26),
-  // M1b · el destino se anuncia: «Lima» se escribe junto al punto mientras la cámara se acerca
-  limaRotulo: 40,
-  // T · el anillo de Lima se abre en medallón y crece hasta cubrir el cuadro (pausa de la voz 2,54–3,20)
-  iris: 74,
-  irisDura: 26,
-  // 3 · «comerciante» 3,32 — Cañete se dibuja; la bolsa se asienta; «un comerciante» al terminar la palabra
+  // A5 · fin de «1696» (2,54): el anillo de Lima se abre en medallón. Fase 1: r 22 → 600 sin mover el centro, 48 c
+  // (36 c daba 1255 px/s en el borde: plan §4). Fase 2: crece hasta cubrir el cuadro y su centro va al sillón, 100 c.
+  iris: c(2.4),
+  irisDura: 48,
+  iris2: c(2.4) + 46,
+  iris2Dura: 100,
+  /** el mapa de fuera se apaga al papel */
+  mapaSale: c(2.4),
+  mapaSaleDura: 24,
+  // A6 · «comerciante» 3,32: se dibuja; la bolsa llena se asienta 3 c después; «un comerciante» con el fin de la palabra
   canete: c(3.32),
-  bolsa: c(3.32) + 12,
-  caneteRotulo: c(3.86),
-  // 4 · «250 000» 4,48 — la flecha de plata sube de la bolsa a la etiqueta; la etiqueta se mece al llegar
-  plata: c(4.48),
+  caneteDura: 12,
+  bolsa: c(3.32) + 3,
+  caneteRotulo: c(3.88),
+  // A7 · «250» 4,50: la flecha de plata sube de la bolsa a la etiqueta (pesado, 27 c); la cifra se escribe con la voz
+  plata: c(4.5),
   plataDura: 27,
-  // 5 · «virrey» 6,20 — el asiento se ilumina
-  asiento: c(6.2),
-  virrey: c(6.2),
-  // 6 · «Debajo,» 7,22 — el tronco baja atravesando Lima y la cámara va con su punta (E1 → E3). Arranca al terminar «virrey.»
-  // (6,58) para que el recorrido quepa bajo 1000 px/s (bloque1_v2_diseno.md §5)
-  tronco: 199,
-  troncoDura: 52,
-  // destino: el contorno del corregidor se anuncia mientras baja el tronco
-  destino: 216,
-  // 7 · «corregidor» 8,20 — se dibuja cuando la cámara se detiene (8,37 s, dentro de ±0,5 s de la palabra)
-  corregidor: 251,
-  corregidorRotulo: 254,
-  gobernaba: 260,
-  // 8 · «cobraba» 8,76 · «tributo» 9,22 — la flecha del cobro sube desde el nudo (abajo, fuera de cuadro) al papel
-  vara: c(8.76),
-  tributo: 274,
-  tributoRotulo: 282,
-  // 9 · «provincia» 9,80 — E3 → E4 con la tinta quieta
-  cam34: 291,
-  cam34Dura: 38,
-  // 10 · «Cada» 10,94 — el contorno de la provincia da la vuelta (dos plumas desde arriba)
-  contorno: 329,
-  // 11 · «indio» 11,22 — la fila se asienta de izquierda a derecha, retrasos que se acortan
-  fila: c(11.22),
+  cifra250: c(4.5),
+  cifra000: c(5.26),
+  cifraPesos: c(5.54),
+  /** «pesos» 5,54: la bolsa se desinfla y la etiqueta se mece una vez (sonido: bolsa sorda) */
+  desinfla: c(5.54),
+  // A8 · «virrey» 6,30: el asiento sube de sombra a luz
+  asiento: c(6.3),
+  virrey: c(6.3),
+  // A9 · «Pagar» 7,30: E1 → E1b (cámara; tinta quieta)
+  // A10 · «esperaba» 10,60: bolsa punteada del mismo tamaño
+  punteada: c(10.6),
+  // A11 · «y más» 12,50: la bolsa punteada crece un tercio
+  punteadaCrece: c(12.5),
+  // A12 · «abajo» 14,44: el tronco baja del pie del sillón y se detiene en la puerta de la muralla (borde de Lima)
+  tronco: c(14.44),
+  troncoDura: 14,
+  // A13 · pausa 14,78: sale «un comerciante»; E1b → E2
+  caneteSale: c(14.78),
+
+  /* ── Tramo B · arriba: el virrey y las dos formas (P2) ── */
+  // B1 · «Lima» 17,22
+  lima: c(17.22),
+  // B2 · «rey» 19,68: la corona (natural 12 c) y la rama al respaldo (ligero 10 c); «rey de España» en 19,92
+  corona: c(19.68),
+  rama: c(19.68) + 12,
+  reyRotulo: c(19.92),
+  // B3 · «cargo» 21,24: salen «Lima» y «rey de España»; dos chinches vacías
+  chinches: c(21.24),
+  // B4 · «una» 23,26: ficha 1 · B5 · 23,80: ficha 2 (tenso 6 c + impacto 0,025)
+  ficha1: c(23.26),
+  ficha2: c(23.8),
+
+  /* ── Tramo C · debajo: el corregidor (P3) ── */
+  // C1 · «Debajo» 25,42: sale «virrey»; E2 → E3 y el tronco termina de bajar; el contorno del corregidor se anuncia al final
+  debajo: c(25.42),
+  destino: c(25.42) + 66,
+  // C2 · «corregidor» 28,16
+  corregidor: c(28.16),
+  // C3 · «rey» 30,46: la coronita en la perilla de la vara
+  coronita: c(30.46),
+  // C4 · «provincia» 30,90: el contorno de la provincia
+  contorno: c(30.9),
+  // C5 · «juez» 32,32
+  juez: c(32.32),
+  // C9 · «indio» 37,18: la fila
+  fila: c(37.18),
   filaRetrasos: [0, 5, 9, 13, 16, 19, 21],
-  // 12 · «debía pagar» 12,56 — de cada cabeza corre un hilo hasta el nudo de la flecha del cobro, el del centro primero
-  hilos: c(12.56),
-  // 13 · «4» 13,06 · «9» 13,70 · «pesos» 14,04 · «al año» 14,54 — la cifra se escribe con la voz
-  cifra4: c(13.06),
-  cifra9: c(13.7),
-  cifraPesos: c(14.04),
-  finBloque: 449,
+  // C10 · «tributo» 39,06: la flecha del tributo y su rótulo
+  tributo: c(39.06),
+  // C13 · «4» 45,32 · «9» 45,68 · «pesos» 46,08
+  cifra4: c(45.32),
+  cifra9: c(45.68),
+  cifraPesosAnio: c(46.08),
+  // C14 · «cobraba» 48,10: los hilos al nudo
+  hilos: c(48.1),
 } as const;
 
 /**
- * Encuadres (centro en el mundo y escala). Mundo de 1080 × 2000 (el fondo de Lima se extiende de x −620 a 1720). Proyección
- * local con centro de pantalla (540, 940) (`ArbolSh03.tsx`, CENTRO_SH). Coordenadas medidas y razones: bloque1_v2_diseno.md §5.
+ * Encuadres (centro en el mundo y escala), plan §4. Proyección local con centro de pantalla (540, 940) (`ArbolSh03.tsx`).
+ * E2 baja 10 u (cy 300 → 290, dentro del margen de ±40 del plan §2): deja el cielo arriba para las dos fichas.
  */
 export const ENCUADRES: Record<string, Encuadre> = {
   E1: { cx: 438, cy: 571, s: 1.32 },
+  E1b: { cx: 450, cy: 640, s: 1.15 },
+  E2: { cx: 520, cy: 290, s: 1.0 },
   E3: { cx: 450, cy: 990, s: 1.35 },
-  E4: { cx: 520, cy: 1339, s: 1.35 },
+  E4: { cx: 540, cy: 1400, s: 1.15 },
 };
 
 export const MOVIMIENTOS: Movimiento[] = [
-  { id: 'E1-E3', desde: B.tronco, dura: B.troncoDura, de: 'E1', a: 'E3', peso: 'solemne', motivo: 'recorrer: la cámara va con la punta del tronco, del sillón a través de Lima hasta el corregidor' },
-  { id: 'E3-E4', desde: B.cam34, dura: B.cam34Dura, de: 'E3', a: 'E4', peso: 'natural', motivo: 'abrir a la provincia: deja aire abajo, donde va a estar la fila' },
+  { id: 'M1', desde: c(7.3), dura: 46, de: 'E1', a: 'E1b', peso: 'natural', motivo: '«Pagar por ese cargo»: dejar aire abajo, donde va a estar «abajo»' },
+  { id: 'M2', desde: c(14.78), dura: 55, de: 'E1b', a: 'E2', peso: 'solemne', motivo: 'la pausa de 1,5 s: subir a Lima, al cargo; aire arriba para la corona' },
+  { id: 'M3', desde: c(25.42), dura: 97, de: 'E2', a: 'E3', peso: 'solemne', motivo: '«Debajo»: bajar con el tronco hasta el corregidor (recorrer)' },
+  { id: 'M4', desde: c(35.48), dura: 58, de: 'E3', a: 'E4', peso: 'solemne', motivo: '«Y abajo de todo»: bajar a la provincia vacía' },
 ];
 
 /**
- * El mapa (pantalla). Lima queda fija en LIMA_PANTALLA y la escala crece de K0 a K0 × ZOOM alrededor de ella. Después, el
- * anillo de Lima se abre en medallón: su centro viaja de Lima al palacio (el sillón en E1) y su radio crece hasta cubrir el cuadro.
+ * El mapa (pantalla). Lima queda fija en `pantalla` y la escala crece de k0 a k0 × zoom alrededor de ella. Después el anillo
+ * de Lima se abre en medallón: fase 1 alrededor de Lima; fase 2, su centro va hacia el centro de la escena de E1.
  */
 export const MAPA = {
   lima: { lon: -77.04, lat: -12.05 },
@@ -91,4 +128,8 @@ export const MAPA = {
   /** radios del marcador de Lima (px de pantalla) */
   punto: 11,
   anillo: 22,
+  /** medallón: radio al final de la fase 1 y al final de la fase 2 (cubre la esquina más lejana desde su centro final) */
+  r1: 600,
+  r2: 1600,
+  centro2: { x: 540, y: 700 },
 } as const;

@@ -134,3 +134,21 @@ export const hilo = (i: number) => {
   const ctrl = { x: h.x + (NUDO.x - h.x) * 0.15, y: NUDO.y + 8 };
   return `M${desde.x.toFixed(1)} ${desde.y.toFixed(1)} Q${ctrl.x.toFixed(1)} ${ctrl.y.toFixed(1)} ${NUDO.x} ${NUDO.y}`;
 };
+
+/* ───── P10 · la corona del rey (plan §2, B2) y su rima chica, la coronita (C3: perilla de la vara; luego tributo, arca) ───── */
+/**
+ * Coordenadas locales: el centro de la base en (0, 0), 120 × 76 u. Tres puntas (la del centro más alta) con su perla, una
+ * banda con tres piedras. En valor medio: la corona queda «lejos», arriba, y no compite con el sillón. La coronita es la
+ * misma geometría a escala 0,18 (22 × 14 u): rima de forma, no un dibujo nuevo.
+ */
+export const CORONA_CAJA: [number, number, number, number] = [-62, -84, 62, 2];
+export const corona: Elem[] = [
+  { d: 'M-58 -24 L-54 -62 L-28 -38 L0 -76 L28 -38 L54 -62 L58 -24 Z', relleno: TINTA.medio, trazo: 6 },
+  { d: rectR(-60, -26, 120, 26, 5), relleno: TINTA.medio, trazo: 6 },
+  { d: circulo(-54, -64, 6) + circulo(0, -79, 7) + circulo(54, -64, 6), relleno: TINTA.luz, trazo: 3 },
+  { d: circulo(-30, -13, 4.5) + circulo(0, -13, 5) + circulo(30, -13, 4.5), relleno: TINTA.luz, trazo: 2 },
+];
+/** dónde va la corona: sobre el sillón, en el cielo de Lima (la base a 140 u de la cresta) */
+export const CORONA_EN = { x: 600, y: -10 };
+/** la rama que baja de la corona al respaldo: gobierna en su nombre */
+export const RAMA_CORONA = 'M600 -4 C600 42 606 86 600 126';
