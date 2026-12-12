@@ -1,0 +1,371 @@
+{
+ "columna": "animacion",
+ "filas": {
+  "s00.p1": {
+   "peso": "solemne",
+   "se_mueve": "El mapa de costas (0–8,8 s, sin riel): Londres se enciende con «Londres» y Lima con «en guerra con España» (un tic cada una); el zoom entra al banco; las barras de 100 y 75 se dibujan hasta su cifra final y las 25 monedas se apartan (pesado, 1 s).",
+   "se_congela": "Las cifras (£1 200 000, 100, 75) quietas mientras se leen; las dos barras, una junto a la otra, para compararlas.",
+   "si_se_quita": "Sin las barras dibujadas no se ve que 75 es menos que 100: la pregunta de p2 queda sin la imagen que la motiva."
+  },
+  "s00.p2": {
+   "peso": "pesado",
+   "se_mueve": "La ficha de la pregunta se clava bajo el riel (−1,5°) y la cámara llega antes con un plano de 1,4 s para que no entre cortada por el borde.",
+   "se_congela": "La pregunta escrita, quieta mientras se dice (excepción declarada `texto-repite-voz`); todo lo demás del cuadro.",
+   "si_se_quita": "La pregunta central pierde su lugar en el riel y se queda solo en la voz (se oye a los 0:12 pero no se ve dónde vive)."
+  },
+  "s00.p3": {
+   "peso": "pesado (entrada a la foto) · ligero (rótulos)",
+   "se_mueve": "La cámara entra a la foto «LIMA · 1821-1822», que cobra vida (pesado, 1,25 s): la hacienda con lacre cae, CONFISCADA entra rotada, el medallón de Quiroz entra por la izquierda con la cita.",
+   "se_congela": "La frase «EN NOMBRE DE LA CAUSA PATRIOTA» con su página, quieta; la cámara dentro de la ventana, quieta.",
+   "si_se_quita": "Sin la caída de la hacienda no hay «quedarse con» en imagen (el verbo del párrafo) y Lima queda como fondo."
+  },
+  "s00.p4": {
+   "peso": "solemne",
+   "se_mueve": "Vuelve de la foto al corcho (solemne, 1,3 s) y viaja de 1821 a 1825 (3,2 s): entran MITAD e IMPAGO; en la cola de 3,6 s el gato cruza de puntillas y esconde una moneda bajo la chistera (M1, escalón 1).",
+   "se_congela": "Las fichas MITAD e IMPAGO, de cerca y quietas; el gato en su pose fija chistera-moneda.",
+   "si_se_quita": "Sin el viaje no se ve «afuera» frente a «adentro» (los dos carriles); sin el gato se pierde la presentación de los ladrones chicos (M1)."
+  },
+  "s01.p1": {
+   "peso": "solemne",
+   "se_mueve": "Viaje del riel de 1825 a 1821 (3,3 s): el cursor corre hacia atrás; el salto se recorre.",
+   "se_congela": "Todo lo clavado queda quieto; solo se mueve la cámara (M8).",
+   "si_se_quita": "Sin el viaje hacia atrás no se enseña la regla del riel («a la derecha es después», lo contrario es antes)."
+  },
+  "s01.p2": {
+   "peso": "pesado (foto) · natural (rótulos)",
+   "se_mueve": "Entra a la foto «LA COSTA DEL PERÚ · 1820» (pesado, 1,25 s) y vuelve al corcho; el rótulo de abajo «DESEMBARCA SAN MARTÍN» entra 0,8 s después de llenar el cuadro.",
+   "se_congela": "La definición VIRREINATO, quieta y legible hasta que la voz pasa a Pezuela (entonces sale, P5).",
+   "si_se_quita": "Sin la ventana, San Martín es un nombre en una ficha, sin costa que desembarcar."
+  },
+  "s01.p3": {
+   "peso": "solemne",
+   "se_mueve": "Dos viajes (1821→1819, 2,4 s; 1819→1822, 2,45 s); la flecha LO DEPONE, 1821 y el sello DEPUESTO caen en la foto de Pezuela.",
+   "se_congela": "La foto de Pezuela con su banda «VIRREY» (el sello no tapa el nombre); las demás piezas.",
+   "si_se_quita": "Sin la flecha y el sello no se ve quién depone a quién; el viaje deja de mostrar que los años pasan."
+  },
+  "s01.p4": {
+   "peso": "solemne",
+   "se_mueve": "La barra de la guerra se dibuja sobre la cinta de 1820 a 1824 (plano abierto, 1,8 s); la primera flecha de despojo (ÉLITE → ERARIO) sale al decir «unos voluntarios, otros a la fuerza».",
+   "se_congela": "El erario vacío y la élite, en un solo cuadro, quietos mientras se leen.",
+   "si_se_quita": "Sin dibujar la barra no se ve que la guerra duró cuatro años; sin la flecha, el despojo queda solo dicho."
+  },
+  "s01.p5": {
+   "peso": "solemne",
+   "se_mueve": "Viaje 1821→1822 (2,4 s) para pasar al carril de Londres; se rotulan ADENTRO y AFUERA.",
+   "se_congela": "Los dos carriles, quietos y rotulados, una vez que la cámara llega.",
+   "si_se_quita": "Sin el viaje y los carriles no se aprende «arriba es Londres, abajo es el Perú», que el episodio usa hasta el final."
+  },
+  "s01.p6": {
+   "peso": "solemne",
+   "se_mueve": "Viaje de ida y vuelta al tablero del Ep. 1 (1822→1815, 3,5 s; 1815→1821, 2,4 s): el salto se recorre; entra DEUDA14.",
+   "se_congela": "La ficha de los catorce millones, quieta mientras se lee.",
+   "si_se_quita": "Sin el viaje, «en el episodio anterior» es una frase sin lugar; el espectador no ve que viene del Ep. 1."
+  },
+  "s01.p7": {
+   "peso": "pesado",
+   "se_mueve": "La cámara va a RECLAMOS7 (0,95 s) y la ficha se clava.",
+   "se_congela": "Las fichas DEUDA14 y RECLAMOS7, una junto a la otra: se comparan quietas.",
+   "si_se_quita": "Sin la ficha, «otros siete millones» queda sin cifra a la vista."
+  },
+  "s01.p8": {
+   "peso": "solemne",
+   "se_mueve": "Plano abierto con los dos carriles («el país nació con dos deudas», 1,8 s), se abre al tramo 1820–1826 («año por año», 0,7 s) y viaja 1823→1849 (4,2 s); el cuervo se posa y se lleva la galleta en la cola (M2, escalón 1).",
+   "se_congela": "Las dos deudas, una en cada carril, quietas; el cuervo en su pose fija.",
+   "si_se_quita": "Sin el cierre en dos carriles, la escena no junta la idea (queda una pared de papelitos, P7); sin M2 se pierde la segunda presentación de los ladrones chicos."
+  },
+  "s02.p1": {
+   "peso": "solemne",
+   "se_mueve": "Abre con un viaje de 1849 a 1821 (4,2 s, sin anticipación: abre la escena), el más largo en px del episodio.",
+   "se_congela": "Al llegar, la cámara se queda en planos quietos de composición.",
+   "si_se_quita": "Sin el viaje, la escena arranca en 1821 sin recorrido y se pierde el empalme con el final de s01."
+  },
+  "s02.p2": {
+   "peso": "pesado (acta) · solemne (carpeta)",
+   "se_mueve": "La carpeta cruza el cuadro (1,0 s, solemne) y el acta de Monteagudo se abre; sus campos se escriben a 40 caracteres por segundo y queda su sello; VECINOS e IGLESIAS entran.",
+   "se_congela": "Los campos del acta, una vez escritos (incluido «NO CONSTA EN EL LIBRO»); el cuadro sin mascota.",
+   "si_se_quita": "Sin la carpeta y el acta, Monteagudo es una foto sin las tres preguntas del expediente."
+  },
+  "s02.p3": {
+   "peso": "pesado",
+   "se_mueve": "La cámara entra a la foto «LA COSTA CENTRAL · HACIENDAS SECUESTRADAS» (pesado, 0,9 s): las haciendas se acumulan con su lacre, una por paso («tomar, no vender, premiar»).",
+   "se_congela": "Cada hacienda ya puesta queda quieta; la cámara dentro de la ventana, quieta.",
+   "si_se_quita": "Sin la acumulación no se ve el método; queda «secuestro» como palabra."
+  },
+  "s02.p4": {
+   "peso": "pesado",
+   "se_mueve": "Dentro de la ventana: las haciendas pasan de «no se venden» a «se entregan a oficiales» (el paso 2 y el 3 del secuestro).",
+   "se_congela": "El rótulo de la cifra (dos millones de pesos) quieto mientras se lee.",
+   "si_se_quita": "Sin el segundo y el tercer paso, la escena se queda en «tomar» y el premio no se ve."
+  },
+  "s02.p5": {
+   "peso": "solemne",
+   "se_mueve": "Sale de la foto (solemne, 1,3 s) y quedan juntas las tres consecuencias: el dueño pierde, el Estado no cobra, el oficial recibe.",
+   "se_congela": "La cuenta de tres líneas, quieta y legible: es lo que se compara.",
+   "si_se_quita": "Sin la cuenta final, el espectador sale de la ventana con un montón de haciendas y sin la conclusión."
+  },
+  "s02.p6": {
+   "peso": "pesado",
+   "se_mueve": "La cámara va a OFICIALES y luego a ECHENIQUE (0,95 s cada una; plano de 1,2 s con la flecha entera); entran con su banda de cargo.",
+   "se_congela": "La ficha de oficiales, quieta y legible; Echenique con su cargo a la vista.",
+   "si_se_quita": "Sin los planos, Echenique es un nombre más; se pierde el enlace con el episodio anterior («el premio era lo que se llevaba el virrey»)."
+  },
+  "s02.p7": {
+   "peso": "pesado (ventana) · solemne (fragata)",
+   "se_mueve": "Entra a la foto «EL CALLAO · 1821» (pesado, 1,25 s); la fragata de Cochrane cruza y tapa el cuadro (2,0 s, transición 3) y vuelve al corcho con COCHRANE.",
+   "se_congela": "COCHRANE con su cargo; la ventana, quieta mientras la fragata cruza.",
+   "si_se_quita": "Sin la fragata no se ve que «se la llevó»: el verbo del párrafo queda sin imagen."
+  },
+  "s02.p8": {
+   "peso": "quieto (palabra clave)",
+   "se_mueve": "Un velo oscuro entra y SAQUEO PATRIOTA aparece a pantalla completa, a 150 px, sin movimiento; la fuente entra 0,9 s después.",
+   "se_congela": "Todo: la palabra del episodio va quieta (2,5 s de voz y la cola).",
+   "si_se_quita": "Sin la tarjeta, el título del episodio nunca se ve; la escena termina sin cierre. Atención: el corte a s03 es seco (M13 abierto)."
+  },
+  "s03.p1": {
+   "peso": "solemne",
+   "se_mueve": "Viaje 1821→1824 (2,4 s); la carta del cónsul Tudor entra (CARTA_TUDOR).",
+   "se_congela": "La carta y sus adjetivos («invasores»), quietos mientras se leen (pausa de 3 s).",
+   "si_se_quita": "Sin el viaje no se ve el salto de 1821 a 1824; la cita queda sin fecha en el riel."
+  },
+  "s03.p2": {
+   "peso": "pesado (acta) · solemne (carpeta)",
+   "se_mueve": "Entra a la foto «EL CALLAO · 1824-1825»; la carpeta cruza (1,0 s) y el acta de Bolívar se abre y se escribe; CONGRESO26 con el sello RECOMPENSADO bajo el nombre, no encima.",
+   "se_congela": "El acta de Bolívar, una vez escrita; el sello RECOMPENSADO, quieto.",
+   "si_se_quita": "Sin el acta, la comparación con Monteagudo (las mismas tres preguntas) no se ve."
+  },
+  "s03.p3": {
+   "peso": "pesado (tiras)",
+   "se_mueve": "Los papeles RECLAMO, BILLETE y los billetes sin respaldo entran uno tras otro bajo la misma barra (planos de 0,95 s, uno por idea); según el guion, los billetes se multiplican en cascada y pierden color sin deformarse el papel.",
+   "se_congela": "El reclamo y el billete ya puestos, quietos: son lo que se compara.",
+   "si_se_quita": "Sin la cascada que pierde color no se ve «sin respaldo»; queda el término en una tira."
+  },
+  "s03.p4": {
+   "peso": "quieto",
+   "se_mueve": "Las hojas DEUDA PÚBLICA cubren los papeles; la flecha «SE PAGARÁ MÁS CARO» sale de la pila. Antes del silencio de 2,1 s (ep. 5:50–5:52) todo se detiene.",
+   "se_congela": "Todo el cuadro durante el silencio: nada se mueve, salvo la deriva lenta de cámara (excepción M7), que no se apaga.",
+   "si_se_quita": "Sin la quietud del silencio, el único silencio del episodio no tiene imagen: sonaría como un hueco."
+  },
+  "s03.p5": {
+   "peso": "solemne",
+   "se_mueve": "Vista del tramo 1820–1826 (cierre de parte, quieta) y un viaje 1825→1824 en la cola (2,4 s).",
+   "se_congela": "La vista del tramo: fotos con su marco, los sellos EXPULSADO y RECOMPENSADO y la pila; sin rótulos de flecha.",
+   "si_se_quita": "Sin la vista final no hay imagen que junte lo dicho (la pared de papelitos de la auditoría del 4-dic)."
+  },
+  "s04.p1": {
+   "peso": "pesado (ventana) · solemne (viaje)",
+   "se_mueve": "Entra a la foto «LONDRES · LA CITY, HACIA 1822» (pesado, 1,25 s) y vuelve al corcho; entran PAROISSIEN, GARCÍA y los ENVIADOS; viaje por el carril de arriba (2,4 s).",
+   "se_congela": "Las tres fichas de los enviados con su cargo, quietas.",
+   "si_se_quita": "Sin la ventana de Londres, la segunda pasada no se distingue de la primera (el carril de arriba)."
+  },
+  "s04.p2": {
+   "peso": "pesado",
+   "se_mueve": "Entra a la foto «EL BONO · LONDRES, 1822» (37 s dentro): el bono se arma por pasos en la calle de la City (100 prometidos, 6 % al año).",
+   "se_congela": "La definición «BONO = PAPEL DE DEUDA», quieta y dentro del cuadro.",
+   "si_se_quita": "Sin los pasos, «bono» es solo un término dicho; sin la definición quieta, no se retiene."
+  },
+  "s04.p3": {
+   "peso": "pesado",
+   "se_mueve": "En la misma ventana: 75 que llegan, 100 que se deben; la ficha de USURA entra.",
+   "se_congela": "Las dos cifras (75 y 100), lado a lado y quietas: es la comparación del episodio.",
+   "si_se_quita": "Sin las dos cifras juntas, el abuso queda dicho y no visto (es el mecanismo de la escena)."
+  },
+  "s04.p4": {
+   "peso": "pesado (caras) · ligero (humo)",
+   "se_mueve": "La ventana cierra antes del párrafo; Kinder y Paroissien cambian de cara (fundido de 0,15 s) y la flecha NEGOCIOS PRIVADOS los une; el gato se lleva la pluma del tintero y el cuervo lo mira (M3, escalón 1).",
+   "se_congela": "Las caras, sin deformarse (solo fundido); la flecha, una vez dibujada.",
+   "si_se_quita": "Sin el cambio de cara y la flecha, los negocios privados no se ven; sin M3 se pierde el respiro de 3,5 s (no hay otro alivio en s02–s04)."
+  },
+  "s04.p5": {
+   "peso": "pesado",
+   "se_mueve": "Tres planos de composición de 1,0 s (Congreso a la izquierda y Riva-Agüero a la derecha; el acusado y su acusador) y un respiro con tres escalones (Congreso, Riva-Agüero, La Fuente).",
+   "se_congela": "Los tres escalones, quietos, a la misma altura; La Fuente con medio marco (solo la mitad añil).",
+   "si_se_quita": "Sin los planos, el acusador y el acusado quedan cortados o lejos; se pierde la relación (quién acusa a quién)."
+  },
+  "s05.p1": {
+   "peso": "solemne",
+   "se_mueve": "Abre con un viaje 1823→1825 (2,4 s, sin anticipación); plano a CONTRATO25 con IMPAGO dentro; ROBERTSON entra (0,95 s).",
+   "se_congela": "El contrato y su comisión del 2 %, quietos.",
+   "si_se_quita": "Sin el viaje, el segundo préstamo no se ve como la segunda vez por el mismo carril."
+  },
+  "s05.p2": {
+   "peso": "pesado",
+   "se_mueve": "Entra a la foto «LA MITAD · LONDRES, 1825»: las cien monedas del gancho vuelven; la mitad se queda en Londres en tres montones (COMISIONES, GASTOS, INTERESES) y la otra cruza el riel (3 s sin voz); el gato ve irse la mitad y guarda su moneda (M4, escalón 2).",
+   "se_congela": "Los tres montones y la otra mitad, quietos para compararse; la ficha de oficiales, quieta (la referencia llega a 13 px).",
+   "si_se_quita": "Sin las monedas, «la mitad que vimos al principio» no tiene referente visible: es la imagen que paga el gancho."
+  },
+  "s05.p3": {
+   "peso": "pesado (ventana) · tenso (desplome)",
+   "se_mueve": "Entra a la foto «LA CITY DE LONDRES, 1825»: la bolsa se desploma (pico del tramo); al volver, al cuervo se le cae la galleta del pico (M5, escalón 2).",
+   "se_congela": "El número 30 sobre 100, quieto.",
+   "si_se_quita": "Sin el desplome visible, la caída a 30 queda como cifra; M5 baja medio segundo la tensión antes del respiro."
+  },
+  "s05.p4": {
+   "peso": "pesado",
+   "se_mueve": "La cámara va a SUELDOS y OLMEDO (0,95 s); las fichas de los diplomáticos entran.",
+   "se_congela": "La acusación (comisiones y tratos impropios), quieta mientras se lee.",
+   "si_se_quita": "Sin la ficha, los diplomáticos acreedores de su propio Estado quedan sin rostro ni cargo."
+  },
+  "s05.p5": {
+   "peso": "pesado",
+   "se_mueve": "Plano a DEUDA18 (1,4 s) y la barra BOLSA CERRADA corre sola de 1826 a 1849.",
+   "se_congela": "La deuda de 1,8 millones, quieta y de cerca; la barra, una vez dibujada.",
+   "si_se_quita": "Sin la barra no se ve que la bolsa estuvo cerrada veintitrés años (el dato es el largo)."
+  },
+  "s05.p6": {
+   "peso": "solemne",
+   "se_mueve": "En la pausa de 4 s y la cola de 5,6 s: viaje 1826→1849 (3,8 s) y vuelta a 1825 (4,2 s); la cámara deja ver el final del camino.",
+   "se_congela": "La pregunta de la segunda mitad, escrita y quieta mientras se dice.",
+   "si_se_quita": "Sin el viaje, la pregunta («¿con qué iba a pagar?») no tiene un camino por delante: se pierde el mapa que se paga en s07–s09."
+  },
+  "s06.p1": {
+   "peso": "pesado (ventana) · natural (mar y nubes)",
+   "se_mueve": "Entra a la foto «EL PACÍFICO · 1819-1825»: mar y nubes derivan, los barcos de guerra se mueven; la red del bote se lleva el pescado del gato (M6, escalón 2).",
+   "se_congela": "La tierra, el cónsul Ricketts con su cifra y la línea del tiempo; la cámara dentro, quieta.",
+   "si_se_quita": "Sin el mar vivo la ventana es una foto plana («tan plana que da miedo», M2) y no se ve la salida por mar."
+  },
+  "s06.p2": {
+   "peso": "pesado",
+   "se_mueve": "Entran uno tras otro la plata piña, la mano del comerciante y el barco; después un plano quieto de 1,3 s con los tres pasos.",
+   "se_congela": "Los tres pasos del contrabando (mina, comerciante, barco) y «EL IMPUESTO NO LLEGA», quietos: es el mecanismo.",
+   "si_se_quita": "Sin la secuencia por pasos no se ve por dónde el impuesto deja de llegar."
+  },
+  "s06.p3": {
+   "peso": "pesado · tenso (corte)",
+   "se_mueve": "Entra a la foto «DE AREQUIPA AL CALLAO · 1825» (la recua y el arriero caminan mientras la cámara está quieta) y un corte por coincidencia de forma (0,04 s): del cono del volcán a las velas de la fragata de noche; 6 s sin voz en el muelle, solo se mueve el bote.",
+   "se_congela": "El muelle de noche (6 s): se mueve solo el bote; las fichas de Witt y Gibbs, quietas.",
+   "si_se_quita": "Sin el corte por forma se pierde la única transición 5 del episodio; sin los 6 s de muelle, el contrabando no tiene su noche."
+  },
+  "s06.p4": {
+   "peso": "pesado · solemne",
+   "se_mueve": "La cámara va a PREFECTO, BARRERE, LF_MANOSO y FORTUNA (0,95 s cada uno); la exageración nivel 2 de La Fuente (lentes, cadena, reloj de oro) entra a los 97,7 s; viajes 1828→1823 y 1823→1828 (2,5 s cada uno) para «el mismo La Fuente»; la foto de La Fuente completa su mitad almagre con cambio de foco (transición 4).",
+   "se_congela": "El acusado y su acusador, legibles en un plano de 1,0 s; la fortuna con su cifra.",
+   "si_se_quita": "Sin el cambio de foco no se ve que son la misma persona; sin la exageración no se ve la fortuna del protector."
+  },
+  "s06.p5": {
+   "peso": "solemne",
+   "se_mueve": "Cierre de la escena: el plano abre al tramo y la cámara vuelve a 1828 (viaje de cola).",
+   "se_congela": "El cierre «la plata salía por mar, protegida por las autoridades» en un plano quieto.",
+   "si_se_quita": "Sin el cierre en plano, la idea final se lee como un montón de piezas (P7)."
+  },
+  "s07.p1": {
+   "peso": "solemne · tenso (piquero)",
+   "se_mueve": "Abre con un viaje 1828→1840 (2,4 s, sin anticipación); entra a la foto «ISLAS DE LA COSTA · EL GUANO»: aves cruzan (13–15 s), un piquero se clava (tenso, 2,2 s), el frasco del laboratorio cae.",
+   "se_congela": "La definición «GUANO = EXCREMENTO DE LAS AVES MARINAS», quieta a 950 px; el agua y las nubes viven, la cámara dentro de la ventana, quieta.",
+   "si_se_quita": "Sin las aves y el agua, las islas son un fondo muerto; sin la definición quieta, la palabra clave no se retiene."
+  },
+  "s07.p2": {
+   "peso": "solemne (viajes) · pesado (planos)",
+   "se_mueve": "Gamarra y Castilla cambian a «firma» (fundido de 0,15 s; Castilla 0,4 s después); entran CONTRATO40 y SOCIOS; viaje a Londres (1840→1824, 4,2 s), la ficha de Quirós se clava al llegar, viaje de vuelta (1824→1841, 4,2 s) y un plano que lo trae de vuelta a 1840 (1,0 s): es el arco de Quirós, la única pieza que cambia de carril; la ficha ERARIO40 («RECIBE 90 000 PESOS») entra con «noventa mil pesos».",
+   "se_congela": "Las caras de firma; el contrato («9 AÑOS», «90 000 PESOS») y la ficha de Quirós, quietos mientras se leen; todo lo demás, quieto durante los viajes.",
+   "si_se_quita": "Sin el arco no se ve que el socio de 1840 es el de Londres (el giro de la escena); es la escena clímax declarada."
+  },
+  "s07.p3": {
+   "peso": "tenso (corte seco)",
+   "se_mueve": "Pickett escribe y luego afirma (expresión en fundido); la ficha G50 sube en diagonal desde el erario; la sorpresa del gato sobre fondo ocre, 1,4 s, corte seco de ida y de vuelta (M7): la excepción de movimiento del episodio.",
+   "se_congela": "Al volver del corte el cuadro está igual que antes: la sorpresa no cambia nada del riel (ley 5: el final se entiende solo).",
+   "si_se_quita": "Sin la sorpresa se pierde la única exageración reservada (§4, principio 10); el dato de 50 % sigue en G50."
+  },
+  "s07.p4": {
+   "peso": "pesado",
+   "se_mueve": "El medallón de Quiroz entra por la izquierda con «SEGÚN QUIROZ: SOBORNOS A LAS MÁS ALTAS AUTORIDADES»; la cámara va a VIDAL y a FONSECA (0,95 s cada una); Quirós recibe la cadena chica y los lentes (nivel 1).",
+   "se_congela": "La cita del «mayor millonario de la república», quieta y legible a 17 caracteres por segundo; sin mascota.",
+   "si_se_quita": "Sin el medallón no hay atribución visible de la acusación; sin la quietud de la cita, no se lee."
+  },
+  "s07.p5": {
+   "peso": "solemne",
+   "se_mueve": "Plano «entonces» de 1,2 s (contrato, sociedad y antiguo socio, juntos); la carpeta cruza (1,0 s) y se abre el acta de Quirós (campos, sello SIN PENA REGISTRADA que queda en su foto).",
+   "se_congela": "El acta de Quirós y el cuadro de las tres piezas, quietos durante la pausa de 4,5 s.",
+   "si_se_quita": "Sin el plano junto, el cierre vuelve a ser fichas sueltas; sin el acta, Quirós no tiene sus tres respuestas."
+  },
+  "s08.p1": {
+   "peso": "solemne (viaje) · pesado (ventana)",
+   "se_mueve": "Viaje 1841→1842 (2,4 s) y entra a la foto «LA CONSIGNACIÓN DEL GUANO» (29 s dentro): el esquema del consignatario se acumula paso a paso (vende, cobra comisión, carga gastos, adelanta).",
+   "se_congela": "Cada paso del esquema ya dibujado, quieto; la cámara dentro de la ventana, quieta.",
+   "si_se_quita": "Sin la acumulación por pasos, el consignatario es un nombre y no un mecanismo."
+  },
+  "s08.p2": {
+   "peso": "pesado",
+   "se_mueve": "Todavía dentro de la ventana de la consignación: entra la cifra del interés (1 % al mes, 12 % al año) y las casas dispuestas a sobornar.",
+   "se_congela": "La cifra 12 % junto a la del préstamo de Londres, quietas: es la comparación.",
+   "si_se_quita": "Sin las dos tasas lado a lado, «el doble» queda dicho."
+  },
+  "s08.p3": {
+   "peso": "solemne · pesado",
+   "se_mueve": "Vuelve al corcho (solemne, 1,3 s) y la cámara va a GIBBS42 y SOBORNAR (0,95 s).",
+   "se_congela": "La casa Gibbs con su cargo, quieta.",
+   "si_se_quita": "Sin el plano, «la misma casa para la que Witt despachaba plata» no enlaza con s06."
+  },
+  "s08.p4": {
+   "peso": "pesado",
+   "se_mueve": "La cámara va a SOMB1 y luego a INCENT (0,95 s cada uno); un respiro de 1,0 s deja a Gibbs, sus dos sombreros y los pocos incentivos, quietos.",
+   "se_congela": "Los dos sombreros (llevar las cuentas y prestar), quietos y lado a lado.",
+   "si_se_quita": "Sin los dos sombreros juntos no se ve el conflicto de intereses."
+  },
+  "s08.p5": {
+   "peso": "pesado",
+   "se_mueve": "La cámara va a CLAY (1,0 s) y entra a la foto «LA CUENTA DE CLAY · 1848»: una sola barra de 100: 75 en moneda y 25 en papel que se encoge a 5; el cuervo entrega su moneda y recibe un papel (M8, escalón 2, 2,7 s).",
+   "se_congela": "La barra de 100 con sus tres tramos, una vez dibujada, quieta; el 5 final con énfasis discreto, sin contar desde cero.",
+   "si_se_quita": "Sin el encogimiento no se ve que 25 valen 5; sin la barra única no se comparan los tramos."
+  },
+  "s08.p6": {
+   "peso": "solemne",
+   "se_mueve": "Vista del tramo 1840–1848 (2,2 s, cierre de parte): contrato de 1840 y la barra de Gibbs, que sigue más allá.",
+   "se_congela": "La vista del tramo, quieta y sin rótulos de flecha.",
+   "si_se_quita": "Sin la vista del tramo, el cierre vuelve a ser fichas sueltas; no se ve que Gibbs sigue más allá de 1840."
+  },
+  "s09.p1": {
+   "peso": "solemne",
+   "se_mueve": "Viaje 1844→1849 (2,4 s); la cámara va a OSMA, BARREDA y ENCARGO (0,95 s).",
+   "se_congela": "Los dos comisionados con su cargo, quietos y a la misma altura.",
+   "si_se_quita": "Sin el viaje se pierde el salto de 1844 a 1849 por el riel."
+  },
+  "s09.p2": {
+   "peso": "pesado",
+   "se_mueve": "Entra a la foto «EL CANJE · LONDRES, 1849» (24 s dentro): los bonos viejos se cambian por bonos nuevos y se suman los intereses; la deuda llega a 3,6 millones.",
+   "se_congela": "La cifra de 3,6 millones junto a «lo prestado», quietas: «casi el doble».",
+   "si_se_quita": "Sin el canje visible, «casi el doble» no se ve."
+  },
+  "s09.p3": {
+   "peso": "pesado",
+   "se_mueve": "Planos de composición de 1,0 s: Osma con Gibbs, la cautela de Gibbs, Murrieta y la comisión centrada (esquema A); un respiro con los comisionados y su comisión; el gato se frota los ojos, se saca la chistera y la pisa y el cuervo se tapa la cara con un ala (M9, escalón 3).",
+   "se_congela": "La comisión pedida (medio por ciento) bajo sus dos comisionados; la cadena de la comisión, quieta tras dibujarse.",
+   "si_se_quita": "Sin la mano que pide la comisión no se ve «para ellos»; sin M9 se pierde el primer paso de la exageración total (pero compite con M7 y M10)."
+  },
+  "s09.p4": {
+   "peso": "pesado",
+   "se_mueve": "Viaje 1849→1821 (4,2 s) y entra a la foto «LA CUENTA · CUÁNTO COSTÓ LA CORRUPCIÓN»: las dos barras se dibujan sobre el riel, 41 % y 139 %, en sus años.",
+   "se_congela": "Las dos barras, una a cada lado de la costura, quietas: es lo que se compara.",
+   "si_se_quita": "Sin las dos barras en su año no se ve el salto de 41 % a 139 %."
+  },
+  "s09.p5": {
+   "peso": "solemne",
+   "se_mueve": "El recorrido de los sellos: viaje 1821→1826 (3,4 s); la cámara se detiene en el acta de Kinder y cae el sello SIN PENA REGISTRADA.",
+   "se_congela": "El sello, quieto una vez caído; las flechas de denuncia, quietas.",
+   "si_se_quita": "Sin el recorrido, los sellos son una pared de papelitos (P7); no se ve que van en orden de años."
+  },
+  "s09.p6": {
+   "peso": "solemne · pesado",
+   "se_mueve": "La Fuente (1831): PECULADO se explica de cerca y quieto (1,2 s); viaje 1831→1843 (2,6 s) y el segundo sello; sigue a 1849 (los comisionados); el gato cae tieso con la mandíbula por el suelo y el cuervo se la sube con el pico (M10, escalón 3).",
+   "se_congela": "El concepto PECULADO, quieto y de cerca; los sellos ya caídos.",
+   "si_se_quita": "Sin el recorrido no se ve el ascenso de La Fuente; sin M10 se pierde el remate del arco (pero compite con M7 como exageración)."
+  },
+  "s09.p7": {
+   "peso": "solemne",
+   "se_mueve": "Viaje 1849→1827 (4,0 s) y vuelta 1827→1849 (4,2 s): la cámara vuelve una sola vez, por La Mar; la coda del gato (M11) saca la moneda del gancho y la deja junto a la hacienda devuelta.",
+   "se_congela": "La hacienda devuelta y la pestaña CUIDÓ, quietas; la coda, en pose fija.",
+   "si_se_quita": "Sin el viaje no se ve que La Mar es la única excepción fuera de orden; sin la coda se pierde el círculo con el gancho (M11)."
+  },
+  "s09.p8": {
+   "peso": "solemne · pesado",
+   "se_mueve": "Planos a NORECON y ARREGLADO, RECL0 y LEY50; viaje 1849→1823 (4,2 s) de «el puente»; los papeles grises recuperan el color con la ley de 1850; la cámara abre al riel entero (1777–1849).",
+   "se_congela": "La pregunta del eco y su respuesta, quietas; la vista final del riel, quieta.",
+   "si_se_quita": "Sin el puente, «la otra pila» queda sin imagen; sin los papeles que recuperan color no se ve la ley de 1850."
+  },
+  "s09.p9": {
+   "peso": "pesado · natural (cruce)",
+   "se_mueve": "Cierre en negro: velo, PRÓXIMO · 1850, LA DEUDA DEFRAUDADA, la ley de 1850 que cae, RAMÓN CASTILLA, RECREACIÓN y ECHENIQUE RECIBIÓ 13 800 PESOS; el gato (en cuatro patas) y el cuervo cruzan por abajo arrastrando su bolsa de monedas (12,8 s) y salen del cuadro.",
+   "se_congela": "El título del próximo episodio y la pregunta, quietos; la ley, fija una vez caída.",
+   "si_se_quita": "Sin las mascotas que se llevan el dinero se pierde el cierre del arco (M12); sin el título quieto no hay anzuelo para el Ep. 3."
+  }
+ }
+}

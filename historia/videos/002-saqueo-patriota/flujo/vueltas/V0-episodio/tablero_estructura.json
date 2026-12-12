@@ -1,0 +1,311 @@
+{
+ "columna": "estructura",
+ "nota": "Silla Estructura, V0 de diagnóstico (2026-12-11). Intensidad 1–5: nivel de la fila; el de la escena es el de su beat principal (ver biblia_estructura.md). Solo hay un 5 (s07.p2). 'plano' sale de las tomas de cámara de escenas.json (tipo, escala y quietud mayor en la ventana del párrafo, ±1–2 s); sin ver cuadros. Skill: estructura-visual-motion — «Movimiento constante no equivale a progresión. Acelerar no construye ritmo.» (SKILL.md, «Brutal facts»).",
+ "filas": {
+  "s00.p1": {
+   "intensidad": 3,
+   "verbo": "presentar",
+   "plano": "corcho en el riel (detalle); 0 tomas de cámara, la mayor quietud 12 s"
+  },
+  "s00.p2": {
+   "intensidad": 3,
+   "verbo": "preguntar",
+   "plano": "viaje por el riel 1823→1821 (2.4 s) y luego corcho en el riel (medio); 2 tomas de cámara, la mayor quietud 1 s"
+  },
+  "s00.p3": {
+   "intensidad": 3,
+   "verbo": "contraponer",
+   "plano": "ventana: dentro de una foto viva (detalle); 1 tomas de cámara, la mayor quietud 10 s"
+  },
+  "s00.p4": {
+   "intensidad": 3,
+   "verbo": "sellar",
+   "plano": "viaje por el riel 1821→1825 (3.2 s) y luego viaje por el riel (medio); 2 tomas de cámara, la mayor quietud 4 s"
+  },
+  "s01.p1": {
+   "intensidad": 1,
+   "verbo": "enlazar",
+   "plano": "viaje por el riel 1825→1821 (3.3 s) y luego corcho en el riel (medio); 1 tomas de cámara, la mayor quietud 3 s"
+  },
+  "s01.p2": {
+   "intensidad": 1,
+   "verbo": "situar",
+   "plano": "ventana: dentro de una foto viva (detalle); 2 tomas de cámara, la mayor quietud 5 s"
+  },
+  "s01.p3": {
+   "intensidad": 1,
+   "verbo": "situar",
+   "plano": "viaje por el riel 1821→1819 (2.4 s) y luego corcho en el riel (general); 3 tomas de cámara, la mayor quietud 11 s"
+  },
+  "s01.p4": {
+   "intensidad": 1,
+   "verbo": "cargar",
+   "plano": "corcho en el riel (medio); 3 tomas de cámara, la mayor quietud 6 s"
+  },
+  "s01.p5": {
+   "intensidad": 1,
+   "verbo": "definir",
+   "plano": "viaje por el riel 1821→1822 (2.4 s) y luego corcho en el riel (general); 2 tomas de cámara, la mayor quietud 6 s"
+  },
+  "s01.p6": {
+   "intensidad": 1,
+   "verbo": "medir",
+   "plano": "viaje por el riel 1815→1821 (2.4 s) y luego viaje por el riel (general); 1 tomas de cámara, la mayor quietud 7 s"
+  },
+  "s01.p7": {
+   "intensidad": 1,
+   "verbo": "sumar",
+   "plano": "corcho en el riel (medio); 1 tomas de cámara, la mayor quietud 3 s"
+  },
+  "s01.p8": {
+   "intensidad": 1,
+   "verbo": "concluir",
+   "plano": "viaje por el riel 1823→1849 (4.2 s) y luego corcho en el riel (general); 3 tomas de cámara, la mayor quietud 7 s"
+  },
+  "s02.p1": {
+   "intensidad": 2,
+   "verbo": "plantear",
+   "plano": "viaje por el riel 1849→1821 (4.2 s) y luego corcho en el riel (general); 1 tomas de cámara, la mayor quietud 9 s"
+  },
+  "s02.p2": {
+   "intensidad": 3,
+   "verbo": "acusar",
+   "plano": "corcho en el riel (general); 4 tomas de cámara, la mayor quietud 9 s"
+  },
+  "s02.p3": {
+   "intensidad": 3,
+   "verbo": "explicar",
+   "plano": "corcho en el riel (medio); 2 tomas de cámara, la mayor quietud 5 s"
+  },
+  "s02.p4": {
+   "intensidad": 3,
+   "verbo": "mostrar",
+   "plano": "corcho en el riel (medio); 0 tomas de cámara, la mayor quietud 15 s"
+  },
+  "s02.p5": {
+   "intensidad": 2,
+   "verbo": "sumar",
+   "plano": "corcho en el riel (medio); 0 tomas de cámara, la mayor quietud 7 s"
+  },
+  "s02.p6": {
+   "intensidad": 3,
+   "verbo": "comparar",
+   "plano": "corcho en el riel (medio); 4 tomas de cámara, la mayor quietud 3 s"
+  },
+  "s02.p7": {
+   "intensidad": 3,
+   "verbo": "señalar",
+   "plano": "corcho en el riel (general); 2 tomas de cámara, la mayor quietud 4 s"
+  },
+  "s02.p8": {
+   "intensidad": 3,
+   "verbo": "nombrar",
+   "plano": "corcho en el riel (medio); 0 tomas de cámara, la mayor quietud 4 s"
+  },
+  "s03.p1": {
+   "intensidad": 3,
+   "verbo": "contrastar",
+   "plano": "viaje por el riel 1821→1824 (2.4 s) y luego corcho en el riel (medio); 1 tomas de cámara, la mayor quietud 6 s"
+  },
+  "s03.p2": {
+   "intensidad": 3,
+   "verbo": "repetir",
+   "plano": "ventana: dentro de una foto viva (detalle); 3 tomas de cámara, la mayor quietud 13 s"
+  },
+  "s03.p3": {
+   "intensidad": 4,
+   "verbo": "acumular",
+   "plano": "corcho en el riel (medio); 4 tomas de cámara, la mayor quietud 6 s"
+  },
+  "s03.p4": {
+   "intensidad": 4,
+   "verbo": "pesar",
+   "plano": "corcho en el riel (medio); 2 tomas de cámara, la mayor quietud 3 s"
+  },
+  "s03.p5": {
+   "intensidad": 3,
+   "verbo": "concluir",
+   "plano": "corcho en el riel (medio); 0 tomas de cámara, la mayor quietud 6 s"
+  },
+  "s04.p1": {
+   "intensidad": 1,
+   "verbo": "volver",
+   "plano": "viaje por el riel 1823→1823 (2.4 s) y luego corcho en el riel (medio); 4 tomas de cámara, la mayor quietud 6 s"
+  },
+  "s04.p2": {
+   "intensidad": 2,
+   "verbo": "definir",
+   "plano": "ventana: dentro de una foto viva (detalle); 1 tomas de cámara, la mayor quietud 10 s"
+  },
+  "s04.p3": {
+   "intensidad": 2,
+   "verbo": "revelar",
+   "plano": "ventana: dentro de una foto viva (detalle); 0 tomas de cámara, la mayor quietud 22 s"
+  },
+  "s04.p4": {
+   "intensidad": 2,
+   "verbo": "señalar",
+   "plano": "corcho en el riel (general); 2 tomas de cámara, la mayor quietud 3 s"
+  },
+  "s04.p5": {
+   "intensidad": 2,
+   "verbo": "acusar",
+   "plano": "corcho en el riel (medio); 3 tomas de cámara, la mayor quietud 13 s"
+  },
+  "s05.p1": {
+   "intensidad": 3,
+   "verbo": "anunciar",
+   "plano": "viaje por el riel 1823→1825 (2.4 s) y luego corcho en el riel (medio); 3 tomas de cámara, la mayor quietud 6 s"
+  },
+  "s05.p2": {
+   "intensidad": 4,
+   "verbo": "devolver el gancho",
+   "plano": "ventana: dentro de una foto viva (detalle); 2 tomas de cámara, la mayor quietud 10 s"
+  },
+  "s05.p3": {
+   "intensidad": 4,
+   "verbo": "derrumbar",
+   "plano": "ventana: dentro de una foto viva (detalle); 2 tomas de cámara, la mayor quietud 6 s"
+  },
+  "s05.p4": {
+   "intensidad": 3,
+   "verbo": "señalar",
+   "plano": "corcho en el riel (medio); 1 tomas de cámara, la mayor quietud 9 s"
+  },
+  "s05.p5": {
+   "intensidad": 3,
+   "verbo": "cerrar",
+   "plano": "viaje por el riel 1826→1849 (3.8 s) y luego corcho en el riel (medio); 4 tomas de cámara, la mayor quietud 4 s"
+  },
+  "s05.p6": {
+   "intensidad": 4,
+   "verbo": "preguntar",
+   "plano": "viaje por el riel (general); 0 tomas de cámara, la mayor quietud 4 s"
+  },
+  "s06.p1": {
+   "intensidad": 2,
+   "verbo": "desviar",
+   "plano": "corcho en el riel (medio); 3 tomas de cámara, la mayor quietud 10 s"
+  },
+  "s06.p2": {
+   "intensidad": 2,
+   "verbo": "explicar",
+   "plano": "corcho en el riel (medio); 4 tomas de cámara, la mayor quietud 6 s"
+  },
+  "s06.p3": {
+   "intensidad": 2,
+   "verbo": "mostrar",
+   "plano": "corcho en el riel (medio); 4 tomas de cámara, la mayor quietud 7 s"
+  },
+  "s06.p4": {
+   "intensidad": 3,
+   "verbo": "revelar",
+   "plano": "viaje por el riel 1828→1823 (2.5 s) y luego corcho en el riel (medio); 6 tomas de cámara, la mayor quietud 4 s"
+  },
+  "s06.p5": {
+   "intensidad": 2,
+   "verbo": "concluir",
+   "plano": "viaje por el riel 1823→1828 (2.5 s) y luego viaje por el riel (medio); 1 tomas de cámara, la mayor quietud 3 s"
+  },
+  "s07.p1": {
+   "intensidad": 3,
+   "verbo": "anunciar",
+   "plano": "viaje por el riel 1828→1840 (2.4 s) y luego ventana: dentro de una foto viva (detalle); 2 tomas de cámara, la mayor quietud 10 s"
+  },
+  "s07.p2": {
+   "intensidad": 5,
+   "verbo": "revelar",
+   "plano": "viaje por el riel 1840→1824 (4.2 s) y luego corcho en el riel (medio); 7 tomas de cámara, la mayor quietud 11 s"
+  },
+  "s07.p3": {
+   "intensidad": 4,
+   "verbo": "sorprender",
+   "plano": "corcho en el riel (medio); 1 tomas de cámara, la mayor quietud 5 s"
+  },
+  "s07.p4": {
+   "intensidad": 3,
+   "verbo": "señalar",
+   "plano": "corcho en el riel (medio); 3 tomas de cámara, la mayor quietud 6 s"
+  },
+  "s07.p5": {
+   "intensidad": 4,
+   "verbo": "concluir",
+   "plano": "corcho en el riel (medio); 1 tomas de cámara, la mayor quietud 7 s"
+  },
+  "s08.p1": {
+   "intensidad": 2,
+   "verbo": "plantear",
+   "plano": "viaje por el riel 1841→1842 (2.4 s) y luego ventana: dentro de una foto viva (detalle); 2 tomas de cámara, la mayor quietud 12 s"
+  },
+  "s08.p2": {
+   "intensidad": 2,
+   "verbo": "medir",
+   "plano": "ventana: dentro de una foto viva (detalle); 1 tomas de cámara, la mayor quietud 13 s"
+  },
+  "s08.p3": {
+   "intensidad": 1,
+   "verbo": "situar",
+   "plano": "corcho en el riel (medio); 1 tomas de cámara, la mayor quietud 5 s"
+  },
+  "s08.p4": {
+   "intensidad": 2,
+   "verbo": "acusar",
+   "plano": "corcho en el riel (medio); 2 tomas de cámara, la mayor quietud 7 s"
+  },
+  "s08.p5": {
+   "intensidad": 2,
+   "verbo": "transformar",
+   "plano": "ventana: dentro de una foto viva (detalle); 2 tomas de cámara, la mayor quietud 15 s"
+  },
+  "s08.p6": {
+   "intensidad": 2,
+   "verbo": "concluir",
+   "plano": "corcho en el riel (medio); 1 tomas de cámara, la mayor quietud 6 s"
+  },
+  "s09.p1": {
+   "intensidad": 3,
+   "verbo": "plantear",
+   "plano": "viaje por el riel 1844→1849 (2.4 s) y luego corcho en el riel (medio); 2 tomas de cámara, la mayor quietud 5 s"
+  },
+  "s09.p2": {
+   "intensidad": 3,
+   "verbo": "transformar",
+   "plano": "ventana: dentro de una foto viva (detalle); 1 tomas de cámara, la mayor quietud 21 s"
+  },
+  "s09.p3": {
+   "intensidad": 3,
+   "verbo": "señalar",
+   "plano": "corcho en el riel (medio); 5 tomas de cámara, la mayor quietud 9 s"
+  },
+  "s09.p4": {
+   "intensidad": 3,
+   "verbo": "comparar",
+   "plano": "ventana: dentro de una foto viva (detalle); 1 tomas de cámara, la mayor quietud 19 s"
+  },
+  "s09.p5": {
+   "intensidad": 3,
+   "verbo": "preguntar",
+   "plano": "viaje por el riel 1821→1826 (3.4 s) y luego corcho en el riel (medio); 2 tomas de cámara, la mayor quietud 7 s"
+  },
+  "s09.p6": {
+   "intensidad": 4,
+   "verbo": "ascender",
+   "plano": "viaje por el riel 1831→1843 (2.6 s) y luego viaje por el riel (medio); 5 tomas de cámara, la mayor quietud 6 s"
+  },
+  "s09.p7": {
+   "intensidad": 2,
+   "verbo": "exceptuar",
+   "plano": "viaje por el riel 1849→1827 (4.0 s) y luego corcho en el riel (general); 1 tomas de cámara, la mayor quietud 6 s"
+  },
+  "s09.p8": {
+   "intensidad": 3,
+   "verbo": "concluir",
+   "plano": "viaje por el riel 1827→1849 (4.2 s) y luego corcho en el riel (medio); 5 tomas de cámara, la mayor quietud 9 s"
+  },
+  "s09.p9": {
+   "intensidad": 1,
+   "verbo": "cerrar",
+   "plano": "corcho en el riel (general); 0 tomas de cámara, la mayor quietud 3 s"
+  }
+ }
+}

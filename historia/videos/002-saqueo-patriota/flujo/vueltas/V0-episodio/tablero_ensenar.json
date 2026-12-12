@@ -1,0 +1,311 @@
+{
+ "columna": "ensenar",
+ "nota": "Columna Enseñar de la V0 del Ep. 2 (escribe: silla Enseñar, 2026-12-11). se_entiende = lo que el espectador debe poder decir al terminar el párrafo; concepto = qué se presenta (PRESENTA), qué se usa antes de presentarse (USA ANTES DE PRESENTAR) y los hallazgos Hnn definidos en notas_ensenar.md; senal = lo que, en la voz o en la pantalla (según guion-v7.md «Imagen y aire» y animatic_escenas.py leídos, sin ver cuadros), lleva la idea.",
+ "filas": {
+  "s00.p1": {
+   "se_entiende": "Un país todavía en guerra firma en Londres su primer préstamo extranjero: promete devolver 100 libras y recibe 75.",
+   "concepto": "PRESENTA: préstamo extranjero; la cifra 75 de 100 (el porqué llega en s04.p3 y s05.p2). USA sin definir: «préstamo», «libras». Hallazgo H08 (el 75 es el precio de emisión del bono y nadie lo dice aún).",
+   "senal": "Mapa con Londres encendida y Lima apagada; contrato de 1822 y £1 200 000 solo en pantalla; cien monedas salen por la ruta del mar y llegan 75; rótulo «SE COMPROMETE A DEVOLVER: 100 · RECIBE: 75»; 1,2 s sin voz."
+  },
+  "s00.p2": {
+   "se_entiende": "La pregunta del episodio: cuán endeudado nace un país recién independizado.",
+   "concepto": "PRESENTA: la pregunta central («endeudado»). Se paga en s09.p8 (eco). Hallazgo H02 (la respuesta de s09.p8 no devuelve la cifra de adentro).",
+   "senal": "Ficha de la pregunta clavada entre las dos ciudades con «endeudado» (±0,5 s); 1 s sin voz."
+  },
+  "s00.p3": {
+   "se_entiende": "Dentro del país, el nuevo gobierno se quedaba con las haciendas de los fieles a España, y Quiroz dice que los jefes patriotas abusaron de eso.",
+   "concepto": "USA ANTES DE PRESENTAR: «expropiación» (se llamará «secuestro» en s02.p3, H16), «crédito» (s01.p6 / s03.p3), «Quiroz» (nunca se presenta como historiador, H15), «adentro» como lugar (pasa a ser tipo de deuda en s01.p5, H01), «fieles a España» = «realistas» (s02.p3).",
+   "senal": "Lima se enciende; una hacienda recibe un lacre («CONFISCADA» en la pieza; en s02 el mismo hecho se rotula «SECUESTRADA»); cita «EN NOMBRE DE LA CAUSA PATRIOTA» · Q, P. 130; 1,2 s sin voz."
+  },
+  "s00.p4": {
+   "se_entiende": "Afuera, de los dos préstamos juntos llegó solo la mitad, y en 1826 el Perú dejó de pagar.",
+   "concepto": "USA: «la mitad» (de los dos préstamos; no se concilia con el 75 de s00.p1, H09), «afuera» como lugar (H01). PRESENTA «dejó de pagar» = impago (término fijo; la voz nunca dice «impago»).",
+   "senal": "Ficha «1822 + 1825: LLEGA LA MITAD · DE LOS DOS PRÉSTAMOS»; sello IMPAGO · 1826 sobre la ruta; el mapa se pliega y se clava en el riel; 3,5 s sin voz (M1, el gato)."
+  },
+  "s01.p1": {
+   "se_entiende": "El contrato de Londres tiene una historia que empieza dos años antes.",
+   "concepto": "Puente narrativo: vuelta atrás de 1822 a 1820. Sin concepto nuevo.",
+   "senal": "La cámara retrocede por el riel de 1822 a 1820 (peso pesado); el movimiento guía anuncia el retroceso."
+  },
+  "s01.p2": {
+   "se_entiende": "En 1820 San Martín llegó con un ejército para acabar con el virreinato, el Perú gobernado por un virrey en nombre de la Corona.",
+   "concepto": "PRESENTA: virreinato («el Perú gobernado por un virrey, en nombre de la Corona española»); virrey. USA: Corona (se repite en s04.p3).",
+   "senal": "Barco de la expedición y foto de San Martín en 1820; tira «VIRREINATO = TERRITORIO QUE GOBIERNA UN VIRREY EN NOMBRE DE LA CORONA» (definición queda a la vista hasta 2:55 según la auditoría de carteles: «lo viejo no se va»)."
+  },
+  "s01.p3": {
+   "se_entiende": "Cae el virrey Pezuela (1821), San Martín proclama la independencia, pero la guerra dura hasta fines de 1824.",
+   "concepto": "USA: virrey, independencia (ya conocida). Cuatro nombres y cuatro fechas en 22 s (carga alta: Pezuela, La Serna, San Martín, 1821, 1824).",
+   "senal": "Foto de Pezuela (del Ep. 1), La Serna con flecha «LO DEPONE, 1821», marca «28 DE JULIO DE 1821 · SE PROCLAMA LA INDEPENDENCIA», barra «LA GUERRA · 1820–1824» que se dibuja mientras suena «duró hasta fines…»."
+  },
+  "s01.p4": {
+   "se_entiende": "Una guerra hay que pagarla y la caja del Estado ya estaba vacía, porque el virreinato les había sacado préstamos a los comerciantes ricos de Lima.",
+   "concepto": "PRESENTA: erario («la caja del Estado, el erario»); préstamo forzoso («unos voluntarios, otros a la fuerza»). Término «comerciantes ricos de Lima»: en s02.p2 cambia a «élite comercial» y en s03.p3 a «comerciante» (H16). Escribano v5 #1 aplicado: «Corona»/«virreinato» en lugar de «el rey».",
+   "senal": "Ficha «EL ERARIO · LA CAJA DEL ESTADO» a máquina en el borde del riel; el papel del riel se ve gastado entre 1816 y 1821; flecha de despojo «PRÉSTAMOS DE GUERRA · DEL VIRREINATO» (primera flecha del episodio)."
+  },
+  "s01.p5": {
+   "se_entiende": "Nacen dos deudas: la de adentro, con la propia gente, y la de afuera, con acreedores extranjeros como el préstamo de Londres.",
+   "concepto": "PRESENTA: deuda de adentro (interna) y deuda de afuera (externa); acreedor. «De ahí salen» (H14) afirma una causa que el libro no da. «Adentro/afuera» ya sonaron como lugares en s00.p3–p4 (H01). La voz nunca dice «interna/externa».",
+   "senal": "Los dos carriles reciben su nombre con la voz: «ADENTRO · EL PERÚ — LA DEUDA CON LA PROPIA GENTE DEL PAÍS» (abajo) y «AFUERA · LONDRES — LA DEUDA CON ACREEDORES EXTRANJEROS» (arriba); tira «ACREEDOR = AQUEL A QUIEN SE LE DEBE»."
+  },
+  "s01.p6": {
+   "se_entiende": "La colonia dejó más de 14 millones de pesos de deuda, y era legítima: se debía de verdad.",
+   "concepto": "USA: «crédito público de la colonia» (recuerdo del Ep. 1, sin definir de nuevo salvo «préstamos con interés que la élite le hacía al tesoro»); «interés» (primer uso, sin definir, H07); PRESENTA «legítima». Quiroz entra como autoridad sin presentación (H15). Primer contenido de «adentro»: la colonial; vuelve a aparecer solo como «la deuda de adentro» (H01, H02).",
+   "senal": "Pagaré del crédito público 1777–1815; medallón de Quiroz fuera del riel; legajo «MÁS DE 14 MILLONES DE PESOS · DEUDA COLONIAL QUE HEREDA EL PERÚ»."
+  },
+  "s01.p7": {
+   "se_entiende": "Los primeros años de la república sumaron otros 7 millones de pesos en reclamos sin pagar.",
+   "concepto": "USA ANTES DE PRESENTAR: «reclamos» (se define en s03.p3). Segundo contenido de «adentro» (H03, H01).",
+   "senal": "Cuatro papeles «OTROS RECLAMOS SIN PAGAR · + UNOS 7 MILLONES DE PESOS» cuelgan del carril de abajo; 2 s sin voz."
+  },
+  "s01.p8": {
+   "se_entiende": "El país nació con dos deudas, y las vamos a seguir hasta 1849, anotando lo que se llevó cada uno y qué le pasó.",
+   "concepto": "SENAL DE ESTRUCTURA: «entonces» de la sección y plan del episodio (primero adentro, luego afuera, luego por mar). «Año por año» no es cierto (se pasa de largo 1827–1839, Escribano #28). Falta nombrar la tercera pasada (por mar).",
+   "senal": "La cámara se abre al riel completo (1777–1850), casi vacío a la derecha de 1822; única vez que se ve todo el camino antes de recorrerlo; 5 s sin voz. Es la imagen que junta lo dicho."
+  },
+  "s02.p1": {
+   "se_entiende": "Los jefes tomaron lo que había y de cada uno se preguntan tres cosas: qué hizo, cuánto se llevó, qué le pasó.",
+   "concepto": "PRESENTA: las tres preguntas (A4-2 de la auditoría de nivel, ya aplicada en v7b). Son el criterio de lectura de todas las actas y sellos de s02–s09.",
+   "senal": "Pantalla negra con «¿QUÉ HIZO?», «¿CUÁNTO DINERO SE LLEVÓ?», «¿QUÉ LE PASÓ?» (PREGUNTAS_EXPEDIENTE, texto fijo en el animatic). Las actas posteriores deben abrirse con los tres campos (A4-1 sigue abierto: Imagen/Pantalla)."
+  },
+  "s02.p2": {
+   "se_entiende": "San Martín y Monteagudo expropiaron a la élite comercial de Lima; Monteagudo mandó sacar los tesoros de las iglesias y fue expulsado en 1822.",
+   "concepto": "USA: «expropiaron» (H16), «élite comercial» (era «comerciantes ricos»). Cuatro nombres/fechas nuevos en 20 s.",
+   "senal": "Acta de Monteagudo (celda aparte, se llena con la voz) con sello «EXPULSADO · 1822»; folleto de los peruanos indignados."
+  },
+  "s02.p3": {
+   "se_entiende": "El método se llamaba secuestro: el Estado se quedaba con las haciendas y casas de los realistas, valoradas en unos 2 millones de pesos.",
+   "concepto": "PRESENTA: secuestro (dos sentidos en el castellano de hoy: privar de libertad / embargo estatal; se desambigua en la misma frase, H19), realistas («los españoles y criollos fieles a España»).",
+   "senal": "Cinco propiedades entran una por una con lacre «SECUESTRADA»; tira «SECUESTRO = EL ESTADO EMBARGA LOS BIENES DE UN ENEMIGO Y SE QUEDA CON ELLOS · JUZGADO DE SECUESTROS»; «REALISTAS = FIELES A ESPAÑA · Q, P. 131»; «SECUESTRADAS: ≈ 2 MILLONES DE PESOS»."
+  },
+  "s02.p4": {
+   "se_entiende": "Las haciendas no se pudieron vender porque el secuestro espantó la inversión, así que no llenaron la caja y casi todas terminaron como premio para oficiales.",
+   "concepto": "USA: «caja» (= erario, s01.p4), «recompensa»/«premio» (primer sentido, H18). Eslabón causal SOLO EN LA VOZ: secuestro → cae la inversión → no se pueden vender (H20).",
+   "senal": "Letrero «SE VENDE» cuelga de las cinco y ninguna se mueve; flecha punteada «CASI NADA A LA CAJA»; las cinco viajan en arco a «HACIENDAS COMO PREMIO». La caída de la inversión no tiene pieza."
+  },
+  "s02.p5": {
+   "se_entiende": "Cuenta final del secuestro: el dueño perdió, el Estado casi no cobró y la tierra terminó en manos de un oficial.",
+   "concepto": "SENAL DE ESTRUCTURA: el «entonces» del mecanismo, en una frase de tres sujetos (dueño, Estado, oficial). Modelo del párrafo que cierra con la idea a la vista.",
+   "senal": "Tira en fila «TOMAR · NO VENDER · PREMIAR»; los tres pasos quedan acumulados; 3 s sin voz."
+  },
+  "s02.p6": {
+   "se_entiende": "Antes el premio era lo que se llevaba el virrey; ahora el premio era una hacienda; entre los premiados estuvo Echenique.",
+   "concepto": "USA: «premio» en dos sentidos seguidos (el del virrey, del Ep. 1; la hacienda) y «oficiales premiados»; en s09.p3 aparece un tercero (H18). «El episodio anterior» supone haber visto el Ep. 1. Echenique se siembra sin dato (Escribano: baja).",
+   "senal": "Hilo crudo «premio del virrey» desde el Ep. 1; foto de Echenique con marco almagre; sin mascotas (iglesias, realistas)."
+  },
+  "s02.p7": {
+   "se_entiende": "Cochrane, jefe de la flota, se llevó la plata que San Martín había juntado porque no le habían pagado.",
+   "concepto": "Sin concepto nuevo. Cochrane/almirante/flota: nombre y cargo en una frase. Escribano A2-11: falta página para «se cobró por su cuenta».",
+   "senal": "Fragata chilena y barras de plata «RESERVAS DE PLATA EN BARRAS» que suben al barco; flecha «SE COBRA EN PLATA»; la marca del riel queda vacía con el contorno; 3 s sin voz."
+  },
+  "s02.p8": {
+   "se_entiende": "Quiroz le puso nombre a todo esto: saqueo patriota.",
+   "concepto": "PRESENTA: la palabra del episodio («saqueo patriota»), a pantalla completa y quieta, 2,5 s tras la voz. Es la etiqueta que agrupa secuestro, premios, billetes y préstamos de la sección.",
+   "senal": "Palabra clave a pantalla completa (excepción declarada: texto-repite-voz); imagen que junta lo dicho al cierre de s02."
+  },
+  "s03.p1": {
+   "se_entiende": "Un cónsul de EE. UU. llamó invasores, en 1824, a los que venían a proclamar la libertad.",
+   "concepto": "Sin concepto. Gancho de contraste de s03 (los libertadores vistos desde fuera). «Invasores» no se explica ni se conecta con la cadena.",
+   "senal": "Sin dato: ver tira y cita en animatic. Pausa de 3 s tras la frase."
+  },
+  "s03.p2": {
+   "se_entiende": "Bolívar siguió el mismo camino: confiscó bienes del Callao, tomó la plata de las iglesias y el Congreso lo premió con más de un millón de pesos en 1826.",
+   "concepto": "USA: «confiscó» (tercer verbo para lo mismo: expropiar/secuestrar/confiscar, H16), «ejército realista», «recompensó» (premio, H18). Tramo de 29,0 s de voz seguida sin pausa ≥ 1 s (H21).",
+   "senal": "Acta de Bolívar (QUÉ HIZO / LO QUE SIGUIÓ: «PREMIO: +1 MILLÓN», sin unidad: Escribano §2 caso 10); marcas «1822 SAN MARTÍN DEJA EL PERÚ» y «1823 LLEGA BOLÍVAR» sin voz."
+  },
+  "s03.p3": {
+   "se_entiende": "A los que perdieron algo les quedó un reclamo contra el Estado, a veces un billete que no se pagó; el Estado emitió más billetes sin respaldo y perdió el crédito dentro del país.",
+   "concepto": "PRESENTA: reclamo (dos escenas después de usarlo, H03), billete del gobierno, «sin respaldo» (solo en pantalla), crédito («ya nadie quería prestarle»). «El comerciante obligado a prestar» no dice de qué gobierno (Escribano #7). ESLABÓN CLAVE de la cadena: aquí «lo tomado» pasa a ser deuda.",
+   "senal": "De cada cosa tomada sale un papel «RECLAMO» con chinche; uno se vuelve billete «VALE POR… · EL ESTADO PAGARÁ»; los billetes se multiplican en cascada y pierden color; tira «SIN RESPALDO = NO HAY CON QUÉ PAGARLO»; la mano de un comerciante cierra su cofre."
+  },
+  "s03.p4": {
+   "se_entiende": "Quiroz ve ahí la primera vez que el saqueo se tapó con deuda pública, y esa deuda la terminaría pagando la gente común, y más cara.",
+   "concepto": "PRESENTA: «deuda pública» (sin definir y distinta de «deuda de adentro», H11); «más cara» sin mecanismo (H12: causa que se promete para el Ep. 3). Silencio deliberado de 2 s.",
+   "senal": "Hojas «DEUDA PÚBLICA» cubren los papeles de lo tomado; [SILENCIO 2s] con todo quieto; flecha larga «SE PAGARÁ MÁS CARO» que sale del cuadro y llega a 1850 en s09 (flecha causal sin evidencia en este episodio)."
+  },
+  "s03.p5": {
+   "se_entiende": "Lo que se tomó en nombre de la patria no desapareció: se volvió deuda.",
+   "concepto": "SENAL DE ESTRUCTURA: el «entonces» de s02–s03 y eslabón 2 de la cadena. Respuesta parcial a la pregunta central (la deuda de adentro).",
+   "senal": "Pieza «respuesta-se-volvió-deuda» fuera del riel; vista del tramo 1820–1826 por el carril de adentro (fotos, sellos EXPULSADO y RECOMPENSADO, la pila), 5 s de cola sin rótulos de flecha."
+  },
+  "s04.p1": {
+   "se_entiende": "Sin crédito adentro hay que pedir afuera: volvemos a 1822, a Londres; dos amigos de San Martín negocian y el contratista es el banquero Kinder.",
+   "concepto": "USA: «adentro/afuera» ya como deudas; «contratista» (rol sin definir, y con otro sentido de uso común, H05); «enviados» (primer nombre para quienes negocian por el Perú, H05). Eslabón causal con voz y movimiento de cámara.",
+   "senal": "La cámara retrocede por el riel de 1826 a 1822 y sube al carril «AFUERA · LONDRES»; panorama de la City 1820s; fotos de García del Río y Paroissien; acta de Kinder."
+  },
+  "s04.p2": {
+   "se_entiende": "Un bono es un papel de deuda que se compra y se vende; su precio se cuenta sobre cien; quien lo compraba le prestaba al Perú, que prometía devolver cien con 6 % al año.",
+   "concepto": "PRESENTA: bono (definición dicha), precio sobre cien, interés (sin definir: «6 % al año», H07). El 75 es el precio de emisión, pero la voz no lo completa (H08).",
+   "senal": "Pizarra con un bono «£100»; mano con chistera entrega monedas y recibe el bono; «DEBE: 100» e «INTERÉS: 6 % AL AÑO · 30 AÑOS»; etiqueta «BONO = PAPEL DE DEUDA»; «PRECIO: __ DE CADA 100» queda en blanco hasta s05."
+  },
+  "s04.p3": {
+   "se_entiende": "Por cada bono de cien, al Perú le llegaban 75 pero debía las cien al 6 %; un abogado británico lo llamó nulo en la práctica, por usura: interés excesivo.",
+   "concepto": "PRESENTA: usura (definida dos veces: voz y tira). «Nulo» sin definir. Falta el puente 75 → interés excesivo: el 6 % sobre 100 equivale a 8 % sobre lo recibido, cuenta nuestra [INF] que NO va en la voz (H22). Eslabón 3 de la cadena.",
+   "senal": "Dos barras con la misma base, «LO QUE DEBE: 100» y «LO QUE RECIBE: 75», las 25 en rojo apagado; «6 % AL AÑO» queda colgado de la barra de cien; 2 s sin voz; silueta del abogado; «VIRTUALMENTE NULO POR MOTIVO DE USURA · Q, P. 138»; tira «USURA = INTERÉS EXCESIVO EN UN PRÉSTAMO»."
+  },
+  "s04.p4": {
+   "se_entiende": "El que negociaba por el Perú hacía negocios privados con el mismo banquero con quien negociaba.",
+   "concepto": "PRESENTA (por ejemplo, sin nombrarlo): conflicto de intereses = «negocios privados… impropios e incompatibles con su misión» (Quiroz). Término que vuelve en s05.p4 («tratos impropios») y s07.p4.",
+   "senal": "Flecha doble «NEGOCIOS PRIVADOS» entre Paroissien y la silueta de Kinder; dos puros; apretón de manos; M3 (el gato y la pluma)."
+  },
+  "s04.p5": {
+   "se_entiende": "El Congreso aprobó el préstamo en 1823; acusaron a Riva-Agüero de querer 100 000 pesos y tierras del préstamo; uno de los acusadores fue La Fuente, que antes lo había depuesto.",
+   "concepto": "USA: «depuesto» (Escribano #8: dos «depuso» en el episodio); acusación sin respaldo del autor (marco rayado «ACUSADO»). Seis nombres/cifras en 25 s.",
+   "senal": "Riva-Agüero y el Congreso en 1823 (carril de adentro); flecha de la acusación con «?»; La Fuente con medio marco añil y expresión de acusador; 4 s sin voz."
+  },
+  "s05.p1": {
+   "se_entiende": "En enero de 1825 se firmó un segundo préstamo con Kinder; el agente del Perú, Robertson, cobraba 2 % de comisión.",
+   "concepto": "USA ANTES DE PRESENTAR: «comisión» (primer uso, sin definir, sentido legítimo de pago al agente, H06); «contrató» como «firmó» (ambiguo con «contratar» = emplear, H05); «agente» (segundo nombre para el representante del Perú, H05).",
+   "senal": "Contrato del segundo préstamo con 'IMPAGO' dentro de la zona segura; flecha «COMISIÓN: 2 %» de Robertson (sin utilería: lo que se le reprocha lo dicen Olmedo y Paredes)."
+  },
+  "s05.p2": {
+   "se_entiende": "De lo prestado llegó la mitad: la otra mitad se fue en comisiones, gastos e intereses cobrados de entrada; y lo poco que llegó se malgastó en pagos a oficiales de Bolívar.",
+   "concepto": "PRESENTA (sin definir en la voz): «intereses cobrados de entrada» (tercer sentido de «interés», H07); «comisión» pasa al sentido de costo del préstamo (H06). Conflicto de causas: «Kinder no entregó el dinero» y «la otra mitad se fue en…» (H09). Eslabón 4.",
+   "senal": "Cincuenta monedas se quedan en Londres en tres montones «COMISIONES», «GASTOS», «INTERESES COBRADOS DE ENTRADA» (cuatro rótulos a la vez, Escribano #20) y debajo, sin voz, «INTERESES QUE SE DESCUENTAN DEL PRÉSTAMO ANTES DE ENTREGARLO»; las otras cincuenta cruzan el riel; M4."
+  },
+  "s05.p3": {
+   "se_entiende": "A fines de 1825 se desplomó la bolsa de Londres y en 1826 el Perú dejó de pagar; los bonos llegaron a valer 30 por cada cien.",
+   "concepto": "PRESENTA: precio de mercado del bono (30 sobre 100; segundo «precio» del bono tras el 75 de emisión, H08). USA «bolsa» como lugar donde se negocian los bonos (H04: en s05.p5 «bolsa» significa el crédito).",
+   "senal": "Lista impresa de precios con la línea del bono peruano que cae; corte rojo en el carril de afuera en 1826; «EL PRECIO DEL BONO PERUANO»; M5 (la galleta que se cae)."
+  },
+  "s05.p4": {
+   "se_entiende": "Los diplomáticos peruanos, sin sueldo, terminaron siendo acreedores de su propio Estado y, según Quiroz, se enriquecieron con comisiones y tratos impropios.",
+   "concepto": "USA: «diplomáticos» (tercer nombre de los representantes, H05), «acreedores» (de s01.p5), «comisiones» (sentido ilícito, H06), «tratos impropios» (de s04.p4).",
+   "senal": "Tira «SIN SUELDO: ACREEDORES DE SU PROPIO ESTADO»; nota de Iturregui; «SEGÚN QUIROZ: SE ENRIQUECEN CON COMISIONES Y TRATOS IMPROPIOS · Q, P. 140»."
+  },
+  "s05.p5": {
+   "se_entiende": "Quedó en Londres una deuda de cerca de 1,8 millones de libras, y la bolsa no volvió a abrirse para el Perú hasta fines de los años cuarenta.",
+   "concepto": "PRESENTA: cifra de la deuda externa (nominal, no lo recibido; «lo prestado» cambia de sentido en s09, H10). «La bolsa» = el crédito (segundo sentido, H04). «Los años cuarenta» suena a 1940 (Escribano #32).",
+   "senal": "Pila «1 816 000 LIBRAS» en el carril de afuera; barra «BOLSA CERRADA PARA EL PERÚ · 1826–1849» y la cámara corre por el riel hasta 1849 y vuelve; carril de afuera vacío 23 años."
+  },
+  "s05.p6": {
+   "se_entiende": "Queda abierta la pregunta de la segunda mitad: con qué iba a pagar el Perú esa deuda y quién iba a cobrar por arreglarla.",
+   "concepto": "SENAL DE ESTRUCTURA: pregunta secundaria (bucle). Se responde con dos escenas de por medio: «con qué» en s07.p1; «quién cobra» en s09.p3. Es el hilo que sostiene s06–s09.",
+   "senal": "La pregunta escrita sobre el corte rojo y la barra de la bolsa cerrada saliendo a la derecha (vista del tramo 1822–1826, 4 s de cola)."
+  },
+  "s06.p1": {
+   "se_entiende": "Mientras el Perú dejaba de pagar, la plata y el oro del país salían por mar en barcos de guerra británicos: 27 millones de dólares entre 1819 y 1825, parte de contrabando.",
+   "concepto": "PRESENTA: contrabando (se explica en el párrafo siguiente, a 5 s: aceptable). Dos series que van juntas (la deuda impaga y la plata que sale): descriptivo, no causal (H23).",
+   "senal": "La cámara vuelve a 1819 y baja a una franja de mar bajo el riel; tres barcos de guerra distintos cargan a la luz del día; «27 MILLONES DE DÓLARES EN PLATA Y ORO · 1819-1825 · CUENTA DEL CÓNSUL RICKETTS»; M6."
+  },
+  "s06.p2": {
+   "se_entiende": "El contrabando: la plata piña, recién sacada y sin sellar, debía pagar un impuesto; el minero se la vendía antes a un comerciante que la subía a un barco de guerra y salía sin pagar.",
+   "concepto": "PRESENTA: plata piña, impuesto, contrabando (mecanismo en cinco pasos). USA «sin sellar» sin decir qué sello es: el nexo sellar = pagar el impuesto es implícito (H24). Sujeto ambiguo («debía pagarle un impuesto», Escribano #9).",
+   "senal": "Tres pasos: la barra pasa por una caja «IMPUESTO A LA PLATA» (PAGARLO ERA «QUINTAR»), esquiva la caja hacia la mano del comerciante, sube al barco y la parte del impuesto queda punteada «NO PAGÓ»; tira «PLATA PIÑA = PLATA RECIÉN SACADA DEL MINERAL, TODAVÍA SIN SELLAR»."
+  },
+  "s06.p3": {
+   "se_entiende": "Witt dejó escrito en su diario que en julio de 1825 supervisó un despacho de plata piña a la casa Gibbs: el piloto la subió de contrabando a un barco de guerra esa noche.",
+   "concepto": "USA: «plata piña», «contrabando» (ahora como caso real). Presenta a Gibbs (vuelve en s08.p3 y s09.p3). Evidencia documental del mecanismo, no anécdota.",
+   "senal": "Muelle del Callao de noche, en capas; solo se mueve el bote; cámara quieta; 6 s sin voz (el silencio más largo del episodio). Sin mascota."
+  },
+  "s06.p4": {
+   "se_entiende": "En tierra, el contrabando tenía protectores: según un diplomático francés, el prefecto de Arequipa, La Fuente, lo protegía y desvió fondos públicos hasta juntar al menos 200 000 pesos, el mismo que acusó a Riva-Agüero.",
+   "concepto": "PRESENTA: prefecto (definido dicho). La Fuente reaparece con dos caras (denunciante y beneficiado, Escribano #10, #11); frase de 24 palabras con tres ideas.",
+   "senal": "Tira «PREFECTO = LA AUTORIDAD DEL GOBIERNO EN UN DEPARTAMENTO»; La Fuente con marco partido (añil + almagre, «DENUNCIÓ» + «INVESTIGADO»); cadena mediana, lentes y reloj; flecha «FORTUNA DE ≥ 200 000»; 4 s sin voz."
+  },
+  "s06.p5": {
+   "se_entiende": "Entonces, mientras el Perú dejaba de pagar en Londres, la plata salía por mar protegida por las autoridades que debían detenerla.",
+   "concepto": "SENAL DE ESTRUCTURA: el «entonces» de s06. Une dos hechos por simultaneidad («mientras»); no afirma ni prueba que lo perdido en impuestos fuera lo que faltó para pagar (H23).",
+   "senal": "Aduaneros, «PENA DE MUERTE AL ADUANERO» y flecha de castigo tachada «rara vez»; cierre con vista del tramo 1827–1839 comprimido."
+  },
+  "s07.p1": {
+   "se_entiende": "Lo que iba a pagar la deuda estaba en las islas: el guano, abono rico en nitrógeno y fósforo.",
+   "concepto": "PRESENTA: guano (definido: excremento de las aves marinas) y abono. Responde la primera mitad de la pregunta de s05.p6 («con qué»). Eslabón 5.",
+   "senal": "La cámara viaja por el riel de 1826 a 1840 y se detiene en el panorama de las islas; tira «GUANO = EXCREMENTO DE LAS AVES MARINAS»; frasco «ABONO RICO EN NITRÓGENO Y FÓSFORO»; el papel del riel vuelve a verse entero en 1840 («hay con qué»); 3 s sin voz."
+  },
+  "s07.p2": {
+   "se_entiende": "En noviembre de 1840 Gamarra y Castilla dieron el primer contrato del guano, por nueve años, a una sociedad de un peruano (socio de Kinder y de Robertson) y tres franceses, que pagó solo 90 000 pesos, porque el Estado necesitaba dinero con urgencia.",
+   "concepto": "PRESENTA: monopolio sin nombrarlo («una sola sociedad podría vender… todo el guano»). El contrato de 1841 se rescinde y s08.p1 dice «el Estado siguió siendo el dueño»: eslabón entre contrato y consignación SOLO EN LA IMAGEN (H25). Diez datos en 40 s.",
+   "senal": "Ficha «PRIMER CONTRATO DEL GUANO»; la ficha de Quirós sale de 1822–1825, cruza el riel en un arco y llega a 1840 (es el pico); barra «MONOPOLIO PACTADO 1840–1849» cortada en 1841 «RESCINDIDO»; «90 000 PESOS (18 000 LIBRAS)»."
+  },
+  "s07.p3": {
+   "se_entiende": "Según un diplomático de EE. UU., en Inglaterra el guano dejaba una ganancia neta de al menos 50 %.",
+   "concepto": "USA: ganancia neta (= el pico del episodio, 7,4 datos/min). «Un diplomático de Estados Unidos» se repite en s08.p5 sin distinguirlos (Escribano #12).",
+   "senal": "Ficha «GANANCIA NETA: ≥ 50 %»; M7, la sorpresa del gato sobre ocre, 1,4 s (única del episodio)."
+  },
+  "s07.p4": {
+   "se_entiende": "Quiroz dice que hay fe de sobornos a las más altas autoridades para conseguir estos contratos; el general Vidal recordó que le ofrecieron dinero.",
+   "concepto": "PRESENTA: soborno (por ejemplo, con ofrecimiento rechazado). Cautela del autor conservada («fuentes independientes dan fe»).",
+   "senal": "Fonseca, el agente, con billetes de historieta y flecha «SOBORNO OFRECIDO» punteada (no pasó); Vidal «SEGÚN SU MEMORIA DE 1855»."
+  },
+  "s07.p5": {
+   "se_entiende": "Entonces, el Perú por fin tenía con qué pagar, y el primer contrato fue a parar a un antiguo socio del banquero de los préstamos.",
+   "concepto": "SENAL DE ESTRUCTURA: el «entonces» de s07. Une la respuesta a «con qué» con un nombre ya presentado (Quirós = socio de Kinder).",
+   "senal": "Acta de Quirós con sello «SIN PENA REGISTRADA» (campo QUÉ OBTUVO, no CUÁNTO SE LLEVÓ, A4-4); vista del tramo 1840–1848."
+  },
+  "s08.p1": {
+   "se_entiende": "El Estado siguió siendo dueño del guano y encargó la venta a casas consignatarias, que cobraban comisión, cargaban los gastos y le daban adelantos.",
+   "concepto": "PRESENTA: consignatario/consignación, adelanto (definido: «préstamos a cuenta del guano que todavía no se había vendido»), comisión (tercer uso, H06). «Siguió siendo el dueño» contradice lo que s07.p2 contó, si la voz no dice que el contrato terminó (H25). Estado/gobierno cambian en el párrafo (Escribano #30).",
+   "senal": "Esquema acumulativo «ESTADO (DUEÑO) → CONSIGNATARIO → COMPRADORES EN EL EXTRANJERO»; dos papeles «COMISIÓN» y «GASTOS A CUENTA DEL ESTADO»; flecha de vuelta «ADELANTO = PRÉSTAMO SOBRE GUANO AÚN NO VENDIDO»; 2 s sin voz."
+  },
+  "s08.p2": {
+   "se_entiende": "Los adelantos llegaron a cobrar hasta 1 % al mes, 12 % al año, el doble del préstamo de Londres, y las consignaciones iban a casas dispuestas a sobornar.",
+   "concepto": "USA: interés mensual convertido a anual (bien), y compara con el 6 % de s04.p2, dicho cuatro escenas antes (H26). El 6 % no se repite en la voz.",
+   "senal": "Dos barras chicas «ADELANTOS: HASTA 12 % AL AÑO» y «PRÉSTAMO DE LONDRES: 6 % AL AÑO», una el doble de la otra (la escritura corrige el «12 % al año» fijo, Escribano #24)."
+  },
+  "s08.p3": {
+   "se_entiende": "Desde 1842, el consignatario más importante fue Gibbs, la misma casa para la que Witt despachaba plata.",
+   "concepto": "USA: Gibbs (presentado en s06.p3). Reutiliza un nombre ya visto: refuerza la red de socios de la serie.",
+   "senal": "Barra de Gibbs 1842–1861 con clip «CONTINÚA EN EL EP. 4»; ficha «CASA ANTONY GIBBS»."
+  },
+  "s08.p4": {
+   "se_entiende": "El que vendía el guano llevaba las cuentas y además prestaba: según Quiroz, tenía pocos incentivos para ser honesto, y un gobierno que le debía tenía pocos motivos para cambiarlo.",
+   "concepto": "PRESENTA: conflicto de intereses del consignatario (vende, lleva las cuentas y presta). Eslabón 6. La segunda mitad (el deudor atado a su acreedor) está solo en la voz.",
+   "senal": "El consignatario recibe dos «sombreros» de papel, «VENDE Y LLEVA LAS CUENTAS» y «PRESTA»; tira «POCOS INCENTIVOS PARA SER HONESTOS · SEGÚN QUIROZ»; «1846: EL GOBIERNO ORDENA INVESTIGAR…»."
+  },
+  "s08.p5": {
+   "se_entiende": "Cuenta de Clay: de cada 100 pesos de guano, 25 se pagaban al Estado con sus propios papeles de deuda, que valían como 5.",
+   "concepto": "USA: «papeles de deuda» del Estado = los billetes y reclamos de s03.p3, vínculo no dicho (H11); «depreciados» se explica por ejemplo (bien). Conclusión (el Estado cobraba 80 de cada 100) solo en pantalla (H27). Una cifra por vez, con la cuenta resuelta: buen modelo.",
+   "senal": "Una barra «100 PESOS DE GUANO»: se parte en 75 + 25 «EN PAPELES DE DEUDA»; el 25 se encoge hasta 5 («DICE 25 · VALE ≈ 5»); el Estado recibe 80 y los 20 que faltan en rojo apagado; 4 s sin voz; M8. «75 EN MONEDA» sin respaldo de nota (Escribano #25)."
+  },
+  "s08.p6": {
+   "se_entiende": "Entonces, el guano se gastaba antes de venderse, y el que lo vendía era también el que prestaba.",
+   "concepto": "SENAL DE ESTRUCTURA: el «entonces» de s08; resume el eslabón 6 en una frase.",
+   "senal": "Vista del tramo 1840–1848: contrato tachado de 1841, barra de Gibbs, Clay en 1848; cola de 5 s."
+  },
+  "s09.p1": {
+   "se_entiende": "Había que arreglar la deuda vieja con los acreedores de Londres: Castilla se lo encargó a dos comisionados peruanos y el acuerdo se firmó en enero de 1849.",
+   "concepto": "PRESENTA: «comisionados» (cuarto nombre de los representantes, H05; además choca con «comisión» = pago, H06). Escribano A2-2 aplicado (se quitó la causa no sustentada).",
+   "senal": "«Decreto de 1842 tachado»; fotos de Osma y Barreda con «COMISIONADO»; ficha «LONDRES · 31 ENE 1849»."
+  },
+  "s09.p2": {
+   "se_entiende": "El arreglo fue un canje: los bonos viejos y los intereses atrasados se cambiaron por bonos nuevos y la deuda llegó a 3,6 millones de libras, casi el doble de lo prestado, garantizada con la mitad del guano.",
+   "concepto": "PRESENTA: canje (definido con ejemplo: «los bonos viejos… por bonos nuevos»). «Lo prestado» tiene dos sentidos: lo contratado (1,8 millones) y lo recibido (la mitad), H10. «Comprometer la mitad del guano» (garantía) no se nombra. Eslabón 7.",
+   "senal": "Cuatro pasos: bonos viejos con «IMPAGO», cruzan una mesa a «BONOS ACTIVOS (EL PRINCIPAL)» (jerga: Escribano #26), cae la pila «BONOS POR LOS INTERESES ATRASADOS», las dos pilas contra el contorno ocre de lo prestado; flecha «MITAD DEL GUANO» que cruza el riel; 3 s sin voz."
+  },
+  "s09.p3": {
+   "se_entiende": "Los comisionados pidieron a Gibbs una comisión del 0,5 % para ellos; eligieron otra casa que Quiroz llama de dudoso prestigio, con un premio no revelado, y recibieron una comisión en bonos que más que duplicaron.",
+   "concepto": "USA: «comisión» en el tercer sentido (pago personal, H06) y «premio» en el tercer sentido (H18); responde la segunda mitad de s05.p6 («quién iba a cobrar»). Frase de 28 palabras (única > 25, H21).",
+   "senal": "Mano tendida hacia Gibbs con flecha punteada «PIDEN 0,5 % PARA ELLOS»; «SOLO SI SE JUSTIFICA ANTE EL GOBIERNO PERUANO»; Murrieta entra con «otra casa»; dos puros y «PREMIO NO REVELADO»; cadena chica y lentes; M9."
+  },
+  "s09.p4": {
+   "se_entiende": "La cuenta de Quiroz: el costo de la corrupción equivalía a unos 4 de cada 10 pesos del gasto al final de la colonia y a casi 14 de cada 10 en la independencia temprana, porque cuenta también costos indirectos.",
+   "concepto": "PRESENTA: costo de la corrupción frente al gasto del Estado (se enseñó el método en el Ep. 1; aquí se recuerda, H13); «costos indirectos» (el contrabando y la inversión que no llegó). La variable entra por primera vez en el minuto 15 sin preparación y las dos cifras usan dos construcciones (Escribano #15).",
+   "senal": "Dos barras sobre el riel «1810–1820: 41 %» y «1821–1829: 139 %»; hilo crudo al cuadro de Quiroz; «PASA DE 10: INCLUYE COSTOS INDIRECTOS (EL CONTRABANDO, LA INVERSIÓN QUE NO LLEGÓ)»."
+  },
+  "s09.p5": {
+   "se_entiende": "¿Alguien pagó por todo esto? Contra Kinder los diplomáticos solo vieron un remedio, un juicio en Inglaterra, y lo llamaron un mal mayor.",
+   "concepto": "SENAL DE ESTRUCTURA: tercera pregunta de la sección (¿quién pagó?). USA «diplomáticos» (cuarto nombre, H05). Escribano #2: se conservó la cautela «un mal mayor».",
+   "senal": "La cámara baja de la barra 1821–1829 al acta de Kinder en 1826; sello «SIN PENA REGISTRADA»; flecha «NO LO LLEVAN A JUICIO» (a corregir a «JUICIO: NO REGISTRADO»)."
+  },
+  "s09.p6": {
+   "se_entiende": "A La Fuente lo sacaron de la vicepresidencia en 1831 por conspiración y peculado (robar fondos públicos a su cargo); años después fue ministro de Hacienda y en 1843 se sospechaba que había huido con 23 000 dólares.",
+   "concepto": "PRESENTA: peculado (definido dicho, a 4 s de la palabra, bien). «La vicepresidencia» sin haber dicho que era vicepresidente (Escribano #16).",
+   "senal": "Tira «PECULADO = ROBAR LOS FONDOS PÚBLICOS QUE UNO TIENE A SU CARGO» con plano de cerca y quieto; sellos «DESTITUIDO» (1831) y «→ MINISTRO DE HACIENDA» (1843); tira «SOSPECHA: HUYÓ CON 23 000 DÓLARES · Q, P. 158»; M10; 5 s sin voz con la cámara siguiendo el riel hasta 1849."
+  },
+  "s09.p7": {
+   "se_entiende": "Hubo excepciones, pero pocas: José de La Mar devolvió a su dueño la hacienda con que lo premiaron.",
+   "concepto": "USA: «excepciones» en plural y se muestra una (La Mar); «premiaron» cierra el arco del premio de s02. La respuesta a «¿alguien pagó?» está solo en el recorrido de sellos, sin un «entonces» dicho (H28).",
+   "senal": "Acta corta de La Mar en añil, «DEVUELTA A SU DUEÑO»; la coda opcional del gato; 4 s sin voz."
+  },
+  "s09.p8": {
+   "se_entiende": "Entonces, ¿cuán endeudado nace un país que acaba de independizarse? Afuera, casi el doble de lo que le prestaron; adentro, deuda no reconocida o en billetes que casi no valían nada; un año después una ley abrió el camino para pagarlos, y Echenique recibió 13 800 pesos en vales.",
+   "concepto": "PAGA: la pregunta central (eco exacto, A1-1 de la auditoría de nivel, ya aplicado). USA: «lo que le prestaron» (H10), «la otra pila» (palabra de pantalla, nunca dicha antes, H11), «reconocida» (sin presentar, H29), «billetes depreciados» (de s03.p3 y s08.p5). Falta la cifra de adentro (H02). Tramo de 29,1 s sin pausa ≥ 1 s (H21).",
+   "senal": "Eco en negro «¿CUÁN ENDEUDADO NACE UN PAÍS QUE ACABA DE INDEPENDIZARSE?»; sello «ARREGLADO 1849»; ficha «LA DEUDA DE ADENTRO · NO RECONOCIDA, O GARANTIZADA CON BILLETES MUY DEPRECIADOS»; papeles RECLAMO en gris que recuperan color con la ley de 1850; tarjeta de Echenique; el riel completo, 6 s sin voz."
+  },
+  "s09.p9": {
+   "se_entiende": "Próximo episodio: La deuda defraudada.",
+   "concepto": "Gancho al Ep. 3: promete explicar cómo los papeles sin valor terminaron valiendo y quién los tenía. Pregunta en pantalla: «¿QUIÉN TENÍA ESOS PAPELES EL DÍA QUE EMPEZARON A VALER?».",
+   "senal": "Tarjeta «PRÓXIMO · 1850 · LA DEUDA DEFRAUDADA» y pruebas de imprenta; el índice con el Ep. 2 encendido (pendiente: que diga «EP. 3 · 1850», Escribano §2 caso 8)."
+  }
+ }
+}

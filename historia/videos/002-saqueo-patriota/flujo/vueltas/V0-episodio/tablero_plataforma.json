@@ -1,0 +1,165 @@
+{
+  "columna": "plataforma",
+  "filas": {
+    "s00.p1": {
+      "bucle": "abre: ¿por qué recibe 75 si promete 100? (hecho duro 0:08–0:12; recuerdos 0:43 y 6:02; se paga s04.p3 6:38)",
+      "riesgo": "alto"
+    },
+    "s00.p2": {
+      "bucle": "abre: ¿cuán endeudado nace un país que acaba de independizarse? (0:13–0:16, termina 16,2 s; se paga por partes s01.p6–p7, s03.p5, s05.p5; respuesta s09.p8 16:37)",
+      "riesgo": "medio"
+    },
+    "s00.p3": {
+      "bucle": "abre: ¿qué hizo adentro el gobierno con las haciendas? (0:17; se paga s02.p2–p5 2:53–3:50); «Quiroz» sin presentar; «causa patriota» (palabra del título C')",
+      "riesgo": "medio"
+    },
+    "s00.p4": {
+      "bucle": "abre: ¿por qué llegó la mitad y por qué dejó de pagar en 1826? (0:29; se paga s05.p2 7:54 y s05.p3 8:15)",
+      "riesgo": "alto"
+    },
+    "s01.p1": {
+      "bucle": "recuerda: el contrato de Londres (0:43); último recuerdo hasta s04.p1 (6:02)",
+      "riesgo": "medio"
+    },
+    "s01.p3": {
+      "bucle": "sin bucle; presupone Ep. 1 («con quien cerró el episodio anterior», 1:02)",
+      "riesgo": "medio"
+    },
+    "s01.p5": {
+      "bucle": "sin bucle nuevo (definición de las dos deudas); aquí cabría el anuncio del método de s01.p8",
+      "riesgo": "medio"
+    },
+    "s01.p6": {
+      "bucle": "presupone Ep. 1 (se define en la frase); paga parcial de s00.p2: más de 14 millones de pesos adentro (1:54)",
+      "riesgo": "bajo"
+    },
+    "s01.p7": {
+      "bucle": "paga parcial de s00.p2: unos 7 millones de pesos más de reclamos (2:10)",
+      "riesgo": "bajo"
+    },
+    "s01.p8": {
+      "bucle": "abre: «lo que se llevó cada uno y lo que le pasó después» (2:17); cierre s09.p5–p7 15:44",
+      "riesgo": "alto"
+    },
+    "s02.p1": {
+      "bucle": "abre: tres preguntas por personaje (¿qué hizo?, ¿cuánto se llevó?, ¿qué le pasó?) (2:39); sin recuerdo hasta 15:44; el libro no da monto para varios",
+      "riesgo": "alto"
+    },
+    "s02.p2": {
+      "bucle": "paga parcial de s00.p3: expropiaron a la élite; Monteagudo expulsado (2:53)",
+      "riesgo": "bajo"
+    },
+    "s02.p3": {
+      "bucle": "paga s00.p3: el método se llama secuestro (3:19)",
+      "riesgo": "bajo"
+    },
+    "s02.p5": {
+      "bucle": "micro-recuerdo de las tres preguntas: «La cuenta queda así» (3:50), solo para las haciendas",
+      "riesgo": "bajo"
+    },
+    "s02.p6": {
+      "bucle": "siembra: Echenique premiado con una hacienda (4:01; se paga s09.p8 16:37); «premio» remite al Ep. 1",
+      "riesgo": "bajo"
+    },
+    "s02.p7": {
+      "bucle": "abre sin pago: ¿qué le pasó a Cochrane? (4:12; sin cifra ni desenlace)",
+      "riesgo": "medio"
+    },
+    "s02.p8": {
+      "bucle": "paga: la palabra «saqueo patriota» suena por primera vez (4:26); 4:00 de espera para quien entró por el título C'",
+      "riesgo": "alto"
+    },
+    "s03.p4": {
+      "bucle": "abre: «esa deuda la terminaría pagando la gente común, y más cara» (5:41; se paga en Ep. 3)",
+      "riesgo": "medio"
+    },
+    "s03.p5": {
+      "bucle": "paga parcial de s00.p2: lo tomado se volvió deuda (5:52); falta enlace con Londres antes de s04",
+      "riesgo": "medio"
+    },
+    "s04.p1": {
+      "bucle": "recuerda: vuelve a Londres, 1822 (6:02); 5:19 desde el último recuerdo",
+      "riesgo": "medio"
+    },
+    "s04.p3": {
+      "bucle": "paga s00.p1: por qué 75 de 100 (6:38); abre usura",
+      "riesgo": "bajo"
+    },
+    "s04.p4": {
+      "bucle": "abre sin pago: ¿cuánto ganó Paroissien? (7:03; el libro no lo dice y la voz tampoco lo dice)",
+      "riesgo": "medio"
+    },
+    "s04.p5": {
+      "bucle": "abre: La Fuente acusa a Riva-Agüero (7:17; recuerdo s06.p4 10:19; se paga s09.p6 15:58)",
+      "riesgo": "medio"
+    },
+    "s05.p2": {
+      "bucle": "paga s00.p4: la mitad se fue en comisiones y gastos (7:54), eco de «la mitad que vimos al principio»",
+      "riesgo": "bajo"
+    },
+    "s05.p3": {
+      "bucle": "paga s00.p4: 1826, el Perú deja de pagar (8:15)",
+      "riesgo": "bajo"
+    },
+    "s05.p5": {
+      "bucle": "paga parcial de s00.p2: cerca de 1,8 millones de libras sin pagar (8:42)",
+      "riesgo": "bajo"
+    },
+    "s05.p6": {
+      "bucle": "abre: ¿con qué iba a pagar? y ¿quién iba a cobrar por arreglarla? (8:52; con qué s07.p1 10:54; quién s09.p3 14:40)",
+      "riesgo": "alto"
+    },
+    "s06.p1": {
+      "bucle": "recuerda s05.p6: «Antes de responder…» (9:03); último recuerdo de «quién cobraría» hasta 14:02",
+      "riesgo": "medio"
+    },
+    "s06.p4": {
+      "bucle": "recuerda La Fuente: «el mismo La Fuente» (10:19); siguiente recuerdo 15:58",
+      "riesgo": "medio"
+    },
+    "s07.p1": {
+      "bucle": "paga s05.p6 (con qué): el guano (10:54)",
+      "riesgo": "bajo"
+    },
+    "s07.p5": {
+      "bucle": "paga s05.p6 (con qué): «por fin tenía con qué pagar» (12:07); no menciona quién arreglaría Londres",
+      "riesgo": "medio"
+    },
+    "s08.p6": {
+      "bucle": "cierra sin enlace con el arreglo de Londres (13:51); aquí falta la cláusula que recuerda «quién iba a cobrar»",
+      "riesgo": "alto"
+    },
+    "s09.p1": {
+      "bucle": "recuerda s05.p6: «Quedaba arreglar la deuda vieja» (14:02)",
+      "riesgo": "bajo"
+    },
+    "s09.p3": {
+      "bucle": "paga s05.p6 (quién cobró por arreglarla): los comisionados piden comisión para ellos (14:40)",
+      "riesgo": "bajo"
+    },
+    "s09.p4": {
+      "bucle": "abre y paga: la cuenta de Quiroz (15:17)",
+      "riesgo": "bajo"
+    },
+    "s09.p5": {
+      "bucle": "abre: ¿alguien pagó por todo lo anterior? (15:44; se paga en 40 s)",
+      "riesgo": "bajo"
+    },
+    "s09.p6": {
+      "bucle": "paga: La Fuente sacado en 1831, vuelve de ministro (15:58); falta apósito «el del contrabando» (5:39 sin recuerdo)",
+      "riesgo": "medio"
+    },
+    "s09.p7": {
+      "bucle": "paga: «Hubo excepciones, pero pocas» (16:23); aquí cabría el límite «el libro no registra castigo»",
+      "riesgo": "bajo"
+    },
+    "s09.p8": {
+      "bucle": "paga s00.p2: respuesta explícita (16:37); abre «la otra pila» (Ep. 3); ~44 s continuos",
+      "riesgo": "medio"
+    },
+    "s09.p9": {
+      "bucle": "puente: afirma y no pregunta (17:21); bucle entre episodios sin nombre",
+      "riesgo": "medio"
+    }
+  }
+}

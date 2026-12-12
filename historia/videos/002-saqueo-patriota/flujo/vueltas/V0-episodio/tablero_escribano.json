@@ -1,0 +1,365 @@
+{
+ "columna": "texto",
+ "filas": {
+  "s00.p1": {
+   "dice": "Londres, octubre de mil ochocientos veintidós. [PAUSA 0,5s] Todavía en guerra con España, el Perú firma su primer préstamo extranjero. [PAUSA 0,4s] Por cada cien libras que promete devolver, recibe setenta y cinco. [PAUSA 1,2s]",
+   "pantalla": "LONDRES · OCTUBRE DE 1822",
+   "fuente": "Q p.137 (primer préstamo 1,2 millones de libras al 6 %); p.138 y n.25 (octubre 1822); fecha 1820-1822 marco: Markham por fe del 1-dic",
+   "estado": "verificado (Q); Markham [cotejo] no reabierto"
+  },
+  "s00.p2": {
+   "dice": "¿Cuán endeudado nace un país que acaba de independizarse? [PAUSA 1s]",
+   "pantalla": "¿CUÁN ENDEUDADO NACE UN PAÍS QUE ACABA DE INDEPENDIZARSE?",
+   "fuente": "Pregunta aprobada por Gerson (4-dic); sin dato",
+   "estado": "sin dato"
+  },
+  "s00.p3": {
+   "dice": "Adentro, en Lima, el nuevo gobierno se quedaba con las haciendas de quienes seguían fieles a España. [PAUSA 0,4s] Quiroz dice que los jefes de la independencia abusaron de la expropiación y del crédito en nombre de la causa patriota. [PAUSA 1,2s]",
+   "pantalla": "",
+   "fuente": "Q p.130 (San Martín y Monteagudo expropiaron 1821-1822); p.131 (secuestros)",
+   "estado": "verificado"
+  },
+  "s00.p4": {
+   "dice": "Y afuera, sumando ese préstamo y el siguiente, al Perú le llegó solo la mitad. [PAUSA 0,4s] En mil ochocientos veintiséis, el Perú dejó de pagar. [PAUSA 3,5s]",
+   "pantalla": "1822 + 1825: LLEGA LA MITAD DE LOS DOS PRÉSTAMOS; IMPAGO · 1826",
+   "fuente": "Q p.139 (mitad tras comisiones, costos e interés adelantado: recibió el 50 %); p.140 (incumplimiento de 1826); Vizcarra p.11 (moratoria 1826-1849)",
+   "estado": "verificado"
+  },
+  "s01.p1": {
+   "dice": "Ese contrato tiene una historia, y empieza dos años antes. [PAUSA 1s]",
+   "pantalla": "",
+   "fuente": "Q p.137-138 (contrato 1822); marco 1820 por fe del 1-dic",
+   "estado": "verificado; redacción sin pasada (Media: «contrato» vs «préstamo» del gancho)"
+  },
+  "s01.p2": {
+   "dice": "En mil ochocientos veinte, el general José de San Martín desembarcó en la costa del Perú con un ejército que venía de Chile. [PAUSA 0,5s] Venía a terminar con el virreinato: el Perú gobernado por un virrey, en nombre de la Corona española. [PAUSA 1,5s]",
+   "pantalla": "",
+   "fuente": "Q p.130 (en nombre de la causa patriota); Markham 1892 (1820, desembarco) no está en el repo",
+   "estado": "verificado Q; fecha [cotejo] por fe del 1-dic"
+  },
+  "s01.p3": {
+   "dice": "En Lima mandaba el virrey Joaquín de la Pezuela, con quien cerró el episodio anterior. [PAUSA 0,4s] En mil ochocientos veintiuno lo depuso uno de sus propios generales, José de la Serna, que dirigió la última resistencia española. [PAUSA 0,6s] Ese mismo año, San Martín entró en Lima y proclamó la independencia. [PAUSA 0,5s] Pero faltaba ganarla: la guerra duró hasta fines de mil ochocientos veinticuatro. [PAUSA 2s]",
+   "pantalla": "",
+   "fuente": "Q p.131 y p.130 n.4; Pezuela depuesto 1821: Markham/fe del 1-dic; «episodio anterior» = G15",
+   "estado": "verificado en parte; [cotejo] fecha"
+  },
+  "s01.p4": {
+   "dice": "Y una guerra hay que pagarla. [PAUSA 0,4s] La caja del Estado, el erario, ya estaba en ruinas antes de que llegara San Martín. [PAUSA 0,4s] Para pelear, las autoridades del virreinato les habían sacado préstamos a los comerciantes ricos de Lima: unos voluntarios, otros a la fuerza. [PAUSA 2s]",
+   "pantalla": "",
+   "fuente": "Q p.131 (salida obligada), p.135 (préstamos forzosos)",
+   "estado": "verificado"
+  },
+  "s01.p5": {
+   "dice": "De ahí salen las dos deudas de esta historia. [PAUSA 0,5s] La deuda de adentro es la que un país tiene con su propia gente. [PAUSA 0,5s] La de afuera es la que tiene con acreedores extranjeros, como el préstamo de Londres. [PAUSA 1s]",
+   "pantalla": "",
+   "fuente": "Q p.169 (deuda de expropiaciones y préstamos forzosos no reconocida o en billetes extremadamente depreciados)",
+   "estado": "verificado"
+  },
+  "s01.p6": {
+   "dice": "En el episodio anterior vimos el crédito público de la colonia: los préstamos con interés que la élite le hacía al tesoro colonial. [PAUSA 0,6s] Según Quiroz, el Perú independiente heredó más de catorce millones de pesos de deuda colonial, y aclara que era legítima: se debía de verdad. [PAUSA 1s]",
+   "pantalla": "",
+   "fuente": "Q cap. 2 (crédito de la colonia desde 1777, ep. 1); Q p.169",
+   "estado": "verificado"
+  },
+  "s01.p7": {
+   "dice": "Los primeros años de la república sumaron otros reclamos sin pagar, por unos siete millones de pesos más. [PAUSA 2s]",
+   "pantalla": "",
+   "fuente": "Q p.135-136 (siete millones de pesos); p.136 (más de catorce millones)",
+   "estado": "verificado"
+  },
+  "s01.p8": {
+   "dice": "Entonces, el país nació con dos deudas. [PAUSA 0,4s] La de adentro venía de la colonia y de la guerra; la de afuera empezaba en Londres. [PAUSA 1s] Vamos a seguirlas año por año, hasta mil ochocientos cuarenta y nueve. [PAUSA 0,4s] En cada caso vamos a anotar lo que se llevó cada uno y lo que le pasó después. [PAUSA 4s]",
+   "pantalla": "",
+   "fuente": "Q p.169; síntesis de s01",
+   "estado": "verificado"
+  },
+  "s02.p1": {
+   "dice": "Con una guerra que pagar y sin dinero, los jefes de la independencia tomaron lo que había. [PAUSA 1s] De cada uno vamos a preguntar tres cosas: ¿qué hizo?, ¿cuánto dinero se llevó?, ¿qué le pasó? [PAUSA 1s]",
+   "pantalla": "",
+   "fuente": "Tres preguntas añadidas el 5-dic sin pasada; Q p.131 (qué hizo); p.132 y p.130 (cifra solo a veces)",
+   "estado": "verificado; Media: promete cifra que el libro no da para Monteagudo/Cochrane (G13)"
+  },
+  "s02.p2": {
+   "dice": "Entre mil ochocientos veintiuno y mil ochocientos veintidós, San Martín y su ministro Bernardo Monteagudo expropiaron a la élite comercial de Lima. [PAUSA 0,6s] Algunos peruanos indignados protestaron. [PAUSA 0,3s] Según ellos, Monteagudo mandaba sacar los tesoros de las iglesias, no para salvar a la patria sino para pagar espías y obras inútiles. [PAUSA 0,8s] En mil ochocientos veintidós lo expulsaron de Lima. [PAUSA 4,5s]",
+   "pantalla": "acta Monteagudo: FUENTE QUIROZ, P. 131; sello EXPULSADO · 1822 (el año está en p.130 n.4: sugerir PP. 130-131)",
+   "fuente": "Q p.130 (expropiaron y dilapidaron a la élite mercantil, 1821-1822; título «Saqueo patriota»); p.131 (≈ 2 millones de pesos)",
+   "estado": "verificado"
+  },
+  "s02.p3": {
+   "dice": "El método tenía nombre: secuestro. [PAUSA 0,5s] El Estado se quedaba con las haciendas y las casas de los realistas, los españoles y criollos fieles a España. [PAUSA 0,6s] Se valoraron en unos dos millones de pesos. [PAUSA 3s]",
+   "pantalla": "",
+   "fuente": "Q p.131 (secuestro; realistas); p.129 n.2 (edicto) para la venta",
+   "estado": "verificado; Baja (venta antes prohibida)"
+  },
+  "s02.p4": {
+   "dice": "La idea era venderlas para llenar la caja. [PAUSA 0,4s] Pero el secuestro espantó la inversión y empeoró la economía, y así eran difíciles de vender: no sirvieron para aumentar los ingresos del Estado. [PAUSA 0,8s] Con los años, la mayor parte se entregó a oficiales que pedían recompensa por la guerra. [PAUSA 1s]",
+   "pantalla": "",
+   "fuente": "Q p.131 («Esta política provocó mayores problemas económicos y una caída de la inversión»)",
+   "estado": "verificado"
+  },
+  "s02.p5": {
+   "dice": "La cuenta queda así: el dueño perdió su hacienda, el Estado no cobró casi nada, y la tierra terminó en manos de un oficial. [PAUSA 3s]",
+   "pantalla": "",
+   "fuente": "Q p.131 («Eventualmente» a oficiales); p.132 (Echenique entre oficiales premiados)",
+   "estado": "verificado"
+  },
+  "s02.p6": {
+   "dice": "En el episodio anterior, el premio era lo que se llevaba el virrey. [PAUSA 0,5s] Ahora el premio era una hacienda. [PAUSA 0,8s] Entre los oficiales premiados estuvo José Rufino Echenique. [PAUSA 2s]",
+   "pantalla": "",
+   "fuente": "Q p.131-132; «episodio anterior» = G15",
+   "estado": "verificado; Baja"
+  },
+  "s02.p7": {
+   "dice": "Tampoco se salvó la plata que el gobierno de San Martín había juntado. [PAUSA 0,4s] Se la llevó el almirante Thomas Cochrane, el jefe de la flota chilena de la expedición. [PAUSA 0,4s] No le habían pagado, y se cobró por su cuenta. [PAUSA 3s]",
+   "pantalla": "acta Cochrane: cifra «NO CONSTA EN EL LIBRO» (Q p.132)",
+   "fuente": "Q p.132 (Cochrane: servicios y gastos impagos, se apropió de las reservas de plata en barras)",
+   "estado": "verificado; Media: «se cobró» fija un motivo (G10)"
+  },
+  "s02.p8": {
+   "dice": "Quiroz le puso un nombre a todo esto. [PAUSA 1s] Saqueo patriota. [PAUSA 2,5s]",
+   "pantalla": "",
+   "fuente": "Q p.130 (título y expresión «saqueo patriota»)",
+   "estado": "verificado"
+  },
+  "s03.p1": {
+   "dice": "En mayo de mil ochocientos veinticuatro, el cónsul de Estados Unidos llamó invasores a los que vinieron a proclamar la libertad y la independencia. [PAUSA 3s]",
+   "pantalla": "",
+   "fuente": "Q p.135 y n.18 (Tudor, mayo 1824, Callao 3-may-1824)",
+   "estado": "verificado"
+  },
+  "s03.p2": {
+   "dice": "Para entonces mandaba Simón Bolívar. [PAUSA 0,4s] San Martín ya se había ido del Perú, y Bolívar llegó para la campaña final: la que venció al ejército realista. [PAUSA 0,6s] Siguió el mismo camino. [PAUSA 0,5s] Confiscó los bienes de los que se habían refugiado en la fortaleza del Callao, el último bastión realista. [PAUSA 0,5s] Y ordenó tomar los adornos de plata de las iglesias para mantener al ejército. [PAUSA 0,8s] En mil ochocientos veintiséis, con el Estado en extrema penuria y endeudado, el Congreso lo recompensó con más de un millón de pesos. [PAUSA 4,5s]",
+   "pantalla": "acta Bolívar: MÁS DE UN MILLÓN DE PESOS, PREMIO DEL CONGRESO EN 1826",
+   "fuente": "Q p.133 (Bolívar y Sánchez Carrión 1824-25, Real Felipe; Congreso servil 1826 más de un millón de pesos); p.132",
+   "estado": "verificado"
+  },
+  "s03.p3": {
+   "dice": "Falta ver qué pasó con los que perdieron algo. [PAUSA 0,5s] Al dueño de una casa secuestrada, o al comerciante obligado a prestar, le quedaba un reclamo contra el Estado. [PAUSA 0,5s] A veces le daban un billete del gobierno: un papel que prometía pagar después. [PAUSA 0,6s] El Estado no pagaba, y emitía más billetes sin respaldo. [PAUSA 0,5s] Así perdió el crédito en su propio país: ya nadie quería prestarle. [PAUSA 2s]",
+   "pantalla": "",
+   "fuente": "Q p.135 (billetes sin respaldo adecuado); p.169",
+   "estado": "verificado; Baja (omite «adecuado»)"
+  },
+  "s03.p4": {
+   "dice": "Quiroz ve ahí el primer ejemplo de una costumbre: tapar el saqueo con más deuda pública. [PAUSA 0,6s] Esa deuda la terminaría pagando la gente común, y más cara. [SILENCIO 2s]",
+   "pantalla": "",
+   "fuente": "Q p.136 (primer ejemplo de una tendencia…)",
+   "estado": "verificado"
+  },
+  "s03.p5": {
+   "dice": "Entonces, lo que se tomó en nombre de la patria no desapareció: se volvió deuda. [PAUSA 4s]",
+   "pantalla": "",
+   "fuente": "Síntesis; Q p.136 y p.169",
+   "estado": "verificado"
+  },
+  "s04.p1": {
+   "dice": "Sin crédito adentro, quedaba pedir afuera. [PAUSA 0,5s] Volvamos a mil ochocientos veintidós, a Londres. [PAUSA 1,5s] El primer préstamo lo negociaron dos enviados y amigos de San Martín; uno era el médico británico James Paroissien. [PAUSA 0,6s] El contratista fue un banquero de Londres, Thomas Kinder. [PAUSA 2,5s]",
+   "pantalla": "",
+   "fuente": "Q p.137 (García del Río y Paroissien; Kinder contratista)",
+   "estado": "verificado"
+  },
+  "s04.p2": {
+   "dice": "Kinder vendía el préstamo en bonos. [PAUSA 0,4s] Un bono es un papel de deuda que se compra y se vende, y su precio se cuenta sobre cien. [PAUSA 0,8s] Quien lo compraba le prestaba al Perú, y el Perú prometía devolverle cien libras, con un interés del seis por ciento al año. [PAUSA 1,5s]",
+   "pantalla": "",
+   "fuente": "Q p.138 n.25 (bono; 75 de 100 libras)",
+   "estado": "verificado"
+  },
+  "s04.p3": {
+   "dice": "El abuso estaba en lo que se entregaba. [PAUSA 0,4s] Por cada bono de cien, al Perú le llegaban setenta y cinco; pero quedaba debiendo las cien completas, al seis por ciento. [PAUSA 2s] Por eso un abogado de la Corona británica opinó que el contrato del préstamo era nulo en la práctica. [PAUSA 0,4s] El abogado habló de usura: un interés excesivo, mayor que el que la ley permitía. [PAUSA 2,5s]",
+   "pantalla": "",
+   "fuente": "Q p.138 n.25 (Solicitor General: virtualmente nulo por usura; 75 de 100)",
+   "estado": "verificado; frase del 4-dic sin otra pasada"
+  },
+  "s04.p4": {
+   "dice": "Mientras negociaba con Kinder en nombre del Perú, Paroissien hacía negocios privados con el mismo Kinder. [PAUSA 0,6s] Quiroz llama a esos tratos impropios e incompatibles con su misión. [PAUSA 3,5s]",
+   "pantalla": "Q, P. 154, N. 69 (Quirós socio de Kinder y Robertson)",
+   "fuente": "Q p.137 («impropias e incompatibles con su misión»); p.154 n.69 (Quirós socio de Kinder y Robertson, 1822-1825)",
+   "estado": "verificado"
+  },
+  "s04.p5": {
+   "dice": "El Congreso aprobó el préstamo en mil ochocientos veintitrés, con José de la Riva-Agüero como primer presidente del Perú. [PAUSA 0,6s] A Riva-Agüero lo acusaron de presionar por una ley que le diera cien mil pesos del préstamo y valiosas tierras del Estado. [PAUSA 0,5s] Según la acusación, eran para él y para sus socios. [PAUSA 0,6s] Uno de sus acusadores fue el general La Fuente, el mismo que lo había depuesto. [PAUSA 4s]",
+   "pantalla": "",
+   "fuente": "Q p.138 (Congreso 1823; Riva-Agüero primer presidente; acusación 100.000 pesos y tierras); n.27 (La Fuente «deponer»)",
+   "estado": "verificado; Media: «el mismo que lo había depuesto» ambiguo"
+  },
+  "s05.p1": {
+   "dice": "En enero de mil ochocientos veinticinco se firmó un segundo préstamo, otra vez con Kinder. [PAUSA 0,5s] Lo contrató, como agente del Perú, el comerciante John Parish Robertson, que cobraba una comisión del dos por ciento. [PAUSA 3,5s]",
+   "pantalla": "",
+   "fuente": "Q p.139 (segundo préstamo 616.000 libras, enero 1825, Robertson 2 %; 1.816.000 nominales)",
+   "estado": "verificado"
+  },
+  "s05.p2": {
+   "dice": "Kinder no entregó el dinero convenido, y el Estado no pudo cubrir los intereses. [PAUSA 0,6s] Ahí está la mitad que vimos al principio: la otra mitad se fue en comisiones, gastos e intereses cobrados de entrada. [PAUSA 3s] Y lo poco que llegó, según Quiroz, se malgastó en pagos exagerados a oficiales del ejército de Bolívar. [PAUSA 2s]",
+   "pantalla": "",
+   "fuente": "Q p.139 (Kinder «no proporcionó el adelanto convenido»; 50 % tras comisiones)",
+   "estado": "verificado"
+  },
+  "s05.p3": {
+   "dice": "A fines de mil ochocientos veinticinco se desplomó la bolsa de Londres, y en mil ochocientos veintiséis el Perú dejó de pagar. [PAUSA 0,6s] Ese año, según los diplomáticos peruanos, sus bonos llegaron a caer a treinta: treinta libras por cada cien que prometían. [PAUSA 4s]",
+   "pantalla": "",
+   "fuente": "Q p.136 (bolsa de Londres cae fines 1825); p.140 y n.30 (incumplimiento 1826; descendido a 30)",
+   "estado": "verificado; «treinta por cada cien» es lectura de n.30"
+  },
+  "s05.p4": {
+   "dice": "Sin sueldo, esos diplomáticos terminaron siendo acreedores del mismo Estado que representaban. [PAUSA 0,5s] Y según Quiroz, encontraron la forma de enriquecerse con comisiones y tratos impropios. [PAUSA 3s]",
+   "pantalla": "SEGÚN LOS DIPLOMÁTICOS: TRANSACCIONES ESPECULATIVAS",
+   "fuente": "Q p.140 y n.30 (Olmedo, Paredes; diplomáticos «acreedores»)",
+   "estado": "verificado; Baja («esos diplomáticos»)"
+  },
+  "s05.p5": {
+   "dice": "Entonces, quedó en Londres una deuda de cerca de un millón ochocientas mil libras. [PAUSA 0,5s] Y esa bolsa no volvió a abrirse para el Perú hasta fines de los años cuarenta. [PAUSA 2s]",
+   "pantalla": "REMEDIO: UN JUICIO, «UN MAL MAYOR» · Q p.140",
+   "fuente": "Q p.139 (1.816.000 libras nominales); p.140",
+   "estado": "verificado; Baja (cifra es suma nominal contratada)"
+  },
+  "s05.p6": {
+   "dice": "¿Con qué iba a pagar el Perú esa deuda, y quién iba a cobrar por arreglarla? [PAUSA 4s]",
+   "pantalla": "",
+   "fuente": "Pregunta de transición",
+   "estado": "sin dato"
+  },
+  "s06.p1": {
+   "dice": "Antes de responder, hay que mirar por dónde se iba la plata que sí había. [PAUSA 0,6s] En esos mismos años, la plata y el oro del país salían por mar. [PAUSA 0,6s] El cónsul británico en Lima hizo una cuenta. [PAUSA 0,4s] Entre mil ochocientos diecinueve y mil ochocientos veinticinco, los barcos de guerra británicos sacaron del Perú veintisiete millones de dólares en plata y oro. [PAUSA 0,6s] Según Quiroz, una parte salía de contrabando. [PAUSA 3s]",
+   "pantalla": "",
+   "fuente": "Q p.141 (contrabando en naves de guerra); pp.545-546 (contrabando 20 %; cuadro A.3 1820-1829 = 27 millones)",
+   "estado": "verificado"
+  },
+  "s06.p2": {
+   "dice": "El contrabando funcionaba así. [PAUSA 0,4s] La plata piña era la plata recién sacada del mineral, todavía sin sellar. [PAUSA 0,4s] Antes de venderse, debía pagarle un impuesto al Estado. [PAUSA 0,6s] Pero el minero podía vendérsela antes a un comerciante. [PAUSA 0,4s] Y si el comerciante la subía a un barco de guerra extranjero, salía del país sin pagar nada. [PAUSA 2,5s]",
+   "pantalla": "",
+   "fuente": "Q p.141-142; mecanismo de la plata piña: sin página en el repo",
+   "estado": "[VERIFICAR] mecanismo; resto verificado"
+  },
+  "s06.p3": {
+   "dice": "Un comerciante alemán, Heinrich Witt, lo dejó escrito en su diario. [PAUSA 0,5s] En julio de mil ochocientos veinticinco supervisó un despacho de sesenta mil dólares para la casa inglesa Antony Gibbs. [PAUSA 0,5s] Habló con el arriero que había traído plata piña desde Arequipa. [PAUSA 0,5s] También conversó con un piloto que se había comprometido a subirla de contrabando a un barco de guerra. [PAUSA 0,4s] Se hizo esa noche, sin contratiempos. [PAUSA 6s]",
+   "pantalla": "",
+   "fuente": "Q p.142 n.33 (Witt 4-jul-1825, $60,000, Mersey)",
+   "estado": "verificado"
+  },
+  "s06.p4": {
+   "dice": "En tierra, el contrabando tenía protectores. [PAUSA 0,5s] El prefecto era la autoridad del gobierno en su departamento. [PAUSA 0,5s] Según un diplomático francés, como prefecto de Arequipa, La Fuente protegía el contrabando y desvió fondos públicos hasta juntar al menos doscientos mil pesos. [PAUSA 0,6s] Era el mismo La Fuente que había acusado a Riva-Agüero de dilapidar los fondos. [PAUSA 4s]",
+   "pantalla": "",
+   "fuente": "Q pp.142-143 y n.36 (La Fuente prefecto de Arequipa, ≥200.000 pesos, Barrère 1831)",
+   "estado": "verificado"
+  },
+  "s06.p5": {
+   "dice": "Entonces, mientras el Perú dejaba de pagar en Londres, la plata salía por mar, protegida por las autoridades que debían detenerla. [PAUSA 4s]",
+   "pantalla": "",
+   "fuente": "Q p.141-143; síntesis",
+   "estado": "verificado"
+  },
+  "s07.p1": {
+   "dice": "Lo que iba a pagar la deuda estaba en las islas de la costa: el guano, el excremento de las aves marinas. [PAUSA 0,6s] Unos experimentos de los años treinta mostraron que era un abono rico en nitrógeno y fósforo, con ventaja sobre otros. [PAUSA 3s]",
+   "pantalla": "",
+   "fuente": "Vizcarra p.18 (nitrógeno y fósforo)",
+   "estado": "verificado"
+  },
+  "s07.p2": {
+   "dice": "En noviembre de mil ochocientos cuarenta, el presidente Agustín Gamarra y su ministro de Hacienda, Ramón Castilla, dieron el primer contrato del guano. [PAUSA 2,5s] Por nueve años, una sola sociedad podría vender en Europa todo el guano que quisiera. [PAUSA 0,5s] La formaban un capitalista peruano y tres franceses. [PAUSA 0,5s] El peruano había sido socio de Kinder y de Robertson en Londres. [PAUSA 5s] A cambio, la sociedad pagó solo noventa mil pesos, en cuotas. [PAUSA 0,6s] El Estado necesitaba dinero con urgencia, porque se acercaba una guerra con Bolivia. [PAUSA 2,5s]",
+   "pantalla": "",
+   "fuente": "Q p.165 (Gamarra y Castilla, nov. 1840; Quirós y socios franceses; 90.000 pesos en cuotas, nueve años; contrato rescindido 1841)",
+   "estado": "verificado"
+  },
+  "s07.p3": {
+   "dice": "Según un diplomático de Estados Unidos, en Inglaterra el guano dejaba una ganancia neta de al menos cincuenta por ciento. [PAUSA 3s]",
+   "pantalla": "",
+   "fuente": "Q p.165 (Pickett 10 dólares/tonelada, al menos 50 %)",
+   "estado": "verificado"
+  },
+  "s07.p4": {
+   "dice": "Según Quiroz, fuentes independientes dan fe de sobornos a las más altas autoridades para conseguir estos contratos. [PAUSA 0,6s] El general Francisco de Vidal recordó en sus memorias el dinero que le ofrecía un agente de esa sociedad. [PAUSA 0,4s] Si lo hubiera aceptado, escribió, se habría convertido en el mayor millonario de la república. [PAUSA 2s]",
+   "pantalla": "",
+   "fuente": "Q p.165-166 (sobornos)",
+   "estado": "verificado"
+  },
+  "s07.p5": {
+   "dice": "Entonces, el Perú por fin tenía con qué pagar, y el primer contrato fue a parar a un antiguo socio del banquero de los préstamos. [PAUSA 4,5s]",
+   "pantalla": "",
+   "fuente": "Q p.165 (Quirós, Vidal y Fonseca)",
+   "estado": "verificado"
+  },
+  "s08.p1": {
+   "dice": "Pero el Estado no esperó a vender el guano para gastarlo. [PAUSA 0,6s] Siguió siendo el dueño, y encargó la venta a casas comerciales llamadas consignatarias. [PAUSA 0,5s] El consignatario vendía el guano en el extranjero, cobraba una comisión y le cargaba al Estado los gastos. [PAUSA 0,5s] Además le daba adelantos al gobierno: préstamos a cuenta del guano que todavía no se había vendido. [PAUSA 2s]",
+   "pantalla": "",
+   "fuente": "Q pp.166-167 (consignatarios)",
+   "estado": "verificado"
+  },
+  "s08.p2": {
+   "dice": "Según Quiroz, esos adelantos llegaron a cobrar hasta el uno por ciento de interés al mes. [PAUSA 0,4s] Son doce al año: el doble de lo que cobraba el préstamo de Londres. [PAUSA 1,5s] Y las consignaciones iban a casas dispuestas también a sobornar a funcionarios de sucesivos gobiernos. [PAUSA 1s]",
+   "pantalla": "",
+   "fuente": "Q pp.166-167 y n.105 (hasta el uno por ciento mensual)",
+   "estado": "verificado"
+  },
+  "s08.p3": {
+   "dice": "Desde mil ochocientos cuarenta y dos, el consignatario más importante fue la casa Gibbs: la misma para la que Witt despachaba plata. [PAUSA 3s]",
+   "pantalla": "",
+   "fuente": "Q p.167 (Gibbs 1842-1861)",
+   "estado": "verificado"
+  },
+  "s08.p4": {
+   "dice": "El que vendía el guano llevaba las cuentas, y además era el prestamista de su cliente. [PAUSA 0,5s] Para Quiroz, así los consignatarios tenían pocos incentivos para ser honestos con las cuentas. [PAUSA 0,5s] Y un gobierno que les debía plata tenía pocos motivos para cambiarlos. [PAUSA 2,5s]",
+   "pantalla": "",
+   "fuente": "Q p.167",
+   "estado": "verificado"
+  },
+  "s08.p5": {
+   "dice": "Un diplomático de Estados Unidos contó cómo fue uno de esos préstamos. [PAUSA 0,4s] El gobierno aceptó que una cuarta parte de lo que dejaba su guano se le pagara con sus propios papeles de deuda. [PAUSA 0,5s] Esos papeles valían en la calle alrededor de la quinta parte de lo que decían. [PAUSA 0,6s] Es decir: de cada cien pesos de guano, veinticinco se le pagaban al Estado con papel que valía unos cinco. [PAUSA 4s]",
+   "pantalla": "",
+   "fuente": "Q n.105 (Clay a Buchanan, 11-ene-1848: papeles con descuento ≈80 %, una cuarta parte)",
+   "estado": "verificado"
+  },
+  "s08.p6": {
+   "dice": "Entonces, el guano se gastaba antes de venderse, y el que lo vendía era también el que le prestaba al Estado. [PAUSA 4s]",
+   "pantalla": "",
+   "fuente": "Síntesis de s08",
+   "estado": "verificado"
+  },
+  "s09.p1": {
+   "dice": "Quedaba arreglar la deuda vieja con los acreedores de Londres. [PAUSA 1s] Castilla, ya presidente, se lo encargó a dos comisionados peruanos. [PAUSA 0,4s] El acuerdo se firmó en enero de mil ochocientos cuarenta y nueve. [PAUSA 1s]",
+   "pantalla": "",
+   "fuente": "Q p.178 (Castilla nombra a Osma y Barreda, dic-1848; Gibbs; manejo exclusivo)",
+   "estado": "verificado"
+  },
+  "s09.p2": {
+   "dice": "El arreglo fue un canje: los bonos viejos, que ya nadie pagaba, se cambiaron por bonos nuevos. [PAUSA 0,5s] A los intereses que el Perú no había pagado en más de veinte años también se les dio su bono. [PAUSA 0,6s] Así, la deuda reconocida llegó a unos tres millones seiscientas mil libras: casi el doble de lo prestado. [PAUSA 0,8s] Y para pagarla se comprometió la mitad de lo que dejara el guano vendido en Gran Bretaña. [PAUSA 3s]",
+   "pantalla": "",
+   "fuente": "Q p.179 (65 %); Q p.139; «casi el doble»: V tabla 1 p.13 no transcrita",
+   "estado": "[cotejo] «casi el doble»; resto verificado"
+  },
+  "s09.p3": {
+   "dice": "Los comisionados tenían que elegir una casa de Londres que hiciera el canje. [PAUSA 0,5s] Primero fueron a la casa Gibbs: a cambio de darle el manejo del canje, le pidieron para ellos una comisión de medio por ciento de todo el arreglo. [PAUSA 0,6s] Gibbs, según Quiroz, solo habría aceptado pagarla si quedaba justificada ante el gobierno peruano. [PAUSA 1s] Terminaron eligiendo a otra casa, que Quiroz llama de dudoso prestigio. [PAUSA 0,5s] Ese contrato incluía un premio no revelado para ellos. [PAUSA 0,6s] Además recibieron una comisión en bonos nuevos, y según Quiroz más que duplicaron ese beneficio en poco tiempo. [PAUSA 4,5s]",
+   "pantalla": "tira «COMISIÓN EN BONOS NUEVOS: LA MÁS QUE DUPLICAN EN POCO TIEMPO» (gramática rota: Media)",
+   "fuente": "Q p.178 (0,5 % a cambio de otorgarle el manejo exclusivo; «habría aceptado»; Murrieta «de dudoso prestigio»); p.179 («beneficio inicial más que duplicaron»; Osma, Barreda y Rivero)",
+   "estado": "verificado; Baja (3 beneficiarios, voz dice 2)"
+  },
+  "s09.p4": {
+   "dice": "Falta la cuenta que sacó Alfonso Quiroz: lo que costó la corrupción, comparado con lo que gastaba el Estado. [PAUSA 0,6s] Al final de la colonia, ese costo equivalía a unos cuatro de cada diez pesos del gasto. [PAUSA 0,6s] En la independencia temprana, por cada diez pesos que gastaba el Estado, equivalía a casi catorce. [PAUSA 1s] Pasa de diez porque Quiroz cuenta también costos indirectos: el contrabando y la inversión que no llegó. [PAUSA 3s]",
+   "pantalla": "",
+   "fuente": "Q cap. 2 p.551 cuadro A.7 (41 % colonia tardía; 139 % independencia temprana); Q p.158 (La Fuente 1843)",
+   "estado": "verificado; Baja (41 % incluye contrabando)"
+  },
+  "s09.p5": {
+   "dice": "Queda la última pregunta: ¿alguien pagó por todo lo anterior? [PAUSA 1,5s] Contra Kinder, los diplomáticos peruanos vieron un solo remedio, un juicio en Inglaterra, y lo llamaron un mal mayor. [PAUSA 2s]",
+   "pantalla": "",
+   "fuente": "Q p.140 y n.30 (un solo remedio… mal mayor); p.138; pp.142-143",
+   "estado": "verificado"
+  },
+  "s09.p6": {
+   "dice": "A La Fuente lo sacaron de la vicepresidencia en mil ochocientos treinta y uno, acusado de conspiración y de peculado. [PAUSA 0,3s] Peculado es robar los fondos públicos que uno tiene a su cargo. [PAUSA 0,5s] Años después volvió al gobierno, y llegó a ministro de Hacienda. [PAUSA 0,5s] Según Quiroz, en mil ochocientos cuarenta y tres se sospechaba que había huido con veintitrés mil dólares. [PAUSA 5s]",
+   "pantalla": "SOSPECHA · Q, P. 158",
+   "fuente": "Q p.153 (La Fuente obligado a dejar la vicepresidencia, abril 1831, conspiración y peculado); p.157; p.158 (1843, 23.000 dólares sospechados)",
+   "estado": "verificado; Media: La Fuente nunca presentado como vicepresidente"
+  },
+  "s09.p7": {
+   "dice": "Hubo excepciones, pero pocas. [PAUSA 0,4s] José de La Mar devolvió a su legítimo dueño la hacienda con que lo premiaron: según Quiroz, una acción correcta que otros líderes ignoraron. [PAUSA 4s]",
+   "pantalla": "Q, P. 146, N. 48",
+   "fuente": "Q p.146 y n.48 (La Mar uno de los pocos oficiales honestos; Ocucaje devuelta)",
+   "estado": "verificado; Media: «excepciones, pero pocas» cambia remate aprobado en v3 (G18)"
+  },
+  "s09.p8": {
+   "dice": "Entonces, ¿cuán endeudado nace un país que acaba de independizarse? [PAUSA 1,5s] Afuera, el Perú terminó debiendo casi el doble de lo que le prestaron. [PAUSA 1s] Londres quedó arreglado. [PAUSA 0,5s] Pero adentro seguía la otra pila: lo tomado y lo prestado en nombre de la patria. [PAUSA 0,5s] Según Quiroz, en general esa deuda no se había reconocido, o se había garantizado con billetes muy depreciados. [PAUSA 0,8s] Eran reclamos que casi no valían nada. [PAUSA 0,6s] Un año después, en marzo de mil ochocientos cincuenta, Castilla firmó una ley que abrió el camino para pagarlos. [PAUSA 0,6s] Entre los beneficiados estuvo José Rufino Echenique: le concedieron trece mil ochocientos pesos en vales. [PAUSA 5s]",
+   "pantalla": "ECHENIQUE RECIBIÓ 13 800 PESOS EN VALES · Q, P. 176, N. 126 (Media: «recibió» frente a «se le concedieron oficialmente»); PRÓXIMO · 1850",
+   "fuente": "Q p.170 y n.111 (ley del 16-mar-1850); p.551 (Castilla presidente 1845-1851); p.176 n.126 (13.800 pesos en vales «oficialmente»); p.179; «firmó»: ninguna página",
+   "estado": "[VERIFICAR] «Castilla firmó» (Alta, bloquea); Media: Echenique, «la otra pila»"
+  }
+ }
+}

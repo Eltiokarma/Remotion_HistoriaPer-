@@ -4050,6 +4050,60 @@
       }
     },
     {
+      "id": "e2-v0-largos",
+      "fase": "e2",
+      "titulo": "Ep. 2: V0 de diagnóstico con el flujo de los largos (biblia y guion v8)",
+      "entregable": "historia/videos/002-saqueo-patriota/flujo/: biblia, tablero de 61 filas y la V0 con 11 sillas. guion-v8.md con 17 frases cambiadas y cotejadas (0 altas, 0 medias) y 3 preguntas para Gerson; Gerson aprobó la v8 el 2026-12-12 con «siendo Castilla presidente». Segunda revisión contra el manual de largos del 11-dic (ritmo visual, plan de animación, render de revisión). La puerta pasa con condiciones. En la rama claude/exciting-dijkstra-qwzxtm, sin fusionar a main. Gerson aprobó la puerta el 2026-12-12: permiso para regrabar en ElevenLabs, pedido permanente del render de revisión por acto, sin prueba con personas por ahora; fusionado a main.",
+      "estado": "hecho",
+      "depende_de": [
+        "e2-vista-m4"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-11",
+        "fin": "2026-12-12"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/flujo/biblia.md",
+        "historia/videos/002-saqueo-patriota/flujo/vueltas/V0-episodio/decision.md",
+        "historia/videos/002-saqueo-patriota/guion-v8.md",
+        "historia/videos/002-saqueo-patriota/flujo/vueltas/V0-episodio/revision_manual_2026-12-12.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      }
+    },
+    {
+      "id": "e2-v8-regrabar",
+      "fase": "e2",
+      "titulo": "Ep. 2: regrabar la voz de la v8 en ElevenLabs («Joder Jolines», eleven_v4), las 10 escenas, por acto",
+      "entregable": "Una toma por escena, en ElevenLabs por regla de Gerson (2026-12-12), de las 10 escenas: las tomas de hoy son del clon de Higgsfield, y mezclarlas cambiaría el timbre en las costuras. Cada toma cotejada contra la v8, con −16 LUFS y un salto de tono menor a 2 semitonos en las costuras. Primero el acto piloto. Solo en un acto con fe (acta_fe_v8_2026-12-12.md: los cinco la tienen).",
+      "estado": "pendiente",
+      "depende_de": [
+        "e2-v0-largos"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": null,
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/flujo/vueltas/V0-episodio/notas_sonido.md",
+        "historia/videos/002-saqueo-patriota/guion-v8.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      }
+    },
+    {
       "id": "f4-pagina-revision",
       "fase": "f4",
       "titulo": "Página de revisión de episodios (notas por escena, dictado, bandeja y plan)",

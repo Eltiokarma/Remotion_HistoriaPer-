@@ -1,0 +1,3179 @@
+{
+ "episodio": "002-saqueo-patriota",
+ "nota": "Tablero de la V0 de diagnóstico del Ep. 2, juntado por Dirección el 2026-12-11 desde vueltas/V0-episodio/tablero_<silla>.json. Una fila por párrafo de voz de guion-v7.md (61). Cada silla corrige solo su columna y sube v.",
+ "filas": [
+  {
+   "id": "s00.p1",
+   "escena": "s00",
+   "acto": 1,
+   "v": 1,
+   "texto": {
+    "dice": "Londres, octubre de mil ochocientos veintidós. [PAUSA 0,5s] Todavía en guerra con España, el Perú firma su primer préstamo extranjero. [PAUSA 0,4s] Por cada cien libras que promete devolver, recibe setenta y cinco. [PAUSA 1,2s]",
+    "pantalla": "LONDRES · OCTUBRE DE 1822",
+    "fuente": "Q p.137 (primer préstamo 1,2 millones de libras al 6 %); p.138 y n.25 (octubre 1822); fecha 1820-1822 marco: Markham por fe del 1-dic",
+    "estado": "verificado (Q); Markham [cotejo] no reabierto"
+   },
+   "ensenar": {
+    "se_entiende": "Un país todavía en guerra firma en Londres su primer préstamo extranjero: promete devolver 100 libras y recibe 75.",
+    "concepto": "PRESENTA: préstamo extranjero; la cifra 75 de 100 (el porqué llega en s04.p3 y s05.p2). USA sin definir: «préstamo», «libras». Hallazgo H08 (el 75 es el precio de emisión del bono y nadie lo dice aún).",
+    "senal": "Mapa con Londres encendida y Lima apagada; contrato de 1822 y £1 200 000 solo en pantalla; cien monedas salen por la ruta del mar y llegan 75; rótulo «SE COMPROMETE A DEVOLVER: 100 · RECIBE: 75»; 1,2 s sin voz."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "presentar",
+    "plano": "corcho en el riel (detalle); 0 tomas de cámara, la mayor quietud 12 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "El mapa de costas (0–8,8 s, sin riel): Londres se enciende con «Londres» y Lima con «en guerra con España» (un tic cada una); el zoom entra al banco; las barras de 100 y 75 se dibujan hasta su cifra final y las 25 monedas se apartan (pesado, 1 s).",
+    "se_congela": "Las cifras (£1 200 000, 100, 75) quietas mientras se leen; las dos barras, una junto a la otra, para compararlas.",
+    "si_se_quita": "Sin las barras dibujadas no se ve que 75 es menos que 100: la pregunta de p2 queda sin la imagen que la motiva."
+   },
+   "imagen": {
+    "afirma": "Londres 1822: contrato, monedas y casa bancaria; la voz da fecha y 75 por cada 100 (ficha, sin cara inventada).",
+    "estado": "existe",
+    "pieza": "casa-bancaria-noche; obj-22-contrato-emprestito; obj-12-monedas; gato-sigilo"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 2,
+    "encendidos": 2,
+    "esquema": "A"
+   },
+   "sonido": {
+    "musica": "tensión · bajo · -44.5 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "abre: ¿por qué recibe 75 si promete 100? (hecho duro 0:08–0:12; recuerdos 0:43 y 6:02; se paga s04.p3 6:38)",
+    "riesgo": "alto"
+   },
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Hecho duro con dato que se pesa (75 de 100) antes del marco; Q, p. 138, n. 25."
+   }
+  },
+  {
+   "id": "s00.p2",
+   "escena": "s00",
+   "acto": 1,
+   "v": 1,
+   "texto": {
+    "dice": "¿Cuán endeudado nace un país que acaba de independizarse? [PAUSA 1s]",
+    "pantalla": "¿CUÁN ENDEUDADO NACE UN PAÍS QUE ACABA DE INDEPENDIZARSE?",
+    "fuente": "Pregunta aprobada por Gerson (4-dic); sin dato",
+    "estado": "sin dato"
+   },
+   "ensenar": {
+    "se_entiende": "La pregunta del episodio: cuán endeudado nace un país recién independizado.",
+    "concepto": "PRESENTA: la pregunta central («endeudado»). Se paga en s09.p8 (eco). Hallazgo H02 (la respuesta de s09.p8 no devuelve la cifra de adentro).",
+    "senal": "Ficha de la pregunta clavada entre las dos ciudades con «endeudado» (±0,5 s); 1 s sin voz."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "preguntar",
+    "plano": "viaje por el riel 1823→1821 (2.4 s) y luego corcho en el riel (medio); 2 tomas de cámara, la mayor quietud 1 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "La ficha de la pregunta se clava bajo el riel (−1,5°) y la cámara llega antes con un plano de 1,4 s para que no entre cortada por el borde.",
+    "se_congela": "La pregunta escrita, quieta mientras se dice (excepción declarada `texto-repite-voz`); todo lo demás del cuadro.",
+    "si_se_quita": "La pregunta central pierde su lugar en el riel y se queda solo en la voz (se oye a los 0:12 pero no se ve dónde vive)."
+   },
+   "imagen": {
+    "afirma": "La pregunta central se queda con el mapa de apertura y la mascota, sin dato nuevo en imagen.",
+    "estado": "existe",
+    "pieza": "apertura_mapa Natural Earth; mascota chistera-moneda"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 1,
+    "encendidos": 2,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "tensión · presente · -40.2 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "abre: ¿cuán endeudado nace un país que acaba de independizarse? (0:13–0:16, termina 16,2 s; se paga por partes s01.p6–p7, s03.p5, s05.p5; respuesta s09.p8 16:37)",
+    "riesgo": "medio"
+   },
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Pregunta central a 12,5–15,6 s de voz; margen de 2,5 s sobre los 15 s. Gerson 4-dic."
+   }
+  },
+  {
+   "id": "s00.p3",
+   "escena": "s00",
+   "acto": 1,
+   "v": 1,
+   "texto": {
+    "dice": "Adentro, en Lima, el nuevo gobierno se quedaba con las haciendas de quienes seguían fieles a España. [PAUSA 0,4s] Quiroz dice que los jefes de la independencia abusaron de la expropiación y del crédito en nombre de la causa patriota. [PAUSA 1,2s]",
+    "pantalla": "",
+    "fuente": "Q p.130 (San Martín y Monteagudo expropiaron 1821-1822); p.131 (secuestros)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Dentro del país, el nuevo gobierno se quedaba con las haciendas de los fieles a España, y Quiroz dice que los jefes patriotas abusaron de eso.",
+    "concepto": "USA ANTES DE PRESENTAR: «expropiación» (se llamará «secuestro» en s02.p3, H16), «crédito» (s01.p6 / s03.p3), «Quiroz» (nunca se presenta como historiador, H15), «adentro» como lugar (pasa a ser tipo de deuda en s01.p5, H01), «fieles a España» = «realistas» (s02.p3).",
+    "senal": "Lima se enciende; una hacienda recibe un lacre («CONFISCADA» en la pieza; en s02 el mismo hecho se rotula «SECUESTRADA»); cita «EN NOMBRE DE LA CAUSA PATRIOTA» · Q, P. 130; 1,2 s sin voz."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "contraponer",
+    "plano": "ventana: dentro de una foto viva (detalle); 1 tomas de cámara, la mayor quietud 10 s"
+   },
+   "animacion": {
+    "peso": "pesado (entrada a la foto) · ligero (rótulos)",
+    "se_mueve": "La cámara entra a la foto «LIMA · 1821-1822», que cobra vida (pesado, 1,25 s): la hacienda con lacre cae, CONFISCADA entra rotada, el medallón de Quiroz entra por la izquierda con la cita.",
+    "se_congela": "La frase «EN NOMBRE DE LA CAUSA PATRIOTA» con su página, quieta; la cámara dentro de la ventana, quieta.",
+    "si_se_quita": "Sin la caída de la hacienda no hay «quedarse con» en imagen (el verbo del párrafo) y Lima queda como fondo."
+   },
+   "imagen": {
+    "afirma": "Lima: el Estado se queda con haciendas de realistas; solo recortes genéricos, sin retrato de persona real.",
+    "estado": "existe",
+    "pieza": "valle-costa-central; hacienda-portada-capilla; medallon-garcia-del-rio-v2; medallon-san-martin"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 3,
+    "encendidos": 2,
+    "esquema": "A"
+   },
+   "sonido": {
+    "musica": "tensión · presente · -39.7 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "abre: ¿qué hizo adentro el gobierno con las haciendas? (0:17; se paga s02.p2–p5 2:53–3:50); «Quiroz» sin presentar; «causa patriota» (palabra del título C')",
+    "riesgo": "medio"
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Lado de adentro, con la cita textual en pantalla; paráfrasis sin comillas (Q, p. 130)."
+   }
+  },
+  {
+   "id": "s00.p4",
+   "escena": "s00",
+   "acto": 1,
+   "v": 1,
+   "texto": {
+    "dice": "Y afuera, sumando ese préstamo y el siguiente, al Perú le llegó solo la mitad. [PAUSA 0,4s] En mil ochocientos veintiséis, el Perú dejó de pagar. [PAUSA 3,5s]",
+    "pantalla": "1822 + 1825: LLEGA LA MITAD DE LOS DOS PRÉSTAMOS; IMPAGO · 1826",
+    "fuente": "Q p.139 (mitad tras comisiones, costos e interés adelantado: recibió el 50 %); p.140 (incumplimiento de 1826); Vizcarra p.11 (moratoria 1826-1849)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Afuera, de los dos préstamos juntos llegó solo la mitad, y en 1826 el Perú dejó de pagar.",
+    "concepto": "USA: «la mitad» (de los dos préstamos; no se concilia con el 75 de s00.p1, H09), «afuera» como lugar (H01). PRESENTA «dejó de pagar» = impago (término fijo; la voz nunca dice «impago»).",
+    "senal": "Ficha «1822 + 1825: LLEGA LA MITAD · DE LOS DOS PRÉSTAMOS»; sello IMPAGO · 1826 sobre la ruta; el mapa se pliega y se clava en el riel; 3,5 s sin voz (M1, el gato)."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "sellar",
+    "plano": "viaje por el riel 1821→1825 (3.2 s) y luego viaje por el riel (medio); 2 tomas de cámara, la mayor quietud 4 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "Vuelve de la foto al corcho (solemne, 1,3 s) y viaja de 1821 a 1825 (3,2 s): entran MITAD e IMPAGO; en la cola de 3,6 s el gato cruza de puntillas y esconde una moneda bajo la chistera (M1, escalón 1).",
+    "se_congela": "Las fichas MITAD e IMPAGO, de cerca y quietas; el gato en su pose fija chistera-moneda.",
+    "si_se_quita": "Sin el viaje no se ve «afuera» frente a «adentro» (los dos carriles); sin el gato se pierde la presentación de los ladrones chicos (M1)."
+   },
+   "imagen": {
+    "afirma": "Mitad llega, 1826 deja de pagar: monedas y contrato; Quiroz (Ep. 1) solo como medallón de autor.",
+    "estado": "existe",
+    "pieza": "obj-12-monedas; medallon-quiroz-b (Ep. 1)"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 2,
+    "encendidos": 2,
+    "esquema": "A"
+   },
+   "sonido": {
+    "musica": "tensión · presente · -41.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "abre: ¿por qué llegó la mitad y por qué dejó de pagar en 1826? (0:29; se paga s05.p2 7:54 y s05.p3 8:15)",
+    "riesgo": "alto"
+   },
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Cierra el gancho con «la mitad» (Q, p. 139) y el impago; deja pendiente el cómo, que pagan s04 y s05."
+   }
+  },
+  {
+   "id": "s01.p1",
+   "escena": "s01",
+   "acto": 1,
+   "v": 1,
+   "texto": {
+    "dice": "Ese contrato tiene una historia, y empieza dos años antes. [PAUSA 1s]",
+    "pantalla": "",
+    "fuente": "Q p.137-138 (contrato 1822); marco 1820 por fe del 1-dic",
+    "estado": "verificado; redacción sin pasada (Media: «contrato» vs «préstamo» del gancho)"
+   },
+   "ensenar": {
+    "se_entiende": "El contrato de Londres tiene una historia que empieza dos años antes.",
+    "concepto": "Puente narrativo: vuelta atrás de 1822 a 1820. Sin concepto nuevo.",
+    "senal": "La cámara retrocede por el riel de 1822 a 1820 (peso pesado); el movimiento guía anuncia el retroceso."
+   },
+   "estructura": {
+    "intensidad": 1,
+    "verbo": "enlazar",
+    "plano": "viaje por el riel 1825→1821 (3.3 s) y luego corcho en el riel (medio); 1 tomas de cámara, la mayor quietud 3 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "Viaje del riel de 1825 a 1821 (3,3 s): el cursor corre hacia atrás; el salto se recorre.",
+    "se_congela": "Todo lo clavado queda quieto; solo se mueve la cámara (M8).",
+    "si_se_quita": "Sin el viaje hacia atrás no se enseña la regla del riel («a la derecha es después», lo contrario es antes)."
+   },
+   "imagen": {
+    "afirma": "Transición a 1820: papeles de deuda y mascota, nada nuevo que explicar.",
+    "estado": "existe",
+    "pieza": "papeles-deuda; mascota galleta"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 0,
+    "encendidos": 0,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "tensión · bajo · -41.3 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "recuerda: el contrato de Londres (0:43); último recuerdo hasta s04.p1 (6:02)",
+    "riesgo": "medio"
+   },
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Retorno hacia atrás: «empieza dos años antes» promete la historia del contrato."
+   }
+  },
+  {
+   "id": "s01.p2",
+   "escena": "s01",
+   "acto": 1,
+   "v": 1,
+   "texto": {
+    "dice": "En mil ochocientos veinte, el general José de San Martín desembarcó en la costa del Perú con un ejército que venía de Chile. [PAUSA 0,5s] Venía a terminar con el virreinato: el Perú gobernado por un virrey, en nombre de la Corona española. [PAUSA 1,5s]",
+    "pantalla": "",
+    "fuente": "Q p.130 (en nombre de la causa patriota); Markham 1892 (1820, desembarco) no está en el repo",
+    "estado": "verificado Q; fecha [cotejo] por fe del 1-dic"
+   },
+   "ensenar": {
+    "se_entiende": "En 1820 San Martín llegó con un ejército para acabar con el virreinato, el Perú gobernado por un virrey en nombre de la Corona.",
+    "concepto": "PRESENTA: virreinato («el Perú gobernado por un virrey, en nombre de la Corona española»); virrey. USA: Corona (se repite en s04.p3).",
+    "senal": "Barco de la expedición y foto de San Martín en 1820; tira «VIRREINATO = TERRITORIO QUE GOBIERNA UN VIRREY EN NOMBRE DE LA CORONA» (definición queda a la vista hasta 2:55 según la auditoría de carteles: «lo viejo no se va»)."
+   },
+   "estructura": {
+    "intensidad": 1,
+    "verbo": "situar",
+    "plano": "ventana: dentro de una foto viva (detalle); 2 tomas de cámara, la mayor quietud 5 s"
+   },
+   "animacion": {
+    "peso": "pesado (foto) · natural (rótulos)",
+    "se_mueve": "Entra a la foto «LA COSTA DEL PERÚ · 1820» (pesado, 1,25 s) y vuelve al corcho; el rótulo de abajo «DESEMBARCA SAN MARTÍN» entra 0,8 s después de llenar el cuadro.",
+    "se_congela": "La definición VIRREINATO, quieta y legible hasta que la voz pasa a Pezuela (entonces sale, P5).",
+    "si_se_quita": "Sin la ventana, San Martín es un nombre en una ficha, sin costa que desembarcar."
+   },
+   "imagen": {
+    "afirma": "San Martín desembarca en 1820 con ejército de Chile: bahía desierta, transporte de tropas y medallón; bandera chilena 1817 es dudosa.",
+    "estado": "rehacer",
+    "pieza": "bahia-desierta-costa-sur; transporte-tropas-1820; medallon-san-martin; chilena-1817"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 4,
+    "encendidos": 4,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "tensión · bajo · -41.2 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": true,
+    "por_que": "Frase de manual de independencia; sirve para otro país; la voz no deja ver nada (falla folleto e imagen)."
+   }
+  },
+  {
+   "id": "s01.p3",
+   "escena": "s01",
+   "acto": 1,
+   "v": 1,
+   "texto": {
+    "dice": "En Lima mandaba el virrey Joaquín de la Pezuela, con quien cerró el episodio anterior. [PAUSA 0,4s] En mil ochocientos veintiuno lo depuso uno de sus propios generales, José de la Serna, que dirigió la última resistencia española. [PAUSA 0,6s] Ese mismo año, San Martín entró en Lima y proclamó la independencia. [PAUSA 0,5s] Pero faltaba ganarla: la guerra duró hasta fines de mil ochocientos veinticuatro. [PAUSA 2s]",
+    "pantalla": "",
+    "fuente": "Q p.131 y p.130 n.4; Pezuela depuesto 1821: Markham/fe del 1-dic; «episodio anterior» = G15",
+    "estado": "verificado en parte; [cotejo] fecha"
+   },
+   "ensenar": {
+    "se_entiende": "Cae el virrey Pezuela (1821), San Martín proclama la independencia, pero la guerra dura hasta fines de 1824.",
+    "concepto": "USA: virrey, independencia (ya conocida). Cuatro nombres y cuatro fechas en 22 s (carga alta: Pezuela, La Serna, San Martín, 1821, 1824).",
+    "senal": "Foto de Pezuela (del Ep. 1), La Serna con flecha «LO DEPONE, 1821», marca «28 DE JULIO DE 1821 · SE PROCLAMA LA INDEPENDENCIA», barra «LA GUERRA · 1820–1824» que se dibuja mientras suena «duró hasta fines…»."
+   },
+   "estructura": {
+    "intensidad": 1,
+    "verbo": "situar",
+    "plano": "viaje por el riel 1821→1819 (2.4 s) y luego corcho en el riel (general); 3 tomas de cámara, la mayor quietud 11 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "Dos viajes (1821→1819, 2,4 s; 1819→1822, 2,45 s); la flecha LO DEPONE, 1821 y el sello DEPUESTO caen en la foto de Pezuela.",
+    "se_congela": "La foto de Pezuela con su banda «VIRREY» (el sello no tapa el nombre); las demás piezas.",
+    "si_se_quita": "Sin la flecha y el sello no se ve quién depone a quién; el viaje deja de mostrar que los años pasan."
+   },
+   "imagen": {
+    "afirma": "Pezuela depuesto por La Serna en 1821: piezas del Ep. 1; el cartel dice más que la imagen, sin cara nueva.",
+    "estado": "existe",
+    "pieza": "EP1/PEZUELA; EP1/LASERNA; lima-desde-rimac"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 1,
+    "encendidos": 1,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "tensión · bajo · -42.4 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "sin bucle; presupone Ep. 1 («con quien cerró el episodio anterior», 1:02)",
+    "riesgo": "medio"
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": true,
+    "por_que": "60 palabras de cronología (inventario) y primera remisión al Ep. 1 (G15)."
+   }
+  },
+  {
+   "id": "s01.p4",
+   "escena": "s01",
+   "acto": 1,
+   "v": 1,
+   "texto": {
+    "dice": "Y una guerra hay que pagarla. [PAUSA 0,4s] La caja del Estado, el erario, ya estaba en ruinas antes de que llegara San Martín. [PAUSA 0,4s] Para pelear, las autoridades del virreinato les habían sacado préstamos a los comerciantes ricos de Lima: unos voluntarios, otros a la fuerza. [PAUSA 2s]",
+    "pantalla": "",
+    "fuente": "Q p.131 (salida obligada), p.135 (préstamos forzosos)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Una guerra hay que pagarla y la caja del Estado ya estaba vacía, porque el virreinato les había sacado préstamos a los comerciantes ricos de Lima.",
+    "concepto": "PRESENTA: erario («la caja del Estado, el erario»); préstamo forzoso («unos voluntarios, otros a la fuerza»). Término «comerciantes ricos de Lima»: en s02.p2 cambia a «élite comercial» y en s03.p3 a «comerciante» (H16). Escribano v5 #1 aplicado: «Corona»/«virreinato» en lugar de «el rey».",
+    "senal": "Ficha «EL ERARIO · LA CAJA DEL ESTADO» a máquina en el borde del riel; el papel del riel se ve gastado entre 1816 y 1821; flecha de despojo «PRÉSTAMOS DE GUERRA · DEL VIRREINATO» (primera flecha del episodio)."
+   },
+   "estructura": {
+    "intensidad": 1,
+    "verbo": "cargar",
+    "plano": "corcho en el riel (medio); 3 tomas de cámara, la mayor quietud 6 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "La barra de la guerra se dibuja sobre la cinta de 1820 a 1824 (plano abierto, 1,8 s); la primera flecha de despojo (ÉLITE → ERARIO) sale al decir «unos voluntarios, otros a la fuerza».",
+    "se_congela": "El erario vacío y la élite, en un solo cuadro, quietos mientras se leen.",
+    "si_se_quita": "Sin dibujar la barra no se ve que la guerra duró cuatro años; sin la flecha, el despojo queda solo dicho."
+   },
+   "imagen": {
+    "afirma": "Erario en ruinas y préstamos del virreinato: papeles de deuda, sin imagen propia del erario.",
+    "estado": "existe",
+    "pieza": "papeles-deuda; lima-desde-rimac"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 2,
+    "encendidos": 4,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "chacona · bajo · -41.8 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": false,
+    "por_que": "Giro del acto 1: la caja ya estaba en ruinas antes de San Martín (Q, p. 129); «Y una guerra hay que pagarla» es la única frase mudable."
+   }
+  },
+  {
+   "id": "s01.p5",
+   "escena": "s01",
+   "acto": 1,
+   "v": 1,
+   "texto": {
+    "dice": "De ahí salen las dos deudas de esta historia. [PAUSA 0,5s] La deuda de adentro es la que un país tiene con su propia gente. [PAUSA 0,5s] La de afuera es la que tiene con acreedores extranjeros, como el préstamo de Londres. [PAUSA 1s]",
+    "pantalla": "",
+    "fuente": "Q p.169 (deuda de expropiaciones y préstamos forzosos no reconocida o en billetes extremadamente depreciados)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Nacen dos deudas: la de adentro, con la propia gente, y la de afuera, con acreedores extranjeros como el préstamo de Londres.",
+    "concepto": "PRESENTA: deuda de adentro (interna) y deuda de afuera (externa); acreedor. «De ahí salen» (H14) afirma una causa que el libro no da. «Adentro/afuera» ya sonaron como lugares en s00.p3–p4 (H01). La voz nunca dice «interna/externa».",
+    "senal": "Los dos carriles reciben su nombre con la voz: «ADENTRO · EL PERÚ — LA DEUDA CON LA PROPIA GENTE DEL PAÍS» (abajo) y «AFUERA · LONDRES — LA DEUDA CON ACREEDORES EXTRANJEROS» (arriba); tira «ACREEDOR = AQUEL A QUIEN SE LE DEBE»."
+   },
+   "estructura": {
+    "intensidad": 1,
+    "verbo": "definir",
+    "plano": "viaje por el riel 1821→1822 (2.4 s) y luego corcho en el riel (general); 2 tomas de cámara, la mayor quietud 6 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "Viaje 1821→1822 (2,4 s) para pasar al carril de Londres; se rotulan ADENTRO y AFUERA.",
+    "se_congela": "Los dos carriles, quietos y rotulados, una vez que la cámara llega.",
+    "si_se_quita": "Sin el viaje y los carriles no se aprende «arriba es Londres, abajo es el Perú», que el episodio usa hasta el final."
+   },
+   "imagen": {
+    "afirma": "Dos deudas, adentro y afuera: flechas y fichas programadas; imagen de apoyo existente.",
+    "estado": "existe",
+    "pieza": "papeles-deuda; bandera chilena/británica programada"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 2,
+    "encendidos": 2,
+    "esquema": "A"
+   },
+   "sonido": {
+    "musica": "chacona · presente · -41.2 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "sin bucle nuevo (definición de las dos deudas); aquí cabría el anuncio del método de s01.p8",
+    "riesgo": "medio"
+   },
+   "texto_taller": {
+    "funcion": "sentido",
+    "debil": true,
+    "por_que": "«De ahí salen las dos deudas» afirma una causa que el libro no da (G9); las definiciones son abstractas. Cambio 1."
+   }
+  },
+  {
+   "id": "s01.p6",
+   "escena": "s01",
+   "acto": 1,
+   "v": 1,
+   "texto": {
+    "dice": "En el episodio anterior vimos el crédito público de la colonia: los préstamos con interés que la élite le hacía al tesoro colonial. [PAUSA 0,6s] Según Quiroz, el Perú independiente heredó más de catorce millones de pesos de deuda colonial, y aclara que era legítima: se debía de verdad. [PAUSA 1s]",
+    "pantalla": "",
+    "fuente": "Q cap. 2 (crédito de la colonia desde 1777, ep. 1); Q p.169",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "La colonia dejó más de 14 millones de pesos de deuda, y era legítima: se debía de verdad.",
+    "concepto": "USA: «crédito público de la colonia» (recuerdo del Ep. 1, sin definir de nuevo salvo «préstamos con interés que la élite le hacía al tesoro»); «interés» (primer uso, sin definir, H07); PRESENTA «legítima». Quiroz entra como autoridad sin presentación (H15). Primer contenido de «adentro»: la colonial; vuelve a aparecer solo como «la deuda de adentro» (H01, H02).",
+    "senal": "Pagaré del crédito público 1777–1815; medallón de Quiroz fuera del riel; legajo «MÁS DE 14 MILLONES DE PESOS · DEUDA COLONIAL QUE HEREDA EL PERÚ»."
+   },
+   "estructura": {
+    "intensidad": 1,
+    "verbo": "medir",
+    "plano": "viaje por el riel 1815→1821 (2.4 s) y luego viaje por el riel (general); 1 tomas de cámara, la mayor quietud 7 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "Viaje de ida y vuelta al tablero del Ep. 1 (1822→1815, 3,5 s; 1815→1821, 2,4 s): el salto se recorre; entra DEUDA14.",
+    "se_congela": "La ficha de los catorce millones, quieta mientras se lee.",
+    "si_se_quita": "Sin el viaje, «en el episodio anterior» es una frase sin lugar; el espectador no ve que viene del Ep. 1."
+   },
+   "imagen": {
+    "afirma": "Deuda heredada de la colonia: pieza de texto con cifra; sin imagen nueva que sustentar.",
+    "estado": "existe",
+    "pieza": "papeles-deuda"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 1,
+    "encendidos": 4,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "chacona · presente · -41.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "presupone Ep. 1 (se define en la frase); paga parcial de s00.p2: más de 14 millones de pesos adentro (1:54)",
+    "riesgo": "bajo"
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": true,
+    "por_que": "Cifra de 14 millones sin pesar y segunda remisión al Ep. 1 (G15)."
+   }
+  },
+  {
+   "id": "s01.p7",
+   "escena": "s01",
+   "acto": 1,
+   "v": 1,
+   "texto": {
+    "dice": "Los primeros años de la república sumaron otros reclamos sin pagar, por unos siete millones de pesos más. [PAUSA 2s]",
+    "pantalla": "",
+    "fuente": "Q p.135-136 (siete millones de pesos); p.136 (más de catorce millones)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Los primeros años de la república sumaron otros 7 millones de pesos en reclamos sin pagar.",
+    "concepto": "USA ANTES DE PRESENTAR: «reclamos» (se define en s03.p3). Segundo contenido de «adentro» (H03, H01).",
+    "senal": "Cuatro papeles «OTROS RECLAMOS SIN PAGAR · + UNOS 7 MILLONES DE PESOS» cuelgan del carril de abajo; 2 s sin voz."
+   },
+   "estructura": {
+    "intensidad": 1,
+    "verbo": "sumar",
+    "plano": "corcho en el riel (medio); 1 tomas de cámara, la mayor quietud 3 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "La cámara va a RECLAMOS7 (0,95 s) y la ficha se clava.",
+    "se_congela": "Las fichas DEUDA14 y RECLAMOS7, una junto a la otra: se comparan quietas.",
+    "si_se_quita": "Sin la ficha, «otros siete millones» queda sin cifra a la vista."
+   },
+   "imagen": {
+    "afirma": "Siete millones más de reclamos: texto y papeles; sin imagen propia.",
+    "estado": "existe",
+    "pieza": "papeles-deuda"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 1,
+    "encendidos": 4,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "chacona · bajo · -44.1 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "paga parcial de s00.p2: unos 7 millones de pesos más de reclamos (2:10)",
+    "riesgo": "bajo"
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Segunda cifra, corta, con 2 s de aire para leer los cuatro reclamos (Q, p. 135)."
+   }
+  },
+  {
+   "id": "s01.p8",
+   "escena": "s01",
+   "acto": 1,
+   "v": 1,
+   "texto": {
+    "dice": "Entonces, el país nació con dos deudas. [PAUSA 0,4s] La de adentro venía de la colonia y de la guerra; la de afuera empezaba en Londres. [PAUSA 1s] Vamos a seguirlas año por año, hasta mil ochocientos cuarenta y nueve. [PAUSA 0,4s] En cada caso vamos a anotar lo que se llevó cada uno y lo que le pasó después. [PAUSA 4s]",
+    "pantalla": "",
+    "fuente": "Q p.169; síntesis de s01",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "El país nació con dos deudas, y las vamos a seguir hasta 1849, anotando lo que se llevó cada uno y qué le pasó.",
+    "concepto": "SENAL DE ESTRUCTURA: «entonces» de la sección y plan del episodio (primero adentro, luego afuera, luego por mar). «Año por año» no es cierto (se pasa de largo 1827–1839, Escribano #28). Falta nombrar la tercera pasada (por mar).",
+    "senal": "La cámara se abre al riel completo (1777–1850), casi vacío a la derecha de 1822; única vez que se ve todo el camino antes de recorrerlo; 5 s sin voz. Es la imagen que junta lo dicho."
+   },
+   "estructura": {
+    "intensidad": 1,
+    "verbo": "concluir",
+    "plano": "viaje por el riel 1823→1849 (4.2 s) y luego corcho en el riel (general); 3 tomas de cámara, la mayor quietud 7 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "Plano abierto con los dos carriles («el país nació con dos deudas», 1,8 s), se abre al tramo 1820–1826 («año por año», 0,7 s) y viaja 1823→1849 (4,2 s); el cuervo se posa y se lleva la galleta en la cola (M2, escalón 1).",
+    "se_congela": "Las dos deudas, una en cada carril, quietas; el cuervo en su pose fija.",
+    "si_se_quita": "Sin el cierre en dos carriles, la escena no junta la idea (queda una pared de papelitos, P7); sin M2 se pierde la segunda presentación de los ladrones chicos."
+   },
+   "imagen": {
+    "afirma": "Cierre de escena con las dos deudas: tablero acumulado de flechas; imagen existente.",
+    "estado": "existe",
+    "pieza": "papeles-deuda; flechas programadas"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 0,
+    "encendidos": 0,
+    "esquema": "A"
+   },
+   "sonido": {
+    "musica": "chacona · presente · -42.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "abre: «lo que se llevó cada uno y lo que le pasó después» (2:17); cierre s09.p5–p7 15:44",
+    "riesgo": "alto"
+   },
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": true,
+    "por_que": "Cierre del acto 1 no ganado: repite p5 y promete método (cierre tapado). Cambio 1; el cierre A aprobado no se toca."
+   }
+  },
+  {
+   "id": "s02.p1",
+   "escena": "s02",
+   "acto": 2,
+   "v": 1,
+   "texto": {
+    "dice": "Con una guerra que pagar y sin dinero, los jefes de la independencia tomaron lo que había. [PAUSA 1s] De cada uno vamos a preguntar tres cosas: ¿qué hizo?, ¿cuánto dinero se llevó?, ¿qué le pasó? [PAUSA 1s]",
+    "pantalla": "",
+    "fuente": "Tres preguntas añadidas el 5-dic sin pasada; Q p.131 (qué hizo); p.132 y p.130 (cifra solo a veces)",
+    "estado": "verificado; Media: promete cifra que el libro no da para Monteagudo/Cochrane (G13)"
+   },
+   "ensenar": {
+    "se_entiende": "Los jefes tomaron lo que había y de cada uno se preguntan tres cosas: qué hizo, cuánto se llevó, qué le pasó.",
+    "concepto": "PRESENTA: las tres preguntas (A4-2 de la auditoría de nivel, ya aplicada en v7b). Son el criterio de lectura de todas las actas y sellos de s02–s09.",
+    "senal": "Pantalla negra con «¿QUÉ HIZO?», «¿CUÁNTO DINERO SE LLEVÓ?», «¿QUÉ LE PASÓ?» (PREGUNTAS_EXPEDIENTE, texto fijo en el animatic). Las actas posteriores deben abrirse con los tres campos (A4-1 sigue abierto: Imagen/Pantalla)."
+   },
+   "estructura": {
+    "intensidad": 2,
+    "verbo": "plantear",
+    "plano": "viaje por el riel 1849→1821 (4.2 s) y luego corcho en el riel (general); 1 tomas de cámara, la mayor quietud 9 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "Abre con un viaje de 1849 a 1821 (4,2 s, sin anticipación: abre la escena), el más largo en px del episodio.",
+    "se_congela": "Al llegar, la cámara se queda en planos quietos de composición.",
+    "si_se_quita": "Sin el viaje, la escena arranca en 1821 sin recorrido y se pierde el empalme con el final de s01."
+   },
+   "imagen": {
+    "afirma": "Tres preguntas por jefe (qué hizo, cuánto, qué le pasó): fichas; sin cara nueva.",
+    "estado": "existe",
+    "pieza": "sello-lacre; barras-plata-apiladas"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 0,
+    "encendidos": null,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "chacona · presente · -44.6 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "abre: tres preguntas por personaje (¿qué hizo?, ¿cuánto se llevó?, ¿qué le pasó?) (2:39); sin recuerdo hasta 15:44; el libro no da monto para varios",
+    "riesgo": "alto"
+   },
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Promete tres preguntas por acusado; ángulo del acto: tomar, no vender, premiar."
+   }
+  },
+  {
+   "id": "s02.p2",
+   "escena": "s02",
+   "acto": 2,
+   "v": 1,
+   "texto": {
+    "dice": "Entre mil ochocientos veintiuno y mil ochocientos veintidós, San Martín y su ministro Bernardo Monteagudo expropiaron a la élite comercial de Lima. [PAUSA 0,6s] Algunos peruanos indignados protestaron. [PAUSA 0,3s] Según ellos, Monteagudo mandaba sacar los tesoros de las iglesias, no para salvar a la patria sino para pagar espías y obras inútiles. [PAUSA 0,8s] En mil ochocientos veintidós lo expulsaron de Lima. [PAUSA 4,5s]",
+    "pantalla": "acta Monteagudo: FUENTE QUIROZ, P. 131; sello EXPULSADO · 1822 (el año está en p.130 n.4: sugerir PP. 130-131)",
+    "fuente": "Q p.130 (expropiaron y dilapidaron a la élite mercantil, 1821-1822; título «Saqueo patriota»); p.131 (≈ 2 millones de pesos)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "San Martín y Monteagudo expropiaron a la élite comercial de Lima; Monteagudo mandó sacar los tesoros de las iglesias y fue expulsado en 1822.",
+    "concepto": "USA: «expropiaron» (H16), «élite comercial» (era «comerciantes ricos»). Cuatro nombres/fechas nuevos en 20 s.",
+    "senal": "Acta de Monteagudo (celda aparte, se llena con la voz) con sello «EXPULSADO · 1822»; folleto de los peruanos indignados."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "acusar",
+    "plano": "corcho en el riel (general); 4 tomas de cámara, la mayor quietud 9 s"
+   },
+   "animacion": {
+    "peso": "pesado (acta) · solemne (carpeta)",
+    "se_mueve": "La carpeta cruza el cuadro (1,0 s, solemne) y el acta de Monteagudo se abre; sus campos se escriben a 40 caracteres por segundo y queda su sello; VECINOS e IGLESIAS entran.",
+    "se_congela": "Los campos del acta, una vez escritos (incluido «NO CONSTA EN EL LIBRO»); el cuadro sin mascota.",
+    "si_se_quita": "Sin la carpeta y el acta, Monteagudo es una foto sin las tres preguntas del expediente."
+   },
+   "imagen": {
+    "afirma": "San Martín y Monteagudo expropian: busto de Monteagudo sale de retrato póstumo y discutido; vecinos de espaldas (sin cara).",
+    "estado": "rehacer",
+    "pieza": "medallon-monteagudo + busto v7; vecino-protesta-1822; medallon-san-martin"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 5,
+    "encendidos": 3,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "chacona · bajo · -42.3 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: carpeta 0.45 a 33.2 s de la escena; sello 0.45 a 40.0 s de la escena"
+   },
+   "plataforma": {
+    "bucle": "paga parcial de s00.p3: expropiaron a la élite; Monteagudo expulsado (2:53)",
+    "riesgo": "bajo"
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Escena concreta (tesoros de iglesias, espías, obras inútiles; Q, p. 131)."
+   }
+  },
+  {
+   "id": "s02.p3",
+   "escena": "s02",
+   "acto": 2,
+   "v": 1,
+   "texto": {
+    "dice": "El método tenía nombre: secuestro. [PAUSA 0,5s] El Estado se quedaba con las haciendas y las casas de los realistas, los españoles y criollos fieles a España. [PAUSA 0,6s] Se valoraron en unos dos millones de pesos. [PAUSA 3s]",
+    "pantalla": "",
+    "fuente": "Q p.131 (secuestro; realistas); p.129 n.2 (edicto) para la venta",
+    "estado": "verificado; Baja (venta antes prohibida)"
+   },
+   "ensenar": {
+    "se_entiende": "El método se llamaba secuestro: el Estado se quedaba con las haciendas y casas de los realistas, valoradas en unos 2 millones de pesos.",
+    "concepto": "PRESENTA: secuestro (dos sentidos en el castellano de hoy: privar de libertad / embargo estatal; se desambigua en la misma frase, H19), realistas («los españoles y criollos fieles a España»).",
+    "senal": "Cinco propiedades entran una por una con lacre «SECUESTRADA»; tira «SECUESTRO = EL ESTADO EMBARGA LOS BIENES DE UN ENEMIGO Y SE QUEDA CON ELLOS · JUZGADO DE SECUESTROS»; «REALISTAS = FIELES A ESPAÑA · Q, P. 131»; «SECUESTRADAS: ≈ 2 MILLONES DE PESOS»."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "explicar",
+    "plano": "corcho en el riel (medio); 2 tomas de cámara, la mayor quietud 5 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "La cámara entra a la foto «LA COSTA CENTRAL · HACIENDAS SECUESTRADAS» (pesado, 0,9 s): las haciendas se acumulan con su lacre, una por paso («tomar, no vender, premiar»).",
+    "se_congela": "Cada hacienda ya puesta queda quieta; la cámara dentro de la ventana, quieta.",
+    "si_se_quita": "Sin la acumulación no se ve el método; queda «secuestro» como palabra."
+   },
+   "imagen": {
+    "afirma": "Secuestro de haciendas y casas, unos dos millones de pesos: cinco recortes genéricos de hacienda.",
+    "estado": "existe",
+    "pieza": "hacienda-cana-trapiche; hacienda-vina-lagar; huerta-acequia-tapial; casona-lima-balcon-cajon; obj-61-letrero-se-vende"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 4,
+    "encendidos": 3,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "chacona · presente · -44.8 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: carpeta 0.4 a 46.4 s de la escena"
+   },
+   "plataforma": {
+    "bucle": "paga s00.p3: el método se llama secuestro (3:19)",
+    "riesgo": "bajo"
+   },
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Nombra el mecanismo (secuestro) y da los dos millones (Q, p. 131); el dato se pesa en s03 (pregunta 3)."
+   }
+  },
+  {
+   "id": "s02.p4",
+   "escena": "s02",
+   "acto": 2,
+   "v": 1,
+   "texto": {
+    "dice": "La idea era venderlas para llenar la caja. [PAUSA 0,4s] Pero el secuestro espantó la inversión y empeoró la economía, y así eran difíciles de vender: no sirvieron para aumentar los ingresos del Estado. [PAUSA 0,8s] Con los años, la mayor parte se entregó a oficiales que pedían recompensa por la guerra. [PAUSA 1s]",
+    "pantalla": "",
+    "fuente": "Q p.131 («Esta política provocó mayores problemas económicos y una caída de la inversión»)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Las haciendas no se pudieron vender porque el secuestro espantó la inversión, así que no llenaron la caja y casi todas terminaron como premio para oficiales.",
+    "concepto": "USA: «caja» (= erario, s01.p4), «recompensa»/«premio» (primer sentido, H18). Eslabón causal SOLO EN LA VOZ: secuestro → cae la inversión → no se pueden vender (H20).",
+    "senal": "Letrero «SE VENDE» cuelga de las cinco y ninguna se mueve; flecha punteada «CASI NADA A LA CAJA»; las cinco viajan en arco a «HACIENDAS COMO PREMIO». La caída de la inversión no tiene pieza."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "mostrar",
+    "plano": "corcho en el riel (medio); 0 tomas de cámara, la mayor quietud 15 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "Dentro de la ventana: las haciendas pasan de «no se venden» a «se entregan a oficiales» (el paso 2 y el 3 del secuestro).",
+    "se_congela": "El rótulo de la cifra (dos millones de pesos) quieto mientras se lee.",
+    "si_se_quita": "Sin el segundo y el tercer paso, la escena se queda en «tomar» y el premio no se ve."
+   },
+   "imagen": {
+    "afirma": "Venta difícil de lo secuestrado: letrero y haciendas; sin imagen del resultado que dice la voz.",
+    "estado": "existe",
+    "pieza": "obj-61-letrero-se-vende; casona-lima-balcon-cajon"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 0,
+    "encendidos": 1,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "chacona · bajo · -42.3 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": false,
+    "por_que": "Giro del acto 2: el secuestro hundió lo que quería vender (Q, p. 131)."
+   }
+  },
+  {
+   "id": "s02.p5",
+   "escena": "s02",
+   "acto": 2,
+   "v": 1,
+   "texto": {
+    "dice": "La cuenta queda así: el dueño perdió su hacienda, el Estado no cobró casi nada, y la tierra terminó en manos de un oficial. [PAUSA 3s]",
+    "pantalla": "",
+    "fuente": "Q p.131 («Eventualmente» a oficiales); p.132 (Echenique entre oficiales premiados)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Cuenta final del secuestro: el dueño perdió, el Estado casi no cobró y la tierra terminó en manos de un oficial.",
+    "concepto": "SENAL DE ESTRUCTURA: el «entonces» del mecanismo, en una frase de tres sujetos (dueño, Estado, oficial). Modelo del párrafo que cierra con la idea a la vista.",
+    "senal": "Tira en fila «TOMAR · NO VENDER · PREMIAR»; los tres pasos quedan acumulados; 3 s sin voz."
+   },
+   "estructura": {
+    "intensidad": 2,
+    "verbo": "sumar",
+    "plano": "corcho en el riel (medio); 0 tomas de cámara, la mayor quietud 7 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "Sale de la foto (solemne, 1,3 s) y quedan juntas las tres consecuencias: el dueño pierde, el Estado no cobra, el oficial recibe.",
+    "se_congela": "La cuenta de tres líneas, quieta y legible: es lo que se compara.",
+    "si_se_quita": "Sin la cuenta final, el espectador sale de la ventana con un montón de haciendas y sin la conclusión."
+   },
+   "imagen": {
+    "afirma": "Cuenta final: dueño pierde, Estado no cobra, oficial se queda: recortes y oficial de espaldas.",
+    "estado": "existe",
+    "pieza": "oficial-reclama; hacienda-portada-capilla"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 3,
+    "encendidos": 1,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "chacona · bajo · -44.1 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "micro-recuerdo de las tres preguntas: «La cuenta queda así» (3:50), solo para las haciendas",
+    "riesgo": "bajo"
+   },
+   "texto_taller": {
+    "funcion": "sentido",
+    "debil": false,
+    "por_que": "Tres pasos quietos (tomar, no vender, premiar); recapitula (G13)."
+   }
+  },
+  {
+   "id": "s02.p6",
+   "escena": "s02",
+   "acto": 2,
+   "v": 1,
+   "texto": {
+    "dice": "En el episodio anterior, el premio era lo que se llevaba el virrey. [PAUSA 0,5s] Ahora el premio era una hacienda. [PAUSA 0,8s] Entre los oficiales premiados estuvo José Rufino Echenique. [PAUSA 2s]",
+    "pantalla": "",
+    "fuente": "Q p.131-132; «episodio anterior» = G15",
+    "estado": "verificado; Baja"
+   },
+   "ensenar": {
+    "se_entiende": "Antes el premio era lo que se llevaba el virrey; ahora el premio era una hacienda; entre los premiados estuvo Echenique.",
+    "concepto": "USA: «premio» en dos sentidos seguidos (el del virrey, del Ep. 1; la hacienda) y «oficiales premiados»; en s09.p3 aparece un tercero (H18). «El episodio anterior» supone haber visto el Ep. 1. Echenique se siembra sin dato (Escribano: baja).",
+    "senal": "Hilo crudo «premio del virrey» desde el Ep. 1; foto de Echenique con marco almagre; sin mascotas (iglesias, realistas)."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "comparar",
+    "plano": "corcho en el riel (medio); 4 tomas de cámara, la mayor quietud 3 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "La cámara va a OFICIALES y luego a ECHENIQUE (0,95 s cada una; plano de 1,2 s con la flecha entera); entran con su banda de cargo.",
+    "se_congela": "La ficha de oficiales, quieta y legible; Echenique con su cargo a la vista.",
+    "si_se_quita": "Sin los planos, Echenique es un nombre más; se pierde el enlace con el episodio anterior («el premio era lo que se llevaba el virrey»)."
+   },
+   "imagen": {
+    "afirma": "Echenique premiado con hacienda: el busto muestra al hombre maduro de 1851, no al oficial de 1821.",
+    "estado": "rehacer",
+    "pieza": "medallon-echenique + busto v7; hacienda-portada-capilla"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 2,
+    "encendidos": 4,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "chacona · presente · -42.4 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "siembra: Echenique premiado con una hacienda (4:01; se paga s09.p8 16:37); «premio» remite al Ep. 1",
+    "riesgo": "bajo"
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Retorno con cambio: el premio del virrey pasa a hacienda; planta a Echenique para s09."
+   }
+  },
+  {
+   "id": "s02.p7",
+   "escena": "s02",
+   "acto": 2,
+   "v": 1,
+   "texto": {
+    "dice": "Tampoco se salvó la plata que el gobierno de San Martín había juntado. [PAUSA 0,4s] Se la llevó el almirante Thomas Cochrane, el jefe de la flota chilena de la expedición. [PAUSA 0,4s] No le habían pagado, y se cobró por su cuenta. [PAUSA 3s]",
+    "pantalla": "acta Cochrane: cifra «NO CONSTA EN EL LIBRO» (Q p.132)",
+    "fuente": "Q p.132 (Cochrane: servicios y gastos impagos, se apropió de las reservas de plata en barras)",
+    "estado": "verificado; Media: «se cobró» fija un motivo (G10)"
+   },
+   "ensenar": {
+    "se_entiende": "Cochrane, jefe de la flota, se llevó la plata que San Martín había juntado porque no le habían pagado.",
+    "concepto": "Sin concepto nuevo. Cochrane/almirante/flota: nombre y cargo en una frase. Escribano A2-11: falta página para «se cobró por su cuenta».",
+    "senal": "Fragata chilena y barras de plata «RESERVAS DE PLATA EN BARRAS» que suben al barco; flecha «SE COBRA EN PLATA»; la marca del riel queda vacía con el contorno; 3 s sin voz."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "señalar",
+    "plano": "corcho en el riel (general); 2 tomas de cámara, la mayor quietud 4 s"
+   },
+   "animacion": {
+    "peso": "pesado (ventana) · solemne (fragata)",
+    "se_mueve": "Entra a la foto «EL CALLAO · 1821» (pesado, 1,25 s); la fragata de Cochrane cruza y tapa el cuadro (2,0 s, transición 3) y vuelve al corcho con COCHRANE.",
+    "se_congela": "COCHRANE con su cargo; la ventana, quieta mientras la fragata cruza.",
+    "si_se_quita": "Sin la fragata no se ve que «se la llevó»: el verbo del párrafo queda sin imagen."
+   },
+   "imagen": {
+    "afirma": "Cochrane se cobra con la plata del Estado: silueta sin cara (retrato sin licencia) y fragata con bandera chilena dudosa.",
+    "estado": "rehacer",
+    "pieza": "medallon-silueta-cochrane; fragata-escuadra-chilena; barras-plata-apiladas; chilena-1817"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 3,
+    "encendidos": 3,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "chacona · bajo · -41.6 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "abre sin pago: ¿qué le pasó a Cochrane? (4:12; sin cifra ni desenlace)",
+    "riesgo": "medio"
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": true,
+    "por_que": "La promesa de «¿cuánto dinero se llevó?» queda sin respuesta en la voz (Cochrane, sin monto, Q, p. 132). Cambio 2."
+   }
+  },
+  {
+   "id": "s02.p8",
+   "escena": "s02",
+   "acto": 2,
+   "v": 1,
+   "texto": {
+    "dice": "Quiroz le puso un nombre a todo esto. [PAUSA 1s] Saqueo patriota. [PAUSA 2,5s]",
+    "pantalla": "",
+    "fuente": "Q p.130 (título y expresión «saqueo patriota»)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Quiroz le puso nombre a todo esto: saqueo patriota.",
+    "concepto": "PRESENTA: la palabra del episodio («saqueo patriota»), a pantalla completa y quieta, 2,5 s tras la voz. Es la etiqueta que agrupa secuestro, premios, billetes y préstamos de la sección.",
+    "senal": "Palabra clave a pantalla completa (excepción declarada: texto-repite-voz); imagen que junta lo dicho al cierre de s02."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "nombrar",
+    "plano": "corcho en el riel (medio); 0 tomas de cámara, la mayor quietud 4 s"
+   },
+   "animacion": {
+    "peso": "quieto (palabra clave)",
+    "se_mueve": "Un velo oscuro entra y SAQUEO PATRIOTA aparece a pantalla completa, a 150 px, sin movimiento; la fuente entra 0,9 s después.",
+    "se_congela": "Todo: la palabra del episodio va quieta (2,5 s de voz y la cola).",
+    "si_se_quita": "Sin la tarjeta, el título del episodio nunca se ve; la escena termina sin cierre. Atención: el corte a s03 es seco (M13 abierto)."
+   },
+   "imagen": {
+    "afirma": "Palabra clave saqueo patriota: sin imagen nueva.",
+    "estado": "existe",
+    "pieza": "sello-lacre"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 0,
+    "encendidos": 3,
+    "esquema": "A"
+   },
+   "sonido": {
+    "musica": "tensión · presente · -46.1 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "paga: la palabra «saqueo patriota» suena por primera vez (4:26); 4:00 de espera para quien entró por el título C'",
+    "riesgo": "alto"
+   },
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Cierre ganado: «el método tenía nombre» (p3) vuelve como título de Quiroz (Q, p. 130)."
+   }
+  },
+  {
+   "id": "s03.p1",
+   "escena": "s03",
+   "acto": 2,
+   "v": 1,
+   "texto": {
+    "dice": "En mayo de mil ochocientos veinticuatro, el cónsul de Estados Unidos llamó invasores a los que vinieron a proclamar la libertad y la independencia. [PAUSA 3s]",
+    "pantalla": "",
+    "fuente": "Q p.135 y n.18 (Tudor, mayo 1824, Callao 3-may-1824)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Un cónsul de EE. UU. llamó invasores, en 1824, a los que venían a proclamar la libertad.",
+    "concepto": "Sin concepto. Gancho de contraste de s03 (los libertadores vistos desde fuera). «Invasores» no se explica ni se conecta con la cadena.",
+    "senal": "Sin dato: ver tira y cita en animatic. Pausa de 3 s tras la frase."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "contrastar",
+    "plano": "viaje por el riel 1821→1824 (2.4 s) y luego corcho en el riel (medio); 1 tomas de cámara, la mayor quietud 6 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "Viaje 1821→1824 (2,4 s); la carta del cónsul Tudor entra (CARTA_TUDOR).",
+    "se_congela": "La carta y sus adjetivos («invasores»), quietos mientras se leen (pausa de 3 s).",
+    "si_se_quita": "Sin el viaje no se ve el salto de 1821 a 1824; la cita queda sin fecha en el riel."
+   },
+   "imagen": {
+    "afirma": "Cónsul de EE. UU. 1824 llama invasores a los libertadores: bandera española 1785 y Real Felipe; sin retrato del cónsul.",
+    "estado": "existe",
+    "pieza": "real-felipe-desde-mar; espanola-guerra-1785; obj-49-caliz-candelero"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 2,
+    "encendidos": 3,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "tensión · presente · -40.3 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Cita de Tudor (Q, p. 135): la voz de época que abre el acto."
+   }
+  },
+  {
+   "id": "s03.p2",
+   "escena": "s03",
+   "acto": 2,
+   "v": 1,
+   "texto": {
+    "dice": "Para entonces mandaba Simón Bolívar. [PAUSA 0,4s] San Martín ya se había ido del Perú, y Bolívar llegó para la campaña final: la que venció al ejército realista. [PAUSA 0,6s] Siguió el mismo camino. [PAUSA 0,5s] Confiscó los bienes de los que se habían refugiado en la fortaleza del Callao, el último bastión realista. [PAUSA 0,5s] Y ordenó tomar los adornos de plata de las iglesias para mantener al ejército. [PAUSA 0,8s] En mil ochocientos veintiséis, con el Estado en extrema penuria y endeudado, el Congreso lo recompensó con más de un millón de pesos. [PAUSA 4,5s]",
+    "pantalla": "acta Bolívar: MÁS DE UN MILLÓN DE PESOS, PREMIO DEL CONGRESO EN 1826",
+    "fuente": "Q p.133 (Bolívar y Sánchez Carrión 1824-25, Real Felipe; Congreso servil 1826 más de un millón de pesos); p.132",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Bolívar siguió el mismo camino: confiscó bienes del Callao, tomó la plata de las iglesias y el Congreso lo premió con más de un millón de pesos en 1826.",
+    "concepto": "USA: «confiscó» (tercer verbo para lo mismo: expropiar/secuestrar/confiscar, H16), «ejército realista», «recompensó» (premio, H18). Tramo de 29,0 s de voz seguida sin pausa ≥ 1 s (H21).",
+    "senal": "Acta de Bolívar (QUÉ HIZO / LO QUE SIGUIÓ: «PREMIO: +1 MILLÓN», sin unidad: Escribano §2 caso 10); marcas «1822 SAN MARTÍN DEJA EL PERÚ» y «1823 LLEGA BOLÍVAR» sin voz."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "repetir",
+    "plano": "ventana: dentro de una foto viva (detalle); 3 tomas de cámara, la mayor quietud 13 s"
+   },
+   "animacion": {
+    "peso": "pesado (acta) · solemne (carpeta)",
+    "se_mueve": "Entra a la foto «EL CALLAO · 1824-1825»; la carpeta cruza (1,0 s) y el acta de Bolívar se abre y se escribe; CONGRESO26 con el sello RECOMPENSADO bajo el nombre, no encima.",
+    "se_congela": "El acta de Bolívar, una vez escrita; el sello RECOMPENSADO, quieto.",
+    "si_se_quita": "Sin el acta, la comparación con Monteagudo (las mismas tres preguntas) no se ve."
+   },
+   "imagen": {
+    "afirma": "Bolívar confisca igual: busto con gestos; el reloj del gesto ansioso es de la imagen, no del libro.",
+    "estado": "existe",
+    "pieza": "medallon-bolivar + busto v7; mano-cierra-cofre"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 6,
+    "encendidos": 2,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "tensión → golpe · presente · -41.4 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: carpeta 0.45 a 38.5 s de la escena"
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Enumeración con rumbo que termina en la ironía de la recompensa (Q, p. 133); el «millón» se puede pesar (pregunta 3)."
+   }
+  },
+  {
+   "id": "s03.p3",
+   "escena": "s03",
+   "acto": 2,
+   "v": 1,
+   "texto": {
+    "dice": "Falta ver qué pasó con los que perdieron algo. [PAUSA 0,5s] Al dueño de una casa secuestrada, o al comerciante obligado a prestar, le quedaba un reclamo contra el Estado. [PAUSA 0,5s] A veces le daban un billete del gobierno: un papel que prometía pagar después. [PAUSA 0,6s] El Estado no pagaba, y emitía más billetes sin respaldo. [PAUSA 0,5s] Así perdió el crédito en su propio país: ya nadie quería prestarle. [PAUSA 2s]",
+    "pantalla": "",
+    "fuente": "Q p.135 (billetes sin respaldo adecuado); p.169",
+    "estado": "verificado; Baja (omite «adecuado»)"
+   },
+   "ensenar": {
+    "se_entiende": "A los que perdieron algo les quedó un reclamo contra el Estado, a veces un billete que no se pagó; el Estado emitió más billetes sin respaldo y perdió el crédito dentro del país.",
+    "concepto": "PRESENTA: reclamo (dos escenas después de usarlo, H03), billete del gobierno, «sin respaldo» (solo en pantalla), crédito («ya nadie quería prestarle»). «El comerciante obligado a prestar» no dice de qué gobierno (Escribano #7). ESLABÓN CLAVE de la cadena: aquí «lo tomado» pasa a ser deuda.",
+    "senal": "De cada cosa tomada sale un papel «RECLAMO» con chinche; uno se vuelve billete «VALE POR… · EL ESTADO PAGARÁ»; los billetes se multiplican en cascada y pierden color; tira «SIN RESPALDO = NO HAY CON QUÉ PAGARLO»; la mano de un comerciante cierra su cofre."
+   },
+   "estructura": {
+    "intensidad": 4,
+    "verbo": "acumular",
+    "plano": "corcho en el riel (medio); 4 tomas de cámara, la mayor quietud 6 s"
+   },
+   "animacion": {
+    "peso": "pesado (tiras)",
+    "se_mueve": "Los papeles RECLAMO, BILLETE y los billetes sin respaldo entran uno tras otro bajo la misma barra (planos de 0,95 s, uno por idea); según el guion, los billetes se multiplican en cascada y pierden color sin deformarse el papel.",
+    "se_congela": "El reclamo y el billete ya puestos, quietos: son lo que se compara.",
+    "si_se_quita": "Sin la cascada que pierde color no se ve «sin respaldo»; queda el término en una tira."
+   },
+   "imagen": {
+    "afirma": "Reclamo convertido en billete del gobierno o recibo: tres piezas de expediente existentes.",
+    "estado": "existe",
+    "pieza": "billete-gobierno; recibo-prestamo-forzoso; papeles-deuda"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 3,
+    "encendidos": 3,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "golpe · presente · -40.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: sello 0.45 a 47.2 s de la escena; carpeta 0.4 a 54.9 s de la escena"
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": false,
+    "por_que": "Giro: lo tomado se vuelve reclamo y billete sin respaldo (Q, p. 135)."
+   }
+  },
+  {
+   "id": "s03.p4",
+   "escena": "s03",
+   "acto": 2,
+   "v": 1,
+   "texto": {
+    "dice": "Quiroz ve ahí el primer ejemplo de una costumbre: tapar el saqueo con más deuda pública. [PAUSA 0,6s] Esa deuda la terminaría pagando la gente común, y más cara. [SILENCIO 2s]",
+    "pantalla": "",
+    "fuente": "Q p.136 (primer ejemplo de una tendencia…)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Quiroz ve ahí la primera vez que el saqueo se tapó con deuda pública, y esa deuda la terminaría pagando la gente común, y más cara.",
+    "concepto": "PRESENTA: «deuda pública» (sin definir y distinta de «deuda de adentro», H11); «más cara» sin mecanismo (H12: causa que se promete para el Ep. 3). Silencio deliberado de 2 s.",
+    "senal": "Hojas «DEUDA PÚBLICA» cubren los papeles de lo tomado; [SILENCIO 2s] con todo quieto; flecha larga «SE PAGARÁ MÁS CARO» que sale del cuadro y llega a 1850 en s09 (flecha causal sin evidencia en este episodio)."
+   },
+   "estructura": {
+    "intensidad": 4,
+    "verbo": "pesar",
+    "plano": "corcho en el riel (medio); 2 tomas de cámara, la mayor quietud 3 s"
+   },
+   "animacion": {
+    "peso": "quieto",
+    "se_mueve": "Las hojas DEUDA PÚBLICA cubren los papeles; la flecha «SE PAGARÁ MÁS CARO» sale de la pila. Antes del silencio de 2,1 s (ep. 5:50–5:52) todo se detiene.",
+    "se_congela": "Todo el cuadro durante el silencio: nada se mueve, salvo la deriva lenta de cámara (excepción M7), que no se apaga.",
+    "si_se_quita": "Sin la quietud del silencio, el único silencio del episodio no tiene imagen: sonaría como un hueco."
+   },
+   "imagen": {
+    "afirma": "Tapar el saqueo con deuda pública: Tudor como testigo con retrato póstumo (Sully, PD); bien sustentado.",
+    "estado": "existe",
+    "pieza": "medallon-tudor + busto v7; papeles-deuda"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 2,
+    "encendidos": 3,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "golpe · presente · -40.7 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": true,
+    "hit": "corte de la música en seco antes del silencio (la pista m4a termina en 77,42 s; fundido de ~0,15 s)",
+    "silencio_s": 2.08
+   },
+   "plataforma": {
+    "bucle": "abre: «esa deuda la terminaría pagando la gente común, y más cara» (5:41; se paga en Ep. 3)",
+    "riesgo": "medio"
+   },
+   "texto_taller": {
+    "funcion": "sentido",
+    "debil": false,
+    "por_que": "El único sentido grande del acto: tapar el saqueo con más deuda (Q, p. 136); silencio de 2 s."
+   }
+  },
+  {
+   "id": "s03.p5",
+   "escena": "s03",
+   "acto": 2,
+   "v": 1,
+   "texto": {
+    "dice": "Entonces, lo que se tomó en nombre de la patria no desapareció: se volvió deuda. [PAUSA 4s]",
+    "pantalla": "",
+    "fuente": "Síntesis; Q p.136 y p.169",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Lo que se tomó en nombre de la patria no desapareció: se volvió deuda.",
+    "concepto": "SENAL DE ESTRUCTURA: el «entonces» de s02–s03 y eslabón 2 de la cadena. Respuesta parcial a la pregunta central (la deuda de adentro).",
+    "senal": "Pieza «respuesta-se-volvió-deuda» fuera del riel; vista del tramo 1820–1826 por el carril de adentro (fotos, sellos EXPULSADO y RECOMPENSADO, la pila), 5 s de cola sin rótulos de flecha."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "concluir",
+    "plano": "corcho en el riel (medio); 0 tomas de cámara, la mayor quietud 6 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "Vista del tramo 1820–1826 (cierre de parte, quieta) y un viaje 1825→1824 en la cola (2,4 s).",
+    "se_congela": "La vista del tramo: fotos con su marco, los sellos EXPULSADO y RECOMPENSADO y la pila; sin rótulos de flecha.",
+    "si_se_quita": "Sin la vista final no hay imagen que junte lo dicho (la pared de papelitos de la auditoría del 4-dic)."
+   },
+   "imagen": {
+    "afirma": "Cierre: lo tomado se volvió deuda: papeles de deuda y billete.",
+    "estado": "existe",
+    "pieza": "papeles-deuda; billete-gobierno"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 0,
+    "encendidos": 3,
+    "esquema": "A"
+   },
+   "sonido": {
+    "musica": "ep2-recorrido · bajo · -47.2 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "paga parcial de s00.p2: lo tomado se volvió deuda (5:52); falta enlace con Londres antes de s04",
+    "riesgo": "medio"
+   },
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Cierre ganado por lo que precede: «se volvió deuda»."
+   }
+  },
+  {
+   "id": "s04.p1",
+   "escena": "s04",
+   "acto": 3,
+   "v": 1,
+   "texto": {
+    "dice": "Sin crédito adentro, quedaba pedir afuera. [PAUSA 0,5s] Volvamos a mil ochocientos veintidós, a Londres. [PAUSA 1,5s] El primer préstamo lo negociaron dos enviados y amigos de San Martín; uno era el médico británico James Paroissien. [PAUSA 0,6s] El contratista fue un banquero de Londres, Thomas Kinder. [PAUSA 2,5s]",
+    "pantalla": "",
+    "fuente": "Q p.137 (García del Río y Paroissien; Kinder contratista)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Sin crédito adentro hay que pedir afuera: volvemos a 1822, a Londres; dos amigos de San Martín negocian y el contratista es el banquero Kinder.",
+    "concepto": "USA: «adentro/afuera» ya como deudas; «contratista» (rol sin definir, y con otro sentido de uso común, H05); «enviados» (primer nombre para quienes negocian por el Perú, H05). Eslabón causal con voz y movimiento de cámara.",
+    "senal": "La cámara retrocede por el riel de 1826 a 1822 y sube al carril «AFUERA · LONDRES»; panorama de la City 1820s; fotos de García del Río y Paroissien; acta de Kinder."
+   },
+   "estructura": {
+    "intensidad": 1,
+    "verbo": "volver",
+    "plano": "viaje por el riel 1823→1823 (2.4 s) y luego corcho en el riel (medio); 4 tomas de cámara, la mayor quietud 6 s"
+   },
+   "animacion": {
+    "peso": "pesado (ventana) · solemne (viaje)",
+    "se_mueve": "Entra a la foto «LONDRES · LA CITY, HACIA 1822» (pesado, 1,25 s) y vuelve al corcho; entran PAROISSIEN, GARCÍA y los ENVIADOS; viaje por el carril de arriba (2,4 s).",
+    "se_congela": "Las tres fichas de los enviados con su cargo, quietas.",
+    "si_se_quita": "Sin la ventana de Londres, la segunda pasada no se distingue de la primera (el carril de arriba)."
+   },
+   "imagen": {
+    "afirma": "Londres 1822, Paroissien y La Fuente envian a Kinder: calle con lluvia, Támesis, retratos de licencia no cotejada.",
+    "estado": "rehacer",
+    "pieza": "city-calle-lluvia; city-tamesis-1822; medallon-paroissien-v2; medallon-la-fuente-1825; silueta-civil-chistera (Kinder)"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 5,
+    "encendidos": 4,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "ep2-recorrido · bajo → presente · -41.4 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "recuerda: vuelve a Londres, 1822 (6:02); 5:19 desde el último recuerdo",
+    "riesgo": "medio"
+   },
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Puente «por eso» y vuelta a 1822 por el riel (Q, p. 136)."
+   }
+  },
+  {
+   "id": "s04.p2",
+   "escena": "s04",
+   "acto": 3,
+   "v": 1,
+   "texto": {
+    "dice": "Kinder vendía el préstamo en bonos. [PAUSA 0,4s] Un bono es un papel de deuda que se compra y se vende, y su precio se cuenta sobre cien. [PAUSA 0,8s] Quien lo compraba le prestaba al Perú, y el Perú prometía devolverle cien libras, con un interés del seis por ciento al año. [PAUSA 1,5s]",
+    "pantalla": "",
+    "fuente": "Q p.138 n.25 (bono; 75 de 100 libras)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Un bono es un papel de deuda que se compra y se vende; su precio se cuenta sobre cien; quien lo compraba le prestaba al Perú, que prometía devolver cien con 6 % al año.",
+    "concepto": "PRESENTA: bono (definición dicha), precio sobre cien, interés (sin definir: «6 % al año», H07). El 75 es el precio de emisión, pero la voz no lo completa (H08).",
+    "senal": "Pizarra con un bono «£100»; mano con chistera entrega monedas y recibe el bono; «DEBE: 100» e «INTERÉS: 6 % AL AÑO · 30 AÑOS»; etiqueta «BONO = PAPEL DE DEUDA»; «PRECIO: __ DE CADA 100» queda en blanco hasta s05."
+   },
+   "estructura": {
+    "intensidad": 2,
+    "verbo": "definir",
+    "plano": "ventana: dentro de una foto viva (detalle); 1 tomas de cámara, la mayor quietud 10 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "Entra a la foto «EL BONO · LONDRES, 1822» (37 s dentro): el bono se arma por pasos en la calle de la City (100 prometidos, 6 % al año).",
+    "se_congela": "La definición «BONO = PAPEL DE DEUDA», quieta y dentro del cuadro.",
+    "si_se_quita": "Sin los pasos, «bono» es solo un término dicho; sin la definición quieta, no se retiene."
+   },
+   "imagen": {
+    "afirma": "Bono, precio sobre cien: bono viejo 1822 y paquebote; Kinder como silueta.",
+    "estado": "existe",
+    "pieza": "bono-viejo-1822; paquebote-1822; caballero-compra-bono"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 2,
+    "encendidos": 2,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "ep2-recorrido · bajo · -42.8 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Define «bono» antes de usarlo (G2)."
+   }
+  },
+  {
+   "id": "s04.p3",
+   "escena": "s04",
+   "acto": 3,
+   "v": 1,
+   "texto": {
+    "dice": "El abuso estaba en lo que se entregaba. [PAUSA 0,4s] Por cada bono de cien, al Perú le llegaban setenta y cinco; pero quedaba debiendo las cien completas, al seis por ciento. [PAUSA 2s] Por eso un abogado de la Corona británica opinó que el contrato del préstamo era nulo en la práctica. [PAUSA 0,4s] El abogado habló de usura: un interés excesivo, mayor que el que la ley permitía. [PAUSA 2,5s]",
+    "pantalla": "",
+    "fuente": "Q p.138 n.25 (Solicitor General: virtualmente nulo por usura; 75 de 100)",
+    "estado": "verificado; frase del 4-dic sin otra pasada"
+   },
+   "ensenar": {
+    "se_entiende": "Por cada bono de cien, al Perú le llegaban 75 pero debía las cien al 6 %; un abogado británico lo llamó nulo en la práctica, por usura: interés excesivo.",
+    "concepto": "PRESENTA: usura (definida dos veces: voz y tira). «Nulo» sin definir. Falta el puente 75 → interés excesivo: el 6 % sobre 100 equivale a 8 % sobre lo recibido, cuenta nuestra [INF] que NO va en la voz (H22). Eslabón 3 de la cadena.",
+    "senal": "Dos barras con la misma base, «LO QUE DEBE: 100» y «LO QUE RECIBE: 75», las 25 en rojo apagado; «6 % AL AÑO» queda colgado de la barra de cien; 2 s sin voz; silueta del abogado; «VIRTUALMENTE NULO POR MOTIVO DE USURA · Q, P. 138»; tira «USURA = INTERÉS EXCESIVO EN UN PRÉSTAMO»."
+   },
+   "estructura": {
+    "intensidad": 2,
+    "verbo": "revelar",
+    "plano": "ventana: dentro de una foto viva (detalle); 0 tomas de cámara, la mayor quietud 22 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "En la misma ventana: 75 que llegan, 100 que se deben; la ficha de USURA entra.",
+    "se_congela": "Las dos cifras (75 y 100), lado a lado y quietas: es la comparación del episodio.",
+    "si_se_quita": "Sin las dos cifras juntas, el abuso queda dicho y no visto (es el mecanismo de la escena)."
+   },
+   "imagen": {
+    "afirma": "Abogado de la Corona británica: se usa placeholder de periódico; faltan montar las siluetas v8 del abogado.",
+    "estado": "rehacer",
+    "pieza": "obj-11-pagina-periodico (placeholder); v8/medallon-silueta-abogado-corona-*"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 3,
+    "encendidos": 4,
+    "esquema": "A"
+   },
+   "sonido": {
+    "musica": "ep2-recorrido → respiro · presente · -40.2 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "paga s00.p1: por qué 75 de 100 (6:38); abre usura",
+    "riesgo": "bajo"
+   },
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": false,
+    "por_que": "El mecanismo: llegan 75, se deben 100 (Q, p. 138, n. 25); dato pesado con barras."
+   }
+  },
+  {
+   "id": "s04.p4",
+   "escena": "s04",
+   "acto": 3,
+   "v": 1,
+   "texto": {
+    "dice": "Mientras negociaba con Kinder en nombre del Perú, Paroissien hacía negocios privados con el mismo Kinder. [PAUSA 0,6s] Quiroz llama a esos tratos impropios e incompatibles con su misión. [PAUSA 3,5s]",
+    "pantalla": "Q, P. 154, N. 69 (Quirós socio de Kinder y Robertson)",
+    "fuente": "Q p.137 («impropias e incompatibles con su misión»); p.154 n.69 (Quirós socio de Kinder y Robertson, 1822-1825)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "El que negociaba por el Perú hacía negocios privados con el mismo banquero con quien negociaba.",
+    "concepto": "PRESENTA (por ejemplo, sin nombrarlo): conflicto de intereses = «negocios privados… impropios e incompatibles con su misión» (Quiroz). Término que vuelve en s05.p4 («tratos impropios») y s07.p4.",
+    "senal": "Flecha doble «NEGOCIOS PRIVADOS» entre Paroissien y la silueta de Kinder; dos puros; apretón de manos; M3 (el gato y la pluma)."
+   },
+   "estructura": {
+    "intensidad": 2,
+    "verbo": "señalar",
+    "plano": "corcho en el riel (general); 2 tomas de cámara, la mayor quietud 3 s"
+   },
+   "animacion": {
+    "peso": "pesado (caras) · ligero (humo)",
+    "se_mueve": "La ventana cierra antes del párrafo; Kinder y Paroissien cambian de cara (fundido de 0,15 s) y la flecha NEGOCIOS PRIVADOS los une; el gato se lleva la pluma del tintero y el cuervo lo mira (M3, escalón 1).",
+    "se_congela": "Las caras, sin deformarse (solo fundido); la flecha, una vez dibujada.",
+    "si_se_quita": "Sin el cambio de cara y la flecha, los negocios privados no se ven; sin M3 se pierde el respiro de 3,5 s (no hay otro alivio en s02–s04)."
+   },
+   "imagen": {
+    "afirma": "Paroissien negocia a la vez con Kinder: puros como utilería; tratos impropios solo por la voz (Quiroz).",
+    "estado": "existe",
+    "pieza": "medallon-paroissien-v2 + busto v7; silueta Kinder; puros"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 1,
+    "encendidos": 2,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "respiro · presente · -41.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "abre sin pago: ¿cuánto ganó Paroissien? (7:03; el libro no lo dice y la voz tampoco lo dice)",
+    "riesgo": "medio"
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Paroissien con negocios propios; «impropios e incompatibles con su misión» (Q, p. 137)."
+   }
+  },
+  {
+   "id": "s04.p5",
+   "escena": "s04",
+   "acto": 3,
+   "v": 1,
+   "texto": {
+    "dice": "El Congreso aprobó el préstamo en mil ochocientos veintitrés, con José de la Riva-Agüero como primer presidente del Perú. [PAUSA 0,6s] A Riva-Agüero lo acusaron de presionar por una ley que le diera cien mil pesos del préstamo y valiosas tierras del Estado. [PAUSA 0,5s] Según la acusación, eran para él y para sus socios. [PAUSA 0,6s] Uno de sus acusadores fue el general La Fuente, el mismo que lo había depuesto. [PAUSA 4s]",
+    "pantalla": "",
+    "fuente": "Q p.138 (Congreso 1823; Riva-Agüero primer presidente; acusación 100.000 pesos y tierras); n.27 (La Fuente «deponer»)",
+    "estado": "verificado; Media: «el mismo que lo había depuesto» ambiguo"
+   },
+   "ensenar": {
+    "se_entiende": "El Congreso aprobó el préstamo en 1823; acusaron a Riva-Agüero de querer 100 000 pesos y tierras del préstamo; uno de los acusadores fue La Fuente, que antes lo había depuesto.",
+    "concepto": "USA: «depuesto» (Escribano #8: dos «depuso» en el episodio); acusación sin respaldo del autor (marco rayado «ACUSADO»). Seis nombres/cifras en 25 s.",
+    "senal": "Riva-Agüero y el Congreso en 1823 (carril de adentro); flecha de la acusación con «?»; La Fuente con medio marco añil y expresión de acusador; 4 s sin voz."
+   },
+   "estructura": {
+    "intensidad": 2,
+    "verbo": "acusar",
+    "plano": "corcho en el riel (medio); 3 tomas de cámara, la mayor quietud 13 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "Tres planos de composición de 1,0 s (Congreso a la izquierda y Riva-Agüero a la derecha; el acusado y su acusador) y un respiro con tres escalones (Congreso, Riva-Agüero, La Fuente).",
+    "se_congela": "Los tres escalones, quietos, a la misma altura; La Fuente con medio marco (solo la mitad añil).",
+    "si_se_quita": "Sin los planos, el acusador y el acusado quedan cortados o lejos; se pierde la relación (quién acusa a quién)."
+   },
+   "imagen": {
+    "afirma": "Riva-Agüero y los cien mil pesos: retrato PD; recorte Lincoln's Sun v8 existe sin montar.",
+    "estado": "existe",
+    "pieza": "medallon-riva-aguero; v8/recorte-lincolns-sun-1823 (sin montar)"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 3,
+    "encendidos": 2,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "respiro · bajo · -41.7 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "abre: La Fuente acusa a Riva-Agüero (7:17; recuerdo s06.p4 10:19; se paga s09.p6 15:58)",
+    "riesgo": "medio"
+   },
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Planta a La Fuente, acusador de Riva-Agüero, que se paga en s06 (Q, p. 138, n. 27)."
+   }
+  },
+  {
+   "id": "s05.p1",
+   "escena": "s05",
+   "acto": 3,
+   "v": 1,
+   "texto": {
+    "dice": "En enero de mil ochocientos veinticinco se firmó un segundo préstamo, otra vez con Kinder. [PAUSA 0,5s] Lo contrató, como agente del Perú, el comerciante John Parish Robertson, que cobraba una comisión del dos por ciento. [PAUSA 3,5s]",
+    "pantalla": "",
+    "fuente": "Q p.139 (segundo préstamo 616.000 libras, enero 1825, Robertson 2 %; 1.816.000 nominales)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "En enero de 1825 se firmó un segundo préstamo con Kinder; el agente del Perú, Robertson, cobraba 2 % de comisión.",
+    "concepto": "USA ANTES DE PRESENTAR: «comisión» (primer uso, sin definir, sentido legítimo de pago al agente, H06); «contrató» como «firmó» (ambiguo con «contratar» = emplear, H05); «agente» (segundo nombre para el representante del Perú, H05).",
+    "senal": "Contrato del segundo préstamo con 'IMPAGO' dentro de la zona segura; flecha «COMISIÓN: 2 %» de Robertson (sin utilería: lo que se le reprocha lo dicen Olmedo y Paredes)."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "anunciar",
+    "plano": "viaje por el riel 1823→1825 (2.4 s) y luego corcho en el riel (medio); 3 tomas de cámara, la mayor quietud 6 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "Abre con un viaje 1823→1825 (2,4 s, sin anticipación); plano a CONTRATO25 con IMPAGO dentro; ROBERTSON entra (0,95 s).",
+    "se_congela": "El contrato y su comisión del 2 %, quietos.",
+    "si_se_quita": "Sin el viaje, el segundo préstamo no se ve como la segunda vez por el mismo carril."
+   },
+   "imagen": {
+    "afirma": "Segundo préstamo 1825 con Robertson y comisión del 2 %: silueta sin cara y monedas.",
+    "estado": "existe",
+    "pieza": "silueta-robertson; obj-12-monedas; casa-bancaria-noche"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 2,
+    "encendidos": 2,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "respiro · bajo · -41.3 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Segundo préstamo y la comisión del 2 % de Robertson (Q, p. 139)."
+   }
+  },
+  {
+   "id": "s05.p2",
+   "escena": "s05",
+   "acto": 3,
+   "v": 1,
+   "texto": {
+    "dice": "Kinder no entregó el dinero convenido, y el Estado no pudo cubrir los intereses. [PAUSA 0,6s] Ahí está la mitad que vimos al principio: la otra mitad se fue en comisiones, gastos e intereses cobrados de entrada. [PAUSA 3s] Y lo poco que llegó, según Quiroz, se malgastó en pagos exagerados a oficiales del ejército de Bolívar. [PAUSA 2s]",
+    "pantalla": "",
+    "fuente": "Q p.139 (Kinder «no proporcionó el adelanto convenido»; 50 % tras comisiones)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "De lo prestado llegó la mitad: la otra mitad se fue en comisiones, gastos e intereses cobrados de entrada; y lo poco que llegó se malgastó en pagos a oficiales de Bolívar.",
+    "concepto": "PRESENTA (sin definir en la voz): «intereses cobrados de entrada» (tercer sentido de «interés», H07); «comisión» pasa al sentido de costo del préstamo (H06). Conflicto de causas: «Kinder no entregó el dinero» y «la otra mitad se fue en…» (H09). Eslabón 4.",
+    "senal": "Cincuenta monedas se quedan en Londres en tres montones «COMISIONES», «GASTOS», «INTERESES COBRADOS DE ENTRADA» (cuatro rótulos a la vez, Escribano #20) y debajo, sin voz, «INTERESES QUE SE DESCUENTAN DEL PRÉSTAMO ANTES DE ENTREGARLO»; las otras cincuenta cruzan el riel; M4."
+   },
+   "estructura": {
+    "intensidad": 4,
+    "verbo": "devolver el gancho",
+    "plano": "ventana: dentro de una foto viva (detalle); 2 tomas de cámara, la mayor quietud 10 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "Entra a la foto «LA MITAD · LONDRES, 1825»: las cien monedas del gancho vuelven; la mitad se queda en Londres en tres montones (COMISIONES, GASTOS, INTERESES) y la otra cruza el riel (3 s sin voz); el gato ve irse la mitad y guarda su moneda (M4, escalón 2).",
+    "se_congela": "Los tres montones y la otra mitad, quietos para compararse; la ficha de oficiales, quieta (la referencia llega a 13 px).",
+    "si_se_quita": "Sin las monedas, «la mitad que vimos al principio» no tiene referente visible: es la imagen que paga el gancho."
+   },
+   "imagen": {
+    "afirma": "Kinder no entregó el dinero: texto del acta sin ver en la animatic; imagen de monedas existente.",
+    "estado": "existe",
+    "pieza": "obj-12-monedas; libro-londres-1826 (sustituto en R2, sin montar)"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 1,
+    "encendidos": 2,
+    "esquema": "A"
+   },
+   "sonido": {
+    "musica": "respiro → golpe · presente · -43.0 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "paga s00.p4: la mitad se fue en comisiones y gastos (7:54), eco de «la mitad que vimos al principio»",
+    "riesgo": "bajo"
+   },
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": false,
+    "por_que": "Giro del acto 3: «la mitad que vimos al principio» (Q, p. 139); retorno con cambio del gancho."
+   }
+  },
+  {
+   "id": "s05.p3",
+   "escena": "s05",
+   "acto": 3,
+   "v": 1,
+   "texto": {
+    "dice": "A fines de mil ochocientos veinticinco se desplomó la bolsa de Londres, y en mil ochocientos veintiséis el Perú dejó de pagar. [PAUSA 0,6s] Ese año, según los diplomáticos peruanos, sus bonos llegaron a caer a treinta: treinta libras por cada cien que prometían. [PAUSA 4s]",
+    "pantalla": "",
+    "fuente": "Q p.136 (bolsa de Londres cae fines 1825); p.140 y n.30 (incumplimiento 1826; descendido a 30)",
+    "estado": "verificado; «treinta por cada cien» es lectura de n.30"
+   },
+   "ensenar": {
+    "se_entiende": "A fines de 1825 se desplomó la bolsa de Londres y en 1826 el Perú dejó de pagar; los bonos llegaron a valer 30 por cada cien.",
+    "concepto": "PRESENTA: precio de mercado del bono (30 sobre 100; segundo «precio» del bono tras el 75 de emisión, H08). USA «bolsa» como lugar donde se negocian los bonos (H04: en s05.p5 «bolsa» significa el crédito).",
+    "senal": "Lista impresa de precios con la línea del bono peruano que cae; corte rojo en el carril de afuera en 1826; «EL PRECIO DEL BONO PERUANO»; M5 (la galleta que se cae)."
+   },
+   "estructura": {
+    "intensidad": 4,
+    "verbo": "derrumbar",
+    "plano": "ventana: dentro de una foto viva (detalle); 2 tomas de cámara, la mayor quietud 6 s"
+   },
+   "animacion": {
+    "peso": "pesado (ventana) · tenso (desplome)",
+    "se_mueve": "Entra a la foto «LA CITY DE LONDRES, 1825»: la bolsa se desploma (pico del tramo); al volver, al cuervo se le cae la galleta del pico (M5, escalón 2).",
+    "se_congela": "El número 30 sobre 100, quieto.",
+    "si_se_quita": "Sin el desplome visible, la caída a 30 queda como cifra; M5 baja medio segundo la tensión antes del respiro."
+   },
+   "imagen": {
+    "afirma": "Caída de la bolsa de Londres 1825 y bonos a 30: no hay imagen de bolsa; falta fuente.",
+    "estado": "falta",
+    "pieza": "lista-de-precios-bolsa; royal-exchange (sin fuente)"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 4,
+    "encendidos": 4,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "golpe · pico · -37.7 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "pico de la música (golpe, tramo alto de la pista) en «se desplomó la bolsa»"
+   },
+   "plataforma": {
+    "bucle": "paga s00.p4: 1826, el Perú deja de pagar (8:15)",
+    "riesgo": "bajo"
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Bolsa de Londres y bonos a treinta (Q, p. 136; p. 140, n. 30)."
+   }
+  },
+  {
+   "id": "s05.p4",
+   "escena": "s05",
+   "acto": 3,
+   "v": 1,
+   "texto": {
+    "dice": "Sin sueldo, esos diplomáticos terminaron siendo acreedores del mismo Estado que representaban. [PAUSA 0,5s] Y según Quiroz, encontraron la forma de enriquecerse con comisiones y tratos impropios. [PAUSA 3s]",
+    "pantalla": "SEGÚN LOS DIPLOMÁTICOS: TRANSACCIONES ESPECULATIVAS",
+    "fuente": "Q p.140 y n.30 (Olmedo, Paredes; diplomáticos «acreedores»)",
+    "estado": "verificado; Baja («esos diplomáticos»)"
+   },
+   "ensenar": {
+    "se_entiende": "Los diplomáticos peruanos, sin sueldo, terminaron siendo acreedores de su propio Estado y, según Quiroz, se enriquecieron con comisiones y tratos impropios.",
+    "concepto": "USA: «diplomáticos» (tercer nombre de los representantes, H05), «acreedores» (de s01.p5), «comisiones» (sentido ilícito, H06), «tratos impropios» (de s04.p4).",
+    "senal": "Tira «SIN SUELDO: ACREEDORES DE SU PROPIO ESTADO»; nota de Iturregui; «SEGÚN QUIROZ: SE ENRIQUECEN CON COMISIONES Y TRATOS IMPROPIOS · Q, P. 140»."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "señalar",
+    "plano": "corcho en el riel (medio); 1 tomas de cámara, la mayor quietud 9 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "La cámara va a SUELDOS y OLMEDO (0,95 s); las fichas de los diplomáticos entran.",
+    "se_congela": "La acusación (comisiones y tratos impropios), quieta mientras se lee.",
+    "si_se_quita": "Sin la ficha, los diplomáticos acreedores de su propio Estado quedan sin rostro ni cargo."
+   },
+   "imagen": {
+    "afirma": "Diplomáticos sin sueldo, acreedores del Estado: corredor y patio; Olmedo solo como ficha sin foto.",
+    "estado": "existe",
+    "pieza": "corredor-desplome; city-patio-corredores; v8/olmedo-escribe (sin montar)"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 3,
+    "encendidos": 4,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "golpe · presente · -41.7 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "«Esos diplomáticos… se enriquecieron» generaliza lo que Q dice de «los diplomáticos peruanos» (Q, p. 140; G10): lo decide el Escribano."
+   }
+  },
+  {
+   "id": "s05.p5",
+   "escena": "s05",
+   "acto": 3,
+   "v": 1,
+   "texto": {
+    "dice": "Entonces, quedó en Londres una deuda de cerca de un millón ochocientas mil libras. [PAUSA 0,5s] Y esa bolsa no volvió a abrirse para el Perú hasta fines de los años cuarenta. [PAUSA 2s]",
+    "pantalla": "REMEDIO: UN JUICIO, «UN MAL MAYOR» · Q p.140",
+    "fuente": "Q p.139 (1.816.000 libras nominales); p.140",
+    "estado": "verificado; Baja (cifra es suma nominal contratada)"
+   },
+   "ensenar": {
+    "se_entiende": "Quedó en Londres una deuda de cerca de 1,8 millones de libras, y la bolsa no volvió a abrirse para el Perú hasta fines de los años cuarenta.",
+    "concepto": "PRESENTA: cifra de la deuda externa (nominal, no lo recibido; «lo prestado» cambia de sentido en s09, H10). «La bolsa» = el crédito (segundo sentido, H04). «Los años cuarenta» suena a 1940 (Escribano #32).",
+    "senal": "Pila «1 816 000 LIBRAS» en el carril de afuera; barra «BOLSA CERRADA PARA EL PERÚ · 1826–1849» y la cámara corre por el riel hasta 1849 y vuelve; carril de afuera vacío 23 años."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "cerrar",
+    "plano": "viaje por el riel 1826→1849 (3.8 s) y luego corcho en el riel (medio); 4 tomas de cámara, la mayor quietud 4 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "Plano a DEUDA18 (1,4 s) y la barra BOLSA CERRADA corre sola de 1826 a 1849.",
+    "se_congela": "La deuda de 1,8 millones, quieta y de cerca; la barra, una vez dibujada.",
+    "si_se_quita": "Sin la barra no se ve que la bolsa estuvo cerrada veintitrés años (el dato es el largo)."
+   },
+   "imagen": {
+    "afirma": "Deuda de 1,8 millones de libras: texto y monedas; sin imagen nueva.",
+    "estado": "existe",
+    "pieza": "obj-12-monedas"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 0,
+    "encendidos": 4,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "golpe → ep2-recorrido · nota grave · -46.5 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "nota grave (cola del golpe) bajo la cifra de la deuda de Londres"
+   },
+   "plataforma": {
+    "bucle": "paga parcial de s00.p2: cerca de 1,8 millones de libras sin pagar (8:42)",
+    "riesgo": "bajo"
+   },
+   "texto_taller": {
+    "funcion": "sentido",
+    "debil": false,
+    "por_que": "Recapitulación con cifra: ≈ 1,8 millones de libras sin pagar."
+   }
+  },
+  {
+   "id": "s05.p6",
+   "escena": "s05",
+   "acto": 3,
+   "v": 1,
+   "texto": {
+    "dice": "¿Con qué iba a pagar el Perú esa deuda, y quién iba a cobrar por arreglarla? [PAUSA 4s]",
+    "pantalla": "",
+    "fuente": "Pregunta de transición",
+    "estado": "sin dato"
+   },
+   "ensenar": {
+    "se_entiende": "Queda abierta la pregunta de la segunda mitad: con qué iba a pagar el Perú esa deuda y quién iba a cobrar por arreglarla.",
+    "concepto": "SENAL DE ESTRUCTURA: pregunta secundaria (bucle). Se responde con dos escenas de por medio: «con qué» en s07.p1; «quién cobra» en s09.p3. Es el hilo que sostiene s06–s09.",
+    "senal": "La pregunta escrita sobre el corte rojo y la barra de la bolsa cerrada saliendo a la derecha (vista del tramo 1822–1826, 4 s de cola)."
+   },
+   "estructura": {
+    "intensidad": 4,
+    "verbo": "preguntar",
+    "plano": "viaje por el riel (general); 0 tomas de cámara, la mayor quietud 4 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "En la pausa de 4 s y la cola de 5,6 s: viaje 1826→1849 (3,8 s) y vuelta a 1825 (4,2 s); la cámara deja ver el final del camino.",
+    "se_congela": "La pregunta de la segunda mitad, escrita y quieta mientras se dice.",
+    "si_se_quita": "Sin el viaje, la pregunta («¿con qué iba a pagar?») no tiene un camino por delante: se pierde el mapa que se paga en s07–s09."
+   },
+   "imagen": {
+    "afirma": "Pregunta de enlace: casa bancaria y mascota; sin dato nuevo.",
+    "estado": "existe",
+    "pieza": "casa-bancaria-noche; mascota sorprendido"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 1,
+    "encendidos": 3,
+    "esquema": "A"
+   },
+   "sonido": {
+    "musica": "ep2-recorrido · bajo · -46.6 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "abre: ¿con qué iba a pagar? y ¿quién iba a cobrar por arreglarla? (8:52; con qué s07.p1 10:54; quién s09.p3 14:40)",
+    "riesgo": "alto"
+   },
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Cierre del acto 3 con la pregunta doble que pagan s07 y s09 (Q, p. 136: bolsa cerrada hasta fines de los cuarenta)."
+   }
+  },
+  {
+   "id": "s06.p1",
+   "escena": "s06",
+   "acto": 4,
+   "v": 1,
+   "texto": {
+    "dice": "Antes de responder, hay que mirar por dónde se iba la plata que sí había. [PAUSA 0,6s] En esos mismos años, la plata y el oro del país salían por mar. [PAUSA 0,6s] El cónsul británico en Lima hizo una cuenta. [PAUSA 0,4s] Entre mil ochocientos diecinueve y mil ochocientos veinticinco, los barcos de guerra británicos sacaron del Perú veintisiete millones de dólares en plata y oro. [PAUSA 0,6s] Según Quiroz, una parte salía de contrabando. [PAUSA 3s]",
+    "pantalla": "",
+    "fuente": "Q p.141 (contrabando en naves de guerra); pp.545-546 (contrabando 20 %; cuadro A.3 1820-1829 = 27 millones)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Mientras el Perú dejaba de pagar, la plata y el oro del país salían por mar en barcos de guerra británicos: 27 millones de dólares entre 1819 y 1825, parte de contrabando.",
+    "concepto": "PRESENTA: contrabando (se explica en el párrafo siguiente, a 5 s: aceptable). Dos series que van juntas (la deuda impaga y la plata que sale): descriptivo, no causal (H23).",
+    "senal": "La cámara vuelve a 1819 y baja a una franja de mar bajo el riel; tres barcos de guerra distintos cargan a la luz del día; «27 MILLONES DE DÓLARES EN PLATA Y ORO · 1819-1825 · CUENTA DEL CÓNSUL RICKETTS»; M6."
+   },
+   "estructura": {
+    "intensidad": 2,
+    "verbo": "desviar",
+    "plano": "corcho en el riel (medio); 3 tomas de cámara, la mayor quietud 10 s"
+   },
+   "animacion": {
+    "peso": "pesado (ventana) · natural (mar y nubes)",
+    "se_mueve": "Entra a la foto «EL PACÍFICO · 1819-1825»: mar y nubes derivan, los barcos de guerra se mueven; la red del bote se lleva el pescado del gato (M6, escalón 2).",
+    "se_congela": "La tierra, el cónsul Ricketts con su cifra y la línea del tiempo; la cámara dentro, quieta.",
+    "si_se_quita": "Sin el mar vivo la ventana es una foto plana («tan plana que da miedo», M2) y no se ve la salida por mar."
+   },
+   "imagen": {
+    "afirma": "Cónsul británico cuenta la plata que sale por mar: fragata de popa de noche y barcos británicos sin pabellón (falta fuente del pabellón).",
+    "estado": "existe",
+    "pieza": "fragata-de-popa-noche; mar-franja-mosaico; bergantin/corbeta/fragata-guerra-britanica"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 4,
+    "encendidos": 2,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "ep2-recorrido · bajo → presente · -42.2 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "recuerda s05.p6: «Antes de responder…» (9:03); último recuerdo de «quién cobraría» hasta 14:02",
+    "riesgo": "medio"
+   },
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": true,
+    "por_que": "Los 27 millones de dólares no se pesan y «una parte» no dice cuánta (Q, p. 142, n. 33)."
+   }
+  },
+  {
+   "id": "s06.p2",
+   "escena": "s06",
+   "acto": 4,
+   "v": 1,
+   "texto": {
+    "dice": "El contrabando funcionaba así. [PAUSA 0,4s] La plata piña era la plata recién sacada del mineral, todavía sin sellar. [PAUSA 0,4s] Antes de venderse, debía pagarle un impuesto al Estado. [PAUSA 0,6s] Pero el minero podía vendérsela antes a un comerciante. [PAUSA 0,4s] Y si el comerciante la subía a un barco de guerra extranjero, salía del país sin pagar nada. [PAUSA 2,5s]",
+    "pantalla": "",
+    "fuente": "Q p.141-142; mecanismo de la plata piña: sin página en el repo",
+    "estado": "[VERIFICAR] mecanismo; resto verificado"
+   },
+   "ensenar": {
+    "se_entiende": "El contrabando: la plata piña, recién sacada y sin sellar, debía pagar un impuesto; el minero se la vendía antes a un comerciante que la subía a un barco de guerra y salía sin pagar.",
+    "concepto": "PRESENTA: plata piña, impuesto, contrabando (mecanismo en cinco pasos). USA «sin sellar» sin decir qué sello es: el nexo sellar = pagar el impuesto es implícito (H24). Sujeto ambiguo («debía pagarle un impuesto», Escribano #9).",
+    "senal": "Tres pasos: la barra pasa por una caja «IMPUESTO A LA PLATA» (PAGARLO ERA «QUINTAR»), esquiva la caja hacia la mano del comerciante, sube al barco y la parte del impuesto queda punteada «NO PAGÓ»; tira «PLATA PIÑA = PLATA RECIÉN SACADA DEL MINERAL, TODAVÍA SIN SELLAR»."
+   },
+   "estructura": {
+    "intensidad": 2,
+    "verbo": "explicar",
+    "plano": "corcho en el riel (medio); 4 tomas de cámara, la mayor quietud 6 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "Entran uno tras otro la plata piña, la mano del comerciante y el barco; después un plano quieto de 1,3 s con los tres pasos.",
+    "se_congela": "Los tres pasos del contrabando (mina, comerciante, barco) y «EL IMPUESTO NO LLEGA», quietos: es el mecanismo.",
+    "si_se_quita": "Sin la secuencia por pasos no se ve por dónde el impuesto deja de llegar."
+   },
+   "imagen": {
+    "afirma": "Contrabando de plata piña sin sellar: recortes de plata y recua; ciclos con 1-IoU 0,16 y 0,18.",
+    "estado": "existe",
+    "pieza": "plata-pina-cono; arriero-camina; recua-plata-pina; mano-recibe-monedas"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 3,
+    "encendidos": 3,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "ep2-recorrido → cierre · presente · -41.5 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Mecanismo en frases cortas; el paso del barco de guerra no tiene página propia (Escribano)."
+   }
+  },
+  {
+   "id": "s06.p3",
+   "escena": "s06",
+   "acto": 4,
+   "v": 1,
+   "texto": {
+    "dice": "Un comerciante alemán, Heinrich Witt, lo dejó escrito en su diario. [PAUSA 0,5s] En julio de mil ochocientos veinticinco supervisó un despacho de sesenta mil dólares para la casa inglesa Antony Gibbs. [PAUSA 0,5s] Habló con el arriero que había traído plata piña desde Arequipa. [PAUSA 0,5s] También conversó con un piloto que se había comprometido a subirla de contrabando a un barco de guerra. [PAUSA 0,4s] Se hizo esa noche, sin contratiempos. [PAUSA 6s]",
+    "pantalla": "",
+    "fuente": "Q p.142 n.33 (Witt 4-jul-1825, $60,000, Mersey)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Witt dejó escrito en su diario que en julio de 1825 supervisó un despacho de plata piña a la casa Gibbs: el piloto la subió de contrabando a un barco de guerra esa noche.",
+    "concepto": "USA: «plata piña», «contrabando» (ahora como caso real). Presenta a Gibbs (vuelve en s08.p3 y s09.p3). Evidencia documental del mecanismo, no anécdota.",
+    "senal": "Muelle del Callao de noche, en capas; solo se mueve el bote; cámara quieta; 6 s sin voz (el silencio más largo del episodio). Sin mascota."
+   },
+   "estructura": {
+    "intensidad": 2,
+    "verbo": "mostrar",
+    "plano": "corcho en el riel (medio); 4 tomas de cámara, la mayor quietud 7 s"
+   },
+   "animacion": {
+    "peso": "pesado · tenso (corte)",
+    "se_mueve": "Entra a la foto «DE AREQUIPA AL CALLAO · 1825» (la recua y el arriero caminan mientras la cámara está quieta) y un corte por coincidencia de forma (0,04 s): del cono del volcán a las velas de la fragata de noche; 6 s sin voz en el muelle, solo se mueve el bote.",
+    "se_congela": "El muelle de noche (6 s): se mueve solo el bote; las fichas de Witt y Gibbs, quietas.",
+    "si_se_quita": "Sin el corte por forma se pierde la única transición 5 del episodio; sin los 6 s de muelle, el contrabando no tiene su noche."
+   },
+   "imagen": {
+    "afirma": "Witt y el despacho de 60 000 dólares para Gibbs: ficha sin foto; siluetas v8 de Witt sin montar.",
+    "estado": "existe",
+    "pieza": "obj-53-bote-remos; fondo-callao-noche; silueta Witt v7 (sin montar)"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 4,
+    "encendidos": 5,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "cierre · bajo → presente · -41.5 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "La escena del episodio: Witt, 4 de julio de 1825, de noche (Q, p. 142, n. 33), con 6 s de silencio."
+   }
+  },
+  {
+   "id": "s06.p4",
+   "escena": "s06",
+   "acto": 4,
+   "v": 1,
+   "texto": {
+    "dice": "En tierra, el contrabando tenía protectores. [PAUSA 0,5s] El prefecto era la autoridad del gobierno en su departamento. [PAUSA 0,5s] Según un diplomático francés, como prefecto de Arequipa, La Fuente protegía el contrabando y desvió fondos públicos hasta juntar al menos doscientos mil pesos. [PAUSA 0,6s] Era el mismo La Fuente que había acusado a Riva-Agüero de dilapidar los fondos. [PAUSA 4s]",
+    "pantalla": "",
+    "fuente": "Q pp.142-143 y n.36 (La Fuente prefecto de Arequipa, ≥200.000 pesos, Barrère 1831)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "En tierra, el contrabando tenía protectores: según un diplomático francés, el prefecto de Arequipa, La Fuente, lo protegía y desvió fondos públicos hasta juntar al menos 200 000 pesos, el mismo que acusó a Riva-Agüero.",
+    "concepto": "PRESENTA: prefecto (definido dicho). La Fuente reaparece con dos caras (denunciante y beneficiado, Escribano #10, #11); frase de 24 palabras con tres ideas.",
+    "senal": "Tira «PREFECTO = LA AUTORIDAD DEL GOBIERNO EN UN DEPARTAMENTO»; La Fuente con marco partido (añil + almagre, «DENUNCIÓ» + «INVESTIGADO»); cadena mediana, lentes y reloj; flecha «FORTUNA DE ≥ 200 000»; 4 s sin voz."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "revelar",
+    "plano": "viaje por el riel 1828→1823 (2.5 s) y luego corcho en el riel (medio); 6 tomas de cámara, la mayor quietud 4 s"
+   },
+   "animacion": {
+    "peso": "pesado · solemne",
+    "se_mueve": "La cámara va a PREFECTO, BARRERE, LF_MANOSO y FORTUNA (0,95 s cada uno); la exageración nivel 2 de La Fuente (lentes, cadena, reloj de oro) entra a los 97,7 s; viajes 1828→1823 y 1823→1828 (2,5 s cada uno) para «el mismo La Fuente»; la foto de La Fuente completa su mitad almagre con cambio de foco (transición 4).",
+    "se_congela": "El acusado y su acusador, legibles en un plano de 1,0 s; la fortuna con su cifra.",
+    "si_se_quita": "Sin el cambio de foco no se ve que son la misma persona; sin la exageración no se ve la fortuna del protector."
+   },
+   "imagen": {
+    "afirma": "La Fuente prefecto protege contrabando: medallón 1825 y utilería (cadena, lentes, reloj) con página Q 142-143.",
+    "estado": "existe",
+    "pieza": "medallon-la-fuente-1825; la-fuente-manoso; red-pescado-sin-nudo; arequipa-volcan-camino"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 4,
+    "encendidos": 4,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "cierre · bajo → presente · -41.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: sello 0.35 a 96.6 s de la escena; monedas 0.2 a 97.7 s de la escena"
+   },
+   "plataforma": {
+    "bucle": "recuerda La Fuente: «el mismo La Fuente» (10:19); siguiente recuerdo 15:58",
+    "riesgo": "medio"
+   },
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": false,
+    "por_que": "Retorno con cambio: La Fuente acusa a Riva-Agüero y protege el contrabando (Q, pp. 142–143)."
+   }
+  },
+  {
+   "id": "s06.p5",
+   "escena": "s06",
+   "acto": 4,
+   "v": 1,
+   "texto": {
+    "dice": "Entonces, mientras el Perú dejaba de pagar en Londres, la plata salía por mar, protegida por las autoridades que debían detenerla. [PAUSA 4s]",
+    "pantalla": "",
+    "fuente": "Q p.141-143; síntesis",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Entonces, mientras el Perú dejaba de pagar en Londres, la plata salía por mar protegida por las autoridades que debían detenerla.",
+    "concepto": "SENAL DE ESTRUCTURA: el «entonces» de s06. Une dos hechos por simultaneidad («mientras»); no afirma ni prueba que lo perdido en impuestos fuera lo que faltó para pagar (H23).",
+    "senal": "Aduaneros, «PENA DE MUERTE AL ADUANERO» y flecha de castigo tachada «rara vez»; cierre con vista del tramo 1827–1839 comprimido."
+   },
+   "estructura": {
+    "intensidad": 2,
+    "verbo": "concluir",
+    "plano": "viaje por el riel 1823→1828 (2.5 s) y luego viaje por el riel (medio); 1 tomas de cámara, la mayor quietud 3 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "Cierre de la escena: el plano abre al tramo y la cámara vuelve a 1828 (viaje de cola).",
+    "se_congela": "El cierre «la plata salía por mar, protegida por las autoridades» en un plano quieto.",
+    "si_se_quita": "Sin el cierre en plano, la idea final se lee como un montón de piezas (P7)."
+   },
+   "imagen": {
+    "afirma": "Cierre: plata sale por mar protegida: banderas EE. UU. 1822-36 y Francia blanca respaldadas.",
+    "estado": "existe",
+    "pieza": "estados-unidos 24 estrellas; francesa-blanca; mercante-tres-palos"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 1,
+    "encendidos": 4,
+    "esquema": "A"
+   },
+   "sonido": {
+    "musica": "cierre · presente · -43.1 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: sello 0.4 a 108.0 s de la escena"
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Recap sostenido por Q, p. 143 (prefectos en las redes)."
+   }
+  },
+  {
+   "id": "s07.p1",
+   "escena": "s07",
+   "acto": 4,
+   "v": 1,
+   "texto": {
+    "dice": "Lo que iba a pagar la deuda estaba en las islas de la costa: el guano, el excremento de las aves marinas. [PAUSA 0,6s] Unos experimentos de los años treinta mostraron que era un abono rico en nitrógeno y fósforo, con ventaja sobre otros. [PAUSA 3s]",
+    "pantalla": "",
+    "fuente": "Vizcarra p.18 (nitrógeno y fósforo)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Lo que iba a pagar la deuda estaba en las islas: el guano, abono rico en nitrógeno y fósforo.",
+    "concepto": "PRESENTA: guano (definido: excremento de las aves marinas) y abono. Responde la primera mitad de la pregunta de s05.p6 («con qué»). Eslabón 5.",
+    "senal": "La cámara viaja por el riel de 1826 a 1840 y se detiene en el panorama de las islas; tira «GUANO = EXCREMENTO DE LAS AVES MARINAS»; frasco «ABONO RICO EN NITRÓGENO Y FÓSFORO»; el papel del riel vuelve a verse entero en 1840 («hay con qué»); 3 s sin voz."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "anunciar",
+    "plano": "viaje por el riel 1828→1840 (2.4 s) y luego ventana: dentro de una foto viva (detalle); 2 tomas de cámara, la mayor quietud 10 s"
+   },
+   "animacion": {
+    "peso": "solemne · tenso (piquero)",
+    "se_mueve": "Abre con un viaje 1828→1840 (2,4 s, sin anticipación); entra a la foto «ISLAS DE LA COSTA · EL GUANO»: aves cruzan (13–15 s), un piquero se clava (tenso, 2,2 s), el frasco del laboratorio cae.",
+    "se_congela": "La definición «GUANO = EXCREMENTO DE LAS AVES MARINAS», quieta a 950 px; el agua y las nubes viven, la cámara dentro de la ventana, quieta.",
+    "si_se_quita": "Sin las aves y el agua, las islas son un fondo muerto; sin la definición quieta, la palabra clave no se retiene."
+   },
+   "imagen": {
+    "afirma": "Guano, abono de aves marinas: islas y aves existentes; saco-de-guano y obj-60 sin montar.",
+    "estado": "existe",
+    "pieza": "islas-guaneras; piquero/pelicano/guanay; obj-54-frasco-laboratorio; saco-guano (sin montar)"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 3,
+    "encendidos": 2,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "cierre → rebelión · bajo → presente · -41.6 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "paga s05.p6 (con qué): el guano (10:54)",
+    "riesgo": "bajo"
+   },
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Respuesta aplazada de s05: lo que iba a pagar estaba en las islas (Q, p. 165)."
+   }
+  },
+  {
+   "id": "s07.p2",
+   "escena": "s07",
+   "acto": 4,
+   "v": 1,
+   "texto": {
+    "dice": "En noviembre de mil ochocientos cuarenta, el presidente Agustín Gamarra y su ministro de Hacienda, Ramón Castilla, dieron el primer contrato del guano. [PAUSA 2,5s] Por nueve años, una sola sociedad podría vender en Europa todo el guano que quisiera. [PAUSA 0,5s] La formaban un capitalista peruano y tres franceses. [PAUSA 0,5s] El peruano había sido socio de Kinder y de Robertson en Londres. [PAUSA 5s] A cambio, la sociedad pagó solo noventa mil pesos, en cuotas. [PAUSA 0,6s] El Estado necesitaba dinero con urgencia, porque se acercaba una guerra con Bolivia. [PAUSA 2,5s]",
+    "pantalla": "",
+    "fuente": "Q p.165 (Gamarra y Castilla, nov. 1840; Quirós y socios franceses; 90.000 pesos en cuotas, nueve años; contrato rescindido 1841)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "En noviembre de 1840 Gamarra y Castilla dieron el primer contrato del guano, por nueve años, a una sociedad de un peruano (socio de Kinder y de Robertson) y tres franceses, que pagó solo 90 000 pesos, porque el Estado necesitaba dinero con urgencia.",
+    "concepto": "PRESENTA: monopolio sin nombrarlo («una sola sociedad podría vender… todo el guano»). El contrato de 1841 se rescinde y s08.p1 dice «el Estado siguió siendo el dueño»: eslabón entre contrato y consignación SOLO EN LA IMAGEN (H25). Diez datos en 40 s.",
+    "senal": "Ficha «PRIMER CONTRATO DEL GUANO»; la ficha de Quirós sale de 1822–1825, cruza el riel en un arco y llega a 1840 (es el pico); barra «MONOPOLIO PACTADO 1840–1849» cortada en 1841 «RESCINDIDO»; «90 000 PESOS (18 000 LIBRAS)»."
+   },
+   "estructura": {
+    "intensidad": 5,
+    "verbo": "revelar",
+    "plano": "viaje por el riel 1840→1824 (4.2 s) y luego corcho en el riel (medio); 7 tomas de cámara, la mayor quietud 11 s"
+   },
+   "animacion": {
+    "peso": "solemne (viajes) · pesado (planos)",
+    "se_mueve": "Gamarra y Castilla cambian a «firma» (fundido de 0,15 s; Castilla 0,4 s después); entran CONTRATO40 y SOCIOS; viaje a Londres (1840→1824, 4,2 s), la ficha de Quirós se clava al llegar, viaje de vuelta (1824→1841, 4,2 s) y un plano que lo trae de vuelta a 1840 (1,0 s): es el arco de Quirós, la única pieza que cambia de carril; la ficha ERARIO40 («RECIBE 90 000 PESOS») entra con «noventa mil pesos».",
+    "se_congela": "Las caras de firma; el contrato («9 AÑOS», «90 000 PESOS») y la ficha de Quirós, quietos mientras se leen; todo lo demás, quieto durante los viajes.",
+    "si_se_quita": "Sin el arco no se ve que el socio de 1840 es el de Londres (el giro de la escena); es la escena clímax declarada."
+   },
+   "imagen": {
+    "afirma": "Contrato de 1840 con Gamarra y Castilla: bustos PD (Gamarra, Castilla) con gestos; sin cara inventada.",
+    "estado": "existe",
+    "pieza": "medallon-gamarra; medallon-castilla; sobre-apreton"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 7,
+    "encendidos": 4,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "rebelión · protagonista · -37.8 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": true,
+    "por_que": "Giro del episodio (el socio de Kinder, Q, p. 154, n. 69; p. 165) y dato sin pesar: 90 000 pesos = 18 000 libras = 1/100 de la deuda. Cambio 3."
+   }
+  },
+  {
+   "id": "s07.p3",
+   "escena": "s07",
+   "acto": 4,
+   "v": 1,
+   "texto": {
+    "dice": "Según un diplomático de Estados Unidos, en Inglaterra el guano dejaba una ganancia neta de al menos cincuenta por ciento. [PAUSA 3s]",
+    "pantalla": "",
+    "fuente": "Q p.165 (Pickett 10 dólares/tonelada, al menos 50 %)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Según un diplomático de EE. UU., en Inglaterra el guano dejaba una ganancia neta de al menos 50 %.",
+    "concepto": "USA: ganancia neta (= el pico del episodio, 7,4 datos/min). «Un diplomático de Estados Unidos» se repite en s08.p5 sin distinguirlos (Escribano #12).",
+    "senal": "Ficha «GANANCIA NETA: ≥ 50 %»; M7, la sorpresa del gato sobre ocre, 1,4 s (única del episodio)."
+   },
+   "estructura": {
+    "intensidad": 4,
+    "verbo": "sorprender",
+    "plano": "corcho en el riel (medio); 1 tomas de cámara, la mayor quietud 5 s"
+   },
+   "animacion": {
+    "peso": "tenso (corte seco)",
+    "se_mueve": "Pickett escribe y luego afirma (expresión en fundido); la ficha G50 sube en diagonal desde el erario; la sorpresa del gato sobre fondo ocre, 1,4 s, corte seco de ida y de vuelta (M7): la excepción de movimiento del episodio.",
+    "se_congela": "Al volver del corte el cuadro está igual que antes: la sorpresa no cambia nada del riel (ley 5: el final se entiende solo).",
+    "si_se_quita": "Sin la sorpresa se pierde la única exageración reservada (§4, principio 10); el dato de 50 % sigue en G50."
+   },
+   "imagen": {
+    "afirma": "Ganancia neta de al menos 50 % en Inglaterra: ficha del diplomático; barco guanero.",
+    "estado": "existe",
+    "pieza": "barco-guanero-1840; mano-recibe-monedas"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 0,
+    "encendidos": 4,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "rebelión · presente · -43.1 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Ganancia neta de al menos 50 % (Q, p. 165, n. 99); contrasta con los 90 000 pesos."
+   }
+  },
+  {
+   "id": "s07.p4",
+   "escena": "s07",
+   "acto": 4,
+   "v": 1,
+   "texto": {
+    "dice": "Según Quiroz, fuentes independientes dan fe de sobornos a las más altas autoridades para conseguir estos contratos. [PAUSA 0,6s] El general Francisco de Vidal recordó en sus memorias el dinero que le ofrecía un agente de esa sociedad. [PAUSA 0,4s] Si lo hubiera aceptado, escribió, se habría convertido en el mayor millonario de la república. [PAUSA 2s]",
+    "pantalla": "",
+    "fuente": "Q p.165-166 (sobornos)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Quiroz dice que hay fe de sobornos a las más altas autoridades para conseguir estos contratos; el general Vidal recordó que le ofrecieron dinero.",
+    "concepto": "PRESENTA: soborno (por ejemplo, con ofrecimiento rechazado). Cautela del autor conservada («fuentes independientes dan fe»).",
+    "senal": "Fonseca, el agente, con billetes de historieta y flecha «SOBORNO OFRECIDO» punteada (no pasó); Vidal «SEGÚN SU MEMORIA DE 1855»."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "señalar",
+    "plano": "corcho en el riel (medio); 3 tomas de cámara, la mayor quietud 6 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "El medallón de Quiroz entra por la izquierda con «SEGÚN QUIROZ: SOBORNOS A LAS MÁS ALTAS AUTORIDADES»; la cámara va a VIDAL y a FONSECA (0,95 s cada una); Quirós recibe la cadena chica y los lentes (nivel 1).",
+    "se_congela": "La cita del «mayor millonario de la república», quieta y legible a 17 caracteres por segundo; sin mascota.",
+    "si_se_quita": "Sin el medallón no hay atribución visible de la acusación; sin la quietud de la cita, no se lee."
+   },
+   "imagen": {
+    "afirma": "Sobornos: Vidal, Fonseca y Pickett; fajo de billetes verdes dice billetes donde la fuente dice generosas ofertas de dinero.",
+    "estado": "rehacer",
+    "pieza": "medallon-vidal; silueta-fonseca; silueta-pickett; obj-51-fajo-billetes"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 3,
+    "encendidos": 4,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "rebelión → ep2-recorrido · bajo → presente · -41.4 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "golpe grave de la rebelión hacia «el mayor millonario de la república» (ep. 746,4 s)"
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Vidal y «el mayor millonario» (Q, p. 165, n. 102), con atribución."
+   }
+  },
+  {
+   "id": "s07.p5",
+   "escena": "s07",
+   "acto": 4,
+   "v": 1,
+   "texto": {
+    "dice": "Entonces, el Perú por fin tenía con qué pagar, y el primer contrato fue a parar a un antiguo socio del banquero de los préstamos. [PAUSA 4,5s]",
+    "pantalla": "",
+    "fuente": "Q p.165 (Quirós, Vidal y Fonseca)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Entonces, el Perú por fin tenía con qué pagar, y el primer contrato fue a parar a un antiguo socio del banquero de los préstamos.",
+    "concepto": "SENAL DE ESTRUCTURA: el «entonces» de s07. Une la respuesta a «con qué» con un nombre ya presentado (Quirós = socio de Kinder).",
+    "senal": "Acta de Quirós con sello «SIN PENA REGISTRADA» (campo QUÉ OBTUVO, no CUÁNTO SE LLEVÓ, A4-4); vista del tramo 1840–1848."
+   },
+   "estructura": {
+    "intensidad": 4,
+    "verbo": "concluir",
+    "plano": "corcho en el riel (medio); 1 tomas de cámara, la mayor quietud 7 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "Plano «entonces» de 1,2 s (contrato, sociedad y antiguo socio, juntos); la carpeta cruza (1,0 s) y se abre el acta de Quirós (campos, sello SIN PENA REGISTRADA que queda en su foto).",
+    "se_congela": "El acta de Quirós y el cuadro de las tres piezas, quietos durante la pausa de 4,5 s.",
+    "si_se_quita": "Sin el plano junto, el cierre vuelve a ser fichas sueltas; sin el acta, Quirós no tiene sus tres respuestas."
+   },
+   "imagen": {
+    "afirma": "Cierre: primer contrato a un antiguo socio del banquero: sobre y mascota sorprendida.",
+    "estado": "existe",
+    "pieza": "sobre-apreton; mascota M7 sorpresa"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 1,
+    "encendidos": 4,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "ep2-recorrido · protagonista · -40.4 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: carpeta 0.45 a 90.2 s de la escena"
+   },
+   "plataforma": {
+    "bucle": "paga s05.p6 (con qué): «por fin tenía con qué pagar» (12:07); no menciona quién arreglaría Londres",
+    "riesgo": "medio"
+   },
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Cierre ganado: «por fin con qué pagar» y el contrato va al socio de Kinder."
+   }
+  },
+  {
+   "id": "s08.p1",
+   "escena": "s08",
+   "acto": 5,
+   "v": 1,
+   "texto": {
+    "dice": "Pero el Estado no esperó a vender el guano para gastarlo. [PAUSA 0,6s] Siguió siendo el dueño, y encargó la venta a casas comerciales llamadas consignatarias. [PAUSA 0,5s] El consignatario vendía el guano en el extranjero, cobraba una comisión y le cargaba al Estado los gastos. [PAUSA 0,5s] Además le daba adelantos al gobierno: préstamos a cuenta del guano que todavía no se había vendido. [PAUSA 2s]",
+    "pantalla": "",
+    "fuente": "Q pp.166-167 (consignatarios)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "El Estado siguió siendo dueño del guano y encargó la venta a casas consignatarias, que cobraban comisión, cargaban los gastos y le daban adelantos.",
+    "concepto": "PRESENTA: consignatario/consignación, adelanto (definido: «préstamos a cuenta del guano que todavía no se había vendido»), comisión (tercer uso, H06). «Siguió siendo el dueño» contradice lo que s07.p2 contó, si la voz no dice que el contrato terminó (H25). Estado/gobierno cambian en el párrafo (Escribano #30).",
+    "senal": "Esquema acumulativo «ESTADO (DUEÑO) → CONSIGNATARIO → COMPRADORES EN EL EXTRANJERO»; dos papeles «COMISIÓN» y «GASTOS A CUENTA DEL ESTADO»; flecha de vuelta «ADELANTO = PRÉSTAMO SOBRE GUANO AÚN NO VENDIDO»; 2 s sin voz."
+   },
+   "estructura": {
+    "intensidad": 2,
+    "verbo": "plantear",
+    "plano": "viaje por el riel 1841→1842 (2.4 s) y luego ventana: dentro de una foto viva (detalle); 2 tomas de cámara, la mayor quietud 12 s"
+   },
+   "animacion": {
+    "peso": "solemne (viaje) · pesado (ventana)",
+    "se_mueve": "Viaje 1841→1842 (2,4 s) y entra a la foto «LA CONSIGNACIÓN DEL GUANO» (29 s dentro): el esquema del consignatario se acumula paso a paso (vende, cobra comisión, carga gastos, adelanta).",
+    "se_congela": "Cada paso del esquema ya dibujado, quieto; la cámara dentro de la ventana, quieta.",
+    "si_se_quita": "Sin la acumulación por pasos, el consignatario es un nombre y no un mecanismo."
+   },
+   "imagen": {
+    "afirma": "Consignatarias venden guano afuera: barco guanero y papeles; mesa de expediente.",
+    "estado": "existe",
+    "pieza": "barco-guanero-1840; fondo-mesa-expediente; papeles-deuda"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 6,
+    "encendidos": 4,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "ep2-recorrido → respiro · presente → bajo · -41.6 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Mecanismo en cuatro frases: consignatario, comisión, gastos, adelantos (Q, p. 166)."
+   }
+  },
+  {
+   "id": "s08.p2",
+   "escena": "s08",
+   "acto": 5,
+   "v": 1,
+   "texto": {
+    "dice": "Según Quiroz, esos adelantos llegaron a cobrar hasta el uno por ciento de interés al mes. [PAUSA 0,4s] Son doce al año: el doble de lo que cobraba el préstamo de Londres. [PAUSA 1,5s] Y las consignaciones iban a casas dispuestas también a sobornar a funcionarios de sucesivos gobiernos. [PAUSA 1s]",
+    "pantalla": "",
+    "fuente": "Q pp.166-167 y n.105 (hasta el uno por ciento mensual)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Los adelantos llegaron a cobrar hasta 1 % al mes, 12 % al año, el doble del préstamo de Londres, y las consignaciones iban a casas dispuestas a sobornar.",
+    "concepto": "USA: interés mensual convertido a anual (bien), y compara con el 6 % de s04.p2, dicho cuatro escenas antes (H26). El 6 % no se repite en la voz.",
+    "senal": "Dos barras chicas «ADELANTOS: HASTA 12 % AL AÑO» y «PRÉSTAMO DE LONDRES: 6 % AL AÑO», una el doble de la otra (la escritura corrige el «12 % al año» fijo, Escribano #24)."
+   },
+   "estructura": {
+    "intensidad": 2,
+    "verbo": "medir",
+    "plano": "ventana: dentro de una foto viva (detalle); 1 tomas de cámara, la mayor quietud 13 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "Todavía dentro de la ventana de la consignación: entra la cifra del interés (1 % al mes, 12 % al año) y las casas dispuestas a sobornar.",
+    "se_congela": "La cifra 12 % junto a la del préstamo de Londres, quietas: es la comparación.",
+    "si_se_quita": "Sin las dos tasas lado a lado, «el doble» queda dicho."
+   },
+   "imagen": {
+    "afirma": "Adelantos al 1 % mensual, 12 % anual: texto y mascota; imagen existente.",
+    "estado": "existe",
+    "pieza": "papeles-deuda; mascota moneda"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 2,
+    "encendidos": 4,
+    "esquema": "A"
+   },
+   "sonido": {
+    "musica": "respiro · presente · -42.1 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Hasta 1 % mensual = 12 % anual, el doble del bono de Londres (Q, p. 166)."
+   }
+  },
+  {
+   "id": "s08.p3",
+   "escena": "s08",
+   "acto": 5,
+   "v": 1,
+   "texto": {
+    "dice": "Desde mil ochocientos cuarenta y dos, el consignatario más importante fue la casa Gibbs: la misma para la que Witt despachaba plata. [PAUSA 3s]",
+    "pantalla": "",
+    "fuente": "Q p.167 (Gibbs 1842-1861)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Desde 1842, el consignatario más importante fue Gibbs, la misma casa para la que Witt despachaba plata.",
+    "concepto": "USA: Gibbs (presentado en s06.p3). Reutiliza un nombre ya visto: refuerza la red de socios de la serie.",
+    "senal": "Barra de Gibbs 1842–1861 con clip «CONTINÚA EN EL EP. 4»; ficha «CASA ANTONY GIBBS»."
+   },
+   "estructura": {
+    "intensidad": 1,
+    "verbo": "situar",
+    "plano": "corcho en el riel (medio); 1 tomas de cámara, la mayor quietud 5 s"
+   },
+   "animacion": {
+    "peso": "solemne · pesado",
+    "se_mueve": "Vuelve al corcho (solemne, 1,3 s) y la cámara va a GIBBS42 y SOBORNAR (0,95 s).",
+    "se_congela": "La casa Gibbs con su cargo, quieta.",
+    "si_se_quita": "Sin el plano, «la misma casa para la que Witt despachaba plata» no enlaza con s06."
+   },
+   "imagen": {
+    "afirma": "Gibbs el consignatario mayor desde 1842: ficha de la casa, sin imagen propia.",
+    "estado": "existe",
+    "pieza": "papeles-deuda; islas-guaneras"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 1,
+    "encendidos": 2,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "respiro → golpe · bajo · -43.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "Retorno: la casa Gibbs, la de Witt (Q, p. 167; p. 142)."
+   }
+  },
+  {
+   "id": "s08.p4",
+   "escena": "s08",
+   "acto": 5,
+   "v": 1,
+   "texto": {
+    "dice": "El que vendía el guano llevaba las cuentas, y además era el prestamista de su cliente. [PAUSA 0,5s] Para Quiroz, así los consignatarios tenían pocos incentivos para ser honestos con las cuentas. [PAUSA 0,5s] Y un gobierno que les debía plata tenía pocos motivos para cambiarlos. [PAUSA 2,5s]",
+    "pantalla": "",
+    "fuente": "Q p.167",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "El que vendía el guano llevaba las cuentas y además prestaba: según Quiroz, tenía pocos incentivos para ser honesto, y un gobierno que le debía tenía pocos motivos para cambiarlo.",
+    "concepto": "PRESENTA: conflicto de intereses del consignatario (vende, lleva las cuentas y presta). Eslabón 6. La segunda mitad (el deudor atado a su acreedor) está solo en la voz.",
+    "senal": "El consignatario recibe dos «sombreros» de papel, «VENDE Y LLEVA LAS CUENTAS» y «PRESTA»; tira «POCOS INCENTIVOS PARA SER HONESTOS · SEGÚN QUIROZ»; «1846: EL GOBIERNO ORDENA INVESTIGAR…»."
+   },
+   "estructura": {
+    "intensidad": 2,
+    "verbo": "acusar",
+    "plano": "corcho en el riel (medio); 2 tomas de cámara, la mayor quietud 7 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "La cámara va a SOMB1 y luego a INCENT (0,95 s cada uno); un respiro de 1,0 s deja a Gibbs, sus dos sombreros y los pocos incentivos, quietos.",
+    "se_congela": "Los dos sombreros (llevar las cuentas y prestar), quietos y lado a lado.",
+    "si_se_quita": "Sin los dos sombreros juntos no se ve el conflicto de intereses."
+   },
+   "imagen": {
+    "afirma": "Quien vende lleva cuentas y presta: mascota con papel; sin imagen nueva.",
+    "estado": "existe",
+    "pieza": "mesa-expediente; mascota mira-papel"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 2,
+    "encendidos": 4,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "golpe · presente · -42.7 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": false,
+    "por_que": "Giro: el que vende lleva las cuentas y presta (Q, pp. 166–167)."
+   }
+  },
+  {
+   "id": "s08.p5",
+   "escena": "s08",
+   "acto": 5,
+   "v": 1,
+   "texto": {
+    "dice": "Un diplomático de Estados Unidos contó cómo fue uno de esos préstamos. [PAUSA 0,4s] El gobierno aceptó que una cuarta parte de lo que dejaba su guano se le pagara con sus propios papeles de deuda. [PAUSA 0,5s] Esos papeles valían en la calle alrededor de la quinta parte de lo que decían. [PAUSA 0,6s] Es decir: de cada cien pesos de guano, veinticinco se le pagaban al Estado con papel que valía unos cinco. [PAUSA 4s]",
+    "pantalla": "",
+    "fuente": "Q n.105 (Clay a Buchanan, 11-ene-1848: papeles con descuento ≈80 %, una cuarta parte)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Cuenta de Clay: de cada 100 pesos de guano, 25 se pagaban al Estado con sus propios papeles de deuda, que valían como 5.",
+    "concepto": "USA: «papeles de deuda» del Estado = los billetes y reclamos de s03.p3, vínculo no dicho (H11); «depreciados» se explica por ejemplo (bien). Conclusión (el Estado cobraba 80 de cada 100) solo en pantalla (H27). Una cifra por vez, con la cuenta resuelta: buen modelo.",
+    "senal": "Una barra «100 PESOS DE GUANO»: se parte en 75 + 25 «EN PAPELES DE DEUDA»; el 25 se encoge hasta 5 («DICE 25 · VALE ≈ 5»); el Estado recibe 80 y los 20 que faltan en rojo apagado; 4 s sin voz; M8. «75 EN MONEDA» sin respaldo de nota (Escribano #25)."
+   },
+   "estructura": {
+    "intensidad": 2,
+    "verbo": "transformar",
+    "plano": "ventana: dentro de una foto viva (detalle); 2 tomas de cámara, la mayor quietud 15 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "La cámara va a CLAY (1,0 s) y entra a la foto «LA CUENTA DE CLAY · 1848»: una sola barra de 100: 75 en moneda y 25 en papel que se encoge a 5; el cuervo entrega su moneda y recibe un papel (M8, escalón 2, 2,7 s).",
+    "se_congela": "La barra de 100 con sus tres tramos, una vez dibujada, quieta; el 5 final con énfasis discreto, sin contar desde cero.",
+    "si_se_quita": "Sin el encogimiento no se ve que 25 valen 5; sin la barra única no se comparan los tramos."
+   },
+   "imagen": {
+    "afirma": "Una cuarta parte pagada con papeles de deuda: los dos sombreros son tiras de texto; piezas v8 de sombreros existen sin montar.",
+    "estado": "existe",
+    "pieza": "v8/sombrero-papel-grande/chico (sin montar); medallon-clay"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 5,
+    "encendidos": 3,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "golpe · presente · -39.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "golpe (su comienzo) sobre «papel que valía unos cinco»"
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "El dato pesado del episodio: de 100 pesos de guano, 25 en papel que vale unos 5 (Q, p. 167, n. 105)."
+   }
+  },
+  {
+   "id": "s08.p6",
+   "escena": "s08",
+   "acto": 5,
+   "v": 1,
+   "texto": {
+    "dice": "Entonces, el guano se gastaba antes de venderse, y el que lo vendía era también el que le prestaba al Estado. [PAUSA 4s]",
+    "pantalla": "",
+    "fuente": "Síntesis de s08",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Entonces, el guano se gastaba antes de venderse, y el que lo vendía era también el que prestaba.",
+    "concepto": "SENAL DE ESTRUCTURA: el «entonces» de s08; resume el eslabón 6 en una frase.",
+    "senal": "Vista del tramo 1840–1848: contrato tachado de 1841, barra de Gibbs, Clay en 1848; cola de 5 s."
+   },
+   "estructura": {
+    "intensidad": 2,
+    "verbo": "concluir",
+    "plano": "corcho en el riel (medio); 1 tomas de cámara, la mayor quietud 6 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "Vista del tramo 1840–1848 (2,2 s, cierre de parte): contrato de 1840 y la barra de Gibbs, que sigue más allá.",
+    "se_congela": "La vista del tramo, quieta y sin rótulos de flecha.",
+    "si_se_quita": "Sin la vista del tramo, el cierre vuelve a ser fichas sueltas; no se ve que Gibbs sigue más allá de 1840."
+   },
+   "imagen": {
+    "afirma": "Cierre: guano gastado antes de venderse: papeles y mascotas.",
+    "estado": "existe",
+    "pieza": "papeles-deuda; mascota papel-pico"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 0,
+    "encendidos": 3,
+    "esquema": "A"
+   },
+   "sonido": {
+    "musica": "la deuda · presente · -41.0 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "cierra sin enlace con el arreglo de Londres (13:51); aquí falta la cláusula que recuerda «quién iba a cobrar»",
+    "riesgo": "alto"
+   },
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Cierre ganado: se gasta antes de venderse y el vendedor es el prestamista."
+   }
+  },
+  {
+   "id": "s09.p1",
+   "escena": "s09",
+   "acto": 5,
+   "v": 1,
+   "texto": {
+    "dice": "Quedaba arreglar la deuda vieja con los acreedores de Londres. [PAUSA 1s] Castilla, ya presidente, se lo encargó a dos comisionados peruanos. [PAUSA 0,4s] El acuerdo se firmó en enero de mil ochocientos cuarenta y nueve. [PAUSA 1s]",
+    "pantalla": "",
+    "fuente": "Q p.178 (Castilla nombra a Osma y Barreda, dic-1848; Gibbs; manejo exclusivo)",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "Había que arreglar la deuda vieja con los acreedores de Londres: Castilla se lo encargó a dos comisionados peruanos y el acuerdo se firmó en enero de 1849.",
+    "concepto": "PRESENTA: «comisionados» (cuarto nombre de los representantes, H05; además choca con «comisión» = pago, H06). Escribano A2-2 aplicado (se quitó la causa no sustentada).",
+    "senal": "«Decreto de 1842 tachado»; fotos de Osma y Barreda con «COMISIONADO»; ficha «LONDRES · 31 ENE 1849»."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "plantear",
+    "plano": "viaje por el riel 1844→1849 (2.4 s) y luego corcho en el riel (medio); 2 tomas de cámara, la mayor quietud 5 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "Viaje 1844→1849 (2,4 s); la cámara va a OSMA, BARREDA y ENCARGO (0,95 s).",
+    "se_congela": "Los dos comisionados con su cargo, quietos y a la misma altura.",
+    "si_se_quita": "Sin el viaje se pierde el salto de 1844 a 1849 por el riel."
+   },
+   "imagen": {
+    "afirma": "Dos comisionados arreglan en 1849: Osma y Barreda, con identidad de Osma sin verificar; Rivero queda sin imagen.",
+    "estado": "rehacer",
+    "pieza": "medallon-osma; silueta-barreda; casa-bancaria-vacia; silueta-rivero (sin montar)"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 3,
+    "encendidos": 3,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "la deuda · presente · -38.6 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "recuerda s05.p6: «Quedaba arreglar la deuda vieja» (14:02)",
+    "riesgo": "bajo"
+   },
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": false,
+    "por_que": "Planteo del último tramo; ya no afirma que arreglar fuera la condición para prestar (Q, p. 178)."
+   }
+  },
+  {
+   "id": "s09.p2",
+   "escena": "s09",
+   "acto": 5,
+   "v": 1,
+   "texto": {
+    "dice": "El arreglo fue un canje: los bonos viejos, que ya nadie pagaba, se cambiaron por bonos nuevos. [PAUSA 0,5s] A los intereses que el Perú no había pagado en más de veinte años también se les dio su bono. [PAUSA 0,6s] Así, la deuda reconocida llegó a unos tres millones seiscientas mil libras: casi el doble de lo prestado. [PAUSA 0,8s] Y para pagarla se comprometió la mitad de lo que dejara el guano vendido en Gran Bretaña. [PAUSA 3s]",
+    "pantalla": "",
+    "fuente": "Q p.179 (65 %); Q p.139; «casi el doble»: V tabla 1 p.13 no transcrita",
+    "estado": "[cotejo] «casi el doble»; resto verificado"
+   },
+   "ensenar": {
+    "se_entiende": "El arreglo fue un canje: los bonos viejos y los intereses atrasados se cambiaron por bonos nuevos y la deuda llegó a 3,6 millones de libras, casi el doble de lo prestado, garantizada con la mitad del guano.",
+    "concepto": "PRESENTA: canje (definido con ejemplo: «los bonos viejos… por bonos nuevos»). «Lo prestado» tiene dos sentidos: lo contratado (1,8 millones) y lo recibido (la mitad), H10. «Comprometer la mitad del guano» (garantía) no se nombra. Eslabón 7.",
+    "senal": "Cuatro pasos: bonos viejos con «IMPAGO», cruzan una mesa a «BONOS ACTIVOS (EL PRINCIPAL)» (jerga: Escribano #26), cae la pila «BONOS POR LOS INTERESES ATRASADOS», las dos pilas contra el contorno ocre de lo prestado; flecha «MITAD DEL GUANO» que cruza el riel; 3 s sin voz."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "transformar",
+    "plano": "ventana: dentro de una foto viva (detalle); 1 tomas de cámara, la mayor quietud 21 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "Entra a la foto «EL CANJE · LONDRES, 1849» (24 s dentro): los bonos viejos se cambian por bonos nuevos y se suman los intereses; la deuda llega a 3,6 millones.",
+    "se_congela": "La cifra de 3,6 millones junto a «lo prestado», quietas: «casi el doble».",
+    "si_se_quita": "Sin el canje visible, «casi el doble» no se ve."
+   },
+   "imagen": {
+    "afirma": "Canje de bonos viejos por nuevos: bono 1822, 1825 y nuevo 1849 existentes.",
+    "estado": "existe",
+    "pieza": "bono-viejo-1822; bono-viejo-1825; bono-nuevo-1849"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 5,
+    "encendidos": 4,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "la deuda → aprender a medir · bajo · -42.0 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "",
+    "riesgo": ""
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": true,
+    "por_que": "«Casi el doble de lo prestado»: la base se oye como lo recibido (G5). Cambio 4."
+   }
+  },
+  {
+   "id": "s09.p3",
+   "escena": "s09",
+   "acto": 5,
+   "v": 1,
+   "texto": {
+    "dice": "Los comisionados tenían que elegir una casa de Londres que hiciera el canje. [PAUSA 0,5s] Primero fueron a la casa Gibbs: a cambio de darle el manejo del canje, le pidieron para ellos una comisión de medio por ciento de todo el arreglo. [PAUSA 0,6s] Gibbs, según Quiroz, solo habría aceptado pagarla si quedaba justificada ante el gobierno peruano. [PAUSA 1s] Terminaron eligiendo a otra casa, que Quiroz llama de dudoso prestigio. [PAUSA 0,5s] Ese contrato incluía un premio no revelado para ellos. [PAUSA 0,6s] Además recibieron una comisión en bonos nuevos, y según Quiroz más que duplicaron ese beneficio en poco tiempo. [PAUSA 4,5s]",
+    "pantalla": "tira «COMISIÓN EN BONOS NUEVOS: LA MÁS QUE DUPLICAN EN POCO TIEMPO» (gramática rota: Media)",
+    "fuente": "Q p.178 (0,5 % a cambio de otorgarle el manejo exclusivo; «habría aceptado»; Murrieta «de dudoso prestigio»); p.179 («beneficio inicial más que duplicaron»; Osma, Barreda y Rivero)",
+    "estado": "verificado; Baja (3 beneficiarios, voz dice 2)"
+   },
+   "ensenar": {
+    "se_entiende": "Los comisionados pidieron a Gibbs una comisión del 0,5 % para ellos; eligieron otra casa que Quiroz llama de dudoso prestigio, con un premio no revelado, y recibieron una comisión en bonos que más que duplicaron.",
+    "concepto": "USA: «comisión» en el tercer sentido (pago personal, H06) y «premio» en el tercer sentido (H18); responde la segunda mitad de s05.p6 («quién iba a cobrar»). Frase de 28 palabras (única > 25, H21).",
+    "senal": "Mano tendida hacia Gibbs con flecha punteada «PIDEN 0,5 % PARA ELLOS»; «SOLO SI SE JUSTIFICA ANTE EL GOBIERNO PERUANO»; Murrieta entra con «otra casa»; dos puros y «PREMIO NO REVELADO»; cadena chica y lentes; M9."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "señalar",
+    "plano": "corcho en el riel (medio); 5 tomas de cámara, la mayor quietud 9 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "Planos de composición de 1,0 s: Osma con Gibbs, la cautela de Gibbs, Murrieta y la comisión centrada (esquema A); un respiro con los comisionados y su comisión; el gato se frota los ojos, se saca la chistera y la pisa y el cuervo se tapa la cara con un ala (M9, escalón 3).",
+    "se_congela": "La comisión pedida (medio por ciento) bajo sus dos comisionados; la cadena de la comisión, quieta tras dibujarse.",
+    "si_se_quita": "Sin la mano que pide la comisión no se ve «para ellos»; sin M9 se pierde el primer paso de la exageración total (pero compite con M7 y M10)."
+   },
+   "imagen": {
+    "afirma": "Comisión del medio por ciento con Gibbs: texto y papeles; sin cara.",
+    "estado": "existe",
+    "pieza": "papeles-deuda; billete-gobierno"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 4,
+    "encendidos": 4,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "aprender a medir · presente · -42.5 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "paga s05.p6 (quién cobró por arreglarla): los comisionados piden comisión para ellos (14:40)",
+    "riesgo": "bajo"
+   },
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": true,
+    "por_que": "Giro del acto 5 (Q, pp. 178–179) sin «entonces» que recapitule: la pregunta de s05.p6 no se paga en voz (G13). Cambio 5."
+   }
+  },
+  {
+   "id": "s09.p4",
+   "escena": "s09",
+   "acto": 5,
+   "v": 1,
+   "texto": {
+    "dice": "Falta la cuenta que sacó Alfonso Quiroz: lo que costó la corrupción, comparado con lo que gastaba el Estado. [PAUSA 0,6s] Al final de la colonia, ese costo equivalía a unos cuatro de cada diez pesos del gasto. [PAUSA 0,6s] En la independencia temprana, por cada diez pesos que gastaba el Estado, equivalía a casi catorce. [PAUSA 1s] Pasa de diez porque Quiroz cuenta también costos indirectos: el contrabando y la inversión que no llegó. [PAUSA 3s]",
+    "pantalla": "",
+    "fuente": "Q cap. 2 p.551 cuadro A.7 (41 % colonia tardía; 139 % independencia temprana); Q p.158 (La Fuente 1843)",
+    "estado": "verificado; Baja (41 % incluye contrabando)"
+   },
+   "ensenar": {
+    "se_entiende": "La cuenta de Quiroz: el costo de la corrupción equivalía a unos 4 de cada 10 pesos del gasto al final de la colonia y a casi 14 de cada 10 en la independencia temprana, porque cuenta también costos indirectos.",
+    "concepto": "PRESENTA: costo de la corrupción frente al gasto del Estado (se enseñó el método en el Ep. 1; aquí se recuerda, H13); «costos indirectos» (el contrabando y la inversión que no llegó). La variable entra por primera vez en el minuto 15 sin preparación y las dos cifras usan dos construcciones (Escribano #15).",
+    "senal": "Dos barras sobre el riel «1810–1820: 41 %» y «1821–1829: 139 %»; hilo crudo al cuadro de Quiroz; «PASA DE 10: INCLUYE COSTOS INDIRECTOS (EL CONTRABANDO, LA INVERSIÓN QUE NO LLEGÓ)»."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "comparar",
+    "plano": "ventana: dentro de una foto viva (detalle); 1 tomas de cámara, la mayor quietud 19 s"
+   },
+   "animacion": {
+    "peso": "pesado",
+    "se_mueve": "Viaje 1849→1821 (4,2 s) y entra a la foto «LA CUENTA · CUÁNTO COSTÓ LA CORRUPCIÓN»: las dos barras se dibujan sobre el riel, 41 % y 139 %, en sus años.",
+    "se_congela": "Las dos barras, una a cada lado de la costura, quietas: es lo que se compara.",
+    "si_se_quita": "Sin las dos barras en su año no se ve el salto de 41 % a 139 %."
+   },
+   "imagen": {
+    "afirma": "Costo de la corrupción frente al gasto: gráfico programado; sin imagen propia.",
+    "estado": "existe",
+    "pieza": "fondo-mesa-historiador; papeles-deuda"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 4,
+    "encendidos": 3,
+    "esquema": "A"
+   },
+   "sonido": {
+    "musica": "aprender a medir → rebelión · bajo · -41.5 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": ""
+   },
+   "plataforma": {
+    "bucle": "abre y paga: la cuenta de Quiroz (15:17)",
+    "riesgo": "bajo"
+   },
+   "texto_taller": {
+    "funcion": "sentido",
+    "debil": false,
+    "por_que": "Balance del costo de la corrupción: 41 % y 139 % sobre el gasto (Q, p. 551, cuadro A.7); una sola base, con el aviso de los costos indirectos."
+   }
+  },
+  {
+   "id": "s09.p5",
+   "escena": "s09",
+   "acto": 5,
+   "v": 1,
+   "texto": {
+    "dice": "Queda la última pregunta: ¿alguien pagó por todo lo anterior? [PAUSA 1,5s] Contra Kinder, los diplomáticos peruanos vieron un solo remedio, un juicio en Inglaterra, y lo llamaron un mal mayor. [PAUSA 2s]",
+    "pantalla": "",
+    "fuente": "Q p.140 y n.30 (un solo remedio… mal mayor); p.138; pp.142-143",
+    "estado": "verificado"
+   },
+   "ensenar": {
+    "se_entiende": "¿Alguien pagó por todo esto? Contra Kinder los diplomáticos solo vieron un remedio, un juicio en Inglaterra, y lo llamaron un mal mayor.",
+    "concepto": "SENAL DE ESTRUCTURA: tercera pregunta de la sección (¿quién pagó?). USA «diplomáticos» (cuarto nombre, H05). Escribano #2: se conservó la cautela «un mal mayor».",
+    "senal": "La cámara baja de la barra 1821–1829 al acta de Kinder en 1826; sello «SIN PENA REGISTRADA»; flecha «NO LO LLEVAN A JUICIO» (a corregir a «JUICIO: NO REGISTRADO»)."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "preguntar",
+    "plano": "viaje por el riel 1821→1826 (3.4 s) y luego corcho en el riel (medio); 2 tomas de cámara, la mayor quietud 7 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "El recorrido de los sellos: viaje 1821→1826 (3,4 s); la cámara se detiene en el acta de Kinder y cae el sello SIN PENA REGISTRADA.",
+    "se_congela": "El sello, quieto una vez caído; las flechas de denuncia, quietas.",
+    "si_se_quita": "Sin el recorrido, los sellos son una pared de papelitos (P7); no se ve que van en orden de años."
+   },
+   "imagen": {
+    "afirma": "Juicio contra Kinder, un mal mayor: papeles de deuda; sin imagen nueva.",
+    "estado": "existe",
+    "pieza": "papeles-deuda; moneda-plata"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 1,
+    "encendidos": 2,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "rebelión · presente · -45.0 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: sello 0.45 a 114.9 s de la escena"
+   },
+   "plataforma": {
+    "bucle": "abre: ¿alguien pagó por todo lo anterior? (15:44; se paga en 40 s)",
+    "riesgo": "bajo"
+   },
+   "texto_taller": {
+    "funcion": "planteo",
+    "debil": true,
+    "por_que": "«¿Alguien pagó?» solo la responden los sellos de pantalla (G13). Cambio 6."
+   }
+  },
+  {
+   "id": "s09.p6",
+   "escena": "s09",
+   "acto": 5,
+   "v": 1,
+   "texto": {
+    "dice": "A La Fuente lo sacaron de la vicepresidencia en mil ochocientos treinta y uno, acusado de conspiración y de peculado. [PAUSA 0,3s] Peculado es robar los fondos públicos que uno tiene a su cargo. [PAUSA 0,5s] Años después volvió al gobierno, y llegó a ministro de Hacienda. [PAUSA 0,5s] Según Quiroz, en mil ochocientos cuarenta y tres se sospechaba que había huido con veintitrés mil dólares. [PAUSA 5s]",
+    "pantalla": "SOSPECHA · Q, P. 158",
+    "fuente": "Q p.153 (La Fuente obligado a dejar la vicepresidencia, abril 1831, conspiración y peculado); p.157; p.158 (1843, 23.000 dólares sospechados)",
+    "estado": "verificado; Media: La Fuente nunca presentado como vicepresidente"
+   },
+   "ensenar": {
+    "se_entiende": "A La Fuente lo sacaron de la vicepresidencia en 1831 por conspiración y peculado (robar fondos públicos a su cargo); años después fue ministro de Hacienda y en 1843 se sospechaba que había huido con 23 000 dólares.",
+    "concepto": "PRESENTA: peculado (definido dicho, a 4 s de la palabra, bien). «La vicepresidencia» sin haber dicho que era vicepresidente (Escribano #16).",
+    "senal": "Tira «PECULADO = ROBAR LOS FONDOS PÚBLICOS QUE UNO TIENE A SU CARGO» con plano de cerca y quieto; sellos «DESTITUIDO» (1831) y «→ MINISTRO DE HACIENDA» (1843); tira «SOSPECHA: HUYÓ CON 23 000 DÓLARES · Q, P. 158»; M10; 5 s sin voz con la cámara siguiendo el riel hasta 1849."
+   },
+   "estructura": {
+    "intensidad": 4,
+    "verbo": "ascender",
+    "plano": "viaje por el riel 1831→1843 (2.6 s) y luego viaje por el riel (medio); 5 tomas de cámara, la mayor quietud 6 s"
+   },
+   "animacion": {
+    "peso": "solemne · pesado",
+    "se_mueve": "La Fuente (1831): PECULADO se explica de cerca y quieto (1,2 s); viaje 1831→1843 (2,6 s) y el segundo sello; sigue a 1849 (los comisionados); el gato cae tieso con la mandíbula por el suelo y el cuervo se la sube con el pico (M10, escalón 3).",
+    "se_congela": "El concepto PECULADO, quieto y de cerca; los sellos ya caídos.",
+    "si_se_quita": "Sin el recorrido no se ve el ascenso de La Fuente; sin M10 se pierde el remate del arco (pero compite con M7 como exageración)."
+   },
+   "imagen": {
+    "afirma": "La Fuente destituido en 1831 y sospecha de 23 000 dólares en 1843: se usa foto de anciano; debe usar medallón de 1825.",
+    "estado": "rehacer",
+    "pieza": "medallon-la-fuente (foto vejez, Courret); alternativa medallon-la-fuente-1825"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 4,
+    "encendidos": 3,
+    "esquema": "B"
+   },
+   "sonido": {
+    "musica": "rebelión · bajo · -41.7 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: sello 0.45 a 120.5 s de la escena; sello 0.45 a 130.2 s de la escena; sello 0.45 a 135.2 s de la escena"
+   },
+   "plataforma": {
+    "bucle": "paga: La Fuente sacado en 1831, vuelve de ministro (15:58); falta apósito «el del contrabando» (5:39 sin recuerdo)",
+    "riesgo": "medio"
+   },
+   "texto_taller": {
+    "funcion": "prueba",
+    "debil": false,
+    "por_que": "La Fuente: sacado en 1831, vuelve y huye con 23 000 dólares (Q, p. 153; p. 158)."
+   }
+  },
+  {
+   "id": "s09.p7",
+   "escena": "s09",
+   "acto": 5,
+   "v": 1,
+   "texto": {
+    "dice": "Hubo excepciones, pero pocas. [PAUSA 0,4s] José de La Mar devolvió a su legítimo dueño la hacienda con que lo premiaron: según Quiroz, una acción correcta que otros líderes ignoraron. [PAUSA 4s]",
+    "pantalla": "Q, P. 146, N. 48",
+    "fuente": "Q p.146 y n.48 (La Mar uno de los pocos oficiales honestos; Ocucaje devuelta)",
+    "estado": "verificado; Media: «excepciones, pero pocas» cambia remate aprobado en v3 (G18)"
+   },
+   "ensenar": {
+    "se_entiende": "Hubo excepciones, pero pocas: José de La Mar devolvió a su dueño la hacienda con que lo premiaron.",
+    "concepto": "USA: «excepciones» en plural y se muestra una (La Mar); «premiaron» cierra el arco del premio de s02. La respuesta a «¿alguien pagó?» está solo en el recorrido de sellos, sin un «entonces» dicho (H28).",
+    "senal": "Acta corta de La Mar en añil, «DEVUELTA A SU DUEÑO»; la coda opcional del gato; 4 s sin voz."
+   },
+   "estructura": {
+    "intensidad": 2,
+    "verbo": "exceptuar",
+    "plano": "viaje por el riel 1849→1827 (4.0 s) y luego corcho en el riel (general); 1 tomas de cámara, la mayor quietud 6 s"
+   },
+   "animacion": {
+    "peso": "solemne",
+    "se_mueve": "Viaje 1849→1827 (4,0 s) y vuelta 1827→1849 (4,2 s): la cámara vuelve una sola vez, por La Mar; la coda del gato (M11) saca la moneda del gancho y la deja junto a la hacienda devuelta.",
+    "se_congela": "La hacienda devuelta y la pestaña CUIDÓ, quietas; la coda, en pose fija.",
+    "si_se_quita": "Sin el viaje no se ve que La Mar es la única excepción fuera de orden; sin la coda se pierde el círculo con el gancho (M11)."
+   },
+   "imagen": {
+    "afirma": "La Mar devuelve su hacienda: retrato por foto 2012 CC BY-SA y viña estándar en lugar de Ocucaje.",
+    "estado": "rehacer",
+    "pieza": "medallon-la-mar; hacienda-vina-lagar (sustituto)"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 3,
+    "encendidos": 3,
+    "esquema": "C"
+   },
+   "sonido": {
+    "musica": "rebelión → cierre · presente · -39.9 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "efecto: sello 0.4 a 151.2 s de la escena"
+   },
+   "plataforma": {
+    "bucle": "paga: «Hubo excepciones, pero pocas» (16:23); aquí cabría el límite «el libro no registra castigo»",
+    "riesgo": "bajo"
+   },
+   "texto_taller": {
+    "funcion": "giro",
+    "debil": false,
+    "por_que": "«Hubo excepciones, pero pocas»: La Mar devuelve Ocucaje (Q, p. 146, n. 48)."
+   }
+  },
+  {
+   "id": "s09.p8",
+   "escena": "s09",
+   "acto": 5,
+   "v": 1,
+   "texto": {
+    "dice": "Entonces, ¿cuán endeudado nace un país que acaba de independizarse? [PAUSA 1,5s] Afuera, el Perú terminó debiendo casi el doble de lo que le prestaron. [PAUSA 1s] Londres quedó arreglado. [PAUSA 0,5s] Pero adentro seguía la otra pila: lo tomado y lo prestado en nombre de la patria. [PAUSA 0,5s] Según Quiroz, en general esa deuda no se había reconocido, o se había garantizado con billetes muy depreciados. [PAUSA 0,8s] Eran reclamos que casi no valían nada. [PAUSA 0,6s] Un año después, en marzo de mil ochocientos cincuenta, Castilla firmó una ley que abrió el camino para pagarlos. [PAUSA 0,6s] Entre los beneficiados estuvo José Rufino Echenique: le concedieron trece mil ochocientos pesos en vales. [PAUSA 5s]",
+    "pantalla": "ECHENIQUE RECIBIÓ 13 800 PESOS EN VALES · Q, P. 176, N. 126 (Media: «recibió» frente a «se le concedieron oficialmente»); PRÓXIMO · 1850",
+    "fuente": "Q p.170 y n.111 (ley del 16-mar-1850); p.551 (Castilla presidente 1845-1851); p.176 n.126 (13.800 pesos en vales «oficialmente»); p.179; «firmó»: ninguna página",
+    "estado": "[VERIFICAR] «Castilla firmó» (Alta, bloquea); Media: Echenique, «la otra pila»"
+   },
+   "ensenar": {
+    "se_entiende": "Entonces, ¿cuán endeudado nace un país que acaba de independizarse? Afuera, casi el doble de lo que le prestaron; adentro, deuda no reconocida o en billetes que casi no valían nada; un año después una ley abrió el camino para pagarlos, y Echenique recibió 13 800 pesos en vales.",
+    "concepto": "PAGA: la pregunta central (eco exacto, A1-1 de la auditoría de nivel, ya aplicado). USA: «lo que le prestaron» (H10), «la otra pila» (palabra de pantalla, nunca dicha antes, H11), «reconocida» (sin presentar, H29), «billetes depreciados» (de s03.p3 y s08.p5). Falta la cifra de adentro (H02). Tramo de 29,1 s sin pausa ≥ 1 s (H21).",
+    "senal": "Eco en negro «¿CUÁN ENDEUDADO NACE UN PAÍS QUE ACABA DE INDEPENDIZARSE?»; sello «ARREGLADO 1849»; ficha «LA DEUDA DE ADENTRO · NO RECONOCIDA, O GARANTIZADA CON BILLETES MUY DEPRECIADOS»; papeles RECLAMO en gris que recuperan color con la ley de 1850; tarjeta de Echenique; el riel completo, 6 s sin voz."
+   },
+   "estructura": {
+    "intensidad": 3,
+    "verbo": "concluir",
+    "plano": "viaje por el riel 1827→1849 (4.2 s) y luego corcho en el riel (medio); 5 tomas de cámara, la mayor quietud 9 s"
+   },
+   "animacion": {
+    "peso": "solemne · pesado",
+    "se_mueve": "Planos a NORECON y ARREGLADO, RECL0 y LEY50; viaje 1849→1823 (4,2 s) de «el puente»; los papeles grises recuperan el color con la ley de 1850; la cámara abre al riel entero (1777–1849).",
+    "se_congela": "La pregunta del eco y su respuesta, quietas; la vista final del riel, quieta.",
+    "si_se_quita": "Sin el puente, «la otra pila» queda sin imagen; sin los papeles que recuperan color no se ve la ley de 1850."
+   },
+   "imagen": {
+    "afirma": "Cierre con ley de 1850 y tarjeta Echenique 13 800 pesos en vales (Q p. 176): documento v9 genérico, encabezado sin verificar.",
+    "estado": "rehacer",
+    "pieza": "v9/ley-1850-documento; gato y cuervo v9 (ciclos sin probar en episodio)"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 3,
+    "encendidos": 3,
+    "esquema": "A"
+   },
+   "sonido": {
+    "musica": "cierre · presente · -42.1 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "chacona cansada: entra en el eco «¿cuán endeudado nace…?»"
+   },
+   "plataforma": {
+    "bucle": "paga s00.p2: respuesta explícita (16:37); abre «la otra pila» (Ep. 3); ~44 s continuos",
+    "riesgo": "medio"
+   },
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": true,
+    "por_que": "El eco: forma buena; base de «el doble» ambigua, «la otra pila» (G19) y respuesta y puente en un solo párrafo de 101 palabras. Preguntas 1 y 2; cambio 7."
+   }
+  },
+  {
+   "id": "s09.p9",
+   "escena": "s09",
+   "acto": 5,
+   "v": 1,
+   "texto": {
+    "dice": "Próximo episodio: La deuda defraudada.",
+    "pantalla": "",
+    "fuente": "",
+    "estado": "por verificar"
+   },
+   "ensenar": {
+    "se_entiende": "Próximo episodio: La deuda defraudada.",
+    "concepto": "Gancho al Ep. 3: promete explicar cómo los papeles sin valor terminaron valiendo y quién los tenía. Pregunta en pantalla: «¿QUIÉN TENÍA ESOS PAPELES EL DÍA QUE EMPEZARON A VALER?».",
+    "senal": "Tarjeta «PRÓXIMO · 1850 · LA DEUDA DEFRAUDADA» y pruebas de imprenta; el índice con el Ep. 2 encendido (pendiente: que diga «EP. 3 · 1850», Escribano §2 caso 8)."
+   },
+   "estructura": {
+    "intensidad": 1,
+    "verbo": "cerrar",
+    "plano": "corcho en el riel (general); 0 tomas de cámara, la mayor quietud 3 s"
+   },
+   "animacion": {
+    "peso": "pesado · natural (cruce)",
+    "se_mueve": "Cierre en negro: velo, PRÓXIMO · 1850, LA DEUDA DEFRAUDADA, la ley de 1850 que cae, RAMÓN CASTILLA, RECREACIÓN y ECHENIQUE RECIBIÓ 13 800 PESOS; el gato (en cuatro patas) y el cuervo cruzan por abajo arrastrando su bolsa de monedas (12,8 s) y salen del cuadro.",
+    "se_congela": "El título del próximo episodio y la pregunta, quietos; la ley, fija una vez caída.",
+    "si_se_quita": "Sin las mascotas que se llevan el dinero se pierde el cierre del arco (M12); sin el título quieto no hay anzuelo para el Ep. 3."
+   },
+   "imagen": {
+    "afirma": "Aviso del próximo episodio: sin imagen propia.",
+    "estado": "existe",
+    "pieza": "mascota vuela; casa-bancaria-vacia"
+   },
+   "pantalla": {
+    "rotulos_nuevos": 0,
+    "encendidos": null,
+    "esquema": "A"
+   },
+   "sonido": {
+    "musica": "tema · protagonista · -41.3 dBFS en la ventana (medido); estado declarado (razonado)",
+    "silencio": false,
+    "hit": "bordón grave del cierre junto a «Próximo episodio»; el tema del canal llena la tarjeta (ep. 1065,1 s)"
+   },
+   "plataforma": {
+    "bucle": "puente: afirma y no pregunta (17:21); bucle entre episodios sin nombre",
+    "riesgo": "medio"
+   },
+   "texto_taller": {
+    "funcion": "cierre",
+    "debil": false,
+    "por_que": "Tarjeta del próximo episodio."
+   }
+  }
+ ]
+}
