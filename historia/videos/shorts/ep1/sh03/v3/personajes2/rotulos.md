@@ -40,6 +40,11 @@ Estados: **listo** = tiene fuente y puede ir a pantalla · **verificar** = falta
 | criollo | criollos ricos | listo | 1,0 | 477 | «criollos» 67,6 s (v3e: plano R4) | Q p. 70 («vendidos mayormente a criollos acaudalados»; paráfrasis, sin comillas) |
 | arca | cajas reales | listo | 1,0 | 415 | «cajas» 51,22 s (v3e: plano Q11, hilo al arca) | Q p. 68; Seminario 2016, f. 81 (los corregidores entregaban el tributo a las cajas reales); biblia |
 | padrón | revisita / recuento de indios | listo | 1,6 | 472 | F7 · «revisita» 106,80 s | Q p. 68; qué es una visita, S f. 445 |
+| regla (B9B10) | 1696 → 1812 | listo | 0,6 | — | B9B10 T5 · «1812» 133,17 s | 1812: Q p. 72; 1696: Q p. 71 n. 25 |
+| regla (B9B10) | 116 años | listo | 0,5 | — | B9B10 T6 · «cien» 135,37 s | cálculo 1812 − 1696 |
+| comerciante (B9B10) | el conde de Cañete | listo | 1,1 | 602 | B9B10 T6 · «conde» 136,57 s | Q p. 71 n. 25; guion_resto §9.3 |
+| comerciante (B9B10) | Francisco Núñez / de Villavicencio | listo | 1,8 | 508 | B9B10 T8 · «Francisco» 140,93 s | TEMPUS p. 59; Q p. 71 n. 25 |
+| ficha (B9B10) | comerciantes flamencos / Sevilla | listo | 1,7 | 860 (ficha) | B9B10 T10 · «comerciantes» 145,83 s | TEMPUS p. 59 |
 | Cañete apagado | Acapulco · 20 de abril de 1697 (B11B12) | listo | 1,8 | 836 (ficha de 44) | R5 · «Acapulco» 160,36 s; la fecha se escribe desde 161,07 s | biblia (2026-12-12): TEMPUS p. 59, «cayó enfermo y falleció el 20 de abril de 1697», en Acapulco |
 | Cañete apagado | ¿Era corrupto? (B11B12) | listo | 1,0 | 477 | R6–R7 · «corrupto» 164,48 s | la voz; plan_animacion_v3 §2.12 e I3: la pregunta del giro (excepción `texto-repite-voz` declarada) |
 
@@ -53,3 +58,4 @@ Notas:
   ahí se muestra achicado (observado).
 - Tope de pantalla (`COMPOSICION_PANTALLA.md`): no más de 2 rótulos nuevos a la vez ni 4 encendidos. Los dos cuadros de la
   entrega llevan 2 cada uno.
+- **B9B10** (bloques 9 y 10): «250 000 pesos» reaparece en T7 como etiqueta del brazo (misma fila `bolsa`). «La diferencia» no se rotula a propósito: el recuadro rojo la muestra y el silencio la sostiene. El año del título de conde ([VERIFICAR] 1668/1688) no sale.

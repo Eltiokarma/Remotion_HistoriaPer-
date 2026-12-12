@@ -112,6 +112,12 @@ export const ROTULOS2: Rotulo2[] = [
   { de: 'criollo', texto: 'criollos ricos', beat: '«criollos» 67,6 s (v3e: plano R4)', fuente: 'Q p. 70 («vendidos mayormente a criollos acaudalados»; paráfrasis, sin comillas)', estado: 'listo' },
   { de: 'arca', texto: 'cajas reales', beat: '«cajas» 51,22 s (v3e: plano Q11, hilo al arca)', fuente: 'Q p. 68; Seminario 2016, f. 81 (los corregidores entregaban el tributo a las cajas reales); biblia', estado: 'listo' },
   { de: 'padrón', texto: 'revisita', linea2: 'recuento de indios', beat: 'F7 · «revisita» 106,80 s', fuente: 'Q p. 68; qué es una visita, S f. 445', estado: 'listo' },
+  // B9B10 · bloques 9 y 10 (120–150 s), PlanosB9B10.tsx
+  { de: 'regla', texto: '1696 → 1812', beat: 'B9B10 T5 · «1812» 133,17 s (extremos de la regla; 1696 ya escrito)', fuente: '1812: Q p. 72 (abolición de la venta de oficios); 1696: compra del virreinato, Q p. 71 n. 25 (biblia)', estado: 'listo' },
+  { de: 'regla', texto: '116 años', beat: 'B9B10 T6 · «cien» 135,37 s (llave sobre la regla)', fuente: 'cálculo 1812 − 1696 (guion_resto §R12; Q p. 72 y p. 71 n. 25)', estado: 'listo' },
+  { de: 'comerciante', texto: 'el conde de Cañete', beat: 'B9B10 T6 · «conde» 136,57 s', fuente: 'Q p. 71 n. 25; siempre «el conde de» (guion_resto §9.3)', estado: 'listo' },
+  { de: 'comerciante', texto: 'Francisco Núñez', linea2: 'de Villavicencio', beat: 'B9B10 T8 · «Francisco» 140,93 s → «Villavicencio» 142,87 s', fuente: 'TEMPUS p. 59; Q p. 71 n. 25 (la voz dice «Francisco de Villavicencio»; la pantalla da el nombre completo)', estado: 'listo' },
+  { de: 'ficha', texto: 'comerciantes flamencos', linea2: 'Sevilla', beat: 'B9B10 T10 · «comerciantes» 145,83 s · «Sevilla» 147,73 s', fuente: 'TEMPUS p. 59 (biblia.md)', estado: 'listo' },
   // B11B12 (150–179,3 s, planos/PlanosB11B12.tsx)
   { de: 'Cañete apagado', texto: 'Acapulco · 20 de abril de 1697', beat: 'R5 · «Acapulco» 160,36 s (ficha a máquina; la fecha se escribe desde 161,07 s). Reemplaza en pantalla a «† Acapulco / 20 de abril de 1697»', fuente: 'biblia (2026-12-12, TEMPUS p. 59: «cayó enfermo y falleció el 20 de abril de 1697» en Acapulco)', estado: 'listo' },
   { de: 'Cañete apagado', texto: '¿Era corrupto?', beat: 'R6–R7 · «corrupto» 164,48 s', fuente: 'la voz; plan_animacion_v3 §2.12 y I3 (la pregunta del giro: excepción `texto-repite-voz` declarada)', estado: 'listo' },

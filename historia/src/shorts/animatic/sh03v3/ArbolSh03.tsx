@@ -6,6 +6,7 @@ import { FIN_B2, FIN_B4, FIN_PLANOS } from './planos/tiempos';
 import { PlanosB3B4, SonidoB3B4 } from './planos/PlanosB3B4';
 import { PlanosB5B6, SonidoB5B6 } from './planos/PlanosB5B6';
 import { INICIO_B11B12, PlanosB11B12, SonidoB11B12 } from './planos/PlanosB11B12'; // B11B12
+import { FIN_B9B10, INICIO_B9B10, PlanosB9B10, SonidoB9B10 } from './planos/PlanosB9B10'; // B9B10
 import { fuente } from '../../../estilo/fuentes';
 import { textura } from '../../../estilo/recursos';
 import { TINTA } from '../../tinta/estilo';
@@ -451,6 +452,7 @@ export const ArbolSh03: React.FC = () => {
   const enIris = conMundo && frame < B.iris2 + B.iris2Dura;
   const anilloOp = 1 - tramo(frame, B.mapaSale, B.mapaSaleDura, 'natural');
   const capas = capasFondo(frame, cam);
+  const enB9B10 = frame >= INICIO_B9B10 && frame < FIN_B9B10; // B9B10
   const kCamino = tramo(frame, B.camino, B.caminoDura, 'natural');
   // cada pueblo entra cuando su ramal llega (el ramal empieza al 30 % del camino y llega al 100 %)
   const pueblos = RAMALES.map((_, i) => tramo(frame, B.camino + B.caminoDura * 0.85 + [0, 2, 3][i], 8, 'natural'));
@@ -498,8 +500,8 @@ export const ArbolSh03: React.FC = () => {
         {frame >= FIN_B2 && frame < FIN_B4 ? <PlanosB3B4 f={frame} /> : null}
         {frame >= FIN_B4 && frame < FIN_PLANOS ? <PlanosB5B6 f={frame} /> : null}
         {/* B11B12: desde 4500 no se dibujan el mapa ni el mundo viejo (lo reemplazan los planos del cierre) */}
-        {frame >= FIN_PLANOS && frame < INICIO_B11B12 && conMapa ? <MapaVirreinato f={frame} opacidad={mapaOp} /> : null}
-        {frame >= FIN_PLANOS && frame < INICIO_B11B12 && conMundo ? (
+        {frame >= FIN_PLANOS && frame < INICIO_B11B12 && conMapa && !enB9B10 ? <MapaVirreinato f={frame} opacidad={mapaOp} /> : null}
+        {frame >= FIN_PLANOS && frame < INICIO_B11B12 && conMundo && !enB9B10 ? (
           enIris ? (
             <g>
               <circle cx={iris.x} cy={iris.y} r={iris.r} fill={TINTA.papel} />
@@ -513,6 +515,8 @@ export const ArbolSh03: React.FC = () => {
             </g>
           ) : mundo
         ) : null}
+        {/* B9B10 · 120–150 s: montaje de planos (planos/PlanosB9B10.tsx) */}
+        {enB9B10 ? <PlanosB9B10 f={frame} /> : null}
         {frame >= INICIO_B11B12 ? <PlanosB11B12 f={frame} /> : null}{/* B11B12 */}
       </svg>
       {/* el grano, encima de todo y fijo */}
@@ -525,6 +529,8 @@ export const ArbolSh03: React.FC = () => {
       <SonidoB1B2 />
       {/* v3e · 30–60 s: sello, monedas en la mano, pluma (planos/PlanosB3B4.tsx) */}
       <SonidoB3B4 />
+      {/* B9B10 · 120–150 s: pluma, sello, roce del rojo, tic, bolsa, chinche (planos/PlanosB9B10.tsx) */}
+      <SonidoB9B10 />
       {/* v3e · 60–90 s: la etiqueta en la vara, la bolsa que se vacía, monedas en las pausas (planos/PlanosB5B6.tsx) */}
       <SonidoB5B6 />
       {/* B11B12 · 150–179,3 s: cama y tema del canal propios, el papel del título (planos/PlanosB11B12.tsx) */}
