@@ -411,6 +411,10 @@ const R7: React.FC<{ f: number }> = ({ f }) => {
         <Obj fig={LIBRO7_CERRADO} x={LIBRO7.x} y={LIBRO7.y} s={LIBRO7.s} op={1 - kAbre} />
         <Obj fig={LIBRO7_FIG} x={LIBRO7.x} y={LIBRO7.y} s={LIBRO7.s} op={kAbre} />
         {kRecuadro > 0.002 ? <path d={rec} fill="none" stroke={TINTA.rojo} strokeWidth={7} strokeLinejoin="round" pathLength={1} strokeDasharray={`${kRecuadro} 1`} /> : null}
+        {/* auditoría de color (v4/auditoria_color.md §H2): el arco y el punto cruzan el traje negro, donde el rojo da 2,37:1 contra
+            la tinta (medido); con la orla de luz debajo, como en el golpe (PlanosB9B10), da 5,42:1 contra la orla */}
+        {kArco > 0.002 ? <path d={arco} fill="none" stroke={TINTA.luz} strokeWidth={15} strokeLinecap="round" pathLength={1} strokeDasharray={`${kArco} 1`} /> : null}
+        {kArco > 0.97 ? <circle cx={pecho.x} cy={pecho.y} r={14} fill={TINTA.luz} /> : null}
         {kArco > 0.002 ? <path d={arco} fill="none" stroke={TINTA.rojo} strokeWidth={7} strokeLinecap="round" pathLength={1} strokeDasharray={`${kArco} 1`} /> : null}
         {kArco > 0.97 ? <circle cx={pecho.x} cy={pecho.y} r={10} fill={TINTA.rojo} /> : null}
       </g>
