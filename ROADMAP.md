@@ -32,7 +32,7 @@ Actualizado: **2026-12-11**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 - `e2-arco-guiones` Guiones del Prólogo (puente) y de los episodios 1 a 4, escritos con escribidor-escribano y diseno-y-animacion y revisados por el Escribano: Espera las decisiones de Gerson: recortes propuestos por el Escribano en cada episodio (el Ep. 3 tiene fe; los Ep. 1, 2 y 4 la tienen al aplicar los recortes) y las frases que son inferencia nuestra. Después: adaptar narracion_construir.py y storyboard a los guiones v2 y regenerar la voz.
 - `serie-biblioteca-referencias-r2-20261204` Biblioteca R2 completa para la nueva tanda de recursos: La descarga íntegra requiere una conexión de nube con acceso de lectura a historia-recursos.
 - `e2-v0-largos` Ep. 2: V0 de diagnóstico con el flujo de los largos (biblia y guion v8): Gerson: el permiso para regrabar 8 escenas (V2), el pedido permanente del render de revisión (FLUJO §11, punto 3), el título, las personas de prueba y la fusión a main
-- `e2-v8-regrabar` Ep. 2: regrabar la voz de la v8 (s01–s05 y s07–s09) con el clon de Higgsfield, por acto: Permiso de Gerson para regrabar; acta de fe de la v8 por acto
+- `e2-v8-regrabar` Ep. 2: regrabar la voz de la v8 en ElevenLabs («Joder Jolines», eleven_v4), las 10 escenas, por acto: Permiso de Gerson para regrabar
 - `f0-flujo-largos` Flujo de trabajo de los videos largos (desde el Ep. 3), diseñado por la mesa de skills, y buzón entre cuentas: Esperando la aprobación de Gerson (FLUJO_LARGOS.md §11), incluido el pedido permanente del render de revisión por acto (§11, punto 3; historia/CLAUDE.md §14)
 
 ## Vista temporal
@@ -1158,12 +1158,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Bloqueo: Gerson: el permiso para regrabar 8 escenas (V2), el pedido permanente del render de revisión (FLUJO §11, punto 3), el título, las personas de prueba y la fusión a main
   - Evidencia: [flujo/biblia.md](historia/videos/002-saqueo-patriota/flujo/biblia.md) · [V0-episodio/decision.md](historia/videos/002-saqueo-patriota/flujo/vueltas/V0-episodio/decision.md) · [002-saqueo-patriota/guion-v8.md](historia/videos/002-saqueo-patriota/guion-v8.md)
-- [ ] **Ep. 2: regrabar la voz de la v8 (s01–s05 y s07–s09) con el clon de Higgsfield, por acto** `e2-v8-regrabar` — ⏳ pendiente
-  - Entregable: Una toma por escena de las escenas que cambian en la v8, cotejada contra el guion y con un salto de tono menor a 2 semitonos en las costuras (s06→s07 hoy falla). Primero el acto piloto, después los demás. Solo en el acto cuyo texto tiene fe (FLUJO §9, regla 5).
+- [ ] **Ep. 2: regrabar la voz de la v8 en ElevenLabs («Joder Jolines», eleven_v4), las 10 escenas, por acto** `e2-v8-regrabar` — ⏳ pendiente
+  - Entregable: Una toma por escena, en ElevenLabs por regla de Gerson (2026-12-12), de las 10 escenas: las tomas de hoy son del clon de Higgsfield, y mezclarlas cambiaría el timbre en las costuras. Cada toma cotejada contra la v8, con −16 LUFS y un salto de tono menor a 2 semitonos en las costuras. Primero el acto piloto. Solo en un acto con fe (acta_fe_v8_2026-12-12.md: los cinco la tienen).
   - Depende de: `e2-v0-largos`
   - Prevista: — · Real: null
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Bloqueo: Permiso de Gerson para regrabar; acta de fe de la v8 por acto
+  - Bloqueo: Permiso de Gerson para regrabar
   - Evidencia: [V0-episodio/notas_sonido.md](historia/videos/002-saqueo-patriota/flujo/vueltas/V0-episodio/notas_sonido.md) · [002-saqueo-patriota/guion-v8.md](historia/videos/002-saqueo-patriota/guion-v8.md)
 
 ## Máquinas

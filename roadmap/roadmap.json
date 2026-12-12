@@ -4079,8 +4079,8 @@
     {
       "id": "e2-v8-regrabar",
       "fase": "e2",
-      "titulo": "Ep. 2: regrabar la voz de la v8 (s01–s05 y s07–s09) con el clon de Higgsfield, por acto",
-      "entregable": "Una toma por escena de las escenas que cambian en la v8, cotejada contra el guion y con un salto de tono menor a 2 semitonos en las costuras (s06→s07 hoy falla). Primero el acto piloto, después los demás. Solo en el acto cuyo texto tiene fe (FLUJO §9, regla 5).",
+      "titulo": "Ep. 2: regrabar la voz de la v8 en ElevenLabs («Joder Jolines», eleven_v4), las 10 escenas, por acto",
+      "entregable": "Una toma por escena, en ElevenLabs por regla de Gerson (2026-12-12), de las 10 escenas: las tomas de hoy son del clon de Higgsfield, y mezclarlas cambiaría el timbre en las costuras. Cada toma cotejada contra la v8, con −16 LUFS y un salto de tono menor a 2 semitonos en las costuras. Primero el acto piloto. Solo en un acto con fe (acta_fe_v8_2026-12-12.md: los cinco la tienen).",
       "estado": "pendiente",
       "depende_de": [
         "e2-v0-largos"
@@ -4090,7 +4090,7 @@
         "inicio": null,
         "fin": null
       },
-      "bloqueo": "Permiso de Gerson para regrabar; acta de fe de la v8 por acto",
+      "bloqueo": "Permiso de Gerson para regrabar",
       "evidencia": [
         "historia/videos/002-saqueo-patriota/flujo/vueltas/V0-episodio/notas_sonido.md",
         "historia/videos/002-saqueo-patriota/guion-v8.md"

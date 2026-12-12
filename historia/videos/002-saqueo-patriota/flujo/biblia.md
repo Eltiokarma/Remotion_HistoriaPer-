@@ -16,13 +16,28 @@
   Imagen (filas s01.p2, s02.p2, s02.p6, s02.p7, s09.p1 y s09.p6).
 - **Bloqueado por:** el permiso de Gerson para regrabar (V2) y el pedido permanente del render de revisión (FLUJO §11, punto 3).
   Sin plan de animación no se monta ningún acto (FLUJO §6).
-- **Última decisión de Gerson:** 2026-12-12, en el chat: «Apruebo la v8 con “siendo Castilla presidente”». Antes, 2026-12-05 (Castilla en la voz de la ley de 1850, la tarjeta de Echenique y
+- **Última decisión de Gerson:** 2026-12-12 (00:31 UTC, mensaje de otra sesión suya): los recursos gráficos se generan con fal.ai
+  (por ahora no con Higgsfield) y la voz va en ElevenLabs. Ver «Reglas de Gerson para este video». Antes, 2026-12-12, en el
+  chat: «Apruebo la v8 con “siendo Castilla presidente”». Antes, 2026-12-05 (Castilla en la voz de la ley de 1850, la tarjeta de Echenique y
   el riel hasta 1849; commit `f2030151`). **Las notas de la página de revisión no se pudieron leer** desde esta cuenta
   (`db_query` responde «not found»).
 - **Pruebas con personas:** sin personas. La prueba de promesa (3 personas, sobre los 3 títulos) está escrita en
   `vueltas/V0-episodio/notas_plataforma.md` §6.
 - **Escucha:** «no se escuchó» (`escucha.md`). Nadie oyó la música v4 ni la vista m4.
 - **Peldaño por escena:** L5 según el roadmap (vista m4); medido en esta V0 hasta L2. Ver «Constructor».
+
+## Reglas de Gerson para este video (2026-12-12)
+
+- **Imágenes: fal.ai.** Higgsfield no se puede usar por ahora. La hoja de prueba de V2 y cualquier lote se generan en fal.ai, se
+  miden contra el Ep. 1 y se suben a R2 en la misma sesión, con su manifiesto. Las ~180 piezas que ya están en R2 se quedan.
+- **Voz: ElevenLabs**, el clon «Joder Jolines» (`historia/CLAUDE.md` §1.1·1, `eleven_v4`), una toma por escena. Las tomas
+  actuales son del clon de Higgsfield. Si se mezclan con tomas nuevas de ElevenLabs, las costuras cambian de timbre. Por eso
+  **se regraban las 10 escenas**, también s00 y s06, y el salto de tono se mide otra vez en todas las costuras (menos de 2 st).
+- **Paneos y barridos entre imágenes vecinas** (lección del prólogo, que no se repite): horizonte, bordes y punto de fuga
+  alineados entre imágenes vecinas. El corte va por la zona donde más se parecen, con cuadros intermedios con desenfoque de
+  movimiento suave. Donde no se pueda alinear, corte seco o un movimiento de cámara que tape la unión. Aquí entra en el plan de
+  animación (los viajes por el riel, el cruce de carril de s07 y el panorama del cierre) y en la revisión del render de cada acto
+  (edificios fantasma o bordes dobles = bloqueo de Imagen).
 
 ## Dirección
 
@@ -235,4 +250,5 @@ Ver `vueltas/V0-episodio/decision.md`, sección «Para Gerson».
 | 2026-12-11 | V0 | En lo oscuro, letra en papel y rojo solo en el filete; EXPULSADO y DESTITUIDO son castigo; IMPAGO no va en rojo | Gerson 4-dic (rojo); WCAG 4,5:1 | — |
 | 2026-12-11 | V0 | Retratos: rótulo de año o silueta; ninguno se genera | FLUJO §6 Imagen; `direccion-historia` §0 | — |
 | 2026-12-12 | V0 | **Gerson** aprueba la v8 con «siendo Castilla presidente»; «Hubo excepciones, pero pocas» y la línea de Echenique quedan como estaban | Gerson | — |
+| 2026-12-12 | V0 | **Gerson:** imágenes con fal.ai (no Higgsfield por ahora), voz en ElevenLabs, y la lección de los paneos del prólogo. Por eso se regraban las 10 escenas | Gerson | — |
 | 2026-12-12 | V0 | Segunda revisión contra el manual nuevo (ritmo visual, plan de animación, render de revisión): Animación declara las quietudes; el acto piloto lleva plan de animación antes del montaje | FLUJO §4 y §6 (11-dic, 22:52) | — |
