@@ -141,6 +141,7 @@ En mil ochocientos cincuenta y uno, asumió la presidencia José Rufino Echeniqu
 | «las islas de Chincha» | Mapa Pisco–Chincha; `ISLAS DE CHINCHA · FRENTE A PISCO` | Cancino |
 | «muchos brazos» | Pala, carga y traslado al barco; ningún rótulo sobre una figura | Bonilla, pp. 10–11; Méndez |
 | «los acreedores de Londres.» | Hito `1849 · ARREGLO DE LA DEUDA EXTERNA` (aquí se cuenta; en la ESC 7 la voz solo recuerda que desde entonces había crédito en Londres) | Q, pp. 178–179 |
+| «era el Estado, y vender el guano le dio una riqueza repentina» | **Meme de Gerson** (2026-12-12): Bugs Bunny con la hoz y el martillo, «nuestro» guano; corte seco de ida y vuelta, ≈ 1,5 s, como los cameos. Archivo: `imagenes/fusion/meme-bugs-nuestro.webp` (R2). `LICENCIA`: fotograma de Warner Bros., sin licencia clara (CLAUDE §1.1·3; riesgo de Content ID): lo decide Gerson | — |
 | «la deuda interna» | Tiza `DEUDA INTERNA: LA QUE EL ESTADO TENÍA CON GENTE DEL PAÍS` | — |
 | «ordenar la deuda interna.» | `16 DE MARZO DE 1850 · LEY DE CONSOLIDACIÓN`; `GOBIERNA RAMÓN CASTILLA (1845–1851)` | Q, p. 170, n. 111 |
 | «consolidación» / «plazo oficial» / «un vale» | Tiza de consolidar; reloj `PLAZO OFICIAL`; vale `OBLIGACIÓN DEL ESTADO · GANA INTERESES · RECREACIÓN` | Q, pp. 169–171, 180 |
