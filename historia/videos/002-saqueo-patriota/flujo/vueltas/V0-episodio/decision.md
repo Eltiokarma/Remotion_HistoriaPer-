@@ -60,14 +60,11 @@
 
 ## Para Gerson (solo lo que decide él)
 
-1. **Aprobar la puerta V0 y la v8.** Es la curva, los cinco actos y las 17 frases cambiadas (marcadas `<!-- CAMBIA v8 -->`).
-2. **Tres frases que son tuyas** (están en la v8 como `PREGUNTA A GERSON`; el texto sigue igual):
-   - s09: «Castilla firmó una ley». Quiroz dice «dación de la ley del 16 de marzo de 1850» y no nombra quién firmó. Propuesta:
-     «siendo Castilla presidente, una ley abrió el camino para pagarlos».
-   - s09: «Hubo excepciones, pero pocas» contra tu «Hubo una excepción» de la v3 (Q, p. 146). Después de la línea de Kinder
-     puede sonar a excepciones a la impunidad.
-   - s09: la cautela de Echenique. Propuesta: «… estuvo, otra vez, … oficialmente le concedieron…» (Q, p. 176, n. 126).
+1. ~~**Aprobar la puerta V0 y la v8.**~~ **Resuelto el 2026-12-12:** Gerson aprobó la v8.
+2. ~~**Tres frases que son tuyas.**~~ **Resuelto el 2026-12-12:** «siendo Castilla presidente, una ley abrió el camino para
+   pagarlos» entra en la v8. «Hubo excepciones, pero pocas» y la línea de Echenique quedan como estaban.
 3. **El título** entre A', B' y C', y quiénes son las 3 personas de la prueba de promesa (y las del piloto).
-4. **Permiso para regrabar** las 8 escenas de la v8 en V2, y la muestra del acto piloto (FLUJO §11).
+4. **Permiso para regrabar** las 8 escenas de la v8 en V2, y el **pedido permanente del render de revisión** de cada acto a
+   960 × 540 (FLUJO §11, punto 3; manual del 11-dic). Sin ese pedido, el acto se cierra con hojas y «movimiento sin revisar».
 5. **Escuchar la música v4 y la vista m4.** Nadie las escuchó todavía (`escucha.md`). Además: los WAV de Suno de la v4 están solo en Drive; sin ellos en R2, la v4 no se puede reconstruir.
 6. **Fusionar la rama a `main`.** Queda esperando tu visto bueno.

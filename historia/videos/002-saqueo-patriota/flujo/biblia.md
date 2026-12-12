@@ -7,14 +7,16 @@
 
 - **Vuelta actual:** V0 de diagnóstico · episodio entero. Entró como entra el Ep. 3 (`FLUJO_LARGOS.md` §12), por pedido de Gerson
   del 2026-12-11: no se reinició nada. El flujo dice «desde el Ep. 3»; el Ep. 2 es una excepción declarada.
-- **Guion vigente:** `guion-v7.md` (la «v7b» del 5-dic) es la que está grabada. **`guion-v8.md`** tiene las 17 frases que decidió
-  Dirección. El cotejo independiente dio fe de esas frases (`vueltas/V0-episodio/cotejo_v8_2026-12-11.md`). La v8 no se graba
-  hasta que pase la puerta.
-- **Puerta V0:** pasa con condiciones (`vueltas/V0-episodio/decision.md`). → **Gerson.**
+- **Guion vigente:** **`guion-v8.md`, aprobada por Gerson el 2026-12-12** con «siendo Castilla presidente»; las otras dos frases
+  suyas quedan como estaban. Tiene fe (`vueltas/V0-episodio/cotejo_v8_2026-12-11.md`). La voz grabada sigue siendo la v7: hay que
+  regrabar s01–s05 y s07–s09.
+- **Puerta V0:** pasa con condiciones; Gerson aprobó la v8 el 2026-12-12. Revisada otra vez contra el manual de largos nuevo
+  (`vueltas/V0-episodio/revision_manual_2026-12-12.md`).
 - **Siguiente encargo:** **V1 · tira** del episodio con las piezas que ya existen, más los cinco retratos y la bandera que bloquea
   Imagen (filas s01.p2, s02.p2, s02.p6, s02.p7, s09.p1 y s09.p6).
-- **Bloqueado por:** las tres frases de Gerson (pendientes 1 a 3) bloquean solo la toma de s09. Lo demás sigue.
-- **Última decisión de Gerson escrita en el repo:** 2026-12-05 (Castilla en la voz de la ley de 1850, la tarjeta de Echenique y
+- **Bloqueado por:** el permiso de Gerson para regrabar (V2) y el pedido permanente del render de revisión (FLUJO §11, punto 3).
+  Sin plan de animación no se monta ningún acto (FLUJO §6).
+- **Última decisión de Gerson:** 2026-12-12, en el chat: «Apruebo la v8 con “siendo Castilla presidente”». Antes, 2026-12-05 (Castilla en la voz de la ley de 1850, la tarjeta de Echenique y
   el riel hasta 1849; commit `f2030151`). **Las notas de la página de revisión no se pudieron leer** desde esta cuenta
   (`db_query` responde «not found»).
 - **Pruebas con personas:** sin personas. La prueba de promesa (3 personas, sobre los 3 títulos) está escrita en
@@ -225,3 +227,5 @@ Ver `vueltas/V0-episodio/decision.md`, sección «Para Gerson».
 | 2026-12-11 | V0 | Cinco actos; piloto tentativo, el acto 1 | FLUJO §4 V1 | Estructura propuso el acto 4 |
 | 2026-12-11 | V0 | En lo oscuro, letra en papel y rojo solo en el filete; EXPULSADO y DESTITUIDO son castigo; IMPAGO no va en rojo | Gerson 4-dic (rojo); WCAG 4,5:1 | — |
 | 2026-12-11 | V0 | Retratos: rótulo de año o silueta; ninguno se genera | FLUJO §6 Imagen; `direccion-historia` §0 | — |
+| 2026-12-12 | V0 | **Gerson** aprueba la v8 con «siendo Castilla presidente»; «Hubo excepciones, pero pocas» y la línea de Echenique quedan como estaban | Gerson | — |
+| 2026-12-12 | V0 | Segunda revisión contra el manual nuevo (ritmo visual, plan de animación, render de revisión): Animación declara las quietudes; el acto piloto lleva plan de animación antes del montaje | FLUJO §4 y §6 (11-dic, 22:52) | — |

@@ -4053,7 +4053,7 @@
       "id": "e2-v0-largos",
       "fase": "e2",
       "titulo": "Ep. 2: V0 de diagnóstico con el flujo de los largos (biblia y guion v8)",
-      "entregable": "historia/videos/002-saqueo-patriota/flujo/: biblia, tablero de 61 filas y la V0 con 11 sillas. guion-v8.md con 17 frases cambiadas y cotejadas (0 altas, 0 medias) y 3 preguntas para Gerson. La puerta pasa con condiciones. En la rama claude/exciting-dijkstra-qwzxtm, sin fusionar a main.",
+      "entregable": "historia/videos/002-saqueo-patriota/flujo/: biblia, tablero de 61 filas y la V0 con 11 sillas. guion-v8.md con 17 frases cambiadas y cotejadas (0 altas, 0 medias) y 3 preguntas para Gerson; Gerson aprobó la v8 el 2026-12-12 con «siendo Castilla presidente». Segunda revisión contra el manual de largos del 11-dic (ritmo visual, plan de animación, render de revisión). La puerta pasa con condiciones. En la rama claude/exciting-dijkstra-qwzxtm, sin fusionar a main.",
       "estado": "bloqueado",
       "depende_de": [
         "e2-vista-m4"
@@ -4063,10 +4063,36 @@
         "inicio": "2026-12-11",
         "fin": null
       },
-      "bloqueo": "Decisiones de Gerson: la puerta V0, tres frases de la v8, el título, el permiso para regrabar 8 escenas y la fusión a main",
+      "bloqueo": "Gerson: el permiso para regrabar 8 escenas (V2), el pedido permanente del render de revisión (FLUJO §11, punto 3), el título, las personas de prueba y la fusión a main",
       "evidencia": [
         "historia/videos/002-saqueo-patriota/flujo/biblia.md",
         "historia/videos/002-saqueo-patriota/flujo/vueltas/V0-episodio/decision.md",
+        "historia/videos/002-saqueo-patriota/guion-v8.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      }
+    },
+    {
+      "id": "e2-v8-regrabar",
+      "fase": "e2",
+      "titulo": "Ep. 2: regrabar la voz de la v8 (s01–s05 y s07–s09) con el clon de Higgsfield, por acto",
+      "entregable": "Una toma por escena de las escenas que cambian en la v8, cotejada contra el guion y con un salto de tono menor a 2 semitonos en las costuras (s06→s07 hoy falla). Primero el acto piloto, después los demás. Solo en el acto cuyo texto tiene fe (FLUJO §9, regla 5).",
+      "estado": "pendiente",
+      "depende_de": [
+        "e2-v0-largos"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": null,
+        "fin": null
+      },
+      "bloqueo": "Permiso de Gerson para regrabar; acta de fe de la v8 por acto",
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/flujo/vueltas/V0-episodio/notas_sonido.md",
         "historia/videos/002-saqueo-patriota/guion-v8.md"
       ],
       "tiempo": {
