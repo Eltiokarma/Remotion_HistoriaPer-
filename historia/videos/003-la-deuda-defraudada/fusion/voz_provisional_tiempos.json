@@ -60,7 +60,7 @@
   ]
  },
  "s02": {
-  "duracion": 142.53,
+  "duracion": 142.92,
   "frases": [
    {
     "desde": 0.3,
@@ -149,27 +149,27 @@
    },
    {
     "desde": 109.37,
-    "hasta": 112.45,
-    "texto": "El que movía aquel intermediario no lo cumplió."
+    "hasta": 112.83,
+    "texto": "El reclamo que movía aquel intermediario no lo cumplió."
    },
    {
-    "desde": 113.45,
-    "hasta": 122.68,
+    "desde": 113.83,
+    "hasta": 123.06,
     "texto": "Si el gobierno aprobaba el reclamo, entregaba un vale: un papel en el que el Estado se comprometía a pagar esa suma, con intereses."
    },
    {
-    "desde": 123.18,
-    "hasta": 127.02,
+    "desde": 123.56,
+    "hasta": 127.41,
     "texto": "No era plata en la mano, pero se podía vender."
    },
    {
-    "desde": 128.22,
-    "hasta": 132.84,
+    "desde": 128.61,
+    "hasta": 133.22,
     "texto": "En mil ochocientos cincuenta y uno, asumió la presidencia José Rufino Echenique."
    },
    {
-    "desde": 133.34,
-    "hasta": 141.03,
+    "desde": 133.72,
+    "hasta": 141.42,
     "texto": "Según el historiador Alfonso Quiroz, había gastado en la elección mucho más de lo que podía ganar en el cargo."
    }
   ]
@@ -535,7 +535,7 @@
   ]
  },
  "s09": {
-  "duracion": 72.29,
+  "duracion": 71.91,
   "frases": [
    {
     "desde": 0.3,
@@ -549,97 +549,97 @@
    },
    {
     "desde": 12.48,
-    "hasta": 19.02,
-    "texto": "Esas casas habían juntado vales antes de firmar, y ganaron cuando subió el precio de los vales."
+    "hasta": 18.64,
+    "texto": "Esas casas habían juntado vales antes de firmar, y ganaron cuando esos vales subieron de precio."
    },
    {
-    "desde": 19.62,
-    "hasta": 28.47,
+    "desde": 19.24,
+    "hasta": 28.08,
     "texto": "Según Quiroz, con esos y otros contratos de canje, cerca de la mitad de los veinticuatro millones se volvió deuda externa, en silencio."
    },
    {
-    "desde": 29.67,
-    "hasta": 35.82,
+    "desde": 29.28,
+    "hasta": 35.44,
     "texto": "En el papel, el Estado pagaba menos interés, porque el bono rendía menos que el vale."
    },
    {
-    "desde": 36.42,
-    "hasta": 41.04,
+    "desde": 36.04,
+    "hasta": 40.65,
     "texto": "Pero, para Quiroz, el Estado comprometía así su crédito público en Londres."
    },
    {
-    "desde": 41.34,
-    "hasta": 47.49,
+    "desde": 40.95,
+    "hasta": 47.11,
     "texto": "Lo comprometía para pagar una deuda creada en gran parte con deshonestidad en su propia administración."
    },
    {
-    "desde": 47.99,
-    "hasta": 51.84,
+    "desde": 47.61,
+    "hasta": 51.45,
     "texto": "Y esos canjes hacían más difícil investigarla y anularla después."
    },
    {
-    "desde": 53.04,
-    "hasta": 61.12,
+    "desde": 52.65,
+    "hasta": 60.73,
     "texto": "Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el Estado debía pagar enteros."
    },
    {
-    "desde": 61.72,
-    "hasta": 69.79,
+    "desde": 61.33,
+    "hasta": 69.41,
     "texto": "Quiroz llama a esos canjes un lavado: se diseñaron para que los vales manchados por su origen salieran limpios, como bonos."
    }
   ]
  },
  "s10": {
-  "duracion": 59.58,
+  "duracion": 58.82,
   "frases": [
    {
     "desde": 0.3,
-    "hasta": 2.22,
-    "texto": "Pero alguien ya había hablado."
+    "hasta": 1.45,
+    "texto": "Pero alguien habló."
    },
    {
-    "desde": 2.82,
-    "hasta": 10.13,
+    "desde": 2.05,
+    "hasta": 9.36,
     "texto": "En agosto de mil ochocientos cincuenta y tres, Domingo Elías publicó dos cartas en El Comercio contra la consolidación."
    },
    {
-    "desde": 10.73,
-    "hasta": 16.5,
+    "desde": 9.96,
+    "hasta": 15.73,
     "texto": "Era el mismo que movió el reclamo de Novoa, y conocía el negocio por dentro."
    },
    {
-    "desde": 17.5,
-    "hasta": 24.81,
+    "desde": 16.73,
+    "hasta": 24.04,
     "texto": "Elías sostenía que la consolidación no beneficiaba a los reclamantes originales, sino a los que especulaban con los vales."
    },
    {
-    "desde": 25.61,
-    "hasta": 30.99,
+    "desde": 24.84,
+    "hasta": 30.22,
     "texto": "Y el gobierno apresó a Elías, que, al salir, encabezó una revolución contra Echenique."
    },
    {
-    "desde": 31.99,
-    "hasta": 38.15,
+    "desde": 31.22,
+    "hasta": 37.38,
     "texto": "Según Quiroz, el estudio de la documentación oficial confirmó el grueso de las denuncias de Elías."
    },
    {
-    "desde": 39.35,
-    "hasta": 41.27,
+    "desde": 38.58,
+    "hasta": 40.5,
     "texto": "Elías no denunciaba desde afuera."
    },
    {
-    "desde": 41.67,
-    "hasta": 48.21,
+    "desde": 40.9,
+    "hasta": 47.44,
     "texto": "Él mismo movía expedientes por comisión, y Echenique le había quitado el contrato para cargar el guano."
    },
    {
-    "desde": 48.81,
-    "hasta": 52.27,
+    "desde": 48.04,
+    "hasta": 51.5,
     "texto": "Su denuncia traía información y también defendía sus intereses."
    },
    {
-    "desde": 53.47,
-    "hasta": 58.08,
+    "desde": 52.7,
+    "hasta": 57.32,
     "texto": "Y a Elías todavía le faltaba aparecer en esa lista de pagos."
    }
   ]
