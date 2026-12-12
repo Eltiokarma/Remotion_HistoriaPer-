@@ -800,6 +800,20 @@
        "size": 24,
        "margen": 14
       }
+     },
+     {
+      "tipo": "texto",
+      "texto": "QUIROZ, APÉNDICE, PP. 548–554",
+      "x": 1280,
+      "y": 984,
+      "w": 700,
+      "en": 5.76,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "fija": true,
+      "sale": 17.4
      }
     ],
     "sfx": [
@@ -844,19 +858,7 @@
       "volumen": 0.2
      }
     ],
-    "rotulos": [
-     {
-      "en": 5.76,
-      "forma": "tira",
-      "texto": "QUIROZ, APÉNDICE, PP. 548–554",
-      "x": 110,
-      "y": 952,
-      "hasta": 17.4,
-      "caja": false,
-      "abajo": 996,
-      "alinea": "izquierda"
-     }
-    ],
+    "rotulos": [],
     "riel": {
      "linea": {
       "desde": 1740,
@@ -1233,6 +1235,68 @@
        "size": 24,
        "margen": 14
       }
+     },
+     {
+      "tipo": "texto",
+      "texto": "NUEVA YORK",
+      "x": 640,
+      "y": 170,
+      "w": 500,
+      "en": 0.18,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "fija": true,
+      "sale": 8.34
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "PRUEBAS DE IMPRENTA",
+       "LA TRADUCCIÓN AL ESPAÑOL"
+      ],
+      "x": 640,
+      "y": 170,
+      "w": 760,
+      "en": 3.64,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "fija": true,
+      "sale": 11.6
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "AGRADECIMIENTOS:",
+       "A SUS MÉDICOS"
+      ],
+      "x": 640,
+      "y": 170,
+      "w": 760,
+      "en": 14.03,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "fija": true,
+      "sale": 18.44
+     },
+     {
+      "tipo": "texto",
+      "texto": "EL NACIMIENTO DE SU HIJO",
+      "x": 640,
+      "y": 170,
+      "w": 760,
+      "en": 19.78,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "fija": true,
+      "sale": 22.62
      }
     ],
     "camara": [
@@ -1257,58 +1321,7 @@
       "volumen": 0.2
      }
     ],
-    "rotulos": [
-     {
-      "en": 0.18,
-      "forma": "ficha",
-      "texto": "NUEVA YORK · 2012",
-      "x": 110,
-      "y": 952,
-      "hasta": 8.34,
-      "caja": true,
-      "abajo": 996,
-      "alinea": "izquierda"
-     },
-     {
-      "en": 3.64,
-      "forma": "tira",
-      "texto": [
-       "PRUEBAS DE IMPRENTA",
-       "LA TRADUCCIÓN AL ESPAÑOL"
-      ],
-      "x": 1810,
-      "y": 908,
-      "hasta": 11.6,
-      "caja": false,
-      "abajo": 996,
-      "alinea": "derecha"
-     },
-     {
-      "en": 14.03,
-      "forma": "tira",
-      "texto": [
-       "AGRADECIMIENTOS:",
-       "A SUS MÉDICOS"
-      ],
-      "x": 110,
-      "y": 908,
-      "hasta": 18.44,
-      "caja": false,
-      "abajo": 996,
-      "alinea": "izquierda"
-     },
-     {
-      "en": 19.78,
-      "forma": "tira",
-      "texto": "EL NACIMIENTO DE SU HIJO",
-      "x": 110,
-      "y": 952,
-      "hasta": 22.62,
-      "caja": false,
-      "abajo": 996,
-      "alinea": "izquierda"
-     }
-    ],
+    "rotulos": [],
     "riel": {
      "linea": {
       "desde": 1740,
@@ -1871,6 +1884,34 @@
         "dura": 0.01
        }
       ]
+     },
+     {
+      "tipo": "texto",
+      "texto": "LIMA",
+      "x": 1280,
+      "y": 190,
+      "w": 400,
+      "en": 3.51,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "fija": true,
+      "sale": 6.26
+     },
+     {
+      "tipo": "texto",
+      "texto": "LA DISCIPLINA DE LA PISCINA, A LOS ARCHIVOS",
+      "x": 960,
+      "y": 984,
+      "w": 1200,
+      "en": 20.45,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "fija": true,
+      "sale": 24.28
      }
     ],
     "inicio": {
@@ -1923,30 +1964,7 @@
       "volumen": 0.2
      }
     ],
-    "rotulos": [
-     {
-      "en": 3.51,
-      "forma": "ficha",
-      "texto": "LIMA · 1956",
-      "x": 110,
-      "y": 952,
-      "hasta": 6.26,
-      "caja": true,
-      "abajo": 996,
-      "alinea": "izquierda"
-     },
-     {
-      "en": 20.45,
-      "forma": "tira",
-      "texto": "LA DISCIPLINA DE LA PISCINA, A LOS ARCHIVOS",
-      "x": 110,
-      "y": 952,
-      "hasta": 24.28,
-      "caja": false,
-      "abajo": 996,
-      "alinea": "izquierda"
-     }
-    ],
+    "rotulos": [],
     "riel": {
      "linea": {
       "desde": 1740,
@@ -2346,6 +2364,51 @@
       "color": "papel",
       "fuente": "libro",
       "fija": true
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "PUCP · INGRESO",
+       "ENTRE LOS PRIMEROS PUESTOS"
+      ],
+      "x": 640,
+      "y": 190,
+      "w": 700,
+      "en": 2.82,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "fija": true,
+      "sale": 5.54
+     },
+     {
+      "tipo": "texto",
+      "texto": "GOBIERNO MILITAR · 1968–1980",
+      "x": 1280,
+      "y": 170,
+      "w": 700,
+      "en": 6.99,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "fija": true,
+      "sale": 12.1
+     },
+     {
+      "tipo": "texto",
+      "texto": "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO",
+      "x": 640,
+      "y": 190,
+      "w": 1000,
+      "en": 10.82,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "fija": true,
+      "sale": 18.76
      }
     ],
     "obturador": {
@@ -2439,44 +2502,169 @@
       "volumen": 0.3
      }
     ],
-    "rotulos": [
-     {
-      "en": 2.82,
-      "forma": "ficha",
-      "texto": [
-       "PUCP · INGRESO 1974",
-       "ENTRE LOS PRIMEROS PUESTOS"
+    "rotulos": [],
+    "riel": {
+     "linea": {
+      "desde": 1740,
+      "hasta": 2015,
+      "px_por_ano": 100,
+      "tramos": [
+       {
+        "id": "t1",
+        "desde": 1750,
+        "hasta": 1820,
+        "titulo": "I · La plata y el mercurio"
+       },
+       {
+        "id": "t2",
+        "desde": 1821,
+        "hasta": 1849,
+        "titulo": "II · El botín de la independencia"
+       },
+       {
+        "id": "t3",
+        "desde": 1849,
+        "hasta": 1859,
+        "titulo": "III · El guano"
+       },
+       {
+        "id": "t4",
+        "desde": 1860,
+        "hasta": 1879,
+        "titulo": "IV · El guano monopolizado y las obras"
+       },
+       {
+        "id": "t5",
+        "desde": 1879,
+        "hasta": 1884,
+        "titulo": "V · La guerra perdida"
+       },
+       {
+        "id": "t6",
+        "desde": 1884,
+        "hasta": 1895,
+        "titulo": "VI · Los ferrocarriles por la deuda"
+       },
+       {
+        "id": "t7",
+        "desde": 1895,
+        "hasta": 1931,
+        "titulo": "VII · Los empréstitos de la modernización"
+       },
+       {
+        "id": "t8",
+        "desde": 1931,
+        "hasta": 1963,
+        "titulo": "VIII · Los pactos secretos"
+       },
+       {
+        "id": "t9",
+        "desde": 1963,
+        "hasta": 1990,
+        "titulo": "IX · El contrabando y las empresas del Estado"
+       },
+       {
+        "id": "t10",
+        "desde": 1990,
+        "hasta": 2000,
+        "titulo": "X · El Estado capturado"
+       },
+       {
+        "id": "ep",
+        "desde": 2000,
+        "hasta": 2012,
+        "titulo": "Epílogo"
+       }
       ],
-      "x": 110,
-      "y": 908,
-      "hasta": 5.54,
-      "caja": true,
-      "abajo": 996,
-      "alinea": "izquierda"
+      "hitos": [
+       {
+        "id": "h-cuenta",
+        "fecha": "1820",
+        "hasta": 2000,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "Desde mil ochocientos veinte",
+        "fuente": "Q., apéndice, p. 554",
+        "rotulo": "LA CUENTA · 1820–2000"
+       },
+       {
+        "id": "h-colonia",
+        "fecha": "1750",
+        "hasta": 1820,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "viene desde la colonia",
+        "fuente": "Q., cap. 1",
+        "rotulo": "COLONIA"
+       },
+       {
+        "id": "h-ny",
+        "fecha": "2012",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nueva York",
+        "fuente": "Q., prólogo, p. 21; nota de los editores",
+        "rotulo": "NUEVA YORK"
+       },
+       {
+        "id": "h-muere",
+        "fecha": "2013-01",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Murió en enero de dos mil trece",
+        "fuente": "Histórica XXXVII.1, p. 158",
+        "rotulo": "ENERO DE 2013"
+       },
+       {
+        "id": "h-libro",
+        "fecha": "2013-05",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "El libro salió en mayo",
+        "fuente": "créditos: «Primera edición: Lima, mayo de 2013»",
+        "rotulo": "MAYO DE 2013"
+       },
+       {
+        "id": "h-nace",
+        "fecha": "1956",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nació en Lima, en mil novecientos cincuenta y seis",
+        "fuente": "Q., prólogo, p. 15",
+        "rotulo": "LIMA · 1956"
+       }
+      ]
      },
-     {
-      "en": 6.99,
-      "forma": "tira",
-      "texto": "GOBIERNO MILITAR · 1968–1980",
-      "x": 1810,
-      "y": 952,
-      "alinea": "derecha",
-      "hasta": 12.1,
-      "caja": false,
-      "abajo": 996
+     "en": -1,
+     "cursor": {
+      "ano": 1956,
+      "mueve": [
+       {
+        "en": 0.3,
+        "dura": 1.8,
+        "ano": 1974,
+        "peso": "solemne"
+       }
+      ]
      },
-     {
-      "en": 10.82,
-      "forma": "tira",
-      "texto": "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO",
-      "x": 110,
-      "y": 952,
-      "hasta": 18.76,
-      "caja": false,
-      "abajo": 996,
-      "alinea": "izquierda"
-     }
-    ],
+     "rotulos": [],
+     "memoria": {
+      "marcas": [
+       {
+        "ano": 1974,
+        "texto": "1974",
+        "en": 1.4
+       }
+      ],
+      "cuentas": []
+     },
+     "tenue": [],
+     "oculto": []
+    },
     "fondo": "#1c1b19"
    },
    "audio": {
@@ -2921,6 +3109,54 @@
       "peso": "solemne",
       "dura": 0.9,
       "respaldo": true
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "FRANKLIN PEASE",
+       "PROFESOR DE LA PUCP"
+      ],
+      "x": 640,
+      "y": 984,
+      "w": 640,
+      "en": 2.33,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "fija": true,
+      "sale": 4.72
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "FERNAND BRAUDEL",
+       "HISTORIADOR FRANCÉS · 1902–1985"
+      ],
+      "x": 1280,
+      "y": 984,
+      "w": 700,
+      "en": 4.82,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "fija": true,
+      "sale": 11.86
+     },
+     {
+      "tipo": "texto",
+      "texto": "QUIROZ: MIRAR LO QUE PERSISTE",
+      "x": 960,
+      "y": 984,
+      "w": 900,
+      "en": 42.98,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "fija": true,
+      "sale": 49.62
      }
     ],
     "sfx": [
@@ -2949,34 +3185,6 @@
     },
     "rotulos": [
      {
-      "en": 2.33,
-      "forma": "ficha",
-      "texto": [
-       "FRANKLIN PEASE",
-       "PROFESOR DE LA PUCP"
-      ],
-      "x": 110,
-      "y": 908,
-      "hasta": 4.72,
-      "caja": true,
-      "abajo": 996,
-      "alinea": "izquierda"
-     },
-     {
-      "en": 4.82,
-      "forma": "ficha",
-      "texto": [
-       "FERNAND BRAUDEL",
-       "HISTORIADOR FRANCÉS · 1902–1985"
-      ],
-      "x": 110,
-      "y": 908,
-      "hasta": 11.86,
-      "caja": true,
-      "abajo": 996,
-      "alinea": "izquierda"
-     },
-     {
       "en": 37.24,
       "forma": "pie",
       "texto": "F. BRAUDEL, «LA LONGUE DURÉE», ANNALES, 1958",
@@ -2986,17 +3194,6 @@
       "hasta": 41.26,
       "caja": true,
       "abajo": 996
-     },
-     {
-      "en": 42.98,
-      "forma": "tira",
-      "texto": "QUIROZ: MIRAR LO QUE PERSISTE",
-      "x": 110,
-      "y": 952,
-      "hasta": 49.62,
-      "caja": false,
-      "abajo": 996,
-      "alinea": "izquierda"
      }
     ],
     "fondo": "#1c1b19"
@@ -3838,6 +4035,37 @@
         "dura": 0.01
        }
       ]
+     },
+     {
+      "tipo": "texto",
+      "texto": "COMIENZOS DE LOS OCHENTA",
+      "x": 640,
+      "y": 170,
+      "w": 700,
+      "en": 0.29,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "fija": true,
+      "sale": 9.62
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "HISTORIA CUANTITATIVA",
+       "EL PASADO CON NÚMEROS"
+      ],
+      "x": 1280,
+      "y": 190,
+      "w": 700,
+      "en": 19.77,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "fija": true,
+      "sale": 25.01
      }
     ],
     "camara": [
@@ -3874,33 +4102,163 @@
       "peso": "solemne"
      }
     ],
-    "rotulos": [
-     {
-      "en": 0.29,
-      "forma": "ficha",
-      "texto": "COMIENZOS DE LOS AÑOS OCHENTA",
-      "x": 110,
-      "y": 952,
-      "hasta": 9.62,
-      "caja": true,
-      "abajo": 996,
-      "alinea": "izquierda"
-     },
-     {
-      "en": 19.77,
-      "forma": "tira",
-      "texto": [
-       "HISTORIA CUANTITATIVA",
-       "EL PASADO CON NÚMEROS"
+    "rotulos": [],
+    "riel": {
+     "linea": {
+      "desde": 1740,
+      "hasta": 2015,
+      "px_por_ano": 100,
+      "tramos": [
+       {
+        "id": "t1",
+        "desde": 1750,
+        "hasta": 1820,
+        "titulo": "I · La plata y el mercurio"
+       },
+       {
+        "id": "t2",
+        "desde": 1821,
+        "hasta": 1849,
+        "titulo": "II · El botín de la independencia"
+       },
+       {
+        "id": "t3",
+        "desde": 1849,
+        "hasta": 1859,
+        "titulo": "III · El guano"
+       },
+       {
+        "id": "t4",
+        "desde": 1860,
+        "hasta": 1879,
+        "titulo": "IV · El guano monopolizado y las obras"
+       },
+       {
+        "id": "t5",
+        "desde": 1879,
+        "hasta": 1884,
+        "titulo": "V · La guerra perdida"
+       },
+       {
+        "id": "t6",
+        "desde": 1884,
+        "hasta": 1895,
+        "titulo": "VI · Los ferrocarriles por la deuda"
+       },
+       {
+        "id": "t7",
+        "desde": 1895,
+        "hasta": 1931,
+        "titulo": "VII · Los empréstitos de la modernización"
+       },
+       {
+        "id": "t8",
+        "desde": 1931,
+        "hasta": 1963,
+        "titulo": "VIII · Los pactos secretos"
+       },
+       {
+        "id": "t9",
+        "desde": 1963,
+        "hasta": 1990,
+        "titulo": "IX · El contrabando y las empresas del Estado"
+       },
+       {
+        "id": "t10",
+        "desde": 1990,
+        "hasta": 2000,
+        "titulo": "X · El Estado capturado"
+       },
+       {
+        "id": "ep",
+        "desde": 2000,
+        "hasta": 2012,
+        "titulo": "Epílogo"
+       }
       ],
-      "x": 110,
-      "y": 908,
-      "hasta": 25.01,
-      "caja": false,
-      "abajo": 996,
-      "alinea": "izquierda"
-     }
-    ],
+      "hitos": [
+       {
+        "id": "h-cuenta",
+        "fecha": "1820",
+        "hasta": 2000,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "Desde mil ochocientos veinte",
+        "fuente": "Q., apéndice, p. 554",
+        "rotulo": "LA CUENTA · 1820–2000"
+       },
+       {
+        "id": "h-colonia",
+        "fecha": "1750",
+        "hasta": 1820,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "viene desde la colonia",
+        "fuente": "Q., cap. 1",
+        "rotulo": "COLONIA"
+       },
+       {
+        "id": "h-ny",
+        "fecha": "2012",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nueva York",
+        "fuente": "Q., prólogo, p. 21; nota de los editores",
+        "rotulo": "NUEVA YORK"
+       },
+       {
+        "id": "h-muere",
+        "fecha": "2013-01",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Murió en enero de dos mil trece",
+        "fuente": "Histórica XXXVII.1, p. 158",
+        "rotulo": "ENERO DE 2013"
+       },
+       {
+        "id": "h-libro",
+        "fecha": "2013-05",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "El libro salió en mayo",
+        "fuente": "créditos: «Primera edición: Lima, mayo de 2013»",
+        "rotulo": "MAYO DE 2013"
+       },
+       {
+        "id": "h-nace",
+        "fecha": "1956",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nació en Lima, en mil novecientos cincuenta y seis",
+        "fuente": "Q., prólogo, p. 15",
+        "rotulo": "LIMA · 1956"
+       }
+      ]
+     },
+     "en": 0.3,
+     "cursor": {
+      "ano": 1980,
+      "mueve": []
+     },
+     "rotulos": [],
+     "memoria": {
+      "marcas": [
+       {
+        "ano": 1980,
+        "texto": "1980",
+        "en": 0.3
+       }
+      ],
+      "cuentas": []
+     },
+     "tenue": [],
+     "oculto": [],
+     "sale": 9.62
+    },
     "fondo": "#1c1b19"
    },
    "tramos": [
@@ -4035,6 +4393,7 @@
         "volumen": 0.3
        }
       ],
+      "rotulos": [],
       "fondo": "#1c1b19"
      },
      "nota": "la regresión, dibujada en tinta sobre la mesa"
@@ -4351,6 +4710,19 @@
        "size": 24,
        "margen": 40
       }
+     },
+     {
+      "tipo": "texto",
+      "texto": "ESTUDIOS NUEVOS: LA CORRUPCIÓN DAÑA EL CRECIMIENTO",
+      "x": 960,
+      "y": 960,
+      "w": 1300,
+      "en": 19.96,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "sale": 25.150000000000002
      }
     ],
     "sfx": [
@@ -4377,22 +4749,163 @@
       "ancho": 1400,
       "hasta": 19.76,
       "caja": true
-     },
-     {
-      "en": 19.96,
-      "forma": "ficha",
-      "texto": [
-       "1995",
-       "ESTUDIOS: LA CORRUPCIÓN DAÑA EL CRECIMIENTO"
-      ],
-      "x": 110,
-      "y": 908,
-      "hasta": 25.15,
-      "caja": true,
-      "abajo": 996,
-      "alinea": "izquierda"
      }
     ],
+    "riel": {
+     "linea": {
+      "desde": 1740,
+      "hasta": 2015,
+      "px_por_ano": 100,
+      "tramos": [
+       {
+        "id": "t1",
+        "desde": 1750,
+        "hasta": 1820,
+        "titulo": "I · La plata y el mercurio"
+       },
+       {
+        "id": "t2",
+        "desde": 1821,
+        "hasta": 1849,
+        "titulo": "II · El botín de la independencia"
+       },
+       {
+        "id": "t3",
+        "desde": 1849,
+        "hasta": 1859,
+        "titulo": "III · El guano"
+       },
+       {
+        "id": "t4",
+        "desde": 1860,
+        "hasta": 1879,
+        "titulo": "IV · El guano monopolizado y las obras"
+       },
+       {
+        "id": "t5",
+        "desde": 1879,
+        "hasta": 1884,
+        "titulo": "V · La guerra perdida"
+       },
+       {
+        "id": "t6",
+        "desde": 1884,
+        "hasta": 1895,
+        "titulo": "VI · Los ferrocarriles por la deuda"
+       },
+       {
+        "id": "t7",
+        "desde": 1895,
+        "hasta": 1931,
+        "titulo": "VII · Los empréstitos de la modernización"
+       },
+       {
+        "id": "t8",
+        "desde": 1931,
+        "hasta": 1963,
+        "titulo": "VIII · Los pactos secretos"
+       },
+       {
+        "id": "t9",
+        "desde": 1963,
+        "hasta": 1990,
+        "titulo": "IX · El contrabando y las empresas del Estado"
+       },
+       {
+        "id": "t10",
+        "desde": 1990,
+        "hasta": 2000,
+        "titulo": "X · El Estado capturado"
+       },
+       {
+        "id": "ep",
+        "desde": 2000,
+        "hasta": 2012,
+        "titulo": "Epílogo"
+       }
+      ],
+      "hitos": [
+       {
+        "id": "h-cuenta",
+        "fecha": "1820",
+        "hasta": 2000,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "Desde mil ochocientos veinte",
+        "fuente": "Q., apéndice, p. 554",
+        "rotulo": "LA CUENTA · 1820–2000"
+       },
+       {
+        "id": "h-colonia",
+        "fecha": "1750",
+        "hasta": 1820,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "viene desde la colonia",
+        "fuente": "Q., cap. 1",
+        "rotulo": "COLONIA"
+       },
+       {
+        "id": "h-ny",
+        "fecha": "2012",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nueva York",
+        "fuente": "Q., prólogo, p. 21; nota de los editores",
+        "rotulo": "NUEVA YORK"
+       },
+       {
+        "id": "h-muere",
+        "fecha": "2013-01",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Murió en enero de dos mil trece",
+        "fuente": "Histórica XXXVII.1, p. 158",
+        "rotulo": "ENERO DE 2013"
+       },
+       {
+        "id": "h-libro",
+        "fecha": "2013-05",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "El libro salió en mayo",
+        "fuente": "créditos: «Primera edición: Lima, mayo de 2013»",
+        "rotulo": "MAYO DE 2013"
+       },
+       {
+        "id": "h-nace",
+        "fecha": "1956",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nació en Lima, en mil novecientos cincuenta y seis",
+        "fuente": "Q., prólogo, p. 15",
+        "rotulo": "LIMA · 1956"
+       }
+      ]
+     },
+     "en": 19.86,
+     "cursor": {
+      "ano": 1995,
+      "mueve": []
+     },
+     "rotulos": [],
+     "memoria": {
+      "marcas": [
+       {
+        "ano": 1995,
+        "texto": "1995",
+        "en": 19.86
+       }
+      ],
+      "cuentas": []
+     },
+     "tenue": [],
+     "oculto": []
+    },
     "fondo": "#1c1b19"
    },
    "tramos": [
@@ -4404,7 +4917,7 @@
       "capas": [
        {
         "tipo": "imagen",
-        "src": "imagenes/higgsfield/capas/biblioteca-sala.png",
+        "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
         "x": 960,
         "y": 540,
         "w": 2040,
@@ -4415,29 +4928,17 @@
         "apaga": [
          {
           "en": 0,
-          "nivel": 0.7,
+          "nivel": 0.55,
           "dura": 0.01
          }
         ],
-        "z": -0.35
-       },
-       {
-        "tipo": "imagen",
-        "src": "imagenes/higgsfield/capas/biblioteca-mesa.png",
-        "x": 900,
-        "y": 820,
-        "w": 1150,
-        "en": 0,
-        "sombra": false,
-        "z": 0.14,
-        "apaga": [
-         {
-          "en": 0,
-          "nivel": 0.7,
-          "dura": 0.01
-         }
-        ],
-        "id": "fondo"
+        "ajuste": {
+         "brillo": 1.0,
+         "contraste": 0.97,
+         "saturacion": 0.86,
+         "tono": -4,
+         "sepia": 0.14
+        }
        },
        {
         "tipo": "imagen",
@@ -4504,6 +5005,22 @@
          "size": 24,
          "margen": 14
         }
+       },
+       {
+        "tipo": "texto",
+        "texto": [
+         "ALBERTO FUJIMORI, PRESIDENTE",
+         "VLADIMIRO MONTESINOS, ASESOR"
+        ],
+        "x": 1350,
+        "y": 330,
+        "w": 760,
+        "en": 12.659999999999997,
+        "size": 28,
+        "color": "papel",
+        "fuente": "mono",
+        "respaldo": true,
+        "sale": 16.839999999999996
        }
       ],
       "sfx": [
@@ -4513,22 +5030,174 @@
         "volumen": 0.25
        }
       ],
-      "rotulos": [
-       {
-        "en": 11.77,
-        "forma": "ficha",
-        "texto": [
-         "A. FUJIMORI, PRESIDENTE",
-         "V. MONTESINOS, ASESOR"
+      "rotulos": [],
+      "riel": {
+       "linea": {
+        "desde": 1740,
+        "hasta": 2015,
+        "px_por_ano": 100,
+        "tramos": [
+         {
+          "id": "t1",
+          "desde": 1750,
+          "hasta": 1820,
+          "titulo": "I · La plata y el mercurio"
+         },
+         {
+          "id": "t2",
+          "desde": 1821,
+          "hasta": 1849,
+          "titulo": "II · El botín de la independencia"
+         },
+         {
+          "id": "t3",
+          "desde": 1849,
+          "hasta": 1859,
+          "titulo": "III · El guano"
+         },
+         {
+          "id": "t4",
+          "desde": 1860,
+          "hasta": 1879,
+          "titulo": "IV · El guano monopolizado y las obras"
+         },
+         {
+          "id": "t5",
+          "desde": 1879,
+          "hasta": 1884,
+          "titulo": "V · La guerra perdida"
+         },
+         {
+          "id": "t6",
+          "desde": 1884,
+          "hasta": 1895,
+          "titulo": "VI · Los ferrocarriles por la deuda"
+         },
+         {
+          "id": "t7",
+          "desde": 1895,
+          "hasta": 1931,
+          "titulo": "VII · Los empréstitos de la modernización"
+         },
+         {
+          "id": "t8",
+          "desde": 1931,
+          "hasta": 1963,
+          "titulo": "VIII · Los pactos secretos"
+         },
+         {
+          "id": "t9",
+          "desde": 1963,
+          "hasta": 1990,
+          "titulo": "IX · El contrabando y las empresas del Estado"
+         },
+         {
+          "id": "t10",
+          "desde": 1990,
+          "hasta": 2000,
+          "titulo": "X · El Estado capturado"
+         },
+         {
+          "id": "ep",
+          "desde": 2000,
+          "hasta": 2012,
+          "titulo": "Epílogo"
+         }
         ],
-        "x": 110,
-        "y": 908,
-        "hasta": 16.84,
-        "caja": true,
-        "abajo": 996,
-        "alinea": "izquierda"
-       }
-      ],
+        "hitos": [
+         {
+          "id": "h-cuenta",
+          "fecha": "1820",
+          "hasta": 2000,
+          "carril": "arriba",
+          "piezas": [],
+          "ancla_voz": "Desde mil ochocientos veinte",
+          "fuente": "Q., apéndice, p. 554",
+          "rotulo": "LA CUENTA · 1820–2000"
+         },
+         {
+          "id": "h-colonia",
+          "fecha": "1750",
+          "hasta": 1820,
+          "carril": "arriba",
+          "piezas": [],
+          "ancla_voz": "viene desde la colonia",
+          "fuente": "Q., cap. 1",
+          "rotulo": "COLONIA"
+         },
+         {
+          "id": "h-ny",
+          "fecha": "2012",
+          "hasta": null,
+          "carril": "abajo",
+          "piezas": [],
+          "ancla_voz": "Nueva York",
+          "fuente": "Q., prólogo, p. 21; nota de los editores",
+          "rotulo": "NUEVA YORK"
+         },
+         {
+          "id": "h-muere",
+          "fecha": "2013-01",
+          "hasta": null,
+          "carril": "abajo",
+          "piezas": [],
+          "ancla_voz": "Murió en enero de dos mil trece",
+          "fuente": "Histórica XXXVII.1, p. 158",
+          "rotulo": "ENERO DE 2013"
+         },
+         {
+          "id": "h-libro",
+          "fecha": "2013-05",
+          "hasta": null,
+          "carril": "abajo",
+          "piezas": [],
+          "ancla_voz": "El libro salió en mayo",
+          "fuente": "créditos: «Primera edición: Lima, mayo de 2013»",
+          "rotulo": "MAYO DE 2013"
+         },
+         {
+          "id": "h-nace",
+          "fecha": "1956",
+          "hasta": null,
+          "carril": "abajo",
+          "piezas": [],
+          "ancla_voz": "Nació en Lima, en mil novecientos cincuenta y seis",
+          "fuente": "Q., prólogo, p. 15",
+          "rotulo": "LIMA · 1956"
+         }
+        ]
+       },
+       "en": -1,
+       "cursor": {
+        "ano": 1995,
+        "mueve": [
+         {
+          "en": 0.3,
+          "dura": 1.2,
+          "ano": 2000,
+          "peso": "solemne"
+         }
+        ]
+       },
+       "rotulos": [],
+       "memoria": {
+        "marcas": [
+         {
+          "ano": 1995,
+          "texto": "1995",
+          "en": -1
+         },
+         {
+          "ano": 2000,
+          "texto": "2000",
+          "en": 1.0
+         }
+        ],
+        "cuentas": []
+       },
+       "tenue": [],
+       "oculto": []
+      },
       "fondo": "#1c1b19"
      },
      "nota": "el ensayo de 2000 y la caída del régimen"
@@ -4838,6 +5507,32 @@
       }
      },
      {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v14/foto-cuenta.png",
+      "x": 1500,
+      "y": 640,
+      "w": 480,
+      "en": 0,
+      "entra": "corte",
+      "sale": 13.95,
+      "mueve": [
+       {
+        "en": 0.3,
+        "dura": 2.2,
+        "rot": -5,
+        "peso": "natural"
+       },
+       {
+        "en": 9.99,
+        "dura": 1.4,
+        "x": 1640,
+        "y": 560,
+        "escala": 0.62,
+        "peso": "pesado"
+       }
+      ]
+     },
+     {
       "tipo": "texto",
       "texto": [
        "¿Por qué el Perú nunca",
@@ -4942,7 +5637,7 @@
       "x": 258,
       "y": 870,
       "w": 300,
-      "en": 24.97,
+      "en": 24.36,
       "size": 24,
       "color": "#f3a08c",
       "fuente": "mono",
@@ -5004,7 +5699,7 @@
       "x": 644,
       "y": 870,
       "w": 300,
-      "en": 25.22,
+      "en": 24.56,
       "size": 24,
       "color": "#f3a08c",
       "fuente": "mono",
@@ -5066,7 +5761,7 @@
       "x": 1016,
       "y": 870,
       "w": 300,
-      "en": 25.47,
+      "en": 24.759999999999998,
       "size": 24,
       "color": "#f3a08c",
       "fuente": "mono",
@@ -5121,7 +5816,7 @@
       "x": 1329,
       "y": 870,
       "w": 300,
-      "en": 25.72,
+      "en": 24.96,
       "size": 24,
       "color": "#f3a08c",
       "fuente": "mono",
@@ -5176,7 +5871,7 @@
       "x": 1659,
       "y": 870,
       "w": 300,
-      "en": 25.97,
+      "en": 25.16,
       "size": 24,
       "color": "#f3a08c",
       "fuente": "mono",
@@ -5192,6 +5887,19 @@
       "size": 28,
       "color": "ocre",
       "fuente": "imprenta",
+      "sale": 23.36
+     },
+     {
+      "tipo": "texto",
+      "texto": "QUIROZ CALCULA CUÁNTO SE ROBARON",
+      "x": 960,
+      "y": 940,
+      "w": 1400,
+      "en": 23.66,
+      "size": 30,
+      "color": "papel",
+      "fuente": "imprenta",
+      "respaldo": true,
       "sale": 29.720000000000002
      },
      {
@@ -5333,6 +6041,27 @@
       ]
      }
     ],
+    "giro": {
+     "max": 6,
+     "v0": 60,
+     "persp": 1660
+    },
+    "inicio": {
+     "x": 1500,
+     "y": 640,
+     "escala": 4.2
+    },
+    "camara": [
+     {
+      "en": 0.25,
+      "dura": 2.3,
+      "x": 960,
+      "y": 540,
+      "escala": 1.0,
+      "peso": "solemne",
+      "log": true
+     }
+    ],
     "sfx": [
      {
       "en": 16.04,
@@ -5373,6 +6102,173 @@
       "caja": true
      }
     ],
+    "riel": {
+     "linea": {
+      "desde": 1740,
+      "hasta": 2015,
+      "px_por_ano": 100,
+      "tramos": [
+       {
+        "id": "t1",
+        "desde": 1750,
+        "hasta": 1820,
+        "titulo": "I · La plata y el mercurio"
+       },
+       {
+        "id": "t2",
+        "desde": 1821,
+        "hasta": 1849,
+        "titulo": "II · El botín de la independencia"
+       },
+       {
+        "id": "t3",
+        "desde": 1849,
+        "hasta": 1859,
+        "titulo": "III · El guano"
+       },
+       {
+        "id": "t4",
+        "desde": 1860,
+        "hasta": 1879,
+        "titulo": "IV · El guano monopolizado y las obras"
+       },
+       {
+        "id": "t5",
+        "desde": 1879,
+        "hasta": 1884,
+        "titulo": "V · La guerra perdida"
+       },
+       {
+        "id": "t6",
+        "desde": 1884,
+        "hasta": 1895,
+        "titulo": "VI · Los ferrocarriles por la deuda"
+       },
+       {
+        "id": "t7",
+        "desde": 1895,
+        "hasta": 1931,
+        "titulo": "VII · Los empréstitos de la modernización"
+       },
+       {
+        "id": "t8",
+        "desde": 1931,
+        "hasta": 1963,
+        "titulo": "VIII · Los pactos secretos"
+       },
+       {
+        "id": "t9",
+        "desde": 1963,
+        "hasta": 1990,
+        "titulo": "IX · El contrabando y las empresas del Estado"
+       },
+       {
+        "id": "t10",
+        "desde": 1990,
+        "hasta": 2000,
+        "titulo": "X · El Estado capturado"
+       },
+       {
+        "id": "ep",
+        "desde": 2000,
+        "hasta": 2012,
+        "titulo": "Epílogo"
+       }
+      ],
+      "hitos": [
+       {
+        "id": "h-cuenta",
+        "fecha": "1820",
+        "hasta": 2000,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "Desde mil ochocientos veinte",
+        "fuente": "Q., apéndice, p. 554",
+        "rotulo": "LA CUENTA · 1820–2000"
+       },
+       {
+        "id": "h-colonia",
+        "fecha": "1750",
+        "hasta": 1820,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "viene desde la colonia",
+        "fuente": "Q., cap. 1",
+        "rotulo": "COLONIA"
+       },
+       {
+        "id": "h-ny",
+        "fecha": "2012",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nueva York",
+        "fuente": "Q., prólogo, p. 21; nota de los editores",
+        "rotulo": "NUEVA YORK"
+       },
+       {
+        "id": "h-muere",
+        "fecha": "2013-01",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Murió en enero de dos mil trece",
+        "fuente": "Histórica XXXVII.1, p. 158",
+        "rotulo": "ENERO DE 2013"
+       },
+       {
+        "id": "h-libro",
+        "fecha": "2013-05",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "El libro salió en mayo",
+        "fuente": "créditos: «Primera edición: Lima, mayo de 2013»",
+        "rotulo": "MAYO DE 2013"
+       },
+       {
+        "id": "h-nace",
+        "fecha": "1956",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nació en Lima, en mil novecientos cincuenta y seis",
+        "fuente": "Q., prólogo, p. 15",
+        "rotulo": "LIMA · 1956"
+       }
+      ]
+     },
+     "en": 36.64,
+     "cursor": {
+      "ano": 2000,
+      "mueve": [
+       {
+        "en": 37.69,
+        "dura": 1.6,
+        "ano": 2013,
+        "peso": "solemne"
+       }
+      ]
+     },
+     "rotulos": [],
+     "memoria": {
+      "marcas": [
+       {
+        "ano": 2000,
+        "texto": "2000",
+        "en": 36.64
+       },
+       {
+        "ano": 2013,
+        "texto": "PRÓLOGO · 2013",
+        "en": 39.19
+       }
+      ],
+      "cuentas": []
+     },
+     "tenue": [],
+     "oculto": []
+    },
     "fondo": "#1c1b19"
    },
    "audio": {
@@ -5533,6 +6429,20 @@
        "size": 24,
        "margen": 14
       }
+     },
+     {
+      "tipo": "texto",
+      "texto": "HUANCAVELICA",
+      "x": 640,
+      "y": 190,
+      "w": 500,
+      "en": 1.29,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true,
+      "fija": true,
+      "sale": 14.55
      }
     ],
     "sfx": [
@@ -5557,19 +6467,169 @@
       "peso": "solemne"
      }
     ],
-    "rotulos": [
-     {
-      "en": 1.29,
-      "forma": "ficha",
-      "texto": "HUANCAVELICA · 1758",
-      "x": 110,
-      "y": 952,
-      "hasta": 14.55,
-      "caja": true,
-      "abajo": 996,
-      "alinea": "izquierda"
-     }
-    ],
+    "rotulos": [],
+    "riel": {
+     "linea": {
+      "desde": 1740,
+      "hasta": 2015,
+      "px_por_ano": 100,
+      "tramos": [
+       {
+        "id": "t1",
+        "desde": 1750,
+        "hasta": 1820,
+        "titulo": "I · La plata y el mercurio"
+       },
+       {
+        "id": "t2",
+        "desde": 1821,
+        "hasta": 1849,
+        "titulo": "II · El botín de la independencia"
+       },
+       {
+        "id": "t3",
+        "desde": 1849,
+        "hasta": 1859,
+        "titulo": "III · El guano"
+       },
+       {
+        "id": "t4",
+        "desde": 1860,
+        "hasta": 1879,
+        "titulo": "IV · El guano monopolizado y las obras"
+       },
+       {
+        "id": "t5",
+        "desde": 1879,
+        "hasta": 1884,
+        "titulo": "V · La guerra perdida"
+       },
+       {
+        "id": "t6",
+        "desde": 1884,
+        "hasta": 1895,
+        "titulo": "VI · Los ferrocarriles por la deuda"
+       },
+       {
+        "id": "t7",
+        "desde": 1895,
+        "hasta": 1931,
+        "titulo": "VII · Los empréstitos de la modernización"
+       },
+       {
+        "id": "t8",
+        "desde": 1931,
+        "hasta": 1963,
+        "titulo": "VIII · Los pactos secretos"
+       },
+       {
+        "id": "t9",
+        "desde": 1963,
+        "hasta": 1990,
+        "titulo": "IX · El contrabando y las empresas del Estado"
+       },
+       {
+        "id": "t10",
+        "desde": 1990,
+        "hasta": 2000,
+        "titulo": "X · El Estado capturado"
+       },
+       {
+        "id": "ep",
+        "desde": 2000,
+        "hasta": 2012,
+        "titulo": "Epílogo"
+       }
+      ],
+      "hitos": [
+       {
+        "id": "h-cuenta",
+        "fecha": "1820",
+        "hasta": 2000,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "Desde mil ochocientos veinte",
+        "fuente": "Q., apéndice, p. 554",
+        "rotulo": "LA CUENTA · 1820–2000"
+       },
+       {
+        "id": "h-colonia",
+        "fecha": "1750",
+        "hasta": 1820,
+        "carril": "arriba",
+        "piezas": [],
+        "ancla_voz": "viene desde la colonia",
+        "fuente": "Q., cap. 1",
+        "rotulo": "COLONIA"
+       },
+       {
+        "id": "h-ny",
+        "fecha": "2012",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nueva York",
+        "fuente": "Q., prólogo, p. 21; nota de los editores",
+        "rotulo": "NUEVA YORK"
+       },
+       {
+        "id": "h-muere",
+        "fecha": "2013-01",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Murió en enero de dos mil trece",
+        "fuente": "Histórica XXXVII.1, p. 158",
+        "rotulo": "ENERO DE 2013"
+       },
+       {
+        "id": "h-libro",
+        "fecha": "2013-05",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "El libro salió en mayo",
+        "fuente": "créditos: «Primera edición: Lima, mayo de 2013»",
+        "rotulo": "MAYO DE 2013"
+       },
+       {
+        "id": "h-nace",
+        "fecha": "1956",
+        "hasta": null,
+        "carril": "abajo",
+        "piezas": [],
+        "ancla_voz": "Nació en Lima, en mil novecientos cincuenta y seis",
+        "fuente": "Q., prólogo, p. 15",
+        "rotulo": "LIMA · 1956"
+       }
+      ]
+     },
+     "en": 0.2,
+     "cursor": {
+      "ano": 2013,
+      "mueve": [
+       {
+        "en": 2.04,
+        "dura": 2.2,
+        "ano": 1758,
+        "peso": "solemne"
+       }
+      ]
+     },
+     "rotulos": [],
+     "memoria": {
+      "marcas": [
+       {
+        "ano": 1758,
+        "texto": "1758",
+        "en": 4.24
+       }
+      ],
+      "cuentas": []
+     },
+     "tenue": [],
+     "oculto": []
+    },
     "fondo": "#1c1b19"
    },
    "audio": {

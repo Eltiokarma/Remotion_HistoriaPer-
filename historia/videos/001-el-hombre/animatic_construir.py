@@ -615,16 +615,24 @@ g7a = [mesa(),
        libro("historia", 1280, 560, 360, W(s, 1, "prefacio"), ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], "PREFACIO", entra="der",
            etiqueta=eti("NO ESPORÁDICA: SISTÉMICA", W(s, 1, "sistémica") + 0.1, margen=ETI7 - round(560 + 360 * 4 / 3 / 2))),
        ]
-g7b = [*vivo(H + "capas/biblioteca-sala.png", nivel=0.7,
-             extras=[img(H + "capas/biblioteca-mesa.png", 900, 820, 1150, 0, sombra=False, z=0.14, apaga=[{"en": 0, "nivel": 0.7, "dura": 0.01}])]),
+# 5:14–5:30 (Gerson, 2026-12-12: «quitar el fondo de biblioteca; madera y timeline»): la mesa de madera de las otras escenas y el
+# riel arriba, que lleva de 1995 a 2000
+g7b = [mesa(),
        libro("homenaje", 700, 600, 360, 0.2, ["¿ES FACTIBLE", "SU ESTUDIO?"], "ENSAYO · 2000",
            etiqueta=eti(["ENSAYO · 2000", "HOMENAJE A FÉLIX DENEGRI LUNA"], W(s, 5, "homenaje") - ens)),
        img(H + "obj-vhs.png", 1350, 640, 460, cai - ens, entra="cae", etiqueta=eti(["CAE EL RÉGIMEN · NOV. DE 2000", "ABUNDANTES PRUEBAS"], cai - ens + 0.4))]
 s07_main = {"capas": g7a, "sfx": [{"en": 0.3, "nombre": "carpeta", "volumen": 0.3}, {"en": W(s, 1, "prefacio") + 0.3, "nombre": "golpe", "volumen": 0.25}],
             "rotulos": [rot(W(s, 2) - 0.55, "cita", "«…la mayoría de estudiosos consideraba anecdótico, intratable por lo espinoso y hasta de cierta utilidad práctica»", 960, 150, alinea="centro", pie="A. W. QUIROZ, PREFACIO, P. 31", ancho=1400, hasta=W(s, 3, "cinco") + 0.1),  # 8,6 s: lo que pide su lectura (17 c/s)
-                        rot(W(s, 3, "cinco") + 0.3, "ficha", ["1995", "ESTUDIOS: LA CORRUPCIÓN DAÑA EL CRECIMIENTO"], 110, 110, hasta=ens - 0.2)]}
+                        ]}
+# el año va al riel y el dato a un cartel bajo los objetos (Gerson: «timeline y carteles en vez del texto tipeado abajo a la
+# izquierda»). El riel entra cuando sale la cita, que ocupa la franja de arriba
+s07_main["capas"].append(txt("ESTUDIOS NUEVOS: LA CORRUPCIÓN DAÑA EL CRECIMIENTO", 960, 960, 1300, W(s, 3, "cinco") + 0.3, 28, "papel", "mono", respaldo=True, sale=ens - 0.2))
+s07_main["riel"] = riel(1995, en=W(s, 3, "cinco") + 0.2, marcas=[(1995, "1995", W(s, 3, "cinco") + 0.2, None)])
 s07_b = {"capas": g7b, "sfx": [{"en": cai - ens + 0.35, "nombre": "golpe", "volumen": 0.25}],
-         "rotulos": [rot(cai - ens + 0.2, "ficha", ["A. FUJIMORI, PRESIDENTE", "V. MONTESINOS, ASESOR"], 110, 110, hasta=cta - ens - 0.1)]}
+         "rotulos": []}
+s07_b["capas"].append(txt(["ALBERTO FUJIMORI, PRESIDENTE", "VLADIMIRO MONTESINOS, ASESOR"], 1350, 330, 760, W(s, 6, "fujimori") - ens, 28, "papel", "mono", respaldo=True, sale=cta - ens - 0.1))
+# el tramo empieza en ens − 0,3: «dos mil» cae a los 0,3 s; el cursor sigue donde lo dejó la escena anterior (1995)
+s07_b["riel"] = riel(1995, mueve=[(0.3, 1.2, 2000)], marcas=[(1995, "1995", -1, None), (2000, "2000", 1.0, None)])
 
 # ───────── s08 · la serie: la pregunta, los tramos por botín, los denunciantes, las cinco preguntas ─────────
 s = "s08"
@@ -660,8 +668,12 @@ for k, (src, base, nom, en, prop) in enumerate(TR):
                   etiqueta=eti(nom, en + 0.25, size=20, margen=round(ETI_TOPE - (OBJ_Y + medio)))))
     g8.append({"tipo": "flecha", "puntos": [[x, round(OBJ_Y - medio - 10)], [160 + (( [1750, 1821, 1840, 1860, 2000][k] - 1750) / 250) * 1600, 392]], "en": en + 0.2, "dura": 0.5,
                "color": "papel", "grosor": 2, "punteada": True, "punta": False, "opacidad": 0.55, "sale": den - 0.4})
-    g8.append(txt("+ SU CIFRA", x, 870, 300, cif + 0.25 * k, 24, ROJO_CLARO, "mono", sale=den - 0.4))
-g8.append(txt("EL BOTÍN: LO QUE SE REPARTÍA EN CADA ÉPOCA", 960, 940, 1400, bot, 28, "ocre", "imprenta", sale=den - 0.4))
+    g8.append(txt("+ SU CIFRA", x, 870, 300, W(s, 4, "cada") + 0.4 + 0.2 * k, 24, ROJO_CLARO, "mono", sale=den - 0.4))
+g8.append(txt("EL BOTÍN: LO QUE SE REPARTÍA EN CADA ÉPOCA", 960, 940, 1400, bot, 28, "ocre", "imprenta", sale=W(s, 4, "cada") - 0.6))
+# Gerson (2026-12-12): «adelantar el cartel del 7:00 al 6:55, precedido por un cartel "Quiroz calcula cuánto se robaron"». Va donde
+# estaba el del botín, al empezar «Cada tramo trae la cifra…»; «+ SU CIFRA» entra enseguida (antes, con «cifra», 0,6 s después)
+CADA = W(s, 4, "cada")
+g8.append(txt("QUIROZ CALCULA CUÁNTO SE ROBARON", 960, 940, 1400, CADA - 0.3, 30, "papel", "imprenta", respaldo=True, sale=den - 0.4))
 for k in range(5):
     g8.append(medallon([H3 + "medallon-silueta-coronel.png", H3 + "medallon-silueta-anciano.png", QUIROZ, H3 + "medallon-silueta-mariscal.png", H + "medallon-silueta-marino.png"][k],
                        400 + k * 280, 380, 170, den + 0.2 * k, sale=cue - 0.4))
@@ -671,9 +683,20 @@ g8.append(txt("EN CADA CAPÍTULO, ALGUIEN QUE DENUNCIÓ", 960, 580, 1500, den + 
 g8 += [libro("historia", 640, 500, 260, cue, ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], "PRÓLOGO DE M. CUETO",
            etiqueta=eti(["MARCOS CUETO", "RÍO DE JANEIRO · FEBRERO DE 2013"], cue + 0.4)),
        medallon(QUIROZ_B, 1280, 500, 260, cue + 0.6, apaga=[{"en": cue + 0.6, "nivel": 0.55, "dura": 0.01}])]
-s08 = {"capas": g8,
+# 6:28 → 6:55 (Gerson: «transicionar como fotografía en el timeline… movimiento de cámara 3D hacia la madera con el timeline»).
+# El último cuadro de la cuenta (s07) es una foto con su borde que yace en la mesa: s08 arranca con la cámara tan cerca que la
+# foto llena el cuadro (el corte no se ve) y se aleja girando sobre su eje hasta la mesa, donde la foto queda a la derecha;
+# con «en orden» se achica y se prende junto al año 2000 de la regla. Sale antes de que caigan los objetos.
+FOTO_X, FOTO_Y, FOTO_W = 1500, 640, 480
+g8.insert(1, img(V14 + "foto-cuenta.png", FOTO_X, FOTO_Y, FOTO_W, 0, entra="corte", sale=tra + 2.0,
+                 mueve=[{"en": 0.3, "dura": 2.2, "rot": -5, "peso": "natural"}, {"en": W(s, 1, "orden") + 1.4, "dura": 1.4, "x": 1640, "y": 560, "escala": 0.62, "peso": "pesado"}]))
+s08 = {"capas": g8, "giro": GIRO, "inicio": {"x": FOTO_X, "y": FOTO_Y, "escala": round(1920 / (FOTO_W * 1920 / 2016), 3)},
+       "camara": [dict(cam(0.25, 0, 2.3, 960, 540, 1.0, "solemne"), log=True)],
        "sfx": [{"en": en + 0.3, "nombre": n_, "volumen": 0.2} for (_, _, _, en, _), n_ in zip(TR, ["metal", "carpeta", "saco", "metal", "carpeta"])],
        "rotulos": [rot(W(s, 8, "escribió"), "cita", "«Únicamente nos queda leer y estudiar sus publicaciones»", 960, 836, alinea="centro", pie="M. CUETO, PRÓLOGO, P. 29", ancho=1100)]}
+# 7:08 (Gerson: «buena transición en el timeline hacia 2013»): el riel entra con Cueto en 2000 y recorre hasta 2013 con «prólogo»
+s08["riel"] = riel(2000, en=cue - 0.2, mueve=[(W(s, 7, "prólogo") - 0.3, 1.6, 2013)], marcas=[(2000, "2000", cue - 0.2, None), (2013, "PRÓLOGO · 2013", W(s, 7, "prólogo") + 1.2, None)])
+riel_comprueba(s, s08["riel"])
 
 # ───────── s09 · Huancavelica, 1758: la mina, el mercurio, Ulloa ─────────
 s = "s09"
@@ -687,6 +710,52 @@ g9 = [*vivo(H + "capas/huancavelica-montes.png", cielo=H + "capas/cielo-andino.p
       medallon(H + "medallon-silueta-marino.png", 1480, 420, 320, ul, etiqueta=eti(["ANTONIO DE ULLOA", "MARINO · GOBERNADOR, 1758–1764"], ul + 0.3))]
 s09 = {"capas": g9, "sfx": [{"en": W(s, 1, "mercurio") + 0.35, "nombre": "gota", "volumen": 0.35}, {"en": W(s, 1, "plata") + 0.35, "nombre": "metal", "volumen": 0.25}], "camara": [{"en": 0.3, "dura": 16.0, "x": 1060, "y": 540, "escala": 1.2, "peso": "solemne"}],
        "rotulos": [rot(W(s, 0, "huancavelica"), "ficha", "HUANCAVELICA · 1758", 110, 110, hasta=ul - 0.3)]}
+
+# ───────── rótulos tipeados → riel y carteles (Gerson, 2026-12-12: «todo el video: usar el timeline y carteles en vez del
+# texto inferior tipeado a la izquierda», con alineacion-visual) ─────────
+# La ficha y la tira de la gramática de la serie (§1.3) salían abajo a la izquierda, lejos de lo que nombran. En el Prólogo, por
+# pedido de Gerson, el año va al riel de arriba y el resto a un cartel en la rejilla de tercios, cerca de lo que nombra. Las citas
+# y los pies (con su página) se quedan como estaban.
+s03["riel"] = riel(1956, mueve=[(0.3, 1.8, 1974)], marcas=[(1974, "1974", 1.4, None)])
+s06_main["riel"] = riel(1980, en=0.3, sale=VIAJE0 + 0.3, marcas=[(1980, "1980", 0.3, None)])
+s09["riel"] = riel(2013, en=0.2, mueve=[(W("s09", 0, "mil") - 0.2, 2.2, 1758)], marcas=[(1758, "1758", W("s09", 0, "mil") + 2.0, None)])
+for s_, r_ in (("s03", s03), ("s06", s06_main), ("s09", s09)):
+    riel_comprueba(s_, r_["riel"])
+# texto del cartel (sin el año, que ya está en el riel) y su lugar: (x, y, ancho)
+CARTEL = {
+    "QUIROZ, APÉNDICE, PP. 548–554": (None, 1280, 984, 700),
+    "NUEVA YORK · 2012": ("NUEVA YORK", 640, 170, 500),
+    "PRUEBAS DE IMPRENTA": (None, 640, 170, 760),
+    "AGRADECIMIENTOS:": (None, 640, 170, 760),
+    "EL NACIMIENTO DE SU HIJO": (None, 640, 170, 760),
+    "LIMA · 1956": ("LIMA", 1280, 190, 400),
+    "LA DISCIPLINA DE LA PISCINA, A LOS ARCHIVOS": (None, 960, 984, 1200),
+    "PUCP · INGRESO 1974": (["PUCP · INGRESO", "ENTRE LOS PRIMEROS PUESTOS"], 640, 190, 700),
+    "GOBIERNO MILITAR · 1968–1980": (None, 1280, 170, 700),
+    "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO": (None, 640, 190, 1000),
+    "FRANKLIN PEASE": (None, 640, 984, 640),
+    "FERNAND BRAUDEL": (None, 1280, 984, 700),
+    "QUIROZ: MIRAR LO QUE PERSISTE": (None, 960, 984, 900),
+    "COMIENZOS DE LOS AÑOS OCHENTA": ("COMIENZOS DE LOS OCHENTA", 640, 170, 700),
+    "HISTORIA CUANTITATIVA": (None, 1280, 190, 700),
+    "HUANCAVELICA · 1758": ("HUANCAVELICA", 640, 190, 500),
+}
+
+
+def a_carteles(props):
+    quedan = []
+    for r in props.get("rotulos", []):
+        if r["forma"] not in ("ficha", "tira"):
+            quedan.append(r)
+            continue
+        clave = r["texto"] if isinstance(r["texto"], str) else r["texto"][0]
+        texto, x, y, w = CARTEL[clave.replace("\u00a0", " ")]
+        props["capas"].append(txt(texto or r["texto"], x, y, w, r["en"], 28, "papel", "mono", respaldo=True, fija=True, **({"sale": r["hasta"]} if "hasta" in r else {})))
+    props["rotulos"] = quedan
+
+
+for p_ in (s00, s01, s02, s03, s04, s05, s06_main, s06_reg, s06_fin, s07_main, s07_b, s08, s09):
+    a_carteles(p_)
 
 AJ_G3 = {"brillo": 1.0, "contraste": 0.97, "saturacion": 0.86, "tono": -4, "sepia": 0.14}
 for p_ in (s00, s01, s02, s03, s04, s05, s06_main, s06_reg, s06_fin, s07_main, s07_b, s08, s09):
