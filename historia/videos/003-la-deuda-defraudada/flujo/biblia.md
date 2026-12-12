@@ -16,7 +16,7 @@ nuevos las escribe Texto en la V0b (ver «Siguiente encargo»).
 - **Vuelta actual:** V0b · episodio, **cerrada por Dirección** el 2026-12-11 (`vueltas/V0b-episodio/decision.md`): las nueve
   notas, la fe por acto (I–IV fe; V con dos ajustes medios, aplicados en la última pasada de Texto) y el guion
   [`../guion-fusion-v1.md`](../guion-fusion-v1.md) (2427 palabras, ≈ 19:20 estimado; fe en los cinco actos).
-- **Siguiente encargo:** V1 (tira del episodio) y V2 con el **acto piloto III** (s07–s09) con voz de trabajo, para que Gerson lo
+- **V1 (la tira) cerrada** el 2026-12-12 (`vueltas/V1-episodio/decision.md`). **Siguiente encargo:** V2 con el **acto piloto III** (s07–s09) con voz de trabajo, para que Gerson lo
   oiga: s01 + acto III, y aparte los dos silencios uno tras otro.
 - **Bloqueado por:** —
 - **Última decisión de Gerson:** 2026-12-11 (mensaje desde otra sesión): **la puerta V0 pasa.** Cortes aprobados «mientras el
@@ -373,3 +373,7 @@ Resueltos el 2026-12-11 (ver «Registro de decisiones»). Abiertos:
 | 2026-12-11 | V0b | Imagen: una sola cara de Elías sin banda desde s04 (silueta solo en s01); la pregunta en nota amarilla del corcho; una hoja de corcho por acto | Imagen V0b | — |
 | 2026-12-11 | V0b | Música solo de la biblioteca común; las pistas `ep3-*` no entran sin Gerson | Sonido V0b; CLAUDE §6 | — |
 | 2026-12-12 | V0b → V1 | **Gerson:** sin personas de prueba («no lo tomes en consideración, sigamos avanzando»); los subtítulos todavía no; música: se puede repetir música de otros episodios y sacarla del Drive, y él crea y sube más si se le pide; el primer acto se ajusta como propuso Dirección (salen «la concentró, y dañó el crédito» y el cierre de E3·4 cambia) | Gerson, chat del 2026-12-12 | — |
+| 2026-12-12 | V1 | En el acto III la pila conserva el rojo acumulado (culpa) y la mitad que se va a Londres lleva el flujo ocre (dinero que se mueve); el rojo no cambia en el III | Estructura + Pantalla V1; `vueltas/V1-episodio/decision.md` | — |
+| 2026-12-12 | V1 | s14 ¶4 es el único plano cerrado a sangre del episodio; s05 baja (grabado clavado a ≤ 45 %) para que el pico vuelva a s14 | Estructura V1 | — |
+| 2026-12-12 | V1 | s08–s09 sobre el mapa del Atlántico: el espacio se abre en el acto III | Estructura V1 | — |
+| 2026-12-12 | V1 | En pantalla se escriben `TABLA RASA`, `ESPECULADOR` y `CANJE`; «suma escrita» igual que la voz | Enseñar V1 | — |
