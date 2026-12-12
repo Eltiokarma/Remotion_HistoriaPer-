@@ -110,4 +110,7 @@ export const ROTULOS2: Rotulo2[] = [
   { de: 'monedas', texto: '4 a 9 pesos al año', beat: 'C13 · «cuatro» 45,32 s (v3e: plano Q8, hilo al cuenco)', fuente: 'Q pp. 67-68 («entre cuatro y nueve pesos»); guion_apertura §8.2; la v1 y la v2 ya lo rotulaban', estado: 'listo' },
   { de: 'arca', texto: 'cajas reales', beat: '«cajas» 51,22 s (v3e: plano Q11, hilo al arca)', fuente: 'Q p. 68; Seminario 2016, f. 81 (los corregidores entregaban el tributo a las cajas reales); biblia', estado: 'listo' },
   { de: 'padrón', texto: 'revisita', linea2: 'recuento de indios', beat: 'F7 · «revisita» 106,80 s', fuente: 'Q p. 68; qué es una visita, S f. 445', estado: 'listo' },
+  // B11B12 (150–179,3 s, planos/PlanosB11B12.tsx)
+  { de: 'Cañete apagado', texto: 'Acapulco · 20 de abril de 1697', beat: 'R5 · «Acapulco» 160,36 s (ficha a máquina; la fecha se escribe desde 161,07 s). Reemplaza en pantalla a «† Acapulco / 20 de abril de 1697»', fuente: 'biblia (2026-12-12, TEMPUS p. 59: «cayó enfermo y falleció el 20 de abril de 1697» en Acapulco)', estado: 'listo' },
+  { de: 'Cañete apagado', texto: '¿Era corrupto?', beat: 'R6–R7 · «corrupto» 164,48 s', fuente: 'la voz; plan_animacion_v3 §2.12 y I3 (la pregunta del giro: excepción `texto-repite-voz` declarada)', estado: 'listo' },
 ];
