@@ -84,7 +84,7 @@ Topes que se cumplen en toda la tabla: ≤ 2 rótulos nuevos en el mismo beat; �
 | C9 | 37,18 · c 1115 | «indio» 37,18 · «adulto» 37,82 | La fila de 7 hombres adultos se asienta de izquierda a derecha, retrasos que se acortan (0, 5, 9, 13, 16, 19, 21 c), `natural` con `asienta()` | La fila · la cascada corre en el sentido de lectura | — | E4 quieta | — |
 | C10 | 39,06 · c 1172 | «tributo» 39,06 | Sobre la fila, del nudo a la mano del corregidor, se traza una flecha de plata hueca (`natural`, 14 c) | La punta · llega a la mano | «tributo» (3) | E4 quieta | — |
 | C11 | 40,70 · c 1221 | «rey» 40,70 | Junto a «tributo» aparece la corona chica (`ligero`, 6 c): es del rey | La corona · tercera vez | — | E4 quieta | — |
-| C12 | 42,74 · c 1282 | «pueblo vencido» 42,74 | Bajo los pies de la fila se traza el suelo de la provincia, con surcos de chacra (`natural`, 24 c). Las figuras no se mueven: de pie, enteras, del mismo alto entre sí | El suelo · trazo lento bajo la fila | — | E4 quieta | Música baja, sin acentos |
+| C12 | 42,74 · c 1282 | «pueblo vencido» 42,74 | Bajo los pies de la fila se traza el suelo de la provincia, con surcos de chacra (`natural`, 24 c). Las figuras no se mueven: de pie, enteras, erguidas; el alto varía ±5 % entre ellas (Karma, 2026-12-12: personas distintas, no clones) | El suelo · trazo lento bajo la fila | — | E4 quieta | Música baja, sin acentos |
 | C13 | 45,32 · c 1360 | «4» 45,32 · «9» 45,68 · «año» 46,62 | La cifra se escribe con la voz; nada más se mueve | La cifra | «4 a 9 pesos al año» (4) | E4 quieta | — |
 | C14 | 48,10 · c 1443 | «cobraba» 48,10 | De cada cabeza corre un hilo fino de sombra al nudo, el del centro primero (`ligero`, 10 c, 2–3 c entre hilos) | El nudo · todos convergen | — | E4 quieta | — |
 | C15 | 49,48 · c 1484 | «esa plata» 49,48 · «subir» 50,56 | Salen «juez…» y «4 a 9…» (`micro`). La flecha de plata sigue subiendo por el tronco y la cámara se abre con su punta a la escalera entera (un gesto) | La punta de la flecha · sube | salen 2 (2) | **E4 → E5**, `solemne`, 108 c (856 px/s) | **brillo continuo** de plata, sube con las flechas |
@@ -251,7 +251,7 @@ relaciones. Pantalla = (mundo − C)·s + (540, 940). Grosores de `TINTA`: silue
 ### 2.3 El tributo y «el pueblo vencido en la conquista» (C9–C14)
 
 - **Fuentes:** tributo del rey, S folio 83 y Q p. 69; «indios vencidos», Q p. 75; 4 a 9 pesos, Q p. 67.
-- **Respeto (innegociable):** los siete hombres están de pie, erguidos, del mismo alto (escala 0,92), con manos a los
+- **Respeto (innegociable):** los siete hombres están de pie, erguidos, con alto que varía ±5 % alrededor de la escala 0,92 (Karma, 2026-12-12; `filaTributarios`), con manos a los
   costados. Sin cadenas, sin armas, sin cabezas gachas, sin rostro triste dibujado. «Vencido» lo dice el **suelo**: bajo
   sus pies se traza la tierra de su provincia con surcos de chacra (5 trazos paralelos de 2,5 u, `natural` 24 c). La
   tierra sigue siendo de ellos; el tributo sale de ahí.
