@@ -35,8 +35,27 @@ Sistema de la serie (`../mesa/solo_arbitraje.md` §1-2): la voz abre con lugar y
 - Sacado de la voz (Enseñar, tope de 2 conceptos): el reparto. Si vuelve, con la redacción del Escribano: «además los obligaban a comprar mercancías y mulas "a precios exorbitantes" (p. 68)».
 - **Verificado (2026-12-11, fuera del libro):** el conde de Cañete del Pinar (Francisco José Núñez de Villavicencio) ofreció los 250 000 pesos en **1696** y murió en **1697** en el viaje, antes de llegar a Lima (un buscador da Acapulco y el 20 de abril; el Escribano no lo encontró en las fuentes, así que **no se dice el lugar**). Fuente: Domínguez Ortiz, «Un virreinato en venta» (1965), la que cita la n. 25 de Quiroz, y artículos que la siguen. En el short no se cita (Karma: dato menor sin cita en pantalla).
 - «Un comerciante»: la n. 25 dice «El comerciante Francisco de Villavicencio, conde de Cañete» (p. 71) [NUEVO-ESCRIBANO].
+- **Apertura V3 (2026-12-12, pedido de Karma; detalle en `v3/guion_apertura.md`):**
+- El puente «Quien compraba un cargo esperaba sacarle más de lo que costaba: se pagaba arriba y se cobraba abajo» es
+  **[INF]**, dicho como expectativa general y no de Cañete. Apoyo: carta anónima de 1662, la venta de oficios dañaba «pues
+  aquel que compraba también vendía» (p. 103, paráfrasis de Quiroz); cargos vendidos «a criollos acaudalados e interesados»
+  (p. 70); virreyes y el «beneficio privado que esperaban llevarse consigo» (p. 78, Aponte, 1622); Castelldosrius contaba «tal
+  vez» con «recuperar su fortuna y enriquecerse en el Perú» (p. 94); la doble cuenta, «para complementar e incrementar sus
+  ingresos» (p. 68). Quiroz no lo dice de ningún comprador con esas palabras.
+- El cargo de virrey se pagaba a la Corona: «contrato privado con la Corona española» (p. 71). El de corregidor lo vendía la
+  Corona desde 1678 (p. 70); la p. 76 habla de corregidores «nombrados […] por el rey». **No se dice que el virrey vendiera
+  corregimientos:** eso lo denuncia Ulloa para Superunda y Amat (pp. 88-89), no para 1696. Sí había regalos a quien asignaba
+  interinos y vacantes (p. 71 y n. 28; p. 72).
+- «Esa plata tenía que subir, anotada en un libro»: los corregidores «reportaban oficialmente» y debían pagar a «las cajas
+  reales» (p. 68). La voz **no** dice «hasta el rey» porque en 1696 todavía había encomiendas (parte del tributo iba al
+  encomendero) [EXT, 2026-12-12: Revista de Indias (CSIC), orden de extinción de 1720; dia.upenn.edu, abolición final en
+  1718; Memoria Chilena, cédula de 1720 que manda el tributo a las cajas reales, para Chile]. No se cita en el short.
+- «Pero en el camino, alguien se quedaba con una parte»: p. 68 («se apropiaban de la diferencia»). Quién, lo dice el golpe.
+- Queda fuera de la voz, por no ser de 1696 ni de Cañete: el gravamen de los virreyes a los corregidores (p. 76, Machado de
+  Chaves, 1747) y los sobornos por cargos vacantes (p. 72, Ulloa y Juan).
 - **[VERIFICAR]:**
-- Ninguno.
+- Año exacto de la supresión de las encomiendas en el Perú (1718 o 1720). Fuera del guion: solo explica por qué la voz no dice
+  «hasta el rey».
 
 ## Tarjeta (Mairena; corregida y firmada por Dirección) · pendiente de Karma
 
@@ -93,3 +112,7 @@ V1: el gancho sobre Cañete y la escena sostenida en el libro del corregidor; vi
 - 2026-12-11 · Regla de Karma (mesa solo): gancho de Mairena con lugar y año; remate sobre Cañete (Mairena) en lugar de solo 1812; sale el reparto de la voz (Enseñar).
 - 2026-12-11 · Abre la serie y la tanda 1; muestra recomendada.
 - 2026-12-11 · **Puerta V1: pasa con cambios** (`../v1_puerta.md`). Se baja a 12 miniaturas (M1+M2, M7b dentro de M7, M11a+M11b). M7c se queda: la regla vuelve una vez, en valor medio y solo con el tramo de 1720 (excepción declarada por rigor sobre el árbitro). El contexto termina a los 14,14 s (excepción declarada; «adulto» es un reparo del Escribano). 1678 sale de la voz y queda en el rótulo de M6. M12 se queda con 3 rótulos. El rótulo de M3 es solo «el conde de Cañete» y vuelve igual a los 47,12 s. M9 se aclara a un gris de unos 150. M7b, con una figura adulta. Cambia la pregunta de transferencia. Sale la marca de la p. 103 del gancho alternativo.
+- 2026-12-12 · **Apertura V3** (pedido de Karma: el puente, el esquema completo, unos 25 s). Silla GUION + RIGOR:
+  `v3/guion_apertura.md` y `v3/voz_trabajo.txt`. El tramo nuevo dura unos 26 s (estimado, sin voz) y el short, unos 65 s:
+  pasa los 45–60 s de la biblia y el contexto termina a unos 19,5 s. Las dos excepciones las decide Dirección con Karma.
+  Pendiente: fe del Escribano y toma nueva.
