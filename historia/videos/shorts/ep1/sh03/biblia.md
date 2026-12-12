@@ -115,6 +115,14 @@ Sistema de la serie (`../mesa/solo_arbitraje.md` §1-2): la voz abre con lugar y
 - **Cambio:** el sillón y su precio arriba → el precio se reparte hacia abajo → la base cargada bajo el sillón vacío.
 - **Constantes y progresiones:** La masa pasa de arriba a abajo; la base, del 5 al 50 % del alto. Un eje vertical: arriba el cargo, abajo el tributo.
 - **Excepción:** La inversión de la masa.
+- **Excepciones de paleta** (§1.2 y §5 de `historia/CLAUDE.md`; declarada en la auditoría de color del 2026-12-12,
+  `v4/auditoria_color.md`):
+  - `paleta` · plano R5 de B5B6 (≈ 64–67 s de la V4) · **el aspa de la Cruz de Borgoña en la bandera de la nave.** Es el rojo
+    de una bandera real (pedido de Karma, 12-12), no el del corrector ni el de la culpa. Va contenida para no gastar el acento:
+    `#B8543E` (el rojo del canal con 35 % de ocre; croma OKLCH 0,135 contra 0,178 del rojo pleno) sobre la tela en `luz`
+    (antes un blanco `#FBF8F1` fuera de paleta). Aspa contra tela: 3,98:1 (antes 6,16:1, más que el golpe). Solo aparece ahí.
+- **Rojo pleno** (`TINTA.rojo`, corrector y culpa): solo en el golpe (B9B10, «diferencia… corregidor», 124–127 s) y en R7
+  («ningún robo»: el recuadro y el arco hacia el corregidor que sí cobró). Sobre tinta, siempre con orla de luz.
 - **Curva (0–100, a medir en V2):** gancho 50 · corregidor 45 · tributo 60 · doble cuenta 80 (golpe) · muerte en el viaje y 1812, 50 · imagen quieta 30 · sello 35. El golpe es el pico; el cierre queda quieto ≥ 1,5 s.
 
 ## Animación

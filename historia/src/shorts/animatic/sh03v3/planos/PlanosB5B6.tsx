@@ -150,15 +150,21 @@ const CRIOLLO_R5 = armar('comerciante', rigDe2('comerciante', 'quieto'), { ...OP
  * Karma 12-12: la bandera de la nave es la de la Monarquía Hispánica en el s. XVII, la Cruz de Borgoña: aspa roja de troncos
  * nudosos sobre blanco (bandera militar y naval; fuente y cautela en `biblia.md`, Registro 2026-12-12). Ondea hacia atrás (popa,
  * a la derecha: la nave navega hacia la izquierda), en lo alto del palo mayor, por encima de las velas, para que se lea a
- * 540 × 960 (≈ 85 × 59 px). El rojo aquí es la bandera, no el del corrector: excepción de paleta anotada en el informe.
+ * 540 × 960 (≈ 85 × 59 px). El rojo aquí es la bandera, no el del corrector: EXCEPCIÓN DE PALETA declarada en `biblia.md`
+ * (Estructura visual · Excepciones de paleta).
+ * Auditoría de color (`v4/auditoria_color.md` §H3): el aspa va en un rojo CONTENIDO (el rojo del canal con 35 % de ocre: croma
+ * OKLCH 0,135 contra 0,178) y la tela en la luz de la paleta (no un blanco aparte, que era lo más claro del short, Y 0,94). Así el
+ * rojo pleno sigue siendo del corrector y el primero que se ve a toda fuerza es el del golpe (124 s). El aspa contra la tela:
+ * 3,98:1 (medido; ≥ 3:1 de parte gráfica).
  */
+export const ROJO_BANDERA = '#B8543E';
 const BANDERA = { x0: 4, y0: -342, w: 130, h: 90 };
 /** un brazo del aspa: tronco con nudos (muñones cortados) alternados a cada lado */
 const TroncoNudoso: React.FC<{ a: [number, number]; b: [number, number] }> = ({ a, b }) => {
   const dx = b[0] - a[0], dy = b[1] - a[1];
   const L = Math.hypot(dx, dy), ang = (Math.atan2(dy, dx) * 180) / Math.PI;
   return (
-    <g transform={`translate(${a[0]} ${a[1]}) rotate(${ang.toFixed(2)})`} fill={TINTA.rojo}>
+    <g transform={`translate(${a[0]} ${a[1]}) rotate(${ang.toFixed(2)})`} fill={ROJO_BANDERA}>
       <rect x={-4} y={-8} width={L + 8} height={16} rx={3} />
       {[0.2, 0.38, 0.62, 0.8].map((u, i) => (
         <rect key={u} x={u * L - 5} y={i % 2 ? 4 : -15} width={10} height={11} rx={2} />
@@ -174,7 +180,7 @@ const Bandera: React.FC<{ ola: number }> = ({ ola }) => {
   return (
     <g>
       <defs><clipPath id="v3e-r5-bandera"><path d={d} /></clipPath></defs>
-      <path d={d} fill="#FBF8F1" />
+      <path d={d} fill={TINTA.luz} />
       <g clipPath="url(#v3e-r5-bandera)">
         <TroncoNudoso a={[x0 + 6, y0 + 6]} b={[x0 + w - 6, y0 + h - 6]} />
         <TroncoNudoso a={[x0 + 6, y0 + h - 6]} b={[x0 + w - 6, y0 + 6]} />
