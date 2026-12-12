@@ -92,6 +92,13 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
   o la voz lo cuenta con el libro o la pieza sale. El Escribano corrige las inferencias que el libro no afirma («desplazado», «por eso
   llegaba endeudado», «esos barcos», «el virrey puso») y los nombres («Ginovés» es apellido, no gentilicio). **[Gerson]** (Ep. 1 H4,
   I1, I6 y decisiones de la ronda I; Dirección §28.1 y §28.6.)
+- **G26. La chicha del guion vale también para los largos (Karma, 2026-12-12).** Lo aprendido al corregir sh03 es la esencia del
+  canal: anclar lugar y año; decir el puente (por qué alguien haría eso) en voz alta; explicar cada cargo y concepto en palabras
+  simples la primera vez; contar el esquema como cadena completa hasta dónde llega la plata; abrir una promesa antes de la
+  respuesta; exagerar el tono y nunca los datos, con lo deducido dicho como deducción; usar la palabra de la fuente aunque sea
+  dura; nombres y títulos exactos; un remate humano que dice con honestidad lo que no se sabe y cierra el anillo. Lista completa,
+  con el antes y el después: `videos/shorts/FLUJO_SHORTS.md`, «Regla de Karma: la chicha del guion y de la narración».
+  **[Karma]** (sh03 V1 → V3, `videos/shorts/ep1/sh03/v3/guion_apertura.md` §8 y `guion_resto.md` §9–12.)
 
 ## Voz
 
