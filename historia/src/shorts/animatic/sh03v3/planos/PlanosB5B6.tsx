@@ -6,7 +6,7 @@
  * Cuadros = round(s × 30) de `v3/voz/palabras.json`, corregidos con la onda donde whisper se corría (ver el guion de planos).
  */
 import { asienta, clamp, mix, tramo } from '../../../../direction/anim';
-import { Sfx } from '../../../../components/audio/Sfx';
+import { Sfx } from '../SfxV4'; // en segundos V3: suena en V4 (retiempo.ts)
 import { fuente } from '../../../../estilo/fuentes';
 import { TINTA } from '../../../tinta/estilo';
 import { FONDO3 } from '../Lima';

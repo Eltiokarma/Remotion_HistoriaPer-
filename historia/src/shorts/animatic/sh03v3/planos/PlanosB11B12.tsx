@@ -11,7 +11,8 @@
  */
 import { Audio, interpolate, Sequence, staticFile } from 'remotion';
 import { asienta, impacto, mix, tramo } from '../../../../direction/anim';
-import { Sfx } from '../../../../components/audio/Sfx';
+import { DURACION_V4, v3DeV4s, v4DeV3 } from '../retiempo';
+import { Sfx } from '../SfxV4'; // en segundos V3: suena en V4 (retiempo.ts)
 import { fuente } from '../../../../estilo/fuentes';
 import { TINTA } from '../../../tinta/estilo';
 import { FONDO3 } from '../Lima';
@@ -197,6 +198,8 @@ const R1: React.FC<{ f: number }> = ({ f }) => {
 
 /* ═════════════════════ R2 · «y luego, el de virrey» (el sillón apagado se enciende, rima con P3) ═════════════════════ */
 const S_R2 = { x: 540, y: 1500, s: 2.1 };
+/** V4: fin de «Perú» (150,48–150,98 s) en cuadros V3: el rótulo termina de escribirse con la palabra */
+const PERU_V4 = v3DeV4s(150.9);
 const R2: React.FC<{ f: number }> = ({ f }) => {
   const luz = tramo(f, BR.virrey, 10, 'natural');
   const cresta = { x: S_R2.x, y: S_R2.y - 556 * S_R2.s };
@@ -204,7 +207,8 @@ const R2: React.FC<{ f: number }> = ({ f }) => {
     <g>
       <Fondo><FondoSalon cx={S_R2.x} piso={S_R2.y} e={1.25} /></Fondo>
       <SillonConPrecio S={S_R2} luz={luz} />
-      <Rotulo3 id="v3e-r2-virrey" texto="virrey" x={S_R2.x - medidaRotulo('virrey').w / 2} y={216} ancla={{ x: cresta.x, y: cresta.y + 6 }} k={tramo(f, BR.virrey - 3, 10, 'ligero')} />
+      {/* V4: la voz dice «el de virrey del Perú» (Karma 12-12): el rótulo dice el cargo entero y se escribe de «virrey» a «Perú» */}
+      <Rotulo3 id="v3e-r2-virrey" texto="virrey del Perú" x={S_R2.x - medidaRotulo('virrey del Perú').w / 2} y={216} ancla={{ x: cresta.x, y: cresta.y + 6 }} k={tramo(f, BR.virrey - 3, PERU_V4 - (BR.virrey - 3), 'ligero')} />
     </g>
   );
 };
@@ -502,16 +506,21 @@ const CAMA = 'videos/001-el-hombre/musica/s06-puente.mp3';
 const TEMA = 'videos/001-el-hombre/musica/s07-tema.mp3';
 const db = (x: number) => Math.pow(10, x / 20);
 const TEMA_DESDE = Math.round(BR.pesos - 15.42 * FPS);
-const FIN = PLANOS1112.R10[1];
+/* V4 (retiempo.ts): la cama y el tema se programan en cuadros V3 y suenan en su cuadro V4; las curvas de volumen van en cuadros
+   V4. El tema entra y cadencia en el tramo de desfase constante (−3,180 s): su último ataque sigue cayendo en «pesos». */
+const CAMA_4 = v4DeV3(INICIO_B11B12);
+const TEMA_4 = v4DeV3(TEMA_DESDE);
+const FIN_VOZ_4 = v4DeV3(BR.finVoz);
+const FIN_4 = DURACION_V4;
 export const SonidoB11B12: React.FC = () => (
   <>
-    <Sequence from={INICIO_B11B12} durationInFrames={TEMA_DESDE + 60 - INICIO_B11B12} layout="none" name="música b11b12 · cama">
+    <Sequence from={CAMA_4} durationInFrames={TEMA_4 + 60 - CAMA_4} layout="none" name="música b11b12 · cama">
       <Audio src={staticFile(CAMA)} trimBefore={14}
-        volume={(f) => db(interpolate(f, [0, 18, TEMA_DESDE + 6 - INICIO_B11B12, TEMA_DESDE + 60 - INICIO_B11B12], [-60, -19.5, -19.5, -60], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }))} />
+        volume={(f) => db(interpolate(f, [0, 18, TEMA_4 + 6 - CAMA_4, TEMA_4 + 60 - CAMA_4], [-60, -19.5, -19.5, -60], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }))} />
     </Sequence>
-    <Sequence from={TEMA_DESDE} durationInFrames={FIN - TEMA_DESDE} layout="none" name="música b11b12 · tema">
+    <Sequence from={TEMA_4} durationInFrames={FIN_4 - TEMA_4} layout="none" name="música b11b12 · tema">
       <Audio src={staticFile(TEMA)}
-        volume={(f) => db(interpolate(f + TEMA_DESDE, [TEMA_DESDE, TEMA_DESDE + 24, BR.finVoz, BR.finVoz + 12, FIN - 12, FIN], [-40, -24, -24, -15, -15, -60], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }))} />
+        volume={(f) => db(interpolate(f + TEMA_4, [TEMA_4, TEMA_4 + 24, FIN_VOZ_4, FIN_VOZ_4 + 12, FIN_4 - 12, FIN_4], [-40, -24, -24, -15, -15, -60], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }))} />
     </Sequence>
     <Sfx nombre="higgsfield/33-hoja-a" en={(BR.titulo + CAE_TIT) / FPS} fps={FPS} volumen={0.16} dura={0.8} />
   </>

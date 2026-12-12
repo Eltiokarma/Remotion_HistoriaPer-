@@ -18,7 +18,7 @@ import { AnimaticShort } from './shorts/animatic/AnimaticShort';
 import { ANIMATICS } from './shorts/animatic/registro';
 import { duracionAnimatic } from './shorts/animatic/tipos';
 import { ArbolSh03 } from './shorts/animatic/sh03v3/ArbolSh03';
-import { DURACION as DURACION_SH03V3 } from './shorts/animatic/sh03v3/beats';
+import { DURACION_V4 as DURACION_SH03V4 } from './shorts/animatic/sh03v3/retiempo';
 
 /** Valida el JSON, mide la voz de cada escena y calcula la duración total. */
 const calcular: CalculateMetadataFunction<PropsVideo> = async ({ props }) => {
@@ -68,8 +68,8 @@ export const RemotionRoot: React.FC = () => (
         <Composition key={a.id} id={`animatic-${a.id}`} component={AnimaticShort} defaultProps={{ data: a }}
           durationInFrames={duracionAnimatic(a)} fps={a.fps} width={a.ancho} height={a.alto} />
       ))}
-      {/* animatic V3 de sh03: un solo lienzo, el árbol de tinta que se arma con la voz final (v3/plan_animacion_v3.md): 179,304 s */}
-      <Composition id="animatic-sh03-v3" component={ArbolSh03} durationInFrames={DURACION_SH03V3} fps={30} width={540} height={960} />
+      {/* animatic de sh03: el árbol de tinta de la V3 (v3/plan_animacion_v3.md) llevado a la voz V4 (v4/reajuste_v4.md): 176,144 s */}
+      <Composition id="animatic-sh03-v3" component={ArbolSh03} durationInFrames={DURACION_SH03V4} fps={30} width={540} height={960} />
       {/* hoja de estilo de tinta de la serie (Vuelta S): videos/shorts/ep1/S/README.md */}
       {([1, 2, 3] as const).map((h) => (
         <Still key={h} id={`hoja-tinta-${h}`} component={HojaEstilo} defaultProps={{ hoja: h }} width={1080} height={1920} />

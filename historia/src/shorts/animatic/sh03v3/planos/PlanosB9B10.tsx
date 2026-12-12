@@ -9,7 +9,8 @@ import { getInputProps } from 'remotion';
 import { getLength, getPointAtLength as gpal, getTangentAtLength as gtal } from '@remotion/paths';
 import { asienta, clamp, impacto, mix, tramo } from '../../../../direction/anim';
 import { azar } from '../../../../direction/azar';
-import { Sfx } from '../../../../components/audio/Sfx';
+import { v3DeV4s } from '../retiempo';
+import { Sfx } from '../SfxV4'; // en segundos V3: suena en V4 (retiempo.ts)
 import { fuente } from '../../../../estilo/fuentes';
 import { TINTA } from '../../../tinta/estilo';
 import { FONDO3 } from '../Lima';
@@ -382,7 +383,13 @@ const T6: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
-/* ═════════════════════ T7 · «¿Y el comerciante que compró el virreinato?» ═════════════════════ */
+/* ═════════════════════ T7 · V4: «¿Y qué pasó con él?» (V3: «¿Y el comerciante que compró el virreinato?») ═════════════════════ */
+/**
+ * V4 (Karma 12-12): la pregunta ya no nombra el virreinato, así que el sitial NO se enciende aquí (se enciende en R2, con «virrey»):
+ * el plano es el comerciante (él) junto al sitial apagado con su precio, y la etiqueta se mece en «pasó» (V4 135,20 s) en lugar de
+ * «compró». El cuadro V3 de la palabra nueva sale de `retiempo.ts`.
+ */
+const PASO_V4 = v3DeV4s(135.2);
 const S7 = { x: 790, y: 1560, s: 1.0 };
 const C7 = { x: 280, y: 640 + 92 * 1.45, s: 1.45 };
 const COM7 = armar('comerciante', rigDe2('comerciante', 'quieto'), { bolsa: { abre: 0, lleno: 0 } }, C7);
@@ -403,13 +410,11 @@ const EtiquetaPrecio: React.FC<{ giro: number }> = ({ giro }) => {
 };
 const T7: React.FC<{ f: number }> = ({ f }) => {
   const t = f / FPS;
-  const luz = tramo(f, BT.virreinato, 10, 'natural');
   return (
     <g>
       <Fondo><FondoSalon cx={S7.x} piso={S7.y} e={1.05} /></Fondo>
       <Obj fig={SITIAL_APAGADO} x={S7.x} y={S7.y} s={S7.s} />
-      <Obj fig={SITIAL_LUZ} x={S7.x} y={S7.y} s={S7.s} op={luz} />
-      <EtiquetaPrecio giro={-2 + asienta(t, BT.compro / FPS, 3, 8, 3.2)} />
+      <EtiquetaPrecio giro={-2 + asienta(t, PASO_V4 / FPS, 3, 8, 3.2)} />
       <Plana id="b910-t7-com" fig={COM7.fig} c={C7} />
     </g>
   );

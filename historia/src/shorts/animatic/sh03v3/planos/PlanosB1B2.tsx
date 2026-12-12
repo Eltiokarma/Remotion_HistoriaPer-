@@ -9,7 +9,7 @@
  */
 import { getInputProps } from 'remotion';
 import { asienta, clamp, impacto, mix, tramo } from '../../../../direction/anim';
-import { Sfx } from '../../../../components/audio/Sfx';
+import { Sfx } from '../SfxV4'; // en segundos V3: suena en V4 (retiempo.ts)
 import { fuente } from '../../../../estilo/fuentes';
 import { TINTA } from '../../../tinta/estilo';
 import { FlechaFlujo } from '../../../tinta/Flechas';

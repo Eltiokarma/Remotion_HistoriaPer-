@@ -1,6 +1,7 @@
-import { AbsoluteFill, Audio, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Audio, Img, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { asienta, clamp, impacto, mix, tramo } from '../../../direction/anim';
-import { Sfx } from '../../../components/audio/Sfx';
+import { Sfx } from './SfxV4';
+import { CORTE, v3DeV4, v4DeV3 } from './retiempo';
 import { PlanosB1B2, SonidoB1B2 } from './planos/PlanosB1B2';
 import { FIN_B2, FIN_B4, FIN_PLANOS } from './planos/tiempos';
 import { PlanosB3B4, SonidoB3B4 } from './planos/PlanosB3B4';
@@ -428,22 +429,57 @@ const capasFondo = (f: number, cam: { k: number; moviendo: boolean }) => {
 };
 
 /* ───────────── sonido ───────────── */
-const VOZ = 'shorts/ep1/sh03/animatic_v3/sh03_v3_voz.mp3';
+/** V4 (Karma 12-12): la voz de `videos/shorts/ep1/sh03/v4/voz/`, mono a 80 kb/s (1,76 MB; Remotion no sigue enlaces simbólicos) */
+const VOZ = 'shorts/ep1/sh03/animatic_v4/sh03_v4_voz.mp3';
 /** temp: 001/s05-aprender-a-medir (fa mayor, «calma, medida», −17,4 LUFS); la pista trae 0,45 s mudos al empezar */
 const MUSICA = 'videos/001-el-hombre/musica/s05-aprender-a-medir.mp3';
 const MUSICA_DESDE = 14;
 const BAJO_DB = -20.6;
 const PRESENTE_DB = -15.6;
+/**
+ * El nivel de la música temporal, en cuadros V4 (la pista corre a tiempo real desde el cuadro 0). Los puntos de V3 se llevan a V4
+ * con `retiempo.ts`; el respiro de V3 tras «una forma.» (714–772) ya no existe: sube en la pausa nueva de 1,0 s tras «España.»
+ * (V4 21,01–22,14 s, cuadros 631–664) y vuelve a bajar con «Debajo».
+ */
+const RESPIRO_ESPANA = { sube: Math.round(CORTE.v4Desde * FPS) + 2, baja: Math.round(CORTE.v4Hasta * FPS) - 6 };
+const MUSICA_PUNTOS: [number, number][] = [
+  [0, BAJO_DB], [v4DeV3(443), BAJO_DB], [v4DeV3(458), PRESENTE_DB], [v4DeV3(486), PRESENTE_DB], [v4DeV3(500), BAJO_DB],
+  [RESPIRO_ESPANA.sube, BAJO_DB], [RESPIRO_ESPANA.sube + 10, PRESENTE_DB], [RESPIRO_ESPANA.baja, PRESENTE_DB], [RESPIRO_ESPANA.baja + 12, BAJO_DB],
+  [v4DeV3(2560), BAJO_DB], [v4DeV3(2620), -60],
+];
 const nivelMusica = (f: number): number => {
-  const db = interpolate(f,
-    [0, 443, 458, 486, 500, 714, 726, 760, 772, 2560, 2620],
-    [BAJO_DB, BAJO_DB, PRESENTE_DB, PRESENTE_DB, BAJO_DB, BAJO_DB, PRESENTE_DB, PRESENTE_DB, BAJO_DB, BAJO_DB, -60],
-    { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  const db = interpolate(f, MUSICA_PUNTOS.map((p) => p[0]), MUSICA_PUNTOS.map((p) => p[1]), { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
   return Math.pow(10, db / 20);
 };
 
+/**
+ * EL HUECO DE MÚSICA (pendiente: Karma está eligiendo la pista). La temporal se acaba en V3 ≈ 87 s y la cama del cierre entra en
+ * V3 150 s. En cuadros V4 (calculados con `retiempo.ts`): la temporal baja de 2462 a 2522 (−60 dB desde 84,07 s) y la cama sube de
+ * 4384 a 4402 (146,13–146,73 s): el hueco sin música es 2522–4384 (62,1 s). `HUECO` va de 2462 a 4402 para cruzarse con las dos.
+ * Para que entre una pista basta poner su ruta (relativa a `public/`) en `pista`: se monta en ese tramo con fundidos de 18 cuadros
+ * (se cruza con la temporal y con la cama), a `db` bajo la voz. `trimBefore` en cuadros, por si la pista trae silencio al empezar.
+ */
+export const HUECO = {
+  desde: v4DeV3(2560),
+  hasta: v4DeV3(4500) + 18,
+  pista: null as string | null,
+  trimBefore: 0,
+  db: BAJO_DB,
+};
+const MusicaHueco: React.FC = () => {
+  if (!HUECO.pista) return null;
+  const dura = HUECO.hasta - HUECO.desde;
+  return (
+    <Sequence from={HUECO.desde} durationInFrames={dura} layout="none" name="música · hueco 84–147 s">
+      <Audio src={staticFile(HUECO.pista)} trimBefore={HUECO.trimBefore}
+        volume={(f) => Math.pow(10, interpolate(f, [0, 18, dura - 18, dura], [-60, HUECO.db, HUECO.db, -60], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) / 20)} />
+    </Sequence>
+  );
+};
+
 export const ArbolSh03: React.FC = () => {
-  const frame = useCurrentFrame();
+  // V4: TODO lo visual se dibuja en el cuadro V3 que corresponde a este cuadro de la voz V4 (retiempo.ts)
+  const frame = v3DeV4(useCurrentFrame());
   const { width, height } = useVideoConfig();
   const cam = camaraEn(frame, ENCUADRES, MOVIMIENTOS, 'E1');
   const iris = irisEn(frame);
@@ -526,6 +562,7 @@ export const ArbolSh03: React.FC = () => {
       <Img src={textura.grano(0)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: 0.05, mixBlendMode: 'multiply', pointerEvents: 'none' }} />
       <Audio src={staticFile(VOZ)} volume={1} />
       <Audio src={staticFile(MUSICA)} trimBefore={MUSICA_DESDE} volume={nivelMusica} />
+      <MusicaHueco />
       {/* A3 · tic del disco · A7 · bolsa sorda en «pesos» · B4–B5 · una chinche por ficha */}
       <Sfx nombre="tic" en={B.disco / FPS} fps={FPS} volumen={0.11} />
       {/* v3e · 0–30 s: golpe del precio, bolsa solo cuando se mueve llena, monedas, chinches (planos/PlanosB1B2.tsx) */}
