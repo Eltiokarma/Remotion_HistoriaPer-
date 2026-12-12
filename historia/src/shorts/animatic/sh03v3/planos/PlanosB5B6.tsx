@@ -12,7 +12,7 @@ import { TINTA } from '../../../tinta/estilo';
 import { FONDO3 } from '../Lima';
 import { armar, Plana, Rotulo3 } from '../elenco3';
 import type { Pt } from '../mundo3';
-import { filaTributarios, rigDe2, type Opciones2 } from '../personajes2/elenco';
+import { entrePoses2, filaTributarios, rigDe2, type Opciones2 } from '../personajes2/elenco';
 import { mano, SUELO, type P, type Rig } from '../personajes2/figura';
 import { bolsaObj, corona2 } from '../personajes2/objetos2';
 import { FiguraPlana } from '../personajes2/Personaje2';
@@ -69,6 +69,8 @@ const Colgada: React.FC<{ de: Pt; largo: number; s: number; giro: number; letras
 
 /* ═════════════════════ R1 · «Y el cargo de corregidor también se vendía.» ═════════════════════ */
 const C_R1 = { x: 470, y: 700, s: 1.62 };
+/** en «corregidor» (1820) levanta un poco la vara: el cargo es su poder (rima con Q2, sin golpe); vuelve antes de «vendía» */
+const rigR1 = (f: number): Rig => entrePoses2('corregidor', 'quieto', 'amenaza', 0.55 * tramo(f, 1818, 14, 'pesado') * (1 - tramo(f, 1846, 16, 'natural')));
 const CORR_R1 = armar('corregidor', rigDe2('corregidor', 'quieto'), {}, C_R1);
 const POMO_R1 = CORR_R1.anclas.vara;
 const GOLPE_R1 = BR.vendia1 + 13;
@@ -80,7 +82,7 @@ const R1: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo><FondoPueblo y0={0} alto={1920} pueblo={820} e={1.3} horizonte={1240} /></Fondo>
-      <Plana id="v3e-r1-corr" fig={CORR_R1.fig} c={C_R1} />
+      <Plana id="v3e-r1-corr" fig={armar('corregidor', rigR1(f), {}, C_R1).fig} c={C_R1} />
       {f >= BR.vendia1 ? <Colgada de={POMO_R1} largo={520} s={0.5} giro={giro} texto={false} cae={(1 - kCae) * 900} /> : null}
     </g>
   );
@@ -99,7 +101,7 @@ const R2: React.FC<{ f: number }> = ({ f }) => {
       {/* el palo de la vara y su pomo: el cargo es del corregidor */}
       <line x1={POMO_R2.x} y1={POMO_R2.y + 30} x2={POMO_R2.x - 30} y2={2000} stroke={TINTA.tinta} strokeWidth={46} strokeLinecap="round" />
       <circle cx={POMO_R2.x} cy={POMO_R2.y} r={44} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={8} />
-      <Colgada de={{ x: POMO_R2.x + 10, y: POMO_R2.y + 30 }} largo={420} s={1.15} giro={giro} letras={letras} />
+      <Colgada de={{ x: POMO_R2.x + 10, y: POMO_R2.y + 30 }} largo={420} s={1.0} giro={giro} letras={letras} />
     </g>
   );
 };
@@ -241,7 +243,7 @@ const NIVEL9 = 742;
 const C9C = { x: 230, y: 400, s: 0.78 };
 const CORR9 = armar('corregidor', rigDe2('corregidor', 'cobra'), {}, C9C);
 const PALMA9 = CORR9.anclas.palmaD;
-const lugar9 = (k: number) => ({ x: 980 - 76 * k, pie: 1700 - 44 * k, s: 0.74 - 0.02 * k });
+const lugar9 = (k: number) => ({ x: 930 - 74 * k, pie: 1700 - 44 * k, s: 0.74 - 0.02 * k });
 const FILA9 = filaTributarios(7, 1696, 'fila');
 type Fig9 = { a: ReturnType<typeof armar>; c: { x: number; y: number; s: number }; exento: boolean };
 const EXENTOS: { tipo: 'muchacho' | 'anciano' | 'muleta' | 'cacique'; esc: number }[] = [
