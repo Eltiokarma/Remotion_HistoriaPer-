@@ -59,9 +59,10 @@ PZ = {
     'funcionario': CX + 'figuras/v7/funcionario-aprueba/funcionario-aprueba-01.png',
     'intermediario': CX + 'figuras/v7/intermediario-tramite/intermediario-tramite-01.png',
     'pala': E3 + 'chatgpt-v4/ciclos/chincha-pala/01-reposo.png',
+    'embarque': E3 + 'chatgpt-v4/ciclos/chincha-embarque/01-sostiene.png',
 }
 # Piezas que existen pero llevan reserva o se rehacen (imagen.md de V0b): se dibujan con una marca en la esquina.
-RESERVA = {'elias': 'REHACER: BANDA', 'mendiburu': 'HACIA 1879', 'llave': 'VER CORONA', 'pala': 'RESERVA'}
+RESERVA = {'elias': 'REHACER: BANDA', 'mendiburu': 'HACIA 1879', 'llave': 'VER CORONA', 'pala': 'RESERVA', 'embarque': 'RESERVA'}
 
 # ------------------------------------------------------------------------------------------------------------------
 # Composición por párrafo. Elementos (espacio 1920 × 1080):
@@ -118,7 +119,7 @@ p(2, 3, 'chincha', 'C', 'El reclamo gastado no vale nada hasta que aparece el ma
 p(2, 4, 'chincha', 'B', 'Palas y cargas en las islas: muchos brazos, libres y forzados, sin un rótulo sobre ninguna figura.',
   'brazos', 'cargar', [
     ('i', 'pala', 640, 640, 460, {}), ('i', 'chino', 960, 620, 520, {}),
-    ('b', 'embarque (R2: chincha-embarque)', 1140, 420, 1700, 820, 'barco')])
+    ('i', 'embarque', 1280, 600, 500, {})])
 p(2, 5, 'corcho', 'C', 'Junto al saco de guano, los folios de reclamo pasan de gris a ocre, uno por uno: el guano les puso precio.',
   'folios', 'valer', [
     ('i', 'saco', 400, 620, 520, {}),
@@ -710,7 +711,8 @@ def main():
     for pp in pars:
         c = P[(pp['esc'], pp['p'])]; reales, boc, motor = piezas_de(c)
         datos.append(dict(pp, af=c['af'], sust=c['sust'], verbo=c['verbo'], esquema=c['esq'], fondo=c['fondo'],
-                          piezas=[(r, PZ[r], RESERVA.get(r)) for r in reales], bocetos=boc, motor=motor))
+                          piezas=[(r, PZ[r], RESERVA.get(r)) for r in reales], bocetos=boc, motor=motor,
+                          fondo_ruta=PZ.get(c['fondo'])))
     json.dump(datos, open(os.path.join(AQUI, 'tira.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('párrafos', len(pars), 'total', mmss(sum(x['seg'] for x in pars)), 'boceto', sum(1 for x in datos if x['bocetos']))
 

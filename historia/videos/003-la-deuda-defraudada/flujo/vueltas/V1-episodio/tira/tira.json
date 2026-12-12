@@ -36,7 +36,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 1,
@@ -60,7 +61,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 1
+  "motor": 1,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 1,
@@ -84,7 +86,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 1,
@@ -123,7 +126,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 1,
@@ -147,7 +151,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 1
+  "motor": 1,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 1,
@@ -173,7 +178,8 @@
   "bocetos": [
    "libro de cuentas (lote C)"
   ],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 2,
@@ -197,7 +203,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 1
+  "motor": 1,
+  "fondo_ruta": "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-mesa-expediente.jpg"
  },
  {
   "esc": 2,
@@ -226,7 +233,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-mesa-expediente.jpg"
  },
  {
   "esc": 2,
@@ -250,7 +258,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 1
+  "motor": 1,
+  "fondo_ruta": "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-chincha-limpio.jpg"
  },
  {
   "esc": 2,
@@ -276,12 +285,16 @@
     "chino",
     "public/compartido/imagenes/expediente/figuras/v7/chino-carga/chino-carga-01.png",
     null
+   ],
+   [
+    "embarque",
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt-v4/ciclos/chincha-embarque/01-sostiene.png",
+    "RESERVA"
    ]
   ],
-  "bocetos": [
-   "embarque (R2: chincha-embarque)"
-  ],
-  "motor": 0
+  "bocetos": [],
+  "motor": 0,
+  "fondo_ruta": "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-chincha-limpio.jpg"
  },
  {
   "esc": 2,
@@ -310,7 +323,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 2,
@@ -344,7 +358,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 2,
@@ -373,7 +388,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 1
+  "motor": 1,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 2,
@@ -412,7 +428,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 2,
@@ -441,7 +458,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 3,
@@ -459,7 +477,8 @@
   "fondo": "papel",
   "piezas": [],
   "bocetos": [],
-  "motor": 7
+  "motor": 7,
+  "fondo_ruta": null
  },
  {
   "esc": 3,
@@ -488,7 +507,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 3,
@@ -532,7 +552,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 4
+  "motor": 4,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 3,
@@ -556,7 +577,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 1
+  "motor": 1,
+  "fondo_ruta": null
  },
  {
   "esc": 3,
@@ -605,7 +627,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 4,
@@ -634,7 +657,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 4,
@@ -658,7 +682,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": null
  },
  {
   "esc": 4,
@@ -682,7 +707,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 4,
@@ -706,7 +732,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 4,
@@ -735,7 +762,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 4,
@@ -764,7 +792,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 0
+  "motor": 0,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 4,
@@ -798,7 +827,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 4,
@@ -827,7 +857,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 1
+  "motor": 1,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 5,
@@ -856,7 +887,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 5,
@@ -885,7 +917,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 5,
@@ -909,7 +942,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 5,
@@ -933,7 +967,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 1
+  "motor": 1,
+  "fondo_ruta": null
  },
  {
   "esc": 5,
@@ -957,7 +992,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 1
+  "motor": 1,
+  "fondo_ruta": null
  },
  {
   "esc": 6,
@@ -986,7 +1022,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 6,
@@ -1015,7 +1052,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 6,
@@ -1033,7 +1071,8 @@
   "fondo": "papel",
   "piezas": [],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": null
  },
  {
   "esc": 6,
@@ -1057,7 +1096,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": null
  },
  {
   "esc": 6,
@@ -1091,7 +1131,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 6,
@@ -1122,7 +1163,8 @@
   "bocetos": [
    "postal del Támesis (lote B)"
   ],
-  "motor": 1
+  "motor": 1,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 7,
@@ -1156,7 +1198,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 7,
@@ -1185,7 +1228,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 4
+  "motor": 4,
+  "fondo_ruta": "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-mapa-ruta-1825.jpg"
  },
  {
   "esc": 7,
@@ -1214,7 +1258,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-mapa-ruta-1825.jpg"
  },
  {
   "esc": 8,
@@ -1246,7 +1291,8 @@
    "balanza (lote A)",
    "balanza (lote A)"
   ],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-mesa-expediente.jpg"
  },
  {
   "esc": 8,
@@ -1280,7 +1326,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 4
+  "motor": 4,
+  "fondo_ruta": "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-mesa-expediente.jpg"
  },
  {
   "esc": 9,
@@ -1314,7 +1361,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-mesa-expediente.jpg"
  },
  {
   "esc": 9,
@@ -1348,7 +1396,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 4
+  "motor": 4,
+  "fondo_ruta": "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-mesa-expediente.jpg"
  },
  {
   "esc": 9,
@@ -1382,7 +1431,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-mesa-expediente.jpg"
  },
  {
   "esc": 10,
@@ -1411,7 +1461,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 10,
@@ -1435,7 +1486,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 10,
@@ -1464,7 +1516,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 10,
@@ -1490,7 +1543,8 @@
   "bocetos": [
    "libro de cuentas (lote C)"
   ],
-  "motor": 1
+  "motor": 1,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 11,
@@ -1524,7 +1578,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 11,
@@ -1553,7 +1608,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 11,
@@ -1582,7 +1638,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 1
+  "motor": 1,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 12,
@@ -1608,7 +1665,8 @@
   "bocetos": [
    "libro de cuentas, plano cercano (lote C)"
   ],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-mesa-expediente.jpg"
  },
  {
   "esc": 12,
@@ -1635,7 +1693,8 @@
    "libro de cuentas (lote C)",
    "vale de manumisión (lote C)"
   ],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-mesa-expediente.jpg"
  },
  {
   "esc": 12,
@@ -1666,7 +1725,8 @@
   "bocetos": [
    "libro de cuentas cerrado (lote C)"
   ],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-mesa-expediente.jpg"
  },
  {
   "esc": 13,
@@ -1700,7 +1760,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 13,
@@ -1739,7 +1800,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 14,
@@ -1778,7 +1840,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-mesa-expediente.jpg"
  },
  {
   "esc": 14,
@@ -1804,7 +1867,8 @@
   "bocetos": [
    "barcos de guerra 1857 (lote B)"
   ],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-chincha-plano.jpg"
  },
  {
   "esc": 14,
@@ -1828,7 +1892,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 1
+  "motor": 1,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 14,
@@ -1857,7 +1922,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 14,
@@ -1898,7 +1964,8 @@
   "bocetos": [
    "barcos (lote B)"
   ],
-  "motor": 1
+  "motor": 1,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 15,
@@ -1922,7 +1989,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 15,
@@ -1946,7 +2014,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 3
+  "motor": 3,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 15,
@@ -1970,7 +2039,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 2
+  "motor": 2,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 15,
@@ -1999,7 +2069,8 @@
    ]
   ],
   "bocetos": [],
-  "motor": 4
+  "motor": 4,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  },
  {
   "esc": 15,
@@ -2023,6 +2094,7 @@
    ]
   ],
   "bocetos": [],
-  "motor": 1
+  "motor": 1,
+  "fondo_ruta": "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg"
  }
 ]
