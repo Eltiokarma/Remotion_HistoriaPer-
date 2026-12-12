@@ -1,0 +1,535 @@
+/**
+ * sh03 v3 · personajes2: el ELENCO en el estilo aprobado (silla DIBUJO, 2026-12-12). Quién lleva qué, sus poses y los objetos que
+ * van en la mano (bolsa, vara, pila de monedas, bastón, muleta, espada, breviario). El núcleo (rig, manos, cabezas, sombreros,
+ * chullo) está en `figura.ts`; los objetos sueltos (sitial, corona, libro, padrón), en `objetos2.ts`.
+ *
+ * Medio cuerpo es la base (la ropa sigue hasta y = 900 y la corta el cuadro). `entero` agrega piernas y pies sobre `SUELO`: la
+ * fila de tributarios y exentos y el corregidor que golpea el suelo con la vara.
+ */
+import {
+  ang, brazoFK, cap, cara, CADERA, CENTRO_CABEZA, chullo, circulo, conExtremos, desde, elipse, esq, forma, girar, linea, mano,
+  mapa, mapaPiezas, mezcla, mezclaRig, orejaEncima, orejas, pelo, pol, punto, reloj, sombrero, suma, SUELO,
+  type Brazo, type Cara, type Figura2, type Linea, type P, type Pelo, type Pieza, type Rig, type Seg, type Sombrero, type TipoMano,
+  type Valor, type Vista, cabezaNodos,
+} from './figura';
+
+export type Tipo2 =
+  | 'comerciante' | 'corregidor' | 'funcionario' | 'castelfuerte' | 'cura'
+  | 'tributario' | 'muchacho' | 'anciano' | 'muleta' | 'cacique';
+
+export type Opciones2 = {
+  /** la bolsa del comerciante o la talega del funcionario. `abre`: 0 cerrada → 1 abierta con monedas; 'modo' = la sigue al rig */
+  bolsa?: { abre?: number | 'modo'; lleno?: number; brillo?: boolean };
+  /** tributario: monedas en el cuenco de las manos */
+  monedas?: number;
+  /** de cuerpo entero, sobre el suelo */
+  entero?: boolean;
+  /** el cura sostiene el breviario */
+  libro?: boolean;
+};
+
+type Cuello = 'golilla' | 'corbatin' | 'alzacuello' | 'ninguno';
+type Conf = {
+  cuerpo: Valor; ancho: number; manga: Valor; desnudo: boolean;
+  pelo: Pelo; sombrero: Sombrero; cuello: Cuello;
+  botones: 'centro' | 'pocos' | 'sotana' | 'casaca' | 'ninguno';
+  capa?: boolean; yacolla?: boolean; chuspa?: boolean; tocapu?: boolean; bigote?: boolean; arrugas?: boolean;
+  /** de cuerpo entero: dónde termina la ropa, valor de las piernas y calzado */
+  hem: number; vuelo: number; pierna: Valor; pie: 'zapato' | 'ojota' | 'bota';
+  vista: Vista;
+};
+
+/**
+ * Vestuario de cada uno. Por qué cada rasgo y su certeza: README § Rasgos de época. Valor de la masa: el poder en tinta
+ * (corregidor, con capa, la masa más ancha), el comerciante en LUZ (paga, no manda), los andinos en luz (la yacolla también, con listas en tinta).
+ */
+export const CONF: Record<Tipo2, Conf> = {
+  comerciante: { cuerpo: 'luz', ancho: 1, manga: 'luz', desnudo: false, pelo: 'melena', sombrero: 'copa', cuello: 'golilla', botones: 'centro', hem: 360, vuelo: 6, pierna: 'tinta', pie: 'zapato', vista: 'tres' },
+  corregidor: { cuerpo: 'tinta', ancho: 0.98, manga: 'tinta', desnudo: false, pelo: 'melena', sombrero: 'alaAncha', cuello: 'golilla', botones: 'pocos', capa: true, bigote: true, hem: 520, vuelo: 10, pierna: 'tinta', pie: 'zapato', vista: 'tres' },
+  funcionario: { cuerpo: 'tinta', ancho: 0.86, manga: 'tinta', desnudo: false, pelo: 'corto', sombrero: 'chambergo', cuello: 'golilla', botones: 'pocos', hem: 350, vuelo: 4, pierna: 'luz', pie: 'zapato', vista: 'tres' },
+  castelfuerte: { cuerpo: 'tinta', ancho: 1, manga: 'tinta', desnudo: false, pelo: 'peluca', sombrero: 'tricornio', cuello: 'corbatin', botones: 'casaca', hem: 440, vuelo: 18, pierna: 'luz', pie: 'bota', vista: 'tres' },
+  cura: { cuerpo: 'tinta', ancho: 0.96, manga: 'tinta', desnudo: false, pelo: 'liso', sombrero: 'bonete', cuello: 'alzacuello', botones: 'sotana', hem: 566, vuelo: 14, pierna: 'tinta', pie: 'zapato', vista: 'tres' },
+  tributario: { cuerpo: 'luz', ancho: 0.96, manga: 'luz', desnudo: true, pelo: 'ninguno', sombrero: 'chullo', cuello: 'ninguno', botones: 'ninguno', yacolla: true, chuspa: true, hem: 410, vuelo: 8, pierna: 'luz', pie: 'ojota', vista: 'tres' },
+  muchacho: { cuerpo: 'luz', ancho: 0.9, manga: 'luz', desnudo: true, pelo: 'corto', sombrero: 'ninguno', cuello: 'ninguno', botones: 'ninguno', hem: 410, vuelo: 6, pierna: 'luz', pie: 'ojota', vista: 'frente' },
+  anciano: { cuerpo: 'luz', ancho: 0.94, manga: 'luz', desnudo: true, pelo: 'canas', sombrero: 'ninguno', cuello: 'ninguno', botones: 'ninguno', yacolla: true, arrugas: true, hem: 410, vuelo: 8, pierna: 'luz', pie: 'ojota', vista: 'frente' },
+  muleta: { cuerpo: 'luz', ancho: 0.96, manga: 'luz', desnudo: true, pelo: 'ninguno', sombrero: 'chullo', cuello: 'ninguno', botones: 'ninguno', yacolla: true, hem: 410, vuelo: 8, pierna: 'luz', pie: 'ojota', vista: 'frente' },
+  cacique: { cuerpo: 'luz', ancho: 0.98, manga: 'luz', desnudo: true, pelo: 'corto', sombrero: 'ninguno', cuello: 'ninguno', botones: 'ninguno', tocapu: true, hem: 410, vuelo: 8, pierna: 'luz', pie: 'ojota', vista: 'frente' },
+};
+
+/* ───────────────────────── objetos en la mano ───────────────────────── */
+
+const num = (a: number, b: number, k: number) => a + (b - a) * k;
+const lerpP = (a: P, b: P, k: number): P => [num(a[0], b[0], k), num(a[1], b[1], k)];
+const sm = (x: number) => { const t = Math.max(0, Math.min(1, x)); return t * t * (3 - 2 * t); };
+
+/** Nodos de la bolsa, con el ORIGEN EN EL FONDO. Misma cantidad y orden en cerrada y abierta: se mezclan sin saltar. */
+const BOLSA_CERRADA: P[] = [[-9, -134], [-3, -138], [3, -138], [9, -134], [12, -112], [38, -84], [56, -46], [52, -12], [24, 2], [-20, 2], [-52, -12], [-58, -48], [-40, -84], [-12, -112]];
+const BOLSA_ABIERTA: P[] = [[-32, -140], [-10, -132], [10, -132], [32, -140], [22, -104], [48, -76], [64, -34], [56, -6], [20, 4], [-20, 4], [-56, -6], [-64, -34], [-48, -76], [-22, -104]];
+
+/**
+ * Bolsa de monedas. `abre` 0 → 1: el cuello se abre y las monedas suben (el brillo, solo abierta del todo). `lleno` 1 → 0: se
+ * desinfla (después de pagar). `o` = el fondo de la bolsa.
+ */
+export const bolsaPiezas = (o: P, abre: number, lleno = 1, brillo = false, nombre = 'bolsa'): { atras: Pieza[]; cuerpo: Pieza[]; lineas: Linea[] } => {
+  const ky = 0.6 + 0.4 * lleno, kx = 1 + 0.1 * (1 - lleno);
+  const R = (ps: P[]): P[] => ps.map(([x, y]) => suma(o, [x * kx, y * ky]));
+  const nodos = BOLSA_CERRADA.map((p, i) => lerpP(p, BOLSA_ABIERTA[i], abre));
+  const yc = num(-116, -106, abre), w = num(13, 23, abre);
+  const s = sm((abre - 0.45) / 0.55);
+  const mon: P[] = [[-20, -150], [4, -160], [24, -146]];
+  const atras: Pieza[] = s > 0.01 ? mon.map((m, i) => {
+    const c = suma(o, [m[0] * s, (-132 + (m[1] + 132) * s) * ky]);
+    return { nombre: `${nombre}-moneda${i}`, valor: 'luz' as Valor, formas: [conExtremos(elipse(c, 15 * s, 15 * s))], lineas: [{ segs: conExtremos(elipse(c, 8 * s, 8 * s)), cerrado: true, ancho: 0.7 }] };
+  }) : [];
+  const arrugas = lleno < 0.6 ? [linea(R([[-30, -40], [-10, -30], [12, -42]]), { ancho: 0.7 }), linea(R([[-20, -70], [4, -62]]), { ancho: 0.7 })] : [];
+  const cuerpo: Pieza[] = [
+    { nombre, valor: 'luz', formas: [forma(R(nodos))],
+      lineas: [linea(R([[-10, -78], [-20, -48], [-16, -18]]), { ancho: 0.7 }), linea(R([[22, -72], [30, -40]]), { ancho: 0.7 }), ...arrugas] },
+    { nombre: `${nombre}-cordon`, valor: 'tinta', formas: [forma(R([[-w - 2, yc - 4], [0, yc - 1], [w + 2, yc - 4], [w + 3, yc + 6], [0, yc + 9], [-w - 3, yc + 6]]))] },
+  ];
+  const lineas: Linea[] = [];
+  if (brillo && abre > 0.95) {
+    const c = suma(o, [2, -156 * ky]);
+    [-135, -95, -55].forEach((g) => lineas.push(linea([pol(c, 34, g), pol(c, 54, g)], { ancho: 1.1 })));
+    [-165, -20].forEach((g) => lineas.push(linea([pol(c, 40, g), pol(c, 50, g)], { ancho: 1.1 })));
+  }
+  return { atras, cuerpo, lineas };
+};
+
+/** Palo con pomo (vara de justicia, vara de mando, la vara corta del funcionario) que pasa por el puño `F`. */
+const palo = (nombre: string, F: P, arriba: number, abajo: number, giro: number, pomo: number, r = 6.5): { piezas: Pieza[]; punta: P; tope: P } => {
+  const a = girar(suma(F, [0, -arriba]), F, giro), b = girar(suma(F, [0, abajo]), F, giro);
+  const tope = girar(suma(F, [0, -arriba - pomo * 0.9]), F, giro);
+  return {
+    piezas: [
+      { nombre, valor: 'tinta', formas: [cap(a, r, b, r)], halo: true },
+      { nombre: `${nombre}-pomo`, valor: 'luz', formas: [conExtremos(elipse(tope, pomo, pomo * 1.1, giro))],
+        lineas: [linea([girar(suma(a, [-pomo * 0.9, 12 - pomo * 0.9]), a, giro), girar(suma(a, [pomo * 0.9, 12 - pomo * 0.9]), a, giro)], { ancho: 0.8 })] },
+    ],
+    punta: b, tope,
+  };
+};
+
+/** Monedas apiladas en el cuenco (de canto: elipses). */
+const pila = (base: P, n: number): Pieza[] => Array.from({ length: n }, (_, i) => ({
+  nombre: `pila${i}`, valor: 'luz' as Valor, formas: [conExtremos(elipse(suma(base, [i % 2 ? 3 : -2, -i * 11]), 27, 9))],
+}));
+
+/* ───────────────────────── cuerpo ───────────────────────── */
+
+/** Tronco con la ropa. `hem` > 600: medio cuerpo (la ropa sigue y la corta el cuadro). */
+const torso = (ancho: number, h: number, hem = 900, vuelo = 0): Seg[] => {
+  const x = (v: number) => v * ancho;
+  const izq: (P | ReturnType<typeof esq>)[] = hem > 600
+    ? [[x(-100), 110], [x(-88), 250], [x(-94), 380], [x(-98), 600], esq([x(-100), 900])]
+    : [[x(-100), 110], [x(-88), 250], [x(-90) - vuelo * 0.4, (250 + hem) / 2 + 20], esq([x(-94) - vuelo, hem])];
+  const espejo = (n: P | ReturnType<typeof esq>) => (Array.isArray(n) ? [-n[0], n[1]] as P : esq([-n.p[0], n.p[1]]));
+  return forma([[x(-24), -6], [x(-66), 10 + h], [x(-94), 30 + h], ...izq, ...[...izq].reverse().map(espejo), [x(94), 30 + h], [x(66), 10 + h], [x(24), -6], [0, -8]]);
+};
+
+/** Piernas y pies (cuerpo entero, vista de frente o tres cuartos). `rodilla` levanta la pierna izquierda (I). */
+const piernas = (c: Conf, rodilla: number): Pieza[] => {
+  const out: Pieza[] = [];
+  ([-1, 1] as const).forEach((s) => {
+    const k = s < 0 ? rodilla : 0;
+    const H: P = [s * 36, CADERA], K: P = lerpP([s * 34, 446], [s * 30, 420], k), A: P = lerpP([s * 31, SUELO - 28], [s * 20, SUELO - 96], k);
+    out.push({ nombre: `pierna${s}`, valor: c.pierna, formas: [cap(H, 24, K, 19), cap(K, 19, A, 14)] });
+    const pz: P = suma(A, [s * 8, 18]);
+    if (c.pie === 'ojota') {
+      out.push({ nombre: `pie${s}`, valor: 'luz', formas: [forma([suma(A, [-14, 2]), suma(A, [14, 2]), suma(pz, [s * 14 + 6, 2]), suma(pz, [0, 9]), suma(pz, [-s * 14 - 6, 4])])],
+        lineas: [linea([suma(A, [-12, 10]), suma(pz, [0, -3]), suma(A, [12, 10])], { ancho: 0.9 })] });
+      out.push({ nombre: `suela${s}`, valor: 'tinta', formas: [forma([suma(pz, [-22, 6]), suma(pz, [24, 6]), suma(pz, [22, 13]), suma(pz, [-20, 13])])] });
+    } else {
+      const alto = c.pie === 'bota' ? 46 : 0;
+      out.push({ nombre: `pie${s}`, valor: 'tinta', formas: [forma([suma(A, [-15, -alto]), suma(A, [15, -alto]), suma(A, [16, 4]), suma(pz, [s * 16 + 6, 6]), suma(pz, [0, 13]), suma(pz, [-s * 16 - 4, 8])])] });
+    }
+  });
+  return out;
+};
+
+/* ───────────────────────── la figura ───────────────────────── */
+
+/**
+ * Arma la figura con su pose. Orden de pintura = orden de la lista: piernas → pelo de atrás y orejera lejana → cuello → ropa →
+ * brazo de atrás → manta y chuspa → cuello de la ropa → orejas, cabeza, cara, pelo, sombrero → brazos y manos de adelante →
+ * objetos (el pulgar siempre encima del objeto que sostiene).
+ */
+export const figura2 = (tipo: Tipo2, r: Rig, o: Opciones2 = {}): Figura2 => {
+  const c = CONF[tipo];
+  const entero = !!o.entero;
+  const vista: Vista = r.vista ?? c.vista;
+  const piezas: Pieza[] = [];
+  const anclas: Record<string, P> = {};
+  const hy = r.hombros;
+  const SD: P = [86, 22 + hy], SI: P = [-86, 22 + hy];
+  const H0 = CENTRO_CABEZA[vista];
+  const giroCab = (p: P): P => girar(suma(p, [0, r.baja]), [0, -26], r.cabeza);
+  const enCab = (ps: Pieza[]): Pieza[] => mapaPiezas(ps, giroCab);
+  const bD = brazoFK(SD, r.D), bI = brazoFK(SI, r.I);
+  const d = c.desnudo;
+  const hem = entero ? c.hem : 900;
+
+  const brazo = (lado: 'D' | 'I', b: ReturnType<typeof brazoFK>, partes: 'todo' | 'arriba' | 'abajo' = 'todo'): Pieza[] => {
+    const v: Valor = d ? 'luz' : c.manga;
+    const out: Pieza[] = [];
+    const formas: Seg[][] = [];
+    if (partes !== 'abajo') formas.push(cap(b.S, d ? 21 : 27, b.E, d ? 18 : 23));
+    if (partes !== 'arriba') formas.push(cap(b.E, d ? 18 : 23, b.W, d ? 14 : 18));
+    out.push({ nombre: `brazo${lado}-${partes}`, valor: v, formas });
+    if (!d && partes !== 'arriba') {
+      // puño de la camisa: separa la manga de la mano (claro sobre manga oscura, tinta sobre manga clara)
+      const dir = ang(b.E, b.W);
+      const ancho = c.botones === 'casaca' ? 1.35 : 1; // la vuelta grande de la casaca
+      out.push({ nombre: `puño${lado}`, valor: c.manga === 'tinta' ? 'luz' : 'tinta', formas: [cap(pol(b.W, -10 * ancho, dir), 19 * ancho, pol(b.W, 4, dir), 17 * ancho)] });
+    }
+    return out;
+  };
+  /** La mano: sin el pulgar y el pulgar aparte. Durante el cruce, las dos manos, cada una con su opacidad. */
+  const manoDe = (lado: 'D' | 'I', b: ReturnType<typeof brazoFK>, br: Brazo): { sin: Pieza[]; pulgar: Pieza[] } => {
+    const dir = ang(b.E, b.W);
+    const off = d ? 0 : 6;
+    anclas[`mano${lado}`] = pol(b.W, 30, dir + br.mano);
+    anclas[`palma${lado}`] = pol(b.W, off + 22, dir + br.mano);
+    anclas[`puño${lado}`] = pol(b.W, off + 24, dir + br.mano);
+    const una = (t: TipoMano, op?: number) => {
+      const ps = mano(`mano${lado}${op !== undefined ? t : ''}`, pol(b.W, off, dir), dir + br.mano, lado === 'D' ? -1 : 1, t).map((p) => (op !== undefined ? { ...p, opacidad: op } : p));
+      return { sin: ps.slice(0, -1), pulgar: ps.slice(-1) };
+    };
+    if (br.tipo2 && br.cruce !== undefined) {
+      const a = una(br.tipo, 1 - br.cruce), z = una(br.tipo2, br.cruce);
+      return { sin: [...a.sin, ...z.sin], pulgar: [...a.pulgar, ...z.pulgar] };
+    }
+    return una(br.tipo);
+  };
+  const todo = (m: { sin: Pieza[]; pulgar: Pieza[] }) => [...m.sin, ...m.pulgar];
+
+  // ── piernas (detrás de todo)
+  const piernasP = entero ? piernas(c, r.rodilla ?? 0) : [];
+  const cuerpo: Pieza[] = [];
+
+  // ── pelo de atrás, orejera lejana del chullo
+  const pel = pelo(H0, c.pelo, vista);
+  const chu = c.sombrero === 'chullo' ? chullo(H0, vista, r.vaiven ?? 0) : null;
+  if (pel.atras.length) cuerpo.push(...enCab([{ nombre: 'pelo-atras', valor: pel.valor, formas: [pel.atras] }]));
+  if (chu) cuerpo.push(...enCab(chu.atras));
+  cuerpo.push({ nombre: 'cuello', valor: 'luz', formas: [cap([2, -44], 20, [0, 2], 21)] });
+
+  // ── la ropa
+  const ropa: Pieza = { nombre: 'ropa', valor: c.cuerpo, formas: [torso(c.ancho, hy, hem, c.vuelo)], lineas: [] };
+  const bot: Valor = c.cuerpo === 'tinta' ? 'luz' : 'tinta';
+  const yMax = Math.min(hem - 20, 880);
+  if (c.botones === 'centro') {
+    ropa.lineas!.push(...[46, 92, 138, 184, 230, 276, 322].filter((y) => y < yMax).map((y) => punto([6, y], 4.2, bot)), linea([[-2, 20], [0, 200], [-2, Math.min(hem, 880)]], { color: bot, ancho: 0.8 }));
+  } else if (c.botones === 'pocos') {
+    ropa.lineas!.push(...[60, 104, 148, 192].map((y) => punto([4, y], 4, bot)));
+  } else if (c.botones === 'sotana') {
+    ropa.lineas!.push(...Array.from({ length: 16 }, (_, i) => 34 + i * 22).filter((y) => y < yMax).map((y) => punto([3, y], 3, bot)), linea([[3, 10], [3, Math.min(hem, 880)]], { color: bot, ancho: 0.6 }));
+  } else if (c.botones === 'casaca') {
+    // casaca abierta: la chupa (chaleco) claro en el centro con su botonadura; los delanteros de la casaca en tinta
+    ropa.lineas!.push(linea([[-30, 8], [-34, 160], [-40, Math.min(hem, 880)]], { color: 'luz', ancho: 0.8 }), linea([[30, 8], [34, 160], [40, Math.min(hem, 880)]], { color: 'luz', ancho: 0.8 }));
+  }
+  if (c.tocapu) {
+    // tocapu: una banda de cuadros con diseños distintos a la altura de la cintura (rango; Guaman Poma)
+    const y0 = 214, y1 = 252, n = 6, x0 = -86 * c.ancho, w = (172 * c.ancho) / n;
+    ropa.lineas!.push(linea([[x0, y0], [-x0, y0]], { ancho: 0.9 }), linea([[x0, y1], [-x0, y1]], { ancho: 0.9 }));
+    for (let i = 0; i < n; i++) {
+      const cx = x0 + w * (i + 0.5), cy = (y0 + y1) / 2;
+      if (i > 0) ropa.lineas!.push(linea([[x0 + w * i, y0], [x0 + w * i, y1]], { ancho: 0.9 }));
+      const m = i % 3;
+      if (m === 0) ropa.lineas!.push({ segs: forma([esq([cx - 8, cy - 9]), esq([cx + 8, cy - 9]), esq([cx + 8, cy + 9]), esq([cx - 8, cy + 9])]), cerrado: true, lleno: 'tinta', ancho: 0 }, punto([cx, cy], 3.5, 'luz'));
+      else if (m === 1) ropa.lineas!.push({ segs: forma([esq([cx, cy - 12]), esq([cx + 10, cy]), esq([cx, cy + 12]), esq([cx - 10, cy])]), cerrado: true, lleno: 'tinta', ancho: 0 });
+      else ropa.lineas!.push({ segs: forma([esq([cx - 9, cy - 10]), esq([cx + 9, cy - 10]), esq([cx + 9, cy - 3]), esq([cx - 2, cy - 3]), esq([cx - 2, cy + 10]), esq([cx - 9, cy + 10])]), cerrado: true, lleno: 'tinta', ancho: 0 });
+    }
+  }
+  if (tipo === 'castelfuerte') {
+    // la chupa (chaleco largo) clara entre los delanteros abiertos de la casaca, con su botonadura
+    ropa.lineas!.push({ segs: forma([esq([-26, 6]), esq([26, 6]), [30, 160], esq([34, Math.min(hem, 880) - 2]), esq([-34, Math.min(hem, 880) - 2]), [-30, 160]]), cerrado: true, lleno: 'luz', ancho: 0 });
+    ropa.lineas!.push(...[40, 76, 112, 148, 184, 220].map((y) => punto([0, y], 3.6, 'tinta')));
+  }
+  cuerpo.push(ropa);
+  if (c.capa) {
+    // capa: masa sobre los hombros que cae a los lados; borde abierto en luz. Más angosta que en la prueba (±112, antes ±130)
+    const ch = entero ? hem + 6 : 900;
+    cuerpo.push({
+      nombre: 'capa', valor: 'tinta',
+      formas: [forma([[-30, -4], [-76, 6 + hy], [-108, 36 + hy], [-114, 150], [-116, ch], esq([-50, ch]), [-50, 300], [-38, 120], [-18, 30],
+        [18, 30], [38, 120], [52, 300], esq([52, ch]), [116, ch], [112, 150], [108, 36 + hy], [76, 6 + hy], [30, -4]])],
+      lineas: [
+        linea([[-22, 34], [-40, 124], [-52, 300], [-48, ch]], { color: 'luz', ancho: 0.8 }),
+        linea([[22, 34], [42, 124], [56, 300], [54, ch]], { color: 'luz', ancho: 0.8 }),
+      ],
+    });
+  }
+  if (c.desnudo && !c.yacolla) {
+    // sin manta: la abertura del cuello del unku
+    ropa.lineas!.push(linea([[2, -2], [2, 34]], { ancho: 0.9 }));
+  }
+
+  // ── brazos de atrás
+  const atrasLado: 'I' | null = tipo === 'comerciante' || tipo === 'castelfuerte' || tipo === 'funcionario' ? 'I' : null;
+  if (c.yacolla) cuerpo.push(...brazo('I', bI, 'arriba'), ...brazo('D', bD, 'arriba'));
+  else if (atrasLado) cuerpo.push(...brazo('I', bI));
+
+  if (c.chuspa) {
+    // tira de la chuspa: del hombro de atrás a la cadera de adelante; la chuspa listada con flecos (Guaman Poma)
+    cuerpo.push({ nombre: 'tira', valor: 'tinta', formas: [cap([-58, 24 + hy], 5, [64, 316], 5)] });
+    const ch: P = [64, 336];
+    const R = desde(ch);
+    const vacia = (o.monedas ?? 0) === 0 && r.hombros < -4;
+    cuerpo.push({
+      nombre: 'chuspa', valor: 'luz',
+      formas: [forma(R(vacia ? [[-30, -6], [30, -6], [28, 52], [-28, 52]] : [[-32, -6], [32, -6], [36, 50], [0, 62], [-36, 50]]).map((p, i) => (i < 2 ? esq(p) : p)))],
+      lineas: [10, 22, 34].map((y) => linea(R([[-32, y], [32, y]]), { ancho: 1.3 })),
+    });
+  }
+  if (c.yacolla) {
+    // yacolla: manta sobre los hombros anudada ALTA en el pecho; debajo del nudo se ve el unku (antes se comía el pecho)
+    const nudo: P = [20, 34];
+    cuerpo.push({
+      // en LUZ (Gerson: la masa negra es solo del corregidor); la manta se lee por su contorno y dos listas en tinta
+      nombre: 'yacolla', valor: 'luz',
+      lineas: [linea([[-117, 104], [-108, 124], [-54, 80]], { ancho: 0.9 }), linea([[117, 100], [108, 120], [64, 76]], { ancho: 0.9 })],
+      formas: [forma([[-26, -6], [-74, -2 + hy], [-112, 20 + hy], [-124, 62 + hy], [-122, 116], esq([-112, 138]), [-48, 84], esq(nudo), [62, 80], esq([112, 130]), [122, 108], [124, 62 + hy], [112, 20 + hy], [74, -2 + hy], [26, -6]])],
+    });
+    cuerpo.push({ nombre: 'nudo', valor: 'tinta', formas: [forma([suma(nudo, [-11, -9]), suma(nudo, [11, -11]), suma(nudo, [13, 9]), suma(nudo, [-9, 11])])], lineas: [linea([suma(nudo, [-6, 2]), suma(nudo, [6, -2])], { color: 'luz', ancho: 0.7 })] });
+    cuerpo.push({ nombre: 'puntas', valor: 'tinta', formas: [forma([suma(nudo, [-6, 8]), suma(nudo, [5, 8]), suma(nudo, [1, 34]), esq(suma(nudo, [-8, 30]))]), forma([suma(nudo, [6, 6]), suma(nudo, [15, 6]), esq(suma(nudo, [22, 28])), suma(nudo, [11, 30])])] });
+  }
+
+  // ── cuello de la ropa
+  if (c.cuello === 'golilla') cuerpo.push({ nombre: 'golilla', valor: 'luz', formas: [forma([[-52, -12], [0, -16], [54, -14], esq([58, 2]), [0, 6], esq([-56, 4])])] });
+  else if (c.cuello === 'corbatin') {
+    cuerpo.push({ nombre: 'corbatin', valor: 'luz', formas: [forma([[-30, -12], [0, -16], [30, -12], esq([28, 4]), [0, 8], esq([-28, 4])]), forma([[-9, 2], [9, 2], [12, 34], [0, 44], [-12, 34]])],
+      lineas: [linea([[-4, 14], [-6, 32]], { ancho: 0.6 }), linea([[5, 14], [6, 32]], { ancho: 0.6 })] });
+  } else if (c.cuello === 'alzacuello') cuerpo.push({ nombre: 'alzacuello', valor: 'luz', formas: [forma([[-30, -10], [0, -14], [30, -10], esq([30, 2]), [0, 5], esq([-30, 2])])] });
+
+  // ── cabeza
+  const cabeza: Pieza[] = [];
+  const descubierta = c.sombrero === 'ninguno' || c.sombrero === 'bonete';
+  if (descubierta && !orejaEncima(vista)) cabeza.push(...orejas(H0, vista));
+  cabeza.push({ nombre: 'cabeza', valor: 'luz', formas: [forma(cabezaNodos(vista, H0))] });
+  if (descubierta && orejaEncima(vista) && c.pelo !== 'melena' && c.pelo !== 'peluca') cabeza.push(...orejas(H0, vista));
+  cabeza.push({ nombre: 'cara', valor: 'luz', formas: [], lineas: cara(H0, r.cara, vista, c.arrugas) });
+  if (pel.adelante.length) cabeza.push({ nombre: 'pelo-adelante', valor: pel.valor, formas: [pel.adelante], lineas: pel.lineas });
+  if (c.bigote) {
+    // bigote y perilla: convención de retrato de autoridad del XVII (sin fuente de este corregidor: neutro)
+    const F: P = suma(H0, [14, 6]);
+    cabeza.push({ nombre: 'bigote', valor: 'tinta', formas: [], lineas: [
+      linea([suma(F, [-16, 22]), suma(F, [-6, 23]), suma(F, [2, 21])], { ancho: 1.3 }),
+      linea([suma(F, [8, 21]), suma(F, [14, 22]), suma(F, [20, 18])], { ancho: 1.3 }),
+    ] });
+    cabeza.push({ nombre: 'perilla', valor: 'tinta', formas: [forma([suma(F, [-1, 42]), suma(F, [7, 42]), suma(F, [5, 53]), suma(F, [2, 54])])] });
+  }
+  if (chu) cabeza.push(...chu.adelante);
+  else cabeza.push(...sombrero(H0, c.sombrero, vista));
+  cuerpo.push(...enCab(cabeza));
+  anclas.cabeza = giroCab(H0);
+
+  // ── brazos, manos y objetos de adelante
+  const ad: Pieza[] = [];
+  if (tipo === 'comerciante') {
+    ad.push(...todo(manoDe('I', bI, r.I)));
+    ad.push(...brazo('D', bD));
+    const m = manoDe('D', bD, r.D);
+    if (o.bolsa) {
+      // la bolsa viaja entre colgada del puño (rig.bolsa = 0) y apoyada en la palma (1): su fondo se mezcla, no salta
+      const t = r.bolsa ?? 0;
+      const fondoColgada = suma(anclas.puñoD, [6, 150]);
+      const fondoApoyada = suma(anclas.palmaD, [0, -6]);
+      const fondo = lerpP(fondoColgada, fondoApoyada, sm(t));
+      const abre = o.bolsa.abre === 'modo' || o.bolsa.abre === undefined ? sm((t - 0.3) / 0.7) : o.bolsa.abre;
+      const b = bolsaPiezas(fondo, abre, o.bolsa.lleno ?? 1, !!o.bolsa.brillo);
+      anclas.bolsa = fondo;
+      if (t < 0.5) ad.push(...b.atras, ...b.cuerpo, ...todo(m));
+      else ad.push(...m.sin, ...b.atras, ...b.cuerpo, ...m.pulgar);
+      if (b.lineas.length) ad.push({ nombre: 'brillo', valor: 'luz', formas: [], lineas: b.lineas });
+    } else ad.push(...todo(m));
+  } else if (tipo === 'corregidor' || tipo === 'funcionario') {
+    // la vara en la mano de atrás (I), delante del cuerpo; la otra mano cobra (o sube la talega, el funcionario)
+    const mI = manoDe('I', bI, r.I);
+    if (tipo === 'corregidor') ad.push(...brazo('I', bI));
+    const F = anclas.puñoI;
+    const largoAbajo = entero ? (SUELO - 4 - F[1]) / Math.max(0.5, Math.cos(((r.vara ?? 0) * Math.PI) / 180)) : 1000 - F[1];
+    const v = tipo === 'corregidor' ? palo('vara', F, F[1] + 258, largoAbajo, r.vara ?? 0, 16) : palo('vara', F, F[1] + 150, entero ? SUELO - 40 - F[1] : 1000 - F[1], r.vara ?? 0, 11, 5);
+    anclas.vara = v.tope; anclas.varaPunta = v.punta;
+    ad.push(...mI.sin, ...v.piezas, ...mI.pulgar);
+    if (r.D.tipo !== 'oculta') {
+      ad.push(...brazo('D', bD));
+      const m = manoDe('D', bD, r.D);
+      if (tipo === 'funcionario' && o.bolsa) {
+        const t = r.bolsa ?? 0;
+        const fondo = lerpP(suma(anclas.puñoD, [6, 150]), suma(anclas.palmaD, [0, -6]), sm(t));
+        const b = bolsaPiezas(fondo, typeof o.bolsa.abre === 'number' ? o.bolsa.abre : 0, o.bolsa.lleno ?? 1, false, 'talega');
+        anclas.bolsa = fondo;
+        if (t < 0.5) ad.push(...b.cuerpo, ...todo(m)); else ad.push(...m.sin, ...b.cuerpo, ...m.pulgar);
+      } else ad.push(...todo(m));
+    }
+  } else if (tipo === 'castelfuerte') {
+    // la espada al cinto (lado de atrás) con la mano apoyada en la empuñadura; la otra, relajada adelante
+    const G: P = [-70, 232];
+    ad.push({ nombre: 'vaina', valor: 'tinta', formas: [cap(G, 7, [-150, 560], 6)] });
+    ad.push({ nombre: 'guarda', valor: 'luz', formas: [forma([suma(G, [-22, -4]), suma(G, [20, -10]), suma(G, [22, -2]), suma(G, [-20, 6])]), conExtremos(elipse(suma(G, [-1, 2]), 9, 9))] });
+    ad.push({ nombre: 'puño-espada', valor: 'tinta', formas: [cap(suma(G, [2, -6]), 5, suma(G, [16, -40]), 5)] });
+    ad.push({ nombre: 'pomo-espada', valor: 'luz', formas: [conExtremos(circulo(suma(G, [18, -46]), 7))] });
+    ad.push(...todo(manoDe('I', bI, r.I)));
+    ad.push(...brazo('D', bD), ...todo(manoDe('D', bD, r.D)));
+  } else if (tipo === 'cura') {
+    ad.push(...brazo('I', bI), ...brazo('D', bD));
+    const mI = manoDe('I', bI, r.I), mD = manoDe('D', bD, r.D);
+    if (o.libro) {
+      // breviario: tapa en tinta con el canto de las hojas en luz, sostenido por las dos manos
+      const B = mezcla(anclas.palmaI, anclas.palmaD, 0.5);
+      anclas.breviario = B;
+      ad.push(...mI.sin, ...mD.sin);
+      ad.push({ nombre: 'breviario', valor: 'tinta', formas: [forma([esq(suma(B, [-30, -26])), esq(suma(B, [30, -30])), esq(suma(B, [32, 10])), esq(suma(B, [-28, 14]))])],
+        lineas: [linea([suma(B, [-24, 8]), suma(B, [28, 4])], { color: 'luz', ancho: 1.2 }), linea([suma(B, [-2, -20]), suma(B, [-2, 0])], { color: 'luz', ancho: 0.8 }), linea([suma(B, [-10, -12]), suma(B, [6, -12])], { color: 'luz', ancho: 0.8 })] });
+      ad.push(...mI.pulgar, ...mD.pulgar);
+    } else ad.push(...todo(mI), ...todo(mD));
+  } else {
+    // andinos: tributario, muchacho, anciano, muleta, cacique
+    const mI = manoDe('I', bI, r.I), mD = manoDe('D', bD, r.D);
+    const parte = c.yacolla ? 'abajo' : 'todo';
+    if (o.monedas) {
+      // la pila entre las dos palmas; los pulgares por delante (la sostienen, no la muestran)
+      const base: P = mezcla(anclas.palmaD, anclas.palmaI, 0.5);
+      anclas.monedas = base;
+      ad.push(...brazo('I', bI, parte), ...mI.sin, ...brazo('D', bD, parte), ...mD.sin);
+      ad.push(...pila(suma(base, [0, 4]), o.monedas), ...mI.pulgar, ...mD.pulgar);
+    } else if (tipo === 'cacique') {
+      // vara de mando: más corta que la del corregidor, pomo redondo sin corona (plan v3 §2.6)
+      const F = anclas.puñoD;
+      const v = palo('vara-mando', F, F[1] + 40, entero ? SUELO - 6 - F[1] : 1000 - F[1], 0, 12, 5.5);
+      anclas.vara = v.tope;
+      ad.push(...brazo('I', bI, parte), ...todo(mI), ...brazo('D', bD, parte), ...mD.sin, ...v.piezas, ...mD.pulgar);
+    } else if (tipo === 'anciano') {
+      // bastón: del puño al suelo, con el puño curvo arriba
+      const F = anclas.puñoI;
+      const abajo: P = [F[0] - 4, entero ? SUELO - 4 : 1000];
+      ad.push(...brazo('D', bD, parte), ...todo(mD), ...brazo('I', bI, parte), ...mI.sin);
+      ad.push({ nombre: 'baston', valor: 'tinta', formas: [cap(suma(F, [0, -14]), 5.5, abajo, 5), cap(suma(F, [0, -14]), 5.5, suma(F, [20, -22]), 5)] });
+      anclas.baston = abajo;
+      ad.push(...mI.pulgar);
+    } else if (tipo === 'muleta') {
+      // muleta en T bajo la axila de adelante: travesaño arriba, el palo hasta el suelo y el agarre donde va la mano
+      const A: P = [SD[0] + 30, SD[1] + 44];
+      const pie: P = [A[0] + 22, entero ? SUELO - 4 : 1000];
+      const F = anclas.puñoD;
+      ad.push(...brazo('I', bI, parte), ...todo(mI));
+      ad.push({ nombre: 'muleta', valor: 'tinta', formas: [cap(A, 5.5, pie, 5), cap(suma(A, [-30, -6]), 8, suma(A, [30, 6]), 8), cap([F[0] - 16, F[1]], 4.5, [F[0] + 16, F[1] + 2], 4.5)] });
+      anclas.muleta = pie;
+      ad.push(...brazo('D', bD, parte), ...todo(mD));
+    } else {
+      ad.push(...brazo('I', bI, parte), ...todo(mI), ...brazo('D', bD, parte), ...todo(mD));
+    }
+  }
+  cuerpo.push(...ad);
+
+  // ── inclinación del cuerpo sobre la cadera (el anciano): gira todo lo de arriba; las piernas y lo que apoya en el suelo, no
+  let arriba = cuerpo;
+  if (r.inclina) {
+    const pivote: P = [0, CADERA];
+    const apoyo = new Set(['baston', 'muleta']);
+    arriba = cuerpo.map((pz) => (apoyo.has(pz.nombre) ? pz : mapaPiezas([pz], (p) => girar(p, pivote, r.inclina!))[0]));
+    for (const k of Object.keys(anclas)) if (k !== 'baston' && k !== 'muleta') anclas[k] = girar(anclas[k], pivote, r.inclina);
+    // el bastón vuelve a salir del puño girado
+    const bi = arriba.findIndex((p) => p.nombre === 'baston');
+    if (bi >= 0 && anclas.puñoI) {
+      const F = anclas.puñoI;
+      arriba[bi] = { ...arriba[bi], formas: [cap(suma(F, [0, -14]), 5.5, [F[0] - 4, entero ? SUELO - 4 : 1000], 5), cap(suma(F, [0, -14]), 5.5, suma(F, [20, -22]), 5)] };
+      anclas.baston = [F[0] - 4, SUELO - 4];
+    }
+  }
+  piezas.push(...piernasP, ...arriba);
+  if (entero) anclas.pies = [0, SUELO];
+  return {
+    piezas: piezas.map((pz) => ({ ...pz, formas: pz.formas.map(reloj), lineas: pz.lineas?.map((l) => ({ ...l, segs: reloj(l.segs) })) })),
+    anclas,
+  };
+};
+
+/* ───────────────────────── poses con nombre ───────────────────────── */
+
+export const CARA0: Cara = { cejaIn: 0, cejaEx: 0, parpado: 0, boca: 0, abre: 0, torcida: 0, ojeras: 0, ceño: 0 };
+const br = (hombro: number, codo: number, m: number, tipo: TipoMano, escorzo = 1): Brazo => ({ hombro, codo, mano: m, tipo, escorzo });
+const QUIETO_ANDINO = (cara: Partial<Cara> = {}): Rig => ({
+  hombros: 0, cabeza: 0, baja: 2, vista: 'frente', D: br(80, 90, 6, 'relajada'), I: br(100, 90, -6, 'relajada'),
+  cara: { ...CARA0, cejaIn: -2, cejaEx: 1, boca: -2, ...cara },
+});
+
+/** Las poses que pide el plan (`plan_animacion_v3.md`), con su beat. Opciones de cada una en `OPC`. */
+export const POSES2: Record<Tipo2, Record<string, Rig>> = {
+  comerciante: {
+    /** A6: la bolsa colgada del puño; satisfecho, el párpado a media asta */
+    quieto: { hombros: 0, cabeza: 3, baja: 0, bolsa: 0, D: br(90, 200, 0, 'agarra'), I: br(98, 84, 0, 'relajada'),
+      cara: { ...CARA0, parpado: 0.55, boca: 4, torcida: 5, cejaIn: 1, cejaEx: -4 } },
+    /** A7 paga: tiende la bolsa abierta en la palma; la otra mano, en la cadera */
+    paga: { hombros: -2, cabeza: 6, baja: 0, bolsa: 1, D: br(50, -22, -10, 'abierta', 0.72), I: br(112, 14, 4, 'relajada'),
+      cara: { ...CARA0, parpado: 0.5, boca: 7, torcida: 7, cejaIn: 0, cejaEx: -7 } },
+    /** A10–A11 espera: la bolsa vacía colgando; la otra mano se abre, esperando recuperar «eso y más» */
+    espera: { hombros: 0, cabeza: 2, baja: 0, bolsa: 0, D: br(90, 200, 0, 'agarra'), I: br(108, 40, -30, 'abierta', 0.8),
+      cara: { ...CARA0, parpado: 0.3, boca: 3, torcida: 4, cejaIn: -2, cejaEx: -6 } },
+  },
+  corregidor: {
+    /** C2: la vara de justicia en la mano de atrás, delante del cuerpo; la otra, bajo la capa */
+    quieto: { hombros: 0, cabeza: -3, baja: 0, vara: 0, D: br(70, 100, 0, 'oculta'), I: br(96, 150, -150, 'agarra', 0.45),
+      cara: { ...CARA0, cejaIn: 5, cejaEx: -3, boca: -3, ceño: 1 } },
+    /** C10 cobra: la mano de adelante se tiende con la palma arriba; la vara no se mueve */
+    cobra: { hombros: 0, cabeza: 4, baja: 0, vara: 0, D: br(60, -40, 26, 'abierta', 0.6), I: br(96, 150, -150, 'agarra', 0.45),
+      cara: { ...CARA0, cejaIn: 7, cejaEx: -4, boca: -4, ceño: 1 } },
+    /** E9 amenaza: la vara se inclina 12° hacia la fila (18° la metía detrás de la cabeza); la cabeza baja hacia ella */
+    amenaza: { hombros: -2, cabeza: 8, baja: 2, vara: 12, D: br(70, 100, 0, 'oculta'), I: br(100, 152, -150, 'agarra', 0.5),
+      cara: { ...CARA0, cejaIn: 9, cejaEx: -2, boca: -5, ceño: 1, torcida: -2 } },
+    /** E10 golpea el suelo: la punta toca el suelo delante (cuerpo entero); nadie cae */
+    golpea: { hombros: -4, cabeza: 10, baja: 4, vara: -14, D: br(70, 100, 0, 'oculta'), I: br(84, 110, -110, 'agarra', 0.6),
+      cara: { ...CARA0, cejaIn: 10, cejaEx: -1, boca: -6, abre: 0, ceño: 1 } },
+  },
+  funcionario: {
+    /** quieto: la vara corta y la talega colgada */
+    quieto: { hombros: 0, cabeza: 2, baja: 0, bolsa: 0, vara: 0, D: br(90, 200, 0, 'agarra'), I: br(96, 150, -150, 'agarra', 0.45),
+      cara: { ...CARA0, cejaIn: 2, cejaEx: -2, boca: -1 } },
+    /** sube: levanta la talega en la palma, hacia el virrey (la plata que sube de abajo) */
+    sube: { hombros: -6, cabeza: -10, baja: 0, bolsa: 1, vara: 0, D: br(-60, -96, 0, 'abierta', 0.95), I: br(96, 150, -150, 'agarra', 0.45),
+      cara: { ...CARA0, cejaIn: -4, cejaEx: -6, boca: 1 } },
+  },
+  castelfuerte: {
+    /** F3: militar estricto: la mano en la empuñadura, el mentón alto */
+    quieto: { hombros: 0, cabeza: -4, baja: 0, D: br(86, 150, -10, 'relajada', 0.7), I: br(104, 60, 40, 'agarra', 0.55),
+      cara: { ...CARA0, cejaIn: 4, cejaEx: -2, boca: -2, ceño: 1 } },
+  },
+  cura: {
+    /** F12: las manos con el breviario */
+    quieto: { hombros: 0, cabeza: 6, baja: 2, D: br(98, 196, -20, 'relajada', 0.55), I: br(82, -16, 20, 'relajada', 0.55),
+      cara: { ...CARA0, parpado: 0.25, cejaIn: 1, cejaEx: 1, boca: 0 } },
+  },
+  tributario: {
+    /** C9 la fila (de tres cuartos, medio cuerpo): de pie, los brazos a los costados; cansado, no vencido */
+    quieto: { hombros: 0, cabeza: 4, baja: 4, vista: 'tres', D: br(84, 92, 0, 'relajada'), I: br(96, 88, 0, 'relajada'),
+      cara: { ...CARA0, cejaIn: -4, cejaEx: 2, boca: -3 } },
+    /** C9 la fila de cuerpo entero, de frente */
+    fila: QUIETO_ANDINO(),
+    /** C10 entrega: las dos manos en cuenco, adelante, con las monedas; la cabeza algo baja */
+    entrega: { hombros: 0, cabeza: 12, baja: 4, vista: 'tres', D: br(80, 121, 69, 'cuenco', 0.78), I: br(100, 59, -69, 'cuenco', 0.78),
+      cara: { ...CARA0, cejaIn: -5, cejaEx: 2, boca: -3 } },
+    /** E8 no puede pagar: los hombros suben, las palmas abiertas y vacías a los lados, las cejas arriba */
+    noPuede: { hombros: -10, cabeza: -6, baja: 0, vista: 'tres', D: br(84, -40, -10, 'abierta', 0.7), I: br(96, 220, 10, 'abierta', 0.7),
+      cara: { ...CARA0, cejaIn: -9, cejaEx: -2, boca: -4, abre: 9 } },
+    /** la misma cabeza de perfil (disponible; el plan no la pide) */
+    perfil: { hombros: 0, cabeza: 0, baja: 2, vista: 'perfil', D: br(84, 92, 0, 'relajada'), I: br(96, 88, 0, 'relajada'),
+      cara: { ...CARA0, cejaIn: -3, cejaEx: 2, boca: -2 } },
+  },
+  muchacho: { quieto: QUIETO_ANDINO({ cejaIn: 0, cejaEx: 0, boca: 0 }) },
+  anciano: {
+    quieto: { ...QUIETO_ANDINO({ cejaIn: -3, cejaEx: 3, boca: -3, ojeras: 0.6, parpado: 0.25 }), inclina: 6, baja: 6, I: br(104, 96, 0, 'agarra', 0.85) },
+  },
+  muleta: { quieto: { ...QUIETO_ANDINO({ cejaIn: -3, cejaEx: 2, boca: -2 }), rodilla: 1, D: br(84, 96, -90, 'agarra', 0.9) } },
+  cacique: {
+    quieto: { ...QUIETO_ANDINO({ cejaIn: 2, cejaEx: -1, boca: -1 }), D: br(70, -50, 0, 'agarra', 0.9) },
+    /** F11: de tres cuartos, mirando al libro */
+    mira: { hombros: 0, cabeza: 6, baja: 2, vista: 'tres', D: br(70, -50, 0, 'agarra', 0.9), I: br(100, 90, -6, 'relajada'),
+      cara: { ...CARA0, cejaIn: 3, cejaEx: -1, boca: -1, parpado: 0.2 } },
+  },
+};
+
+export const rigDe2 = (t: Tipo2, pose: string): Rig => POSES2[t][pose] ?? POSES2[t].quieto ?? Object.values(POSES2[t])[0];
+export const entrePoses2 = (t: Tipo2, a: string, b: string, k: number): Rig => mezclaRig(rigDe2(t, a), rigDe2(t, b), Math.max(0, Math.min(1, k)));
+
+void circulo; void mapa;

@@ -8,7 +8,7 @@ import { fuente } from '../../../../estilo/fuentes';
 import { TINTA } from '../../../tinta/estilo';
 import { FiguraSvg } from '../personajes/Personaje';
 import { figuraDe, rigDe, type Opciones, type Tipo } from '../personajes/figuras';
-import { entrePoses2, type Opciones2, type Tipo2 } from './figura';
+import { entrePoses2, type Opciones2, type Tipo2 } from './elenco';
 import { FONDO2, Personaje2 } from './Personaje2';
 
 /** Tarjeta: lienzo de diseño de 600 × 840 u (la figura con la base del cuello en `cuello`), dibujada a `w` px de ancho. */
@@ -37,9 +37,9 @@ const Rotulo: React.FC<{ x: number; y: number; w: number; a: string; b?: string 
 type Celda = { tipo: Tipo2; pose: string; a: string; b: string; fondo: 'ocre' | 'papel'; cuello?: [number, number]; o?: Opciones2 };
 const FILAS: Celda[][] = [
   [
-    { tipo: 'comerciante', pose: 'quieto', a: 'comerciante · quieto', b: 'Lima, 1696', fondo: 'ocre', o: { bolsa: true } },
-    { tipo: 'comerciante', pose: 'paga', a: 'paga', b: 'tiende la bolsa', fondo: 'ocre', cuello: [150, 470], o: { bolsa: true, brillo: true } },
-    { tipo: 'comerciante', pose: 'paga', a: 'paga · sobre papel', b: 'la misma, sin acento', fondo: 'papel', cuello: [150, 470], o: { bolsa: true, brillo: true } },
+    { tipo: 'comerciante', pose: 'quieto', a: 'comerciante · quieto', b: 'Lima, 1696', fondo: 'ocre', o: { bolsa: {} } },
+    { tipo: 'comerciante', pose: 'paga', a: 'paga', b: 'tiende la bolsa', fondo: 'ocre', cuello: [150, 470], o: { bolsa: { brillo: true } } },
+    { tipo: 'comerciante', pose: 'paga', a: 'paga · sobre papel', b: 'la misma, sin acento', fondo: 'papel', cuello: [150, 470], o: { bolsa: { brillo: true } } },
   ],
   [
     { tipo: 'corregidor', pose: 'quieto', a: 'corregidor · quieto', b: 'vara de justicia', fondo: 'ocre', cuello: [330, 470] },
@@ -80,7 +80,7 @@ export const CuadroSh03Estilo: React.FC = () => (
     <svg width={540} height={960} viewBox="0 0 1080 1920">
       {/* el corregidor atrás, a la derecha, mira a la izquierda; el comerciante adelante, cortado por abajo */}
       <Personaje2 tipo="corregidor" pose="cobra" x={890} y={850} s={1.3} mira={-1} />
-      <Personaje2 tipo="comerciante" pose="paga" x={200} y={1250} s={1.6} opciones={{ bolsa: true, brillo: true }} />
+      <Personaje2 tipo="comerciante" pose="paga" x={200} y={1250} s={1.6} opciones={{ bolsa: { brillo: true } }} />
     </svg>
   </AbsoluteFill>
 );
@@ -92,7 +92,7 @@ const ANTES: { t: Tipo; pose: string; o?: Opciones }[] = [
   { t: 'tributario', pose: 'noPuede', o: { palmas: true } },
 ];
 const DESPUES: Celda[] = [
-  { tipo: 'comerciante', pose: 'paga', a: '', b: '', fondo: 'ocre', cuello: [150, 470], o: { bolsa: true, brillo: true } },
+  { tipo: 'comerciante', pose: 'paga', a: '', b: '', fondo: 'ocre', cuello: [150, 470], o: { bolsa: { brillo: true } } },
   { tipo: 'corregidor', pose: 'cobra', a: '', b: '', fondo: 'ocre', cuello: [225, 470] },
   { tipo: 'tributario', pose: 'noPuede', a: '', b: '', fondo: 'ocre' },
 ];
@@ -128,7 +128,7 @@ const HojaComparacion: React.FC = () => (
 
 /** El rig entre dos poses: la misma figura con el esqueleto mezclado a 0 · 0,25 · 0,5 · 0,75 · 1 (lo que hará `tramo()`). */
 const ENTRE: { tipo: Tipo2; a: string; b: string; o?: Opciones2; cuello: [number, number]; t: string }[] = [
-  { tipo: 'comerciante', a: 'quieto', b: 'paga', o: { bolsa: true }, cuello: [230, 470], t: 'comerciante · quieto → paga' },
+  { tipo: 'comerciante', a: 'quieto', b: 'paga', o: { bolsa: {} }, cuello: [230, 470], t: 'comerciante · quieto → paga' },
   { tipo: 'corregidor', a: 'quieto', b: 'cobra', cuello: [300, 470], t: 'corregidor · quieto → cobra' },
   { tipo: 'tributario', a: 'quieto', b: 'noPuede', cuello: [300, 470], t: 'tributario · quieto → no puede pagar' },
 ];
