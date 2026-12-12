@@ -38,3 +38,8 @@
 Duraciones nuevas: s01 48,6 s (la pregunta entra a los 11,3 s), s04 85,2 s (el silencio volvió a salir de ≈ 4,2 s y se recortó
 a 2,2 s, como la primera vez), s06 73,7 s, s08 42,8 s. Cotejo con scribe_v1: s01, s04 y s08 completas; «Hegan» se oye bien.
 Las tomas anteriores quedaron fuera del repo (scratchpad de la sesión). Voz completa: 937 s (15:37).
+
+**Segunda nota de Gerson sobre Hegan (2026-12-12).** «No se termina de entender… ¿con qué excusa?». La s08 suma «Un vale era un
+papel en el que el Estado reconocía que te debía», el gobierno de Echenique como el que firma, el ferrocarril de Tacna a Arica
+como razón del contrato y «Con ese negocio financió el ferrocarril» (Q, p. 180). En la pausa de 3 s entra la cuenta lado a lado
+del Estado y de Hegan (pedido de Gerson; cálculo nuestro sobre la n. 143). Toma regenerada: 50,5 s, −16,1 LUFS.

@@ -65,60 +65,72 @@
   ]
  },
  "s08": {
-  "duracion": 42.79,
+  "duracion": 50.49,
   "frases": [
    {
-    "texto": "Pongamos un vale de mil pesos.",
+    "texto": "Un vale era un papel en el que el Estado reconocía que te debía.",
     "desde": 0.3,
-    "hasta": 2.82,
+    "hasta": 4.12,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Pongamos un vale de mil pesos.",
+    "desde": 4.8,
+    "hasta": 6.44,
     "cubre": 0.8333333333333334
    },
    {
     "texto": "En el mercado, ese vale se vendía por unos cuatrocientos.",
-    "desde": 3.44,
-    "hasta": 6.66,
+    "desde": 7.04,
+    "hasta": 10.32,
     "cubre": 1.0
    },
    {
     "texto": "Un bono de mil pesos, en cambio, pronto llegó a venderse por casi mil.",
-    "desde": 7.36,
-    "hasta": 11.08,
+    "desde": 11.02,
+    "hasta": 14.62,
     "cubre": 0.8571428571428571
    },
    {
     "texto": "Ahora imagina que el Estado te recibe el vale y te entrega un bono por la misma suma escrita.",
-    "desde": 12.62,
-    "hasta": 17.36,
+    "desde": 16.54,
+    "hasta": 21.32,
     "cubre": 1.0
    },
    {
     "texto": "Tus cuatrocientos pesos se vuelven casi mil.",
-    "desde": 17.9,
-    "hasta": 20.16,
+    "desde": 21.86,
+    "hasta": 24.04,
     "cubre": 0.8571428571428571
    },
    {
-    "texto": "Un canje así, de vales por bonos, ya se había firmado antes de ese viaje, con el contratista Joseph Jígan.",
-    "desde": 21.66,
-    "hasta": 27.54,
-    "cubre": 0.95
+    "texto": "Un canje así ya lo había firmado el gobierno de Echenique antes de ese viaje, con Joseph Jígan, el contratista del ferrocarril de Tacna a Arica.",
+    "desde": 25.54,
+    "hasta": 33.34,
+    "cubre": 0.9230769230769231
    },
    {
     "texto": "El Estado le entregó por adelantado dos millones en bonos.",
-    "desde": 28.62,
-    "hasta": 31.54,
+    "desde": 33.96,
+    "hasta": 37.0,
     "cubre": 1.0
    },
    {
     "texto": "A cambio, Jígan le iría entregando dos millones en vales: al comienzo, solo quinientos mil, y el resto en dos años.",
-    "desde": 31.96,
-    "hasta": 38.88,
+    "desde": 37.46,
+    "hasta": 44.4,
     "cubre": 0.9047619047619048
    },
    {
-    "texto": "Quiroz llama a ese negocio una especulación muy rentable.",
-    "desde": 39.48,
-    "hasta": 42.52,
+    "texto": "Con ese negocio financió el ferrocarril.",
+    "desde": 44.92,
+    "hasta": 46.8,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Quiroz lo llama una especulación muy rentable.",
+    "desde": 47.32,
+    "hasta": 50.2,
     "cubre": 1.0
    }
   ]

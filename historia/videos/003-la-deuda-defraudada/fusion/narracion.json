@@ -99,7 +99,7 @@
    "7": 5.0
   },
   "s08": {
-   "4": 6.0
+   "5": 6.0
   },
   "s09": {
    "3": 6.5,
@@ -523,7 +523,11 @@
   ],
   "s08": [
    [
-    "[calm] [slowly] Pongamos un vale de mil pesos.",
+    "[calm] [slowly] Un vale era un papel en el que el Estado reconocía que te debía.",
+    0.5
+   ],
+   [
+    "Pongamos un vale de mil pesos.",
     0.6
    ],
    [
@@ -543,7 +547,7 @@
     1.5
    ],
    [
-    "[calm] [serious] Un canje así, de vales por bonos, ya se había firmado antes de ese viaje, con el contratista Joseph Jígan.",
+    "[calm] [serious] Un canje así ya lo había firmado el gobierno de Echenique antes de ese viaje, con Joseph Jígan, el contratista del ferrocarril de Tacna a Arica.",
     0.6
    ],
    [
@@ -555,7 +559,11 @@
     0.8
    ],
    [
-    "Quiroz llama a ese negocio una especulación muy rentable.",
+    "Con ese negocio financió el ferrocarril.",
+    0.5
+   ],
+   [
+    "Quiroz lo llama una especulación muy rentable.",
     3.0
    ]
   ],

@@ -495,52 +495,62 @@
   ]
  },
  "s08": {
-  "duracion": 54.42,
+  "duracion": 64.65,
   "frases": [
    {
     "desde": 0.3,
-    "hasta": 2.61,
+    "hasta": 5.68,
+    "texto": "Un vale era un papel en el que el Estado reconocía que te debía."
+   },
+   {
+    "desde": 6.18,
+    "hasta": 8.49,
     "texto": "Pongamos un vale de mil pesos."
    },
    {
-    "desde": 3.21,
-    "hasta": 7.05,
+    "desde": 9.09,
+    "hasta": 12.94,
     "texto": "En el mercado, ese vale se vendía por unos cuatrocientos."
    },
    {
-    "desde": 7.65,
-    "hasta": 13.04,
+    "desde": 13.54,
+    "hasta": 18.92,
     "texto": "Un bono de mil pesos, en cambio, pronto llegó a venderse por casi mil."
    },
    {
-    "desde": 14.24,
-    "hasta": 21.55,
+    "desde": 20.12,
+    "hasta": 27.43,
     "texto": "Ahora imagina que el Estado te recibe el vale y te entrega un bono por la misma suma escrita."
    },
    {
-    "desde": 22.15,
-    "hasta": 24.84,
+    "desde": 28.03,
+    "hasta": 30.72,
     "texto": "Tus cuatrocientos pesos se vuelven casi mil."
    },
    {
-    "desde": 26.34,
-    "hasta": 34.03,
-    "texto": "Un canje así, de vales por bonos, ya se había firmado antes de ese viaje, con el contratista Joseph Jígan."
+    "desde": 32.22,
+    "hasta": 42.22,
+    "texto": "Un canje así ya lo había firmado el gobierno de Echenique antes de ese viaje, con Joseph Jígan, el contratista del ferrocarril de Tacna a Arica."
    },
    {
-    "desde": 34.63,
-    "hasta": 38.48,
+    "desde": 42.82,
+    "hasta": 46.67,
     "texto": "El Estado le entregó por adelantado dos millones en bonos."
    },
    {
-    "desde": 39.08,
-    "hasta": 47.15,
+    "desde": 47.27,
+    "hasta": 55.35,
     "texto": "A cambio, Jígan le iría entregando dos millones en vales: al comienzo, solo quinientos mil, y el resto en dos años."
    },
    {
-    "desde": 47.95,
-    "hasta": 51.42,
-    "texto": "Quiroz llama a ese negocio una especulación muy rentable."
+    "desde": 56.15,
+    "hasta": 58.45,
+    "texto": "Con ese negocio financió el ferrocarril."
+   },
+   {
+    "desde": 58.95,
+    "hasta": 61.65,
+    "texto": "Quiroz lo llama una especulación muy rentable."
    }
   ]
  },
