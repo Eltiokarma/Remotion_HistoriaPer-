@@ -420,3 +420,8 @@ estaba en las imágenes:
 
 Render para Gerson: `historia/out/prologo-costuras/tapadas-a-mano-v13.mp4` (15,1 s; s02 cuadros 150–480 y s06 300–420),
 fuera de git. Gasto de esta ronda: $0. Acumulado del video, sin verificar contra el cargo de fal: ≈ $1,71 de $7.
+
+**París → Nueva York, más largo (2026-12-12; Gerson: «sigue siendo muy corta. Debería tener más frames»).** El viaje pasa de
+2,4 s (72 cuadros) a 3,6 s (108), sin créditos y sin mover la voz: sale con «Quiroz, en cambio» (9,92 s), cuando París ya se
+dijo y terminó el acercamiento, y llega a 13,52 s, antes de que termine la frase (13,62 s). El medallón de Quiroz, el puente,
+el árbol y el rótulo de los ochenta se movieron con él. Render: `historia/out/prologo-costuras/v13c-s06-280-440.mp4`.

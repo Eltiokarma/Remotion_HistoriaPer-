@@ -531,24 +531,29 @@ s05["capas"] += [cuadro("cuadro-s05-mar-almacen.png", luj - 0.0333, 6458.77, 527
 # ───────── s06 · París o Nueva York; la regresión (tramo de datos); la máxima autoridad ─────────
 s = "s06"
 ny, kl, reg = W(s, 2, "nueva york"), W(s, 3, "herbert"), V.f(s, 5)["desde"] - 0.25
+# el viaje París → Nueva York (Gerson, 2026-12-12: «sigue siendo muy corta. Debería tener más frames»): de 2,4 s (72 cuadros)
+# a 3,6 s (108). Sale con «Quiroz, en cambio», cuando París ya se dijo, y llega antes de que termine la frase; la voz no se mueve
+VIAJE0, VIAJE = W(s, 2), 3.6
+LLEGA = VIAJE0 + VIAJE
+assert VIAJE0 > 0.3 + 9.0 and LLEGA < V.f(s, 2)["hasta"], "el viaje a Nueva York choca con el acercamiento a París o con la frase siguiente"
 max_en = W(s, 10)
 # París y Nueva York como eran en 1980 (Gerson, 2026-12-08): la Torre Eiffel y el Sacré-Cœur; las Torres Gemelas y los taxis Checker
 # París de v13 (diseno/paris_ny_v13.py): el último edificio de la calle sube un piso y tapa la junta con el puente
 g6a = [fondo(H + "v13/paris-1980.png", nivel=0.85, w=2000),
        txt(["SUS PROFESORES", "SE FORMARON EN PARÍS"], 719, 316, 600, W(s, 1, "profesores"), 28, "papel", "mono", respaldo=True)]
 g6b = [fondo(V9 + "ny-1980.png", nivel=0.85, w=2000),
-       # entra cuando la cámara ya llegó (ny + 1,7): durante el paneo nada más se mueve (§4)
-       medallon(QUIROZ_B, 600, 700, 220, ny + 1.75, etiqueta=eti(["COLUMBIA UNIVERSITY", "NUEVA YORK"], ny + 2.15)),
+       # entra cuando la cámara ya llegó (LLEGA): durante el paneo nada más se mueve (§4)
+       medallon(QUIROZ_B, 600, 700, 220, LLEGA + 0.05, etiqueta=eti(["COLUMBIA UNIVERSITY", "NUEVA YORK"], LLEGA + 0.45)),
        medallon(H3 + "medallon-silueta-anciano.png", 1300, 700, 200, kl, etiqueta=eti(["HERBERT S. KLEIN", "HISTORIADOR · LE OFRECE UNA BECA"], kl + 0.3)),
        ]
-s06_main = {"obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24}, "giro": GIRO, "capas": celdas_puente([g6a, g6b], [("puente-paris-ny-cielo.png", ny - 0.75, ny + 1.7)]),
-            "camara": [cam(0.3, 0, 9.0, 1000, 500, 1.14, "solemne"), cam(ny - 0.7, 2, 2.4), cam(ny + 1.8, 2, 7.8, 960, 560, 1.12, "solemne")],
-            "rotulos": [rot(W(s, 0, "comienzos"), "ficha", "COMIENZOS DE LOS AÑOS OCHENTA", 110, 110, hasta=ny - 0.4),
+s06_main = {"obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24}, "giro": GIRO, "capas": celdas_puente([g6a, g6b], [("puente-paris-ny-cielo.png", VIAJE0 - 0.05, LLEGA)]),
+            "camara": [cam(0.3, 0, 9.0, 1000, 500, 1.14, "solemne"), cam(VIAJE0, 2, VIAJE), cam(LLEGA + 0.1, 2, round(ny + 9.6 - LLEGA - 0.1, 2), 960, 560, 1.12, "solemne")],
+            "rotulos": [rot(W(s, 0, "comienzos"), "ficha", "COMIENZOS DE LOS AÑOS OCHENTA", 110, 110, hasta=VIAJE0 + 0.3),
                         rot(W(s, 4, "cuantitativa"), "tira", ["HISTORIA CUANTITATIVA", "EL PASADO CON NÚMEROS"], 110, 110, hasta=reg)]}
 # v13 (2026-12-12, Gerson: «Sí, tápalas a mano»): el árbol de otoño del borde de Nueva York, al frente del puente de cielo
 # (diseno/paris_ny_v13.py); el puente termina detrás de su tronco. Solo durante el paneo: en reposo queda fuera del cuadro
-s06_main["capas"].append(img(H + "v13/arbol-ny-primer-plano.png", 4213.0, 540, 833.3, round(ny - 0.75, 2), sombra=False, entra="aparece",
-                             dura=0.35, sale=round(ny + 1.7, 2), apaga=[{"en": 0, "nivel": 0.85, "dura": 0.01}]))
+s06_main["capas"].append(img(H + "v13/arbol-ny-primer-plano.png", 4213.0, 540, 833.3, round(VIAJE0 - 0.05, 2), sombra=False, entra="aparece",
+                             dura=0.35, sale=round(LLEGA, 2), apaga=[{"en": 0, "nivel": 0.85, "dura": 0.01}]))
 g6c = [mesa(),
        libro("deuda", 560, 560, 320, 0.2, ["LA DEUDA", "DEFRAUDADA"], "1987"),
        libro("banqueros", 900, 580, 300, 0.5, ["BANQUEROS", "EN CONFLICTO"], "1989", rot=4),
