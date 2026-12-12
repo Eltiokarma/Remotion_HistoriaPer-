@@ -12,7 +12,7 @@ Todo lo que necesitas está escrito en el repo. No hace falta ninguna conversaci
 |---|---|
 | [`FLUJO_LARGOS.md`](FLUJO_LARGOS.md) | **El flujo**: vueltas, revisión conjunta, bloqueos, las dos cuentas y la entrada del Ep. 3 |
 | [`SKILLS_LARGOS.md`](SKILLS_LARGOS.md) | Qué skill carga cada silla, dónde está y qué hacer si falta |
-| [`plantilla/`](plantilla/) | La biblia, el tablero, el encargo de una vuelta, las notas de una silla y la decisión de Dirección |
+| [`plantilla/`](plantilla/) | La biblia, el tablero, el encargo de una vuelta, el plan de animación de un acto, las notas de una silla y la decisión de Dirección |
 | [`buzon/`](buzon/) | Cómo se hablan las dos cuentas, y los mensajes |
 | [`mesa/`](mesa/) | Cómo se diseñó el flujo: las propuestas de las once sillas en dos rondas y el arbitraje |
 
