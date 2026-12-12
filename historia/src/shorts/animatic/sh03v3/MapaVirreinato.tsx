@@ -68,7 +68,7 @@ const RECORTE: [[number, number], [number, number]] = [[-MAPA.pantalla.x - 40, -
 const proyeccion = () => geoMercator().scale(MAPA.k0).center([MAPA.lima.lon, MAPA.lima.lat]).translate([0, 0]).clipExtent(RECORTE);
 
 /** la cartela (pantalla, 1080 × 1920): en el Atlántico sur, al este de la costa argentina */
-const CART = { x: 690, y: 1320, w: 350, h: 330 };
+const CART = { x: 690, y: 1310, w: 350, h: 366 };
 
 export const zoomMapa = (f: number) => Math.exp(Math.log(MAPA.zoom) * tramo(f, B.mapaZoom, B.mapaZoomDura, 'solemne'));
 
@@ -152,8 +152,8 @@ export const MapaVirreinato: React.FC<{ f: number; opacidad: number }> = ({ f, o
           <Trazo d="M166 398 A30 30 0 1 1 154.6 374.5" k={anillo} ancho={5} />
           <Letrero id="sh3v3-r1696" texto="1696" x={186} y={456} tam={44} em={2.331} k={tramo(f, B.reglaRotulo, 8, 'ligero')} />
         </g>
-        <text x={CART.x + 34} y={CART.y + CART.h - 34} fontFamily={fuente.imprentaItalica} fontSize={36} fill={TINTA.sombra}
-          opacity={tramo(f, B.reglaRotulo + 8, 8, 'ligero')}>límites aproximados</text>
+        <text x={CART.x + 34} y={CART.y + CART.h - 30} fontFamily={fuente.imprentaItalica} fontSize={36} fill={TINTA.sombra}
+          opacity={tramo(f, 6, 8, 'ligero')}>límites aproximados</text>
       </g>
     </g>
   );
