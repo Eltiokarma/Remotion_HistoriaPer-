@@ -23,7 +23,7 @@ nuevos las escribe Texto en la V0b (ver «Siguiente encargo»).
   episodio mantenga coherencia», y prefiere **escucharlo antes que leerlo**; palabra del episodio, *los consolidados*; el episodio
   vive en `003-la-deuda-defraudada/`, `004-el-lavado/` queda como historial y Dreyfus pasa a Ep. 4; la muestra del piloto, «no te
   preocupes»; da acceso a la bandeja de notas. Sin merge a `main` sin su visto bueno.
-- **Pruebas con personas:** sin personas.
+- **Pruebas con personas:** no se hacen en este episodio (Gerson, 2026-12-12: «No lo tomes en consideración. Sigamos avanzando»).
 - **Peldaño por escena:** sin medir. El animatic del Ep. 3 existe para s00–s07 de la v7; del Ep. 4 no hay piezas en R2 (0 entradas
   en `recursos/manifiesto.json`; el Ep. 3 tiene 434). Lo mide Constructor en V0b.
 - **Bandeja de notas de Gerson:** Gerson dijo que da acceso; a las 19:40 UTC del 2026-12-11 `db_query` seguía respondiendo
@@ -372,3 +372,4 @@ Resueltos el 2026-12-11 (ver «Registro de decisiones»). Abiertos:
 | 2026-12-11 | V0b | Pantalla aceptada entera: flechas de dinero en ocre, ABSUELTO en tinta, canje en ocre, letras 34/24/18/13 px, rojo con borde de papel de 2 px sobre corcho, 11 apariciones de rojo | Pantalla V0b | — |
 | 2026-12-11 | V0b | Imagen: una sola cara de Elías sin banda desde s04 (silueta solo en s01); la pregunta en nota amarilla del corcho; una hoja de corcho por acto | Imagen V0b | — |
 | 2026-12-11 | V0b | Música solo de la biblioteca común; las pistas `ep3-*` no entran sin Gerson | Sonido V0b; CLAUDE §6 | — |
+| 2026-12-12 | V0b → V1 | **Gerson:** sin personas de prueba («no lo tomes en consideración, sigamos avanzando»); los subtítulos todavía no; música: se puede repetir música de otros episodios y sacarla del Drive, y él crea y sube más si se le pide; el primer acto se ajusta como propuso Dirección (salen «la concentró, y dañó el crédito» y el cierre de E3·4 cambia) | Gerson, chat del 2026-12-12 | — |
