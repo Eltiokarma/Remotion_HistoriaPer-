@@ -168,7 +168,7 @@ export const MAPA = {
   pantalla: { x: 330, y: 820 },
   /** px por radián en el cuadro 0 */
   k0: 1300,
-  zoom: 2.1,
+  zoom: 1.4, // v3e: 2,1 → 1,4 (medido), para que el primer pico de actividad sea el precio (P2), no el mapa
   /** radios del marcador de Lima (px de pantalla) */
   punto: 13,
   anillo: 30,

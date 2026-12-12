@@ -1,6 +1,8 @@
 import { AbsoluteFill, Audio, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { asienta, clamp, impacto, mix, tramo } from '../../../direction/anim';
 import { Sfx } from '../../../components/audio/Sfx';
+import { PlanosB1B2, SonidoB1B2 } from './planos/PlanosB1B2';
+import { FIN_PLANOS } from './planos/tiempos';
 import { fuente } from '../../../estilo/fuentes';
 import { textura } from '../../../estilo/recursos';
 import { TINTA } from '../../tinta/estilo';
@@ -487,8 +489,10 @@ export const ArbolSh03: React.FC = () => {
             </clipPath>
           ) : null}
         </defs>
-        {conMapa ? <MapaVirreinato f={frame} opacidad={mapaOp} /> : null}
-        {conMundo ? (
+        {/* v3e: 0–899 es el montaje de planos (planos/PlanosB1B2.tsx); desde 900, el mundo de la v3d sin cambios */}
+        {frame < FIN_PLANOS ? <PlanosB1B2 f={frame} /> : null}
+        {frame >= FIN_PLANOS && conMapa ? <MapaVirreinato f={frame} opacidad={mapaOp} /> : null}
+        {frame >= FIN_PLANOS && conMundo ? (
           enIris ? (
             <g>
               <circle cx={iris.x} cy={iris.y} r={iris.r} fill={TINTA.papel} />
@@ -509,9 +513,8 @@ export const ArbolSh03: React.FC = () => {
       <Audio src={staticFile(MUSICA)} trimBefore={MUSICA_DESDE} volume={nivelMusica} />
       {/* A3 · tic del disco · A7 · bolsa sorda en «pesos» · B4–B5 · una chinche por ficha */}
       <Sfx nombre="tic" en={B.disco / FPS} fps={FPS} volumen={0.11} />
-      <Sfx nombre="saco" en={B.desinfla / FPS} fps={FPS} volumen={0.45} />
-      <Sfx nombre="higgsfield/34-chinche-a" en={B.ficha1 / FPS} fps={FPS} volumen={0.22} />
-      <Sfx nombre="higgsfield/34-chinche-b" en={B.ficha2 / FPS} fps={FPS} volumen={0.22} dura={1.0} />
+      {/* v3e · 0–30 s: golpe del precio, bolsa solo cuando se mueve llena, monedas, chinches (planos/PlanosB1B2.tsx) */}
+      <SonidoB1B2 />
     </AbsoluteFill>
   );
 };
