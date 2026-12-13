@@ -72,7 +72,8 @@ const CART = { x: 690, y: 1310, w: 350, h: 366 };
 
 export const zoomMapa = (f: number) => Math.exp(Math.log(MAPA.zoom) * tramo(f, B.mapaZoom, B.mapaZoomDura, 'solemne'));
 
-export const MapaVirreinato: React.FC<{ f: number; opacidad: number }> = ({ f, opacidad }) => {
+/** `zoom` (apertura V4c, P7 «Arriba, en Lima»): escala alrededor de Lima dada desde fuera, en lugar del acercamiento del inicio. */
+export const MapaVirreinato: React.FC<{ f: number; opacidad: number; zoom?: number }> = ({ f, opacidad, zoom }) => {
   const geo = useMemo(() => {
     const p = proyeccion();
     const camino = geoPath(p);
@@ -83,7 +84,7 @@ export const MapaVirreinato: React.FC<{ f: number; opacidad: number }> = ({ f, o
       virr: camino(VIRR) ?? '', brasil: camino(FRONTERA_BRASIL) ?? '', norte: camino(FRONTERA_NORTE) ?? '', ancla,
     };
   }, []);
-  const z = zoomMapa(f);
+  const z = zoom ?? zoomMapa(f);
   const t = f / FPS;
   const L = MAPA.pantalla;
   // M1a · la regla de la cartela: el disco cae (tenso) y toca la línea en «1696» (c 29, el tic); se aplasta como papel

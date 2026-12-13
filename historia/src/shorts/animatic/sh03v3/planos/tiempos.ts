@@ -15,13 +15,18 @@ export const PLANOS = {
   P2: [134, 188],
   /** «por ser virrey» · «Pagar por ese cargo»: el sitial entero */
   P3: [188, 264],
-  /** «tenía su lógica»: el comerciante con la bolsa vacía */
-  P4: [264, 316],
-  /** «esperaba recuperar esa plata, y más»: la cara y la mano abierta */
-  P5: [316, 391],
-  /** «cobrándoles a los funcionarios de abajo» + pausa: tríptico vertical */
-  P6: [391, 490],
-  /** «Arriba, en Lima»: plano general */
+  /** «tenía su lógica»: el comerciante con la bolsa vacía (apertura V4c: corta en «Quien», 9,86) */
+  P4: [264, 296],
+  /**
+   * Apertura V4c (Karma 2026-12-13: «no pongas esas imágenes de 3 casitas»; la pirámide se explica después): «Quien lo compraba
+   * esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo» + la pausa: LA BALANZA del comerciante. En un platillo,
+   * lo que pagó (las monedas y la etiqueta «250 000 pesos»); en el otro, la bolsa punteada de lo que espera recuperar, que crece en
+   * «más» y se llena con monedas que traen manos anónimas desde abajo del cuadro, hasta que la balanza se inclina de su lado.
+   * Reemplaza a P5 (la cara con la bolsa punteada) y P6 (el tríptico de funcionarios con sus casitas).
+   */
+  P5: [296, 490],
+  /** «Arriba, en Lima»: el mapa del virreinato del inicio, que se acerca a Lima (apertura V4c: antes, Lima con el sillón y las flechas
+   *  de los pueblos, que adelantaban la pirámide) */
   P7: [490, 544],
   /** «el virrey gobernaba en nombre del rey de España» */
   P8: [544, 628],
@@ -47,6 +52,12 @@ export const planoEn = (f: number): IdPlano => {
   return 'P11';
 };
 
+/**
+ * Apertura V4c (2026-12-13): las palabras de la frase nueva, en SEGUNDOS DE LA VOZ V4 (`v4/voz/palabras.json`). En P1 la imagen está
+ * estirada (`retiempo.ts` · APERTURA), así que lo que entra con estas palabras se anima en segundos V4 (`v4sImagen`).
+ */
+export const APERTURA_V4 = { conde: 4.08, comerciante: 5.48, paga: 6.64 } as const;
+
 /** Beats (cuadros absolutos). Cada uno con su palabra. */
 export const BE = {
   /* P1 · iris y comerciante */
@@ -55,7 +66,8 @@ export const BE = {
   comerciante: c(3.2),
   /** «comerciante» 3,32: su rótulo */
   comercianteRotulo: c(3.32),
-  /** «paga» 3,96: la bolsa sube a la palma (pesado 14 c; el corte a P2 cae en la acción) */
+  /** «paga» 3,96: la bolsa sube a la palma (pesado 14 c; el corte a P2 cae en la acción). Con la apertura V4c el gesto se cuenta
+   *  en segundos V4 (`APERTURA_V4.paga`): este valor queda para quien lo lea en V3 */
   paga: c(3.96) - 2,
   /* P2 · el precio */
   /** la mano entra con la bolsa llena (sigue el gesto de P1) */
@@ -78,22 +90,23 @@ export const BE = {
   /* P4 */
   /** «lógica» 8,84: «inversión» */
   inversion: c(8.84),
-  /* P5 */
-  /** «esperaba» 10,60: la otra mano se abre */
+  /* P5 · la balanza (apertura V4c) */
+  /** «Quien» 9,86: corte; la balanza ya está inclinada del lado de lo que pagó */
+  quien: c(9.86),
+  /** «esperaba» 10,60: en el otro platillo aparece la bolsa punteada (lo que espera recuperar) */
   espera: c(10.6),
-  /** «recuperar» 11,06: la bolsa punteada baja a la palma */
-  recuperar: c(11.06), recuperarDura: 20,
-  /** «más» 12,50: crece ×1,8 */
+  /** «recuperar» 11,06: la bolsa punteada termina de dibujarse */
+  recuperar: c(11.06),
+  /** «más» 12,50: la bolsa punteada crece ×1,5 (lo que espera es más de lo que pagó) */
   mas: c(12.5),
-  /* P6 */
-  /** «cobrándoles» 13,04: los tres fondos */
+  /** «cobrándoles» 13,04: suben tres manos desde abajo del cuadro, con monedas */
   cobrandoles: c(13.04),
-  /** «funcionarios» 13,82: entran de abajo arriba */
-  funcionarios: c(13.82), funcRetrasos: [0, 5, 8],
-  /** «abajo» 14,44: levantan la talega; la plata sube */
-  abajo: c(14.44), subeRetrasos: [0, 4, 6],
-  /* P7 */
-  /** «Arriba» 16,34: la plata entra por la puerta y sube al palacio */
+  /** «funcionarios» 13,82: su rótulo */
+  funcionarios: c(13.82),
+  /** «abajo» 14,44: la balanza pasa el fiel (queda pareja) */
+  abajo: c(14.44),
+  /* P7 · el mapa */
+  /** «Arriba» 16,34: corte al mapa entero; se acerca a Lima */
   arriba: c(16.34),
   /** «Lima» 17,20 */
   lima: c(17.2),
