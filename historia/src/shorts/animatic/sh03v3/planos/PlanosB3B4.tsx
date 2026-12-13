@@ -17,9 +17,10 @@ import { entrePoses2, filaTributarios, rigDe2 } from '../personajes2/elenco';
 import { cap, forma, esq, linea, mano, SUELO, type Figura2, type P, type Pieza, type Rig } from '../personajes2/figura';
 import { corona2, libro2 } from '../personajes2/objetos2';
 import { FiguraPlana } from '../personajes2/Personaje2';
-import { Con, FondoPueblo, FondoSalon, M, R } from './fondos';
+import { Con, FondoPueblo, M, R } from './fondos';
 import { Fondo, FondoProvincias, Obj } from './PlanosB1B2';
 import { MedallonProvincia } from '../MapaCorregimientos';
+import { BOCAMINA, R_MED, VinetaGanado, VinetaMina, VinetaRecua } from './vinetasPlata';
 
 const FPS = 30;
 const getPointAtLength = (d: string, l: number): Pt => gpal(d, l) ?? { x: 0, y: 0 };
@@ -446,7 +447,8 @@ const Q9: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
-/* ═════════════════════ Q10 y Q13 · la plata sube por el camino (el encuadre de P10) ═════════════════════ */
+/* ═════════════════════ Q13 · la plata sube por el camino (el encuadre de P10) ═════════════════════ */
+/* (Hasta V4d también Q10; desde V4e, Q10 es el tablero de las viñetas, más abajo. La rama `final = false` queda sin uso.) */
 const SUBE = 'M560 1250C600 1000 510 700 540 420C552 330 540 260 540 160';
 const SUBE_LADOS = ['M280 700C330 600 470 520 540 420', 'M810 860C760 700 640 560 540 420'];
 const Camino: React.FC<{ f: number; final?: boolean }> = ({ f, final }) => {
@@ -517,18 +519,104 @@ const Arca: React.FC = () => {
     </g>
   );
 };
-const Q11: React.FC<{ f: number }> = ({ f }) => {
-  const k = tramo(f, BQ.cajas, 16, 'pesado');
+/*
+ * V4e · Q10 + Q11 · «y esa plata tenía que subir hasta las cajas reales, el tesoro del rey» (pedido de Karma, 2026-12-13: mostrar
+ * de qué actividades salía ese dinero, no casitas y polígonos). UN TABLERO QUE ACUMULA, sin corte en «cajas»: abajo, las tres
+ * viñetas de dónde salían los pesos (`vinetasPlata.tsx`: la mina, la recua de llamas, el ganado); en «plata» cada una suelta su
+ * moneda; en «tenía que subir» las tres cintas se juntan en una sola que sube por la derecha; en «cajas» cae el arca (negro: quien
+ * cobra) arriba y la cinta entra por la ranura; en «rey» se enciende la coronita. Al cortar a Q12 (el libro) la idea completa está a
+ * la vista: actividad → pesos → cajas reales. Fuentes y [VERIFICAR]: biblia.md · «V4e». No adelanta la doble cuenta ni el robo:
+ * la cinta llega entera (la rama que se desvía es de Q13b).
+ */
+const MED_POS: Pt[] = [{ x: 232, y: 1170 }, { x: 540, y: 1446 }, { x: 848, y: 1170 }];
+/** entrada de los medallones: el de la mina ya está al cortar («esa»), los otros dos en cascada */
+const MED_EN = [PLANOS34.Q10[0] - 6, PLANOS34.Q10[0] + 2, PLANOS34.Q10[0] + 5];
+/** la moneda de cada viñeta, en «plata» (cascada de 3 c) */
+const MONEDA_EN = [BQ.plata - 2, BQ.plata + 1, BQ.plata + 4];
+const monedaDe = (i: number): Pt => ({ x: MED_POS[i].x, y: MED_POS[i].y - R_MED - 30 });
+/** la horqueta donde se juntan las tres cintas */
+const JUNTA: Pt = { x: 540, y: 850 };
+const RAMAS10 = [0, 1, 2].map((i) => {
+  const m = monedaDe(i);
+  if (i === 1) return `M${m.x} ${m.y}L${JUNTA.x} ${JUNTA.y + 4}`;
+  const dx = JUNTA.x - m.x;
+  return `M${m.x} ${m.y}C${m.x} ${m.y - 60} ${m.x + dx * 0.55} ${JUNTA.y + 40} ${JUNTA.x} ${JUNTA.y + 4}`;
+});
+/** el arca, arriba, a escala; la ranura en el mundo */
+const ARCA_S = 0.7;
+const ARCA_BASE = 640;
+/** «hasta» (V4 50,11 s → V3 1524, `retiempo.ts`): el destino se anuncia, punteado, 0,4 s antes de «cajas» (CLAUDE.md §4) */
+const HASTA10 = 1524;
+const RANURA10: Pt = { x: ARCA.x, y: ARCA_BASE + (RANURA.y - ARCA.base) * ARCA_S };
+/** la cinta principal: sube por la derecha del arca y entra por la ranura desde arriba */
+const SUBE10 = `M${JUNTA.x} ${JUNTA.y}C556 740 930 790 930 520C928 260 660 150 ${RANURA10.x} ${RANURA10.y - 6}`;
+const ROT_CAJAS = { x: 96, y: 168 };
+/** un peso de frente (la moneda que sale de cada actividad): disco claro con su gráfila */
+const Peso: React.FC<{ x: number; y: number; op: number }> = ({ x, y, op }) => (
+  <g transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`} opacity={op < 0.999 ? op : undefined}>
+    <circle r={28} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={6} />
+    <circle r={18} fill="none" stroke={TINTA.tinta} strokeWidth={2.5} />
+  </g>
+);
+const ARCA_SILUETA = (() => {
+  const { x, base, w, h, tapa } = ARCA;
+  const x0 = x - w / 2, y0 = base - h;
+  return `M${x0} ${base}V${y0}C${x0} ${y0 - tapa * 1.2} ${x0 + w} ${y0 - tapa * 1.2} ${x0 + w} ${y0}V${base}Z`;
+})();
+const Tablero: React.FC<{ f: number }> = ({ f }) => {
+  const t = f / FPS;
+  const kMed = MED_EN.map((en) => tramo(f, en, 7, 'ligero'));
+  const kMon = MONEDA_EN.map((en) => tramo(f, en, 7, 'ligero'));
+  const kRama = [0, 1, 2].map((i) => tramo(f, BQ.plata + 9 + 2 * i, 16, 'pesado'));
+  // «subir»: la cinta sube con peso (35 c, de «tenía» a poco después de «cajas»); entra por la ranura después de que cae el arca
+  const kSube = tramo(f, BQ.plata + 20, 35, 'pesado');
+  const kArca = tramo(f, BQ.cajas, 8, 'pesado');
+  const llegaArca = BQ.cajas + 8;
+  const dyArca = (1 - kArca) * -60 + (f >= llegaArca ? Math.abs(asienta(t, llegaArca / FPS, 5, 14, 8)) : 0);
   const luz = tramo(f, BQ.rey3, 8, 'ligero');
+  const caudal = tramo(f, BQ.plata + 20 + 35, 8, 'natural');
+  const bocaPotosi: Pt = { x: MED_POS[0].x + BOCAMINA.x, y: MED_POS[0].y + BOCAMINA.y };
   return (
     <g>
-      <Fondo><FondoSalon cx={ARCA.x} piso={ARCA.base + 26} e={1.05} /></Fondo>
-      <Arca />
-      <Obj fig={CORONITA} x={CORONA11.x} y={CORONA11.y} s={1.7} apagado fondo={TINTA.tinta} />
-      <Obj fig={CORONITA} x={CORONA11.x} y={CORONA11.y} s={1.7} op={luz} />
-      <FlechaFlujo id="v3e-q11-entra" desde={{ x: -30, y: 620 }} hasta={{ x: RANURA.x, y: RANURA.y + 4 }} sagita={-150} k={k}
-        color={TINTA.tinta} relleno={TINTA.luz} contorno={4} anchoCinta={22} />
-      <Rotulo3 id="v3e-q11-r" texto="cajas reales" x={936 - medidaRotulo('cajas reales').w} y={560} ancla={{ x: ARCA.x + 170, y: ARCA.base - ARCA.h - 60 }} k={tramo(f, BQ.cajas + 3, 10, 'ligero')} />
+      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} /></Fondo>
+      {/* el arca (quien cobra), arriba: punteada en «hasta» (el destino se anuncia), cae llena en «cajas» */}
+      {kArca < 0.999 && f >= HASTA10 ? (
+        <g opacity={tramo(f, HASTA10, 5, 'ligero') * (1 - kArca)} transform={`translate(${ARCA.x} ${ARCA_BASE}) scale(${ARCA_S}) translate(${-ARCA.x} ${-ARCA.base})`}>
+          <path d={ARCA_SILUETA} fill="none" stroke={TINTA.tinta} strokeWidth={8} strokeDasharray="18 16" strokeLinejoin="round" />
+        </g>
+      ) : null}
+      {kArca > 0.002 ? (
+        <g opacity={clamp(kArca * 1.6)} transform={`translate(${ARCA.x} ${ARCA_BASE + dyArca}) scale(${ARCA_S}) translate(${-ARCA.x} ${-ARCA.base})`}>
+          <Arca />
+          <Obj fig={CORONITA} x={CORONA11.x} y={CORONA11.y} s={1.7} apagado fondo={TINTA.tinta} />
+          <Obj fig={CORONITA} x={CORONA11.x} y={CORONA11.y} s={1.7} op={luz} />
+        </g>
+      ) : null}
+      {/* las cintas: de cada moneda a la horqueta, y de ahí arriba hasta la ranura */}
+      {RAMAS10.map((d, i) => <Cinta key={i} d={d} k={kRama[i]} ancho={14} punta={kRama[i] < 0.999} />)}
+      <Cinta d={SUBE10} k={kSube} ancho={24} />
+      <Flujo d={SUBE10} f={f} ancho={8} sep={56} vel={4} op={0.7 * caudal} />
+      {RAMAS10.map((d, i) => <Flujo key={i} d={d} f={f} ancho={6} sep={48} vel={3} op={0.6 * caudal} />)}
+      {/* las tres viñetas */}
+      {MED_POS.map((p, i) => {
+        if (kMed[i] <= 0.002) return null;
+        const e = 0.86 + 0.14 * kMed[i];
+        const V = [VinetaMina, VinetaRecua, VinetaGanado][i];
+        return (
+          <g key={i} opacity={clamp(kMed[i] * 2)} transform={`translate(${p.x} ${p.y}) scale(${e.toFixed(4)})`}>
+            <V />
+          </g>
+        );
+      })}
+      {/* la moneda de cada viñeta: sale de adentro y queda sobre el aro (el peso que esa actividad da) */}
+      {MED_POS.map((p, i) => {
+        if (kMon[i] <= 0.002) return null;
+        const m = monedaDe(i);
+        const y = mix(p.y - R_MED + 30, m.y, kMon[i]) + (f >= MONEDA_EN[i] + 7 ? asienta(t, (MONEDA_EN[i] + 7) / FPS, 4, 14, 8) : 0);
+        return <Peso key={i} x={m.x} y={y} op={clamp(kMon[i] * 3)} />;
+      })}
+      <Rotulo3 id="v4e-potosi" texto="Potosí" x={96} y={1404} ancla={bocaPotosi} k={tramo(f, BQ.plata + 2, 10, 'ligero')} />
+      <Rotulo3 id="v4e-cajas" texto="cajas reales" x={ROT_CAJAS.x} y={ROT_CAJAS.y} ancla={{ x: ARCA.x - 120, y: ARCA_BASE - 150 }} k={tramo(f, BQ.cajas + 3, 10, 'ligero')} />
     </g>
   );
 };
@@ -602,8 +690,8 @@ export const PlanosB3B4: React.FC<{ f: number }> = ({ f }) => {
     case 'Q7': return <Q7 f={f} />;
     case 'Q8': return <Q8 f={f} />;
     case 'Q9': return <Q9 f={f} />;
-    case 'Q10': return <Camino f={f} />;
-    case 'Q11': return <Q11 f={f} />;
+    case 'Q10': return <Tablero f={f} />;
+    case 'Q11': return <Tablero f={f} />;
     case 'Q12': return <Q12 f={f} />;
     case 'Q13': return <Camino f={f} final />;
     default: return <Q13b f={f} />;

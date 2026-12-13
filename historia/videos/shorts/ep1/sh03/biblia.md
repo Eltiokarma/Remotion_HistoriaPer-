@@ -365,3 +365,38 @@ V1: el gancho sobre Cañete y la escena sostenida en el libro del corregidor; vi
     ×2,6 al final) un error de 0,1° son 2–5 px.
   - **En pantalla, dos rótulos:** «corregimientos» y «Paucarcolla» (el corregidor de P11/Q1–Q3, ver V4c). Los demás nombres no se
     escriben: 85 nombres no se leen en 2,7 s.
+
+- 2026-12-13 · **V4e · de dónde salía la plata** (pedido de Karma: «en el segundo 49, cuando se indica que la plata tenía que
+  subir, ¿se te ocurre otra forma mejor de mostrar eso? Por ejemplo, mostrar las actividades económicas de las que sale ese
+  dinero»). Informe: `v4/plata_v4e.md`; código: `src/shorts/animatic/sh03v3/planos/vinetasPlata.tsx` y `PlanosB3B4.tsx` (Tablero).
+  Solo imagen: la voz no cambia y no nombra las actividades. En pantalla, un rótulo nuevo: «Potosí».
+  - **El tributo se pagaba en plata (moneda):** las reformas de Toledo (década de 1570) individualizaron y monetizaron el tributo
+    indígena; cada comunidad, por su kuraka, respondía por el tributo y la cuota de mita según los tributarios registrados
+    (Diccionario de despojos de las Américas, U. de Pensilvania, entradas «Tributo» TL007 y TL004; visto en el buscador, no
+    abierto: el dominio no está permitido en la sesión) [EXT]. Quiroz: «Los indios varones adultos debían pagar un tributo anual
+    de entre cuatro y nueve pesos» (p. 67).
+  - **Viñeta 1 · la mina (Potosí):** las provincias del short (Chucuito, Paucarcolla, Lampa, Azángaro, Omasuyos, Pacajes, Sicasica)
+    eran provincias de la mita de Potosí (Cole 1985; ver V4c arriba) [EXT]. El trabajo en la mina daba pesos: «Un mitayo de
+    Potosí», 42 pesos fuertes al año, y «Un mingado (jornalero voluntario)», 48 (Seminario 2016, tabla III-26, «Sueldos anuales en
+    el Perú colonial», p. 395, de Contreras et al. 2010) [REPO]. Que ese salario iba sobre todo al tributo: «la mayor parte de lo
+    poco que ganaban por su trabajo en la mina se utilizaba para pagar el tributo» (un estudio sobre la mita visto en el
+    buscador, sin autor ni página a la vista) **[VERIFICAR]**; el mismo diccionario de Pensilvania: el dinero de los mitayos «no
+    iba a sus comunidades», pasaba a manos españolas [EXT]. A fines del siglo XVII, en la región de la mita, casi la mitad de la
+    población indígena no cumplía tributo y mita, y las comunidades pagaban en dinero el reemplazo de los mitayos (TL007) [EXT].
+    La tabla de Seminario no da el año de cada sueldo (la columna del PIB es de 1700): **[VERIFICAR]** que los 42 pesos sean de
+    fines del XVII. No se pone la cifra en pantalla.
+  - **Viñeta 2 · la recua de llamas (trajín):** caravanas de llamas de las economías indígenas llevaban coca y otras cargas a los
+    centros mineros; a fines del XVI la demanda era de 25 000 a 50 000 llamas al año (artículo sobre el trajín que cita a Glave,
+    *Trajinantes. Caminos indígenas en la sociedad colonial, siglos XVI/XVII*, Lima, 1989; visto en el buscador) [EXT].
+    **[VERIFICAR]** para 1696 y para el sur andino del short, y **[VERIFICAR]** que el flete con llamas fuera una vía para
+    conseguir los pesos del tributo: ninguna fuente leída lo dice con esas palabras (es **inferido**). Es la viñeta más débil;
+    si no se confirma, se cambia por otra (el código la aísla: `VinetaRecua`).
+  - **Viñeta 3 · el ganado de la tierra:** muchos kurakas reunían el dinero del tributo y la mita con la venta y el arriendo de
+    animales y de tierras del común (TL007) [EXT]; los collaguas conmutaban el tributo tasado en ganado a dos pesos y medio por
+    carnero de la tierra, y un indio iba a vender ganado a Potosí (1591) (estudio sobre los collaguas visto en el buscador) [EXT].
+    Los casos concretos son del siglo XVI y de Collaguas, no de Paucarcolla: **[VERIFICAR]** para fines del XVII.
+  - **No van** (sin respaldo en lo leído para esta región y fecha): chuño, papa y lana como venta para el tributo (el chuño solo
+    aparece en Seminario como precio del XIX, p. 848 del PDF, Gootenberg 1990); obrajes (Seminario p. 395 da sueldos del obraje de Cajamarca, no del sur
+    andino).
+  - **Fuera de pantalla:** quién vendía (el kuraka o cada tributario) varía según la fuente; la imagen muestra al tributario con
+    su llama sin decir a quién vende. La doble cuenta y el robo siguen en su sitio (Q13b y el golpe): la cinta llega entera.
