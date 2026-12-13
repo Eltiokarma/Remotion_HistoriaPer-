@@ -260,3 +260,23 @@ V1: el gancho sobre Cañete y la escena sostenida en el libro del corregidor; vi
       tras el fraude de 1649 se reformó en 1652; no se sabe con qué moneda se pagó.
   - «virrey del Perú · título comprado» (R9): TEMPUS p. 59 («250.000 pesos a cambio de ser nombrado virrey del Perú»); Q p. 71.
     El virreinato es un cargo y no un título nobiliario; «título» es la palabra de la voz y Karma lo pidió así.
+- 2026-12-13 · **T10 · mapa de Flandes a Sevilla (V4c; informe `v4/sevilla_v4c.md`).** Pedido de Karma: «Cuando se diga
+  comerciantes flamencos asentados en Sevilla, poner el mapa de España y Sevilla, Europa o lo que creas necesario.»
+  - **El dato** que el mapa dibuja: TEMPUS p. 59, «Sus caudales procedían, por rama materna, de comerciantes de origen flamenco
+    asentados en Sevilla» (arriba, 2026-12-12). El mapa no agrega datos: dos lugares y la dirección Flandes → Sevilla.
+  - **Geografía:** costas de Natural Earth 1:50 m (dominio público, naturalearthdata.com), por el paquete `world-atlas` 2.0.2
+    (`land-50m.json`, licencia ISC), igual que el mapa del virreinato; sin islas de menos de ~1 000 km². Proyección Mercator
+    (`d3-geo`). Paralelos y meridianos cada 10°.
+  - **Sin fronteras políticas, a propósito.** Las de hoy no son las de 1696: Flandes estaba dentro de los Países Bajos españoles,
+    cuyos límites con Francia y las Provincias Unidas cambiaron varias veces en el siglo XVII, y la sesión no tiene un mapa de época
+    con fuente. Se muestran solo costas y lugares. Flandes va como **región** (aguada ocre difusa, sin borde), no como territorio
+    con límite. España no se pinta ni se rotula: se reconoce por la península (si Karma quiere el rótulo o el contorno de
+    España, hace falta una fuente del límite de 1696).
+  - **Cautela de costa:** es la costa moderna. En 1696 el Zuiderzee era mar abierto (su cierre es del siglo XX) y el mapa lo
+    muestra como tierra; a esta escala mide unos 20–25 px. [VERIFICAR] si se acerca la cámara a Holanda; aquí no se nombra.
+  - **Lugares:** Flandes, punto entre Gante y Bruselas (4,2° E · 50,85° N); Sevilla, 5,98° O · 37,39° N. Coordenadas de
+    referencia general (no leídas en esta sesión); a 38 px por grado, 0,1° son 4 px.
+  - **El arco es esquemático:** une el origen de la familia con Sevilla; no es la ruta del viaje (no está documentada). Pasa por
+    tierra y mar sin afirmar ninguno de los dos.
+  - **No va** «Sevilla, puerto del comercio con las Indias»: ni la biblia ni TEMPUS lo dicen en relación con esta familia, y
+    sería un tercer rótulo en 3 s. Si se quiere, buscar fuente (Casa de Contratación) y tiempo en la voz.
