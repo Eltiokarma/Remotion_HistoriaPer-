@@ -51,8 +51,8 @@ después, frase por frase, está en `ep1/sh03/v1/voz_trabajo.txt` y `ep1/sh03/v3
    que no tenían que pagar», y se dice quiénes. En TikTok hay que explicarse de más.
 4. **La cadena completa, sin huecos.** El esquema se cuenta de arriba abajo, paso a paso: quién paga, a quién, quién cobra,
    hasta dónde sube la plata («hasta las cajas reales») y dónde se pierde. V1 nunca decía adónde iba la plata.
-5. **Una promesa antes de la respuesta.** «Pero en el camino, alguien se quedaba con una parte» abre la pregunta que el golpe
-   contesta mucho después. Sin promesa, la explicación larga se cae.
+5. **Una promesa antes de la respuesta.** Una frase que abre la pregunta que el golpe contesta mucho después. Sin promesa, la
+   explicación larga se cae. La promesa no puede insinuar algo que el short no explica después.
 6. **Exagerar el tono, nunca los datos.** Lo deducido se dice como deducción («quien lo compraba esperaba…») y no se carga a
    una persona si la fuente no lo dice. Lo que la fuente no respalda no entra aunque suene bien: «formas más turbias» de
    conseguir el virreinato, «muy corrupto», la enfermedad de la que murió.
@@ -290,9 +290,6 @@ Esta nota no reescribe el flujo; las lecciones completas están en [`LECCIONES_S
   Eso se aguantó sin rehacer planos, porque cada frase nueva se regeneró sola, se empalmó en la onda y se corrió la animación con
   un mapa de tiempos (`retiempo.ts`). Ese mapa conviene armarlo desde el primer animatic. Con cada cambio de texto, a Karma se le
   manda primero el audio solo.
-- **El ejemplo de la regla 5.** «Pero en el camino, alguien se quedaba con una parte» salió en la V4e, porque se entendía como robo
-  del dinero formal y dejaba sin explicar qué ganaban el virrey y la Corona. La promesa como herramienta sigue valiendo; el ejemplo
-  no.
 - **`tablero.json` no se usó en sh03.** La fuente fue la biblia más `planos/tiempos.ts` y los informes de cada vuelta.
 - **Las etiquetas de versión de sh03 no son las vueltas de este flujo.** Hubo V3 (guion y elenco), v3d, v3e y V4–V4e. Para el
   próximo short conviene nombrar las vueltas como aquí, o declarar la equivalencia en la biblia.

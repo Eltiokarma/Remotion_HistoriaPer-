@@ -259,8 +259,8 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
   `correcciones_pantalla_2026-12-03`, aplicadas en el commit 8a7f868.)
 - **P16. Las cifras grandes se ven grandes:** «cerca de cien millones» son muchas barras; la comparación usa cuadrados de área
   proporcional. **[Gerson]** (notas A4 n.º 17; Dirección §20.12; notas A6 n.º 16.)
-- **P17. Equivalencias en soles de hoy: solo en pantalla, nunca en la voz;** más chicas que la cifra, con «≈» y asterisco; por
-  sueldos (1 peso ≈ S/ 100, de «4 pesos a la semana», Q p. 85); «soles», nunca «nuevos soles»; la primera vez la nota larga con el
+- **P17. Equivalencias en soles de hoy: solo en pantalla, nunca en la voz;** más chicas que la cifra, con «≈» y asterisco; por el valor
+  de la plata al precio de hoy (Karma, 2026-12-13: «hay que quedarnos con la que decimos en el short», sh03; antes, por sueldos, 1 peso ≈ S/ 100); «soles», nunca «nuevos soles»; la primera vez la nota larga con el
   método y después la corta; entran en el respiro que sigue a la cifra, nunca junto con ella; no se convierten porcentajes. Si no
   cabe, no se fuerza. **[Gerson]** (Dirección §26; Ep. 1 `equivalencia_pesos_soles_2026-12-03`; pedido del 21-nov en el Ep. 3.)
 - **P18. El riel con memoria:** deja a la vista las dos fechas anteriores ya nombradas por la voz, más apagadas, y escribe los
@@ -618,7 +618,8 @@ Reglas que chocan entre documentos. Aquí se listan; el árbitro decide cuál ma
 6. **Umbral del salto de tono.** El control del Ep. 3 exige < 2 st (2,0 no pasa); el Ep. 2 aceptó s08→s09 con −3,1 st y el Ep. 1
    tenía saltos de −3,0. Gerson no ha fijado el umbral.
 7. **Equivalencia en soles.** Ep. 1: por sueldos, 1 peso ≈ S/ 100 (aprobado). Ep. 2 y 3: por precios de EE. UU. y £1 ≈ 575
-   soles, «hasta que Gerson decida» (Dirección §26.7). La carta de Elías del Ep. 3 ya lleva «≈ 70–85 millones de soles de hoy».
+   soles, «hasta que Gerson decida» (Dirección §26.7). La carta de Elías del Ep. 3 ya lleva «≈ 70–85 millones de soles de hoy». **Resuelta por Karma el 2026-12-13:** el método del
+   short sh03 (valor de la plata al precio de hoy); ver «Resueltas», n.º 7.
 8. **Cuánto texto escribir.** CLAUDE §5 (29-nov) pide escribir cada dato clave cuando se dice; Lecciones §11–16 y §20.7 piden no
    repetir la voz, con tope de dos rótulos; la auditoría del Ep. 2 contó 14,8 rótulos nuevos por minuto y 25 cuadros con más de
    dos. Falta un tope numérico por minuto.
@@ -656,8 +657,9 @@ Reglas que chocan entre documentos. Aquí se listan; el árbitro decide cuál ma
   deliberado). La «música continua» de `LECCIONES_ANIMATIC` §21 queda solo para animatics provisionales. **[Gerson]**
 - **3. Rojo:** va en rojo el **corrector** (subrayar, tachar, señalar), la **culpa** (la deuda inflada, la flecha de culpa) y el
   **castigo** (IMPUNE y los sellos de castigo: APRESADO, EJECUTADO). Nada más. **[Gerson]**
-- **7. Soles de hoy:** en toda la serie, **por sueldos** (método del Ep. 1: 1 peso ≈ S/ 100). Las cifras de los Ep. 2 y 3 hechas
-  por precios de EE. UU. se rehacen con ese método. **[Gerson]**
+- **7. Soles de hoy:** en toda la serie, **por el valor de la plata al precio de hoy**, como dice el short sh03 (≈ US$ 9 millones,
+  ≈ S/ 31 millones* por 250 000 pesos). **[Karma, 2026-12-13]**, reemplaza al método por sueldos (1 peso ≈ S/ 100) de Gerson; las cifras
+  ya hechas por sueldos o por precios de EE. UU. no se han rehecho.
 - **8. Rótulos por minuto:** sin tope fijo; lo decide el árbitro de la auditoría visual de cada episodio, midiendo la
   saturación (sigue valiendo: no más de dos a la vez). **[Gerson]**
 

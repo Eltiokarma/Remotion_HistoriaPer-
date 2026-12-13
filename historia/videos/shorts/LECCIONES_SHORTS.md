@@ -486,10 +486,10 @@ Karma: «es más para un control interno que como para cambiar cosas importantes
 7. **Archivos:** confirmar que las tomas de voz de V4–V4e y los WAV de Suno estén en R2 con su manifiesto. En la V4 las tomas
    quedaron en el scratchpad.
 
-## Contradicciones abiertas (las decide Karma o Gerson)
+## Contradicciones resueltas (Karma, 2026-12-13)
 
-- **Método de los soles.** En `producir-episodio/lecciones.md` («Resueltas por Gerson», n.º 7), los soles se calculan «en toda la
-  serie, por sueldos (1 peso ≈ S/ 100)». sh03 usó el valor de la plata al precio de hoy (≈ US$ 9 millones, ≈ S/ 31 millones), que
-  la biblia llama «método de Karma». Por sueldos serían unos S/ 25 millones. Hay que fijar uno para toda la serie de shorts.
-- **La promesa «Pero en el camino…».** `FLUJO_SHORTS.md` (regla 5) la pone como ejemplo de promesa. Karma la quitó en la V4e. La
-  herramienta (una promesa antes de la respuesta) sigue valiendo; el ejemplo no.
+- **Método de los soles:** «hay que quedarnos con la que decimos en el short». Los soles de hoy se calculan como en sh03: el valor
+  de la plata al precio de hoy (≈ US$ 9 millones, ≈ S/ 31 millones*, con la nota «valor de su plata al precio de hoy (dic. 2026)»).
+  Reemplaza al método por sueldos (1 peso ≈ S/ 100) de `producir-episodio/lecciones.md`.
+- **La promesa «Pero en el camino…»:** se quitó de `FLUJO_SHORTS.md`. La herramienta (una promesa antes de la respuesta) sigue
+  valiendo, sin ese ejemplo.
