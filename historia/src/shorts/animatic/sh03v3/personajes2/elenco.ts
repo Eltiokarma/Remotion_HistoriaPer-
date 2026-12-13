@@ -16,7 +16,7 @@ import { azar } from '../../../../direction/azar';
 
 export type Tipo2 =
   | 'comerciante' | 'corregidor' | 'funcionario' | 'castelfuerte' | 'cura'
-  | 'tributario' | 'muchacho' | 'anciano' | 'muleta' | 'cacique';
+  | 'tributario' | 'muchacho' | 'anciano' | 'muleta' | 'cacique' | 'virrey';
 
 export type Opciones2 = {
   /** la bolsa del comerciante o la talega del funcionario. `abre`: 0 cerrada → 1 abierta con monedas; 'modo' = la sigue al rig */
@@ -66,6 +66,10 @@ export const CONF: Record<Tipo2, Conf> = {
   anciano: { cuerpo: 'luz', ancho: 0.94, manga: 'luz', desnudo: true, pelo: 'canas', sombrero: 'ninguno', cuello: 'ninguno', botones: 'ninguno', yacolla: true, arrugas: true, hem: 410, vuelo: 8, pierna: 'luz', pie: 'ojota', vista: 'frente' },
   muleta: { cuerpo: 'luz', ancho: 0.96, manga: 'luz', desnudo: true, pelo: 'ninguno', sombrero: 'chullo', cuello: 'ninguno', botones: 'ninguno', yacolla: true, hem: 410, vuelo: 8, pierna: 'luz', pie: 'ojota', vista: 'frente' },
   cacique: { cuerpo: 'luz', ancho: 0.98, manga: 'luz', desnudo: true, pelo: 'corto', sombrero: 'ninguno', cuello: 'ninguno', botones: 'ninguno', tocapu: true, hem: 410, vuelo: 8, pierna: 'luz', pie: 'ojota', vista: 'frente' },
+  /** sh03 V4e (2026-12-13): EL virrey en general (no Cañete, que no gobernó; no Castelfuerte, que es de 1720). En tinta (manda y
+   *  cobra), con peluca larga y golilla de fines del XVII y la cabeza descubierta (el sombrero es del corregidor), sin capa ni vara:
+   *  las manos quedan libres para repartir y recibir. Convención de retrato de autoridad, sin un retrato que copiar [VERIFICAR] */
+  virrey: { cuerpo: 'tinta', ancho: 1.04, manga: 'tinta', desnudo: false, pelo: 'peluca', sombrero: 'ninguno', cuello: 'golilla', botones: 'pocos', bigote: true, hem: 520, vuelo: 10, pierna: 'tinta', pie: 'zapato', vista: 'tres' },
 };
 
 /* ───────────────────────── objetos en la mano ───────────────────────── */
@@ -585,6 +589,20 @@ export const POSES2: Record<Tipo2, Record<string, Rig>> = {
       cara: { ...CARA0, cejaIn: -3, cejaEx: 2, boca: -2 } },
   },
   muchacho: { quieto: QUIETO_ANDINO({ cejaIn: 0, cejaEx: 0, boca: 0 }) },
+  virrey: {
+    /** V4e: de pie, las dos manos abajo; satisfecho y serio */
+    quieto: { hombros: 0, cabeza: -2, baja: 0, D: br(80, 96, 0, 'relajada'), I: br(100, 86, 0, 'relajada'),
+      cara: { ...CARA0, parpado: 0.35, cejaIn: 3, cejaEx: -3, boca: -1 } },
+    /** V4e «¿cómo recuperaba lo que pagó?»: la mano de adelante se abre a un lado, vacía (lo pagado, el hueco) */
+    pregunta: { hombros: -2, cabeza: 5, baja: 0, D: br(60, -10, -20, 'abierta', 0.75), I: br(100, 86, 0, 'relajada'),
+      cara: { ...CARA0, parpado: 0.2, cejaIn: -3, cejaEx: -6, boca: -2 } },
+    /** V4e «repartiendo puestos»: tiende el cargo con la mano de adelante; la otra, palma arriba a su lado, espera el regalo */
+    reparte: { hombros: -2, cabeza: 6, baja: 0, D: br(18, 4, 0, 'sostiene', 1), I: br(108, 40, -30, 'abierta', 0.8),
+      cara: { ...CARA0, parpado: 0.45, cejaIn: 2, cejaEx: -5, boca: 3, torcida: 4 } },
+    /** V4e «cobraba comisiones»: la palma de adelante arriba, a la altura del pecho, recibe la tajada */
+    cobra: { hombros: 0, cabeza: 8, baja: 2, D: br(60, -40, 26, 'abierta', 0.6), I: br(100, 86, 0, 'relajada'),
+      cara: { ...CARA0, parpado: 0.4, cejaIn: 4, cejaEx: -4, boca: 2, torcida: 3 } },
+  },
   anciano: {
     quieto: { ...QUIETO_ANDINO({ cejaIn: -3, cejaEx: 3, boca: -3, ojeras: 0.6, parpado: 0.25 }), inclina: 6, baja: 6, I: br(104, 96, 0, 'agarra', 0.85) },
   },

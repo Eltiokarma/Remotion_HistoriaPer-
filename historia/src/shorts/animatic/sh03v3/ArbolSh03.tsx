@@ -1,7 +1,8 @@
 import { AbsoluteFill, Audio, Img, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { asienta, clamp, impacto, mix, tramo } from '../../../direction/anim';
 import { Sfx } from './SfxV4';
-import { CORTE, v3DeV4, v4DeV3 } from './retiempo';
+import { CORTE, enVirrey, v3DeV4, v4DeV3 } from './retiempo';
+import { PlanosVirreyV4e, SonidoVirreyV4e } from './planos/PlanosVirreyV4e';
 import { PlanosB1B2, SonidoB1B2 } from './planos/PlanosB1B2';
 import { FIN_B2, FIN_B4, FIN_PLANOS } from './planos/tiempos';
 import { PlanosB3B4, SonidoB3B4 } from './planos/PlanosB3B4';
@@ -529,7 +530,10 @@ const MusicaHueco: React.FC = () => {
 
 export const ArbolSh03: React.FC = () => {
   // V4: TODO lo visual se dibuja en el cuadro V3 que corresponde a este cuadro de la voz V4 (retiempo.ts)
-  const frame = v3DeV4(useCurrentFrame());
+  const f4 = useCurrentFrame();
+  const frame = v3DeV4(f4);
+  // V4e: de «Así» a «Y el cargo» el texto no tiene cuadros V3; se dibujan los planos del virrey en segundos de la voz V4
+  const virrey = enVirrey(f4);
   const { width, height } = useVideoConfig();
   const cam = camaraEn(frame, ENCUADRES, MOVIMIENTOS, 'E1');
   const iris = irisEn(frame);
@@ -585,7 +589,8 @@ export const ArbolSh03: React.FC = () => {
         {/* v3e: 0–1799 es el montaje de planos (planos/PlanosB1B2.tsx hasta 906 y planos/PlanosB3B4.tsx de 907 a 1799, planos/PlanosB5B6.tsx de
             1800 a 2699); desde 2700, el mundo de la v3d sin cambios */}
         {frame < FIN_B2 ? <PlanosB1B2 f={frame} /> : null}
-        {frame >= FIN_B2 && frame < FIN_B4 ? <PlanosB3B4 f={frame} /> : null}
+        {frame >= FIN_B2 && frame < FIN_B4 && !virrey ? <PlanosB3B4 f={frame} /> : null}
+        {virrey ? <PlanosVirreyV4e f={f4} /> : null}
         {frame >= FIN_B4 && frame < FIN_PLANOS ? <PlanosB5B6 f={frame} /> : null}
         {enB7B8 ? <PlanosB7B8 f={frame} /> : null /* B7B8 */}
         {/* B11B12: desde 4500 no se dibujan el mapa ni el mundo viejo (lo reemplazan los planos del cierre) */}
@@ -620,6 +625,8 @@ export const ArbolSh03: React.FC = () => {
       <SonidoB1B2 />
       {/* v3e · 30–60 s: sello, monedas en la mano, pluma (planos/PlanosB3B4.tsx) */}
       <SonidoB3B4 />
+      {/* V4e · 55,7–75,4 s V4: monedas en «cajas», saco, hoja del cargo, fardos, hoja de la cédula (planos/PlanosVirreyV4e.tsx) */}
+      <SonidoVirreyV4e />
       {/* B7B8 · 90–120 s: tic de la regla, hojas del padrón, pluma, tapa del libro (planos/PlanosB7B8.tsx) */}
       <SonidoB7B8 />
       {/* B9B10 · 120–150 s: pluma, sello, roce del rojo, tic, bolsa, chinche (planos/PlanosB9B10.tsx) */}

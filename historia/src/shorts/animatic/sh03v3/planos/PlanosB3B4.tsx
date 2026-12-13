@@ -41,7 +41,7 @@ export const BQ = {
 } as const;
 
 /* ═════════════════════ piezas comunes ═════════════════════ */
-const CORONITA = corona2(true);
+export const CORONITA = corona2(true);
 const FILA = filaTributarios(7, 1696, 'fila');
 const FILA_TRES = filaTributarios(7, 1696, 'quieto');
 const cuelloDe = (pie: number, s: number) => pie - s * (SUELO + 14);
@@ -451,10 +451,10 @@ const Q9: React.FC<{ f: number }> = ({ f }) => {
  *  en la voz. En su lugar van los planos del virrey, `PlanosVirreyV4e.tsx`, en segundos V4; ver `retiempo.ts` · VIRREY.) */
 
 /* ═════════════════════ Q11 · «cajas reales, el tesoro del rey» ═════════════════════ */
-const ARCA = { x: 540, base: 1450, w: 640, h: 330, tapa: 130 };
-const RANURA: Pt = { x: ARCA.x, y: ARCA.base - ARCA.h - ARCA.tapa + 18 };
-const CORONA11: Pt = { x: ARCA.x, y: ARCA.base - 120 };
-const Arca: React.FC = () => {
+export const ARCA = { x: 540, base: 1450, w: 640, h: 330, tapa: 130 };
+export const RANURA: Pt = { x: ARCA.x, y: ARCA.base - ARCA.h - ARCA.tapa + 18 };
+export const CORONA11: Pt = { x: ARCA.x, y: ARCA.base - 120 };
+export const Arca: React.FC = () => {
   const { x, base, w, h, tapa } = ARCA;
   const x0 = x - w / 2, y0 = base - h;
   const tapaD = `M${x0} ${y0}C${x0} ${y0 - tapa * 1.2} ${x0 + w} ${y0 - tapa * 1.2} ${x0 + w} ${y0}Z`;
@@ -506,7 +506,7 @@ const RANURA10: Pt = { x: ARCA.x, y: ARCA_BASE + (RANURA.y - ARCA.base) * ARCA_S
 const SUBE10 = `M${JUNTA.x} ${JUNTA.y}C556 740 930 790 930 520C928 260 660 150 ${RANURA10.x} ${RANURA10.y - 6}`;
 const ROT_CAJAS = { x: 96, y: 168 };
 /** un peso de frente (la moneda que sale de cada actividad): disco claro con su gráfila */
-const Peso: React.FC<{ x: number; y: number; op: number }> = ({ x, y, op }) => (
+export const Peso: React.FC<{ x: number; y: number; op: number }> = ({ x, y, op }) => (
   <g transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`} opacity={op < 0.999 ? op : undefined}>
     <circle r={28} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={6} />
     <circle r={18} fill="none" stroke={TINTA.tinta} strokeWidth={2.5} />
