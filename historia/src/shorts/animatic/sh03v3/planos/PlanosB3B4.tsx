@@ -20,7 +20,7 @@ import { FiguraPlana } from '../personajes2/Personaje2';
 import { Con, FondoPueblo, M, R } from './fondos';
 import { Fondo, Obj } from './PlanosB1B2';
 import { MedallonProvincia } from '../MapaCorregimientos';
-import { BOCAMINA, R_MED, VinetaGanado, VinetaMina, VinetaRecua } from './vinetasPlata';
+import { BOCAMINA, R_MED, VinetaChacra, VinetaGanado, VinetaMina } from './vinetasPlata';
 
 const FPS = 30;
 const getPointAtLength = (d: string, l: number): Pt => gpal(d, l) ?? { x: 0, y: 0 };
@@ -476,7 +476,7 @@ export const Arca: React.FC = () => {
 /*
  * V4e · Q10 + Q11 · «y esa plata tenía que subir hasta las cajas reales, el tesoro del rey» (pedido de Karma, 2026-12-13: mostrar
  * de qué actividades salía ese dinero, no casitas y polígonos). UN TABLERO QUE ACUMULA, sin corte en «cajas»: abajo, las tres
- * viñetas de dónde salían los pesos (`vinetasPlata.tsx`: la mina, la recua de llamas, el ganado); en «plata» cada una suelta su
+ * viñetas de dónde salían los pesos (`vinetasPlata.tsx`: la mina, la chacra, el ganado); en «plata» cada una suelta su
  * moneda; en «tenía que subir» las tres cintas se juntan en una sola que sube por la derecha; en «cajas» cae el arca (negro: quien
  * cobra) arriba y la cinta entra por la ranura; en «rey» se enciende la coronita. Al cortar a Q12 (el libro) la idea completa está a
  * la vista: actividad → pesos → cajas reales. Fuentes y [VERIFICAR]: biblia.md · «V4e». No adelanta la doble cuenta ni el robo:
@@ -555,7 +555,7 @@ const Tablero: React.FC<{ f: number }> = ({ f }) => {
       {MED_POS.map((p, i) => {
         if (kMed[i] <= 0.002) return null;
         const e = 0.86 + 0.14 * kMed[i];
-        const V = [VinetaMina, VinetaRecua, VinetaGanado][i];
+        const V = [VinetaMina, VinetaChacra, VinetaGanado][i];
         return (
           <g key={i} opacity={clamp(kMed[i] * 2)} transform={`translate(${p.x} ${p.y}) scale(${e.toFixed(4)})`}>
             <V />

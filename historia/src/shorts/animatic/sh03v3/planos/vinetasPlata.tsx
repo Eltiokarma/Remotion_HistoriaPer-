@@ -3,11 +3,12 @@
  * forma mejor de mostrar eso? Por ejemplo, mostrar las actividades económicas de las que sale ese dinero»). Las tres VIÑETAS de
  * dónde salían los pesos del tributo, cada una un medallón (el mismo recurso que el medallón de provincia de Q1/Q3):
  *  - MINA: el cerro con su bocamina y un tributario delante (la mita de Potosí y el trabajo asalariado en las minas);
- *  - RECUA: tres llamas con su carga en fila (el trajín: llevar carga a los centros mineros);
+ *  - CHACRA: los surcos con sus matas y el tributario con la chaquitaclla (vender lo que da la tierra; Karma, 2026-12-13: «la
+ *    mina, la agricultura y el ganado»; antes era la recua de llamas del trajín);
  *  - GANADO: el tributario con su llama de la soga (vender ganado de la tierra).
  * Fuentes y cautelas: `videos/shorts/ep1/sh03/biblia.md` · «V4e · de dónde salía la plata». Estilo aprobado: tinta plana y luz, un
  * contorno (`FiguraPlana`), ocre del canal; claro quien paga (el tributario y sus llamas), ninguna persona caricaturizada. El azar
- * (la variación de las llamas de la recua) sale de `azar()` con semilla.
+ * (el tamaño de las matas) sale de `azar()` con semilla.
  */
 import { azar } from '../../../../direction/azar';
 import { TINTA } from '../../../tinta/estilo';
@@ -98,16 +99,50 @@ export const VinetaMina: React.FC = () => (
   </Medallon>
 );
 
-/** RECUA: tres llamas cargadas, en fila hacia la derecha, de atrás (chica, más arriba) hacia adelante; azar con semilla en el paso. */
-const RECUA = (() => {
+/**
+ * AGRICULTURA (Karma, 2026-12-13: «tendría que ser la mina, la agricultura y el ganado»; reemplaza a la recua de llamas): la chacra
+ * en surcos que bajan en perspectiva hacia la cámara, matas verdes en hilera (en sombra: la paleta del short no tiene verde; cultivo de altura, sin nombrar cuál: no se dibuja maíz,
+ * que no da en la puna) y el tributario a la derecha con su chaquitaclla (el arado de pie andino) clavada en el surco. El azar
+ * (tamaño de cada mata) sale de `azar()` con semilla. Fuente: biblia «Viñeta 2 · la chacra» [VERIFICAR].
+ */
+const SURCOS = [-170, -118, -66, -14, 38].map((x0, i) => ({ x0, x1: -290 + i * 104, i }));
+const MATAS = (() => {
   const a = azar(1697);
-  return [0, 1, 2].map((i) => ({ x: -132 + i * 106, y: 110 + i * 10, s: 0.6 + i * 0.06, paso: a.rango(0, 1) }));
+  const out: { x: number; y: number; r: number }[] = [];
+  SURCOS.forEach((sc) => {
+    [0.16, 0.42, 0.72, 1.0].forEach((u) => {
+      const y = 22 + u * 190;
+      out.push({ x: sc.x0 + (sc.x1 - sc.x0) * u, y, r: (11 + 20 * u) * a.rango(0.85, 1.15) });
+    });
+  });
+  return out.sort((m, n) => m.y - n.y);
 })();
-export const VinetaRecua: React.FC = () => (
-  <Medallon id="v4e-recua" r={R_MED} piso={60}>
-    {RECUA.map((l, i) => <Fig key={i} fig={llama2(true, l.paso)} x={l.x} y={l.y} s={l.s} />)}
-  </Medallon>
-);
+const CAMPESINO = persona(1, 118, -6, 0.5, -1);
+export const VinetaChacra: React.FC = () => {
+  const mano = CAMPESINO.anclas.manoD ?? CAMPESINO.anclas.manoI;
+  return (
+    <Medallon id="v4e-chacra" r={R_MED} piso={16}>
+      {/* los surcos: tierra en ocre, las rayas en tinta, de la línea del horizonte hacia la cámara */}
+      <path d="M-200 16L200 16L200 220L-200 220Z" fill={FONDO3.techo} />
+      {SURCOS.map((sc) => <path key={sc.i} d={`M${sc.x0} 18L${sc.x1} 230`} stroke={TINTA.tinta} strokeWidth={4} strokeLinecap="round" opacity={0.75} />)}
+      {MATAS.map((m, i) => (
+        <g key={i}>
+          <ellipse cx={m.x} cy={m.y - m.r * 0.55} rx={m.r} ry={m.r * 0.7} fill={TINTA.sombra} stroke={TINTA.tinta} strokeWidth={3} />
+          <path d={`M${m.x - m.r * 0.4} ${m.y - m.r * 0.6}L${m.x} ${m.y - m.r * 1.1}L${m.x + m.r * 0.4} ${m.y - m.r * 0.6}`} stroke={TINTA.luz} strokeWidth={2} fill="none" />
+        </g>
+      ))}
+      <Plana id="v4e-campesino" fig={CAMPESINO.fig} c={CAMPESINO.c} />
+      {/* la chaquitaclla: el mango largo de la mano a la punta clavada en el surco, con el estribo para el pie; luz bajo la tinta para
+          que se lea sobre la tierra oscura */}
+      {[[TINTA.luz, 13], [TINTA.tinta, 6]].map(([c, w], i) => (
+        <g key={i} stroke={c as string} strokeWidth={w as number} strokeLinecap="round" fill="none">
+          <path d={`M${(mano.x + 22).toFixed(1)} ${(mano.y - 56).toFixed(1)}L${(mano.x - 70).toFixed(1)} 176`} />
+          <path d={`M${(mano.x - 62).toFixed(1)} 138L${(mano.x - 30).toFixed(1)} 132`} />
+        </g>
+      ))}
+    </Medallon>
+  );
+};
 
 /** GANADO: el tributario con su llama de la soga (la llama a la izquierda, mirando hacia él). */
 const PASTOR = persona(5, 92, -10, 0.56, -1);

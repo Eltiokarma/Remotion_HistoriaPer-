@@ -385,12 +385,12 @@ V1: el gancho sobre Cañete y la escena sostenida en el libro del corregidor; vi
     población indígena no cumplía tributo y mita, y las comunidades pagaban en dinero el reemplazo de los mitayos (TL007) [EXT].
     La tabla de Seminario no da el año de cada sueldo (la columna del PIB es de 1700): **[VERIFICAR]** que los 42 pesos sean de
     fines del XVII. No se pone la cifra en pantalla.
-  - **Viñeta 2 · la recua de llamas (trajín):** caravanas de llamas de las economías indígenas llevaban coca y otras cargas a los
-    centros mineros; a fines del XVI la demanda era de 25 000 a 50 000 llamas al año (artículo sobre el trajín que cita a Glave,
-    *Trajinantes. Caminos indígenas en la sociedad colonial, siglos XVI/XVII*, Lima, 1989; visto en el buscador) [EXT].
-    **[VERIFICAR]** para 1696 y para el sur andino del short, y **[VERIFICAR]** que el flete con llamas fuera una vía para
-    conseguir los pesos del tributo: ninguna fuente leída lo dice con esas palabras (es **inferido**). Es la viñeta más débil;
-    si no se confirma, se cambia por otra (el código la aísla: `VinetaRecua`).
+  - **Viñeta 2 · la chacra (agricultura)** (Karma, 2026-12-13: «tendría que ser la mina, la agricultura y el ganado»; reemplaza a
+    la recua de llamas del trajín, que era la viñeta más débil). Se dibuja una chacra de altura en surcos, sin nombrar el cultivo
+    (no maíz: no da en la puna), y el tributario con su chaquitaclla. Que la venta de lo cosechado fuera una vía para reunir los
+    pesos del tributo a fines del XVII en el sur andino es **[VERIFICAR]** (control interno, Karma: «más para un control interno que
+    para cambiar cosas importantes»); lo leído hasta ahora no lo dice con esas palabras (ver «No van», abajo: chuño y papa como venta
+    no tenían respaldo). No hay texto en pantalla que lo afirme.
   - **Viñeta 3 · el ganado de la tierra:** muchos kurakas reunían el dinero del tributo y la mita con la venta y el arriendo de
     animales y de tierras del común (TL007) [EXT]; los collaguas conmutaban el tributo tasado en ganado a dos pesos y medio por
     carnero de la tierra, y un indio iba a vender ganado a Potosí (1591) (estudio sobre los collaguas visto en el buscador) [EXT].
