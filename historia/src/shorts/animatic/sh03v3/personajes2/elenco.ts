@@ -538,6 +538,14 @@ export const POSES2: Record<Tipo2, Record<string, Rig>> = {
     /** E9 amenaza: la vara se inclina 12° hacia la fila (18° la metía detrás de la cabeza); la cabeza baja hacia ella */
     amenaza: { hombros: -2, cabeza: 8, baja: 2, vara: 12, D: br(70, 100, 0, 'oculta'), I: br(100, 152, -150, 'agarra', 0.5),
       cara: { ...CARA0, cejaIn: 9, cejaEx: -2, boca: -5, ceño: 1, torcida: -2 } },
+    /** V4c «desterrar» (Karma 2026-12-13: «el corregidor tiene que tener su expresión»). Anticipación: la mano de adelante sale
+     *  de la capa y se recoge, el puño al pecho; el ceño ya se cierra */
+    recoge: { hombros: -3, cabeza: -2, baja: 0, vara: 0, D: br(110, -150, 10, 'agarra', 0.7), I: br(96, 150, -150, 'agarra', 0.45),
+      cara: { ...CARA0, cejaIn: 10, cejaEx: -4, boca: -5, ceño: 1, torcida: -2 } },
+    /** V4c «desterrar»: el brazo se tiende entero hacia afuera, el índice señala la salida (abajo, hacia el borde); el mentón sube,
+     *  el ceño duro y la boca abierta en la orden. La vara no se mueve: la orden la da él, no la vara */
+    destierra: { hombros: -4, cabeza: -6, baja: 0, vara: -4, D: br(28, 34, 0, 'señala', 1), I: br(96, 150, -150, 'agarra', 0.45),
+      cara: { ...CARA0, cejaIn: 13, cejaEx: -5, boca: -7, abre: 7, ceño: 1, torcida: -3 } },
     /** E10 golpea el suelo: la punta toca el suelo delante (cuerpo entero); nadie cae */
     golpea: { hombros: -4, cabeza: 10, baja: 4, vara: -14, D: br(70, 100, 0, 'oculta'), I: br(84, 110, -110, 'agarra', 0.6),
       cara: { ...CARA0, cejaIn: 10, cejaEx: -1, boca: -6, abre: 0, ceño: 1 } },
