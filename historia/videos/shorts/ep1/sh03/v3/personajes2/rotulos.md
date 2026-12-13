@@ -11,12 +11,12 @@ Estados: **listo** = tiene fuente y puede ir a pantalla · **verificar** = falta
 
 | personaje / objeto | texto | estado | lectura (s) | ancho (px a 1080) | beat (palabra de la voz) | fuente |
 |---|---|---|---|---|---|---|
-| comerciante | un comerciante | listo | 1,0 | 477 | A6 · «comerciante» 3,32 s | biblia; compras de la década de 1690, Q p. 71 |
+| comerciante | ~~un comerciante~~ → **el conde de Cañete / comerciante** (apertura V4c, 2026-12-13) | listo | 1,7 | 602 | P1 · «conde» 4,08 s V4 (la 2.ª línea con «comerciante» 5,48 s V4); entero en pantalla hasta el corte a P2 (7,19 s V4): 3,1 s | Q p. 71 n. 25 («El comerciante Francisco de Villavicencio, conde de Cañete»; biblia.md l. 36–37); «el conde de», guion_resto §9.3 |
 | comerciante | Francisco Núñez / de Villavicencio | listo | 1,9 | 508 | H5b · «Francisco» 140,92 s | biblia (guion_resto §2) |
 | comerciante | conde de Cañete / título comprado | listo | 1,8 | 508 | H9 · «Cañete» 151,90 s (en la etiqueta chica) | biblia; título comprado (guion_resto §2) |
 | corregidor | corregidor / juez y autoridad del rey | listo | 2,1 | 616 | C2 «corregidor» 28,16 s · C5 «juez» 32,32 s | Q p. 76; «Corregidor y justicia mayor», S f. 429; castigo y destierro, Q p. 105 |
 | corregidor | vara de justicia | verificar | 1,0 | 539 | (C3 · 30,46 s, si se agrega) | insignia del oficio por convención general; sin página en las fuentes del episodio |
-| funcionario | funcionarios / de abajo | listo | 1,2 | 414 | A9–A11 · «funcionarios» 13,82 s (el plan v3 no dibuja la figura) | la voz (guion_apertura); el plan no lo rotula |
+| funcionario | funcionarios / de abajo | listo | 1,2 | 414 | P5, la balanza (apertura V4c) · «funcionarios» 13,82 s V3 = 16,48 s V4, hilo a la primera mano (sin figura) | la voz (guion_apertura); el plan no lo rotula |
 | Castelfuerte | virrey Castelfuerte / 1724-1736 · militar estricto | listo | 2,8 | 712 | F3 · «Castelfuerte» 100,32 s (en la ficha) | Q p. 96; Q p. 68 |
 | cura | cura | listo | 1,0 | 165 | F12 · «curas» 114,58 s | complicidad de caciques y curas, Q p. 68. El plan §2.9 dice «sin rótulos: la voz los nombra»: decide Karma |
 | tributario | indio tributario | listo | 1,0 | 539 | C9 · «indio» 37,18 s | tributo de 4 a 9 pesos, guion_apertura §8.2 (Q pp. 67-68) |
@@ -31,7 +31,7 @@ Estados: **listo** = tiene fuente y puede ir a pantalla · **verificar** = falta
 | Cañete apagado | † Acapulco / 20 de abril de 1697 | listo | 1,8 | 496 | I1–I2 · «Acapulco» 160,36 s (ficha) | biblia (guion_resto §2) |
 | bolsa | 250 000 pesos | listo | 1,0 | 446 | A7 · «250» 4,50 s (en la etiqueta del sillón) | biblia |
 | sitial | virrey | listo | 1,0 | 227 | A8 · «virrey» 6,30 s | la voz; el sillón es símbolo (su forma, [VERIFICAR]) |
-| Lima | Lima | listo | 1,0 | 165 | B1 · «Lima» 17,20 s (v3e: plano P7, hilo al palacio) | la voz; plan_animacion_v3 §1 (A1–B1: «Lima» se rotula cuando la voz lo dice) |
+| Lima | Lima | listo | 1,0 | 165 | B1 · «Lima» 17,20 s V3 = 19,92 s V4 (apertura V4c: plano P7, el mapa del virreinato; hilo al punto de Lima) | la voz; plan_animacion_v3 §1 (A1–B1: «Lima» se rotula cuando la voz lo dice) |
 | sitial (P4) | inversión | listo | 1,0 | 321 | «lógica» 8,84 s (v3e: plano P4; Karma 12-12: sin bolsa, hilo al sitial del palacio) | concepto, no dato: revisión del coordinador en b1b2.md (2026-12-12): la compra del cargo como inversión que se espera recuperar (la voz, 9,86–12,8 s) |
 | corona | rey de España | listo | 1,0 | 446 | B2 · «rey» 19,68 s | la voz; Corona de España |
 | libro | COBRÓ · DECLARÓ | listo | 1,0 | 508 | F15 / F17 · 119,40 s y 122,84 s (cabeceras) | dos cuentas, Q p. 68 |

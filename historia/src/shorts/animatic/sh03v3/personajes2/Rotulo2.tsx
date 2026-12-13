@@ -83,12 +83,12 @@ export type Rotulo2 = {
  * `sh03/biblia.md` y los guiones v3); GP = Guaman Poma 1615, que NO está en las fuentes del episodio con folio.
  */
 export const ROTULOS2: Rotulo2[] = [
-  { de: 'comerciante', texto: 'un comerciante', beat: 'A6 · «comerciante» 3,32 s', fuente: 'biblia; compras de la década de 1690, Q p. 71', estado: 'listo' },
+  { de: 'comerciante', texto: 'el conde de Cañete', linea2: 'comerciante', beat: 'P1 (apertura V4c, 2026-12-13) · «conde» 4,08 s V4; la 2.ª línea con «comerciante» 5,48 s V4. Reemplaza a «un comerciante» (A6 · 3,32 s V3)', fuente: 'Q p. 71 n. 25 («El comerciante Francisco de Villavicencio, conde de Cañete»; biblia.md l. 36–37); siempre «el conde de» (guion_resto §9.3)', estado: 'listo' },
   { de: 'comerciante', texto: 'Francisco Núñez', linea2: 'de Villavicencio', beat: 'H5b · «Francisco» 140,92 s', fuente: 'biblia (guion_resto §2)', estado: 'listo' },
   { de: 'comerciante', texto: 'conde de Cañete', linea2: 'título comprado', beat: 'H9 · «Cañete» 151,90 s (en la etiqueta chica)', fuente: 'biblia; título comprado (guion_resto §2)', estado: 'listo' },
   { de: 'corregidor', texto: 'corregidor', linea2: 'juez y autoridad del rey', beat: 'C2 «corregidor» 28,16 s · C5 «juez» 32,32 s', fuente: 'Q p. 76; «Corregidor y justicia mayor», S f. 429; castigo y destierro, Q p. 105', estado: 'listo' },
   { de: 'corregidor', texto: 'vara de justicia', beat: '(C3 · 30,46 s, si se agrega)', fuente: 'insignia del oficio por convención general; sin página en las fuentes del episodio', estado: 'verificar' },
-  { de: 'funcionario', texto: 'funcionarios', linea2: 'de abajo', beat: 'A9–A11 · «funcionarios» 13,82 s (el plan v3 no dibuja la figura)', fuente: 'la voz (guion_apertura); el plan no lo rotula', estado: 'listo' },
+  { de: 'funcionario', texto: 'funcionarios', linea2: 'de abajo', beat: 'P5, la balanza (apertura V4c) · «funcionarios» 13,82 s V3 = 16,48 s V4, hilo a la primera mano que sube (no se dibuja la figura)', fuente: 'la voz (guion_apertura); el plan no lo rotula', estado: 'listo' },
   { de: 'Castelfuerte', texto: 'virrey Castelfuerte', linea2: '1724-1736 · militar estricto', beat: 'F3 · «Castelfuerte» 100,32 s (en la ficha)', fuente: 'Q p. 96; Q p. 68', estado: 'listo' },
   { de: 'cura', texto: 'cura', beat: 'F12 · «curas» 114,58 s', fuente: 'complicidad de caciques y curas, Q p. 68. El plan §2.9 dice «sin rótulos: la voz los nombra»: decide Karma', estado: 'listo' },
   { de: 'tributario', texto: 'indio tributario', beat: 'C9 · «indio» 37,18 s', fuente: 'tributo de 4 a 9 pesos, guion_apertura §8.2 (Q pp. 67-68)', estado: 'listo' },

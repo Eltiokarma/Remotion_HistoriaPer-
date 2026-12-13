@@ -62,12 +62,17 @@ export const Plana: React.FC<{
  * Rótulo de personaje u objeto (la tira de `Rotulo2`: luz, borde de tinta, «HA Maquina» 52 / 40), en coordenadas de PANTALLA
  * (1080 × 1920). Entra en dos tiempos: el filete sale del ancla (primer 30 % de `k`) y la tira se escribe de izquierda a derecha
  * (el resto). Sale por opacidad (`sale`), entera. `x, y` = esquina superior izquierda de la tira.
+ * `k2` (apertura V4c, 2026-12-13): si se da, la segunda línea entra aparte, con SU palabra: la tira crece hacia abajo y la línea se
+ * escribe (antes, las dos líneas se escribían juntas con `k`).
  */
-export const Rotulo3: React.FC<{ id: string; x: number; y: number; texto: string; linea2?: string; ancla?: Pt; k: number; sale?: number }> = ({
-  id, x, y, texto, linea2, ancla, k, sale = 0,
+export const Rotulo3: React.FC<{ id: string; x: number; y: number; texto: string; linea2?: string; ancla?: Pt; k: number; k2?: number; sale?: number }> = ({
+  id, x, y, texto, linea2, ancla, k, k2, sale = 0,
 }) => {
   if (k <= 0.002 || sale >= 0.999) return null;
-  const { w, h } = medidaRotulo(texto, linea2);
+  const { w, h: h2 } = medidaRotulo(texto, linea2);
+  const h1 = medidaRotulo(texto).h;
+  const h = k2 === undefined || !linea2 ? h2 : h1 + (h2 - h1) * clamp(k2 / 0.3);
+  const kL2 = k2 === undefined ? 1 : clamp((k2 - 0.2) / 0.8);
   const kH = clamp(k / 0.3);
   const kT = clamp((k - 0.2) / 0.8);
   let hilo: [Pt, Pt] | null = null;
@@ -101,8 +106,18 @@ export const Rotulo3: React.FC<{ id: string; x: number; y: number; texto: string
           <g clipPath={kT < 0.999 ? `url(#${id}-escribe)` : undefined}>
             <rect x={x} y={y} width={w} height={h} rx={6} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={ROT.borde} />
             <text x={x + ROT.padX} y={y + ROT.padY + ROT.grande * 0.78} fontFamily={fuente.maquina} fontSize={ROT.grande} fill={TINTA.tinta}>{texto}</text>
-            {linea2 ? (
-              <text x={x + ROT.padX} y={y + ROT.padY + ROT.grande * 0.82 + 10 + ROT.chico * 0.78} fontFamily={fuente.maquina} fontSize={ROT.chico} fill={TINTA.tinta}>{linea2}</text>
+            {linea2 && kL2 > 0.002 ? (
+              <g>
+                {kL2 < 0.999 ? (
+                  <defs>
+                    <clipPath id={`${id}-escribe2`}>
+                      <rect x={x - 6} y={y - 6} width={(w + 12) * kL2} height={h + 12} />
+                    </clipPath>
+                  </defs>
+                ) : null}
+                <text x={x + ROT.padX} y={y + ROT.padY + ROT.grande * 0.82 + 10 + ROT.chico * 0.78} fontFamily={fuente.maquina} fontSize={ROT.chico} fill={TINTA.tinta}
+                  clipPath={kL2 < 0.999 ? `url(#${id}-escribe2)` : undefined}>{linea2}</text>
+              </g>
             ) : null}
           </g>
         </g>

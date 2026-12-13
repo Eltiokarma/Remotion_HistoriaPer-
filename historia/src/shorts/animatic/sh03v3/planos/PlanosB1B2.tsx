@@ -9,22 +9,23 @@
  */
 import { getInputProps } from 'remotion';
 import { asienta, clamp, impacto, mix, tramo } from '../../../../direction/anim';
+import { azar, semillaDe } from '../../../../direction/azar';
 import { Sfx } from '../SfxV4'; // en segundos V3: suena en V4 (retiempo.ts)
 import { fuente } from '../../../../estilo/fuentes';
 import { TINTA } from '../../../tinta/estilo';
-import { FlechaFlujo } from '../../../tinta/Flechas';
-import { FONDO3, Lima, LimaFrente } from '../Lima';
+import { FONDO3 } from '../Lima';
 import { MapaVirreinato } from '../MapaVirreinato';
 import { MAPA } from '../beats';
 import { armar, Plana, Rotulo3 } from '../elenco3';
-import { HORQUETA, PUERTA, RAMALES, SITIAL as SITIAL_MUNDO, type Pt } from '../mundo3';
+import { type Pt } from '../mundo3';
 import { bolsaPiezas, entrePoses2, rigDe2 } from '../personajes2/elenco';
 import { mano, cap, type Figura2, type P, type Pieza } from '../personajes2/figura';
 import { bolsaObj, corona2, sitial2 } from '../personajes2/objetos2';
 import { FiguraPlana } from '../personajes2/Personaje2';
 import { aD } from '../personajes/geometria';
 import { Con, FondoPlaza, FondoPueblo, FondoSalon, M, Pueblo, R } from './fondos';
-import { BE, PLANOS, planoEn } from './tiempos';
+import { APERTURA_V4, BE, PLANOS, planoEn } from './tiempos';
+import { v4sImagen } from '../retiempo';
 
 const FPS = 30;
 const SOLO = !!(getInputProps() as { soloFiguras?: boolean }).soloFiguras;
@@ -122,16 +123,23 @@ const desdeP2 = (S: { x: number; y: number; s: number }) => `translate(${S.x} ${
 
 /* ═════════════════════ P0 + iris + P1 · el mapa, el anillo de Lima y el comerciante ═════════════════════ */
 const C1 = { x: 400, y: 1010, s: 2.0 };
+/** apertura V4c: el rótulo del nombre (ROTULOS2: «el conde de Cañete / comerciante», 29 c → 1,7 s a 17 c/s) */
+const ROT_CONDE = { texto: 'el conde de Cañete', linea2: 'comerciante' } as const;
 const P1: React.FC<{ f: number }> = ({ f }) => {
-  // solo empieza a ofrecer (k hasta 0,7): el gesto completo lo hace la mano del plano siguiente, que es el pico
-  const k = 0.7 * tramo(f, BE.paga, 20, 'pesado');
+  // apertura V4c: la pose quieta se estira sobre «conde de Cañete, un comerciante» (retiempo.ts · APERTURA); lo que entra con esas
+  // palabras se cuenta en cuadros de la voz V4
+  const f4 = v4sImagen(f / FPS) * FPS;
+  // solo empieza a ofrecer (k hasta 0,7): el gesto completo lo hace la mano del plano siguiente, que es el pico. En «paga» (V4)
+  const k = 0.7 * tramo(f4, APERTURA_V4.paga * FPS - 2, 20, 'pesado');
   const a = armar('comerciante', entrePoses2('comerciante', 'quieto', 'paga', k), { bolsa: { abre: 'modo', lleno: 1 } }, C1);
   const sombrero = { x: a.anclas.cabeza.x, y: a.anclas.cabeza.y - 128 * C1.s };
   return (
     <g>
       <Fondo><FondoPlaza portada={860} e={1.3} piso={1560} /></Fondo>
       <Plana id="v3e-com1" fig={a.fig} c={C1} k={tramo(f, BE.comerciante, 10, 'natural')} caja={[-260, 920]} />
-      <Rotulo3 id="v3e-r-com" texto="un comerciante" x={110} y={360} ancla={sombrero} k={tramo(f, BE.comercianteRotulo, 8, 'ligero')} />
+      {/* el nombre se escribe con «conde» y la segunda línea con «comerciante» (Karma 12-13: el título no se decía hasta el final) */}
+      <Rotulo3 id="v3e-r-com" texto={ROT_CONDE.texto} linea2={ROT_CONDE.linea2} x={96} y={330} ancla={sombrero}
+        k={tramo(f4, APERTURA_V4.conde * FPS, 9, 'ligero')} k2={tramo(f4, APERTURA_V4.comerciante * FPS, 9, 'ligero')} />
     </g>
   );
 };
@@ -304,8 +312,7 @@ const P4: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
-/* ═════════════════════ P5 · «esperaba recuperar esa plata, y más» ═════════════════════ */
-const C5 = { x: 400, y: 1130, s: 2.3 };
+/* ═════════════════════ la bolsa de lo que se espera recuperar (P5 de la balanza; B5B6) ═════════════════════ */
 const BOLSA_ESPERA = bolsaObj('llena');
 /** el cuerpo y el cordón de la bolsa esperada, como trazados (sin rellenos ni líneas interiores) */
 const BOLSA_ESPERA_D = BOLSA_ESPERA.piezas.filter((p) => p.formas.length).map((p) => p.formas.map((fo) => aD(fo)).join(''));
@@ -322,114 +329,199 @@ export const BolsaPunteada: React.FC<{ x: number; y: number; s: number; k: numbe
     ))}
   </g>
 );
-const P5: React.FC<{ f: number }> = ({ f }) => {
-  const t = f / FPS;
-  const kEsp = tramo(f, BE.espera, 14, 'natural');
-  const a = armar('comerciante', entrePoses2('comerciante', 'quieto', 'espera', kEsp), { bolsa: { abre: 0, lleno: 0 } }, C5);
-  const palma = a.anclas.palmaI;
-  // la bolsa punteada baja del palacio (arriba a la derecha) a la palma, y crece ×1,8 en «más»
-  const kBaja = tramo(f, BE.recuperar, BE.recuperarDura, 'pesado');
-  const kMas = tramo(f, BE.mas, 12, 'natural');
-  const crece = 1 + 0.8 * kMas + (f >= BE.mas + 12 ? asienta(t, (BE.mas + 12) / FPS, 0.06, 18, 8) : 0);
-  const sb = 1.15 * crece;
-  const x = mix(980, palma.x, kBaja), y = mix(120, palma.y - 8, kBaja) - 120 * Math.sin(Math.PI * kBaja);
-  return (
-    <g>
-      <Fondo><FondoPlaza portada={1010} e={1.6} piso={1780} /></Fondo>
-      <Plana id="v3e-com5" fig={a.fig} c={C5} />
-      {f >= BE.recuperar ? <BolsaPunteada x={x} y={y} s={sb} k={clamp(kBaja * 4)} /> : null}
-    </g>
-  );
-};
-
-/* ═════════════════════ P6 · tríptico: un funcionario por pueblo ═════════════════════ */
-const PANEL = 640;
-/** de abajo arriba: el orden en que entran (bottom = 0) */
-const PANELES = [
-  { y0: 2 * PANEL, x: 330, mira: 1 as const, pueblo: 790, espejo: false },
-  { y0: PANEL, x: 760, mira: -1 as const, pueblo: 300, espejo: true },
-  { y0: 0, x: 330, mira: 1 as const, pueblo: 790, espejo: false },
+/* ═════════════════════ P5 · LA BALANZA del comerciante (apertura V4c, 2026-12-13) ═════════════════════ */
+/*
+ * Karma (12-13): «no pongas esas imágenes de 3 casitas… busquemos otra forma de explicar sin usar lo que usaremos luego». La pirámide
+ * (virrey → corregidor → indio, flechas de plata que suben) se explica DESPUÉS; aquí la idea es solo la cuenta del que compró:
+ * «pagó tanto, espera recuperarlo y más, y lo saca de los de abajo». Afirmación del plano: LO QUE ESPERA COBRAR PESA MÁS QUE LO QUE
+ * PAGÓ. Una balanza colgada (sin pie: el cuadro de abajo queda libre para las manos):
+ *  - «Quien lo compraba»: el platillo de lo pagado (las monedas y la etiqueta «250 000 pesos», la misma de P2) está abajo; el otro, vacío.
+ *  - «esperaba recuperar»: en el platillo vacío se dibuja la bolsa punteada (la de lo que todavía no tiene, como en B5B6).
+ *  - «y más»: la bolsa punteada crece ×1,5: lo esperado es más que lo pagado (la balanza todavía no se mueve: es solo una cuenta).
+ *  - «cobrándoles a los funcionarios de abajo»: suben tres manos anónimas desde el borde de abajo (sin cuerpos, sin casas, sin
+ *    flechas) y dejan caer sus monedas en el platillo; la bolsa se llena, la balanza baja de su lado, pasa el fiel en «abajo» y en la
+ *    pausa se asienta del lado de lo cobrado. La bolsa, llena, deja de ser punteada.
+ * Claro quien paga (las manos); el comerciante no aparece: es su cuenta. Un contorno, tinta plana, ocre del canal.
+ */
+/** el pivote (gancho) y la geometría de la balanza, en px del lienzo de 1080 × 1920 */
+const BAL = { x: 540, y: 640, brazo: 350, cuelga: 440, plato: 160, hondo: 50 };
+/** inclinación del astil (grados, + = baja el platillo derecho, el de lo cobrado) */
+const INCL_PAGO = -13;
+const INCL_FIN = 11;
+/** las manos: muñeca (pantalla), ángulo muñeca → dedos, retraso de entrada (cuadros desde «cobrándoles») */
+const MANOS = [
+  { x: 640, y: 1520, a: -58, d: 0 },
+  { x: 850, y: 1590, a: -86, d: 5 },
+  { x: 1040, y: 1500, a: -114, d: 9 },
 ];
-const SF = 0.8;
-const P6: React.FC<{ f: number }> = ({ f }) => {
-  const figs = PANELES.map((p, i) => {
-    const c = { x: p.x, y: p.y0 + 330, s: SF, mira: p.mira };
-    const kSube = tramo(f, BE.abajo + BE.subeRetrasos[i], 12, 'pesado');
-    const a = armar('funcionario', entrePoses2('funcionario', 'quieto', 'sube', kSube), { bolsa: { abre: kSube, lleno: 1 } }, c);
-    return { p, c, a, k: tramo(f, BE.funcionarios + BE.funcRetrasos[i], 10, 'natural') };
-  });
-  // la plata sube de talega en talega y sale por arriba (de abajo hacia Lima)
-  const tope = (i: number) => ({ x: figs[i].a.anclas.bolsa.x, y: figs[i].a.anclas.bolsa.y - 150 * SF });
-  const flechas = [
-    { desde: tope(0), hasta: { x: figs[1].a.anclas.bolsa.x + 40, y: PANEL + 560 }, k: tramo(f, BE.abajo + 10, 16, 'pesado'), sag: -60 },
-    { desde: tope(1), hasta: { x: figs[2].a.anclas.bolsa.x + 40, y: 560 }, k: tramo(f, BE.abajo + 18, 16, 'pesado'), sag: 60 },
-    { desde: tope(2), hasta: { x: 560, y: -40 }, k: tramo(f, BE.abajo + 26, 18, 'pesado'), sag: -50 },
-  ];
-  const medio = figs[1];
+const SM = 1.9;
+/** las monedas: cada mano deja caer tres; caen en el orden de las manos, con retrasos que se acortan */
+const MONEDAS_BAL = (() => {
+  const r = azar(semillaDe('sh03-v4c-balanza'));
+  const out: { mano: number; sale: number; dx: number; dy: number }[] = [];
+  const base = BE.cobrandoles + 16;
+  const salidas = [0, 4, 7, 11, 14, 17, 20, 23, 25];
+  salidas.forEach((t, i) => out.push({ mano: i % 3, sale: base + t + MANOS[i % 3].d, dx: r.rango(-70, 70), dy: r.rango(-6, 10) }));
+  return out;
+})();
+const CAE_BAL = 9;
+/** lo pagado, en el platillo izquierdo: un montículo de 10 monedas sobre el borde */
+const PILA_PAGO: Pt[] = [
+  { x: -96, y: -6 }, { x: -32, y: -8 }, { x: 32, y: -7 }, { x: 96, y: -5 },
+  { x: -64, y: -26 }, { x: 0, y: -28 }, { x: 64, y: -25 },
+  { x: -32, y: -46 }, { x: 32, y: -47 }, { x: 0, y: -66 },
+];
+/** fracción de lo cobrado que ya llegó al platillo (0 → 1), suave */
+const llegado = (f: number) => MONEDAS_BAL.reduce((acc, m) => acc + tramo(f, m.sale + CAE_BAL - 2, 6, 'pesado'), 0) / MONEDAS_BAL.length;
+const inclinacion = (f: number) => {
+  const t = f / FPS;
+  const fin = MONEDAS_BAL[MONEDAS_BAL.length - 1].sale + CAE_BAL;
+  return mix(INCL_PAGO, INCL_FIN, llegado(f)) + (f >= fin ? asienta(t, fin / FPS, 2.2, 8, 3) : 0);
+};
+const rad = (g: number) => (g * Math.PI) / 180;
+/** el extremo del astil de cada lado (−1 izquierda, +1 derecha) y el centro del borde de su platillo (cuelga vertical) */
+const extremo = (lado: -1 | 1, g: number): Pt => ({ x: BAL.x + lado * BAL.brazo * Math.cos(rad(g)), y: BAL.y + lado * BAL.brazo * Math.sin(rad(g)) });
+const platillo = (lado: -1 | 1, g: number): Pt => { const e = extremo(lado, g); return { x: e.x, y: e.y + BAL.cuelga }; };
+
+/** un platillo con sus tres cordones (borde en `p`) */
+const Platillo: React.FC<{ e: Pt; p: Pt; children?: React.ReactNode }> = ({ e, p, children }) => {
+  const { plato: w, hondo: h } = BAL;
+  const cuenco = `M${p.x - w} ${p.y}C${p.x - w * 0.8} ${p.y + h * 1.3} ${p.x + w * 0.8} ${p.y + h * 1.3} ${p.x + w} ${p.y}Z`;
   return (
     <g>
-      {PANELES.map((p, i) => (
-        <g key={i}>
-          <Fondo><FondoPueblo y0={p.y0} alto={PANEL} pueblo={p.pueblo} espejo={p.espejo} e={0.8} horizonte={330} /></Fondo>
-        </g>
+      {[-w + 6, 0, w - 6].map((dx, i) => (
+        <line key={i} x1={e.x} y1={e.y + 10} x2={p.x + dx} y2={p.y - (i === 1 ? 12 : 0)} stroke={TINTA.tinta} strokeWidth={i === 1 ? 3 : 4} strokeLinecap="round" opacity={i === 1 ? 0.55 : 1} />
       ))}
-      {figs.map(({ p, c, a, k }, i) => (
-        <g key={i}>
-          <defs><clipPath id={`v3e-panel-${i}`}><rect x={0} y={p.y0} width={1080} height={PANEL} /></clipPath></defs>
-          <g clipPath={`url(#v3e-panel-${i})`}>
-            <Plana id={`v3e-func-${i}`} fig={a.fig} c={c} k={k} caja={[-260, 920]} />
-          </g>
-        </g>
-      ))}
-      {flechas.map((fl, i) => (
-        <FlechaFlujo key={i} id={`v3e-plata-${i}`} desde={fl.desde} hasta={fl.hasta} sagita={fl.sag} k={fl.k} color={TINTA.tinta} relleno={TINTA.luz} contorno={4} anchoCinta={18} />
-      ))}
-      {/* los cortes del tríptico: tres planos, una hoja */}
-      <path d={`M0 ${PANEL}H1080M0 ${2 * PANEL}H1080`} stroke={TINTA.tinta} strokeWidth={10} />
-      <Rotulo3 id="v3e-r-func" texto="funcionarios" linea2="de abajo" x={96} y={PANEL + 60} ancla={{ x: medio.a.anclas.cabeza.x - 60 * SF, y: medio.a.anclas.cabeza.y }}
-        k={tramo(f, BE.funcionarios + BE.funcRetrasos[1], 12, 'ligero')} />
+      <path d={cuenco} fill={TINTA.medio} stroke={TINTA.tinta} strokeWidth={6} strokeLinejoin="round" />
+      <ellipse cx={p.x} cy={p.y} rx={w} ry={12} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} />
+      {children}
     </g>
   );
 };
 
-/* ═════════════════════ P7 · «Arriba, en Lima»: plano general (el mundo de la v3d) ═════════════════════ */
-const E7 = { cx: 600, cy: 560, s: 1.5 };
-const aP7 = (p: Pt): Pt => ({ x: (p.x - E7.cx) * E7.s + 540, y: (p.y - E7.cy) * E7.s + 940 });
-const P7: React.FC<{ f: number }> = ({ f }) => {
-  // b3b4 (Karma: «Lima casi no se mueve»): la plata de los tres pueblos baja por sus ramales a la horqueta (es la del tríptico
-  // de P6), sube junta por la puerta al palacio y, cuando llega, las ventanas del palacio se encienden una por una: la plata
-  // de abajo es lo que ilumina el palacio (causa → efecto). Nada de esto es decoración: es el camino de la voz («Arriba, en Lima»).
-  const k = tramo(f, BE.arriba + 8, 26, 'pesado');
-  const llega = BE.arriba + 8 + 26;
-  const palacio = aP7({ x: 560, y: 400 });
-  const ramales = RAMALES.map((r, i) => ({
-    desde: aP7(r.via[r.via.length - 1]), k: tramo(f, BE.arriba + [0, 2, 3][i], 14, 'pesado'), sag: [10, -24, 24][i],
-  }));
+/** una mano anónima que sube desde el borde de abajo (antebrazo claro con el puño de la camisa), palma arriba */
+const ManoAbajo: React.FC<{ i: number; f: number }> = ({ i, f }) => {
+  const m = MANOS[i];
+  const k = tramo(f, BE.cobrandoles + m.d, 14, 'pesado');
+  if (k <= 0.002) return null;
+  // sube desde fuera del cuadro y se pasa apenas al llegar (acción continuada)
+  const t = f / FPS;
+  const llega = BE.cobrandoles + m.d + 14;
+  const y = mix(2180, m.y, k) + (f >= llega ? asienta(t, llega / FPS, 10, 9, 5) : 0);
+  // al soltar cada moneda la mano se inclina un poco hacia el platillo
+  const suelta = MONEDAS_BAL.filter((mo) => mo.mano === i).reduce((acc, mo) => acc + Math.sin(Math.PI * tramo(f, mo.sale - 3, 7, 'natural')), 0);
+  const a = m.a - 10 * suelta * Math.sign(m.a + 90 || 1);
+  const dir: P = [Math.cos(rad(a + 180)), Math.sin(rad(a + 180))];
+  const manga: Pieza[] = [
+    { nombre: 'manga', valor: 'luz', formas: [cap([dir[0] * 420, dir[1] * 420], 30, [dir[0] * 10, dir[1] * 10], 22)] },
+    { nombre: 'puño-camisa', valor: 'tinta', formas: [cap([dir[0] * 24, dir[1] * 24], 21, [dir[0] * 4, dir[1] * 4], 19)] },
+  ];
+  const piezas = [...manga, ...mano(`v4c-mano-${i}`, [0, 0], a, i === 2 ? -1 : 1, 'abierta')];
   return (
-    <g>
-      <g transform={`translate(540 940) scale(${E7.s}) translate(${-E7.cx} ${-E7.cy})`}>
-        <Fondo>
-          <Lima s={E7.s} />
-          <LimaFrente s={E7.s} camino={1} pueblos={[1, 1, 1]} />
-        </Fondo>
-        {/* las ventanas del palacio (Lima.tsx: x 526 + i·66, y 372, 26 × 40) se encienden cuando llega la plata */}
-        {[0, 1, 4, 5].map((i, j) => {
-          const kv = tramo(f, llega + [0, 3, 5, 6][j], 6, 'ligero');
-          return kv > 0.002 ? <rect key={i} x={526 + i * 66} y={372} width={26} height={40} fill={TINTA.luz} opacity={kv} stroke={TINTA.tinta} strokeWidth={2} /> : null;
-        })}
-        <Obj fig={SITIAL_LUZ} x={SITIAL_MUNDO.x} y={SITIAL_MUNDO.y} s={SITIAL_MUNDO.s} />
-      </g>
-      {ramales.map((r, i) => (
-        <FlechaFlujo key={i} id={`v3e-ramal-lima-${i}`} desde={r.desde} hasta={aP7({ x: HORQUETA.x, y: HORQUETA.y + 40 })} sagita={r.sag}
-          k={r.k} color={TINTA.tinta} relleno={TINTA.luz} contorno={3} anchoCinta={12} />
-      ))}
-      <FlechaFlujo id="v3e-sube-lima" desde={aP7({ x: HORQUETA.x, y: HORQUETA.y + 30 })} hasta={aP7({ x: SITIAL_MUNDO.x - 70, y: SITIAL_MUNDO.y - 20 })} sagita={-60}
-        k={k} color={TINTA.tinta} relleno={TINTA.luz} contorno={4} anchoCinta={22} />
-      <Rotulo3 id="v3e-r-lima" texto="Lima" x={150} y={420} ancla={{ x: palacio.x - 30, y: palacio.y - 20 }} k={tramo(f, BE.lima, 10, 'ligero')} />
+    <g transform={`translate(${m.x} ${y.toFixed(2)}) scale(${SM})`}>
+      <FiguraPlana fig={{ piezas, anclas: {} }} />
     </g>
   );
 };
-void PUERTA;
+/** la palma de la mano i (donde espera su moneda), en pantalla */
+const palma = (i: number, f: number): Pt => {
+  const m = MANOS[i];
+  const k = tramo(f, BE.cobrandoles + m.d, 14, 'pesado');
+  const y = mix(2180, m.y, k);
+  return { x: m.x + Math.cos(rad(m.a)) * 30 * SM, y: y + Math.sin(rad(m.a)) * 30 * SM - 14 };
+};
+
+const P5: React.FC<{ f: number }> = ({ f }) => {
+  const g = inclinacion(f);
+  const eI = extremo(-1, g), eD = extremo(1, g);
+  const pI = platillo(-1, g), pD = platillo(1, g);
+  // la bolsa de lo que espera: se dibuja con «esperaba»…«recuperar», crece en «más», se llena y deja de ser punteada al pasar el fiel
+  const kEsp = tramo(f, BE.espera, BE.recuperar - BE.espera + 6, 'natural');
+  const kMas = tramo(f, BE.mas, 12, 'natural');
+  const sBolsa = 0.95 * (1 + 0.5 * kMas);
+  const kReal = tramo(f, BE.abajo + 4, 10, 'natural');
+  const kRot = tramo(f, BE.funcionarios, 12, 'ligero');
+  return (
+    <g>
+      <Fondo><FondoSalon cx={BAL.x} piso={2040} e={1.3} /></Fondo>
+      {/* el cordón del gancho, que sale de arriba del cuadro */}
+      <line x1={BAL.x} y1={-20} x2={BAL.x} y2={BAL.y - 18} stroke={TINTA.tinta} strokeWidth={6} strokeLinecap="round" />
+      {/* lo pagado: la pila y la etiqueta del precio (la misma de P2), en el platillo izquierdo */}
+      <Platillo e={eI} p={pI}>
+        {PILA_PAGO.map((q, i) => <Moneda key={i} x={pI.x + q.x} y={pI.y + q.y} r={32} ry={12} />)}
+      </Platillo>
+      <g transform={`translate(${pI.x - 150} ${pI.y + 96}) rotate(${(-3 + 0.4 * g).toFixed(3)}) scale(0.62)`}>
+        <line x1={ETQ.w / 2 - 20} y1={-110} x2={ETQ.w / 2 - 20} y2={0} stroke={TINTA.tinta} strokeWidth={5} />
+        <Etiqueta />
+      </g>
+      {/* lo que espera cobrar: la bolsa punteada en el platillo derecho, que se llena y se vuelve real */}
+      <Platillo e={eD} p={pD}>
+        {kEsp > 0.002 ? (
+          <g>
+            {kReal > 0.002 ? <g opacity={kReal}><Obj fig={BOLSA_ESPERA} x={pD.x} y={pD.y + 6} s={sBolsa} /></g> : null}
+            <g opacity={1 - kReal}><BolsaPunteada x={pD.x} y={pD.y + 6} s={sBolsa} k={kEsp} /></g>
+          </g>
+        ) : null}
+        {/* las monedas que ya llegaron, apiladas dentro de la bolsa */}
+        {MONEDAS_BAL.map((mo, i) => (f >= mo.sale + CAE_BAL && kReal < 0.999 ? (
+          <g key={i} opacity={1 - kReal}><Moneda x={pD.x + mo.dx * 0.8} y={pD.y - 8 - 15 * Math.floor(i / 3) + mo.dy} r={32} ry={12} /></g>
+        ) : null))}
+      </Platillo>
+      {/* el astil, el fiel y el gancho */}
+      <path d={`M${eI.x} ${eI.y}L${eD.x} ${eD.y}`} stroke={TINTA.tinta} strokeWidth={26} strokeLinecap="round" />
+      <path d={`M${eI.x} ${eI.y}L${eD.x} ${eD.y}`} stroke={TINTA.medio} strokeWidth={14} strokeLinecap="round" />
+      {[eI, eD].map((e, i) => <circle key={i} cx={e.x} cy={e.y} r={12} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} />)}
+      <g transform={`translate(${BAL.x} ${BAL.y}) rotate(${g.toFixed(3)})`}>
+        <path d="M-9 0L0 -96L9 0Z" fill={TINTA.tinta} />
+      </g>
+      {/* la marca del fiel: cuando la aguja pasa por aquí, lo cobrado ya pesa lo que se pagó */}
+      <path d={`M${BAL.x - 30} ${BAL.y - 118}L${BAL.x + 30} ${BAL.y - 118}M${BAL.x} ${BAL.y - 132}L${BAL.x} ${BAL.y - 104}`} stroke={TINTA.tinta} strokeWidth={5} strokeLinecap="round" />
+      <circle cx={BAL.x} cy={BAL.y} r={22} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={6} />
+      {/* las monedas en el aire: de la palma al platillo, en arco (caen: tenso) */}
+      {MONEDAS_BAL.map((mo, i) => {
+        if (f < mo.sale || f >= mo.sale + CAE_BAL) return null;
+        const k = tramo(f, mo.sale, CAE_BAL, 'tenso');
+        const de = palma(mo.mano, mo.sale);
+        const a = { x: pD.x + mo.dx * 0.8, y: pD.y - 8 - 15 * Math.floor(i / 3) + mo.dy };
+        const x = mix(de.x, a.x, k), y = mix(de.y, a.y, k) - 170 * Math.sin(Math.PI * k);
+        return <Moneda key={i} x={x} y={y} r={30} ry={11 + 14 * Math.abs(Math.sin(k * Math.PI * 1.6))} />;
+      })}
+      {MANOS.map((_, i) => <ManoAbajo key={i} i={i} f={f} />)}
+      {/* las monedas que esperan en la palma (hasta que salen) */}
+      {MONEDAS_BAL.map((mo, i) => {
+        if (f >= mo.sale) return null;
+        const pa = palma(mo.mano, f);
+        const pila = MONEDAS_BAL.filter((o, j) => o.mano === mo.mano && j < i && f < o.sale).length;
+        return tramo(f, BE.cobrandoles + MANOS[mo.mano].d, 2, 'ligero') > 0.5 ? <Moneda key={i} x={pa.x} y={pa.y - 12 * pila} r={30} ry={11} /> : null;
+      })}
+      <Rotulo3 id="v3e-r-func" texto="funcionarios" linea2="de abajo" x={96} y={1560} ancla={{ x: MANOS[0].x - 40, y: MANOS[0].y + 90 }} k={kRot} />
+    </g>
+  );
+};
+
+/* ═════════════════════ P7 · «Arriba, en Lima»: el mapa del virreinato del inicio, que se acerca a Lima (apertura V4c) ═════════════════════ */
+/*
+ * Antes: Lima con el sillón y la plata que subía por los ramales desde tres pueblos (adelantaba la pirámide que se explica después).
+ * Ahora: vuelve el mapa del inicio, entero (el virreinato pintado), y la cámara se acerca a Lima con peso: el motivo es la voz, que
+ * va «arriba, en Lima». En «Lima» el anillo se dibuja alrededor del punto y entra su rótulo. Corte duro a P8 en «el virrey».
+ */
+const ZOOM_P7 = 2.6;
+const P7: React.FC<{ f: number }> = ({ f }) => {
+  const z = Math.exp(Math.log(ZOOM_P7) * tramo(f, BE.arriba + 4, BE.lima - BE.arriba + 4, 'pesado'));
+  const kAnillo = tramo(f, BE.lima - 2, 9, 'ligero');
+  const L = MAPA.pantalla;
+  return (
+    <g>
+      {/* f alto: sin la cartela del inicio ni su anillo (ya se leyeron); solo el mapa y el punto de Lima */}
+      <MapaVirreinato f={10_000} opacidad={1} zoom={z} />
+      {kAnillo > 0.002 ? (
+        <circle cx={L.x} cy={L.y} r={MAPA.anillo + 6} fill="none" stroke={TINTA.tinta} strokeWidth={5} pathLength={1} strokeDasharray={`${kAnillo} 1`}
+          transform={`rotate(-90 ${L.x} ${L.y})`} />
+      ) : null}
+      <Rotulo3 id="v3e-r-lima" texto="Lima" x={96} y={560} ancla={{ x: L.x - MAPA.anillo - 4, y: L.y - 10 }} k={tramo(f, BE.lima, 10, 'ligero')} />
+    </g>
+  );
+};
 
 /* ═════════════════════ P8 · el virrey y el rey de España ═════════════════════ */
 const S8 = { x: 600, y: 1560, s: 1.7 };
@@ -631,7 +723,6 @@ export const PlanosB1B2: React.FC<{ f: number }> = ({ f }) => {
     case 'P3': return <P3 f={f} />;
     case 'P4': return <P4 f={f} />;
     case 'P5': return <P5 f={f} />;
-    case 'P6': return <P6 f={f} />;
     case 'P7': return <P7 f={f} />;
     case 'P8': return <P8 f={f} />;
     case 'P9': return <P9 f={f} />;
@@ -643,14 +734,18 @@ export const PlanosB1B2: React.FC<{ f: number }> = ({ f }) => {
 
 /**
  * Sonido de 0–30 s (además de la voz y la música de `ArbolSh03`): el golpe de la etiqueta, la bolsa SOLO mientras se mueve llena
- * (P2 al volcarse, P6 las talegas que suben) y las monedas al tocar el cojín; una chinche por ficha.
+ * (P2 al volcarse) y las monedas al tocar el cojín y el platillo de la balanza (P5, apertura V4c); una chinche por ficha.
  */
 export const SonidoB1B2: React.FC = () => (
   <>
     <Sfx nombre="golpe" en={BE.etiquetaGolpe / FPS} fps={FPS} volumen={0.5} />
     <Sfx nombre="saco" en={(BE.vuelca + 1) / FPS} fps={FPS} volumen={0.3} dura={0.6} />
     <Sfx nombre="higgsfield/17-monedas-madera-a" en={(SALIDA[0] + CAIDA) / FPS} fps={FPS} volumen={0.4} dura={1.0} />
-    <Sfx nombre="saco" en={BE.abajo / FPS} fps={FPS} volumen={0.16} dura={0.5} />
+    {/* apertura V4c · la balanza: las monedas caen en el platillo (una por mano, la primera de cada una) y el fiel pasa en «abajo» */}
+    {[0, 1, 2].map((i) => (
+      <Sfx key={i} nombre="higgsfield/17-monedas-bolsa-b" en={(MONEDAS_BAL[i].sale + CAE_BAL) / FPS} fps={FPS} volumen={0.16} dura={0.35} />
+    ))}
+    <Sfx nombre="tic" en={(BE.abajo + 2) / FPS} fps={FPS} volumen={0.08} />
     <Sfx nombre="higgsfield/34-chinche-a" en={BE.ficha1 / FPS} fps={FPS} volumen={0.22} />
     <Sfx nombre="higgsfield/34-chinche-b" en={BE.ficha2 / FPS} fps={FPS} volumen={0.22} dura={1.0} />
   </>
