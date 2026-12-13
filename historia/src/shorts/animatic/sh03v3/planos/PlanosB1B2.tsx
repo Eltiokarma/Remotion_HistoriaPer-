@@ -616,6 +616,9 @@ const P9: React.FC<{ f: number; cerca?: boolean }> = ({ f, cerca }) => {
  * V4c (Karma, 2026-12-13: «pon las provincias reales del virreinato Perú de esa época»): P10 deja los pueblos de dibujo con
  * contornos inventados y pasa al mapa del sur andino con los trece corregimientos documentados (`MapaCorregimientos.tsx`; fuentes
  * en `biblia.md`, Registro 2026-12-13). Sin bordes: ninguna fuente consultada da sus límites de 1696.
+ * V4e (Karma, 2026-12-13: «Debes de poner el mapa del virreinato del Perú y poner los corregimientos, no solo los de Puno»): P10 es
+ * el mapa del virreinato de la apertura, con los 85 corregimientos de las audiencias de Lima, Charcas y Quito que tienen fuente; el
+ * pulso del mando sale de Lima y el ojo termina en Paucarcolla (`corregimientos_v4e.md`).
  */
 /** Los tres pueblos del fondo de Q10 y Q13 (b3b4): ilustración del camino, no provincias (sin contorno desde la V4c). */
 export const PUEBLOS10 = [

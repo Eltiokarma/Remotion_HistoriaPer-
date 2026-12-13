@@ -5,28 +5,34 @@ import { feature, merge } from 'topojson-client';
 import type { GeometryCollection, Topology } from 'topojson-specification';
 import paises50 from 'world-atlas/countries-50m.json';
 import tierra50 from 'world-atlas/land-50m.json';
-import { clamp, tramo } from '../../../direction/anim';
+import { clamp, mix, tramo } from '../../../direction/anim';
+import { azar } from '../../../direction/azar';
 import { fuente } from '../../../estilo/fuentes';
 import { TINTA } from '../../tinta/estilo';
+import { MAPA } from './beats';
 import { LAVADO } from './Lima';
+import { MapaVirreinato } from './MapaVirreinato';
+import { medidaRotulo } from './personajes2/Rotulo2';
 import { FONDO2 } from './personajes2/Personaje2';
 import titicaca from './titicaca_ne50.json';
 
 /**
- * sh03 V4c · LAS PROVINCIAS REALES (pedido de Karma, 2026-12-13: «en el segundo 23, cuando se diga provincia, no pongas cualquier
- * casita y un perímetro punteado todo feo, pon las provincias reales del virreinato Perú de esa época»).
+ * sh03 · LOS CORREGIMIENTOS DEL VIRREINATO.
+ * V4c (Karma, 2026-12-13: «pon las provincias reales del virreinato Perú de esa época»): en 1696 la «provincia» de un corregidor
+ * era un CORREGIMIENTO. V4e (Karma, 2026-12-13: «Debes de poner el mapa del virreinato del Perú y poner los corregimientos, no solo
+ * los de Puno»): P10 pasa del mapa del sur andino al MAPA DEL VIRREINATO ENTERO (el de la apertura, `MapaVirreinato`) con los
+ * corregimientos de las audiencias de Lima, Charcas y Quito.
  *
- * En 1696 la «provincia» de un corregidor era un CORREGIMIENTO. No hay un mapa de dominio público con sus límites que se pueda
- * calcar con garantía (y los límites de 1696 no están fijados en ninguna fuente consultada), así que NO se dibujan bordes: cada
- * corregimiento es un punto en el pueblo que le da nombre o en su cabecera documentada, sobre la misma tierra del mapa del virreinato
- * (Natural Earth 1:50 m, dominio público, `world-atlas`) y el lago Titicaca (Natural Earth 1:50 m, capa lakes, `titicaca_ne50.json`).
- * Fuentes de cada corregimiento y lo que queda [VERIFICAR]: `videos/shorts/ep1/sh03/biblia.md` (Registro, 2026-12-13 · corregimientos)
- * y `videos/shorts/ep1/sh03/v4/provincias_v4c.md`.
+ * No hay un mapa de dominio público con los límites de 1696 que se pueda calcar con garantía, así que NO se dibujan bordes: cada
+ * corregimiento es un punto en su cabecera (o, si no se halló la de la época, en el pueblo que le da nombre o en la capital actual
+ * de la provincia homónima: `verificar`). Fuentes y lo que queda [VERIFICAR]: `videos/shorts/ep1/sh03/biblia.md` (Registro,
+ * 2026-12-13 · V4c y V4e), `videos/shorts/ep1/sh03/v4/provincias_v4c.md` y `corregimientos_v4e.md`.
  *
- * Lienzo de PANTALLA, 1080 × 1920. Mercator, 230 px por grado, centrado en el sur andino: Cuzco arriba a la izquierda, el Collao
- * y el lago al centro, La Paz y Sicasica abajo a la derecha. Lima queda fuera de cuadro, al oeste: el mando entra desde ahí.
+ * Las coordenadas son las del pueblo actual, redondeadas a 0,01°, de memoria del agente: [VERIFICAR] contra un nomenclátor (no se
+ * pudo abrir uno en la sesión). En el mapa del virreinato (16,8 px por grado en el cuadro 0; ×2,6 al final de P10) 0,1° son 2–5 px.
  */
 
+export type Audiencia = 'lima' | 'charcas' | 'quito';
 /** Un corregimiento: nombre, el punto (lon, lat) donde se marca y qué es ese punto. */
 export type Corregimiento = {
   id: string;
@@ -35,31 +41,145 @@ export type Corregimiento = {
   lat: number;
   /** el pueblo del punto */
   pueblo: string;
+  audiencia: Audiencia;
   /** true si la cabecera de 1696 no está confirmada por una fuente (el punto es el pueblo homónimo o la capital actual) */
   verificar: boolean;
-  /** dónde va el nombre respecto del punto (px del mapa de P10) y su alineación */
-  et: [number, number, 'start' | 'middle' | 'end'];
 };
 
+const C = (id: string, nombre: string, pueblo: string, lon: number, lat: number, audiencia: Audiencia, verificar = true): Corregimiento =>
+  ({ id, nombre, pueblo, lon, lat, audiencia, verificar });
+
 /**
- * Los trece. Orden: de Lima hacia el sureste (así llegan los rayos del mando). Las coordenadas son las del pueblo actual,
- * redondeadas a 0,01° (≈ 1 km; a 230 px/° son 2 px): [VERIFICAR] cotejo con un nomenclátor, no se pudo abrir uno en la sesión.
+ * AUDIENCIA DE LIMA · los 48 corregimientos de sus cinco tenencias de gobierno hacia 1776 (Wikipedia en español, «Real Audiencia de
+ * Lima», vista solo en el buscador [EXT]; el total, 48, lo da la misma entrada). Que la lista fuera la misma en 1696 es INFERIDO: los
+ * corregimientos duran de Toledo (1570s) a las intendencias (1784), pero alguno pudo crearse, partirse o unirse entre 1696 y 1776.
+ * Apoyo independiente para el área del Perú actual: Seminario 2016, pp. 1241–1242 (provincias de 1827 «sobre la base del mapa de
+ * corregimientos del siglo XVIII» de Tantaleán 2011, p. 256), que en la bibliografía del repo nombra casi todos.
  */
-export const CORREGIMIENTOS: Corregimiento[] = [
-  { id: 'cuzco', nombre: 'Cuzco', lon: -71.97, lat: -13.52, pueblo: 'Cuzco', verificar: false, et: [20, -16, 'start'] },
-  { id: 'quispicanchis', nombre: 'Quispicanchis', lon: -71.62, lat: -13.69, pueblo: 'Urcos', verificar: true, et: [18, 34, 'start'] },
-  { id: 'canas', nombre: 'Canas y Canchis', lon: -71.41, lat: -14.14, pueblo: 'Tinta', verificar: true, et: [20, 30, 'start'] },
-  { id: 'lampa', nombre: 'Lampa', lon: -70.37, lat: -15.36, pueblo: 'Lampa', verificar: false, et: [-20, 12, 'end'] },
-  { id: 'azangaro', nombre: 'Azángaro', lon: -70.2, lat: -14.91, pueblo: 'Azángaro', verificar: false, et: [20, 10, 'start'] },
-  { id: 'carabaya', nombre: 'Carabaya', lon: -70.02, lat: -14.36, pueblo: 'Crucero', verificar: true, et: [20, 10, 'start'] },
-  { id: 'paucarcolla', nombre: 'Paucarcolla', lon: -70.02, lat: -15.84, pueblo: 'Puno (cabecera desde 1668)', verificar: false, et: [-26, -12, 'end'] },
-  { id: 'chucuito', nombre: 'Chucuito', lon: -69.89, lat: -15.89, pueblo: 'Chucuito', verificar: false, et: [-14, 46, 'end'] },
-  { id: 'omasuyos', nombre: 'Omasuyos', lon: -68.68, lat: -16.05, pueblo: 'Achacachi', verificar: true, et: [22, 26, 'start'] },
-  { id: 'larecaja', nombre: 'Larecaja', lon: -68.65, lat: -15.77, pueblo: 'Sorata', verificar: true, et: [22, -6, 'start'] },
-  { id: 'pacajes', nombre: 'Pacajes', lon: -68.6, lat: -17.03, pueblo: 'Caquiaviri', verificar: true, et: [-20, 30, 'end'] },
-  { id: 'lapaz', nombre: 'La Paz', lon: -68.15, lat: -16.5, pueblo: 'La Paz', verificar: false, et: [20, 12, 'start'] },
-  { id: 'sicasica', nombre: 'Sicasica', lon: -67.73, lat: -17.33, pueblo: 'Sicasica', verificar: false, et: [14, 46, 'end'] },
+const LIMA: Corregimiento[] = [
+  // tenencia de Lima (15)
+  C('lima', 'Cercado de Lima', 'Lima', -77.04, -12.05, 'lima', false),
+  C('chancay', 'Chancay', 'Chancay', -77.27, -11.57, 'lima'),
+  C('canta', 'Canta', 'Canta', -76.62, -11.47, 'lima'),
+  C('huarochiri', 'Huarochirí', 'Huarochirí', -76.23, -12.14, 'lima'),
+  C('yauyos', 'Yauyos', 'Yauyos', -75.91, -12.46, 'lima'),
+  C('canete', 'Cañete', 'Cañete', -76.39, -13.08, 'lima'),
+  C('ica', 'Ica', 'Ica', -75.73, -14.07, 'lima'),
+  C('santa', 'Santa', 'Santa', -78.62, -8.98, 'lima'),
+  C('huaylas', 'Huaylas', 'Huaraz', -77.53, -9.53, 'lima'),
+  C('conchucos', 'Conchucos', 'Huari', -77.17, -9.35, 'lima'),
+  C('cajatambo', 'Cajatambo', 'Cajatambo', -76.99, -10.47, 'lima'),
+  C('huamalies', 'Huamalíes', 'Llata', -76.82, -9.55, 'lima'),
+  C('huanuco', 'Huánuco', 'Huánuco', -76.24, -9.93, 'lima'),
+  C('tarma', 'Tarma', 'Tarma', -75.69, -11.42, 'lima'),
+  C('jauja', 'Jauja', 'Jauja', -75.5, -11.77, 'lima'),
+  // tenencia de Trujillo (7)
+  C('trujillo', 'Trujillo', 'Trujillo', -79.03, -8.11, 'lima', false),
+  C('sana', 'Saña o Lambayeque', 'Saña', -79.58, -6.92, 'lima'),
+  C('piura', 'Piura', 'Piura', -80.63, -5.19, 'lima'),
+  C('cajamarca', 'Cajamarca', 'Cajamarca', -78.51, -7.16, 'lima'),
+  C('pataz', 'Cajamarquilla o Pataz', 'Pataz', -77.6, -7.78, 'lima'),
+  C('chachapoyas', 'Chachapoyas', 'Chachapoyas', -77.87, -6.23, 'lima'),
+  C('luya', 'Luya y Chillaos', 'Lamud', -77.93, -6.14, 'lima'),
+  // tenencia de Arequipa (6)
+  C('arequipa', 'Arequipa', 'Arequipa', -71.54, -16.4, 'lima', false),
+  C('camana', 'Camaná', 'Camaná', -72.71, -16.62, 'lima'),
+  C('condesuyos', 'Condesuyos', 'Chuquibamba', -72.65, -15.84, 'lima'),
+  C('caylloma', 'Caylloma', 'Caylloma', -71.77, -15.19, 'lima'),
+  C('moquegua', 'Moquegua', 'Moquegua', -70.94, -17.19, 'lima'),
+  C('arica', 'Arica', 'Arica', -70.31, -18.48, 'lima'),
+  // tenencia de Huamanga (8)
+  C('huamanga', 'Huamanga', 'Huamanga', -74.22, -13.16, 'lima', false),
+  C('huanta', 'Huanta', 'Huanta', -74.25, -12.94, 'lima'),
+  C('huancavelica', 'Huancavelica', 'Huancavelica', -74.98, -12.79, 'lima'),
+  C('angaraes', 'Angaraes', 'Lircay', -74.72, -12.98, 'lima'),
+  C('castrovirreyna', 'Castrovirreyna', 'Castrovirreyna', -75.31, -13.28, 'lima'),
+  C('vilcas', 'Vilcashuamán', 'Vilcashuamán', -73.95, -13.65, 'lima'),
+  C('lucanas', 'Lucanas', 'Puquio', -74.13, -14.7, 'lima'),
+  C('parinacochas', 'Parinacochas', 'Coracora', -73.78, -15.02, 'lima'),
+  // tenencia del Cuzco (12)
+  C('cuzco', 'Cuzco', 'Cuzco', -71.97, -13.52, 'lima', false),
+  C('quispicanchis', 'Quispicanchis', 'Urcos', -71.62, -13.69, 'lima'),
+  C('canas', 'Canas y Canchis o Tinta', 'Tinta', -71.41, -14.14, 'lima'),
+  C('abancay', 'Abancay', 'Abancay', -72.88, -13.63, 'lima'),
+  C('chumbivilcas', 'Chumbivilcas', 'Santo Tomás', -72.08, -14.45, 'lima'),
+  C('calca', 'Calca y Lares', 'Calca', -71.96, -13.32, 'lima'),
+  C('andahuaylas', 'Andahuaylas', 'Andahuaylas', -73.39, -13.66, 'lima'),
+  C('cotabambas', 'Cotabambas', 'Tambobamba', -72.17, -13.94, 'lima'),
+  C('aymaraes', 'Aymaraes', 'Chalhuanca', -73.25, -14.29, 'lima'),
+  C('paruro', 'Chilques y Masques o Paruro', 'Paruro', -71.84, -13.76, 'lima'),
+  C('paucartambo', 'Paucartambo', 'Paucartambo', -71.6, -13.32, 'lima'),
+  C('urubamba', 'Urubamba', 'Urubamba', -72.12, -13.3, 'lima'),
 ];
+
+/**
+ * AUDIENCIA DE CHARCAS · 27 corregimientos en el s. XVIII según la Wikipedia en español («Provincia de Charcas», vista solo en el
+ * buscador [EXT]), agrupados por diócesis en «Real Audiencia de Charcas» (espejo kiwix de la Wikipedia en recursos.mec.edu.py, visto
+ * solo en el buscador [EXT]): La Plata (Oruro, Paria, Carangas, Chayanta, Cochabamba, Porco, Tarija, Tomina, Yamparaes, Lipes,
+ * Atacama, Apolobamba, Pilaya y Paspaya, Pomabamba, y La Plata–Potosí), La Paz (Larecaja, Sicasica, Pacajes, Omasuyos, Chucuito y
+ * Paucarcolla), Santa Cruz (Mizque) y el obispado del Cuzco (Lampa, Azángaro, Carabaya, que la entrada de la Audiencia de Lima pone
+ * bajo Charcas). Chichas, en la lista de los que dependían de La Plata hacia 1629 (Wikipedia en inglés, «Corregimiento of Potosí»,
+ * buscador [EXT]). Los seis del Collao y La Paz ya tenían fuente en la V4c (Cole 1985; Gil Montero 2016/2017). Aquí salen 28 puntos
+ * (La Plata y Potosí van separados; La Paz, de la V4c; se suma Chichas): la cuenta exacta de 1696 queda [VERIFICAR] y no se escribe en pantalla.
+ */
+const CHARCAS: Corregimiento[] = [
+  // el Collao y La Paz (los trece de la V4c que no son del Cuzco)
+  C('lampa', 'Lampa', 'Lampa', -70.37, -15.36, 'charcas', false),
+  C('azangaro', 'Azángaro', 'Azángaro', -70.2, -14.91, 'charcas', false),
+  C('carabaya', 'Carabaya', 'Crucero', -70.02, -14.36, 'charcas'),
+  C('paucarcolla', 'Paucarcolla', 'Puno (cabecera desde 1668)', -70.02, -15.84, 'charcas', false),
+  C('chucuito', 'Chucuito', 'Chucuito', -69.89, -15.89, 'charcas', false),
+  C('omasuyos', 'Omasuyos', 'Achacachi', -68.68, -16.05, 'charcas'),
+  C('larecaja', 'Larecaja', 'Sorata', -68.65, -15.77, 'charcas'),
+  C('pacajes', 'Pacajes', 'Caquiaviri', -68.6, -17.03, 'charcas'),
+  C('lapaz', 'La Paz', 'La Paz', -68.15, -16.5, 'charcas', false),
+  C('sicasica', 'Sicasica', 'Sicasica', -67.73, -17.33, 'charcas', false),
+  C('apolobamba', 'Apolobamba', 'Apolo', -68.41, -14.72, 'charcas'),
+  // arzobispado de La Plata
+  C('laplata', 'La Plata', 'La Plata (Sucre)', -65.26, -19.04, 'charcas', false),
+  C('potosi', 'Potosí', 'Potosí', -65.75, -19.58, 'charcas', false),
+  C('oruro', 'Oruro', 'Oruro', -67.11, -17.97, 'charcas', false),
+  C('paria', 'Paria', 'Paria', -67.0, -17.87, 'charcas'),
+  C('carangas', 'Carangas', 'Corque', -67.68, -18.35, 'charcas'),
+  C('chayanta', 'Chayanta', 'Chayanta', -66.42, -18.45, 'charcas'),
+  C('cochabamba', 'Cochabamba', 'Cochabamba', -66.16, -17.39, 'charcas', false),
+  C('porco', 'Porco', 'Porco', -65.95, -19.83, 'charcas'),
+  C('chichas', 'Chichas', 'Tupiza', -65.72, -21.44, 'charcas'),
+  C('lipes', 'Lipes', 'San Antonio de Lípez', -66.9, -21.8, 'charcas'),
+  C('atacama', 'Atacama', 'San Pedro de Atacama', -68.2, -22.91, 'charcas'),
+  C('tarija', 'Tarija', 'Tarija', -64.73, -21.53, 'charcas', false),
+  C('pilaya', 'Pilaya y Paspaya', 'Camargo (Cinti)', -65.21, -20.64, 'charcas'),
+  C('yamparaes', 'Yamparaes', 'Yamparáez', -65.12, -19.19, 'charcas'),
+  C('tomina', 'Tomina', 'Tomina', -64.37, -19.18, 'charcas'),
+  C('pomabamba', 'Pomabamba', 'Azurduy', -64.42, -20.1, 'charcas'),
+  // obispado de Santa Cruz
+  C('mizque', 'Mizque', 'Mizque', -65.34, -17.94, 'charcas'),
+];
+
+/**
+ * AUDIENCIA DE QUITO · Quito, Otavalo, Ibarra, Latacunga, Riobamba, Chimbo, Cuenca y Loja en la sierra y Guayaquil en la costa
+ * (EcuRed, «Real Audiencia de Quito», vista solo en el buscador [EXT]). La entrada NO fecha la lista: que sean los de 1696 es
+ * inferido ([VERIFICAR] con Phelan 1967 o Ponce Leiva). Riobamba va en su sitio anterior al terremoto de 1797 (Cajabamba).
+ * Las gobernaciones (Popayán, Quijos, Jaén, Maynas, Esmeraldas) no son corregimientos: no se marcan.
+ */
+const QUITO: Corregimiento[] = [
+  C('quito', 'Quito', 'Quito', -78.51, -0.22, 'quito', false),
+  C('otavalo', 'Otavalo', 'Otavalo', -78.26, 0.23, 'quito', false),
+  C('ibarra', 'Ibarra', 'Ibarra', -78.12, 0.35, 'quito', false),
+  C('latacunga', 'Latacunga', 'Latacunga', -78.62, -0.93, 'quito', false),
+  C('riobamba', 'Riobamba', 'Cajabamba (Riobamba antigua)', -78.77, -1.7, 'quito'),
+  C('chimbo', 'Chimbo', 'San José de Chimbo', -79.04, -1.68, 'quito'),
+  C('cuenca', 'Cuenca', 'Cuenca', -79.0, -2.9, 'quito', false),
+  C('loja', 'Loja', 'Loja', -79.2, -4.0, 'quito', false),
+  C('guayaquil', 'Guayaquil', 'Guayaquil', -79.89, -2.19, 'quito', false),
+];
+
+/**
+ * Los 85 puntos (48 + 28 + 9). Quedan SIN puntos, a propósito y declarado: Chile, Tucumán, Paraguay, Buenos Aires, Panamá y Santa Fe
+ * (no se halló en la sesión una lista citable de sus corregimientos para 1696); el ocre del virreinato sigue diciendo que eran parte.
+ */
+export const CORREGIMIENTOS: Corregimiento[] = [...LIMA, ...CHARCAS, ...QUITO];
+
 /**
  * El corregimiento del corregidor que sigue (P11, Q1–Q3): PAUCARCOLLA. El castigo y el destierro que muestra Q3 tienen su fuente en
  * el corregidor Andrés Flores en Laicacota, 1665 (Quiroz 2013, p. 105, «el corregidor local»), y Laicacota quedaba en el
@@ -119,23 +239,33 @@ export const FondoMapaCorr: React.FC<{ geo: ReturnType<typeof useMapaCorr>; id: 
   </g>
 );
 
-/** el punto donde un rayo Lima → corregimiento entra al cuadro (fracción del rayo) */
-const entrada = (a: Pt, b: Pt) => {
-  let t = 0;
-  for (let i = 0; i <= 200; i++) {
-    t = i / 200;
-    const x = a.x + (b.x - a.x) * t, y = a.y + (b.y - a.y) * t;
-    if (x >= -30 && y >= -30) break;
-  }
-  return t;
-};
+/** la misma proyección que `MapaVirreinato`, con Lima en el origen (px del mapa sin zoom) */
+const proyVirr = () => geoMercator().scale(MAPA.k0).center([MAPA.lima.lon, MAPA.lima.lat]).translate([0, 0]);
+
+/** P10: zoom final alrededor de Lima, el mismo ×2,6 de P7 («Arriba, en Lima»): entran de Quito a Tarija y Paucarcolla queda en el
+ *  centro-derecha. Con ×3 Quito tocaba el rótulo «corregimientos» y el sur se salía. */
+const ZOOM_P10 = 2.6;
+/** los dos rótulos (px de pantalla, esquina superior izquierda), elegidos para no tapar ningún punto con zoom ≤ 2,6 (comprobado
+ *  con la proyección: ninguno de los 85 cae a menos de 14 px de las cajas ni del hilo, salvo Chucuito, pegado a Puno) */
+const ROT_CORR = { x: 96, y: 140 };
+const ROT_ELEGIDO = { x: 640, y: 800 };
 
 /**
- * P10 · «Debajo, en cada provincia»: el mapa del sur andino. En «Debajo» el mando sale de Lima (fuera de cuadro, al oeste) en
- * rayos rectos, uno por corregimiento (dependían del virrey, no unos de otros); cada rayo llega a su pueblo y ahí se asienta un
- * punto de tinta. Llegan en cascada alrededor de «cada provincia». En «provincia», el rótulo «corregimientos» (el nombre de la
- * provincia en 1696: el dato que la voz no dice). Después, Paucarcolla se marca con un anillo: el corregidor del plano siguiente es el
- * de Paucarcolla (ver ELEGIDO).
+ * P10 · «Debajo, en cada provincia, mandaba un corregidor» (V4e, Karma 2026-12-13: «Debes de poner el mapa del virreinato del Perú
+ * y poner los corregimientos, no solo los de Puno»). El MISMO mapa del virreinato de la apertura y de P7 (Sudamérica entera, el ocre
+ * de 1696, Lima con su punto y su anillo en el mismo lugar de pantalla), para que se reconozca.
+ *
+ * Beats (cuadros V3; d = «Debajo»):
+ * | Pieza | Papel | Arranca | Dura | Movimiento y peso | Relación |
+ * | pulso de Lima | protagonista (el mando sale de Lima) | d+2 | 26 | anillo que se abre desde Lima, natural, se apaga al abrirse | — |
+ * | 85 puntos | protagonista (en CADA provincia) | al pasar el pulso | 5 | se asientan (se pasan y vuelven), ligero | enganchados al pulso: cada uno cae cuando el anillo llega a su distancia (+ azar ±7 px, semilla) |
+ * | cámara | apoyo (recorrer hacia el sur andino) | d+26 | 28 | ×1 → ×2,6 alrededor de Lima, pesado | en serie con el pulso (empieza cuando ya llegó casi a todo) |
+ * | «corregimientos» | apoyo (el nombre de la provincia en 1696) | provincia+2 | 10 | rótulo que se escribe | sin hilo: nombra a todos los puntos |
+ * | hilo Lima → Paucarcolla | apoyo (el mando que llega al corregidor del plano siguiente) | d+50 | 10 | arco, ligero | en serie con la cámara (empieza cuando ya frenó) |
+ * | anillo y rótulo «Paucarcolla» | protagonista final (el ojo termina ahí) | d+57 | 9 | ligero | al llegar el hilo |
+ * Sin movimiento, a propósito: los puntos no laten después de asentarse; no hay rayos a los 85 (serían una telaraña); no se rotulan
+ * los demás nombres (en 2,7 s no se leen: se lee que son muchos, y el ojo termina en Paucarcolla); Lima no se rotula de nuevo (lo
+ * hizo P7 en el mismo punto de pantalla).
  */
 export const MapaCorregimientos: React.FC<{
   f: number;
@@ -143,68 +273,69 @@ export const MapaCorregimientos: React.FC<{
   debajo: number; provincia: number; fin: number;
   Rotulo: React.FC<{ id: string; x: number; y: number; texto: string; linea2?: string; ancla?: Pt; k: number }>;
 }> = ({ f, debajo, provincia, fin, Rotulo }) => {
-  const p = useMemo(() => proyCorr(), []);
-  const geo = useMapaCorr(p);
-  const n = geo.puntos.length;
-  // los rayos: salen 5 c después del corte (primero se ve el mapa quieto), en cascada de 1,6 c; 24 c cada uno, natural.
-  // Llegan entre ~792 y ~811 (V3): la cascada cubre «cada provincia» (795–803).
-  const rayos = geo.puntos.map((q, i) => {
-    const sale = debajo + 5 + 1.6 * i;
-    const k0 = entrada(geo.lima, q);
-    const k = tramo(f, sale, 24, 'natural');
-    return { q, k0, k, llega: sale + 24 };
-  });
-  const elegido = geo.puntos.find((q) => q.id === ELEGIDO)!;
-  const kAnillo = tramo(f, provincia + 14, 8, 'ligero');
-  const kLima = tramo(f, debajo + 2, 8, 'ligero');
-  // «Lima» se escribe junto al abanico, en el borde izquierdo, a la altura media de las entradas
-  const yLima = rayos.reduce((s, r) => s + (geo.lima.y + (r.q.y - geo.lima.y) * (-geo.lima.x / (r.q.x - geo.lima.x))), 0) / n;
+  const L = MAPA.pantalla;
+  const puntos = useMemo(() => {
+    const p = proyVirr();
+    const r = azar(1696);
+    return CORREGIMIENTOS.map((c) => {
+      const q = aPt(p([c.lon, c.lat]));
+      // distancia a Lima (px del mapa sin zoom) con un poco de azar: los que están a la misma distancia no caen juntos
+      return { ...c, q, dist: Math.hypot(q.x, q.y) + (c.id === 'lima' ? 0 : r.rango(-7, 7)) };
+    });
+  }, []);
+  const RMAX = Math.max(...puntos.map((c) => c.dist)) + 14;
+  // el pulso: un anillo que se abre desde Lima (natural, 26 c) y se apaga mientras se abre
+  const kPulso = tramo(f, debajo + 2, 26, 'natural');
+  const rPulso = RMAX * kPulso;
+  // la cámara: de ×1 (el virreinato entero, como en la apertura) a ×2,6 alrededor de Lima, pesada (arranca despacio y frena)
+  const z = Math.exp(Math.log(ZOOM_P10) * tramo(f, debajo + 26, 28, 'pesado'));
+  const aPantalla = (q: Pt): Pt => ({ x: L.x + z * q.x, y: L.y + z * q.y });
+  const rPunto = 4.2 + 1.6 * z;
+  const elegido = puntos.find((c) => c.id === ELEGIDO)!;
+  const E = aPantalla(elegido.q);
+  // el hilo del mando Lima → Paucarcolla: un arco (que sale hacia el sur y entra por el oeste), ligero
+  const kHilo = tramo(f, debajo + 50, 10, 'ligero');
+  const ctrl = { x: mix(L.x, E.x, 0.25), y: mix(L.y, E.y, 0.9) + 40 };
+  const rAnillo = rPunto + 12 + 8 * tramo(f, debajo + 57, 9, 'ligero');
+  const kAnillo = tramo(f, debajo + 57, 9, 'ligero');
+  const rotE = medidaRotulo(elegido.nombre);
   void fin;
   return (
     <g>
-      <FondoMapaCorr geo={geo} id="v4c-p10" />
-      {/* los rayos del mando: tinta, finos (son trece); se dibujan de la entrada al cuadro hacia el pueblo */}
-      {rayos.map((r, i) => {
-        if (r.k <= 0.002) return null;
-        const desde = { x: geo.lima.x + (r.q.x - geo.lima.x) * r.k0, y: geo.lima.y + (r.q.y - geo.lima.y) * r.k0 };
-        const x = desde.x + (r.q.x - desde.x) * r.k, y = desde.y + (r.q.y - desde.y) * r.k;
-        // al llegar, el rayo se aclara (queda como rastro): manda el punto, no la línea
-        const op = 0.85 - 0.6 * tramo(f, r.llega + 2, 10, 'natural');
-        return <line key={i} x1={desde.x} y1={desde.y} x2={x} y2={y} stroke={TINTA.tinta} strokeWidth={4} strokeLinecap="round" opacity={op} />;
-      })}
-      {/* los puntos: se asientan al llegar su rayo (se pasan y vuelven) */}
-      {rayos.map((r, i) => {
-        const k = tramo(f, r.llega - 1, 6, 'ligero');
+      <MapaVirreinato f={10_000} opacidad={1} zoom={z} />
+      {/* el pulso del mando: sale de Lima y se apaga al abrirse */}
+      {kPulso > 0.002 && kPulso < 0.999 ? (
+        <circle cx={L.x} cy={L.y} r={rPulso * z} fill="none" stroke={TINTA.tinta} strokeWidth={4} opacity={0.75 * (1 - kPulso)} />
+      ) : null}
+      {/* los corregimientos: un punto de tinta con halo de papel, cada uno se asienta cuando el pulso llega a él */}
+      {puntos.map((c) => {
+        if (c.id === 'lima') return null;
+        const k = clamp((rPulso - c.dist) / 18);
         if (k <= 0.002) return null;
-        const pasa = 1 + 0.35 * Math.sin(Math.PI * clamp(k));
+        const pasa = 1 + 0.4 * Math.sin(Math.PI * k);
+        const P = aPantalla(c.q);
+        if (P.x < -20 || P.x > 1100 || P.y < -20 || P.y > 1940) return null;
         return (
-          <g key={i}>
-            <circle cx={r.q.x} cy={r.q.y} r={14 * pasa} fill={TINTA.luz} />
-            <circle cx={r.q.x} cy={r.q.y} r={10 * pasa} fill={TINTA.tinta} />
+          <g key={c.id}>
+            <circle cx={P.x} cy={P.y} r={(rPunto + 2.5) * pasa} fill={TINTA.luz} />
+            <circle cx={P.x} cy={P.y} r={rPunto * pasa} fill={TINTA.tinta} />
           </g>
         );
       })}
-      {/* los nombres: rotulación del mapa (cursiva de lugar, con halo de papel), cada uno con su punto. No son rótulos de dato
-          sino la toponimia del mapa, como «Mar del Sur» en el del virreinato (excepción de saturación declarada en provincias_v4c.md) */}
-      {rayos.map((r, i) => {
-        const k = tramo(f, r.llega + 1, 6, 'ligero');
-        if (k <= 0.002 || r.q.id === ELEGIDO) return null;
-        return (
-          <text key={i} x={r.q.x + r.q.et[0]} y={r.q.y + r.q.et[1]} textAnchor={r.q.et[2]} fontFamily={fuente.imprentaItalica} fontSize={32}
-            fill={TINTA.tinta} stroke={FONDO2.ocre} strokeWidth={7} paintOrder="stroke" strokeLinejoin="round" opacity={k}>{r.q.nombre}</text>
-        );
-      })}
-      {/* el elegido (Paucarcolla): el anillo (como el de Lima en el mapa del virreinato) y su nombre más grande, en versalitas de imprenta */}
-      {kAnillo > 0.002 ? (
-        <g opacity={clamp(kAnillo * 2)}>
-          <circle cx={elegido.x} cy={elegido.y} r={22 + 10 * kAnillo} fill="none" stroke={TINTA.tinta} strokeWidth={5} />
-          <text x={elegido.x + elegido.et[0]} y={elegido.y + elegido.et[1]} textAnchor="end" fontFamily={fuente.imprenta} fontSize={46}
-            fill={TINTA.tinta} stroke={FONDO2.ocre} strokeWidth={9} paintOrder="stroke" strokeLinejoin="round" letterSpacing="0.04em">{elegido.nombre}</text>
-        </g>
+      {/* Lima: el anillo de la apertura, que se queda (el origen del mando) */}
+      <circle cx={L.x} cy={L.y} r={MAPA.anillo} fill="none" stroke={TINTA.tinta} strokeWidth={4} />
+      {/* el hilo del mando hasta Paucarcolla */}
+      {kHilo > 0.002 ? (
+        <path d={`M${L.x} ${L.y}Q${ctrl.x} ${ctrl.y} ${E.x} ${E.y}`} fill="none" stroke={TINTA.tinta} strokeWidth={5} strokeLinecap="round"
+          pathLength={1} strokeDasharray={`${kHilo} 1`} />
       ) : null}
-      {/* «Lima», nombre de lugar en cursiva, con la flecha hacia afuera del cuadro: el mando entra desde ahí */}
-      <text x={30} y={yLima - 40} fontFamily={fuente.imprentaItalica} fontSize={50} fill={TINTA.tinta} opacity={kLima}>‹ Lima</text>
-      <Rotulo id="v4c-p10-corr" texto="corregimientos" x={330} y={300} k={tramo(f, provincia + 2, 10, 'ligero')} />
+      {/* Paucarcolla: el anillo (como el de Lima) y su nombre */}
+      {kAnillo > 0.002 ? (
+        <circle cx={E.x} cy={E.y} r={rAnillo} fill="none" stroke={TINTA.tinta} strokeWidth={5} opacity={clamp(kAnillo * 2)} />
+      ) : null}
+      <Rotulo id="v4e-p10-corr" texto="corregimientos" x={ROT_CORR.x} y={ROT_CORR.y} k={tramo(f, provincia + 2, 10, 'ligero')} />
+      <Rotulo id="v4e-p10-pauc" texto={elegido.nombre} x={Math.min(1080 - 54 - rotE.w, ROT_ELEGIDO.x)} y={ROT_ELEGIDO.y}
+        ancla={{ x: E.x + 0.6 * rAnillo, y: E.y - 0.8 * rAnillo }} k={tramo(f, debajo + 58, 10, 'ligero')} />
     </g>
   );
 };
