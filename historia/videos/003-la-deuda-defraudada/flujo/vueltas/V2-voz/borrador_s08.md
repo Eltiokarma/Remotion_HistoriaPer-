@@ -83,3 +83,33 @@ En marzo de mil ochocientos cincuenta y siete, Castilla y el Congreso dieron otr
 Dos meses después, el gobierno de Castilla aceptó que las flotas británica y francesa protegieran las islas del guano, para resguardar a los que tenían bonos. Con ese apoyo extranjero, Castilla pudo derrotar a Vivanco y gobernar varios años sin que nadie le disputara el poder.
 
 Entonces, ¿cómo se le quita la mancha a una deuda que ya cambió de manos? La junta encontró el fraude, pero buena parte de los vales ya eran bonos de deuda externa, casi todos en manos de extranjeros. Y detrás de esos bonos había diplomáticos, barcos de guerra y una ley que lo restauró todo.
+
+---
+
+# ESC 9 — quinto borrador, cronológico (2026-12-13)
+
+El canje era la jugada: quien cambiaba un vale por un bono convertía cuatrocientos pesos en casi mil. Y el que más ganaba era el que había comprado los vales baratos, antes de que se supiera que podían cambiarse por bonos.
+
+La idea venía de arriba. En mil ochocientos cincuenta y dos, Echenique le escribió a Mendiburu, su enviado a Londres, que había otra operación que «podría servir de aliciente a los banqueros»: trasladar cinco millones de la deuda interna a la externa. Años después, en sus memorias, explicó que el canje bajaba el interés que pagaba la nación. Y lo otro lo dijo sin rodeos: servía para que los vales tomaran «mayor valor en favor de los tenedores».
+
+En mil ochocientos cincuenta y tres, la idea se cumplió con dos contratos de canje que no se publicaron mientras Echenique gobernó. Eran con dos casas francesas que vendían el guano del Estado en Europa, Uribarren y Montané. Mendiburu contó después que firmó el de Uribarren en Londres por órdenes de Echenique, y que el de Montané se firmó en Lima sin avisarle.
+
+Quien tenía vales no podía canjearlos por su cuenta: el canje solo existía dentro de esos contratos, y la puerta la tenían las casas. Como los contratos eran secretos, dice Quiroz, solo un grupo reducido de personas privilegiadas pudo entrar en el negocio. Esas casas compraron vales en Lima a cuatrocientos pesos o menos por cada mil, y después de los canjes esos vales subieron a más de la mitad de lo que decían. Mendiburu también escribió que el gobierno sabía que Torrico y sus amigos tenían gruesas sumas en esos bonos.
+
+Con esos tres contratos, cerca de la mitad de los veinticuatro millones se volvió deuda externa, en silencio. Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el país tendría que pagar enteros, con el dinero del guano. Quiroz llama a esos canjes un lavado: se diseñaron para que los vales manchados por su origen salieran limpios, como bonos.
+
+---
+
+# ESC 14 — Tabla rasa, tercer borrador (2026-12-13)
+
+Los que tenían vales y bonos protestaron, y decían que un vale era como un billete: quien lo había comprado no tenía por qué perder. En enero de mil ochocientos cincuenta y siete, sus representantes le llevaron una petición al gobierno de Castilla. Eran tres, y uno de ellos era Joseph Hegan, el mismo del canje de los dos millones y del ferrocarril. Hablaban por los que habían entrado en los contratos de Uribarren, de Montané y de Hegan, y también por los tenedores de Europa.
+
+Para entonces, Castilla estaba acorralado por tres lados. El general Vivanco se había levantado contra él en Arequipa, y la escuadra de guerra del Perú se había pasado a su bando. Esos barcos amenazaban el Callao y los puertos de la costa, y llegaron a tomar las islas de Chincha, de donde salía el guano. Desde afuera, Echenique también conspiraba, y según Quiroz buscaba contratar mercenarios en Estados Unidos. Y los barcos de guerra ingleses y franceses estaban listos para intervenir, porque sus gobiernos llegaron a discutir un bloqueo del Callao o la captura de las islas.
+
+Los diplomáticos de Gran Bretaña y de Francia pusieron una condición para apoyar a Castilla: que reconociera todos los vales emitidos y canjeados bajo Echenique, con sus intereses atrasados. Según Quiroz, aceptar lo que pedían los extranjeros era probablemente lo único que Castilla podía hacer para seguir en el poder. Elías, que se oponía a restaurar los vales, ya había tenido que dejar el ministerio por esa presión.
+
+En marzo de mil ochocientos cincuenta y siete, Castilla y el Congreso dieron otra ley, que volvió a dar por buenos todos los vales. La misma ley confirmó los tres contratos de canje, el de Hegan y los dos que se habían firmado en secreto. Quiroz la llama una ley de tabla rasa, porque a los especuladores y funcionarios que se beneficiaron, en los hechos, los absolvía. [SILENCIO 2s]
+
+Dos meses después, el gobierno de Castilla aceptó que las flotas británica y francesa protegieran las islas del guano, para resguardar a los que tenían bonos. Con ese apoyo extranjero, Castilla pudo derrotar a Vivanco y gobernar varios años sin que nadie le disputara el poder.
+
+Entonces, ¿cómo se le quita la mancha a una deuda que ya cambió de manos? La junta encontró el fraude, pero buena parte de los vales ya eran bonos de deuda externa, casi todos en manos de extranjeros. Y detrás de esos bonos había diplomáticos, barcos de guerra y una ley que lo restauró todo.
