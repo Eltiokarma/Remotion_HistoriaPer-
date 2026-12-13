@@ -516,3 +516,10 @@ Lo que se midió y está bien: la secuencia de luz (Y media 0,36 · 0,43 · 0,22
 y el rojo queda reservado a ella (las otras cinco van en ocre, matiz 72–81° en OKLab). Texto papel sobre afiche: 5,06:1.
 Queda por mirar: con el tinte al 25 %, la plaza (croma 0,080) tiene más croma que Velasco (0,042); él se distingue porque es el único
 militar a color entre militares en sepia, no por ser lo más saturado del cuadro. Render `out/prologo-costuras/v18-s03.mp4`. Gasto: nada.
+
+## v19 — la Católica con más realismo (2026-12-13)
+
+Gerson: «La imagen de la católica desentona mucho con las imágenes posteriores. Creo que tenemos que darle más realismo.»
+Causa: la fachada era dibujo de línea plano y las otras cinco son pintura con volumen. Se repintó (fal, 2 variantes, ≈ $0,08): fachada en
+perspectiva, revoque manchado, ventanas enrejadas en arco, el farol doble y estudiantes. Su color se llevó al ocre de las vecinas en OKLab
+(claridad 0,68 → 0,76, b 0,028 → 0,054). La ficha «PUCP · INGRESO» se sigue leyendo sobre el cielo. Render `out/prologo-costuras/v19-s03.mp4`.

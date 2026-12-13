@@ -373,3 +373,10 @@ seguir rompiendo… en cada departamento»). Límites: Natural Earth 1:10m *Admi
 extracto del Perú en `diseno/peru_departamentos.geojson`, simplificado a 0,004°. Natural Earth trae aparte «Lima Province» (Lima
 Metropolitana) y el Callao: aquí van unidos al departamento de Lima para contar 24 (el Callao es provincia constitucional, no
 departamento). Los límites se recortan al contorno del Perú del resto del mapa (world-atlas 50m); son aproximados, para ver la idea.
+
+**s03, fachada de la Católica más realista (v19, 2026-12-13).** Gerson: «la imagen de la católica desentona mucho con las imágenes
+posteriores». La versión v17 era un dibujo de línea; las siguientes están pintadas con volumen. Se repintó con fal
+(`fal-ai/nano-banana/edit`, 2 variantes, ≈ $0,08) a partir de la misma foto PUCP de 1954 y con La Brea y La Huaca como referencia de
+estilo; se eligió la del revoque gastado en perspectiva (`redibujadas/pucp-plaza-francia-pintada.png`). Luego se igualó su color al de
+las vecinas con `diseno/igualar_color.py` (media y desviación en OKLab, mezcla 0,85): L 0,677 → 0,762 y b 0,028 → 0,054, hacia el ocre
+de las demás (referencias: L 0,777, b 0,058). Sigue siendo **recreación**, no foto. Gasto del segmento ≈ $0,48 de $1; del video ≈ $2,71 de $7.
