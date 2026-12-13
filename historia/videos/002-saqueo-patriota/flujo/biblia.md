@@ -7,7 +7,12 @@
 
 - **Vuelta actual:** V1 · tira **cerrada** el 2026-12-12: pasa con condiciones (`vueltas/V1-episodio/decision.md`). **Acto piloto: el acto 1**
   (s00–s01). Siguiente: **V2 · acto 1**, con la voz en ElevenLabs, el plan de animación, el montaje y el render de revisión.
-- **Guion vigente:** **`guion-v8.md`, aprobada por Gerson el 2026-12-12** con «siendo Castilla presidente»; las otras dos frases
+- **Guion en curso: `guion-v9.md`, BORRADOR** (2026-12-13), pedido por Gerson: «la opción larga, no se parte en dos, es todo junto».
+  Suma el contexto de los caudillos 1826–1849 (dos escenas nuevas, s07 «Los caudillos» y s08 «El segundo millón»; las viejas
+  s07–s09 pasan a s09–s11) y casos de saqueo en las escenas viejas. ≈ 25 min de voz. Escrita con Taller de Mairena y Escribidor
+  Escribano; cotejo independiente en `vueltas/V1-episodio/cotejo_v9_2026-12-13.md`. Las frases aprobadas que cambian van marcadas
+  `CAMBIA v9` y esperan el sí de Gerson. **Hasta que la apruebe, la V2 del acto 1 espera** y vale la v8.
+- **Guion aprobado:** **`guion-v8.md`, aprobada por Gerson el 2026-12-12** con «siendo Castilla presidente»; las otras dos frases
   suyas quedan como estaban. Tiene fe (`vueltas/V0-episodio/cotejo_v8_2026-12-11.md`). La voz grabada sigue siendo la v7, en
   Higgsfield: se regraban las 10 escenas en ElevenLabs (permiso de Gerson del 2026-12-12), por acto, desde V2.
 - **Puerta V0:** pasa con condiciones; Gerson aprobó la v8 el 2026-12-12. Revisada otra vez contra el manual de largos nuevo
@@ -90,6 +95,10 @@ va al antiguo socio de Kinder y Robertson (Q, p. 165; p. 154, n. 69) · cierre: 
 parte más débil según el taller y es el más barato de regrabar. El acto 4 (el golpe) va justo después.
 El acto 5 pasa de 4 minutos (5:02): se revisa en dos movimientos, 5a = s08–s09.p4 y 5b = s09.p5–p9.
 Detalle: `vueltas/V0-episodio/biblia_texto.md`.
+
+**Con la v9 (propuesta, sin firmar):** el acto 4 pasa a ser «Los que mandaban» (s06–s08: la plata que se iba por mar, los
+caudillos, el segundo millón); el viejo acto 4 (guano) y el 5 se corren a s09–s11. La tabla se rehace cuando Gerson apruebe la v9.
+El Constructor renumera `escenas.json`, `linea.json` y `voz/` (7→9, 8→10, 9→11) en ese momento, no antes.
 
 ## Registro de hechos y glosario (Escribano)
 
@@ -255,3 +264,4 @@ Ver `vueltas/V0-episodio/decision.md`, sección «Para Gerson».
 | 2026-12-12 | V0 | **Gerson:** permiso para regrabar las 10 escenas en ElevenLabs; pedido permanente del render de revisión por acto (960 × 540); sin prueba con personas por ahora; fusión a `main` | Gerson; FLUJO §11, puntos 3 y 4 | — |
 | 2026-12-12 | V1 | La tira pasa con condiciones. Las filas que no afirman se rehacen en el plan de animación de su acto. Acto piloto: el 1. Rojo de las flechas de dinero solo para la culpa. La curva declarada se mantiene (s05 se sube en el montaje). Orden de V3: actos 2, 3, 4 y 5 | FLUJO §4 V1 y §6; Enseñar y Texto | Estructura (piloto, el 4) |
 | 2026-12-12 | V0 | Segunda revisión contra el manual nuevo (ritmo visual, plan de animación, render de revisión): Animación declara las quietudes; el acto piloto lleva plan de animación antes del montaje | FLUJO §4 y §6 (11-dic, 22:52) | — |
+| 2026-12-13 | V1 | **Gerson:** «Vamos con la opción larga. No se parte en dos. Es todo junto.» Se redacta la v9 con el contexto de los caudillos (s07, s08) y más casos del saqueo patriota; ≈ 25 min; con Taller de Mairena y Escribidor Escribano, cuidando la repetición en oraciones vecinas | Gerson; G18 (CAMBIA v9 a su sí), G21 (cotejo) | — |
