@@ -15,6 +15,7 @@ import { TINTA } from '../../../tinta/estilo';
 import { FlechaFlujo } from '../../../tinta/Flechas';
 import { FONDO3, Lima, LimaFrente } from '../Lima';
 import { MapaVirreinato } from '../MapaVirreinato';
+import { MapaCorregimientos } from '../MapaCorregimientos';
 import { MAPA } from '../beats';
 import { armar, Plana, Rotulo3 } from '../elenco3';
 import { HORQUETA, PUERTA, RAMALES, SITIAL as SITIAL_MUNDO, type Pt } from '../mundo3';
@@ -513,38 +514,25 @@ const P9: React.FC<{ f: number; cerca?: boolean }> = ({ f, cerca }) => {
   );
 };
 
-/* ═════════════════════ P10 · «Debajo, en cada provincia»: plano general vertical ═════════════════════ */
-export const PROV = [
-  { pueblo: { x: 250, y: 760 }, e: 0.55, c: { x: 250, y: 700, rx: 205, ry: 165 } },
-  { pueblo: { x: 830, y: 920 }, e: 0.6, c: { x: 830, y: 860, rx: 215, ry: 170 } },
-  { pueblo: { x: 540, y: 1360 }, e: 0.85, c: { x: 540, y: 1290, rx: 340, ry: 240 } },
+/* ═════════════════════ P10 · «Debajo, en cada provincia»: el mapa de los corregimientos ═════════════════════ */
+/*
+ * V4c (Karma, 2026-12-13: «pon las provincias reales del virreinato Perú de esa época»): P10 deja los pueblos de dibujo con
+ * contornos inventados y pasa al mapa del sur andino con los trece corregimientos documentados (`MapaCorregimientos.tsx`; fuentes
+ * en `biblia.md`, Registro 2026-12-13). Sin bordes: ninguna fuente consultada da sus límites de 1696.
+ */
+/** Los tres pueblos del fondo de Q10 y Q13 (b3b4): ilustración del camino, no provincias (sin contorno desde la V4c). */
+export const PUEBLOS10 = [
+  { x: 250, y: 760, e: 0.55 },
+  { x: 830, y: 920, e: 0.6 },
+  { x: 540, y: 1360, e: 0.85 },
 ];
-/** contorno irregular (provincia) alrededor de un centro, cerrado */
-export const contornoProv = (c: { x: number; y: number; rx: number; ry: number }, i: number) => {
-  const pts: [number, number][] = [];
-  for (let j = 0; j < 28; j++) {
-    const a = (j / 28) * Math.PI * 2;
-    const r = 1 + 0.08 * Math.sin(3 * a + i * 1.7) + 0.05 * Math.sin(7 * a + i);
-    pts.push([c.x + c.rx * r * Math.cos(a), c.y + c.ry * r * Math.sin(a)]);
-  }
-  return M(pts);
-};
 export const CAMINO10 = 'M540 150C540 260 552 330 540 420';
 export const RAMAL10 = ['M540 420C470 520 330 600 280 740', 'M540 420C640 560 760 760 800 900', 'M540 420C510 700 600 1000 560 1330'];
-const TRONCO10 = 'M540 -20L540 150C540 260 552 330 540 420';
-/** b3b4 (Karma: «los pueblos casi no se mueven»): el mando baja por el tronco y en la horqueta se abre en tres, uno por
- *  provincia («en CADA provincia»); cada contorno se traza cuando su rama llega a su pueblo. Antes bajaba una sola línea
- *  fina a la provincia del centro y los tres contornos salían juntos. Orden de las ramas = orden de `PROV`. */
-const RAMA10 = [
-  { d: 'M540 420C470 520 330 600 280 700', dura: 18, prov: 0 },
-  { d: 'M540 420C640 560 760 700 810 860', dura: 22, prov: 1 },
-  { d: 'M540 420C510 700 600 1000 560 1250', dura: 26, prov: 2 },
-];
-/** El fondo de P10 (las tres provincias, sus caminos y la muralla de Lima cortada arriba). Lo usan también Q10 y Q13 (b3b4). */
+/** El fondo de Q10 y Q13 (b3b4): el camino real que baja de la muralla de Lima y se abre hacia tres pueblos. */
 export const FondoProvincias: React.FC = () => (
   <Fondo>
     <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.campo} />
-    {/* cerros entre las provincias */}
+    {/* cerros entre los pueblos */}
     <Con d={M([[-20, 1040], [120, 960], [300, 1010], [420, 980], [380, 1120], [-20, 1160]])} fill={FONDO3.cerro} linea={FONDO3.lineaLejos} ancho={3} />
     <Con d={M([[700, 1180], [880, 1090], [1100, 1140], [1100, 1300], [760, 1280]])} fill={FONDO3.cerro} linea={FONDO3.lineaLejos} ancho={3} />
     {/* el camino real que baja de la puerta y se abre */}
@@ -554,7 +542,7 @@ export const FondoProvincias: React.FC = () => (
         <path d={d} fill="none" stroke={FONDO3.camino} strokeWidth={38} strokeLinecap="round" />
       </g>
     ))}
-    {PROV.map((p, i) => <Pueblo key={i} x={p.pueblo.x} y={p.pueblo.y} e={p.e} espejo={i === 1} />)}
+    {PUEBLOS10.map((p, i) => <Pueblo key={i} x={p.x} y={p.y} e={p.e} espejo={i === 1} />)}
     {/* la muralla de Lima, cortada arriba a propósito: venimos de arriba */}
     <Con d={R(-20, -20, 1120, 130)} fill={FONDO3.muro} linea={FONDO3.lineaCerca} />
     <Con d={R(-20, 110, 1120, 40)} fill={FONDO3.muroFrente} linea={FONDO3.lineaCerca} />
@@ -562,44 +550,9 @@ export const FondoProvincias: React.FC = () => (
     <Con d="M515 150v-60a25 25 0 0 1 50 0v60Z" fill={FONDO3.muroFrente} linea={FONDO3.lineaCerca} />
   </Fondo>
 );
-const P10: React.FC<{ f: number }> = ({ f }) => {
-  const TRONCO_DURA = 28;
-  const kTronco = tramo(f, BE.debajo, TRONCO_DURA, 'solemne');
-  const abre = BE.debajo + TRONCO_DURA - 2;
-  const ramas = RAMA10.map((r, i) => {
-    const desde = abre + [0, 2, 3][i];
-    return { ...r, k: tramo(f, desde, r.dura, 'natural'), llega: desde + r.dura };
-  });
-  return (
-    <g>
-      <FondoProvincias />
-      {ramas.map((r, i) => {
-        const p = PROV[r.prov];
-        const k = tramo(f, r.llega - 2, 14, 'ligero');
-        if (k <= 0.002) return null;
-        const d = contornoProv(p.c, r.prov);
-        return (
-          <g key={i}>
-            <defs>
-              <mask id={`v3e-prov-${i}`} maskUnits="userSpaceOnUse" x={0} y={0} width={1080} height={1920}>
-                <path d={d} fill="none" stroke="#fff" strokeWidth={20} pathLength={1} strokeDasharray={`${k} 1`} />
-              </mask>
-            </defs>
-            <path d={d} fill="none" stroke={TINTA.sombra} strokeWidth={7} strokeDasharray="22 14" strokeLinecap="round" mask={`url(#v3e-prov-${i})`} />
-          </g>
-        );
-      })}
-      <path d={TRONCO10} fill="none" stroke={TINTA.tinta} strokeWidth={12} strokeLinecap="round" pathLength={1} strokeDasharray={`${kTronco} 1`} />
-      {ramas.map((r, i) => (r.k > 0.002 ? (
-        <g key={i}>
-          <path d={r.d} fill="none" stroke={TINTA.tinta} strokeWidth={10} strokeLinecap="round" pathLength={1} strokeDasharray={`${r.k} 1`} />
-          {/* al llegar, un punto de tinta en el pueblo: el mando se asienta ahí */}
-          {f >= r.llega ? <circle cx={Number(r.d.split(' ').slice(-2)[0])} cy={Number(r.d.split(' ').slice(-1)[0])} r={13 * tramo(f, r.llega, 5, 'ligero')} fill={TINTA.tinta} /> : null}
-        </g>
-      ) : null))}
-    </g>
-  );
-};
+const P10: React.FC<{ f: number }> = ({ f }) => (
+  SOLO ? <Fondo>{null}</Fondo> : <MapaCorregimientos f={f} debajo={BE.debajo} provincia={BE.provincia} fin={PLANOS.P10[1]} Rotulo={Rotulo3} />
+);
 
 /* ═════════════════════ P11 · «mandaba un corregidor» ═════════════════════ */
 const C11 = { x: 330, y: 1010, s: 1.5, mira: 1 as const };

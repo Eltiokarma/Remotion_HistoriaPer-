@@ -80,7 +80,7 @@ export const mapaPiezas = (ps: Pieza[], f: (p: P) => P): Pieza[] => ps.map((pz) 
 
 /** `sostiene` (nueva, 3.ª vuelta): la mano que sujeta un objeto plano por el canto, con los dedos DETRÁS (la masa va antes del
  * objeto) y el pulgar delante, sobre la tapa (la última pieza, encima). Es la del cura con el breviario. */
-export type TipoMano = 'abierta' | 'agarra' | 'relajada' | 'cuenco' | 'oculta' | 'sostiene';
+export type TipoMano = 'abierta' | 'agarra' | 'relajada' | 'cuenco' | 'oculta' | 'sostiene' | 'señala';
 /**
  * Ángulos de pantalla del brazo y del antebrazo, giro de la mano, `escorzo` (0–1: el antebrazo que viene hacia la cámara se
  * acorta) y tipo de mano. `tipo2` y `cruce` los pone `mezclaRig`: durante el cruce se ven las dos manos, `tipo` con opacidad
@@ -169,6 +169,22 @@ export const mano = (nombre: string, w: P, a: number, lado: 1 | -1, tipo: TipoMa
       lineas: [0, 1, 2].map((i) => linea([L(43, nud[i] + 5), L(33, nud[i] + 5.4)], { ancho: 0.75 })),
     });
     piezas.push({ nombre: `${nombre}-pulgar`, valor: 'luz', formas: [cap(L(6, 15), 8, L(34, 17), 7.2)] });
+    return piezas;
+  }
+  if (tipo === 'señala') {
+    // V4c («desterrar», Karma 2026-12-13): el puño cerrado con el ÍNDICE extendido, que señala hacia afuera. El puño es el de
+    // `agarra` sin el nudillo del índice; el índice sale recto del lado del pulgar en dos falanges (k 0,92 del skill, algo más
+    // largo para que se lea a 360 px) y el pulgar va recogido debajo del índice.
+    const nud = [-15, -5, 5];
+    const borde: P[] = [];
+    nud.forEach((y) => { borde.push(L(47, y)); borde.push(L(43.5, y + 5)); });
+    piezas.push({
+      nombre: `${nombre}-puño`, valor: 'luz',
+      formas: [forma([L(-2, -15), L(14, -20), L(34, -21), ...borde, L(40, 18), L(16, 20), L(-2, 15)])],
+      lineas: [0, 1].map((i) => linea([L(43, nud[i] + 5), L(33, nud[i] + 5.4)], { ancho: 0.75 })),
+    });
+    piezas.push({ nombre: `${nombre}-indice`, valor: 'luz', formas: [cap(L(30, 13), 7.4, L(58, 14), 6.8), cap(L(58, 14), 6.8, L(82, 14), 5.8)] });
+    piezas.push({ nombre: `${nombre}-pulgar`, valor: 'luz', formas: [cap(L(6, 16), 8, L(30, 21), 6.8)] });
     return piezas;
   }
   if (tipo === 'sostiene') {

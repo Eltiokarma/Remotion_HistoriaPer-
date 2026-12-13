@@ -280,3 +280,47 @@ V1: el gancho sobre Cañete y la escena sostenida en el libro del corregidor; vi
     tierra y mar sin afirmar ninguno de los dos.
   - **No va** «Sevilla, puerto del comercio con las Indias»: ni la biblia ni TEMPUS lo dicen en relación con esta familia, y
     sería un tercer rótulo en 3 s. Si se quiere, buscar fuente (Casa de Contratación) y tiempo en la voz.
+
+- 2026-12-13 · **V4c · las provincias reales** (pedido de Karma: «pon las provincias reales del virreinato Perú de esa época» y
+  «para "Desterrar" el corregidor tiene que tener su expresión»). Informe: `v4/provincias_v4c.md`; código:
+  `src/shorts/animatic/sh03v3/MapaCorregimientos.tsx`.
+  - **Provincia = corregimiento** en 1696 (la provincia del corregidor). En pantalla, «corregimientos» (dato que la voz no dice).
+  - **Los trece del mapa (sur andino), con su fuente:**
+    - Chucuito, Paucarcolla, Lampa, Azángaro, Omasuyos, Pacajes: provincias de la mita de Potosí con cuota en 1578, 1624 y 1633
+      (Cole, *The Potosí Mita, 1573–1700*, Stanford, 1985, pp. 73–76, según el cuadro del *Compendio de Historia Económica del
+      Perú*, BCRP, t. II, anexo 599; visto en el buscador, no abierto) [EXT].
+    - Cuzco, Quispicanchis, Canas y Canchis, Carabaya (Caravaya), Lampa, Azángaro, Paucarcolla, Chucuito: corregimientos cuyas
+      retasas de la numeración general del duque de La Palata (1683–) se enviaron a Lima (Gil Montero, «Sobre numeraciones, visitas
+      y retasas en Charcas en el siglo XVII. La numeración general del virrey duque de La Palata», 2016/2017; visto en el buscador,
+      no abierto) [EXT].
+    - Larecaja, Pacajes, Omasuyos, Paucarcolla bajo La Paz hacia 1620; corregimiento de La Paz y sus corregimientos de indios
+      (Larecaja, Sicasica, Pacajes, Omasuyos, Paucarcolla) hasta 1776 (Wikipedia en español, «Corregimiento de La Paz», vista en
+      el buscador) [EXT, secundaria].
+    - Sicasica: provincia de la mita de Potosí (lista de las dieciséis, Cole 1985, citada en un artículo de Cambridge visto en
+      el buscador) [EXT].
+    - Apoyo en la bibliografía del repo: Seminario 2016, p. 1242 (cuadro «Provincias 1827», «elaborado sobre la base del mapa de
+      corregimientos del siglo XVIII de Javier Tantaleán (2011: 256)»): Cusco (Cercado), Quispicanchi, Tinta (= Canas y Canchis),
+      Azángaro, Carabaya, Chucuito, Lampa.
+  - **Paucarcolla → Puno:** Puno fue villa y cabeza de la provincia de Paucarcolla desde el 4-11-1668 (Wikipedia, «Puno», vista
+    en el buscador) [EXT]. El punto de Paucarcolla va en Puno.
+  - **[VERIFICAR] cabeceras** (el punto va en el pueblo que hoy es capital de la provincia del mismo nombre; no hay fuente de la
+    cabecera en 1696): Quispicanchis → Urcos; Canas y Canchis → Tinta; Carabaya → Crucero (capital en la demarcación republicana,
+    Biblioteca del Congreso del Perú); Omasuyos → Achacachi; Larecaja → Sorata; Pacajes → Caquiaviri.
+  - **[VERIFICAR] coordenadas:** las de cada pueblo actual, redondeadas a 0,01°, de memoria del agente; no se pudo abrir un
+    nomenclátor en la sesión. A 230 px/° un error de 0,05° son 11 px del lienzo de 1080.
+  - **[VERIFICAR] la lista de 1696:** las fuentes son de 1578–1633 y de 1683; que los trece siguieran igual en 1696 es
+    **inferido** (los corregimientos duran hasta las intendencias de 1784).
+  - **Sin límites:** ninguna fuente consultada da los bordes de 1696 ni un mapa de dominio público que se pueda calcar. El mapa de
+    corregimientos del s. XVIII de Tantaleán (2011, p. 256; citado por Seminario 2016) es la referencia para dibujarlos más
+    adelante: no es dominio público y no se calcó.
+  - **Geografía:** tierra y virreinato, los mismos de `MapaVirreinato` (Natural Earth 1:50 m, dominio público); el lago Titicaca,
+    Natural Earth 1:50 m capa lakes (v4.1.0, dominio público), extraído de `sane-topojson` 4.0.0 (MIT) a
+    `src/shorts/animatic/sh03v3/titicaca_ne50.json`. El lago no se nombra en pantalla.
+  - **El corregidor del short es de Paucarcolla** (no Chucuito): el castigo y el destierro de Q3 tienen su fuente en «el
+    corregidor local, Andrés Flores» de Laicacota, 1665 (Quiroz 2013, p. 105). Que Laicacota quedara en el corregimiento de
+    Paucarcolla es **inferido** de que en el conflicto de 1660–1668 las tropas las organizó «el corregidor de Paucarcolla, don
+    Pedro de Herquinigo» (estudio de los conflictos de Laicacota visto en el buscador) **[VERIFICAR]**. Para Chucuito no se halló
+    en las fuentes leídas un corregidor que respalde la escena. Fuera de pantalla: Flores (1665) no es el corregidor de 1696 del
+    short; la figura es genérica.
+  - **Q3 · «desterrar»:** el corregidor recoge el puño al pecho (natural, 5 c) y tiende el brazo con el índice hacia la salida
+    (tenso, 7 c), con el ceño duro y la boca abierta; el gesto llega 0,2 s después de la palabra (medido en cuadros).
