@@ -6926,6 +6926,56 @@
       "bytes": 1522708,
       "subido": "2026-12-01"
     },
+    "public/videos/001-el-hombre/imagenes/fotos/originales/brea-parinas-1968.jpg": {
+      "sha256": "d44c4345a43b7b04650d7b4ee6893cd19e7ae5d82438936c97fa17e0c72d2bdd",
+      "bytes": 110253,
+      "subido": "2026-12-13"
+    },
+    "public/videos/001-el-hombre/imagenes/fotos/originales/caretas-golpe.jpg": {
+      "sha256": "af949ab661117197c5c950488fd3278c4007935651a32259db2963792e213d07",
+      "bytes": 175110,
+      "subido": "2026-12-13"
+    },
+    "public/videos/001-el-hombre/imagenes/fotos/originales/junta-1968.jpg": {
+      "sha256": "0249bd71951eb4dd28da635367003ce2d736b503b4bdee871b4e4fe66e018cba",
+      "bytes": 60121,
+      "subido": "2026-12-13"
+    },
+    "public/videos/001-el-hombre/imagenes/fotos/originales/reforma-la-huaca.jpg": {
+      "sha256": "e755d6c66a6af132ec5bc9021ad7e5ce561c65c8b6bf21d136e02f8ccd6e3d73",
+      "bytes": 675478,
+      "subido": "2026-12-13"
+    },
+    "public/videos/001-el-hombre/imagenes/fotos/originales/velasco-reforma-1969.jpg": {
+      "sha256": "5fc6ceced124ba994cd92f11ba71252b8279742528238ecceadd942942d28722",
+      "bytes": 1072164,
+      "subido": "2026-12-13"
+    },
+    "public/videos/001-el-hombre/imagenes/fotos/s03-brea-parinas-1968.png": {
+      "sha256": "d36f091c984f3bff6da3adfecc0c0bcf2b9e2fa07e03c980c7233b56cb5d6f1e",
+      "bytes": 1900448,
+      "subido": "2026-12-13"
+    },
+    "public/videos/001-el-hombre/imagenes/fotos/s03-en-contra.png": {
+      "sha256": "21f58f7692407f3f5113e1a289d23444ef39bb847f1175e931eb11d8ba8c810f",
+      "bytes": 2945741,
+      "subido": "2026-12-13"
+    },
+    "public/videos/001-el-hombre/imagenes/fotos/s03-junta-1968.png": {
+      "sha256": "ef2b286f4a5def61f8f1053fc6b8466aea5ca1ee281a3a2506817058002c0f22",
+      "bytes": 2368680,
+      "subido": "2026-12-13"
+    },
+    "public/videos/001-el-hombre/imagenes/fotos/s03-reforma-la-huaca.png": {
+      "sha256": "a6433fdd826a3384938368b742ef3b413d6aa19105ca5eddcd537d829d59fe19",
+      "bytes": 4474432,
+      "subido": "2026-12-13"
+    },
+    "public/videos/001-el-hombre/imagenes/fotos/s03-velasco-1969.png": {
+      "sha256": "c9dd33837ac7af53f783ecfedcd19f0c3391ec13a928d723cb4f157a71e96508",
+      "bytes": 4903569,
+      "subido": "2026-12-13"
+    },
     "public/videos/001-el-hombre/imagenes/higgsfield/bg-andes.png": {
       "sha256": "f8390b06d7591805b79ecd2c33404997d635a48e340e514775c3a38d081f186d",
       "bytes": 4551210,

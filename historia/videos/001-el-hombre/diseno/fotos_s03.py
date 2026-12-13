@@ -1,0 +1,100 @@
+"""Carrusel vertical de s03 con fotos reales (Gerson, 2026-12-13).
+
+«Del minuto 1:28 al 1:57… todas las imágenes parecen imágenes genéricas hechas con inteligencia artificial. Hay que quitarlas
+todas… Usar imágenes que existan… Para unir las imágenes usa el mismo método que usaste para unir las demás transiciones.»
+
+Las cinco fotos de la época (fuentes.md, s03), de abajo arriba en el orden en que las nombra la voz: la junta militar en la Plaza
+de Armas («en pleno gobierno militar»), el chorro de agua contra un manifestante («y en contra de él»), Velasco leyendo la ley de
+Reforma Agraria («el régimen de Velasco»), la asamblea de la cooperativa La Huaca («reforma agraria») y la toma de La Brea y
+Pariñas («empresas extranjeras nacionalizadas»). Cada una se recorta a su foto (sin el borde del escaneo), se pasa al sepia del
+canal (la tinta y el papel de la paleta) y se lleva a 1920 px de ancho. Cada foto pisa a la de abajo PISA px de mundo y su borde
+de abajo corta por una costura que sigue la imagen (la misma programación dinámica de costuras_s02.py y costuras_s03.py).
+
+Entrada: imagenes/fotos/originales/*.jpg (R2). Salida: imagenes/fotos/s03-*.png y fotos_s03.json (alto de cada foto en el mundo).
+Uso:  python3 videos/001-el-hombre/diseno/fotos_s03.py [--hoja salida.png]
+"""
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageFilter, ImageOps
+
+sys.path.insert(0, str(Path(__file__).parent))
+from costuras_s02 import gradiente, costura  # noqa: E402
+
+FOTOS = Path(__file__).resolve().parents[3] / "public/videos/001-el-hombre/imagenes/fotos"
+# (archivo de salida, original, recorte (izq, arriba, der, abajo) en px del original o None)
+LISTA = [("s03-junta-1968", "junta-1968.jpg", None),
+         ("s03-en-contra", "caretas-golpe.jpg", (0, 0, 1057, 742)),         # sin el borde blanco del escaneo, abajo
+         ("s03-velasco-1969", "velasco-reforma-1969.jpg", (0, 40, 1920, 1249)),  # sin la franja negra de arriba
+         ("s03-reforma-la-huaca", "reforma-la-huaca.jpg", (60, 110, 1700, 1330)),  # dentro del papel de la copia, sin el borde roto
+         ("s03-brea-parinas-1968", "brea-parinas-1968.jpg", None)]
+ANCHO = 1920
+PISA = 150          # px de mundo que cada foto pisa a la de abajo
+FEATHER = 24
+MARGEN = 12
+TINTA, PAPEL = np.array([0x1f, 0x1a, 0x14]) / 255, np.array([0xe8, 0xdc, 0xc0]) / 255
+
+
+def sepia(im):
+    """Luminancia → de la tinta al papel, con el contraste estirado (1–99 %) para que las cinco fotos queden parejas."""
+    g = np.asarray(ImageOps.grayscale(im)).astype(np.float32) / 255
+    lo, hi = np.percentile(g, 1), np.percentile(g, 99)
+    g = np.clip((g - lo) / max(1e-3, hi - lo), 0, 1) ** 1.1
+    rgb = TINTA[None, None, :] + (PAPEL - TINTA)[None, None, :] * g[:, :, None]
+    return Image.fromarray((rgb * 255 + 0.5).astype(np.uint8), "RGB")
+
+
+def main():
+    hoja = sys.argv[sys.argv.index("--hoja") + 1] if "--hoja" in sys.argv else None
+    ims = []
+    for nombre, src, caja in LISTA:
+        im = Image.open(FOTOS / "originales" / src).convert("RGB")
+        if caja:
+            im = im.crop(caja)
+        im = sepia(im).resize((ANCHO, round(ANCHO * im.height / im.width)), Image.LANCZOS)
+        if im.width < 1500:
+            im = im.filter(ImageFilter.UnsharpMask(1.2, 40, 2))
+        ims.append(im.convert("RGBA"))
+    altos = [im.height for im in ims]
+    # y del borde de arriba de cada foto en el mundo (la de abajo termina en 1080)
+    tops, borde = [], 1080
+    for k, h in enumerate(altos):
+        borde += PISA if k else 0
+        tops.append(borde - h)
+        borde -= h
+    nuevos = [ims[0]]
+    for i in range(1, len(ims)):
+        U = np.asarray(ims[i]).astype(np.float32) / 255
+        lienzo = Image.new("RGBA", ims[i].size, (0, 0, 0, 0))
+        lienzo.alpha_composite(nuevos[i - 1], (0, tops[i - 1] - tops[i]))
+        L = np.asarray(lienzo).astype(np.float32) / 255
+        h = ims[i].height
+        f0, f1 = h - PISA + MARGEN, h - MARGEN
+        dif = np.abs(L[:, :, :3] - U[:, :, :3]).mean(2)
+        coste = 2.0 * dif + gradiente(U[:, :, :3]) + gradiente(L[:, :, :3])
+        sy = costura(coste.T.copy(), f0, f1, paso=2)
+        ys = np.arange(h)[:, None]
+        al = np.clip((sy[None, :] - ys) / FEATHER + 0.5, 0, 1)
+        al = al * al * (3 - 2 * al)
+        a = np.ones(h, np.float32)[:, None] * np.ones(ANCHO, np.float32)[None, :]
+        banda = slice(h - PISA - FEATHER, h)
+        a[banda] = al[banda]
+        o = Image.fromarray((np.dstack([U[:, :, :3], a]) * 255 + 0.5).astype(np.uint8), "RGBA")
+        nuevos.append(o)
+        print(f"{LISTA[i][0]} sobre {LISTA[i - 1][0]}: costura a {h - sy.max():.0f}–{h - sy.min():.0f} px del borde")
+    for (nombre, _, _), o in zip(LISTA, nuevos):
+        o.save(FOTOS / f"{nombre}.png", optimize=True)
+    (Path(__file__).parent / "fotos_s03.json").write_text(json.dumps({"pisa": PISA, "fotos": [
+        {"src": f"imagenes/fotos/{n}.png", "alto": h, "centro_y": t + h / 2} for (n, _, _), h, t in zip(LISTA, altos, tops)]}, indent=1) + "\n")
+    if hoja:
+        top = tops[-1]
+        can = Image.new("RGBA", (ANCHO, 1080 - top), (255, 0, 255, 255))
+        for o, t in zip(nuevos, tops):
+            can.alpha_composite(o, (0, t - top))
+        can.convert("RGB").resize((480, round((1080 - top) / 4))).save(hoja)
+
+
+if __name__ == "__main__":
+    main()

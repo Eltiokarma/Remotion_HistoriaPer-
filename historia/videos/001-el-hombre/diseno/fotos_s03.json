@@ -1,0 +1,30 @@
+{
+ "pisa": 150,
+ "fotos": [
+  {
+   "src": "imagenes/fotos/s03-junta-1968.png",
+   "alto": 1089,
+   "centro_y": 535.5
+  },
+  {
+   "src": "imagenes/fotos/s03-en-contra.png",
+   "alto": 1348,
+   "centro_y": -533.0
+  },
+  {
+   "src": "imagenes/fotos/s03-velasco-1969.png",
+   "alto": 1209,
+   "centro_y": -1661.5
+  },
+  {
+   "src": "imagenes/fotos/s03-reforma-la-huaca.png",
+   "alto": 1428,
+   "centro_y": -2830.0
+  },
+  {
+   "src": "imagenes/fotos/s03-brea-parinas-1968.png",
+   "alto": 1152,
+   "centro_y": -3970.0
+  }
+ ]
+}

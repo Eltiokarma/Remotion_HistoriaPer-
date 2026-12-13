@@ -203,6 +203,25 @@ referencia no se copia: en la recreación son figuras de espaldas, pequeñas o s
 | `s03-5-tanquetas.png` | `d326fc9a-92e7-40d2-b6b0-e7aedb91d2f2` (edición de `1336a32b…`: tres blindados clonados con un emblema inventado) | Blindados ante las rejas de Palacio la mañana del 3 de octubre de 1968: un blindado de seis ruedas tipo M8, un tanque ligero tipo AMX-13, un jeep. Los tipos de vehículo son una elección del dibujo: qué blindados usó el ejército esa madrugada **[VERIFICAR]**; la foto muestra blindados de ruedas | [Golpe estado 68 (Perù) 2](https://commons.wikimedia.org/wiki/File:Golpe_estado_68_(Per%C3%B9)_2.jpg) (tanquetas entrando a Palacio) y [Golpe estado 68 (Perù) 1](https://commons.wikimedia.org/wiki/File:Golpe_estado_68_(Per%C3%B9)_1.jpg) (un soldado cierra las rejas); «Nando M . G», Flickr, CC BY 2.0. El primer intento (`aa5a9202…`) falló en Higgsfield sin imagen |
 | `s03-6-palacio.png` | `a488f41b-9bb8-40c7-800c-a6d9d552bdf7` | La fachada de 1938 del Palacio de Gobierno con la silueta sin rasgos de Velasco en el balcón | [Palacio de Gobierno.JPG](https://commons.wikimedia.org/wiki/File:Palacio_de_Gobierno.JPG) (Manuel González Olaechea, 2007, CC BY-SA 3.0); no se halló una foto libre de la fachada hacia 1970 |
 
+**v15 (Gerson, 2026-12-13): el carrusel de s03 con fotos reales, sin ilustraciones.** «Todas las imágenes parecen imágenes genéricas
+hechas con inteligencia artificial… Usar imágenes que existan. No importa si tienen derechos de autor, porque es una representación
+y una recreación y se usa por menos de 3 segundos.» Las cinco recreaciones de arriba (y el cuadro intermedio
+`v13/cuadro-s03-hacienda-pucp.png`) salen del video. **Regla rota a sabiendas: §1.1·3 (imágenes con licencia clara)**: por decisión
+de Gerson se usan fotos cuya licencia es dudosa o que tienen derechos (la de *Caretas*), como cita breve de una recreación; quedan
+anotados autor y origen de cada una. Descargadas el 2026-12-13 con su permiso; originales en `imagenes/fotos/originales/` (R2);
+pasadas al sepia del canal y unidas con costuras por `diseno/fotos_s03.py` (salida `imagenes/fotos/s03-*.png`).
+
+| Archivo | Qué muestra (según su fuente) | Origen y licencia |
+|---|---|---|
+| `s03-junta-1968.png` | La junta militar desfila en la Plaza de Armas de Lima, «días posteriores al golpe» de 1968 | [Junta Militar de 1968](https://commons.wikimedia.org/wiki/File:Junta_Militar_de_1968.jpg) (Luis E. Fidhel G., tomada de elestimulo.com; CC BY-SA 4.0 en Commons, **dudosa**) |
+| `s03-en-contra.png` | Un manifestante se cubre del chorro de agua en una calle de Lima, 1968 (sin pie en la fuente) | Revista *Caretas*, «Proyecto 75: 1968, el año del golpe» ([caretas.pe/?p=741817](https://caretas.pe/?p=741817)), sin crédito. **© Caretas** |
+| `s03-velasco-1969.png` | Velasco lee el discurso de la ley de Reforma Agraria, 1969 | [Juan Velasco Alvarado (Reforma Agraria)](https://commons.wikimedia.org/wiki/File:Juan_Velasco_Alvarado_(Reforma_Agraria).jpg) (subida de Flickr por «Nando M . G»; CC BY 2.0, **dudosa**: es una foto de prensa ajena) |
+| `s03-reforma-la-huaca.png` | Asamblea de campesinos de la cooperativa agraria La Huaca (Piura), 1968–70 | [Reunión de campesinos (agraria) 1968-1970](https://commons.wikimedia.org/wiki/File:Reuni%C3%B3n_de_campesinos_(agraria)_1968-1970.jpg) (Richi7070, foto de una copia del Museo Polivalente Elba Aranda de Sarango; CC BY-SA 4.0) |
+| `s03-brea-parinas-1968.png` | Soldados en la puerta de la International Petroleum (Esso) en Talara, toma de La Brea y Pariñas, 9 de octubre de 1968 | [Toma de La Brea y Pariñas, 9 de octubre de 1968](https://commons.wikimedia.org/wiki/File:Toma_de_La_Brea_y_Pari%C3%B1as,_9_de_octubre_de_1968.jpg) (archivo del diario *UNO*, autor desconocido; dominio público según Commons, **dudoso**; descargada a 960 px) |
+
+No hay foto libre del ingreso a la PUCP en los setenta (Commons no tiene ninguna anterior al 2000; el repositorio de la PUCP no respondía,
+error 503): la ficha `PUCP · INGRESO 1974` va sobre la foto de la junta, que es el contexto de la frase siguiente.
+
 Las fechas de los sucesos: el golpe, 3 de octubre de 1968 (Wikipedia, «1968 Peruvian coup d'état»); la toma de La Brea y Pariñas
 por la Primera Región Militar, 9 de octubre de 1968 (Wikipedia, «Expropriation of La Brea y Pariñas»); la ley de reforma agraria
 (D. L. 17716), 24 de junio de 1969 (Wikipedia, «Peruvian Agrarian Reform»). Consultadas el 2026-12-09; fuente general, como las

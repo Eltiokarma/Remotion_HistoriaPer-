@@ -340,31 +340,17 @@ riel_comprueba(s, s02["riel"])
 # ───────── s03 · 1974: la Católica, el gobierno militar, la pregunta ─────────
 s = "s03"
 afi = W(s, 3, "régimen")
-# Gerson, 2026-12-08: primero la Católica con los postulantes buscando su nombre en las listas (de espaldas, sin rostros); después
-# la cámara sube por un carrusel vertical sin cielo (cada imagen termina donde empieza la siguiente) y se asienta en el Palacio con
-# la silueta de Velasco en el balcón.
-# Gerson, 2026-12-09 (punto 7): «más lenta, con los cuadros necesarios para que no se sienta rígida», y las dos columnas collage
-# «parecen AI slop». Ahora son cinco tramos 16:9, uno por suceso, recreados de fotos reales de la época (fuentes.md), de abajo
-# arriba como una cronología hacia atrás que termina en el golpe: las listas de ingreso (1974), la asamblea de la reforma agraria
-# (inspirada en La Huaca, 1968–70), la toma de La Brea y Pariñas (9-X-1968), las tanquetas ante las rejas de Palacio (3-X-1968)
-# y el Palacio. La casona de la oligarquía (`s03-2-casona.png`) quedó fuera: copiaba la Casa de Osambela, un edificio real y
-# reconocible que la imagen acusaría sin fuente (segunda opinión, 2026-12-09); sin generaciones nuevas, el carrusel se acorta.
-# Cada tramo pisa al de abajo y se funde en él (su borde de abajo ya viene difuminado en el PNG; ALTOS y PISAS, abajo). La cámara deja ver las
-# listas y leer la ficha, sale hacia 4,4 s y sube en un solo viaje `solemne` continuo hasta Velasco (segunda opinión: cinco
-# frenadas en ocho segundos se sienten rígidas; la voz no nombra cada suceso en ese tramo): ~3250 px en 6,3 s, unos 520 px/s de
-# media, contra los 1450 px/s del carrusel anterior.
-V10 = H + "v10/"
-TRAMOS = ["s03-1-pucp", "s03-3-reforma", "s03-4-talara", "s03-5-tanquetas", "s03-6-palacio"]
-ALTOS = [1080, 1080, 1080, round(1080 * 0.6), 1080]  # las tanquetas, sin su 40 % de arriba (diseno/s03_tramos.py, RECORTA)
-PISAS = [0, 150, 150, 150, 100]  # lo que cada tramo pisa al de abajo = su borde difuminado (con 270 la gente del borde quedaba translúcida); el Palacio, 100
-YT, borde = [], 1080  # centro de cada tramo; `borde`, el borde de abajo del tramo que sigue
-for alto_, pisa_ in zip(ALTOS, PISAS):
-    borde += pisa_
-    YT.append(borde - alto_ / 2)
-    borde -= alto_
-# v11 (2026-12-12): el borde de abajo de cada tramo corta por una costura que sigue la imagen (diseno/costuras_s03.py), no por
-# una rampa pareja: la gente del borde ya no queda translúcida. La Católica, que no pisa a nadie, sigue en v10
-g3 = [img((V10 if k == 0 else H + "v11/") + f + ".png", 960, round(YT[k], 1), 1920, 0, sombra=False, entra="corte") for k, f in enumerate(TRAMOS)]
+# v15 (Gerson, 2026-12-13): «todas las imágenes parecen imágenes genéricas hechas con inteligencia artificial. Hay que quitarlas
+# todas… Usar imágenes que existan… perdemos credibilidad». Cinco fotos de la época (fuentes.md, s03; Gerson aceptó usar fotos con
+# derechos por ser una recreación de menos de 3 s cada una, contra §1.1·3), en el sepia del canal y unidas como antes: de abajo
+# arriba, cada una pisa a la de abajo 150 px y corta por una costura que sigue la imagen (diseno/fotos_s03.py). Van en el orden en
+# que las nombra la voz: la junta («gobierno militar»), el chorro de agua («en contra de él»), Velasco con la ley de Reforma Agraria
+# («el régimen de Velasco»), la asamblea de La Huaca («reforma agraria») y la toma de La Brea y Pariñas («empresas extranjeras
+# nacionalizadas»). No hay foto libre de la Católica de 1974 (el archivo de la PUCP no respondía): la ficha de ingreso va sobre la
+# junta, que es el contexto de la frase siguiente. El cuadro intermedio de la hacienda (fal) sale.
+FS = json.loads((AQUI / "diseno" / "fotos_s03.json").read_text(encoding="utf-8"))["fotos"]
+YT = [f["centro_y"] for f in FS]
+g3 = [img(f["src"], 960, round(f["centro_y"], 1), 1920, 0, sombra=False, entra="corte") for f in FS]
 # los afiches, en pantalla (fijos), en escalón sobre la pared blanca a la derecha del balcón
 # cada afiche cae con su palabra, medida en la toma (palabras_P7.json), 0,12 s antes
 AF = [(1440, 330, "REFORMA AGRARIA", P(s, "reforma") - 0.12), (1440, 480, "NACIONALIZACIÓN", P(s, "empresas") - 0.12), (1440, 630, "UN PAÍS NUEVO", P(s, "país") - 0.12)]
@@ -375,28 +361,21 @@ g3 += [img(H + "obj-volantes.png", 1440, 860, 380, W(s, 4, "trotskista"), entra=
        {"tipo": "velo", "color": "#0e0c0a", "w": 2400, "en": W(s, 6) - 0.3, "dura": 0.6, "opacidad": 0.96, "fija": True},
        {**txt("¿El país estaba cambiando de verdad?", 1040, 517, 1300, W(s, 6), 56, "papel", "libro"), "fija": True},
        {**txt("¿O repetía lo de siempre?", 1040, 612, 1300, W(s, 7), 56, "papel", "libro"), "fija": True}]
-# la silueta (618, 548 del tramo a 1920 de ancho) queda en el punto fuerte (640, 400) a escala 1,4 (a 1,3 asomaba, al pie del
-# cuadro, la reja del tramo de las tanquetas por el difuminado del Palacio: dos rejas): el viaje frena en Velasco
-# antes de nombrarlo («Velasco», 11,36 s medido en la toma: palabras_P7.json)
-SIL_X, SIL_Y = 618, YT[-1] - 540 + 548
-sale, llega = 4.4, 10.7  # sale cuando la ficha de la PUCP ya se leyó (entra en 2,82); llega antes de la ficha de Velasco (10,82)
-assert llega < P(s, "velasco") - 0.2 and llega < afi, "la cámara tiene que asentarse en Velasco antes de que lo nombren"
-FX, FY = round(SIL_X - (640 - 960) / 1.4), round(SIL_Y - (400 - 540) / 1.4)
-# un solo viaje continuo: cinco tirones `natural` de 3,5 s que se pisan (cada 0,8 s, a metas parejas) y uno `solemne` que lo
-# asienta. Un `solemne` solo de 6,3 s pasaba por ~1430 px/s a mitad de camino (la velocidad del carrusel anterior); así arranca
-# despacio, va parejo a ~650 px/s (pico ~860, simulado con las mismas curvas de easings.ts) y frena en Velasco sin paradas.
-METAS = [round(560 + (FY - 560) * (i + 1) / 6) for i in range(5)]
-viaje = [cam(sale + 0.8 * i, 0, 3.5, 960, METAS[i], 1.08, "natural") for i in range(5)]
+# la cámara: quieta en la junta mientras se lee la ficha; desde 6,2 s sube en cuatro tirones `natural` que se pisan (cada uno
+# hacia el centro de la foto siguiente) y el último `solemne` asienta en La Brea y Pariñas. Simulado con las curvas de easings.ts:
+# cada foto queda centrada con su palabra (el chorro 8,9 s ↔ «contra» 8,8; Velasco 11,3 ↔ «Velasco» 11,36; La Huaca 13,8 ↔
+# «reforma agraria» 13,4–14,3; Talara entra con «empresas» y se asienta a 16,7). Pico ~960 px/s, con el obturador de 90°.
+VIAJE = [(6.2, YT[1], "natural"), (8.6, YT[2], "natural"), (11.0, YT[3], "natural"), (13.3, YT[4], "solemne")]
 s03 = {"capas": g3,
        # el viaje llega a ~31 px por cuadro: el mismo obturador que el paneo de s02
        "obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24}, "giro": GIRO,
-       "camara": [cam(W(s, 0), 0, round(sale - W(s, 0), 2), 980, 560, 1.08, "solemne"), *viaje,
-                                cam(sale + 4.0, 0, round(llega - sale - 4.0, 2), FX, FY, 1.4, "solemne")],
+       "camara": [cam(W(s, 0), 0, round(6.2 - W(s, 0), 2), 960, round(YT[0] + 10), 1.08, "solemne"),
+                  *[cam(en_, 0, 3.4, 960, round(y_, 1), 1.08, p_) for en_, y_, p_ in VIAJE]],
        "sfx": [{"en": en + 0.5, "nombre": "afiche", "volumen": 0.35} for _, _, _, en in AF] + [{"en": W(s, 4, "trotskista") + 0.5, "nombre": "hoja", "volumen": 0.3}],
        "rotulos": [rot(W(s, 0, "universidad"), "ficha", ["PUCP · INGRESO 1974", "ENTRE LOS PRIMEROS PUESTOS"], 110, 110, hasta=P(s, "puestos") + 0.5),  # sale al cerrar su frase: no queda sobre la refinería ni las tanquetas
-                   rot(W(s, 1, "gobierno"), "tira", "GOBIERNO MILITAR · 1968–1980", 1810, 110, alinea="derecha", hasta=min(en for _, _, _, en in AF) - 0.2, carril="der"),  # sale antes del primer afiche (quedan 4 piezas con texto, no 5); a la derecha, para que Velasco quede a la izquierda, bajo su balcón
+                   rot(W(s, 1, "gobierno"), "tira", "GOBIERNO MILITAR · 1968–1980", 1810, 110, alinea="derecha", hasta=afi - 0.2, carril="der"),  # v15: sale antes de la tira de Velasco (se pisaban a la misma altura)  # sale antes del primer afiche (quedan 4 piezas con texto, no 5); a la derecha, para que Velasco quede a la izquierda, bajo su balcón
                    # tira (cartón opaco) y no ficha: sobre la reja de Palacio la caja translúcida de la ficha no se leía (segunda opinión, 2026-12-09)
-                   rot(afi, "tira", "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO", 110, 110, hasta=W(s, 4) - 0.2)]}
+                   rot(afi, "tira", "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO", 110, 110, hasta=13.4)]}  # sale cuando la foto de Velasco deja el cuadro
 
 # ───────── s04 · Braudel: tres velocidades, una sobre otra ─────────
 # P8 (Gerson, 1 dic. 2026: «Yo nunca dije que lo de Braudel iba a ser un corte del mar. Tiene que mantenerse como lo que
@@ -550,7 +529,7 @@ def cuadro(src, t, cx, cy, ce, antes=0.45, despues=0.45):
     return {"tipo": "imagen", "src": H + "v13/" + src, "x": round(cx, 2), "y": round(cy, 2), "w": round(1920 / ce, 2),
             "sombra": False, "ventana": {"desde": round(t - antes, 3), "pico": round(t, 3), "hasta": round(t + despues, 3)}}
 # s03: la junta hacienda / PUCP (cuadro 164 = 1,067 s después de que arranca el carrusel); va debajo de las fichas
-s03["capas"].insert(5, cuadro("cuadro-s03-hacienda-pucp.png", sale + 1.0667, 970.67, 295.69, 1.08, 0.5, 0.5))
+# (v15: el cuadro intermedio de la hacienda y la PUCP salió con las ilustraciones de s03; el carrusel es de fotos reales)
 # s05 ya no viaja por la mesa (v14, cuadro a cuadro): sus cuadros intermedios de v13 quedan sin uso
 
 # ───────── s06 · París o Nueva York; la regresión (tramo de datos); la máxima autoridad ─────────

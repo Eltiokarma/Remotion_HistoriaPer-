@@ -467,3 +467,14 @@ York en 13,67 s y la voz no se movió. Render: `historia/out/prologo-costuras/v1
 **Reglas que se rompen a pedido:** s10 reemplaza el cierre con pruebas de imprenta (§1.3) y las fichas a máquina pasan a carteles.
 **Cautelas:** 1739 queda [VERIFICAR]; los tratados de 1909 y 1922 se rotulan «TRATADO CON…» porque su lectura se discute. Fuentes en `fuentes.md`.
 **Gasto:** 13 imágenes ≈ $0,52; acumulado ≈ $2,23 de $7.
+
+## v15 · ronda del 2026-12-13
+
+| Minuto | Pedido de Gerson | Qué se hizo |
+|---|---|---|
+| 1:28–1:57 | Quitar todas las imágenes que parecen IA y usar fotos reales, unidas como las otras transiciones | Cinco fotos de 1968–69 en sepia y con costuras que siguen la imagen (`diseno/fotos_s03.py`): la junta en la Plaza de Armas, el chorro de agua contra un manifestante (*Caretas*), Velasco leyendo la Reforma Agraria, la asamblea de La Huaca y la toma de La Brea y Pariñas. Cada una queda centrada cuando la voz la nombra. Sin foto de la PUCP de 1974 (no hay ninguna libre; el archivo de la PUCP no respondía): la ficha va sobre la junta |
+| 4:23 | La regresión: hoja cuadriculada, con ejes, que se entienda | Cuadrícula, ejes con flecha y marcas (DEUDA ↑, AÑOS →), «EJEMPLO» bajo el título y «CADA PUNTO: LA DEUDA DE UN AÑO» |
+| 4:49–5:09 | El prefacio no cuadra ahí | Se quita «Después del guano…»; s07 empieza en 1995 y el prefacio va tras «sujetos a revisión», antes de «Entonces». Misma toma, reordenada en sus silencios; la cuenta vuelve ya dibujada |
+
+**Regla que se rompe a pedido:** §1.1·3 (licencia clara): la foto de *Caretas* tiene derechos y tres de Commons tienen licencia dudosa; anotado en `fuentes.md`.
+**Gasto:** nada (sin generaciones; la voz es la misma toma).

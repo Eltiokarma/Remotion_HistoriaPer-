@@ -2173,9 +2173,9 @@
     "capas": [
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v10/s03-1-pucp.png",
+      "src": "imagenes/fotos/s03-junta-1968.png",
       "x": 960,
-      "y": 540.0,
+      "y": 535.5,
       "w": 1920,
       "en": 0,
       "sombra": false,
@@ -2183,9 +2183,9 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v11/s03-3-reforma.png",
+      "src": "imagenes/fotos/s03-en-contra.png",
       "x": 960,
-      "y": -390.0,
+      "y": -533.0,
       "w": 1920,
       "en": 0,
       "sombra": false,
@@ -2193,9 +2193,9 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v11/s03-4-talara.png",
+      "src": "imagenes/fotos/s03-velasco-1969.png",
       "x": 960,
-      "y": -1320.0,
+      "y": -1661.5,
       "w": 1920,
       "en": 0,
       "sombra": false,
@@ -2203,9 +2203,9 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v11/s03-5-tanquetas.png",
+      "src": "imagenes/fotos/s03-reforma-la-huaca.png",
       "x": 960,
-      "y": -2034.0,
+      "y": -2830.0,
       "w": 1920,
       "en": 0,
       "sombra": false,
@@ -2213,26 +2213,13 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v11/s03-6-palacio.png",
+      "src": "imagenes/fotos/s03-brea-parinas-1968.png",
       "x": 960,
-      "y": -2798.0,
+      "y": -3970.0,
       "w": 1920,
       "en": 0,
       "sombra": false,
       "entra": "corte"
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/v13/cuadro-s03-hacienda-pucp.png",
-      "x": 970.67,
-      "y": 295.69,
-      "w": 1777.78,
-      "sombra": false,
-      "ventana": {
-       "desde": 4.967,
-       "pico": 5.467,
-       "hasta": 5.967
-      }
      },
      {
       "tipo": "caja",
@@ -2394,7 +2381,7 @@
       "fuente": "mono",
       "respaldo": true,
       "fija": true,
-      "sale": 12.1
+      "sale": 10.62
      },
      {
       "tipo": "texto",
@@ -2408,7 +2395,7 @@
       "fuente": "mono",
       "respaldo": true,
       "fija": true,
-      "sale": 18.76
+      "sale": 13.4
      }
     ],
     "obturador": {
@@ -2425,58 +2412,42 @@
     "camara": [
      {
       "en": 0.3,
-      "dura": 4.1,
-      "x": 980,
-      "y": 560,
+      "dura": 5.9,
+      "x": 960,
+      "y": 546,
       "escala": 1.08,
       "peso": "solemne"
      },
      {
-      "en": 4.4,
-      "dura": 3.5,
+      "en": 6.2,
+      "dura": 3.4,
       "x": 960,
-      "y": 18,
+      "y": -533.0,
       "escala": 1.08,
       "peso": "natural"
      },
      {
-      "en": 5.2,
-      "dura": 3.5,
+      "en": 8.6,
+      "dura": 3.4,
       "x": 960,
-      "y": -523,
+      "y": -1661.5,
       "escala": 1.08,
       "peso": "natural"
      },
      {
-      "en": 6.0,
-      "dura": 3.5,
+      "en": 11.0,
+      "dura": 3.4,
       "x": 960,
-      "y": -1065,
+      "y": -2830.0,
       "escala": 1.08,
       "peso": "natural"
      },
      {
-      "en": 6.8,
-      "dura": 3.5,
+      "en": 13.3,
+      "dura": 3.4,
       "x": 960,
-      "y": -1607,
+      "y": -3970.0,
       "escala": 1.08,
-      "peso": "natural"
-     },
-     {
-      "en": 7.6,
-      "dura": 3.5,
-      "x": 960,
-      "y": -2148,
-      "escala": 1.08,
-      "peso": "natural"
-     },
-     {
-      "en": 8.4,
-      "dura": 2.3,
-      "x": 847,
-      "y": -2690,
-      "escala": 1.4,
       "peso": "solemne"
      }
     ],
