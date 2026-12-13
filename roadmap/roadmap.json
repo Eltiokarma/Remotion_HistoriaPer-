@@ -3991,6 +3991,32 @@
       "nota": "Retomado en otra cuenta desde RETOMAR_EP1.md. Corcho bajo el riel cerrado en la ESC 5, 6 y 8 desde animatic_escenas.py, sin tocar el motor ni el empuje global: de 309,0 a 228,0 segundos-pieza (scripts/riel_bajo_mide.py, nuevo), cuadros a 1080p revisados; validar, tsc y reglas limpios; sin render. Faltan los apuntes de Gerson sobre la v8 y sus respuestas a la Parte D de NIVEL_EP1. En R2, 18 ventanas aplanadas del Ep. 1 no coinciden con la huella del manifiesto (se bajaron otras versiones): no se tocaron."
     },
     {
+      "id": "e1-guion-v7-virreyes",
+      "fase": "e1",
+      "titulo": "Ep. 1 · Guion v7: cómo se gobernaba el virreinato, la Guerra de Sucesión detrás de Castelldosrius, la galería de virreyes y las reformas borbónicas",
+      "entregable": "historia/videos/005-la-plata-y-el-mercurio/guion-v7.md (escenas nuevas 1A, 1B y 3A; ESC 3, 7, 8, 9 y 10 ampliadas; fuente única Quiroz, cap. 1) + cotejo independiente revision_manuscrito_v7.md",
+      "estado": "en_curso",
+      "depende_de": [
+        "e1-revision-v8-2026-12-05"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-13",
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/guion-v7.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor de la sesión"
+      },
+      "nota": "Pedido de Gerson del 2026-12-13: más casos de corrupción de virreyes con fuente y más contexto (cómo gobernaba España, por qué llegó Castelldosrius, reformas borbónicas); Laicacota mencionada sin centrarla; el video puede alargarse. Unas 1770 palabras de voz más: estimado (no medido) de 21:35 a unos 32-33 min. Sin voz ni imágenes nuevas hasta el visto bueno de Gerson."
+    },
+    {
       "id": "e2-nivel-ep1",
       "fase": "e2",
       "titulo": "Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md): riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones",
