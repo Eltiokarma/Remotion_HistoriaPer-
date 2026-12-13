@@ -531,3 +531,12 @@ UNIVERSIDAD CATÓLICA DEL PERÚ · LIMA · 1917». Color: sin el azul institucio
 carabela en papel, un filete ocre. Composición (esquema C): ficha en el tercio izquierdo y medallón (250 px) en el tercio derecho
 (x 1280), con el borde de arriba en la misma línea (y ≈ 148); pesan parecido a los dos lados del portal. Entra 0,5 s después de
 «universidad» y sale con la ficha. Render `out/prologo-costuras/v20-s03.mp4`.
+
+## v21 — s01, el paso a la ventana sin salto (2026-12-13)
+
+Gerson: «hay un cambio de plano un poco brusco hacia la ventana». Causa: el acercamiento terminaba en la ventana cerrada de noche y
+un fundido de 1 s saltaba a otra ventana, más ancha y con cortinas. Ahora va un clip puente (fal, Happy Wan, 720p, $0,40) que arranca
+en el último cuadro del acercamiento y termina en el primero del amanecer: la cámara se abre a la ventana entera mientras el cielo
+aclara. Va a 1,6× (2,5 s, de 19,0 a 21,6 s) para que el amanecer siga llegando con «celebra» (19,8 s). Queda a la vista: a mitad
+del puente el modelo funde las dos vistas de la ciudad unos 0,6 s (se ven dos Empire State tenues). El video del estudio pasa de
+25,2 a 28,6 s; sigue cubriendo hasta que la mesa de «Murió» entra. Render `out/prologo-costuras/v21-s01.mp4`.

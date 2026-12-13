@@ -9,7 +9,13 @@ Entrada (en R2, `imagenes/higgsfield/v10/`):
   (encadenados): al unirlos se quita su primer cuadro, que repetiría el último del clip anterior y se vería como un tirón;
 - estudio-clip3-amanecer.mp4 (6 s): la ventana quieta y el amanecer que gana el cielo.
 
-Del clip 2 al 3 hay un fundido de `FUNDE` segundos, no un encadenado: el acercamiento se generó solo con su cuadro inicial
+v21 (Gerson, 2026-12-13: «hay un cambio de plano un poco brusco hacia la ventana»): entre el clip 2 y el 3 va
+`estudio-clip-puente.mp4` (fal, Happy Wan, 4 s, 720p, cuadro inicial = el último del clip 2, cuadro final = el primero del
+clip 3): la cámara se abre de la ventana cerrada de noche a la ventana entera con las cortinas mientras el cielo aclara. Va a
+`RAPIDO` de su velocidad (2,5 s) para que el amanecer siga llegando con «celebra» (19,8 s), y encadenado a los dos lados (se
+quita el primer cuadro del puente y el del clip 3). Reemplaza el fundido de 1 s.
+
+Antes (hasta v20): del clip 2 al 3 había un fundido de `FUNDE` segundos, no un encadenado: el acercamiento se generó solo con su cuadro inicial
 (con cuadro final impuesto, el modelo fundía dos vistas de la ciudad: dos torres a la vez) y termina en una vista de la
 ventana que no es idéntica a la del amanecer. El fundido entre dos vistas casi iguales de la misma ventana se lee como
 tiempo que pasa, que es lo que cuenta el plano. El clip 3 va a `LENTO` de su velocidad: la luz gana el cielo más despacio
@@ -35,7 +41,9 @@ SALIDA = V10 / "estudio-quiroz.mp4"
 TINTA = (0x1C, 0x1B, 0x19)  # paleta.fondo
 PAPEL = (0xED, 0xE4, 0xD3)  # paleta.papel
 SATURACION = 0.90
-FUNDE = 1.0  # segundos de fundido entre el acercamiento y la ventana del amanecer
+FUNDE = 1.0  # (hasta v20) segundos de fundido entre el acercamiento y la ventana del amanecer
+PUENTE = "estudio-clip-puente.mp4"
+RAPIDO = 1.6  # velocidad del puente: 4,04 s → 2,5 s
 LENTO = 0.85  # velocidad del clip 3
 
 
@@ -64,17 +72,19 @@ def unir():
     if faltan:
         sys.exit(f"faltan clips (bajar de R2 con `node scripts/recursos.mjs bajar --video 001-el-hombre`): {faltan}")
     fps = fps_de(V10 / CLIPS[0])
-    entradas = [x for c in CLIPS for x in ("-i", str(V10 / c))]
+    entradas = [x for c in (CLIPS[0], CLIPS[1], PUENTE, CLIPS[2]) for x in ("-i", str(V10 / c))]
     base = f"fps={fps},scale=1920:1080:flags=lanczos,setsar=1"
     d12 = dur_de(V10 / CLIPS[0]) + dur_de(V10 / CLIPS[1]) - 1 / fps  # los dos primeros, encadenados
+    dp = dur_de(V10 / PUENTE) / RAPIDO
+    # todos encadenados: cada uno empieza en el último cuadro del anterior, así que se le quita el primero
     filtro = (f"[0:v]setpts=PTS-STARTPTS,{base}[a];"
-              f"[1:v]trim=start_frame=1,setpts=PTS-STARTPTS,{base}[b];"  # su primer cuadro repite el último del clip 1
-              f"[2:v]setpts={1 / LENTO:.4f}*(PTS-STARTPTS),{base}[c];"
-              f"[a][b]concat=n=2:v=1:a=0,fps={fps},settb=AVTB[ab0];[c]settb=AVTB[c0];"
-              f"[ab0][c0]xfade=transition=fade:duration={FUNDE}:offset={d12 - FUNDE:.3f},{GRADO},format=yuv420p[v]")
+              f"[1:v]trim=start_frame=1,setpts=PTS-STARTPTS,{base}[b];"
+              f"[2:v]trim=start_frame=1,setpts={1 / RAPIDO:.4f}*(PTS-STARTPTS),{base}[p];"
+              f"[3:v]trim=start_frame=1,setpts={1 / LENTO:.4f}*(PTS-STARTPTS),{base}[c];"
+              f"[a][b][p][c]concat=n=4:v=1:a=0,{GRADO},format=yuv420p[v]")
     subprocess.run(["ffmpeg", "-y", "-v", "error", *entradas, "-filter_complex", filtro, "-map", "[v]", "-an",
                     "-c:v", "libx264", "-crf", "21", "-preset", "medium", "-movflags", "+faststart", str(SALIDA)], check=True)
-    print(f"{SALIDA.name}: {dur_de(SALIDA):.2f} s a {fps:g} cuadros/s, {SALIDA.stat().st_size / 1e6:.1f} MB · el fundido a la ventana del amanecer va de {d12 - FUNDE:.2f} a {d12:.2f} s")
+    print(f"{SALIDA.name}: {dur_de(SALIDA):.2f} s a {fps:g} cuadros/s, {SALIDA.stat().st_size / 1e6:.1f} MB · el puente a la ventana del amanecer va de {d12:.2f} a {d12 + dp:.2f} s")
 
 
 def mide():
@@ -98,7 +108,7 @@ def mide():
         return f"Y p1 {np.percentile(y, 1):.4f} · p50 {np.percentile(y, 50):.4f} · p99 {np.percentile(y, 99):.4f} · negro {hexa(p[0])} · blanco {hexa(p[1])} · saturación media {sat.mean():.3f}"
 
     d1, d2, d3 = (dur_de(V10 / c) for c in CLIPS)
-    for c, t_in, t_out in ((CLIPS[0], d1 / 2, d1 / 2), (CLIPS[2], d3 * 0.2, d1 + d2 + d3 * 0.2 / LENTO - FUNDE), (CLIPS[2], d3 * 0.9, d1 + d2 + d3 * 0.9 / LENTO - FUNDE)):
+    for c, t_in, t_out in ((CLIPS[0], d1 / 2, d1 / 2), (CLIPS[2], d3 * 0.2, d1 + d2 + dur_de(V10 / PUENTE) / RAPIDO + d3 * 0.2 / LENTO), (CLIPS[2], d3 * 0.9, d1 + d2 + dur_de(V10 / PUENTE) / RAPIDO + d3 * 0.9 / LENTO)):
         print(f"{c} a {t_in:.1f} s\n  antes:   {resumen(cuadro(V10 / c, t_in))}\n  después: {resumen(cuadro(SALIDA, t_out))}")
 
 
