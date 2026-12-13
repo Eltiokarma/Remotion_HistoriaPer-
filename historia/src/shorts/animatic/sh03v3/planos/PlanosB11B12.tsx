@@ -210,9 +210,10 @@ const R1: React.FC<{ f: number }> = ({ f }) => {
 
 /* ═════════════════════ R2 · «y luego, el de virrey» (el sillón apagado se enciende, rima con P3) ═════════════════════ */
 const S_R2 = { x: 540, y: 1500, s: 2.1 };
-/** V4: fin de «Perú» (154,61–155,11 s con la apertura V4c del 2026-12-13, +2,100 s; 152,51–153,01 antes; 150,48–150,98 antes de
- *  los silencios del 12-12) en cuadros V3: el rótulo termina de escribirse con la palabra */
-const PERU_V4 = v3DeV4s(155.033);
+/** V4: fin de «Perú» (170,02–170,28 s según Scribe con el virrey V4e del 2026-12-13, +15,405 s; 154,61–155,11 con la apertura V4c,
+ *  +2,100 s; 152,51–153,01 antes; 150,48–150,98 antes de los silencios del 12-12) en cuadros V3: el rótulo termina de escribirse con
+ *  la palabra (170,438 = 155,033 + 15,405) */
+const PERU_V4 = v3DeV4s(170.438);
 const R2: React.FC<{ f: number }> = ({ f }) => {
   const luz = tramo(f, BR.virrey, 10, 'natural');
   const cresta = { x: S_R2.x, y: S_R2.y - 556 * S_R2.s };

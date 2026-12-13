@@ -20,18 +20,23 @@
  *    exactos desde 3,81 s; la imagen, con `APERTURA` (abajo).
  * 6. Cierre V4d (2026-12-13): «y el cargo que le dieron» donde V3 decía «y el título que le dieron»: la frase es una toma nueva
  *    (V4 171,42–174,68 s; las anclas emparejan «título» con «cargo»), y desde 174,82 s todo va −0,200 s exactos (6 cuadros).
+ * 7. Virrey V4e (2026-12-13, decisión de Karma): fuera «Pero en el camino, alguien se quedaba con una parte.»; entra el párrafo del
+ *    virrey («Así, la Corona ganaba dos veces… empezaba a prohibirlos.», V4 55,66–74,15 s), que NO tiene equivalente V3. +15,404694 s
+ *    exactos desde 59,765 s del V4 anterior. La imagen, con `VIRREY` (abajo): el libro (Q12) corre a velocidad 1 hasta su último
+ *    cuadro y se sostiene; desde «Así» se dibujan los planos nuevos (`planos/PlanosVirreyV4e.tsx`, en segundos V4); en «Y el cargo»
+ *    corta a PlanosB5B6 como antes. Q13 y Q13b (V3 1691–1799) ya no se dibujan ni suenan.
  * (Los segundos V4 de esta lista son de antes de los silencios añadidos el 2026-12-12 y de la apertura V4c: el 2 va ahora +2,100 s,
- *  y el 3 y el 4, +3,833 y +4,133 s.)
+ *  y el 3 y el 4, +3,833 y +4,133 s; con el virrey V4e, el 3, el 4 y el 6 van además +15,405 s.)
  */
 import mapa from '../../../../videos/shorts/ep1/sh03/v4/voz/mapa_v3_a_v4.json';
 
 export const FPS = 30;
-/** duración de la voz V4 (ffprobe de `public/shorts/ep1/sh03/animatic_v4/sh03_v4_voz.mp3`: 180,48 s con el cierre V4d del
- *  2026-12-13, «el cargo que le dieron», −0,200 s; antes 180,662857 s = 5420 cuadros con la apertura V4c, «El conde de Cañete, un
+/** duración de la voz V4 (ffprobe de `public/shorts/ep1/sh03/animatic_v4/sh03_v4_voz.mp3`: 195,866 s con el virrey V4e del
+ *  2026-12-13, +15,405 s; antes 180,48 s = 5415 cuadros con el cierre V4d, «el cargo que le dieron», −0,200 s; antes 180,662857 s = 5420 cuadros con la apertura V4c, «El conde de Cañete, un
  *  comerciante», +2,100 s; antes 178,573061 s = 5358 cuadros; antes de los silencios añadidos por la auditoría de dirección del
  *  2026-12-12, 176,143673 s = 5285 cuadros) */
-export const VOZ_V4_S = 180.48;
-export const DURACION_V4 = Math.ceil(VOZ_V4_S * FPS); // 5415
+export const VOZ_V4_S = 195.866;
+export const DURACION_V4 = Math.ceil(VOZ_V4_S * FPS); // 5876
 
 /** el corte (cambio 2), en segundos V4 y en cuadros V3 */
 export const CORTE = {
@@ -59,6 +64,25 @@ const SOSTENES = (mapa as unknown as { silencios_añadidos: { puntos: { v4_s: nu
   .silencios_añadidos.puntos.filter((p) => !ESTIRA_DESPUES_DE.has(p.despues_de));
 
 type Par = { v4: number; v3: number }; // segundos
+
+/**
+ * Virrey V4e (Karma, 2026-12-13): el párrafo nuevo no tiene cuadros V3. Como el corte de P9 (`CORTE`), pero al revés: lo de V3 que
+ * se pierde (Q13 y Q13b, V3 1691–1799) dura 3,6 s y lo de V4 que entra, 19,9 s. El libro (Q12) corre a velocidad 1 hasta su último
+ * cuadro (V3 1690) y se SOSTIENE desde el corte de la onda (55,55 s) hasta «Y» (75,41 s); mientras tanto, desde «Así» (55,66 s),
+ * `ArbolSh03` dibuja `PlanosVirreyV4e` en segundos V4 (`enVirrey`). En «Y» la imagen vuelve a V3 (1799,4 → PlanosB5B6 en 1800).
+ */
+export const VIRREY = {
+  /** el corte de la onda (fin del aire tras «libro.») */
+  v4Desde: 55.549569,
+  /** «Así,» (Scribe sobre el MP3 final): corte duro al primer plano nuevo */
+  asi: 55.66,
+  /** «Y» de «Y el cargo de corregidor» */
+  v4Hasta: 75.407,
+  /** último cuadro de Q12 (V3): se sostiene */
+  v3Sostiene: 1690,
+  /** primer cuadro de PlanosB5B6 (V3, `FIN_B4`) */
+  v3Sigue: 1800,
+} as const;
 
 /**
  * Apertura V4c (Karma, 2026-12-13): la voz dice «El conde de Cañete, un comerciante, paga…» donde V3 decía «Un comerciante paga…».
@@ -89,7 +113,13 @@ const ANCLAS: Par[] = conSostenes((() => {
   const ultimo = antes[antes.length - 1];
   const sost = CORTE.v3Sostiene / FPS;
   const llegaSost = ultimo.v4 + (sost - ultimo.v3);
-  return [...antes, { v4: llegaSost, v3: sost }, { v4: CORTE.v4Hasta - 1e-6, v3: sost }, ...despues];
+  const conCorte = [...antes, { v4: llegaSost, v3: sost }, { v4: CORTE.v4Hasta - 1e-6, v3: sost }, ...despues];
+  // el virrey V4e: lo mismo, con el libro (Q12) sostenido mientras se dibujan los planos nuevos
+  const antesV = conCorte.filter((a) => a.v4 <= VIRREY.v4Desde);
+  const despuesV = conCorte.filter((a) => a.v4 >= VIRREY.v4Hasta);
+  const ultV = antesV[antesV.length - 1];
+  const sostV = VIRREY.v3Sostiene / FPS;
+  return [...antesV, { v4: ultV.v4 + (sostV - ultV.v3), v3: sostV }, { v4: VIRREY.v4Hasta - 1e-6, v3: sostV }, ...despuesV];
 })());
 
 const interp = (x: number, xs: number[], ys: number[]): number => {
@@ -124,11 +154,17 @@ export const v4sImagen = (s3: number): number => interp(s3, Y3I, X4I);
 export const v3DeV4 = (f4: number): number => {
   const f3 = v3sDeV4s(f4 / FPS) * FPS;
   if (f3 > CORTE.v3Sostiene && f3 < CORTE.v3Sigue) return CORTE.v3Sostiene;
+  if (f3 > VIRREY.v3Sostiene && f3 < VIRREY.v3Sigue) return VIRREY.v3Sostiene;
   return f3;
 };
 
-/** Lo que en V3 pasaba dentro de lo cortado (P9/P9b) ya no existe: sus sonidos no suenan. */
-export const cortadoV3 = (s3: number): boolean => s3 > CORTE.v3Sostiene / FPS + 1 / FPS && s3 < CORTE.v3Sigue / FPS - 0.5 / FPS;
+/** Virrey V4e: ¿este cuadro de la composición dibuja los planos nuevos? (de «Así» a «Y», mientras Q12 está sostenido) */
+export const enVirrey = (f4: number): boolean => f4 / FPS >= VIRREY.asi - 0.5 / FPS && f4 / FPS < VIRREY.v4Hasta + 1 && v3DeV4(f4) === VIRREY.v3Sostiene;
+
+/** Lo que en V3 pasaba dentro de lo cortado (P9/P9b; Q13 y Q13b desde el virrey V4e) ya no existe: sus sonidos no suenan. */
+export const cortadoV3 = (s3: number): boolean =>
+  (s3 > CORTE.v3Sostiene / FPS + 1 / FPS && s3 < CORTE.v3Sigue / FPS - 0.5 / FPS)
+  || (s3 > VIRREY.v3Sostiene / FPS + 1 / FPS && s3 < VIRREY.v3Sigue / FPS - 0.5 / FPS);
 
 /** las anclas originales, para la inversa (V3 → V4) */
 const INV = (mapa.anclas as { v3_s: number; v4_s: number }[]);

@@ -493,12 +493,20 @@ const nivelMusica = (f: number): number => {
  *   «corregidor») y vuelve con «La venta de cargos» (18 cuadros). Es el único tramo sin música del short.
  * - Sale cruzándose con la cama del cierre, que entra en V3 4500 (→ 4445, 148,15 s) con 18 cuadros: la chacona baja en 36 cuadros.
  */
+/**
+ * Virrey V4e (2026-12-13, arreglo mínimo; la música la monta otro paso): con el párrafo nuevo «Al que» cae 15,4 s más tarde y el
+ * compás de V4c (montaje 14,92 s) pedía un `trimBefore` negativo (−4 s: Remotion no lo admite). La chacona entra igual con el relevo
+ * (87,71 s) y su compás sigue cayendo en «Al que»: el de 24 pulsos después (pista 61,881 s = montaje 39,571 s; 24 es múltiplo de 3 y
+ * de 4, sirve para el compás que sea), así la pista arranca en el montaje 20,6 s, dentro de la chacona sola (8,24–104 s) y lejos del
+ * cruce con aprender-a-medir. Pulsos: `musica/rejillas.json` · `ep1-cierre_v1`. No se escuchó.
+ */
+const COMPAS_AL_QUE_S = 61.881 - 22.31;
 const SILENCIO = { sale: v4DeV3(3895) - 8, calla: v4DeV3(3895), vuelve: v4DeV3(3948), llena: v4DeV3(3948) + 18 };
 export const HUECO = {
   desde: RELEVO.desde,
   hasta: v4DeV3(4500) + 36,
   pista: 'videos/005-la-plata-y-el-mercurio/musica/s10-m3a.mp3' as string | null,
-  trimBefore: Math.round(14.923 * FPS) - (AL_QUE - RELEVO.desde),
+  trimBefore: Math.round(COMPAS_AL_QUE_S * FPS) - (AL_QUE - RELEVO.desde),
   db: -2,
 };
 const MusicaHueco: React.FC = () => {

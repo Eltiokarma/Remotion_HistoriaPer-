@@ -231,3 +231,38 @@ Perú · cargo comprado»).
   del Perú · cargo comprado» de R9 entra con «cargo» (`BR.cargo`, antes `titulo2`).
 - **Costo:** quinta codificación MP3 de lo que no cambió (desconocido de oído). Las tomas están en el scratchpad de la sesión, no en R2.
   Informe completo: `../cierre_v4d.md`.
+
+## Virrey V4e: «¿Y el virrey, cómo recuperaba lo que pagó?» (2026-12-13)
+
+Decisión de Karma (dueño), aprobada tras oír el borrador: se quita «Pero en el camino, alguien se quedaba con una parte.» y entra el
+párrafo del virrey. Fuentes: `../../biblia.md` · Registro, «V4e · el virrey» (Quiroz 2013, pp. 68, 70–71 y 122).
+
+| Antes | Ahora | Cómo |
+|---|---|---|
+| «Pero en el camino, alguien se quedaba con una parte.» | «Así, la Corona ganaba dos veces: cobraba por los cargos y recibía el tributo en sus cajas. ¿Y el virrey, cómo recuperaba lo que pagó? Repartiendo puestos: el que quería uno le llevaba regalos. También cobraba comisiones y hacía negocios por su cuenta, aunque el rey ya empezaba a prohibirlos.» | el párrafo en una toma (3 tomas; Karma eligió la t2 al oírlas) y empalmado en la onda |
+
+- **Voz y ajuste:** los de siempre («Joder Jolines», `eleven_v4`, ajuste B, `language_code` es, sin `speed`), con `[serious]`, `[curious]` y
+  `[calm]`. `previous_text` = «El corregidor cobraba el tributo… de un libro.»; `next_text` = «Y el cargo de corregidor también se vendía.».
+  Pedidos y Scribe de las tres tomas en `generacion.json` · `virrey_v4e`.
+- **El empalme aprobado, reproducido:** V4 hasta c1 = 55,549569 s (muestra 2 449 736, el punto de menor energía entre «libro.» y «Pero») +
+  0,02 s de silencio + T3v_t2 [0; 18,75 s) con +6,1 dB y fundidos de 10 ms + 0,85 s de silencio + V4 desde c2 = 59,764875 s (muestra
+  2 635 631, 0,24 s antes de «Y el cargo»). Derivada máxima junto a los cuatro empalmes: −76, −67, −77 y −76 dBFS.
+- **El limitador:** con +6,1 dB la toma pasa de 0 dBFS (pico +3,0): el borrador en PCM de 16 bits recortaba en seco 164 muestras. Aquí la
+  toma pasa por el limitador de V3/V4 (alimiter a −2,2 dBFS sobremuestreado a 176,4 kHz) antes de sumarse, como las otras tomas nuevas;
+  en el tramo nuevo, la diferencia con el MP3 que oyó Karma (que también llevaba limitador) es −30,7 dB (medido por correlación).
+- **Cuánto se corrió:** **+15,404694 s exactos (679 347 muestras; 462,1 cuadros) desde 59,765 s del V4 anterior.** Comprobado con Scribe
+  sobre el MP3 final: 298 de las 299 palabras posteriores a ±0,05 s del tiempo corrido (la otra, «¿Era», es ruido de Scribe ya conocido).
+- **Duración:** 195,866 s por ffprobe (antes 180,48); `DURACION_V4` 5415 → **5876** cuadros.
+- **Nivel:** `sh03_v4_voz.mp3` a 128 kb/s con +0,5 dB: **−16,0 LUFS**, LRA 3,7 LU, pico **−1,9 dBTP**. Copia de `public/` a 80 kb/s sin
+  ganancia: −16,5 LUFS, pico −2,1 dBTP.
+- **Cotejo:** 501 de 501 palabras (100 %), sin diferencias ni eventos de audio (`cotejo.json`).
+- **Pausas:** tras «libro.», 0,748 s de silencio a −50 dB (antes 0,808); antes de «Y el cargo», 1,197 s (antes 1,442, con el silencio que
+  la auditoría del 12-12 había añadido tras «parte.», que se fue con la frase). Las dos quedan algo cortas respecto del guion (0,8 y 1,5 s):
+  es el empalme que oyó y aprobó Karma, no se tocó.
+- **Pendiente de §8:** desde «Y abajo de todo» (35,0 s) hasta «prohibirlos.» (74,2 s) la voz no tiene ninguna pausa de 1 s o más (39 s
+  seguidos; el tope es 25 s). Si se quiere cumplir, la salida es la de la auditoría del 12-12: alargar en la onda la pausa tras «libro.»
+  o tras «cajas.»/«pagó?»; no lo hice sin oírlo.
+- **Mapa:** el párrafo nuevo no tiene equivalente V3; va en `cambios` como «inserción» (V3 55,52–59,98 ↔ V4 54,81–75,41), las 20 anclas
+  de «Pero … parte.» salen, y todo lo posterior va +15,405 s. Para la imagen, `retiempo.ts` · `VIRREY` sostiene el libro (Q12) y dibuja
+  los planos nuevos en segundos V4 (`planos/PlanosVirreyV4e.tsx`). Informe completo: `../virrey_v4e.md`.
+- **Costo:** sexta codificación MP3 de lo que no cambió (desconocido de oído). Las tres tomas están en el scratchpad de la sesión, no en R2.
