@@ -478,3 +478,11 @@ York en 13,67 s y la voz no se movió. Render: `historia/out/prologo-costuras/v1
 
 **Regla que se rompe a pedido:** §1.1·3 (licencia clara): la foto de *Caretas* tiene derechos y tres de Commons tienen licencia dudosa; anotado en `fuentes.md`.
 **Gasto:** nada (sin generaciones; la voz es la misma toma).
+
+## v16 · ronda del 2026-12-13 (s03 redibujado)
+
+| Minuto | Pedido de Gerson | Qué se hizo |
+|---|---|---|
+| 1:28–1:57 | «Quiero rehacer esas imágenes con nuestro estilo de IA, recolorear» (tope: $1 para el segmento) | Las cinco fotos de v15 redibujadas con fal nano-banana/edit, a color y en el estilo de ilustración del canal, con la misma composición y los mismos letreros; mismas costuras, cámara y rótulos. Render `out/prologo-costuras/v16-s03.mp4` |
+
+**Gasto:** fal, 8 imágenes cobradas en dos rondas (4 + 4) ≈ $0,32 (la de *Caretas* fue rechazada una vez sin cobro). Video: ≈ $2,55 de $7.

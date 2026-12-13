@@ -11,7 +11,7 @@ canal (la tinta y el papel de la paleta) y se lleva a 1920 px de ancho. Cada fot
 de abajo corta por una costura que sigue la imagen (la misma programación dinámica de costuras_s02.py y costuras_s03.py).
 
 Entrada: imagenes/fotos/originales/*.jpg (R2). Salida: imagenes/fotos/s03-*.png y fotos_s03.json (alto de cada foto en el mundo).
-Uso:  python3 videos/001-el-hombre/diseno/fotos_s03.py [--hoja salida.png]
+Uso:  python3 videos/001-el-hombre/diseno/fotos_s03.py [--hoja salida.png] [--originales  (v15: las fotos en sepia)]
 """
 import json
 import sys
@@ -25,11 +25,16 @@ from costuras_s02 import gradiente, costura  # noqa: E402
 
 FOTOS = Path(__file__).resolve().parents[3] / "public/videos/001-el-hombre/imagenes/fotos"
 # (archivo de salida, original, recorte (izq, arriba, der, abajo) en px del original o None)
-LISTA = [("s03-junta-1968", "junta-1968.jpg", None),
-         ("s03-en-contra", "caretas-golpe.jpg", (0, 0, 1057, 742)),         # sin el borde blanco del escaneo, abajo
-         ("s03-velasco-1969", "velasco-reforma-1969.jpg", (0, 40, 1920, 1249)),  # sin la franja negra de arriba
-         ("s03-reforma-la-huaca", "reforma-la-huaca.jpg", (60, 110, 1700, 1330)),  # dentro del papel de la copia, sin el borde roto
-         ("s03-brea-parinas-1968", "brea-parinas-1968.jpg", None)]
+# v16 (Gerson, 2026-12-13: «Quiero rehacer esas imágenes con nuestro estilo de IA, recolorear»): se parte de las versiones
+# redibujadas con fal nano-banana/edit (redibujadas/*.png, cada una desde su foto de originales/, con la misma composición).
+# Ya vienen en los colores del canal: no se pasan a sepia. Solo se recorta el marco de papel liso que la IA dejó en dos.
+RECORTE_RED = {"caretas-golpe.png": (60, 40, 1190, 818), "reforma-la-huaca.png": (20, 6, 1140, 840)}
+REDIBUJADAS = "--originales" not in sys.argv
+LISTA = [("s03-junta-1968", "junta-1968.jpg", None, "junta-1968.png"),
+         ("s03-en-contra", "caretas-golpe.jpg", (0, 0, 1057, 742), "caretas-golpe.png"),         # sin el borde blanco del escaneo, abajo
+         ("s03-velasco-1969", "velasco-reforma-1969.jpg", (0, 40, 1920, 1249), "velasco-1969.png"),  # sin la franja negra de arriba
+         ("s03-reforma-la-huaca", "reforma-la-huaca.jpg", (60, 110, 1700, 1330), "reforma-la-huaca.png"),  # dentro del papel de la copia
+         ("s03-brea-parinas-1968", "brea-parinas-1968.jpg", None, "brea-parinas-1968.png")]
 ANCHO = 1920
 PISA = 150          # px de mundo que cada foto pisa a la de abajo
 FEATHER = 24
@@ -49,7 +54,14 @@ def sepia(im):
 def main():
     hoja = sys.argv[sys.argv.index("--hoja") + 1] if "--hoja" in sys.argv else None
     ims = []
-    for nombre, src, caja in LISTA:
+    for nombre, src, caja, red in LISTA:
+        if REDIBUJADAS:
+            im = Image.open(FOTOS / "redibujadas" / red).convert("RGB")
+            if red in RECORTE_RED:
+                im = im.crop(RECORTE_RED[red])
+            im = im.resize((ANCHO, round(ANCHO * im.height / im.width)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.0, 30, 2))
+            ims.append(im.convert("RGBA"))
+            continue
         im = Image.open(FOTOS / "originales" / src).convert("RGB")
         if caja:
             im = im.crop(caja)
@@ -84,10 +96,10 @@ def main():
         o = Image.fromarray((np.dstack([U[:, :, :3], a]) * 255 + 0.5).astype(np.uint8), "RGBA")
         nuevos.append(o)
         print(f"{LISTA[i][0]} sobre {LISTA[i - 1][0]}: costura a {h - sy.max():.0f}–{h - sy.min():.0f} px del borde")
-    for (nombre, _, _), o in zip(LISTA, nuevos):
+    for (nombre, *_), o in zip(LISTA, nuevos):
         o.save(FOTOS / f"{nombre}.png", optimize=True)
     (Path(__file__).parent / "fotos_s03.json").write_text(json.dumps({"pisa": PISA, "fotos": [
-        {"src": f"imagenes/fotos/{n}.png", "alto": h, "centro_y": t + h / 2} for (n, _, _), h, t in zip(LISTA, altos, tops)]}, indent=1) + "\n")
+        {"src": f"imagenes/fotos/{n}.png", "alto": h, "centro_y": t + h / 2} for (n, *_), h, t in zip(LISTA, altos, tops)]}, indent=1) + "\n")
     if hoja:
         top = tops[-1]
         can = Image.new("RGBA", (ANCHO, 1080 - top), (255, 0, 255, 255))

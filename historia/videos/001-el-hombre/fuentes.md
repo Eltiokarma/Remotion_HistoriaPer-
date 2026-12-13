@@ -219,6 +219,16 @@ pasadas al sepia del canal y unidas con costuras por `diseno/fotos_s03.py` (sali
 | `s03-reforma-la-huaca.png` | Asamblea de campesinos de la cooperativa agraria La Huaca (Piura), 1968–70 | [Reunión de campesinos (agraria) 1968-1970](https://commons.wikimedia.org/wiki/File:Reuni%C3%B3n_de_campesinos_(agraria)_1968-1970.jpg) (Richi7070, foto de una copia del Museo Polivalente Elba Aranda de Sarango; CC BY-SA 4.0) |
 | `s03-brea-parinas-1968.png` | Soldados en la puerta de la International Petroleum (Esso) en Talara, toma de La Brea y Pariñas, 9 de octubre de 1968 | [Toma de La Brea y Pariñas, 9 de octubre de 1968](https://commons.wikimedia.org/wiki/File:Toma_de_La_Brea_y_Pari%C3%B1as,_9_de_octubre_de_1968.jpg) (archivo del diario *UNO*, autor desconocido; dominio público según Commons, **dudoso**; descargada a 960 px) |
 
+**v16 (Gerson, 2026-12-13): las cinco fotos, redibujadas en el estilo del canal.** «Quiero rehacer esas imágenes con nuestro estilo
+de IA, recolorear.» Cada foto de arriba se redibujó con fal `fal-ai/nano-banana/edit` (≈ $0,04 por imagen), con la foto como
+entrada, un cuadro del canal (`v10/s03-3-reforma.png`) como referencia de estilo y la orden de conservar la composición, la gente y
+los letreros. Se cotejó cada salida con su foto: misma escena, mismos letreros («INTERNATIONAL», «ESSO», «NO FUME», «APTL PARADERO»,
+«AGRARIA DE HUACA LTDA. BIENVENIDA A CAMPESINOS»), sin texto ni personas inventadas. Las fuentes y licencias siguen siendo las de la
+tabla (son obras derivadas de esas fotos). Salidas en `imagenes/fotos/redibujadas/` (R2): `junta-1968.png`, `caretas-golpe.png`
+(la primera vez fal la rechazó por su filtro, sin cobro; pasó en el segundo intento con una descripción literal de la escena),
+`velasco-1969.png`, `reforma-la-huaca.png`, `brea-parinas-1968.png`. Gasto del segmento: 8 imágenes cobradas en dos rondas (4 + 4),
+≈ $0,32 (tope que puso Gerson: $1). `diseno/fotos_s03.py` las une con las mismas costuras (con `--originales` vuelve a las fotos en sepia de v15).
+
 No hay foto libre del ingreso a la PUCP en los setenta (Commons no tiene ninguna anterior al 2000; el repositorio de la PUCP no respondía,
 error 503): la ficha `PUCP · INGRESO 1974` va sobre la foto de la junta, que es el contexto de la frase siguiente.
 
