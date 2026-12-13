@@ -365,6 +365,10 @@ for x, y, t3, en in AF:
                "hijos": [txt(t3, 190, 60, 360, en, 34, "papel", "afiche", negrita=True)]})
 # v18: el volante va abajo a la izquierda (tercio izquierdo, x 480), de contrapeso de Velasco, que queda en el tercio derecho (esquema C);
 # a la derecha le tapaba las piernas. La etiqueta, arriba del volante: a su derecha caía pegada a Velasco y le competía
+# v20 (Gerson, 2026-12-13): el medallón de la PUCP (diseno/medallon_pucp.py) en el tercio derecho, a la altura de la ficha del
+# tercio izquierdo: la ficha (texto en caja de tinta) y el medallón (disco de tinta en papel) pesan parecido y en el mismo par de
+# colores, a los dos lados del portal (esquema C), con el borde de arriba en la línea del de la ficha (y 148, banda de 140). Entra tras la ficha y sale con ella, antes de que arranque el viaje
+g3.append(medallon(H + "medallon-pucp.png", 1280, 272, 250, W(s, 0, "universidad") + 0.5, fija=True, sale=P(s, "puestos") + 0.5, sale_dura=0.4))
 g3 += [img(H + "obj-volantes.png", 480, 860, 380, W(s, 4, "trotskista"), entra="cae", fija=True, etiqueta=eti(["MILITANTE", "PARTIDO TROTSKISTA"], W(s, 4, "trotskista") + 0.3, "arriba")),
        {"tipo": "velo", "color": "#0e0c0a", "w": 2400, "en": W(s, 6) - 0.3, "dura": 0.6, "opacidad": 0.96, "fija": True},
        {**txt("¿El país estaba cambiando de verdad?", 1040, 517, 1300, W(s, 6), 56, "papel", "libro"), "fija": True},

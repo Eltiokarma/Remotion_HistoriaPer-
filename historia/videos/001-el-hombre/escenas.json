@@ -2317,6 +2317,20 @@
      },
      {
       "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-pucp.png",
+      "x": 1280,
+      "y": 272,
+      "w": 250,
+      "en": 3.32,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "fija": true,
+      "sale": 5.54,
+      "sale_dura": 0.4
+     },
+     {
+      "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-volantes.png",
       "x": 480,
       "y": 860,

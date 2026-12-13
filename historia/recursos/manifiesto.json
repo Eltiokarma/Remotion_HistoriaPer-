@@ -6941,6 +6941,11 @@
       "bytes": 60121,
       "subido": "2026-12-13"
     },
+    "public/videos/001-el-hombre/imagenes/fotos/originales/pucp-logo-2024.svg": {
+      "sha256": "8582e776988587ac1e61d31000edd535b51d1d66adc9b51db906b48d32bf459d",
+      "bytes": 8920,
+      "subido": "2026-12-13"
+    },
     "public/videos/001-el-hombre/imagenes/fotos/originales/pucp-plaza-francia-1954.jpg": {
       "sha256": "563d913f536295abed7aee7369949a74af11c74d1aa3e586c1518af9712caa1e",
       "bytes": 557264,
@@ -7320,6 +7325,11 @@
       "sha256": "b87fd67831f75a5a32922a7384a89184aeb6f709cef9e94fd7815c3d999116c7",
       "bytes": 3050353,
       "subido": "2026-12-01"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/medallon-pucp.png": {
+      "sha256": "74920261811e3cc4e4f571a2c25e999c11b10f18bf81eced88773c1aa61414c5",
+      "bytes": 447520,
+      "subido": "2026-12-13"
     },
     "public/videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-a.png": {
       "sha256": "91f846f7d637435647a322f4768868aed4e8b4f68f9bf13efd66b237e6184d87",

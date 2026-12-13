@@ -523,3 +523,11 @@ Gerson: «La imagen de la católica desentona mucho con las imágenes posteriore
 Causa: la fachada era dibujo de línea plano y las otras cinco son pintura con volumen. Se repintó (fal, 2 variantes, ≈ $0,08): fachada en
 perspectiva, revoque manchado, ventanas enrejadas en arco, el farol doble y estudiantes. Su color se llevó al ocre de las vecinas en OKLab
 (claridad 0,68 → 0,76, b 0,028 → 0,054). La ficha «PUCP · INGRESO» se sigue leyendo sobre el cielo. Render `out/prologo-costuras/v19-s03.mp4`.
+
+## v20 — medallón de la PUCP (2026-12-13)
+
+Medallón en el estilo de los del canal (disco de papel, doble filete de tinta) con el emblema de la PUCP y la leyenda «PONTIFICIA
+UNIVERSIDAD CATÓLICA DEL PERÚ · LIMA · 1917». Color: sin el azul institucional; el disco del emblema va en la tinta de la ficha y la
+carabela en papel, un filete ocre. Composición (esquema C): ficha en el tercio izquierdo y medallón (250 px) en el tercio derecho
+(x 1280), con el borde de arriba en la misma línea (y ≈ 148); pesan parecido a los dos lados del portal. Entra 0,5 s después de
+«universidad» y sale con la ficha. Render `out/prologo-costuras/v20-s03.mp4`.

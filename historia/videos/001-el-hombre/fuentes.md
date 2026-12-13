@@ -380,3 +380,12 @@ posteriores». La versión v17 era un dibujo de línea; las siguientes están pi
 estilo; se eligió la del revoque gastado en perspectiva (`redibujadas/pucp-plaza-francia-pintada.png`). Luego se igualó su color al de
 las vecinas con `diseno/igualar_color.py` (media y desviación en OKLab, mezcla 0,85): L 0,677 → 0,762 y b 0,028 → 0,054, hacia el ocre
 de las demás (referencias: L 0,777, b 0,058). Sigue siendo **recreación**, no foto. Gasto del segmento ≈ $0,48 de $1; del video ≈ $2,71 de $7.
+
+**s03, medallón de la PUCP (v20, 2026-12-13).** Gerson: «el logo de esa universidad con nuestro estilo en formato medallón». Base: el
+emblema del logo vigente de la PUCP (carabela, estrella y olas), SVG bajado de pucp.edu.pe
+(`s3.amazonaws.com/files.pucp.edu.pe/pucp-general/img-header/logo-pucp-new.svg`, guardado en `originales/pucp-logo-2024.svg`).
+**LICENCIA:** marca registrada de la universidad, usada para identificarla (uso nominativo), no con licencia libre; Gerson lo pidió
+expresamente. El escudo histórico de Wikipedia (*Seal of Pontifical Catholic University of Peru.svg*) no se pudo bajar (Wikimedia
+respondía 429). El emblema se rasteriza con `diseno/emblema.js` y se vuelve medallón con `diseno/medallon_pucp.py` (disco de papel,
+doble filete de tinta, leyenda en IM Fell). [VERIFICAR] si en 1974 la PUCP ya usaba la carabela en su emblema o solo el escudo
+heráldico; la fundación, 1917, sí es el dato conocido de la universidad. Gasto: nada.
