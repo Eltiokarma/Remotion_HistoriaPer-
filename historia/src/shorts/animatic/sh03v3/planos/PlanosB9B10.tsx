@@ -18,7 +18,8 @@ import { armar, medidaRotulo, Plana, Rotulo3 } from '../elenco3';
 import type { Pt } from '../mundo3';
 import { entrePoses2, rigDe2 } from '../personajes2/elenco';
 import type { Figura2, P } from '../personajes2/figura';
-import { bolsaObj, corona2, libro2, sitial2 } from '../personajes2/objetos2';
+import { corona2, libro2, sitial2 } from '../personajes2/objetos2';
+import { MapaFlandes } from '../MapaFlandes';
 import { Con, FondoSalon, R } from './fondos';
 import { Fondo, Obj } from './PlanosB1B2';
 
@@ -44,7 +45,7 @@ export const BT = {
   cobraban: 3618, otra: 3657, declaraban: 3685, cajas: 3715, reales: 3740, mas: 3781, corta: 3788,
   diferencia: 3821, quedaba: 3853, corregidor: 3877, finCorregidor: 3895, cargos: 3965, a1812: 3995, cien: 4061, conde: 4097,
   compro: 4165, virreinato: 4176, francisco: 4228, villavicencio: 4286, fortuna: 4304, familia: 4336, comerciantes: 4375,
-  sevilla: 4432, comprado: 4487,
+  flamencos: 4394, asentados: 4411, sevilla: 4432, comprado: 4487,
 } as const;
 
 /* ═════════════════════ el libro de las dos cuentas (estado continuo de 3600 a 3948) ═════════════════════ */
@@ -464,49 +465,15 @@ const T9: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
-/* ═════════════════════ T10 · «comerciantes flamencos asentados en Sevilla»: la ficha ═════════════════════ */
-const FICHA10 = { x: 110, y: 360, w: 860, h: 190, tam: 56, rot: -1.5 };
-const BOLSA_LLENA = bolsaObj('llena');
-const B10 = { x: 700, y: 1600, s: 3.2 };
-const T10: React.FC<{ f: number }> = ({ f }) => {
-  const t = f / FPS;
-  const cae = BT.comerciantes + 3;
-  const kCae = tramo(f, BT.comerciantes, 6, 'tenso');
-  const g = impacto(t, cae / FPS, 0.025);
-  const kChi = tramo(f, cae - 1, 4, 'tenso');
-  const kHilo = tramo(f, cae + 2, 10, 'ligero');
-  const chinche = { x: FICHA10.x + FICHA10.w / 2, y: FICHA10.y + 20 };
-  const boca = { x: B10.x, y: B10.y - 140 * B10.s };
-  const ata = { x: FICHA10.x + FICHA10.w - 60, y: FICHA10.y + FICHA10.h + 6 };
-  const hilo = `M${boca.x} ${boca.y}C${boca.x - 40} ${boca.y - 200} ${ata.x + 60} ${ata.y + 260} ${ata.x} ${ata.y}`;
-  const kSev = tramo(f, BT.sevilla, 8, 'ligero');
-  return (
-    <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.palacio} /></Fondo>
-      <Obj fig={BOLSA_LLENA} x={B10.x} y={B10.y} s={B10.s} />
-      <path d={hilo} fill="none" stroke={TINTA.tinta} strokeWidth={5} strokeLinecap="round" pathLength={1} strokeDasharray={`${mix(0.25, 1, kHilo)} 1`} />
-      {kHilo > 0.95 ? <circle cx={ata.x} cy={ata.y} r={7} fill={TINTA.tinta} /> : null}
-      <g transform={`translate(${chinche.x} ${chinche.y - 60 * (1 - kCae)}) rotate(${(FICHA10.rot + asienta(t, cae / FPS, 1.6, 9, 2.4)).toFixed(3)}) scale(${g.sx.toFixed(4)} ${g.sy.toFixed(4)}) translate(${-FICHA10.w / 2} -20)`}
-        opacity={clamp(kCae * 3)}>
-        <rect x={5} y={5} width={FICHA10.w} height={FICHA10.h} fill={TINTA.tinta} opacity={0.25} />
-        <rect x={0} y={0} width={FICHA10.w} height={FICHA10.h} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={4} />
-        <text x={24} y={86} fontFamily={fuente.maquina} fontSize={FICHA10.tam} fill={TINTA.tinta}>comerciantes flamencos</text>
-        {kSev > 0.002 ? (
-          <g>
-            {kSev < 0.999 ? <defs><clipPath id="b910-t10-sev"><rect x={20} y={110} width={280 * kSev} height={66} /></clipPath></defs> : null}
-            <text x={24} y={160} fontFamily={fuente.maquina} fontSize={FICHA10.tam} fill={TINTA.sombra} clipPath={kSev < 0.999 ? 'url(#b910-t10-sev)' : undefined}>Sevilla</text>
-          </g>
-        ) : null}
-      </g>
-      {kChi > 0.002 ? (
-        <g transform={`translate(${chinche.x} ${chinche.y}) scale(${mix(1.8, 1, kChi).toFixed(3)})`} opacity={clamp(kChi * 3)}>
-          <circle cx={0} cy={0} r={9} fill={TINTA.tinta} />
-          <circle cx={-3} cy={-3} r={3} fill={TINTA.luz} />
-        </g>
-      ) : null}
-    </g>
-  );
-};
+/* ═════════════════════ T10 · «comerciantes flamencos asentados en Sevilla»: el mapa (V4b) ═════════════════════ */
+/**
+ * Karma (V4b): «Cuando se diga comerciantes flamencos asentados en Sevilla, poner el mapa de España y Sevilla, Europa o lo que
+ * creas necesario.» La ficha a máquina se cambia por `MapaFlandes` (hermano del mapa del virreinato): Flandes se enciende en
+ * «flamencos», el hilo la une con Sevilla en «asentados» y llega en «Sevilla». Corte duro a la entrada (T9, la bolsa) y a la
+ * salida (T11), como antes. Decisiones y medidas: `videos/shorts/ep1/sh03/v4/sevilla_v4c.md`.
+ */
+const T10_T = { corte: PLANOS910.T10[0], flamencos: BT.flamencos, asentados: BT.asentados, sevilla: BT.sevilla };
+const T10: React.FC<{ f: number }> = ({ f }) => <MapaFlandes f={f} t={T10_T} soloFiguras={SOLO} />;
 
 /* ═════════════════════ T11 · «Antes ya había comprado un»: la otra compra ═════════════════════ */
 const C11 = { x: 380, y: 560 + 92 * 2.0, s: 2.0 };
@@ -541,8 +508,8 @@ export const PlanosB9B10: React.FC<{ f: number }> = ({ f }) => {
 /**
  * Sonido de 120–150 s (además de la voz): acentos de acción bajos, ninguno encima de una cifra y NADA en el silencio
  * (3895–3948). La pluma escribe COBRÓ; copia en DECLARÓ y se detiene con la copia («después de la pluma, nada»); el sello de
- * las cajas, apenas; el roce del trazo rojo mientras rodea y viaja; un tic al llegar a 1812; la bolsa que se llena; la chinche
- * de la ficha; la bolsa llena que sube en «comprado».
+ * las cajas, apenas; el roce del trazo rojo mientras rodea y viaja; un tic al llegar a 1812; la bolsa que se llena; el roce del
+ * hilo de Flandes a Sevilla y su tic al llegar; la bolsa llena que sube en «comprado».
  */
 export const SonidoB9B10: React.FC = () => (
   <>
@@ -552,7 +519,9 @@ export const SonidoB9B10: React.FC = () => (
     <Sfx nombre="higgsfield/36-pluma-c" en={BT.diferencia / FPS} fps={FPS} volumen={0.12} dura={(BT.corregidor - BT.diferencia) / FPS} />
     <Sfx nombre="tic" en={(BT.cargos + 60) / FPS} fps={FPS} volumen={0.1} />
     <Sfx nombre="higgsfield/17-monedas-bolsa-b" en={(BT.fortuna + 2) / FPS} fps={FPS} volumen={0.14} dura={0.7} />
-    <Sfx nombre="higgsfield/34-chinche-c" en={(BT.comerciantes + 3) / FPS} fps={FPS} volumen={0.22} />
+    {/* T10 (V4b): el hilo de Flandes a Sevilla roza el papel mientras viaja y un tic al llegar (CLAUDE.md §4: el sonido cuenta el camino) */}
+    <Sfx nombre="higgsfield/36-pluma-c" en={BT.asentados / FPS} fps={FPS} volumen={0.08} dura={(BT.sevilla - BT.asentados) / FPS} />
+    <Sfx nombre="tic" en={BT.sevilla / FPS} fps={FPS} volumen={0.1} />
     <Sfx nombre="saco" en={(BT.comprado + 2) / FPS} fps={FPS} volumen={0.12} dura={0.5} />
   </>
 );
