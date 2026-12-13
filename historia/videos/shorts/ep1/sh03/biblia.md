@@ -324,3 +324,44 @@ V1: el gancho sobre Cañete y la escena sostenida en el libro del corregidor; vi
     short; la figura es genérica.
   - **Q3 · «desterrar»:** el corregidor recoge el puño al pecho (natural, 5 c) y tiende el brazo con el índice hacia la salida
     (tenso, 7 c), con el ceño duro y la boca abierta; el gesto llega 0,2 s después de la palabra (medido en cuadros).
+
+- 2026-12-13 · **V4e · los corregimientos de todo el virreinato** (pedido de Karma: «Debes de poner el mapa del virreinato del
+  Perú y poner los corregimientos, no solo los de Puno»). Informe: `v4/corregimientos_v4e.md`; código:
+  `src/shorts/animatic/sh03v3/MapaCorregimientos.tsx` (la lista entera, con la fuente de cada grupo en comentario).
+  - **El mapa:** el mismo del virreinato de la apertura (`MapaVirreinato`: Natural Earth 1:50 m y el ocre aproximado de 1696, ver
+    arriba, 2026-12-12 · mapa). Sin bordes de corregimiento (ninguna fuente de dominio público los da para 1696).
+  - **85 puntos, por audiencia.** Ninguna fuente externa se pudo **abrir** en esta sesión (la red no resuelve es.wikipedia.org ni
+    es-academic.com): todo lo de abajo se leyó en el resumen del buscador y va **[EXT]**.
+    - **Audiencia de Lima, 48:** los corregimientos de sus cinco tenencias de gobierno «al tiempo de la creación del Virreinato del
+      Río de la Plata en 1776» (Wikipedia en español, «Real Audiencia de Lima») [EXT]. Tenencia de Lima: Cercado, Chancay, Ica,
+      Cañete, Tarma, Huánuco, Huaylas, Conchucos, Cajatambo, Huamalíes, Jauja, Huarochirí, Canta, Yauyos, Santa. Trujillo: Trujillo,
+      Cajamarca, Cajamarquilla o Pataz, Chachapoyas, Luya y Chillaos, Saña o Lambayeque, Piura. Arequipa: Arequipa, Condesuyos,
+      Caylloma, Camaná, Moquegua, Arica. Huamanga: Huamanga, Huancavelica, Angaraes, Castrovirreyna, Lucanas, Vilcashuamán,
+      Huanta, Parinacochas. Cuzco: Cuzco, Quispicanchis, Canas y Canchis o Tinta, Abancay, Chumbivilcas, Calca y Lares,
+      Andahuaylas, Cotabambas, Aymaraes, Chilques y Masques o Paruro, Paucartambo, Urubamba. Apoyo en la bibliografía del repo:
+      Seminario 2016, pp. 1241–1242 (provincias de 1827 sobre el mapa de corregimientos del s. XVIII de Pease 1992 / Tantaleán
+      2011, p. 256), que nombra casi todos con el mismo nombre.
+    - **Audiencia de Charcas, 28:** 27 corregimientos en el s. XVIII (Wikipedia en español, «Provincia de Charcas») [EXT],
+      repartidos por diócesis en «Real Audiencia de Charcas» (espejo kiwix de la Wikipedia en recursos.mec.edu.py) [EXT]: La Plata
+      (Oruro, Paria, Carangas, Chayanta, Cochabamba, Porco, Tarija, Tomina, Yamparaes, Lipes, Atacama, Apolobamba, Pilaya y Paspaya,
+      Pomabamba, La Plata–Potosí), La Paz (Larecaja, Sicasica, Pacajes, Omasuyos, Chucuito, Paucarcolla), Santa Cruz (Mizque);
+      Lampa, Azángaro y Carabaya, del obispado del Cuzco pero de la audiencia de Charcas (la entrada de la Audiencia de Lima).
+      Chichas, de la lista de los que dependían de La Plata hacia 1629 (Wikipedia en inglés, «Corregimiento of Potosí») [EXT].
+      La Paz, de la V4c. En el mapa, 28 puntos: La Plata y Potosí van separados y se suman La Paz y Chichas.
+    - **Audiencia de Quito, 9:** Quito, Otavalo, Ibarra, Latacunga, Riobamba, Chimbo, Cuenca, Loja y Guayaquil (EcuRed, «Real
+      Audiencia de Quito») [EXT]. La entrada **no fecha** la lista: que sean los de 1696 es inferido [VERIFICAR] (Phelan 1967;
+      Ponce Leiva). Las gobernaciones (Popayán, Quijos, Jaén, Maynas, Esmeraldas) no se marcan: no eran corregimientos.
+    - **Sin puntos, declarado:** Chile, Tucumán, Paraguay, Buenos Aires, Panamá y Santa Fe: no se halló una lista citable para
+    1696 (para Chile el buscador solo dio Santiago, Quillota, Melipilla y Colchagua en el centro). El ocre sigue diciendo que eran
+    parte del virreinato.
+  - **[VERIFICAR] la fecha de la lista:** las de Lima y Charcas son del s. XVIII (1776); en 1696 pudo haber alguno distinto
+    (creado, partido o unido después). Es **inferido** que los 76 existían en 1696 (el sistema va de Toledo a las intendencias de
+    1784). Por eso en pantalla **no se escribe un número** («≈ N corregimientos»): solo «corregimientos».
+  - **[VERIFICAR] cabeceras:** donde no se halló la de la época, el punto va en el pueblo homónimo o en la capital actual de la
+    provincia del mismo nombre (marcados `verificar` en el código; p. ej. Huaylas → Huaraz, Conchucos → Huari, Condesuyos →
+    Chuquibamba, Lucanas → Puquio, Carangas → Corque, Lipes → San Antonio de Lípez, Pomabamba → Azurduy, Apolobamba → Apolo).
+    Saña va en Saña (destruida en 1720; en 1696 aún era la villa); Riobamba, en su sitio anterior a 1797 (Cajabamba).
+  - **[VERIFICAR] coordenadas:** de memoria del agente, a 0,01°, sin nomenclátor abierto. En el mapa (16,8 px/° en el cuadro 0,
+    ×2,6 al final) un error de 0,1° son 2–5 px.
+  - **En pantalla, dos rótulos:** «corregimientos» y «Paucarcolla» (el corregidor de P11/Q1–Q3, ver V4c). Los demás nombres no se
+    escriben: 85 nombres no se leen en 2,7 s.
