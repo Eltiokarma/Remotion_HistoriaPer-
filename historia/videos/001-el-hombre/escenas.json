@@ -2242,6 +2242,8 @@
       "entra": "cae",
       "dura": 0.35,
       "fija": true,
+      "sale": 17.0,
+      "sale_dura": 0.5,
       "hijos": [
        {
         "tipo": "texto",
@@ -2268,6 +2270,8 @@
       "entra": "cae",
       "dura": 0.35,
       "fija": true,
+      "sale": 17.0,
+      "sale_dura": 0.5,
       "hijos": [
        {
         "tipo": "texto",
@@ -2294,6 +2298,8 @@
       "entra": "cae",
       "dura": 0.35,
       "fija": true,
+      "sale": 17.0,
+      "sale_dura": 0.5,
       "hijos": [
        {
         "tipo": "texto",
@@ -2312,7 +2318,7 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-volantes.png",
-      "x": 1440,
+      "x": 480,
       "y": 860,
       "w": 380,
       "en": 21.06,
@@ -2324,7 +2330,7 @@
         "PARTIDO TROTSKISTA"
        ],
        "en": 21.36,
-       "lado": "izq",
+       "lado": "arriba",
        "size": 24,
        "margen": 14
       }
@@ -2463,7 +2469,7 @@
      {
       "en": 17.0,
       "dura": 3.4,
-      "x": 960,
+      "x": 892,
       "y": -4944.5,
       "escala": 1.08,
       "peso": "solemne"

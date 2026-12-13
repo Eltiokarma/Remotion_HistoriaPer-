@@ -495,3 +495,24 @@ York en 13,67 s y la voz no se movió. Render: `historia/out/prologo-costuras/v1
 | 1:45–1:57 | La junta en la plaza, al final del traveling, con rojo-blanco-rojo de fondo difuminado | La junta cierra el viaje (llega con «el fin del pasado oligárquico» y se queda ~10 s, bajo el volante trotskista); detrás de los militares, la plaza desenfocada y teñida con las tres franjas |
 
 **Gasto:** fal ≈ $0,08 (segmento ≈ $0,40 de $1; video ≈ $2,63 de $7). Render `out/prologo-costuras/v17-s03.mp4`.
+
+## v18 · ronda del 2026-12-13 (s03: auditoría de color y alineación)
+
+Pedido: auditar la sección con `teoria-del-color` y `alineacion-visual`, y centrar el color de la imagen final en Velasco (el n.º 7
+de `out/prologo-costuras/junta-numerada.png`, señalado por Gerson; la fuente no nombra a nadie). Después: «bajarle la opacidad casi en
+un 75 %… y a Velasco también reduce ese color de resaltado un 75 %».
+
+| Hallazgo (medido en el render v17) | Cifra | Corrección |
+|---|---|---|
+| Los afiches rojos se perdían sobre el fondo rojo de la junta | 1,11–1,18:1; 0,058 en OKLab (0,032 con deuteranopía simulada). Sobre La Brea: 5,22:1 | Salen al arrancar el viaje a la junta (17,0 s) |
+| La junta no tenía un centro: el color se repartía parejo | Croma de Velasco igual al de los demás (0,037 contra 0,039) | Velasco conserva su color (realce leve: luz ×1,055, croma ×1,11); los demás pasan al sepia del canal con 15 % de color; croma ×1,9 sobre ellos |
+| La franja blanca no tenía relación con nadie | — | Centrada detrás de Velasco: lo enmarcan los dos rojos y la franja clara lo separa por claridad |
+| Velasco sin lugar en la rejilla y tapado por los afiches | x ≈ 1169 en pantalla | Cámara 68 px a la izquierda (el máximo que deja el borde): Velasco en x ≈ 1220, tercio derecho (1280 ± 64) |
+| El volante le tapaba las piernas y su etiqueta le competía | — | Volante en el tercio izquierdo (x 480), etiqueta arriba: contrapeso de Velasco (esquema C) |
+| En el plano final asomaba La Brea por la costura de abajo | La cámara ve hasta 48 px del borde | La última costura se limita a 13–45 px del borde |
+| Rojo-blanco-rojo demasiado fuerte (Gerson) | Fuerza del tinte 0,66 | 0,165 (−75 %) |
+
+Lo que se midió y está bien: la secuencia de luz (Y media 0,36 · 0,43 · 0,22 · 0,25 · 0,38 · 0,15) termina en la junta, la más oscura,
+y el rojo queda reservado a ella (las otras cinco van en ocre, matiz 72–81° en OKLab). Texto papel sobre afiche: 5,06:1.
+Queda por mirar: con el tinte al 25 %, la plaza (croma 0,080) tiene más croma que Velasco (0,042); él se distingue porque es el único
+militar a color entre militares en sepia, no por ser lo más saturado del cuadro. Render `out/prologo-costuras/v18-s03.mp4`. Gasto: nada.

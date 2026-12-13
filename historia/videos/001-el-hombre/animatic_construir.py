@@ -355,11 +355,17 @@ YT = [f["centro_y"] for f in FS]
 g3 = [img(f["src"], 960, round(f["centro_y"], 1), 1920, 0, sombra=False, entra="corte") for f in FS]
 # los afiches, en pantalla (fijos), en escalón sobre la pared blanca a la derecha del balcón
 # cada afiche cae con su palabra, medida en la toma (palabras_P7.json), 0,12 s antes
+JUNTA_EN = 17.0   # arranca el último tramo del viaje: la junta
 AF = [(1440, 330, "REFORMA AGRARIA", P(s, "reforma") - 0.12), (1440, 480, "NACIONALIZACIÓN", P(s, "empresas") - 0.12), (1440, 630, "UN PAÍS NUEVO", P(s, "país") - 0.12)]
 for x, y, t3, en in AF:
+    # v18 (auditoría de color): salen cuando arranca el viaje a la junta: rojo sobre el rojo de la bandera medía 1,11:1 y 0,058 en
+    # OKLab (0,032 en deuteranopía simulada): se perdían, y tapaban a la derecha a la junta y a Velasco
     g3.append({"tipo": "caja", "x": x, "y": y, "w": 380, "h": 120, "color": "#a3322a", "en": en, "entra": "cae", "dura": 0.35, "fija": True,
+               "sale": JUNTA_EN, "sale_dura": 0.5,
                "hijos": [txt(t3, 190, 60, 360, en, 34, "papel", "afiche", negrita=True)]})
-g3 += [img(H + "obj-volantes.png", 1440, 860, 380, W(s, 4, "trotskista"), entra="cae", fija=True, etiqueta=eti(["MILITANTE", "PARTIDO TROTSKISTA"], W(s, 4, "trotskista") + 0.3, "izq")),
+# v18: el volante va abajo a la izquierda (tercio izquierdo, x 480), de contrapeso de Velasco, que queda en el tercio derecho (esquema C);
+# a la derecha le tapaba las piernas. La etiqueta, arriba del volante: a su derecha caía pegada a Velasco y le competía
+g3 += [img(H + "obj-volantes.png", 480, 860, 380, W(s, 4, "trotskista"), entra="cae", fija=True, etiqueta=eti(["MILITANTE", "PARTIDO TROTSKISTA"], W(s, 4, "trotskista") + 0.3, "arriba")),
        {"tipo": "velo", "color": "#0e0c0a", "w": 2400, "en": W(s, 6) - 0.3, "dura": 0.6, "opacidad": 0.96, "fija": True},
        {**txt("¿El país estaba cambiando de verdad?", 1040, 517, 1300, W(s, 6), 56, "papel", "libro"), "fija": True},
        {**txt("¿O repetía lo de siempre?", 1040, 612, 1300, W(s, 7), 56, "papel", "libro"), "fija": True}]
@@ -367,7 +373,7 @@ g3 += [img(H + "obj-volantes.png", 1440, 860, 380, W(s, 4, "trotskista"), entra=
 # hacia el centro de la foto siguiente) y el último `solemne` asienta en La Brea y Pariñas. Simulado con las curvas de easings.ts:
 # cada foto queda centrada con su palabra (el chorro 8,9 s ↔ «contra» 8,8; Velasco 11,3 ↔ «Velasco» 11,36; La Huaca 13,8 ↔
 # «reforma agraria» 13,4–14,3; Talara entra con «empresas» y se asienta a 16,7). Pico ~960 px/s, con el obturador de 90°.
-VIAJE = [(6.2, YT[1], "natural"), (8.6, YT[2], "natural"), (11.0, YT[3], "natural"), (13.3, YT[4], "natural"), (17.0, YT[5], "solemne")]
+VIAJE = [(6.2, YT[1], "natural"), (8.6, YT[2], "natural"), (11.0, YT[3], "natural"), (13.3, YT[4], "natural"), (JUNTA_EN, YT[5], "solemne")]
 # v17 (Gerson, 2026-12-13): la Católica abajo, quieta hasta el segundo 5 con su ficha de ingreso; la junta, con el rojo-blanco-rojo
 # detrás, cierra el viaje: llega con «el fin del pasado oligárquico» y se queda, el plano más largo (~10 s), bajo el volante
 # trotskista y hasta las preguntas (el régimen al que él se oponía).
@@ -375,7 +381,9 @@ s03 = {"capas": g3,
        # el viaje llega a ~31 px por cuadro: el mismo obturador que el paneo de s02
        "obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24}, "giro": GIRO,
        "camara": [cam(W(s, 0), 0, round(6.2 - W(s, 0), 2), 960, round(YT[0] + 10), 1.08, "solemne"),
-                  *[cam(en_, 0, 3.4, 960, round(y_, 1), 1.08, p_) for en_, y_, p_ in VIAJE]],
+                  *[cam(en_, 0, 3.4, 892 if en_ == JUNTA_EN else 960, round(y_, 1), 1.08, p_) for en_, y_, p_ in VIAJE]],
+       # v18: en la junta la cámara se corre 68 px a la izquierda (lo más que deja el borde de la imagen a 1,08): Velasco (x 1129 en
+       # el mundo) queda en x ≈ 1220 de la pantalla, sobre el tercio derecho (1280 ± 64)
        "sfx": [{"en": en + 0.5, "nombre": "afiche", "volumen": 0.35} for _, _, _, en in AF] + [{"en": W(s, 4, "trotskista") + 0.5, "nombre": "hoja", "volumen": 0.3}],
        "rotulos": [rot(W(s, 0, "universidad"), "ficha", ["PUCP · INGRESO 1974", "ENTRE LOS PRIMEROS PUESTOS"], 110, 110, hasta=P(s, "puestos") + 0.5),  # sale al cerrar su frase: no queda sobre la refinería ni las tanquetas
                    rot(W(s, 1, "gobierno"), "tira", "GOBIERNO MILITAR · 1968–1980", 1810, 110, alinea="derecha", hasta=afi - 0.2, carril="der"),  # v15: sale antes de la tira de Velasco (se pisaban a la misma altura)  # sale antes del primer afiche (quedan 4 piezas con texto, no 5); a la derecha, para que Velasco quede a la izquierda, bajo su balcón

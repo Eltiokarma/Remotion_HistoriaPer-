@@ -87,6 +87,10 @@ def main():
         L = np.asarray(lienzo).astype(np.float32) / 255
         h = ims[i].height
         f0, f1 = h - PISA + MARGEN, h - MARGEN
+        if i == len(ims) - 1:
+            # v18: la última foto (la junta) es donde la cámara se queda ~10 s, y con el encuadre a 1,08 ve hasta 48 px antes de su
+            # borde de abajo: la costura se limita a esa franja para que no asome La Brea en el plano final
+            f0 = h - 45
         dif = np.abs(L[:, :, :3] - U[:, :, :3]).mean(2)
         coste = 2.0 * dif + gradiente(U[:, :, :3]) + gradiente(L[:, :, :3])
         sy = costura(coste.T.copy(), f0, f1, paso=2)
