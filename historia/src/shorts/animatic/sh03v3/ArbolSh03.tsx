@@ -457,9 +457,8 @@ const RESPIRO_ESPANA = { sube: Math.round(CORTE.v4Desde * FPS) + 2, baja: Math.r
  * Apertura V4c (2026-12-13): la voz se corrió +2,100 s desde 3,8 s y la temporal no (corre a tiempo real). Con 107 cuadros el relevo
  * habría empezado fuera de pulso (pista 88,17 s) y terminado en la pista 91,74 s, DESPUÉS de que la temporal se acaba (90,98 s): se
  * cortaba a un 29 % de su nivel. Ahora el relevo va de un pulso de la temporal (pista 87,71 s = 86,07 + 2 × 0,82) a 2 cuadros antes de
- * su fin (3,2 s, dentro de BIBLIOTECA §5), y la chacona sigue con su compás en «Al que» (`HUECO.trimBefore` cuenta desde `AL_QUE`).
+ * su fin (3,2 s, dentro de BIBLIOTECA §5), (V4e: la chacona temporal ya no está; entra `sh03-dos-cuentas_v1`).
  */
-const AL_QUE = v4DeV3(2737);
 const PULSO_TEMPORAL_S = 87.71;
 const FIN_TEMPORAL_S = 90.98;
 const RELEVO = { desde: Math.round(PULSO_TEMPORAL_S * FPS) - MUSICA_DESDE, hasta: Math.floor(FIN_TEMPORAL_S * FPS) - MUSICA_DESDE - 2 };
@@ -501,30 +500,47 @@ const nivelMusica = (f: number): number => {
  * de 4, sirve para el compás que sea), así la pista arranca en el montaje 20,6 s, dentro de la chacona sola (8,24–104 s) y lejos del
  * cruce con aprender-a-medir. Pulsos: `musica/rejillas.json` · `ep1-cierre_v1`. No se escuchó.
  */
-const COMPAS_AL_QUE_S = 61.881 - 22.31;
+/**
+ * V4e (Karma 2026-12-13, «el audio está aprobado… con las nuevas canciones»): el hueco ya no lleva la temporal. Dos pistas de Suno
+ * encargadas para este tramo (`videos/shorts/ep1/sh03/v4/musica_suno.md`, bajadas de Drive; BIBLIOTECA.md):
+ * - `sh03-dos-cuentas_v1` desde el relevo (87,71 s) hasta que acaba «corregidor» (145,80 s): la fuerza, la revisita, las dos cuentas.
+ *   La pista no adelgaza sola: el tramo MP3 (pista 0–58,3 s) ya trae el adelgazamiento hecho con ffmpeg: de 51,5 a 54,5 s pasa a la
+ *   misma pista con paso bajo a 320 Hz (queda una nota grave) y de 56,4 a 58,3 s se apaga. Aquí encima, la salida de 8 cuadros.
+ * - EL SILENCIO DELIBERADO (§6) sigue igual: 145,80–147,57 s sin música.
+ * - `sh03-sillon-vacio_v1` desde «La venta de cargos» (147,57 s, 18 cuadros de entrada; pista desde 0,8 s, donde ya suena) hasta que
+ *   se cruza con la cama del cierre (165,67 s, 36 cuadros).
+ * Las dos a −22 dB sobre sus −16,1 LUFS ≈ −38 LUFS, como la temporal del comienzo (−38): 22 dB bajo la voz (§6: 20–24).
+ */
 const SILENCIO = { sale: v4DeV3(3895) - 8, calla: v4DeV3(3895), vuelve: v4DeV3(3948), llena: v4DeV3(3948) + 18 };
+const SUNO_DB = -22;
 export const HUECO = {
   desde: RELEVO.desde,
   hasta: v4DeV3(4500) + 36,
-  pista: 'videos/005-la-plata-y-el-mercurio/musica/s10-m3a.mp3' as string | null,
-  trimBefore: Math.round(COMPAS_AL_QUE_S * FPS) - (AL_QUE - RELEVO.desde),
-  db: -2,
+  dosCuentas: 'shorts/ep1/sh03/animatic_v4/sh03-dos-cuentas_v1_tramo.mp3',
+  sillonVacio: 'shorts/ep1/sh03/animatic_v4/sh03-sillon-vacio_v1_tramo.mp3',
+  db: SUNO_DB,
 };
+const rampa = (f: number, a: number, b: number): number => interpolate(f, [a, b], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
 const MusicaHueco: React.FC = () => {
-  if (!HUECO.pista) return null;
-  const dura = HUECO.hasta - HUECO.desde;
   const cama = v4DeV3(4500);
+  const g = Math.pow(10, HUECO.db / 20);
   return (
-    <Sequence from={HUECO.desde} durationInFrames={dura} layout="none" name="música · hueco 86–149 s (TEMPORAL: ep1-cierre_v1)">
-      <Audio src={staticFile(HUECO.pista)} trimBefore={HUECO.trimBefore}
-        volume={(fl) => {
-          const f = fl + HUECO.desde;
-          const entra = cruce(f, RELEVO.desde, RELEVO.hasta);
-          const baja = Math.cos((Math.PI / 2) * interpolate(f, [cama, HUECO.hasta], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }));
-          const silencio = 1 - interpolate(f, [SILENCIO.sale, SILENCIO.calla, SILENCIO.vuelve, SILENCIO.llena], [0, 1, 1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
-          return Math.pow(10, HUECO.db / 20) * entra * baja * silencio;
-        }} />
-    </Sequence>
+    <>
+      <Sequence from={HUECO.desde} durationInFrames={SILENCIO.calla - HUECO.desde} layout="none" name="música · sh03-dos-cuentas_v1 (Suno)">
+        <Audio src={staticFile(HUECO.dosCuentas)}
+          volume={(fl) => {
+            const f = fl + HUECO.desde;
+            return g * cruce(f, RELEVO.desde, RELEVO.hasta) * (1 - rampa(f, SILENCIO.sale, SILENCIO.calla));
+          }} />
+      </Sequence>
+      <Sequence from={SILENCIO.vuelve} durationInFrames={HUECO.hasta - SILENCIO.vuelve} layout="none" name="música · sh03-sillon-vacio_v1 (Suno)">
+        <Audio src={staticFile(HUECO.sillonVacio)}
+          volume={(fl) => {
+            const f = fl + SILENCIO.vuelve;
+            return g * rampa(f, SILENCIO.vuelve, SILENCIO.llena) * Math.cos((Math.PI / 2) * rampa(f, cama, HUECO.hasta));
+          }} />
+      </Sequence>
+    </>
   );
 };
 
