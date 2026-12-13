@@ -355,7 +355,7 @@ V1: el gancho sobre Cañete y la escena sostenida en el libro del corregidor; vi
     carnero de la tierra, y un indio iba a vender ganado a Potosí (1591) (estudio sobre los collaguas visto en el buscador) [EXT].
     Los casos concretos son del siglo XVI y de Collaguas, no de Paucarcolla: **[VERIFICAR]** para fines del XVII.
   - **No van** (sin respaldo en lo leído para esta región y fecha): chuño, papa y lana como venta para el tributo (el chuño solo
-    aparece en Seminario como precio del XIX, p. 823); obrajes (Seminario p. 395 da sueldos del obraje de Cajamarca, no del sur
+    aparece en Seminario como precio del XIX, p. 848 del PDF, Gootenberg 1990); obrajes (Seminario p. 395 da sueldos del obraje de Cajamarca, no del sur
     andino).
   - **Fuera de pantalla:** quién vendía (el kuraka o cada tributario) varía según la fuente; la imagen muestra al tributario con
     su llama sin decir a quién vende. La doble cuenta y el robo siguen en su sitio (Q13b y el golpe): la cinta llega entera.
