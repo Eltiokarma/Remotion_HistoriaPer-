@@ -113,3 +113,11 @@ En marzo de mil ochocientos cincuenta y siete, Castilla y el Congreso dieron otr
 Dos meses después, el gobierno de Castilla aceptó que las flotas británica y francesa protegieran las islas del guano, para resguardar a los que tenían bonos. Con ese apoyo extranjero, Castilla pudo derrotar a Vivanco y gobernar varios años sin que nadie le disputara el poder.
 
 Entonces, ¿cómo se le quita la mancha a una deuda que ya cambió de manos? La junta encontró el fraude, pero buena parte de los vales ya eran bonos de deuda externa, casi todos en manos de extranjeros. Y detrás de esos bonos había diplomáticos, barcos de guerra y una ley que lo restauró todo.
+
+---
+
+# ESC 14 — segundo párrafo, cuarta versión (2026-12-13)
+
+Para entonces, Castilla estaba acorralado por tres lados, y dos de ellos tenían barcos de guerra. El general Vivanco, un viejo rival de Castilla, se había levantado en Arequipa contra la nueva Constitución liberal, y la escuadra de guerra del Perú se había pasado a su bando. Esos barcos amenazaban el Callao y los puertos de la costa, y llegaron a tomar las islas de Chincha, de donde salía el guano. Echenique, que había perdido la presidencia en mil ochocientos cincuenta y cinco, quería volver a ella por las armas. Según Quiroz, habría contratado a un estadounidense para reclutar quinientos hombres y comprar un vapor, con la aprobación de Vivanco. Y los gobiernos británico y francés discutían cómo obligar a Castilla a pagar: se habló de bloquear el Callao o de quedarse con las islas del guano.
+
+Fuentes: Q 2013, p. 184 y n. 151 (contrato con Lewis Lomer, «aprobado por Manuel Vivanco», 200 000 dólares, quinientos hombres, un vapor, «una expedición que le repusiera en la presidencia»); n. 152 (medidas «con que obligar al general Castilla a pagar»); Q 1987, p. 63 (escuadra sublevada, islas de Chincha; «un bloqueo del Callao, o la captura de las islas Chincha»). La causa del levantamiento (la Constitución de 1856, apoyo conservador) no está en Quiroz: [VERIFICAR] en Basadre o en Peralta Ruiz.
