@@ -1,5 +1,5 @@
 /**
- * sh03 · bloques 3 y 4 (30–60 s, cuadros 907–1799), versión v3e: el mismo MONTAJE DE PLANOS CERCANOS CON CORTES que 0–30 s.
+ * sh03 · bloques 3 y 4 (30–60 s, cuadros 907–1799; desde el virrey V4e, Q12 se sostiene en 1690 y 1691–1799 no se dibuja), versión v3e: el mismo MONTAJE DE PLANOS CERCANOS CON CORTES que 0–30 s.
  * Una oración o idea por plano; el corte cae en la palabra que lo dispara; dentro del plano se mueve la acción, no la cámara (un
  * solo empuje lento, Q6). Guion de planos, fondos y motivo de cada corte: `videos/shorts/ep1/sh03/v3/b3b4_v3e_planos.md`.
  * Desde 1800 sigue el mundo de la v3d, intacto. Regla del short: NEGRO quien manda o cobra (corregidor, el arca del rey), CLARO
@@ -18,7 +18,7 @@ import { cap, forma, esq, linea, mano, SUELO, type Figura2, type P, type Pieza, 
 import { corona2, libro2 } from '../personajes2/objetos2';
 import { FiguraPlana } from '../personajes2/Personaje2';
 import { Con, FondoPueblo, M, R } from './fondos';
-import { Fondo, FondoProvincias, Obj } from './PlanosB1B2';
+import { Fondo, Obj } from './PlanosB1B2';
 import { MedallonProvincia } from '../MapaCorregimientos';
 import { BOCAMINA, R_MED, VinetaGanado, VinetaMina, VinetaRecua } from './vinetasPlata';
 
@@ -29,19 +29,19 @@ const getTangentAtLength = (d: string, l: number): Pt => gtal(d, l) ?? { x: 1, y
 /* ═════════════════════ tiempos: cortes y palabras (voz/palabras.json, cuadro = round(s × 30)) ═════════════════════ */
 export const PLANOS34 = {
   Q1: [907, 955], Q2: [955, 1019], Q3: [1019, 1064], Q4: [1064, 1172], Q5: [1172, 1256], Q6: [1256, 1291], Q7: [1291, 1343],
-  Q8: [1343, 1421], Q9: [1421, 1484], Q10: [1484, 1537], Q11: [1537, 1612], Q12: [1612, 1691], Q13: [1691, 1727], Q13b: [1727, 1800],
+  Q8: [1343, 1421], Q9: [1421, 1484], Q10: [1484, 1537], Q11: [1537, 1612], Q12: [1612, 1800],
 } as const;
 type IdQ = keyof typeof PLANOS34;
-const planoQ = (f: number): IdQ => (Object.keys(PLANOS34) as IdQ[]).find((k) => f >= PLANOS34[k][0] && f < PLANOS34[k][1]) ?? 'Q13b';
+const planoQ = (f: number): IdQ => (Object.keys(PLANOS34) as IdQ[]).find((k) => f >= PLANOS34[k][0] && f < PLANOS34[k][1]) ?? 'Q12';
 
 /** palabras que disparan algo dentro de los planos */
 export const BQ = {
   rey1: 914, provincia: 927, juez: 970, castigaba: 989, desterrar: 1030, abajo: 1067, indio: 1115, tributo: 1172, rey2: 1221,
-  cuatro: 1360, nueve: 1370, cobraba: 1443, plata: 1492, cajas: 1537, rey3: 1592, anotada: 1620, alguien: 1730, quedaba: 1744,
+  cuatro: 1360, nueve: 1370, cobraba: 1443, plata: 1492, cajas: 1537, rey3: 1592, anotada: 1620,
 } as const;
 
 /* ═════════════════════ piezas comunes ═════════════════════ */
-const CORONITA = corona2(true);
+export const CORONITA = corona2(true);
 const FILA = filaTributarios(7, 1696, 'fila');
 const FILA_TRES = filaTributarios(7, 1696, 'quieto');
 const cuelloDe = (pie: number, s: number) => pie - s * (SUELO + 14);
@@ -447,60 +447,14 @@ const Q9: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
-/* ═════════════════════ Q13 · la plata sube por el camino (el encuadre de P10) ═════════════════════ */
-/* (Hasta V4d también Q10; desde V4e, Q10 es el tablero de las viñetas, más abajo. La rama `final = false` queda sin uso.) */
-const SUBE = 'M560 1250C600 1000 510 700 540 420C552 330 540 260 540 160';
-const SUBE_LADOS = ['M280 700C330 600 470 520 540 420', 'M810 860C760 700 640 560 540 420'];
-const Camino: React.FC<{ f: number; final?: boolean }> = ({ f, final }) => {
-  const k = final ? 1 : tramo(f, BQ.plata, 40, 'pesado');
-  const kLados = SUBE_LADOS.map((_, i) => (final ? 1 : tramo(f, BQ.plata + 4 + 4 * i, 22, 'pesado')));
-  // v3e·b5b6: en Q13 («Pero en el camino») la cinta entera con su caudal; la rama y el adelgazamiento pasan a Q13b, de cerca
-  return (
-    <g>
-      <FondoProvincias />
-      {SUBE_LADOS.map((d, i) => <Cinta key={i} d={d} k={kLados[i]} ancho={12} punta={kLados[i] < 0.999} />)}
-      <Cinta d={SUBE} k={k} ancho={22} />
-      {final ? <Flujo d={SUBE} f={f} ancho={8} sep={56} vel={4} op={0.7} /> : null}
-    </g>
-  );
-};
-
-/* ═════════════════════ Q13b · «alguien se quedaba con una parte»: de cerca, en la horqueta ═════════════════════ */
-/*
- * v3e·b5b6 (Karma: «Q13, 3,6 s, casi no se mueve»): Q13 se parte en «alguien». Q13 deja el camino entero con su caudal; Q13b
- * se acerca al tramo del medio del camino, donde la cinta es ancha y se ven los puntos de plata que suben. En «alguien» una rama
- * se despega a la izquierda y sale de cuadro (quien se la lleva no se ve: el golpe lo dirá mucho después); en «quedaba» la cinta
- * de arriba se adelgaza y le llegan la mitad de los puntos. La acción es el caudal mismo, que no se detiene.
- */
-const ABAJO13 = 'M560 2000C560 1640 520 1380 540 1150';
-const ARRIBA13 = 'M540 1150C556 860 528 440 540 -80';
-const RAMA13 = 'M540 1150C430 1110 250 1040 -110 1010';
-const Q13b: React.FC<{ f: number }> = ({ f }) => {
-  const kRama = tramo(f, BQ.alguien, 18, 'ligero');
-  const kFino = tramo(f, BQ.quedaba, 22, 'natural');
-  const anchoArriba = mix(96, 40, kFino);
-  return (
-    <g>
-      <Fondo>
-        <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.campo} />
-        <path d="M380 2000C380 1600 340 1300 380 1100C400 800 360 400 380 -40L700 -40C720 400 680 800 700 1100C720 1300 740 1600 740 2000Z" fill={FONDO3.camino} />
-        <path d="M380 2000C380 1600 340 1300 380 1100C400 800 360 400 380 -40M700 -40C720 400 680 800 700 1100C720 1300 740 1600 740 2000" fill="none" stroke={FONDO3.caminoBorde} strokeWidth={4} />
-      </Fondo>
-      <Cinta d={RAMA13} k={kRama} ancho={52} />
-      {kRama > 0.05 ? <Flujo d={RAMA13} f={f} ancho={12} sep={70} vel={6} op={clamp((kRama - 0.6) * 3) * 0.75} /> : null}
-      <Cinta d={ABAJO13} k={1} ancho={96} punta={false} />
-      <Flujo d={ABAJO13} f={f} ancho={16} sep={70} vel={6} />
-      <Cinta d={ARRIBA13} k={1} ancho={anchoArriba} punta={false} />
-      <Flujo d={ARRIBA13} f={f} ancho={mix(16, 12, kFino)} sep={mix(70, 140, kFino)} vel={6} />
-    </g>
-  );
-};
+/* (Q13 «Pero en el camino» y Q13b «alguien se quedaba con una parte» se quitaron con el virrey V4e, 2026-12-13: la frase ya no está
+ *  en la voz. En su lugar van los planos del virrey, `PlanosVirreyV4e.tsx`, en segundos V4; ver `retiempo.ts` · VIRREY.) */
 
 /* ═════════════════════ Q11 · «cajas reales, el tesoro del rey» ═════════════════════ */
-const ARCA = { x: 540, base: 1450, w: 640, h: 330, tapa: 130 };
-const RANURA: Pt = { x: ARCA.x, y: ARCA.base - ARCA.h - ARCA.tapa + 18 };
-const CORONA11: Pt = { x: ARCA.x, y: ARCA.base - 120 };
-const Arca: React.FC = () => {
+export const ARCA = { x: 540, base: 1450, w: 640, h: 330, tapa: 130 };
+export const RANURA: Pt = { x: ARCA.x, y: ARCA.base - ARCA.h - ARCA.tapa + 18 };
+export const CORONA11: Pt = { x: ARCA.x, y: ARCA.base - 120 };
+export const Arca: React.FC = () => {
   const { x, base, w, h, tapa } = ARCA;
   const x0 = x - w / 2, y0 = base - h;
   const tapaD = `M${x0} ${y0}C${x0} ${y0 - tapa * 1.2} ${x0 + w} ${y0 - tapa * 1.2} ${x0 + w} ${y0}Z`;
@@ -526,7 +480,7 @@ const Arca: React.FC = () => {
  * moneda; en «tenía que subir» las tres cintas se juntan en una sola que sube por la derecha; en «cajas» cae el arca (negro: quien
  * cobra) arriba y la cinta entra por la ranura; en «rey» se enciende la coronita. Al cortar a Q12 (el libro) la idea completa está a
  * la vista: actividad → pesos → cajas reales. Fuentes y [VERIFICAR]: biblia.md · «V4e». No adelanta la doble cuenta ni el robo:
- * la cinta llega entera (la rama que se desvía es de Q13b).
+ * la cinta llega entera (la rama que se desvía era de Q13b, quitado en el virrey V4e).
  */
 const MED_POS: Pt[] = [{ x: 232, y: 1170 }, { x: 540, y: 1446 }, { x: 848, y: 1170 }];
 /** entrada de los medallones: el de la mina ya está al cortar («esa»), los otros dos en cascada */
@@ -552,7 +506,7 @@ const RANURA10: Pt = { x: ARCA.x, y: ARCA_BASE + (RANURA.y - ARCA.base) * ARCA_S
 const SUBE10 = `M${JUNTA.x} ${JUNTA.y}C556 740 930 790 930 520C928 260 660 150 ${RANURA10.x} ${RANURA10.y - 6}`;
 const ROT_CAJAS = { x: 96, y: 168 };
 /** un peso de frente (la moneda que sale de cada actividad): disco claro con su gráfila */
-const Peso: React.FC<{ x: number; y: number; op: number }> = ({ x, y, op }) => (
+export const Peso: React.FC<{ x: number; y: number; op: number }> = ({ x, y, op }) => (
   <g transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`} opacity={op < 0.999 ? op : undefined}>
     <circle r={28} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={6} />
     <circle r={18} fill="none" stroke={TINTA.tinta} strokeWidth={2.5} />
@@ -692,9 +646,7 @@ export const PlanosB3B4: React.FC<{ f: number }> = ({ f }) => {
     case 'Q9': return <Q9 f={f} />;
     case 'Q10': return <Tablero f={f} />;
     case 'Q11': return <Tablero f={f} />;
-    case 'Q12': return <Q12 f={f} />;
-    case 'Q13': return <Camino f={f} final />;
-    default: return <Q13b f={f} />;
+    default: return <Q12 f={f} />;
   }
 };
 

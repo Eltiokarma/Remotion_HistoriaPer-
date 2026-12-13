@@ -75,7 +75,7 @@ Sistema de la serie (`../mesa/solo_arbitraje.md` §1-2): la voz abre con lugar y
   reales» (p. 68). La voz **no** dice «hasta el rey» porque en 1696 todavía había encomiendas (parte del tributo iba al
   encomendero) [EXT, 2026-12-12: Revista de Indias (CSIC), orden de extinción de 1720; dia.upenn.edu, abolición final en
   1718; Memoria Chilena, cédula de 1720 que manda el tributo a las cajas reales, para Chile]. No se cita en el short.
-- «Pero en el camino, alguien se quedaba con una parte»: p. 68 («se apropiaban de la diferencia»). Quién, lo dice el golpe.
+- «Pero en el camino, alguien se quedaba con una parte»: p. 68 («se apropiaban de la diferencia»). Quién, lo dice el golpe. **Quitada en V4e** (2026-12-13, Karma): en su lugar va el párrafo del virrey (ver Registro, «V4e · el virrey»).
 - Queda fuera de la voz, por no ser de 1696 ni de Cañete: el gravamen de los virreyes a los corregidores (p. 76, Machado de
   Chaves, 1747) y los sobornos por cargos vacantes (p. 72, Ulloa y Juan).
 - **[VERIFICAR]:**
@@ -400,3 +400,27 @@ V1: el gancho sobre Cañete y la escena sostenida en el libro del corregidor; vi
     andino).
   - **Fuera de pantalla:** quién vendía (el kuraka o cada tributario) varía según la fuente; la imagen muestra al tributario con
     su llama sin decir a quién vende. La doble cuenta y el robo siguen en su sitio (Q13b y el golpe): la cinta llega entera.
+
+- 2026-12-13 · **V4e · el virrey: cómo recuperaba lo que pagó** (decisión de Karma, dueño, aprobada tras oír el borrador). Fuera
+  «Pero en el camino, alguien se quedaba con una parte.»; entra: «Así, la Corona ganaba dos veces: cobraba por los cargos y recibía
+  el tributo en sus cajas. ¿Y el virrey, cómo recuperaba lo que pagó? Repartiendo puestos: el que quería uno le llevaba regalos.
+  También cobraba comisiones y hacía negocios por su cuenta, aunque el rey ya empezaba a prohibirlos.» Informe: `v4/virrey_v4e.md`;
+  voz: `v4/voz/generacion.json` · `virrey_v4e`; imagen: `src/shorts/animatic/sh03v3/planos/PlanosVirreyV4e.tsx`. Fuentes (Quiroz
+  2013, cotejadas con `bibliografia/quiroz-2013-texto/Texto_extraido_por_pagina.txt`):
+  - **La Corona cobraba por los cargos:** la venta de cargos y oficios servía para «sufragar el costo apremiante de las guerras en
+    Europa» (p. 70); el virreinato se compraba «mediante un contrato privado con la Corona española» (p. 71, n. 25); el corregimiento
+    se vendía desde 1678 (p. 70).
+  - **Y recibía el tributo en sus cajas:** los corregidores debían pagar a «las cajas reales» (p. 68). (La cautela de la voz de antes
+    sigue: en 1696 aún había encomiendas; «en sus cajas» no dice «todo».)
+  - **Repartiendo puestos / regalos:** «la práctica de efectuar regalos o dádivas a las más altas autoridades responsables de asignar
+    cargos interinos» (p. 71, n. 24). Por eso la etiqueta que reparte el virrey en pantalla dice «cargo interino», y el rótulo,
+    «regalos». (Lo que no va: que el virrey vendiera corregimientos en propiedad; eso es Ulloa para Superunda y Amat, pp. 88-89.)
+  - **Comisiones y negocios propios, que el rey empezaba a prohibir:** las ganancias del virrey, «obtenidas mediante la distribución
+    injusta e interesada de cargos oficiales, otras comisiones cobradas y tratos privados o granjerías que fueron progresivamente
+    prohibidos por reales cédulas desde el tardío siglo XVII» (p. 122, n. 152). En pantalla: «comisiones» y «cédula real»; la cédula
+    cae y el negocio no se detiene del todo («progresivamente»).
+  - **No se dice:** nada de Cañete en particular (no llegó a gobernar) ni el sueldo del virrey (sin fuente). La imagen no pone cifras
+    nuevas: la única cifra es la etiqueta «250 000 pesos», ya dicha (p. 71, n. 25), como el pago por un cargo.
+  - **[INF]** la pregunta «¿cómo recuperaba lo que pagó?» es la del guion, generalizada a los virreyes; Quiroz no la pone con esas
+    palabras para ningún virrey comprador. Las tres respuestas sí son suyas (p. 122) y son de los virreyes en general.
+
