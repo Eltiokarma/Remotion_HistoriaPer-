@@ -2173,7 +2173,7 @@
     "capas": [
      {
       "tipo": "imagen",
-      "src": "imagenes/fotos/s03-junta-1968.png",
+      "src": "imagenes/fotos/s03-pucp-plaza-francia.png",
       "x": 960,
       "y": 531.5,
       "w": 1920,
@@ -2216,6 +2216,16 @@
       "src": "imagenes/fotos/s03-brea-parinas-1968.png",
       "x": 960,
       "y": -3997.5,
+      "w": 1920,
+      "en": 0,
+      "sombra": false,
+      "entra": "corte"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/fotos/s03-junta-1968.png",
+      "x": 960,
+      "y": -4944.5,
       "w": 1920,
       "en": 0,
       "sombra": false,
@@ -2447,6 +2457,14 @@
       "dura": 3.4,
       "x": 960,
       "y": -3997.5,
+      "escala": 1.08,
+      "peso": "natural"
+     },
+     {
+      "en": 17.0,
+      "dura": 3.4,
+      "x": 960,
+      "y": -4944.5,
       "escala": 1.08,
       "peso": "solemne"
      }

@@ -229,6 +229,20 @@ tabla (son obras derivadas de esas fotos). Salidas en `imagenes/fotos/redibujada
 `velasco-1969.png`, `reforma-la-huaca.png`, `brea-parinas-1968.png`. Gasto del segmento: 8 imágenes cobradas en dos rondas (4 + 4),
 ≈ $0,32 (tope que puso Gerson: $1). `diseno/fotos_s03.py` las une con las mismas costuras (con `--originales` vuelve a las fotos en sepia de v15).
 
+**v17 (Gerson, 2026-12-13): la Católica abre el carrusel y la junta lo cierra, con la bandera detrás.** «Hasta el segundo 5 se tiene
+que mostrar una fachada del campus de la Universidad Católica de esa época… readaptada a nuestro estilo… la imagen de los militares
+en la plaza, dejarla para el final… Si le puedes poner un rojo, blanco, rojo de fondo, así medio difuminado.»
+
+| Archivo | Qué muestra | Origen y licencia |
+|---|---|---|
+| `s03-pucp-plaza-francia.png` (de `redibujadas/pucp-plaza-francia.png`) | Recreación dibujada de la fachada del antiguo local de la Universidad Católica en la Plaza Francia (La Recoleta, centro de Lima), con estudiantes de los setenta. Hecha con fal nano-banana/edit a partir de dos fotos del Archivo de la Universidad (abajo); la composición y los estudiantes son del dibujo | [Sarah Hamann y sus compañeros de la doctoral de Historia en la Plaza Francia](https://repositorio.pucp.edu.pe/items/0fe19727-4ff5-46d3-9bd6-f42541061ae0), 1954 (`originales/pucp-plaza-francia-1954.jpg`), y [Marcha de protesta durante la celebración de los 50 años de la Universidad](https://repositorio.pucp.edu.pe/items/a72bbd0a-fb57-4c20-8bb2-13336185b557), 1967 (`originales/pucp-plaza-francia-1967.jpg`): Proyecto Recuperación de Memoria Visual Centenario PUCP, CC BY-NC-SA 2.5 PE (**no comercial**: choca con §1.1·3 si el canal se monetiza; Gerson aceptó el uso como recreación) |
+| `s03-junta-1968.png` (de `redibujadas/junta-1968-bandera.png`) | La junta de arriba, con la plaza teñida de rojo-blanco-rojo y desenfocada detrás de los militares (`diseno/junta_bandera.py`; máscara de fal birefnet, < $0,01) | La misma foto de la junta (tabla de v15) |
+
+**Dónde estudiaba un cachimbo de Letras en 1974 [VERIFICAR]:** según el testimonio de Juan Fernando Vega (textos.pucp.edu.pe), en 1971 Letras
+todavía funcionaba en la Plaza Francia y Ciencias ya estaba en Pando; no se halló la fecha del traslado de Letras. Si en 1974 ya estaba
+en Pando, la fachada correcta sería otra. Gasto de v17: 2 imágenes de nano-banana (se eligió la primera) + la máscara ≈ $0,08; el segmento
+suma ≈ $0,40 de $1.
+
 No hay foto libre del ingreso a la PUCP en los setenta (Commons no tiene ninguna anterior al 2000; el repositorio de la PUCP no respondía,
 error 503): la ficha `PUCP · INGRESO 1974` va sobre la foto de la junta, que es el contexto de la frase siguiente.
 

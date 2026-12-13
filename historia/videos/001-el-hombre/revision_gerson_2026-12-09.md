@@ -486,3 +486,12 @@ York en 13,67 s y la voz no se movió. Render: `historia/out/prologo-costuras/v1
 | 1:28–1:57 | «Quiero rehacer esas imágenes con nuestro estilo de IA, recolorear» (tope: $1 para el segmento) | Las cinco fotos de v15 redibujadas con fal nano-banana/edit, a color y en el estilo de ilustración del canal, con la misma composición y los mismos letreros; mismas costuras, cámara y rótulos. Render `out/prologo-costuras/v16-s03.mp4` |
 
 **Gasto:** fal, 8 imágenes cobradas en dos rondas (4 + 4) ≈ $0,32 (la de *Caretas* fue rechazada una vez sin cobro). Video: ≈ $2,55 de $7.
+
+## v17 · ronda del 2026-12-13 (s03: la Católica primero, la junta al final)
+
+| Minuto | Pedido de Gerson | Qué se hizo |
+|---|---|---|
+| 1:28–1:33 | Hasta el segundo 5, la fachada de la Católica de esa época, en nuestro estilo | Recreación dibujada del local de la Plaza Francia (de dos fotos del Archivo PUCP, 1954 y 1967), con su ficha «PUCP · INGRESO 1974». Dónde estaba Letras en 1974: **[VERIFICAR]** (en 1971 seguía en la Plaza Francia) |
+| 1:45–1:57 | La junta en la plaza, al final del traveling, con rojo-blanco-rojo de fondo difuminado | La junta cierra el viaje (llega con «el fin del pasado oligárquico» y se queda ~10 s, bajo el volante trotskista); detrás de los militares, la plaza desenfocada y teñida con las tres franjas |
+
+**Gasto:** fal ≈ $0,08 (segmento ≈ $0,40 de $1; video ≈ $2,63 de $7). Render `out/prologo-costuras/v17-s03.mp4`.

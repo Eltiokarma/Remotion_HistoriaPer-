@@ -2,7 +2,7 @@
  "pisa": 150,
  "fotos": [
   {
-   "src": "imagenes/fotos/s03-junta-1968.png",
+   "src": "imagenes/fotos/s03-pucp-plaza-francia.png",
    "alto": 1097,
    "centro_y": 531.5
   },
@@ -25,6 +25,11 @@
    "src": "imagenes/fotos/s03-brea-parinas-1968.png",
    "alto": 1097,
    "centro_y": -3997.5
+  },
+  {
+   "src": "imagenes/fotos/s03-junta-1968.png",
+   "alto": 1097,
+   "centro_y": -4944.5
   }
  ]
 }

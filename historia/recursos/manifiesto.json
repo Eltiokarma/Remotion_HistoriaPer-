@@ -6941,6 +6941,16 @@
       "bytes": 60121,
       "subido": "2026-12-13"
     },
+    "public/videos/001-el-hombre/imagenes/fotos/originales/pucp-plaza-francia-1954.jpg": {
+      "sha256": "563d913f536295abed7aee7369949a74af11c74d1aa3e586c1518af9712caa1e",
+      "bytes": 557264,
+      "subido": "2026-12-13"
+    },
+    "public/videos/001-el-hombre/imagenes/fotos/originales/pucp-plaza-francia-1967.jpg": {
+      "sha256": "dbfbd614ec87ab16aeff7702c077205dc7cc79a226624398ae87b4769304c788",
+      "bytes": 531034,
+      "subido": "2026-12-13"
+    },
     "public/videos/001-el-hombre/imagenes/fotos/originales/reforma-la-huaca.jpg": {
       "sha256": "e755d6c66a6af132ec5bc9021ad7e5ce561c65c8b6bf21d136e02f8ccd6e3d73",
       "bytes": 675478,
@@ -6961,9 +6971,24 @@
       "bytes": 1827467,
       "subido": "2026-12-13"
     },
+    "public/videos/001-el-hombre/imagenes/fotos/redibujadas/junta-1968-bandera.png": {
+      "sha256": "e1062a1324983852f82e3582e8abd9290e1455ba127b20d4a19c22393e97a9ba",
+      "bytes": 1331839,
+      "subido": "2026-12-13"
+    },
+    "public/videos/001-el-hombre/imagenes/fotos/redibujadas/junta-1968-mascara.png": {
+      "sha256": "7e005911c50e526d06e63fca035a75b4e53a241af6dbbb39bc99ee7d78888b1d",
+      "bytes": 75623,
+      "subido": "2026-12-13"
+    },
     "public/videos/001-el-hombre/imagenes/fotos/redibujadas/junta-1968.png": {
       "sha256": "7f811593c08533c55d7279e3ab1f2b042db230d5ef5740c70bceb37d0f671fce",
       "bytes": 2045816,
+      "subido": "2026-12-13"
+    },
+    "public/videos/001-el-hombre/imagenes/fotos/redibujadas/pucp-plaza-francia.png": {
+      "sha256": "203b7548d15c3701eb7d3cdd08609baf561c2bdf3cb5dfdf283681629c4b4ee4",
+      "bytes": 1905203,
       "subido": "2026-12-13"
     },
     "public/videos/001-el-hombre/imagenes/fotos/redibujadas/reforma-la-huaca.png": {
@@ -6982,13 +7007,18 @@
       "subido": "2026-12-13"
     },
     "public/videos/001-el-hombre/imagenes/fotos/s03-en-contra.png": {
-      "sha256": "692cf26ec5ee5a272c5c758a0c8d9c6cd53db0cd0b2be1102b13b0cd1e1f43c1",
-      "bytes": 4361758,
+      "sha256": "01aca4a947878f46c136b2d0e2dfd69cfe717b7198b0078b5c41cc158af4eca6",
+      "bytes": 4364702,
       "subido": "2026-12-13"
     },
     "public/videos/001-el-hombre/imagenes/fotos/s03-junta-1968.png": {
-      "sha256": "c69f6c4488b3ea17f4ed546b4a8911bc793b519ff23f47c0c11f26f29f5c619c",
-      "bytes": 4238710,
+      "sha256": "e98306d9a220e1c6f497720383ca8fab6d660648708b411ae7d9d83fafca682a",
+      "bytes": 2714015,
+      "subido": "2026-12-13"
+    },
+    "public/videos/001-el-hombre/imagenes/fotos/s03-pucp-plaza-francia.png": {
+      "sha256": "5759ef40c33dc290b4a76a25f25f34fdc2d3dac04821ce3673a4ef5c7c2f48c2",
+      "bytes": 3905234,
       "subido": "2026-12-13"
     },
     "public/videos/001-el-hombre/imagenes/fotos/s03-reforma-la-huaca.png": {

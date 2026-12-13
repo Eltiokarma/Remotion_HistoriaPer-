@@ -348,6 +348,8 @@ afi = W(s, 3, "régimen")
 # («el régimen de Velasco»), la asamblea de La Huaca («reforma agraria») y la toma de La Brea y Pariñas («empresas extranjeras
 # nacionalizadas»). No hay foto libre de la Católica de 1974 (el archivo de la PUCP no respondía): la ficha de ingreso va sobre la
 # junta, que es el contexto de la frase siguiente. El cuadro intermedio de la hacienda (fal) sale.
+# v16–v17: las fotos, redibujadas en el estilo del canal (fal); abajo, la fachada de la Católica en la Plaza Francia (de dos fotos
+# del archivo de la PUCP, 1954 y 1967), y la junta pasa al final (fuentes.md, s03).
 FS = json.loads((AQUI / "diseno" / "fotos_s03.json").read_text(encoding="utf-8"))["fotos"]
 YT = [f["centro_y"] for f in FS]
 g3 = [img(f["src"], 960, round(f["centro_y"], 1), 1920, 0, sombra=False, entra="corte") for f in FS]
@@ -365,7 +367,10 @@ g3 += [img(H + "obj-volantes.png", 1440, 860, 380, W(s, 4, "trotskista"), entra=
 # hacia el centro de la foto siguiente) y el último `solemne` asienta en La Brea y Pariñas. Simulado con las curvas de easings.ts:
 # cada foto queda centrada con su palabra (el chorro 8,9 s ↔ «contra» 8,8; Velasco 11,3 ↔ «Velasco» 11,36; La Huaca 13,8 ↔
 # «reforma agraria» 13,4–14,3; Talara entra con «empresas» y se asienta a 16,7). Pico ~960 px/s, con el obturador de 90°.
-VIAJE = [(6.2, YT[1], "natural"), (8.6, YT[2], "natural"), (11.0, YT[3], "natural"), (13.3, YT[4], "solemne")]
+VIAJE = [(6.2, YT[1], "natural"), (8.6, YT[2], "natural"), (11.0, YT[3], "natural"), (13.3, YT[4], "natural"), (17.0, YT[5], "solemne")]
+# v17 (Gerson, 2026-12-13): la Católica abajo, quieta hasta el segundo 5 con su ficha de ingreso; la junta, con el rojo-blanco-rojo
+# detrás, cierra el viaje: llega con «el fin del pasado oligárquico» y se queda, el plano más largo (~10 s), bajo el volante
+# trotskista y hasta las preguntas (el régimen al que él se oponía).
 s03 = {"capas": g3,
        # el viaje llega a ~31 px por cuadro: el mismo obturador que el paneo de s02
        "obturador": {"angulo": 90, "umbral": 16, "paso": 3, "max": 24}, "giro": GIRO,

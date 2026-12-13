@@ -30,11 +30,14 @@ FOTOS = Path(__file__).resolve().parents[3] / "public/videos/001-el-hombre/image
 # Ya vienen en los colores del canal: no se pasan a sepia. Solo se recorta el marco de papel liso que la IA dejó en dos.
 RECORTE_RED = {"caretas-golpe.png": (60, 40, 1190, 818), "reforma-la-huaca.png": (20, 6, 1140, 840)}
 REDIBUJADAS = "--originales" not in sys.argv
-LISTA = [("s03-junta-1968", "junta-1968.jpg", None, "junta-1968.png"),
+# v17 (Gerson, 2026-12-13): abajo la Católica hasta el segundo 5 («ingresa a la Universidad Católica»), y la junta pasa al final
+# del viaje, con el rojo-blanco-rojo detrás (junta_bandera.py): «en todo ese traveling esa es la imagen más fuerte».
+LISTA = [("s03-pucp-plaza-francia", "pucp-plaza-francia-1954.jpg", None, "pucp-plaza-francia.png"),
          ("s03-en-contra", "caretas-golpe.jpg", (0, 0, 1057, 742), "caretas-golpe.png"),         # sin el borde blanco del escaneo, abajo
          ("s03-velasco-1969", "velasco-reforma-1969.jpg", (0, 40, 1920, 1249), "velasco-1969.png"),  # sin la franja negra de arriba
          ("s03-reforma-la-huaca", "reforma-la-huaca.jpg", (60, 110, 1700, 1330), "reforma-la-huaca.png"),  # dentro del papel de la copia
-         ("s03-brea-parinas-1968", "brea-parinas-1968.jpg", None, "brea-parinas-1968.png")]
+         ("s03-brea-parinas-1968", "brea-parinas-1968.jpg", None, "brea-parinas-1968.png"),
+         ("s03-junta-1968", "junta-1968.jpg", None, "junta-1968-bandera.png")]
 ANCHO = 1920
 PISA = 150          # px de mundo que cada foto pisa a la de abajo
 FEATHER = 24
