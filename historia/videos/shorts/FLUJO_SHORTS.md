@@ -281,3 +281,20 @@ Karma no recibe guiones sueltos ni auditorías por silla, salvo que los pida.
 4. **Un animatic por short.**
 5. **Los datos tras publicar (V5)** se quedan como están por ahora.
 6. **El flujo queda aprobado.** Se arranca con el Ep. 1 siguiendo las vueltas y sus puertas.
+
+## Nota (2026-12-13): lo que sh03 mostró y este flujo no dice
+
+Esta nota no reescribe el flujo; las lecciones completas están en [`LECCIONES_SHORTS.md`](LECCIONES_SHORTS.md).
+
+- **El guion siguió cambiando después del animatic.** El §3 V2 lo congela, pero en sh03 Karma lo cambió en V4, V4c, V4d y V4e.
+  Eso se aguantó sin rehacer planos, porque cada frase nueva se regeneró sola, se empalmó en la onda y se corrió la animación con
+  un mapa de tiempos (`retiempo.ts`). Ese mapa conviene armarlo desde el primer animatic. Con cada cambio de texto, a Karma se le
+  manda primero el audio solo.
+- **El ejemplo de la regla 5.** «Pero en el camino, alguien se quedaba con una parte» salió en la V4e, porque se entendía como robo
+  del dinero formal y dejaba sin explicar qué ganaban el virrey y la Corona. La promesa como herramienta sigue valiendo; el ejemplo
+  no.
+- **`tablero.json` no se usó en sh03.** La fuente fue la biblia más `planos/tiempos.ts` y los informes de cada vuelta.
+- **Las etiquetas de versión de sh03 no son las vueltas de este flujo.** Hubo V3 (guion y elenco), v3d, v3e y V4–V4e. Para el
+  próximo short conviene nombrar las vueltas como aquí, o declarar la equivalencia en la biblia.
+- **Los scripts de rejilla son de 16:9.** `rejilla_cuadros.py` y `composicion_comprueba.py` no sirven para 9:16; falta una
+  versión vertical.

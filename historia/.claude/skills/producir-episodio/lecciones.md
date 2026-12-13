@@ -663,3 +663,24 @@ Reglas que chocan entre documentos. Aquí se listan; el árbitro decide cuál ma
 
 Las demás (2, 4, 9–11, 13, 15) las decide el árbitro de cada episodio con el orden de autoridad de `SKILL.md` §4, o
 Gerson cuando el árbitro las marca **[Gerson]**.
+
+## Shorts y TikToks (sh03 del Ep. 1, 2026-12-13)
+
+Las lecciones completas de los shorts están en [`videos/shorts/LECCIONES_SHORTS.md`](../../../videos/shorts/LECCIONES_SHORTS.md)
+(de la V1 a la V4e de sh03, aprobada por Karma el 2026-12-13). Las que más vueltas costaron:
+
+1. **Cada actor de la cadena dice qué paga, qué cobra y qué gana.** Faltó el virrey hasta la V4e, y Karma lo preguntó. Antes de
+   grabar, la tabla actor → gana → fuente.
+2. **La voz nombra al principio lo que el cierre retoma**, no solo el rótulo («El conde de Cañete, un comerciante…»).
+3. **Nada de casitas ni polígonos de relleno, ni imágenes que adelanten la explicación.** Va la cosa real: la actividad, el lugar,
+   la persona. Karma lo pidió dos veces.
+4. **Si la voz dice un lugar, va su mapa real.** Virreinato, corregimientos, Flandes–Sevilla: sobre Natural Earth, sin fronteras
+   ni bordes inventados, en puntos, con «límites aproximados».
+5. **Planos cercanos con cortes duros, un cambio cada ≤ 3 s y una imagen por frase.** Se renderiza por bloques o por tramos a
+   540 × 960.
+6. **Los cambios de guion se empalman en la onda y se corren con un solo mapa de tiempos** (`retiempo.ts`). A Karma se le manda
+   primero el audio solo y recién después se hace el video.
+7. **Las pausas se miden en cada voz nueva** (≤ 25 s sin una pausa de 1 s). En sh03 se aceptó un tramo de 39 s una sola vez, y no
+   es precedente.
+8. **Música en todo el short, con piezas de Suno escritas para el tramo** (Drive en `musica/BIBLIOTECA.md`). Suno no respeta el
+   final pedido, así que el adelgazamiento se hace en el montaje.
