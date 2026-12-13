@@ -17,7 +17,7 @@ import { mano, SUELO, type P, type Rig } from '../personajes2/figura';
 import { bolsaObj, corona2 } from '../personajes2/objetos2';
 import { FiguraPlana } from '../personajes2/Personaje2';
 import { Con, FondoPlaza, FondoPueblo, FondoSalon, R } from './fondos';
-import { BolsaPunteada, contornoProv, Fondo, Obj } from './PlanosB1B2';
+import { BolsaPunteada, Fondo, Obj } from './PlanosB1B2';
 import { BOCA8, CHUSPA8, Cinta, MonedaL, PalmaCorregidor } from './PlanosB3B4';
 
 const FPS = 30;
@@ -264,14 +264,13 @@ const R7: React.FC<{ f: number }> = ({ f }) => {
 /* ═════════════════════ R8 · «cobrando en su provincia.» + pausa ═════════════════════ */
 const C_R8 = { x: 540, y: cuelloDe(1260, 0.72), s: 0.72 };
 const CORR_R8 = armar('corregidor', rigDe2('corregidor', 'cobra'), { entero: true }, C_R8);
-const PROV_R8 = contornoProv({ x: 540, y: 1240, rx: 500, ry: 470 }, 3);
 const DESDE_R8: Pt[] = [{ x: 170, y: 1620 }, { x: 900, y: 1560 }, { x: 960, y: 1050 }, { x: 150, y: 1060 }];
 const R8: React.FC<{ f: number }> = ({ f }) => {
   const palma = CORR_R8.anclas.palmaD;
   return (
     <g>
       <Fondo><FondoPueblo y0={0} alto={1920} pueblo={760} e={0.8} horizonte={1100} /></Fondo>
-      <path d={PROV_R8} fill="none" stroke={TINTA.sombra} strokeWidth={7} strokeDasharray="22 14" strokeLinecap="round" />
+      {/* V4c (Karma, 2026-12-13): sin el contorno punteado de «provincia» (era inventado); la plata viene de los cuatro rincones */}
       {/* de todos los rincones de la provincia, la plata converge en su mano */}
       {DESDE_R8.map((p, i) => (
         <Cinta key={i} d={`M${p.x} ${p.y}Q${(p.x + palma.x) / 2} ${Math.max(p.y, palma.y) + 60} ${palma.x} ${palma.y + 10}`}

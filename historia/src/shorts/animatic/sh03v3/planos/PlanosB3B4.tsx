@@ -18,7 +18,8 @@ import { cap, forma, esq, linea, mano, SUELO, type Figura2, type P, type Pieza, 
 import { corona2, libro2 } from '../personajes2/objetos2';
 import { FiguraPlana } from '../personajes2/Personaje2';
 import { Con, FondoPueblo, FondoSalon, M, R } from './fondos';
-import { contornoProv, Fondo, FondoProvincias, Obj, PROV } from './PlanosB1B2';
+import { Fondo, FondoProvincias, Obj } from './PlanosB1B2';
+import { MedallonProvincia } from '../MapaCorregimientos';
 
 const FPS = 30;
 const getPointAtLength = (d: string, l: number): Pt => gpal(d, l) ?? { x: 0, y: 0 };
@@ -77,18 +78,6 @@ export const Flujo: React.FC<{ d: string; f: number; ancho?: number; sep?: numbe
       strokeDashoffset={(-(f * vel) % sep).toFixed(2)} opacity={op} />
   );
 
-/** Un contorno de provincia que se traza (discontinuo, sombra), como en P10. */
-const ContornoTraza: React.FC<{ id: string; d: string; k: number }> = ({ id, d, k }) => (k <= 0.002 ? null : (
-  <g>
-    <defs>
-      <mask id={id} maskUnits="userSpaceOnUse" x={-100} y={-100} width={1280} height={2120}>
-        <path d={d} fill="none" stroke="#fff" strokeWidth={20} pathLength={1} strokeDasharray={`${k} 1`} />
-      </mask>
-    </defs>
-    <path d={d} fill="none" stroke={TINTA.sombra} strokeWidth={7} strokeDasharray="22 14" strokeLinecap="round" mask={`url(#${id})`} />
-  </g>
-));
-
 /** La coronita que baja a un punto (base) y se asienta. */
 const Coronita: React.FC<{ f: number; en: number; base: Pt; s: number; dura?: number; peso?: 'ligero' | 'solemne' }> = ({ f, en, base, s, dura = 6, peso = 'ligero' }) => {
   if (f < en) return null;
@@ -99,29 +88,49 @@ const Coronita: React.FC<{ f: number; en: number; base: Pt; s: number; dura?: nu
 };
 
 /* ═════════════════════ Q1 y Q3 · el corregidor en su provincia (general) ═════════════════════ */
+/*
+ * V4c (Karma, 2026-12-13): fuera el contorno punteado inventado. «en su provincia» se dice con el MEDALLÓN del mapa de P10, de
+ * cerca: Paucarcolla con su anillo (el corregimiento elegido, por el destierro de Laicacota; `MapaCorregimientos.tsx`). En «desterrar» el corregidor da la orden:
+ * ceño duro, el brazo que sale de la capa y señala la salida (pose `destierra`, `personajes2/elenco.ts`).
+ */
 const C1 = { x: 330, y: cuelloDe(1500, 0.95), s: 0.95 };
 const CORR1 = armar('corregidor', rigDe2('corregidor', 'quieto'), { entero: true }, C1);
 const CAB1 = CORR1.anclas.cabeza;
-const PROV1 = contornoProv({ x: 560, y: 1190, rx: 470, ry: 430 }, 5);
 const POMO_R = 16 * 1.1;
 const BASE_CORONITA1: Pt = { x: CORR1.anclas.vara.x, y: CORR1.anclas.vara.y - POMO_R * C1.s + 4 };
-/** destierro: de adentro de la provincia hacia afuera, por el borde de abajo a la derecha */
-const DESTIERRO = 'M690 1330C780 1420 880 1560 990 1730';
+/** el medallón de «su provincia» (cielo, arriba a la derecha, debajo del rótulo de Q3) */
+const MED = { x: 790, y: 540, r: 170 };
+/** destierro: de junto al corregidor hacia afuera, por el borde de abajo a la derecha (la dirección que señala su mano) */
+const DESTIERRO = 'M700 1500C790 1570 890 1650 1000 1760';
 const ROT_CORR = { x: 572, y: 801 };
 const ROT_JUEZ = { texto: 'corregidor', linea2: 'juez y autoridad del rey' };
 const ROT_JUEZ_X = 936 - medidaRotulo(ROT_JUEZ.texto, ROT_JUEZ.linea2).w;
 
+/** «desterrar»: anticipación (recoge, natural 5 c) y la orden (destierra, tenso 7 c), que entra con la palabra; se sostiene */
+const rigDestierro = (f: number): Rig => {
+  const kR = tramo(f, BQ.desterrar - 6, 5, 'natural');
+  const kD = tramo(f, BQ.desterrar - 1, 7, 'tenso');
+  return kD > 0 ? entrePoses2('corregidor', 'recoge', 'destierra', kD) : entrePoses2('corregidor', 'quieto', 'recoge', kR);
+};
+
 const Provincia: React.FC<{ f: number; destierro?: boolean }> = ({ f, destierro }) => {
-  const kProv = destierro ? 1 : tramo(f, BQ.provincia, 20, 'ligero');
-  const kDes = destierro ? tramo(f, BQ.desterrar, 14, 'ligero') : 0;
+  const t = f / FPS;
+  const kMed = destierro ? 1 : tramo(f, BQ.provincia, 10, 'ligero');
+  const kDes = destierro ? tramo(f, BQ.desterrar + 4, 14, 'ligero') : 0;
   const L = getLength(DESTIERRO);
   const pFin = getPointAtLength(DESTIERRO, kDes * L), tg = getTangentAtLength(DESTIERRO, kDes * L);
+  // la orden: el cuerpo acusa el gesto (se pasa 6 px hacia adelante y vuelve) al llegar el brazo
+  const llega = BQ.desterrar + 6;
+  const dx = destierro && f >= llega ? asienta(t, llega / FPS, 6, 12, 7) : 0;
+  const c = destierro ? { ...C1, x: C1.x + dx } : C1;
+  const fig = destierro ? armar('corregidor', rigDestierro(f), { entero: true }, c) : CORR1;
+  const base = destierro ? { x: fig.anclas.vara.x, y: fig.anclas.vara.y - POMO_R * C1.s + 4 } : BASE_CORONITA1;
   return (
     <g>
       <Fondo><FondoPueblo y0={0} alto={1920} pueblo={760} e={0.8} horizonte={1100} /></Fondo>
-      <ContornoTraza id={destierro ? 'v3e-q3-prov' : 'v3e-q1-prov'} d={PROV1} k={kProv} />
-      <Plana id="v3e-q1-corr" fig={CORR1.fig} c={C1} />
-      {destierro ? <Coronita f={f} en={0} base={BASE_CORONITA1} s={0.7 * C1.s} /> : <Coronita f={f} en={BQ.rey1} base={BASE_CORONITA1} s={0.7 * C1.s} />}
+      <MedallonProvincia id={destierro ? 'v4c-q3-med' : 'v4c-q1-med'} x={MED.x} y={MED.y} r={MED.r} k={kMed} />
+      <Plana id="v3e-q1-corr" fig={fig.fig} c={c} />
+      {destierro ? <Coronita f={f} en={0} base={base} s={0.7 * C1.s} /> : <Coronita f={f} en={BQ.rey1} base={base} s={0.7 * C1.s} />}
       {kDes > 0.01 ? (
         <g>
           {/* puntos: alguien sale de la provincia; la punta hueca queda afuera */}
@@ -447,7 +456,6 @@ const Camino: React.FC<{ f: number; final?: boolean }> = ({ f, final }) => {
   return (
     <g>
       <FondoProvincias />
-      {PROV.map((p, i) => <path key={i} d={contornoProv(p.c, i)} fill="none" stroke={TINTA.sombra} strokeWidth={7} strokeDasharray="22 14" strokeLinecap="round" />)}
       {SUBE_LADOS.map((d, i) => <Cinta key={i} d={d} k={kLados[i]} ancho={12} punta={kLados[i] < 0.999} />)}
       <Cinta d={SUBE} k={k} ancho={22} />
       {final ? <Flujo d={SUBE} f={f} ancho={8} sep={56} vel={4} op={0.7} /> : null}
