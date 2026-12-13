@@ -21,3 +21,13 @@ El de Hegan fue el primer canje, y ya mostraba dónde estaba el negocio: en tene
 Para Quiroz, los que firmaban esos canjes comprometían en Londres el crédito público del Perú. Lo comprometían para pagar una deuda creada en gran parte con deshonestidad en la propia administración, y con los canjes se hacía más difícil investigarla y anularla después. No lo decidió el país: según Quiroz, redes de autoridades corruptas y sus amigos usaron la deuda pública para sus propios intereses. A la cabeza de esos intereses, escribe, estaban el propio Echenique y la mayoría de sus ministros.
 
 Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el país tendría que pagar enteros, con el dinero del guano. Quiroz llama a esos canjes un lavado: se diseñaron para que los vales manchados por su origen salieran limpios, como bonos.
+
+---
+
+# ESC 9 — segundo borrador (notas de Gerson, 2026-12-13)
+
+El canje era la jugada: quien cambiaba un vale por un bono convertía cuatrocientos pesos en casi mil. Y el que más ganaba era el que había comprado los vales baratos, antes de que se supiera que podían cambiarse por bonos. Según Quiroz, eso hicieron dos casas de París que vendían el guano del Estado en Europa, Uribarren y Montané. Juntaron vales antes de firmar sus contratos de canje, y en cuanto los firmaron, el precio de esos vales subió de golpe. Mendiburu firmó el de Uribarren en Londres, por hasta seis millones en vales, y el de Montané se firmó en Lima por tres millones. Con esos y otros contratos de canje, cerca de la mitad de los veinticuatro millones se volvió deuda externa, en silencio.
+
+Para Quiroz, los que firmaban esos canjes comprometían el crédito del Perú en Londres para pagar una deuda inflada con deshonestidad. Y a la cabeza de esos intereses, escribe, estaban el propio Echenique y la mayoría de sus ministros.
+
+Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el país tendría que pagar enteros, con el dinero del guano. Quiroz llama a esos canjes un lavado: se diseñaron para que los vales manchados por su origen salieran limpios, como bonos.
