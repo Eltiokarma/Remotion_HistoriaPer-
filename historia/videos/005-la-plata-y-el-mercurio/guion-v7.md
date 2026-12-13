@@ -1,7 +1,7 @@
 # EPISODIO 1 — La plata y el mercurio (1750–1820) · versión 7: cómo se gobernaba y la galería de virreyes
 
 **Serie:** Historia de la corrupción en el Perú (basada en Alfonso W. Quiroz, *Historia de la corrupción en el Perú*, IEP/IDL, 2013) · episodio 1
-**Estado:** versión 7 del 13 de diciembre de 2026, sobre `guion-v6.md` (el de la muestra v8, que no se toca: es el historial). **Borrador para Gerson; sin voz ni imágenes nuevas.** Pendiente: su lectura, el cotejo independiente frase por frase (lo hizo un agente aparte: ver «Cotejo» al final) y la pasada del Escribano.
+**Estado:** versión 7 del 13 de diciembre de 2026, sobre `guion-v6.md` (el de la muestra v8, que no se toca: es el historial). **Borrador para Gerson; sin voz ni imágenes nuevas.** Cotejo independiente frase por frase hecho ([`revision_manuscrito_v7.md`](revision_manuscrito_v7.md): 114 filas, 1 alta y 10 medias, todas aplicadas; las 36 bajas quedan para la pasada del Escribano). Pendiente: la lectura de Gerson y la pasada del Escribano.
 **Pedido de Gerson (13 dic. 2026):** el episodio terminaba contando un robo chico; quiere más casos de corrupción de los virreyes, con fuente, y más contexto: cómo gobernaba España sus virreinatos, qué había detrás de la llegada de Castelldosrius y las reformas borbónicas. Laicacota (Puno) se menciona, sin volverla el centro. «No importa si el video se extiende bastante más.»
 **Fuente única:** Quiroz, cap. 1 (pp. 59-126), cotejado contra `../../bibliografia/quiroz-2013-texto/` (`Parte_01_PDF_001-103.md` y `Parte_02_PDF_104-206.md`). No se usa ninguna fuente fuera del libro.
 **Pregunta central:** la de la v6.2, sin cambio: ¿hasta qué nivel había llegado la corrupción durante el virreinato? Los bloques nuevos la responden mejor: no era un gobernador interino, era el sistema entero, de Madrid al corregidor.
@@ -48,7 +48,7 @@ Y el virrey no llegaba solo. [PAUSA 0,4s] Traía de España a su familia, sus pa
 
 Entre mil quinientos ochenta y cuatro y mil quinientos ochenta y nueve gobernó el conde del Villar. [PAUSA 0,4s] Lo acusaron de cobrar sobornos por nombramientos y favores, a través de su hijo, de su sobrino y de su secretario. [PAUSA 0,5s] El secretario, Juan Bello, terminó de chivo expiatorio. [PAUSA 0,6s] Su caída, sin precedentes, empezó cuando la Inquisición lo excomulgó. [PAUSA 1,2s]
 
-Medio siglo después, en su juicio de residencia, testigos de confianza acusaron al marqués de Mancera de algo parecido. [PAUSA 0,4s] Les había asignado sueldos altos a sus criados y ministros: trescientos cuarenta y tres mil pesos en total. [PAUSA 0,5s] Los hizo corregidores, oficiales del tesoro y oidores, y los mandó a las provincias a vender tierras públicas. [PAUSA 0,8s]
+Medio siglo después, en su juicio de residencia, testigos de confianza acusaron al marqués de Mancera de algo parecido. [PAUSA 0,4s] Les había asignado sueldos altos a sus criados y ministros: trescientos cuarenta y tres mil pesos en total. [PAUSA 0,5s] Los hizo corregidores, oficiales del tesoro y oidores, y les encargó en las provincias la venta de tierras públicas y el arreglo de linderos. [PAUSA 0,8s]
 
 Cerca de Cajamarca, Lázaro Julca Guamán, representante de las tierras de su comunidad, se quejó amargamente. [PAUSA 0,4s] Un enviado de Mancera, con el teniente de corregidor y el curaca, había despojado de sus tierras a varios indios. [PAUSA 0,5s] Lo mismo pasó en Jauja y en el Cuzco. [PAUSA 1,2s]
 
@@ -83,9 +83,9 @@ Pero el rey tenía cómo vigilarlo, al menos en el papel. [PAUSA 0,5s] Tenía do
 
 En mil seiscientos sesenta, una carta anónima desde Lima le contó al rey qué pasaba con sus controles. [PAUSA 0,5s] Las denuncias contra los malos funcionarios no le llegaban: terminaban en manos de las mismas autoridades denunciadas. [PAUSA 0,6s] Los funcionarios, decía, eran como camaleones: tomaban los colores del virrey. [PAUSA 0,5s] Y el virrey no debía traer a sus hijos: con ellos, parecía haber tantos virreyes como hijos. [PAUSA 1,2s]
 
-En Madrid, el Consejo de Indias le dio la razón en casi todo. [PAUSA 0,4s] Menos en una cosa, la venta de cargos, que quedó casi ignorada. [PAUSA 0,5s] Y mandó una visita a la Audiencia de Lima. [PAUSA 0,4s] No se había hecho ninguna desde mil seiscientos veintidós. [PAUSA 0,8s]
+En Madrid, el Consejo de Indias le dio la razón en casi todo. [PAUSA 0,4s] Menos en una cosa, la venta de cargos, que quedó casi ignorada. [PAUSA 0,5s] Y le propuso al rey una visita a la Audiencia de Lima. [PAUSA 0,4s] No se había hecho ninguna desde mil seiscientos veintidós. [PAUSA 0,8s]
 
-El visitador, Juan Cornejo, encontró que faltaban treinta y cinco mil pesos de los fondos enviados desde Cailloma, una provincia minera. [PAUSA 0,6s] Y desde Laicacota, un asiento minero de Puno, le llegó lo más grave de su visita. [PAUSA 0,4s] Allí, en mil seiscientos sesenta y cinco, dos bandos de mineros se enfrentaban, con muchos muertos. [PAUSA 0,5s] Presionado por sus protegidos y su familia, el virrey, el conde de Santisteban, tomó partido por uno de los bandos. [PAUSA 1s]
+El visitador, Juan Cornejo, encontró que faltaban treinta y cinco mil pesos de los fondos enviados desde Cailloma, una provincia minera. [PAUSA 0,6s] Y desde Laicacota, un asiento minero de Puno, le llegó lo más grave de su visita. [PAUSA 0,4s] Allí, en mil seiscientos sesenta y cinco, dos bandos de mineros se enfrentaban, con muchos muertos. [PAUSA 0,5s] Según el relato de esa visita, el virrey, el conde de Santisteban, presionado por sus protegidos y su familia, tomó partido por uno de los bandos. [PAUSA 1s]
 
 La visita no llegó a nada. [PAUSA 0,4s] Murió el rey, y el nuevo gobierno le ordenó a Cornejo terminarla. [PAUSA 0,5s] Según Quiroz, logró poco más que dejar documentadas, para la posteridad, las corruptelas de una administración incompetente. [PAUSA 1,2s]
 
@@ -119,7 +119,7 @@ Para Quiroz, así se sostuvo el virreinato durante casi dos siglos y medio: con 
 
 Igual que la v6, salvo:
 
-- **Frase 1.** v6: «Pero el abuso que denunciaban venía de mucho antes.» → v7: **«Y había algo que esa visita dejó de lado: la venta de cargos.»** (Q, p. 104). La frase siguiente («Según Ulloa y Juan, desde mil seiscientos treinta y tres…») queda igual.
+- **Frase 1.** v6: «Pero el abuso que denunciaban venía de mucho antes.» → v7: **«Y había algo que el Consejo dejó de lado: la venta de cargos.»** (Q, p. 104: fue el Consejo el que la dejó «mayormente ignorada»). La frase siguiente («Según Ulloa y Juan, desde mil seiscientos treinta y tres…») queda igual.
 - **La carta.** v6: «Según Quiroz, una carta anónima de mil seiscientos sesenta lo explicaba: el que compraba un cargo también vendía.» → v7: **«La misma carta anónima de mil seiscientos sesenta lo explicaba: el que compraba un cargo también vendía.»** (Q, p. 103, n. 98).
 
 **Línea:** el viaje 1749 → 1633 de la v6 pasa a ser 1666 → 1633 (33 años hacia atrás): el viaje de más de un siglo ya lo hizo la 1A.
@@ -136,7 +136,7 @@ Un ejemplo de antes de Ulloa. [PAUSA 0,6s]
 
 **A comienzos del siglo dieciocho, en España cambió la familia que reinaba. [PAUSA 0,4s] Llegó Felipe Quinto, el primer rey Borbón, nieto del rey de Francia, Luis Catorce. [PAUSA 0,4s] Y con él, una guerra: la Guerra de Sucesión Española, de mil setecientos uno a mil setecientos catorce. [PAUSA 0,4s] De un lado, Francia y España. [PAUSA 0,3s] Del otro, los Habsburgo de Austria, Inglaterra y Holanda. [PAUSA 1s]**
 
-**Esa guerra se sintió en el Pacífico. [PAUSA 0,4s] Los franceses eran aliados, y sus barcos llegaban hasta aquí a comerciar. [PAUSA 0,5s] Y el camino legal de la plata se cortó. [PAUSA 0,4s] En la feria de Portobelo, en Panamá, la plata peruana se cambiaba por mercancía europea. [PAUSA 0,4s] Esa feria no se hizo entre mil setecientos siete y mil setecientos veinte. [PAUSA 0,6s] Al mismo tiempo, la nueva dinastía se puso a perseguir el contrabando. [PAUSA 0,5s] La paradoja la señala Quiroz: el primer virrey que los Borbones mandaron al Perú terminó metido en el contrabando francés. [PAUSA 1,2s]**
+**Esa guerra se sintió en el Pacífico. [PAUSA 0,4s] Los franceses eran aliados, y sus barcos llegaban hasta aquí con contrabando, igual que los de ingleses y holandeses, que eran enemigos. [PAUSA 0,5s] Y el camino legal de la plata se cortó. [PAUSA 0,4s] En la feria de Portobelo, en Panamá, la plata peruana se cambiaba por mercancía europea. [PAUSA 0,4s] Esa feria no se hizo entre mil setecientos siete y mil setecientos veinte. [PAUSA 0,6s] Al mismo tiempo, la nueva dinastía se puso a perseguir el contrabando. [PAUSA 0,5s] La paradoja la señala Quiroz: el primer virrey que los Borbones mandaron al Perú terminó metido en el contrabando francés. [PAUSA 1,2s]**
 
 En mil setecientos siete llegó a Lima el virrey marqués de Castelldosrius. [PAUSA 0,5s] No compró el cargo. [PAUSA 0,4s] Había sido embajador de España en la corte de Luis Catorce, en Francia, y apoyó sin condiciones a Felipe Quinto. [PAUSA 0,5s] En mil setecientos dos, el rey le dio el virreinato del Perú como recompensa. [PAUSA 0,4s] Pero la guerra en el mar no lo dejó embarcarse hasta mil setecientos seis, y esa misma guerra le costó sus propiedades en Barcelona, que cayó en manos del bando rival. [PAUSA 0,5s] Según Quiroz, el futuro virrey estaba «fuertemente endeudado», prometía devolver favores y tal vez contaba con recuperar su fortuna en el Perú. [PAUSA 0,5s] Pidió la licencia de viaje de costumbre, pero para un séquito inusualmente grande, en el que había muchos franceses. [PAUSA 1s]
 
@@ -179,9 +179,9 @@ Pero la muerte del virrey no acabó con la red. [PAUSA 0,5s] Su sucesor, Diego L
 
 Un funcionario del Consulado sorprendió a su asesor, Andrés Munive, con otros cercanos al virrey. [PAUSA 0,4s] Estaban entregando ochenta mil pesos en plata a bordo de una nave francesa. [PAUSA 1,2s] El que lo destapó perdió su puesto, por orden directa del virrey. [PAUSA 1,2s] Las quejas por su codicia y por la venta de cargos terminaron por tumbarlo. [PAUSA 1s]
 
-Después gobernó un arzobispo, Diego Morcillo, y en esos años, según Quiroz, el contrabando alcanzó niveles altos. [PAUSA 1s]
+Años después gobernó un arzobispo, Diego Morcillo, y en esos años, según Quiroz, el contrabando alcanzó niveles altos. [PAUSA 1s]
 
-En mil setecientos veinticuatro llegó el marqués de Castelfuerte, un militar estricto. [PAUSA 0,4s] Puso barcos a vigilar, confiscó contrabando y les dio a los denunciantes la tercera parte de lo confiscado. [PAUSA 0,5s] Metió preso al tesorero de la Casa de Moneda de Lima, un noble criollo, por irregularidades en el peso de las monedas. [PAUSA 0,6s] Los afectados lo denunciaron a él, por supuestas ganancias con lo confiscado. [PAUSA 0,6s] Según Quiroz, con Castelfuerte la corrupción bajó, aunque poco y por un tiempo. [PAUSA 1,2s]
+En mil setecientos veinticuatro llegó el marqués de Castelfuerte, un militar estricto. [PAUSA 0,4s] Puso barcos a vigilar, confiscó contrabando y les dio a los denunciantes la tercera parte de lo confiscado. [PAUSA 0,5s] Metió preso al tesorero de la Casa de Moneda de Lima, un noble criollo, por irregularidades en el peso de las monedas. [PAUSA 0,6s] Los afectados lo denunciaron a él, por supuestas ganancias con lo confiscado. [PAUSA 0,6s] Según Quiroz, con Castelfuerte parece que la corrupción bajó, aunque poco y por un tiempo. [PAUSA 1,2s]
 
 Después volvió a subir. [PAUSA 0,4s] En mil setecientos cuarenta y cinco llegó el conde de Superunda: el virrey que gobernaba cuando Ulloa entró a Huancavelica. [PAUSA 0,5s] Tras el terremoto de mil setecientos cuarenta y seis, hubo sospechas de una corrupción extendida. [PAUSA 0,5s] Y según estudios recientes en archivos privados, su red mandaba a España fondos no oficiales. [PAUSA 0,4s] Los movía su mano derecha, Martín Sáenz de Tejada. [PAUSA 1,2s]
 
@@ -267,11 +267,11 @@ Pero a los que abusaban casi nunca los castigaron. [PAUSA 0,4s] Quiroz llama a l
 
 Algunos virreyes perdieron el cargo, pero el libro no registra que alguno recibiera en su residencia una pena por corrupción. [PAUSA 1s]
 
-Según Quiroz, Amat, el que acusó a Ulloa, se vio envuelto en múltiples corruptelas. [PAUSA 0,4s] Los cargos contra él iban del fraude de alto vuelo a la apropiación de joyas y propiedades. [PAUSA 0,6s] **Mantuvo un amorío público con una actriz criolla, Micaela Villegas, a la que llamaba Perricholi. [PAUSA 0,4s] Según Quiroz, ella amasó una fortuna gracias a los favores del virrey. [PAUSA 0,6s] Su red la encabezaba su asesor legal, José Perfecto Salas, y Quiroz remite a un estudio sobre sus «escandalosos sobornos». [PAUSA 0,5s] Hay indicios de que Amat infló el número de soldados bajo su mando. [PAUSA 0,6s] Y él mismo admitió que en su gobierno hubo venalidad extendida entre los oidores y los oficiales del tesoro. [PAUSA 0,4s] La culpa, decía, era de la élite criolla y del entorno del virrey. [PAUSA 1s]**
+Según Quiroz, Amat, el que acusó a Ulloa, se vio envuelto en múltiples corruptelas. [PAUSA 0,4s] Los cargos contra él iban del fraude de alto vuelo a la apropiación de joyas y propiedades. [PAUSA 0,6s] **Mantuvo un amorío público con una actriz criolla, Micaela Villegas, a la que llamaba Perricholi. [PAUSA 0,4s] Según Quiroz, ella amasó una fortuna gracias a los favores del virrey. [PAUSA 0,6s] La red de Amat la encabezaba su asesor legal, José Perfecto Salas, y Quiroz remite a un estudio sobre sus «escandalosos sobornos». [PAUSA 0,5s] Hay indicios de que Amat infló el número de soldados bajo su mando. [PAUSA 0,6s] Y él mismo admitió que en su gobierno hubo venalidad extendida entre los oidores y los oficiales del tesoro. [PAUSA 0,4s] La culpa, decía, era de la élite criolla y del entorno del virrey. [PAUSA 1s]**
 
 Antes de irse, a Amat también le exigieron fiadores, por cien mil pesos, para responder a los juicios. [PAUSA 0,4s] Nobles y mercaderes de Lima lo demandaron por más de setecientos cincuenta mil. [PAUSA 0,5s] El juicio de residencia de Amat es uno de los más largos que se guardan en los archivos, y el libro no dice cómo terminó. [PAUSA 1s]
 
-**La residencia de Guirior muestra cómo se salía limpio. [PAUSA 0,4s] Su juez fue Fernando Márquez de la Plata. [PAUSA 0,4s] Areche se quejó de que era amigo cercano de los agentes del virrey saliente. [PAUSA 0,4s] Y, según Areche, con un proceso sesgado, ese juez concluyó que Guirior había sido un buen virrey. [PAUSA 0,5s] Guirior, por su parte, escribió que los súbditos más ricos del Perú eran los testigos de su «incorruptibilidad». [PAUSA 1,2s]**
+**La residencia de Guirior muestra de qué se quejaban los reformadores. [PAUSA 0,4s] Su juez fue Fernando Márquez de la Plata. [PAUSA 0,4s] Areche se quejó de que era amigo cercano de los agentes del virrey saliente. [PAUSA 0,4s] Y, según Areche, con un proceso sesgado, ese juez concluyó que Guirior había sido un buen virrey. [PAUSA 0,5s] Guirior, por su parte, escribió que los súbditos más ricos del Perú eran los testigos de su «incorruptibilidad». [PAUSA 1,2s]**
 
 Quiroz advierte que el historiador no es un juez: que no haya sentencias no quiere decir que no haya habido corrupción. [PAUSA 1s]
 
@@ -305,13 +305,13 @@ Entonces, ¿hasta dónde había llegado? [PAUSA 0,6s] Ulloa perdió, Túpac Amar
 
 ## ESC 9 — La cuenta de la colonia (ampliada)
 
-**Cambio:** el de la v6, más: «y la cuenta sube y baja con cada gobierno: el pico fue con Castelldosrius y Ladrón de Guevara».
+**Cambio:** el de la v6, más: «y la cuenta sube y baja: el pico fue en la década que siguió a Castelldosrius».
 
 **VO:** igual que la v6 hasta «No son dos resultados que se contradicen: son los mismos dos millones, medidos contra dos cosas de tamaño muy distinto. [PAUSA 2s]». Después, en lugar de «Las otras décadas del episodio se calculan igual, con las mismas dos medidas»:
 
-**Con las mismas medidas, la cuenta sube y baja. [PAUSA 0,5s] El pico fue la década de mil setecientos diez, la de Castelldosrius y Ladrón de Guevara: lo desviado equivalía a casi nueve de cada diez pesos del gasto. [PAUSA 1s] El punto más bajo fue la década de mil setecientos noventa, con las intendencias: menos de tres de cada diez. [PAUSA 1s]**
+**Con las mismas medidas, la cuenta sube y baja. [PAUSA 0,5s] El pico fue la década de mil setecientos diez, la que siguió a Castelldosrius: lo desviado equivalía a casi nueve de cada diez pesos del gasto. [PAUSA 0,5s] Según Quiroz, se juntaron la corrupción heredada del siglo diecisiete y una fuerte caída de la plata y de las rentas. [PAUSA 1s] El punto más bajo fue la década de mil setecientos noventa, con las intendencias: menos de tres de cada diez. [PAUSA 1s]**
 
-**Quiroz saca también la cuenta por gobierno. [PAUSA 0,4s] Los virreyes que más se enriquecieron con el cargo fueron tres: Castelldosrius, Amat y Pezuela. [PAUSA 0,6s] Y el gobierno que más costó en total fue el del conde del Villar: unos dos millones y medio de pesos al año. [PAUSA 0,5s] Ahí pesaba menos lo que se llevaba el virrey que lo que sacaban los demás funcionarios. [PAUSA 1,2s]**
+**Quiroz saca también la cuenta por gobierno. [PAUSA 0,4s] De los virreyes que compara, los que más se enriquecieron con el cargo fueron tres: Castelldosrius, Amat y Pezuela. [PAUSA 0,6s] Y de los gobiernos que compara, el que más costó en total fue el del conde del Villar: unos dos millones y medio de pesos al año. [PAUSA 0,5s] Ahí pesaba menos lo que se llevaba el virrey que lo que sacaban los demás funcionarios. [PAUSA 1,2s]**
 
 Entonces, según la cuenta de Quiroz, mientras Ulloa denunciaba el abuso, lo desviado en todo el virreinato equivalía a más de la mitad del gasto. [PAUSA 2s]
 
@@ -321,7 +321,7 @@ Entonces, según la cuenta de Quiroz, mientras Ulloa denunciaba el abuso, lo des
 
 | Frase | Q |
 |---|---|
-| Pico 1710-1719: 88 % del gasto («casi nueve de cada diez») | p. 123; p. 125, cuadro 1.2 |
+| Pico 1710-1719: 88 % del gasto («casi nueve de cada diez»); su explicación: «una mayor corrupción administrativa heredada del tardío siglo XVII, además de una marcada caída en la producción de plata y las reales rentas y gastos» | p. 123; p. 125, cuadro 1.2. La década fue de Ladrón de Guevara (1710-1716) y Santo Buono (1716-1720), no de Castelldosrius (murió en 1710): corregido tras el cotejo |
 | Piso 1790-1799: 28 % («menos de tres de cada diez»); época de las intendencias, Escobedo y Gil de Taboada | p. 123 («tuvo los costos más bajos de corrupción»); cuadro 1.2 |
 | Los tres que más se enriquecieron | p. 123 (frase que en la v6 estaba en la ESC 10) |
 | Villar: total 2,5 millones al año, el mayor del cuadro; columna I (premio) 0,1 y columna II (otras irregularidades de oficiales) 2,0 | p. 124, cuadro 1.1; p. 123 |
@@ -372,7 +372,7 @@ ESC 1   Dos marinos del rey escribieron que el abuso empezaba en los que debían
 ESC 1A  El virrey repartía cargos con su séquito; Villar y Mancera, acusados.
         → PERO el rey tenía cómo vigilarlo:
 ESC 1B  La residencia y la visita: las denuncias volvían al denunciado y la visita se cortó.
-        → Y la visita dejó de lado una cosa:
+        → Y el Consejo dejó de lado una cosa:
 ESC 2   El rey vendía los cargos; el que compraba también vendía.
         → POR ESO el que llegaba con un cargo venía a sacar de él:
 ESC 3   El primer virrey Borbón llega endeudado y cobra la cuarta parte del contrabando de los aliados franceses.
@@ -389,7 +389,7 @@ ESC 9   La cuenta, sus ciclos y su ranking por gobierno.
 ESC 10  Abascal tolera, Pezuela reparte; la república hereda.
 ```
 
-El «Y la visita dejó de lado una cosa» entre la 1B y la 2 es un «por eso» débil; se sostiene porque la 1B termina en el acomodo de favores y la 2 muestra su mecanismo más grande.
+El «Y el Consejo dejó de lado una cosa» entre la 1B y la 2 es un «por eso» débil; se sostiene porque la 1B termina en el acomodo de favores y la 2 muestra su mecanismo más grande.
 
 ---
 

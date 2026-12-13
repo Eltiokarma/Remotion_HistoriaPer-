@@ -681,8 +681,8 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Depende de: `e1-revision-v8-2026-12-05`
   - Prevista: — · Real: 2026-12-13 → …
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Pedido de Gerson del 2026-12-13: más casos de corrupción de virreyes con fuente y más contexto (cómo gobernaba España, por qué llegó Castelldosrius, reformas borbónicas); Laicacota mencionada sin centrarla; el video puede alargarse. Unas 1770 palabras de voz más: estimado (no medido) de 21:35 a unos 32-33 min. Sin voz ni imágenes nuevas hasta el visto bueno de Gerson.
-  - Evidencia: [005-la-plata-y-el-mercurio/guion-v7.md](historia/videos/005-la-plata-y-el-mercurio/guion-v7.md)
+  - Nota: Pedido de Gerson del 2026-12-13: más casos de corrupción de virreyes con fuente y más contexto (cómo gobernaba España, por qué llegó Castelldosrius, reformas borbónicas); Laicacota mencionada sin centrarla; el video puede alargarse. Unas 1770 palabras de voz más: estimado (no medido) de 21:35 a unos 32-33 min. Sin voz ni imágenes nuevas hasta el visto bueno de Gerson. Cotejo independiente (agente aparte, 114 filas): 1 alta (el pico de 1710-1719 no era «la década de Castelldosrius») y 10 medias, aplicadas; 36 bajas pendientes para el Escribano.
+  - Evidencia: [005-la-plata-y-el-mercurio/guion-v7.md](historia/videos/005-la-plata-y-el-mercurio/guion-v7.md) · [005-la-plata-y-el-mercurio/revision_manuscrito_v7.md](historia/videos/005-la-plata-y-el-mercurio/revision_manuscrito_v7.md)
 
 ### Episodio 0·3 · La deuda defraudada
 

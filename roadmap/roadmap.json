@@ -4006,7 +4006,8 @@
       },
       "bloqueo": null,
       "evidencia": [
-        "historia/videos/005-la-plata-y-el-mercurio/guion-v7.md"
+        "historia/videos/005-la-plata-y-el-mercurio/guion-v7.md",
+        "historia/videos/005-la-plata-y-el-mercurio/revision_manuscrito_v7.md"
       ],
       "tiempo": {
         "humano_min": null,
@@ -4014,7 +4015,7 @@
         "render_s": null,
         "maquina": "contenedor de la sesión"
       },
-      "nota": "Pedido de Gerson del 2026-12-13: más casos de corrupción de virreyes con fuente y más contexto (cómo gobernaba España, por qué llegó Castelldosrius, reformas borbónicas); Laicacota mencionada sin centrarla; el video puede alargarse. Unas 1770 palabras de voz más: estimado (no medido) de 21:35 a unos 32-33 min. Sin voz ni imágenes nuevas hasta el visto bueno de Gerson."
+      "nota": "Pedido de Gerson del 2026-12-13: más casos de corrupción de virreyes con fuente y más contexto (cómo gobernaba España, por qué llegó Castelldosrius, reformas borbónicas); Laicacota mencionada sin centrarla; el video puede alargarse. Unas 1770 palabras de voz más: estimado (no medido) de 21:35 a unos 32-33 min. Sin voz ni imágenes nuevas hasta el visto bueno de Gerson. Cotejo independiente (agente aparte, 114 filas): 1 alta (el pico de 1710-1719 no era «la década de Castelldosrius») y 10 medias, aplicadas; 36 bajas pendientes para el Escribano."
     },
     {
       "id": "e2-nivel-ep1",
