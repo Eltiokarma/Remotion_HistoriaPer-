@@ -391,4 +391,6 @@ respondía 429). El emblema se rasteriza con `diseno/emblema.js` y se vuelve med
 doble filete de tinta, leyenda en IM Fell). [VERIFICAR] si en 1974 la PUCP ya usaba la carabela en su emblema o solo el escudo
 heráldico; la fundación, 1917, sí es el dato conocido de la universidad. Gasto: nada.
 
-**s01, puente a la ventana (v21, 2026-12-13).** Gerson aprobó el clip en fal (720p, $0,40). Gasto del video ≈ $3,11 de $7.
+**s01, puente a la ventana (v21, 2026-12-13): DESCARTADO.** Gerson aprobó el clip en fal (720p, $0,40) y lo rechazó al verlo:
+cuadro a cuadro funde dos ciudades y le quita el color al amanecer («está peor»). Se volvió al video del estudio de v20 (fundido de
+1 s). El clip queda en R2 solo como registro; no se usa. Gasto del video ≈ $3,11 de $7 (los $0,40 ya se gastaron).

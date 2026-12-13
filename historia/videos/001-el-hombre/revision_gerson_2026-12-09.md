@@ -540,3 +540,10 @@ en el último cuadro del acercamiento y termina en el primero del amanecer: la c
 aclara. Va a 1,6× (2,5 s, de 19,0 a 21,6 s) para que el amanecer siga llegando con «celebra» (19,8 s). Queda a la vista: a mitad
 del puente el modelo funde las dos vistas de la ciudad unos 0,6 s (se ven dos Empire State tenues). El video del estudio pasa de
 25,2 a 28,6 s; sigue cubriendo hasta que la mesa de «Murió» entra. Render `out/prologo-costuras/v21-s01.mp4`.
+
+### v21 descartado (2026-12-13)
+
+Gerson, al verlo a 1–2 cuadros por segundo: «está terrible… se quitó el color del amanecer… ya no va a ir… los intentos no salen».
+Se volvió al video del estudio de v20 (`estudio-quiroz.mp4` con el fundido de 1 s; `DUR_ESTUDIO` 25,21). Lección: con dos vistas
+de la ciudad distintas, el modelo de video las funde en vez de mover la cámara; antes de pagar un clip entre dos cuadros clave
+muy distintos, probar primero un parche con imágenes (un cuadro intermedio pintado y un movimiento de cámara de la Mesa).
