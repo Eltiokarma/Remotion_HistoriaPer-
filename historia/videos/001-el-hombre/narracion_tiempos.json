@@ -401,114 +401,108 @@
   ]
  },
  "s07": {
-  "duracion": 99.77,
+  "duracion": 96.93,
   "frases": [
    {
-    "texto": "Después del guano vinieron otros escándalos.",
-    "desde": 0.3,
-    "hasta": 2.76,
-    "cubre": 1.0
-   },
-   {
-    "texto": "En el prefacio de su último libro escribió lo que fue viendo: en el Perú, la corrupción no era esporádica, sino sistémica.",
-    "desde": 3.26,
-    "hasta": 10.28,
-    "cubre": 1.0
-   },
-   {
-    "texto": "La mayoría de los estudiosos pensaba otra cosa: que era anecdótica, y hasta útil en cierta medida.",
-    "desde": 11.78,
-    "hasta": 17.38,
-    "cubre": 1.0
-   },
-   {
     "texto": "En mil novecientos noventa y cinco leyó estudios nuevos sobre el daño que la corrupción le hace al crecimiento.",
-    "desde": 18.38,
-    "hasta": 23.72,
+    "desde": 0.3,
+    "hasta": 5.64,
     "cubre": 1.0
    },
    {
     "texto": "En el año dos mil publicó un ensayo con una pregunta en el título: ¿es factible su estudio?",
-    "desde": 24.92,
-    "hasta": 29.92,
+    "desde": 6.84,
+    "hasta": 11.84,
     "cubre": 1.0
    },
    {
     "texto": "Apareció en un libro de homenaje a Félix Denegri Luna, el mismo que le había señalado el siglo diecinueve.",
-    "desde": 30.34,
-    "hasta": 35.24,
+    "desde": 12.26,
+    "hasta": 17.16,
     "cubre": 0.8947368421052632
    },
    {
     "texto": "Ese mismo año cayó el régimen de Fujimori y Montesinos, y dejó abundantes pruebas.",
-    "desde": 36.24,
-    "hasta": 40.94,
+    "desde": 18.16,
+    "hasta": 22.86,
     "cubre": 1.0
    },
    {
     "texto": "Con todo ese material calculó la corrupción del Perú década por década, desde la colonia hasta el año dos mil.",
-    "desde": 42.44,
-    "hasta": 48.3,
+    "desde": 24.36,
+    "hasta": 30.22,
     "cubre": 1.0
    },
    {
     "texto": "Halló épocas de corrupción moderada, alta y muy alta.",
-    "desde": 49.3,
-    "hasta": 52.9,
+    "desde": 31.22,
+    "hasta": 34.82,
     "cubre": 1.0
    },
    {
     "texto": "Ninguna de corrupción baja.",
-    "desde": 53.9,
-    "hasta": 55.3,
+    "desde": 35.82,
+    "hasta": 37.22,
     "cubre": 1.0
    },
    {
     "texto": "Ni una, en toda la historia que estudió.",
-    "desde": 57.74,
-    "hasta": 60.26,
+    "desde": 39.66,
+    "hasta": 42.18,
     "cubre": 1.0
    },
    {
     "texto": "En esa cuenta también aparece el régimen contra el que militó de estudiante.",
-    "desde": 61.76,
-    "hasta": 65.24,
+    "desde": 43.68,
+    "hasta": 47.16,
     "cubre": 1.0
    },
    {
     "texto": "Décadas después, lo midió con la misma vara que a los demás.",
-    "desde": 66.24,
-    "hasta": 69.38,
+    "desde": 48.16,
+    "hasta": 51.3,
     "cubre": 1.0
    },
    {
     "texto": "Lo consideró el más corrupto entre los gobiernos de los años sesenta a los ochenta.",
-    "desde": 69.86,
-    "hasta": 73.98,
+    "desde": 51.78,
+    "hasta": 55.9,
     "cubre": 1.0
    },
    {
     "texto": "Y no está solo: los niveles más altos coinciden con los gobiernos más autoritarios, del virreinato tardío al gobierno de Fujimori.",
-    "desde": 75.18,
-    "hasta": 82.52,
+    "desde": 57.1,
+    "hasta": 64.44,
     "cubre": 1.0
    },
    {
     "texto": "Él mismo presentó esas cifras como estimados preliminares, sujetos a revisión.",
-    "desde": 83.72,
-    "hasta": 87.9,
+    "desde": 65.64,
+    "hasta": 69.82,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En el prefacio de su último libro escribió lo que fue viendo: en el Perú, la corrupción no era esporádica, sino sistémica.",
+    "desde": 71.02,
+    "hasta": 78.04,
+    "cubre": 1.0
+   },
+   {
+    "texto": "La mayoría de los estudiosos pensaba otra cosa: que era anecdótica, y hasta útil en cierta medida.",
+    "desde": 79.54,
+    "hasta": 85.14,
     "cubre": 1.0
    },
    {
     "texto": "Entonces, la pregunta de mil novecientos setenta y cuatro ya tenía respuesta.",
-    "desde": 89.1,
-    "hasta": 93.54,
+    "desde": 86.26,
+    "hasta": 90.7,
     "cubre": 1.0
    },
    {
     "texto": "Los gobiernos cambiaban y la corrupción subía o retrocedía, pero nunca llegó a niveles bajos.",
-    "desde": 94.0,
-    "hasta": 99.44,
+    "desde": 91.16,
+    "hasta": 96.6,
     "cubre": 1.0
    }
   ]

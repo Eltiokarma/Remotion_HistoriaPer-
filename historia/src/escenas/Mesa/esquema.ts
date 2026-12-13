@@ -228,6 +228,10 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
     residuos: z.number().optional(),
     pendiente: z.number().default(0.55),
     ruido: z.number().default(0.16),
+    /** Ejes con nombre (Gerson, 2026-12-13: «no tiene ningún eje y no explica nada»): rótulo de cada eje, con flecha y marcas. */
+    ejes: z.object({ x: z.string(), y: z.string(), marcas: z.number().int().min(0).default(5) }).optional(),
+    /** Hoja cuadriculada (caja): lado del cuadrito en px; las líneas son de tinta muy clara. */
+    cuadricula: z.number().positive().optional(),
     /** Partículas (lo que flota en el agua): `n` puntos que corren a `vel` px/s dentro de w × h, con una estela de largo `estela` segundos. */
     estela: z.number().default(0),
     /** Aves: velocidad media (px/s, negativa vuela a la izquierda), tamaño y semilla; el área es x, y, w, h. */

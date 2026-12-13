@@ -129,6 +129,12 @@ export const esquemaEscena = z.object({
     props: z.record(z.string(), z.unknown()),
     /** Qué cuenta este tramo (para la escaleta). */
     nota: z.string().optional(),
+    /**
+     * El tramo retoma un tramo anterior del mismo componente que se interrumpió (Prólogo s07, 2026-12-13: la cuenta vuelve
+     * después del prefacio): sus beats pueden caer antes de `desde_s` y el componente los recibe sin recortar a 0, así que lo ya
+     * animado aparece terminado en vez de volver a empezar.
+     */
+    retoma: z.boolean().optional(),
   })).optional(),
 });
 

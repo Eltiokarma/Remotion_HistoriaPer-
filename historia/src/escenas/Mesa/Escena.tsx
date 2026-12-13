@@ -265,7 +265,8 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
   // una franja con su propio mundo: los hijos no se salen de la caja (la etiqueta, sí)
   const adentro = c.recorta ? <div style={{ position: 'absolute', inset: 0, overflow: 'hidden', borderRadius: 'inherit' }}>{hijos}</div> : hijos;
   if (c.tipo === 'velo' || c.tipo === 'caja') {
-    return <div style={{ ...base, ...(c.tipo === 'velo' ? { width: c.w > 1920 ? c.w : 1920 * 1.2, height: 1080 * 1.2 } : { height: c.h ?? 200, borderRadius: 4 }), background: colorDe(c.color, pal) }}>{adentro}{etiqueta}</div>;
+    return <div style={{ ...base, ...(c.tipo === 'velo' ? { width: c.w > 1920 ? c.w : 1920 * 1.2, height: 1080 * 1.2 } : { height: c.h ?? 200, borderRadius: 4 }), background: colorDe(c.color, pal),
+      ...(c.tipo === 'caja' && c.cuadricula ? { backgroundImage: `linear-gradient(rgba(70,110,140,.22) 2px, transparent 2px), linear-gradient(90deg, rgba(70,110,140,.22) 2px, transparent 2px)`, backgroundSize: `${c.cuadricula}px ${c.cuadricula}px`, backgroundPosition: 'center' } : {}) }}>{adentro}{etiqueta}</div>;
   }
   if (c.tipo === 'video') {
     // el clip arranca en su `en` y se repite cada `bucle` segundos (el archivo ya viene cerrado en bucle, sin salto)
@@ -555,8 +556,23 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
     return (
       <div style={{ ...base, width: W, height: H }}>
         <svg width={W} height={H} style={{ overflow: 'visible', display: 'block' }}>
-          <line x1={0} y1={H} x2={W} y2={H} stroke={tinta} strokeOpacity={0.55} strokeWidth={2} />
-          <line x1={0} y1={H} x2={0} y2={0} stroke={tinta} strokeOpacity={0.55} strokeWidth={2} />
+          <line x1={0} y1={H} x2={W + (c.ejes ? 10 : 0)} y2={H} stroke={tinta} strokeOpacity={c.ejes ? 0.85 : 0.55} strokeWidth={c.ejes ? 3 : 2} />
+          <line x1={0} y1={H} x2={0} y2={c.ejes ? -10 : 0} stroke={tinta} strokeOpacity={c.ejes ? 0.85 : 0.55} strokeWidth={c.ejes ? 3 : 2} />
+          {c.ejes ? (
+            <g fill={tinta} stroke="none" style={{ fontFamily: fuente.mono, fontSize: 24, letterSpacing: '0.06em' }}>
+              {/* flechas al final de cada eje y marcas parejas: se lee qué se mide en cada dirección */}
+              <path d={`M ${W + 18} ${H} l -16 -8 v 16 z`} />
+              <path d={`M 0 -18 l -8 16 h 16 z`} />
+              {Array.from({ length: c.ejes.marcas }, (_, i) => (i + 1) / (c.ejes!.marcas + 1)).map((f: number, i: number) => (
+                <g key={`m${i}`}>
+                  <line x1={f * W} y1={H} x2={f * W} y2={H + 10} stroke={tinta} strokeOpacity={0.55} strokeWidth={2} />
+                  <line x1={0} y1={H - f * H} x2={-10} y2={H - f * H} stroke={tinta} strokeOpacity={0.55} strokeWidth={2} />
+                </g>
+              ))}
+              <text x={W} y={H + 46} textAnchor="end">{c.ejes.x}</text>
+              <text x={0} y={-34} textAnchor="start">{c.ejes.y}</text>
+            </g>
+          ) : null}
           {kres > 0 ? pts.map((p, i) => <line key={`r${i}`} x1={X(p.u)} y1={Y(p.v)} x2={X(p.u)} y2={Y(linea(p.u))} stroke={colorDe('ocre', pal)} strokeWidth={2} strokeDasharray="5 5" opacity={kres} />) : null}
           {pts.map((p, i) => {
             const k = tramo(t, c.en + (i / c.n) * c.dura, 0.35, 'tenso');

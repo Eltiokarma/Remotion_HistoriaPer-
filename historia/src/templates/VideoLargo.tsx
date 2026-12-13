@@ -35,8 +35,8 @@ const EscenaFaltante: React.FC<{ nombre: string; color: string }> = ({ nombre, c
 const Imagen: React.FC<{ escena: EscenaResuelta; video: VideoData }> = ({ escena: e, video }) => {
   const fps = video.fps;
   const partes = [
-    { desde: 0, componente: e.componente, props: e.props, beats: e.beats },
-    ...(e.tramos ?? []).map((tr) => ({ desde: Math.round(tr.desde_s * fps), componente: tr.componente, props: tr.props, beats: tr.beats })),
+    { desde: 0, componente: e.componente, props: e.props, beats: e.beats, retoma: false },
+    ...(e.tramos ?? []).map((tr) => ({ desde: Math.round(tr.desde_s * fps), componente: tr.componente, props: tr.props, beats: tr.beats, retoma: tr.retoma ?? false })),
   ];
   const rotulos = (e.props as { rotulos?: Rotulo[] }).rotulos ?? [];
   return (
@@ -45,7 +45,7 @@ const Imagen: React.FC<{ escena: EscenaResuelta; video: VideoData }> = ({ escena
         const Comp = COMPONENTES[p.componente as keyof typeof COMPONENTES];
         const hasta = i + 1 < partes.length ? partes[i + 1].desde : e.frames;
         const s0 = p.desde / fps;
-        const beats = i === 0 ? p.beats : Object.fromEntries(Object.entries(p.beats).map(([n, v]) => [n, Math.max(0, v - s0)]));
+        const beats = i === 0 ? p.beats : Object.fromEntries(Object.entries(p.beats).map(([n, v]) => [n, p.retoma ? v - s0 : Math.max(0, v - s0)]));
         const sub: EscenaResuelta = i === 0 ? e : { ...e, id: `${e.id}t${i}`, componente: p.componente, beats, props: p.props, frames: hasta - p.desde };
         return (
           <Sequence key={i} from={p.desde} durationInFrames={Math.max(1, hasta - p.desde)} name={i === 0 ? p.componente : `tramo ${i} · ${p.componente}`}>

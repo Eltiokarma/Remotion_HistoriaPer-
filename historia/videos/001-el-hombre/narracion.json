@@ -12,7 +12,7 @@
  "nota_respiro": "v4 encadena los párrafos (las pausas de 1 a 1,2 s salían de ~0,45 s): desde 1 s se garantizan con el aire de la toma, para que cada párrafo tenga su corte al editar.",
  "cortes": {
   "s07": {
-   "9": 2.0
+   "6": 2.0
   }
  },
  "frases": {
@@ -276,18 +276,6 @@
   ],
   "s07": [
    [
-    "[calm] [serious] Después del guano vinieron otros escándalos.",
-    0.5
-   ],
-   [
-    "[calm] [serious] En el prefacio de su último libro escribió lo que fue viendo: en el Perú, la corrupción no era esporádica, sino sistémica.",
-    1.5
-   ],
-   [
-    "[calm] [serious] La mayoría de los estudiosos pensaba otra cosa: que era anecdótica, y hasta útil en cierta medida.",
-    1.0
-   ],
-   [
     "[calm] [serious] En mil novecientos noventa y cinco leyó estudios nuevos sobre el daño que la corrupción le hace al crecimiento.",
     1.2
    ],
@@ -337,6 +325,14 @@
    ],
    [
     "[calm] [serious] Él mismo presentó esas cifras como estimados preliminares, sujetos a revisión.",
+    1.2
+   ],
+   [
+    "[calm] [serious] En el prefacio de su último libro escribió lo que fue viendo: en el Perú, la corrupción no era esporádica, sino sistémica.",
+    1.5
+   ],
+   [
+    "[calm] [serious] La mayoría de los estudiosos pensaba otra cosa: que era anecdótica, y hasta útil en cierta medida.",
     1.2
    ],
    [

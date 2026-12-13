@@ -25,7 +25,7 @@ EMOCION = {
     "s04": [B, B, B, B, B, B, B, B, B, S, S],
     "s05": [B, B, B, B, S, S, S, S],
     "s06": [B, B, B, B, B, B, B, B, B, B, B, B, B],
-    "s07": [S, S, S, S, S, S, S, S, S, Q, Q, S, S, S, S, S, S, Q],
+    "s07": [S, S, S, S, S, S, Q, Q, S, S, S, S, S, S, S, S, Q],  # 2026-12-13: sin «Después del guano…», el prefacio tras la cuenta
     "s08": [S, B, B, B, B, B, B, Q, Q, B],  # sin las cinco preguntas (Gerson, 2026-12-08)
     "s09": [B, B, B, Q, Q],
     "s10": [B],
@@ -33,7 +33,7 @@ EMOCION = {
 
 # Tomas aparte, donde el guion pide una pausa larga: la muerte (s01, 6 s sobre negro) y el silencio de
 # «Ninguna de corrupción baja» (s07). {frase después de la cual se corta: aire en s}
-CORTES = {"s07": {"9": 2.0}}  # el silencio de 6 s tras la muerte se quitó (Gerson, 29 nov. 2026): queda una pausa de 1,4 s
+CORTES = {"s07": {"6": 2.0}}  # el silencio de 6 s tras la muerte se quitó (Gerson, 29 nov. 2026): queda una pausa de 1,4 s
 
 
 def frases_del_guion():

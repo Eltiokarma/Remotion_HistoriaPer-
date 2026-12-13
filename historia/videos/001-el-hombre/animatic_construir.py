@@ -594,11 +594,15 @@ g6c = [mesa(),
        txt(["CONTAR,", "Y CONTRASTAR CADA CIFRA", "CON LOS DOCUMENTOS"], 960, 220, 1200, W(s, 12, "contar") - max_en, 40, "papel", "libro")]
 T6 = lambda i, w=None: round(W(s, i, w) - reg, 2)
 g6r = [mesa(),
-       {"tipo": "caja", "x": 960, "y": 560, "w": 1400, "h": 820, "color": "#e9dfc8", "en": 0.1, "entra": "abajo", "dura": 0.7, "peso": "pesado", "sombra": True, "hijos": [
+       # Gerson (2026-12-13): «al menos tiene que ser una hoja cuadriculada… ahora no tiene ningún eje y no explica nada… no se
+       # entiende». Hoja cuadriculada, ejes con nombre (años → deuda, el ejemplo que él propuso) y el sello EJEMPLO: los puntos son
+       # inventados para enseñar la herramienta, no datos de Quiroz, y así lo dice la hoja.
+       {"tipo": "caja", "x": 960, "y": 560, "w": 1400, "h": 820, "color": "#e9dfc8", "cuadricula": 40, "en": 0.1, "entra": "abajo", "dura": 0.7, "peso": "pesado", "sombra": True, "hijos": [
            txt("REGRESIÓN", 280, 80, 360, T6(5, "regresión"), 40, "tinta", "imprenta", alinea="izquierda"),
-           {"tipo": "dispersion", "x": 700, "y": 470, "w": 1080, "h": 560, "n": 30, "semilla": 11, "en": T6(6, "puntos"), "dura": 2.4,
-            "recta": T6(8, "traza"), "residuos": T6(9, "tendencia")},
-           txt("CADA PUNTO, UN DATO", 1050, 80, 560, T6(6, "cada"), 30, "rojo", "mono", sale=T6(7)),
+           txt("EJEMPLO", 280, 128, 360, T6(5, "regresión") + 0.3, 22, "#6b4a2e", "mono", alinea="izquierda"),
+           {"tipo": "dispersion", "x": 700, "y": 470, "w": 1040, "h": 500, "n": 30, "semilla": 11, "en": T6(6, "puntos"), "dura": 2.4,
+            "recta": T6(8, "traza"), "residuos": T6(9, "tendencia"), "ejes": {"x": "AÑOS", "y": "DEUDA", "marcas": 6}},
+           txt("CADA PUNTO: LA DEUDA DE UN AÑO", 1050, 80, 620, T6(6, "cada"), 30, "rojo", "mono", sale=T6(7)),
            txt("A SIMPLE VISTA: RUIDO", 1050, 80, 560, T6(7), 30, "rojo", "mono", sale=T6(8)),
            txt("LA RECTA QUE MEJOR PASA", 1050, 80, 560, T6(8), 30, "rojo", "mono", sale=T6(9)),
            txt("LA TENDENCIA Y SU FUERZA", 1050, 80, 560, T6(9, "tendencia"), 30, "rojo", "mono")]}]
@@ -606,34 +610,48 @@ s06_reg = {"capas": g6r, "sfx": [{"en": 0.5, "nombre": "hoja", "volumen": 0.35},
 s06_fin = {"capas": g6c, "sfx": [{"en": 0.4, "nombre": "carpeta", "volumen": 0.3}, {"en": 0.7, "nombre": "carpeta", "volumen": 0.25}],
            "rotulos": [rot(0.3, "cita", "«la máxima autoridad en la historia financiera peruana»", 110, 880, pie="M. CUETO, PRÓLOGO", hasta=W(s, 11) - max_en - 0.2)]}
 
-# ───────── s07 · los escándalos, el prefacio, 1995, el ensayo de 2000, la caída; la cuenta (tramo de datos) ─────────
+# ───────── s07 · 1995, el ensayo de 2000, la caída; la cuenta (tramo de datos); el prefacio; «Entonces» ─────────
+# Gerson (2026-12-13): «Después del guano vinieron otros escándalos» se quita y el prefacio («no esporádica, sino sistémica»;
+# «la mayoría pensaba otra cosa») va después de la cuenta, tras «estimados preliminares, sujetos a revisión» y antes de «Entonces,
+# la pregunta de 1974…»: en su lugar de antes no cuadraba en el tiempo y se sentía desconectado. Es la misma toma de ElevenLabs,
+# cortada en sus silencios y reordenada (voz/s07.mp3): las frases 3–15 de antes son ahora 0–12; el prefacio, 13–14.
 s = "s07"
-ens, cai = W(s, 4, "dos mil"), W(s, 6, "cayó")
-cta = 42.29
-ETI7 = 840  # las etiquetas de periódicos y libro arrancan a la misma altura (arbitraje cambio 27)
+ens, cai = W(s, 1, "dos mil"), W(s, 3, "cayó")
+cta = round(W(s, 4) - 0.15, 2)  # la cuenta entra con «Con todo ese material»
+PREF = round(V.FIN(s, 12) + 0.6, 2)  # el prefacio: en la pausa que sigue a «sujetos a revisión»
+VUELVE = round(W(s, 15) - 0.1, 2)  # «Entonces»: vuelve la cuenta, ya dibujada, y se abre con su capa
+# los beats de la cuenta, que estaban cuadrados a mano sobre la toma de antes: corridos lo mismo que su frase (−18,08 s; «Entonces»,
+# −2,84 s)
+CUENTA_ANTES = {"niveles": 42.59, "moderada": 50.56, "alta": 51.56, "muy_alta": 52.34, "vacia": 53.9, "baja": 55.8, "ni": 57.76, "volante": 63.1,
+                "vara": 68.04, "corchete": 72.96, "picos": 76.42, "nota": 85.98}
+CUENTA_BEATS = {k: round(v - 18.08, 2) for k, v in CUENTA_ANTES.items()}
+CUENTA_BEATS["capa"] = round(W(s, 15) + 0.02, 2)
+# 1995: los estudios nuevos, solos y al centro (esquema A); el año va al riel y el dato a la etiqueta
 g7a = [mesa(),
-       img(H + "obj-periodicos.png", 640, 560, 560, 0.2, etiqueta=eti("OTROS ESCÁNDALOS", 0.6, margen=ETI7 - round(560 + 560 * 0.747 / 2))),
-       libro("historia", 1280, 560, 360, W(s, 1, "prefacio"), ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], "PREFACIO", entra="der",
-           etiqueta=eti("NO ESPORÁDICA: SISTÉMICA", W(s, 1, "sistémica") + 0.1, margen=ETI7 - round(560 + 360 * 4 / 3 / 2))),
-       ]
+       img(H + "obj-periodicos.png", 960, 540, 560, 0.2,
+           etiqueta=eti(["ESTUDIOS NUEVOS · 1995", "LA CORRUPCIÓN DAÑA EL CRECIMIENTO"], W(s, 0, "cinco") + 0.3))]
+s07_main = {"capas": g7a, "sfx": [{"en": 0.3, "nombre": "carpeta", "volumen": 0.3}],
+            # la cita del prefacio vive en la capa de rótulos de la escena (segundos de la escena): entra con «SISTÉMICA», junto con la etiqueta del libro,
+            # antes de «La mayoría…», para que dure lo que pide su lectura (8,5 s a 17 c/s)
+            "rotulos": [rot(W(s, 13, "sistémica") + 0.15, "cita", "«…la mayoría de estudiosos consideraba anecdótico, intratable por lo espinoso y hasta de cierta utilidad práctica»", 960, 150, alinea="centro", pie="A. W. QUIROZ, PREFACIO, P. 31", ancho=1400, hasta=VUELVE - 0.15)]}
+s07_main["riel"] = riel(1995, en=W(s, 0, "cinco") + 0.2, marcas=[(1995, "1995", W(s, 0, "cinco") + 0.2, None)])
 # 5:14–5:30 (Gerson, 2026-12-12: «quitar el fondo de biblioteca; madera y timeline»): la mesa de madera de las otras escenas y el
 # riel arriba, que lleva de 1995 a 2000
 g7b = [mesa(),
        libro("homenaje", 700, 600, 360, 0.2, ["¿ES FACTIBLE", "SU ESTUDIO?"], "ENSAYO · 2000",
-           etiqueta=eti(["ENSAYO · 2000", "HOMENAJE A FÉLIX DENEGRI LUNA"], W(s, 5, "homenaje") - ens)),
+           etiqueta=eti(["ENSAYO · 2000", "HOMENAJE A FÉLIX DENEGRI LUNA"], W(s, 2, "homenaje") - ens)),
        img(H + "obj-vhs.png", 1350, 640, 460, cai - ens, entra="cae", etiqueta=eti(["CAE EL RÉGIMEN · NOV. DE 2000", "ABUNDANTES PRUEBAS"], cai - ens + 0.4))]
-s07_main = {"capas": g7a, "sfx": [{"en": 0.3, "nombre": "carpeta", "volumen": 0.3}, {"en": W(s, 1, "prefacio") + 0.3, "nombre": "golpe", "volumen": 0.25}],
-            "rotulos": [rot(W(s, 2) - 0.55, "cita", "«…la mayoría de estudiosos consideraba anecdótico, intratable por lo espinoso y hasta de cierta utilidad práctica»", 960, 150, alinea="centro", pie="A. W. QUIROZ, PREFACIO, P. 31", ancho=1400, hasta=W(s, 3, "cinco") + 0.1),  # 8,6 s: lo que pide su lectura (17 c/s)
-                        ]}
-# el año va al riel y el dato a un cartel bajo los objetos (Gerson: «timeline y carteles en vez del texto tipeado abajo a la
-# izquierda»). El riel entra cuando sale la cita, que ocupa la franja de arriba
-s07_main["capas"].append(txt("ESTUDIOS NUEVOS: LA CORRUPCIÓN DAÑA EL CRECIMIENTO", 960, 960, 1300, W(s, 3, "cinco") + 0.3, 28, "papel", "mono", respaldo=True, sale=ens - 0.2))
-s07_main["riel"] = riel(1995, en=W(s, 3, "cinco") + 0.2, marcas=[(1995, "1995", W(s, 3, "cinco") + 0.2, None)])
 s07_b = {"capas": g7b, "sfx": [{"en": cai - ens + 0.35, "nombre": "golpe", "volumen": 0.25}],
          "rotulos": []}
-s07_b["capas"].append(txt(["ALBERTO FUJIMORI, PRESIDENTE", "VLADIMIRO MONTESINOS, ASESOR"], 1350, 330, 760, W(s, 6, "fujimori") - ens, 28, "papel", "mono", respaldo=True, sale=cta - ens - 0.1))
+s07_b["capas"].append(txt(["ALBERTO FUJIMORI, PRESIDENTE", "VLADIMIRO MONTESINOS, ASESOR"], 1350, 330, 760, W(s, 3, "fujimori") - ens, 28, "papel", "mono", respaldo=True, sale=cta - ens - 0.1))
 # el tramo empieza en ens − 0,3: «dos mil» cae a los 0,3 s; el cursor sigue donde lo dejó la escena anterior (1995)
 s07_b["riel"] = riel(1995, mueve=[(0.3, 1.2, 2000)], marcas=[(1995, "1995", -1, None), (2000, "2000", 1.0, None)])
+# el prefacio, sobre la mesa: el libro solo, al centro, bajo la cita (esquema A). Segundos contados desde PREF
+g7p = [mesa(),
+       libro("historia", 960, 640, 330, W(s, 13, "prefacio") - PREF, ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], "PREFACIO", entra="der",
+             etiqueta=eti("NO ESPORÁDICA: SISTÉMICA", W(s, 13, "sistémica") + 0.1 - PREF))]
+s07_pref = {"capas": g7p, "sfx": [{"en": W(s, 13, "prefacio") - PREF + 0.3, "nombre": "carpeta", "volumen": 0.3},
+                                  {"en": W(s, 13, "sistémica") - PREF + 0.1, "nombre": "golpe", "volumen": 0.25}], "rotulos": []}
 
 # ───────── s08 · la serie: la pregunta, los tramos por botín, los denunciantes, las cinco preguntas ─────────
 s = "s08"
@@ -855,11 +873,11 @@ def a_carteles(props):
     props["rotulos"] = quedan
 
 
-for p_ in (s00, s01, s02, s03, s04, s05, s06_main, s06_reg, s06_fin, s07_main, s07_b, s08, s09):
+for p_ in (s00, s01, s02, s03, s04, s05, s06_main, s06_reg, s06_fin, s07_main, s07_b, s07_pref, s08, s09):
     a_carteles(p_)
 
 AJ_G3 = {"brillo": 1.0, "contraste": 0.97, "saturacion": 0.86, "tono": -4, "sepia": 0.14}
-for p_ in (s00, s01, s02, s03, s04, s05, s06_main, s06_reg, s06_fin, s07_main, s07_b, s08, s09):
+for p_ in (s00, s01, s02, s03, s04, s05, s06_main, s06_reg, s06_fin, s07_main, s07_b, s07_pref, s08, s09):
     ajustar_fuentes(p_["capas"], G3, AJ_G3)
 
 # ───────── armado: se reemplaza la imagen de cada escena, se conserva lo demás ─────────
@@ -909,7 +927,12 @@ e["tramos"] = [{"desde_s": reg, "componente": "Mesa", "beats": {}, "props": dict
 e = esc["s07"]
 cuenta = [t for t in e.get("tramos", []) if t["componente"] == "LaCuenta"][0]
 e["componente"], e["props"] = "Mesa", dict(s07_main, fondo="#1c1b19")
-e["tramos"] = [{"desde_s": ens - 0.3, "componente": "Mesa", "beats": {}, "props": dict(s07_b, fondo="#1c1b19"), "nota": "el ensayo de 2000 y la caída del régimen"}, cuenta]
+cuenta = dict(cuenta, desde_s=cta, beats=CUENTA_BEATS)
+e["tramos"] = [{"desde_s": ens - 0.3, "componente": "Mesa", "beats": {}, "props": dict(s07_b, fondo="#1c1b19"), "nota": "el ensayo de 2000 y la caída del régimen"}, cuenta,
+               {"desde_s": PREF, "componente": "Mesa", "beats": {}, "props": dict(s07_pref, fondo="#1c1b19"), "nota": "el prefacio, después de la cuenta (Gerson, 2026-12-13)"},
+               dict(cuenta, desde_s=VUELVE, retoma=True, nota="vuelve la cuenta ya dibujada: «Entonces»")]
+# el silencio deliberado tras «Ninguna de corrupción baja» (frase 6 de la toma reordenada)
+e["beats"] = {"sil_desde": round(V.FIN("s07", 6) + 0.15, 2), "sil_hasta": round(W("s07", 7) - 0.1, 2)}
 
 viejo["excepciones"] = [x for x in viejo.get("excepciones", []) if not (x["regla"] == "texto-repite-voz" and x.get("escenas") == ["s08"])]
 viejo["excepciones"] += [

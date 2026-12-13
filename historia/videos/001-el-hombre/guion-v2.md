@@ -294,15 +294,18 @@ Es el pico del episodio. Responde la pregunta de la ESC 3 y trae el giro.
 **Cambio:** de «¿el país cambia o repite?» a «cambiaron los gobiernos y la corrupción nunca fue baja, y el régimen contra el que militó salió el más corrupto de su periodo».
 
 **VO:**
-Después del guano vinieron otros escándalos. [PAUSA 0,5s] En el prefacio de su último libro escribió lo que fue viendo: en el Perú, la corrupción no era esporádica, sino sistémica. [PAUSA 1,5s] La mayoría de los estudiosos pensaba otra cosa: que era anecdótica, y hasta útil en cierta medida. [PAUSA 1s]
-
+<!-- 2026-12-13, Gerson: «Después del guano…» se quita y el prefacio va tras la cuenta (misma toma, reordenada) -->
 En mil novecientos noventa y cinco leyó estudios nuevos sobre el daño que la corrupción le hace al crecimiento. [PAUSA 1,2s] En el año dos mil publicó un ensayo con una pregunta en el título: ¿es factible su estudio? [PAUSA 0,5s] Apareció en un libro de homenaje a Félix Denegri Luna, el mismo que le había señalado el siglo diecinueve. [PAUSA 1s] Ese mismo año cayó el régimen de Fujimori y Montesinos, y dejó abundantes pruebas. [PAUSA 1,5s]
 
 Con todo ese material calculó la corrupción del Perú década por década, desde la colonia hasta el año dos mil. [PAUSA 1s] Halló épocas de corrupción moderada, alta y muy alta. [PAUSA 1s] Ninguna de corrupción baja. [SILENCIO 2s] Ni una, en toda la historia que estudió. [PAUSA 1,5s]
 
 En esa cuenta también aparece el régimen contra el que militó de estudiante. [PAUSA 1s] Décadas después, lo midió con la misma vara que a los demás. [PAUSA 0,6s] Lo consideró el más corrupto entre los gobiernos de los años sesenta a los ochenta. [PAUSA 1,2s] Y no está solo: los niveles más altos coinciden con los gobiernos más autoritarios, del virreinato tardío al gobierno de Fujimori. [PAUSA 1,2s]
 
-Él mismo presentó esas cifras como estimados preliminares, sujetos a revisión. [PAUSA 1,2s] Entonces, la pregunta de mil novecientos setenta y cuatro ya tenía respuesta. [PAUSA 0,6s] Los gobiernos cambiaban y la corrupción subía o retrocedía, pero nunca llegó a niveles bajos. [PAUSA 2s]
+Él mismo presentó esas cifras como estimados preliminares, sujetos a revisión. [PAUSA 1,2s]
+
+En el prefacio de su último libro escribió lo que fue viendo: en el Perú, la corrupción no era esporádica, sino sistémica. [PAUSA 1,5s] La mayoría de los estudiosos pensaba otra cosa: que era anecdótica, y hasta útil en cierta medida. [PAUSA 1,2s]
+
+Entonces, la pregunta de mil novecientos setenta y cuatro ya tenía respuesta. [PAUSA 0,6s] Los gobiernos cambiaban y la corrupción subía o retrocedía, pero nunca llegó a niveles bajos. [PAUSA 2s]
 
 **Imagen:** piezas que ya existen en el 000 (s06 y s08), puestas en otro orden.
 - «escribió en el prefacio»: las pruebas de imprenta de la ESC 1 vuelven un instante, abiertas en el prefacio. La frase textual se subraya en rojo: «en el Perú, la corrupción no era algo esporádico sino, más bien, un elemento sistémico, enraizado en estructuras centrales de la sociedad» (p. 31).

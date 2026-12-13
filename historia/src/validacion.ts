@@ -66,7 +66,7 @@ export function validarVideo(datos: unknown, soloEscena?: string): { video: Vide
         errores.push(...describir(`${nombre} · props.`, p.error.issues));
         return tr;
       }
-      for (const [b, v] of Object.entries(tr.beats)) if (v < tr.desde_s) errores.push(`${nombre}: el beat "${b}" (${v} s) cae antes de que empiece el tramo (${tr.desde_s} s)`);
+      if (!tr.retoma) for (const [b, v] of Object.entries(tr.beats)) if (v < tr.desde_s) errores.push(`${nombre}: el beat "${b}" (${v} s) cae antes de que empiece el tramo (${tr.desde_s} s)`);
       return { ...tr, props: p.data as Record<string, unknown> };
     });
     return {
