@@ -2,11 +2,11 @@
  "que_es": "correspondencia de tiempos entre la voz V3 (v3/voz/sh03_v3_voz.mp3) y la V4 (v4/voz/sh03_v4_voz.mp3) de sh03",
  "como_usar": "para llevar un tiempo t de V3 a V4: si cae en un tramo de 'desfase_constante', sumar su desfase_s (exacto, del montaje por muestras); si no, interpolar linealmente entre las dos anclas que lo rodean. Dentro de un 'cambio', el texto de V3 ya no existe: los beats ligados a ese texto se reubican a mano dentro de [v4_desde, v4_hasta].",
  "duracion_v3_s": 179.304,
- "duracion_v4_s": 180.663,
- "desfase_total_s": 1.359,
- "desfase_total_nota": "por ffprobe: −3,161 s. Por muestras decodificadas (y por Scribe en el tramo final) es −3,180 s; la diferencia es el relleno de los marcos MP3 al final del archivo. Para la animación vale −3,18 s desde «Lima.» hasta el final. · 2026-12-12: con los silencios añadidos (+2,433 s), la V4 mide 178,573 s por ffprobe. · 2026-12-13, apertura V4c: +2,100 s exactos (63 cuadros, 92 610 muestras) desde 3,8075 s; la V4 mide 180,663 s por ffprobe (la diferencia con 178,573 + 2,100 es el relleno de los marcos MP3).",
+ "duracion_v4_s": 180.48,
+ "desfase_total_s": 1.176,
+ "desfase_total_nota": "por ffprobe: −3,161 s. Por muestras decodificadas (y por Scribe en el tramo final) es −3,180 s; la diferencia es el relleno de los marcos MP3 al final del archivo. Para la animación vale −3,18 s desde «Lima.» hasta el final. · 2026-12-12: con los silencios añadidos (+2,433 s), la V4 mide 178,573 s por ffprobe. · 2026-12-13, apertura V4c: +2,100 s exactos (63 cuadros, 92 610 muestras) desde 3,8075 s; la V4 mide 180,663 s por ffprobe (la diferencia con 178,573 + 2,100 es el relleno de los marcos MP3). · 2026-12-13, cierre V4d: −0,200 s exactos (6 cuadros, 8820 muestras) desde 171,30 s; la V4 mide 180,480 s por ffprobe (la diferencia con 180,663 − 0,200 es el relleno de los marcos MP3).",
  "fps": 30,
- "desfase_total_cuadros": 41,
+ "desfase_total_cuadros": 35,
  "desfase_constante": [
   {
    "desde_v3": 14.775,
@@ -94,16 +94,28 @@
   },
   {
    "desde_v3": 163.904,
-   "hasta_v3": 179.304,
+   "hasta_v3": 169.947,
    "desde_v4": 165.257,
-   "hasta_v4": 180.657,
+   "hasta_v4": 171.3,
    "desfase_s": 1.3533,
-   "que": "aire tras «Lima.» y T7b entero hasta el final · parte 2 de 2 (silencios añadidos 12-12)",
+   "que": "aire tras «Lima.» y T7b entero hasta el final · parte 2 de 2 (silencios añadidos 12-12) · hasta el empalme del cierre V4d (2026-12-13)",
    "comprobado_con_scribe": {
     "bordes_de_palabra": 86,
     "nota": "Scribe de V4 contra Scribe de V3; la diferencia con desfase_s es ruido de Scribe (resolución 0,02 s; un caso de 0,34 s en «4»)",
     "desfase_min": -3.2,
     "desfase_max": -3.16
+   }
+  },
+  {
+   "desde_v3": 173.667,
+   "hasta_v3": 179.304,
+   "desde_v4": 174.82,
+   "hasta_v4": 180.457,
+   "desfase_s": 1.1533,
+   "que": "cierre V4d (2026-12-13): aire antes de «Por» y «Por tan solo doscientos cincuenta mil pesos.» hasta el final; V4 anterior desde 175,02 s, corrido −0,200 s exactos",
+   "comprobado_con_scribe": {
+    "bordes_de_palabra": 12,
+    "nota": "Scribe del MP3 final contra los tiempos corridos: inicios a ±0,02 s"
    }
   }
  ],
@@ -134,6 +146,15 @@
    "v4_hasta": 157.803,
    "toma": "T7a_t1",
    "nota": "toma nueva; usar las anclas"
+  },
+  {
+   "tramo": "cierre V4d: «Lo único seguro es lo que pagó y el cargo que le dieron.» (dentro de T7b)",
+   "v3_desde": 170.06,
+   "v3_hasta": 173.56,
+   "v4_desde": 171.42,
+   "v4_hasta": 174.68,
+   "toma": "T7c_t1",
+   "nota": "2026-12-13, pedido de Karma: toma nueva empalmada en la onda de V4 (171,30 s); usar las anclas"
   }
  ],
  "cambios": [
@@ -192,15 +213,28 @@
    "texto_v4": "del Perú.",
    "palabra_antes": "virrey",
    "palabra_despues": "Pero"
+  },
+  {
+   "tipo": "reemplazo",
+   "v3_desde": 172.6,
+   "v3_hasta": 172.94,
+   "v4_desde": 173.8,
+   "v4_hasta": 174.06,
+   "texto_v3": "título",
+   "texto_v4": "cargo",
+   "palabra_antes": "el",
+   "palabra_despues": "que",
+   "nota": "cierre V4d (2026-12-13): misma posición y función en la frase; las anclas lo emparejan («cargo ← V3 «título»») para que la imagen de R9 entre con «cargo»"
   }
  ],
  "comprobacion": {
   "monotono": true,
   "estrictamente_creciente": true,
   "anclas": 868,
-  "palabras_comunes": 433,
+  "palabras_comunes": 432,
   "palabras_v3": 451,
-  "palabras_v4": 445
+  "palabras_v4": 445,
+  "nota_v4d": "2026-12-13: 432 palabras comunes + el par «título»→«cargo» (2 anclas de imagen); sigue estrictamente creciente en las dos voces (comprobado al escribirlo)"
  },
  "anclas": [
   {
@@ -6006,273 +6040,273 @@
   },
   {
    "v3_s": 170.06,
-   "v4_s": 171.413,
+   "v4_s": 171.42,
    "palabra": "Lo",
-   "v4_scribe": 171.413,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 171.42,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 170.14,
-   "v4_s": 171.493,
+   "v4_s": 171.5,
    "palabra": "Lo (fin)",
-   "v4_scribe": 171.493,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 171.5,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 170.2,
-   "v4_s": 171.553,
+   "v4_s": 171.54,
    "palabra": "único",
-   "v4_scribe": 171.553,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 171.54,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 170.46,
-   "v4_s": 171.813,
+   "v4_s": 171.8,
    "palabra": "único (fin)",
-   "v4_scribe": 171.813,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 171.8,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 170.58,
-   "v4_s": 171.933,
+   "v4_s": 171.9,
    "palabra": "seguro",
-   "v4_scribe": 171.933,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 171.9,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 171.02,
-   "v4_s": 172.373,
+   "v4_s": 172.28,
    "palabra": "seguro (fin)",
-   "v4_scribe": 172.373,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 172.28,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 171.26,
-   "v4_s": 172.613,
+   "v4_s": 172.5,
    "palabra": "es",
-   "v4_scribe": 172.613,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 172.5,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 171.38,
-   "v4_s": 172.733,
+   "v4_s": 172.6,
    "palabra": "es (fin)",
-   "v4_scribe": 172.733,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 172.6,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 171.42,
-   "v4_s": 172.773,
+   "v4_s": 172.64,
    "palabra": "lo",
-   "v4_scribe": 172.773,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 172.64,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 171.48,
-   "v4_s": 172.833,
+   "v4_s": 172.7,
    "palabra": "lo (fin)",
-   "v4_scribe": 172.833,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 172.7,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 171.54,
-   "v4_s": 172.893,
+   "v4_s": 172.76,
    "palabra": "que",
-   "v4_scribe": 172.893,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 172.76,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 171.66,
-   "v4_s": 173.013,
+   "v4_s": 172.88,
    "palabra": "que (fin)",
-   "v4_scribe": 173.013,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 172.88,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 171.7,
-   "v4_s": 173.053,
+   "v4_s": 172.92,
    "palabra": "pagó",
-   "v4_scribe": 173.053,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 172.92,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 172.0,
-   "v4_s": 173.353,
+   "v4_s": 173.2,
    "palabra": "pagó (fin)",
-   "v4_scribe": 173.353,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 173.2,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 172.32,
-   "v4_s": 173.673,
+   "v4_s": 173.52,
    "palabra": "y",
-   "v4_scribe": 173.673,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 173.52,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 172.36,
-   "v4_s": 173.713,
+   "v4_s": 173.56,
    "palabra": "y (fin)",
-   "v4_scribe": 173.713,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 173.56,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 172.42,
-   "v4_s": 173.773,
+   "v4_s": 173.62,
    "palabra": "el",
-   "v4_scribe": 173.773,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 173.62,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 172.5,
-   "v4_s": 173.853,
+   "v4_s": 173.7,
    "palabra": "el (fin)",
-   "v4_scribe": 173.853,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 173.7,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 172.6,
-   "v4_s": 173.953,
-   "palabra": "título",
-   "v4_scribe": 173.953,
-   "fuente": "desfase del montaje"
+   "v4_s": 173.8,
+   "palabra": "cargo ← V3 «título»",
+   "v4_scribe": 173.8,
+   "fuente": "reemplazo «título» → «cargo» (misma posición en la frase): ancla para la IMAGEN; Scribe del MP3 final"
   },
   {
    "v3_s": 172.94,
-   "v4_s": 174.293,
-   "palabra": "título (fin)",
-   "v4_scribe": 174.293,
-   "fuente": "desfase del montaje"
+   "v4_s": 174.06,
+   "palabra": "cargo (fin) ← V3 «título»",
+   "v4_scribe": 174.06,
+   "fuente": "reemplazo «título» → «cargo» (misma posición en la frase): ancla para la IMAGEN; Scribe del MP3 final"
   },
   {
    "v3_s": 173.0,
-   "v4_s": 174.353,
+   "v4_s": 174.1,
    "palabra": "que",
-   "v4_scribe": 174.353,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 174.1,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 173.08,
-   "v4_s": 174.433,
+   "v4_s": 174.18,
    "palabra": "que (fin)",
-   "v4_scribe": 174.413,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 174.18,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 173.1,
-   "v4_s": 174.453,
+   "v4_s": 174.22,
    "palabra": "le",
-   "v4_scribe": 174.453,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 174.22,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 173.2,
-   "v4_s": 174.553,
+   "v4_s": 174.3,
    "palabra": "le (fin)",
-   "v4_scribe": 174.553,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 174.3,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 173.22,
-   "v4_s": 174.573,
+   "v4_s": 174.34,
    "palabra": "dieron,",
-   "v4_scribe": 174.573,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 174.34,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 173.56,
-   "v4_s": 174.913,
+   "v4_s": 174.68,
    "palabra": "dieron, (fin)",
-   "v4_scribe": 174.913,
-   "fuente": "desfase del montaje"
+   "v4_scribe": 174.68,
+   "fuente": "toma nueva (cierre V4d): Scribe del MP3 final"
   },
   {
    "v3_s": 174.5,
-   "v4_s": 175.853,
+   "v4_s": 175.653,
    "palabra": "por",
-   "v4_scribe": 175.853,
+   "v4_scribe": 175.653,
    "fuente": "desfase del montaje"
   },
   {
    "v3_s": 174.6,
-   "v4_s": 175.953,
+   "v4_s": 175.753,
    "palabra": "por (fin)",
-   "v4_scribe": 175.953,
+   "v4_scribe": 175.753,
    "fuente": "desfase del montaje"
   },
   {
    "v3_s": 174.66,
-   "v4_s": 176.013,
+   "v4_s": 175.813,
    "palabra": "tan",
-   "v4_scribe": 176.013,
+   "v4_scribe": 175.813,
    "fuente": "desfase del montaje"
   },
   {
    "v3_s": 174.82,
-   "v4_s": 176.173,
+   "v4_s": 175.973,
    "palabra": "tan (fin)",
-   "v4_scribe": 176.173,
+   "v4_scribe": 175.973,
    "fuente": "desfase del montaje"
   },
   {
    "v3_s": 174.92,
-   "v4_s": 176.273,
+   "v4_s": 176.073,
    "palabra": "solo",
-   "v4_scribe": 176.273,
+   "v4_scribe": 176.073,
    "fuente": "desfase del montaje"
   },
   {
    "v3_s": 175.2,
-   "v4_s": 176.553,
+   "v4_s": 176.353,
    "palabra": "solo (fin)",
-   "v4_scribe": 176.553,
+   "v4_scribe": 176.353,
    "fuente": "desfase del montaje"
   },
   {
    "v3_s": 175.62,
-   "v4_s": 176.973,
+   "v4_s": 176.773,
    "palabra": "250",
-   "v4_scribe": 176.973,
+   "v4_scribe": 176.773,
    "fuente": "desfase del montaje"
   },
   {
    "v3_s": 176.46,
-   "v4_s": 177.813,
+   "v4_s": 177.613,
    "palabra": "250 (fin)",
-   "v4_scribe": 177.813,
+   "v4_scribe": 177.613,
    "fuente": "desfase del montaje"
   },
   {
    "v3_s": 176.5,
-   "v4_s": 177.853,
+   "v4_s": 177.653,
    "palabra": "000",
-   "v4_scribe": 177.873,
+   "v4_scribe": 177.673,
    "fuente": "desfase del montaje"
   },
   {
    "v3_s": 176.66,
-   "v4_s": 178.013,
+   "v4_s": 177.813,
    "palabra": "000 (fin)",
-   "v4_scribe": 178.013,
+   "v4_scribe": 177.813,
    "fuente": "desfase del montaje"
   },
   {
    "v3_s": 176.78,
-   "v4_s": 178.133,
+   "v4_s": 177.933,
    "palabra": "pesos.",
-   "v4_scribe": 178.133,
+   "v4_scribe": 177.933,
    "fuente": "desfase del montaje"
   },
   {
    "v3_s": 177.22,
-   "v4_s": 178.573,
+   "v4_s": 178.373,
    "palabra": "pesos. (fin)",
-   "v4_scribe": 178.573,
+   "v4_scribe": 178.373,
    "fuente": "desfase del montaje"
   },
   {
    "v3_s": 179.304,
-   "v4_s": 180.663,
+   "v4_s": 180.48,
    "palabra": "(fin del archivo, ffprobe)"
   }
  ],
@@ -6336,5 +6370,15 @@
   "agregado_cuadros": 63,
   "que": "se reemplazó en la onda V4 el tramo 3,8075–7,4585 s («Un comerciante paga… virrey.» y parte del aire siguiente) por la toma T1c_t1 (5,751 s): todo tiempo V4 posterior a 3,8075 s se corre +2,100 s exactos",
   "comprobado": "Scribe sobre el MP3 final contra los tiempos corridos: 426 de las 428 palabras posteriores a ±0,05 s (las otras dos, «4» y «¿Era», son ruido de Scribe ya conocido)"
+ },
+ "cierre_v4d": {
+  "fecha": "2026-12-13",
+  "pedido": "Karma: «Sobre cambiar la voz, sí, cámbiala» (el virreinato era un cargo, no un título)",
+  "empalme_v4_s": 171.3,
+  "retoma_v4_anterior_s": 175.02,
+  "agregado_s": -0.2,
+  "agregado_cuadros": -6,
+  "que": "se reemplazó en la onda V4 el tramo 171,30–175,02 s («Lo único… le dieron.» y parte del aire siguiente) por la toma T7c_t1 (3,520 s): todo tiempo V4 posterior a 174,82 s (nuevo) se corre −0,200 s exactos",
+  "comprobado": "Scribe sobre el MP3 final contra los tiempos corridos: 6 de 6 palabras posteriores a ±0,02 s"
  }
 }

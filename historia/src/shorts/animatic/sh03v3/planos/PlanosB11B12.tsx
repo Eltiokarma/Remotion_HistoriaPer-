@@ -40,7 +40,10 @@ const planoR = (f: number): IdR => (Object.keys(PLANOS1112) as IdR[]).find((k) =
 /** palabras que disparan algo dentro de los planos */
 export const BR = {
   titulo: 4502, conde: 4544, canete: 4557, virrey: 4611, sento: 4660, sillon: 4676, viaje: 4718, llegar: 4747, lima: 4758,
-  acapulco: 4811, fecha: 4832, barco: 4878, peru: 4892, corrupto: 4934, gobernar: 4991, conoce: 5051, robo: 5075, pago: 5151, titulo2: 5178,
+  acapulco: 4811, fecha: 4832, barco: 4878, peru: 4892, corrupto: 4934, gobernar: 4991, conoce: 5051, robo: 5075, pago: 5151,
+  /** cierre V4d (Karma, 2026-12-13): la voz dice «el cargo que le dieron» (antes «el título»); V3 «título» 5178 = V4 «cargo» 173,80 s
+   *  (retiempo: las anclas emparejan las dos palabras). Antes `titulo2`. */
+  cargo: 5178,
   por: 5235, pesos: 5303, finVoz: 5317,
   /** Karma 12-12: la conversión entra con «doscientos» («250» V3 175,62 s = V4 172,44 s). Auditoría de dirección (2026-12-12):
    *  en 5250 caía en «solo», 0,61 s antes de la cifra (medido con palabras.json): se leía «≈ US$ 9 millones» antes de oír el precio */
@@ -446,17 +449,18 @@ const R8: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
-/* ═════════════════════ R9 · «y el título que le dieron» (el contorno y su etiqueta; después, quieto) ═════════════════════ */
+/* ═════════════════════ R9 · «y el cargo que le dieron» (el contorno y su etiqueta; después, quieto) ═════════════════════ */
 const R9C = comercianteEn(2.3, { x: 360, y: 900 });
 const R9_GOL = R9C.a.mundo(GOLILLA);
 const R9_OJAL: Pt = { x: R9_GOL.x + 130, y: R9_GOL.y + 220 };
 /** Karma 12-12: debajo, del mismo hilo de la golilla, «virrey del Perú · cargo comprado» (el cargo que compró) */
 const R9_OJAL2: Pt = { x: R9_GOL.x + 150, y: R9_GOL.y + 410 };
 const R9: React.FC<{ f: number }> = ({ f }) => {
-  const velo = 1 - tramo(f, BR.titulo2, 8, 'natural');
-  // entra justo después de «título» (la primera sale del velo en 5178–5186; esta, 5180–5186): 1 rótulo nuevo, 2 encendidos.
-  // 31 caracteres a 17 c/s = 1,8 s: entra sin escribirse para que dure lo que se tarda en leer hasta el corte (5235)
-  const k2 = tramo(f, BR.titulo2 + 2, 6, 'ligero');
+  const velo = 1 - tramo(f, BR.cargo, 8, 'natural');
+  // entra con «cargo» (la primera sale del velo en 5178–5186; esta, 5180–5186; V4 173,87–174,07 s, la palabra 173,80–174,06): 1 rótulo
+  // nuevo, 2 encendidos. 29 caracteres a 17 c/s = 1,7 s: entra sin escribirse para que dure lo que se tarda en leer hasta el corte
+  // (5235 = «Por», V4 175,65 s: 1,78 s en pantalla)
+  const k2 = tramo(f, BR.cargo + 2, 6, 'ligero');
   return (
     <g>
       <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO2.ocre} /></Fondo>

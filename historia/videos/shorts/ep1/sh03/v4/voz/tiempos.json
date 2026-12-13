@@ -1,6 +1,6 @@
 {
- "version": "V4 (2026-12-12): cambios de guion de Karma sobre V3 — «Virreinato del Perú», sin «Era un cargo…», «¿Y qué pasó con él?», «virrey del Perú»; T1 y T7a regenerados, resto de V3 intacto; eleven_v4, ajuste B · 2026-12-12, auditoría de dirección: +2,43 s en 5 silencios añadidos en la onda (ver mapa_v3_a_v4.json) · 2026-12-13, apertura V4c (pedido de Karma): «Un comerciante paga…» → «El conde de Cañete, un comerciante, paga…», toma nueva empalmada en la onda; todo lo de después +2,100 s (63 cuadros)",
- "duracion_s": 180.663,
+ "version": "V4 (2026-12-12): cambios de guion de Karma sobre V3 — «Virreinato del Perú», sin «Era un cargo…», «¿Y qué pasó con él?», «virrey del Perú»; T1 y T7a regenerados, resto de V3 intacto; eleven_v4, ajuste B · 2026-12-12, auditoría de dirección: +2,43 s en 5 silencios añadidos en la onda (ver mapa_v3_a_v4.json) · 2026-12-13, apertura V4c (pedido de Karma): «Un comerciante paga…» → «El conde de Cañete, un comerciante, paga…», toma nueva empalmada en la onda; todo lo de después +2,100 s (63 cuadros) · 2026-12-13, cierre V4d (Karma): «el título que le dieron» → «el cargo que le dieron», toma nueva de esa frase empalmada en la onda; «Por tan solo… pesos.» −0,200 s (6 cuadros)",
+ "duracion_s": 180.48,
  "palabras_dichas": 461,
  "pal_s_global_con_pausas": 2.56,
  "frases": [
@@ -458,26 +458,27 @@
    "pal_s": 3.31,
    "sil_s": 5.8,
    "cubre": 1.0,
-   "pausa_despues": 0.64
+   "pausa_despues": 0.65
   },
   {
-   "frase": "Lo único seguro es lo que pagó y el título que le dieron.",
+   "frase": "Lo único seguro es lo que pagó y el cargo que le dieron.",
    "parrafo": "P7",
-   "ini": 171.413,
-   "fin": 174.913,
-   "dur": 3.5,
+   "ini": 171.42,
+   "fin": 174.68,
+   "dur": 3.26,
    "palabras": 13,
-   "sil": 20,
-   "pal_s": 3.71,
-   "sil_s": 5.71,
+   "sil": 19,
+   "pal_s": 3.99,
+   "sil_s": 5.83,
    "cubre": 1.0,
-   "pausa_despues": 0.94
+   "pausa_despues": 0.97,
+   "nota": "2026-12-13 (cierre V4d): toma nueva; antes «título» (20 sílabas en 3,50 s, 5,71 síl/s)"
   },
   {
    "frase": "Por tan solo doscientos cincuenta mil pesos.",
    "parrafo": "P7",
-   "ini": 175.853,
-   "fin": 178.573,
+   "ini": 175.653,
+   "fin": 178.373,
    "dur": 2.72,
    "palabras": 7,
    "sil": 13,
@@ -638,11 +639,12 @@
    "despues_de": "dieron.",
    "antes_de": "Por",
    "objetivo_s": 0.9,
-   "inicio_s": 174.913,
-   "palabra_a_palabra_s": 0.94,
-   "silencio_medido_s": 0.913,
-   "silencio_desde_s": 174.923,
-   "dentro_de_tolerancia": true
+   "inicio_s": 174.68,
+   "palabra_a_palabra_s": 0.97,
+   "silencio_medido_s": 0.914,
+   "silencio_desde_s": 174.722,
+   "dentro_de_tolerancia": true,
+   "nota_v4d": "2026-12-13, cierre V4d: medido con silencedetect −50 dB sobre la onda montada (antes 0,913)"
   }
  ],
  "ritmo": {
@@ -705,11 +707,12 @@
   },
   "P7": {
    "ini": 132.153,
-   "fin": 178.573,
+   "fin": 178.373,
    "palabras": 123,
    "pal_s_con_pausas_internas": 2.65,
    "pal_s_de_habla": 3.25,
-   "sil_s_de_habla": 5.79
+   "sil_s_de_habla": 5.79,
+   "nota_v4d": "2026-12-13: fin corrido −0,2 s; pal_s y sil_s de P7 son de antes del cierre V4d (no recalculados; la frase nueva tiene 1 sílaba menos y dura 0,24 s menos)"
   },
   "golpe_vs_promedio": {
    "promedio_resto_pal_s": 3.1,
@@ -737,5 +740,5 @@
   },
   "fps": 30
  },
- "cola_s": 2.104
+ "cola_s": 2.121
 }

@@ -18,17 +18,20 @@
  * 4. «virrey del Perú» (V4 150,28–151,26 s ↔ V3 154,08–154,52 s): las anclas estiran el final de R2 sobre «del Perú».
  * 5. Apertura V4c (2026-12-13): «El conde de Cañete, un comerciante» (V4 3,86–6,14 s) donde V3 decía «Un comerciante»: +2,100 s
  *    exactos desde 3,81 s; la imagen, con `APERTURA` (abajo).
+ * 6. Cierre V4d (2026-12-13): «y el cargo que le dieron» donde V3 decía «y el título que le dieron»: la frase es una toma nueva
+ *    (V4 171,42–174,68 s; las anclas emparejan «título» con «cargo»), y desde 174,82 s todo va −0,200 s exactos (6 cuadros).
  * (Los segundos V4 de esta lista son de antes de los silencios añadidos el 2026-12-12 y de la apertura V4c: el 2 va ahora +2,100 s,
  *  y el 3 y el 4, +3,833 y +4,133 s.)
  */
 import mapa from '../../../../videos/shorts/ep1/sh03/v4/voz/mapa_v3_a_v4.json';
 
 export const FPS = 30;
-/** duración de la voz V4 (ffprobe de `public/shorts/ep1/sh03/animatic_v4/sh03_v4_voz.mp3`: 180,662857 s con la apertura V4c del
- *  2026-12-13, «El conde de Cañete, un comerciante», +2,100 s; antes 178,573061 s = 5358 cuadros; antes de los silencios añadidos
- *  por la auditoría de dirección del 2026-12-12, 176,143673 s = 5285 cuadros) */
-export const VOZ_V4_S = 180.662857;
-export const DURACION_V4 = Math.ceil(VOZ_V4_S * FPS); // 5420
+/** duración de la voz V4 (ffprobe de `public/shorts/ep1/sh03/animatic_v4/sh03_v4_voz.mp3`: 180,48 s con el cierre V4d del
+ *  2026-12-13, «el cargo que le dieron», −0,200 s; antes 180,662857 s = 5420 cuadros con la apertura V4c, «El conde de Cañete, un
+ *  comerciante», +2,100 s; antes 178,573061 s = 5358 cuadros; antes de los silencios añadidos por la auditoría de dirección del
+ *  2026-12-12, 176,143673 s = 5285 cuadros) */
+export const VOZ_V4_S = 180.48;
+export const DURACION_V4 = Math.ceil(VOZ_V4_S * FPS); // 5415
 
 /** el corte (cambio 2), en segundos V4 y en cuadros V3 */
 export const CORTE = {

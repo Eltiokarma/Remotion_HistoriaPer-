@@ -198,3 +198,36 @@ mencionamos ese título hasta cuando preguntamos "qué pasó con el conde..?"».
 - **La imagen:** en el mapa, «Un» (V3) corresponde a «un» (V4); para la IMAGEN, `retiempo.ts` · `APERTURA` hace entrar al comerciante con
   «El» y estira su pose quieta sobre «conde de Cañete, un comerciante» hasta «paga». El rótulo «el conde de Cañete / comerciante» entra
   con «conde» y su segunda línea con «comerciante» (`PlanosB1B2` · P1). Informe completo: `../apertura_v4c.md`.
+
+## Cierre V4d: «el cargo que le dieron» (2026-12-13)
+
+Decisión de Karma: «Sobre cambiar la voz, sí, cámbiala.» El virreinato era un cargo, no un título (el rótulo de R9 ya decía «virrey del
+Perú · cargo comprado»).
+
+| Antes | Ahora | Cómo |
+|---|---|---|
+| «Lo único seguro es lo que pagó y el título que le dieron.» | «Lo único seguro es lo que pagó y el **cargo** que le dieron.» | solo esa frase regenerada (3 tomas) y empalmada en la onda |
+
+- **Voz y ajuste:** los de siempre («Joder Jolines», `eleven_v4`, ajuste B, `language_code` es, sin `speed`), con `[calm]` como en el guion.
+  `previous_text` = «¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo.»; `next_text` = «Por tan solo doscientos
+  cincuenta mil pesos.». Pedidos y tomas en `generacion.json` · `cierre_v4d`.
+- **Toma elegida: T7c_t1** (medido / inferido). Las tres dicen el texto completo (Scribe), sin eventos de audio. La t1 es la que más se
+  parece a lo que la rodea: graves 80–300 Hz a +0,3 dB sobre 300–3000 Hz (t2 −1,1; t3 −0,1; la frase vieja +2,5; las vecinas +2,7 y
+  +3,2: ninguna toma llega a la cercanía de la vieja, la t1 es la que menos se aleja); «dieron» queda en suspenso hacia «Por tan solo» como
+  en la vieja (la fundamental sube a ≈ 198 Hz; la vieja, ≈ 218 Hz; la t2 sube a ≈ 252, más pregunta que suspenso); pausas internas 0,22 y
+  0,32 s (la vieja: 0,24 y 0,32). Va a 5,79 síl/s (la vieja, 5,71). **Nadie la escuchó todavía.**
+- **Empalme:** la onda V4 se corta en 171,30 s (aire a −79 dBFS entre «robo.» y «Lo») y se retoma en el aire antes de «Por» (V4 anterior
+  175,02 s, −80 dBFS); en medio, la toma entera (3,520 s) con +7,7 dB (iguala la sonoridad de la frase que reemplaza, −15,2 LUFS) y el
+  limitador de V3/V4 (−2,2 dBFS). Fundidos cruzados de 10 ms en aire. Derivada máxima en ±5 ms de los empalmes: −81 y −70 dBFS.
+- **Las pausas:** tras «robo.», 0,65 s palabra a palabra (antes 0,64). Antes de «Por tan solo», silencio a −50 dB de **0,914 s** (antes
+  0,913): la pausa queda como estaba, y «Por tan solo doscientos cincuenta mil pesos.» es la misma onda, solo corrida.
+- **Cuánto se corrió:** **−0,200 s exactos = −6 cuadros (8820 muestras) desde 174,82 s** (V4 nuevo; 175,02 en el anterior). Lo de antes
+  de 171,30 s no se movió. Comprobado con Scribe sobre el MP3 final: las 6 palabras posteriores caen a ±0,02 s del tiempo corrido.
+- **Duración:** 180,480 s por ffprobe (antes 180,663); `DURACION_V4` 5420 → **5415** cuadros (el relleno MP3 del final cambió 17 ms).
+- **Nivel:** `sh03_v4_voz.mp3` a 128 kb/s con +0,5 dB: **−16,0 LUFS**, LRA 3,8 LU, pico **−1,9 dBTP**. La copia de `public/` a 80 kb/s sin
+  ganancia: −16,5 LUFS, pico −2,1 dBTP.
+- **Cotejo:** 461 de 461 palabras (100 %), sin diferencias ni eventos de audio (`cotejo.json`).
+- **Mapa:** «título» (V3) y «cargo» (V4) son un `cambio` de tipo reemplazo, pero sus anclas se emparejan para la imagen: el rótulo «virrey
+  del Perú · cargo comprado» de R9 entra con «cargo» (`BR.cargo`, antes `titulo2`).
+- **Costo:** quinta codificación MP3 de lo que no cambió (desconocido de oído). Las tomas están en el scratchpad de la sesión, no en R2.
+  Informe completo: `../cierre_v4d.md`.
