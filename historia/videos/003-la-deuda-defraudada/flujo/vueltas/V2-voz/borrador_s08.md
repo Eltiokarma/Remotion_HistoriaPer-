@@ -31,3 +31,29 @@ El canje era la jugada: quien cambiaba un vale por un bono convertía cuatrocien
 Para Quiroz, los que firmaban esos canjes comprometían el crédito del Perú en Londres para pagar una deuda inflada con deshonestidad. Y a la cabeza de esos intereses, escribe, estaban el propio Echenique y la mayoría de sus ministros.
 
 Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el país tendría que pagar enteros, con el dinero del guano. Quiroz llama a esos canjes un lavado: se diseñaron para que los vales manchados por su origen salieran limpios, como bonos.
+
+---
+
+# ESC 9 — tercer borrador (con *La deuda defraudada*, 1987)
+
+El canje era la jugada: quien cambiaba un vale por un bono convertía cuatrocientos pesos en casi mil. Y el que más ganaba era el que había comprado los vales baratos, antes de que se supiera que podían cambiarse por bonos.
+
+En mil ochocientos cincuenta y tres, el gobierno de Echenique firmó dos contratos de canje que no se publicaron mientras él gobernó. Eran con dos casas francesas que vendían el guano del Estado en Europa, Uribarren y Montané. Esas casas compraron vales en Lima a cuatrocientos pesos o menos por cada mil, antes de entregarlos en el canje. Según el propio Echenique, después de los canjes esos vales subieron a más de la mitad de lo que decían. Como los contratos eran secretos, dice Quiroz, solo un grupo reducido de personas privilegiadas pudo entrar en el negocio.
+
+La idea fue de Echenique: en mil ochocientos cincuenta y dos le escribió a Mendiburu que un canje así atraería a los banqueros. Mendiburu contó después que firmó el de Uribarren en Londres por órdenes de Echenique, y que el de Montané se firmó sin avisarle. Y también escribió que el gobierno sabía que Torrico y sus amigos tenían gruesas sumas en esos bonos.
+
+Con esos tres contratos, cerca de la mitad de los veinticuatro millones se volvió deuda externa, en silencio. Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el país tendría que pagar enteros, con el dinero del guano. Quiroz llama a esos canjes un lavado: se diseñaron para que los vales manchados por su origen salieran limpios, como bonos.
+
+---
+
+# ESC 14 — Tabla rasa (1857), reescrita con *La deuda defraudada*, 1987
+
+Los que tenían vales y bonos protestaron, y decían que un vale era como un billete: quien lo había comprado no tenía por qué perder. En enero de mil ochocientos cincuenta y siete, sus representantes le llevaron una petición al gobierno de Castilla. Eran tres, y uno de ellos era Joseph Hegan, el mismo del canje de los dos millones y del ferrocarril. Hablaban por los que habían entrado en los contratos de Uribarren, de Montané y de Hegan, y también por los tenedores de Europa.
+
+Los diplomáticos de Gran Bretaña y de Francia los respaldaron, y sus barcos de guerra estaban listos para intervenir. Según Quiroz, aceptar lo que pedían los extranjeros era probablemente lo único que Castilla podía hacer para seguir en el poder. Elías, que se oponía a restaurar los vales, ya había tenido que dejar el ministerio por esa presión.
+
+En marzo de mil ochocientos cincuenta y siete, Castilla y el Congreso dieron otra ley, que volvió a dar por buenos todos los vales. La misma ley confirmó los tres contratos de canje, el de Hegan y los dos que se habían firmado en secreto. Quiroz la llama una ley de tabla rasa, porque a los especuladores y funcionarios que se beneficiaron, en los hechos, los absolvía. [SILENCIO 2s]
+
+Dos meses después, el gobierno de Castilla aceptó que las flotas británica y francesa protegieran las islas del guano, para resguardar a los que tenían bonos. Con eso, Castilla ganó apoyo extranjero contra Vivanco, un general sublevado cuya escuadra llegó a tomar las islas de Chincha.
+
+Entonces, ¿cómo se le quita la mancha a una deuda que ya cambió de manos? La junta encontró el fraude, pero buena parte de los vales ya eran bonos de deuda externa, casi todos en manos de extranjeros. Y detrás de esos bonos había diplomáticos, barcos de guerra y una ley que lo restauró todo.
