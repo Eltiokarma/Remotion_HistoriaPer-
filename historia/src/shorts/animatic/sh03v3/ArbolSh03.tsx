@@ -450,10 +450,18 @@ const RESPIRO_ESPANA = { sube: Math.round(CORTE.v4Desde * FPS) + 2, baja: Math.r
  * podía pagar» (V3 2737 → 89,16 s con la voz de los silencios del 12-12, por `retiempo.ts`), con un compás de la pista nueva cayendo
  * justo ahí, y empieza 107 cuadros antes (85,60 s), en un pulso de la temporal (pista 86,07 s: la temporal corre a tiempo real desde el
  * cuadro 0 con 14 cuadros recortados; pulsos extrapolados de `musica/rejillas.json`, período 0,82 s). La temporal dura 90,98 s.
- * Si la voz se vuelve a mover, el pulso de partida puede quedar fuera de pulso (≤ 0,4 s): recalcular `RELEVO_CUADROS`.
+ * Si la voz se vuelve a mover, el pulso de partida puede quedar fuera de pulso (≤ 0,4 s): recalcular `PULSO_TEMPORAL_S` (abajo).
  */
-const RELEVO_CUADROS = 107;
-const RELEVO = { desde: v4DeV3(2737) - RELEVO_CUADROS, hasta: v4DeV3(2737) };
+/**
+ * Apertura V4c (2026-12-13): la voz se corrió +2,100 s desde 3,8 s y la temporal no (corre a tiempo real). Con 107 cuadros el relevo
+ * habría empezado fuera de pulso (pista 88,17 s) y terminado en la pista 91,74 s, DESPUÉS de que la temporal se acaba (90,98 s): se
+ * cortaba a un 29 % de su nivel. Ahora el relevo va de un pulso de la temporal (pista 87,71 s = 86,07 + 2 × 0,82) a 2 cuadros antes de
+ * su fin (3,2 s, dentro de BIBLIOTECA §5), y la chacona sigue con su compás en «Al que» (`HUECO.trimBefore` cuenta desde `AL_QUE`).
+ */
+const AL_QUE = v4DeV3(2737);
+const PULSO_TEMPORAL_S = 87.71;
+const FIN_TEMPORAL_S = 90.98;
+const RELEVO = { desde: Math.round(PULSO_TEMPORAL_S * FPS) - MUSICA_DESDE, hasta: Math.floor(FIN_TEMPORAL_S * FPS) - MUSICA_DESDE - 2 };
 const MUSICA_PUNTOS: [number, number][] = [
   [0, BAJO_DB], [v4DeV3(443), BAJO_DB], [v4DeV3(458), PRESENTE_DB], [v4DeV3(486), PRESENTE_DB], [v4DeV3(500), BAJO_DB],
   [RESPIRO_ESPANA.sube, BAJO_DB], [RESPIRO_ESPANA.sube + 10, PRESENTE_DB], [RESPIRO_ESPANA.baja, PRESENTE_DB], [RESPIRO_ESPANA.baja + 12, BAJO_DB],
@@ -490,7 +498,7 @@ export const HUECO = {
   desde: RELEVO.desde,
   hasta: v4DeV3(4500) + 36,
   pista: 'videos/005-la-plata-y-el-mercurio/musica/s10-m3a.mp3' as string | null,
-  trimBefore: Math.round(14.923 * FPS) - RELEVO_CUADROS,
+  trimBefore: Math.round(14.923 * FPS) - (AL_QUE - RELEVO.desde),
   db: -2,
 };
 const MusicaHueco: React.FC = () => {

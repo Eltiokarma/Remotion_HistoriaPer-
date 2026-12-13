@@ -1,7 +1,7 @@
 {
- "version": "V4 (2026-12-12): cambios de guion de Karma sobre V3 — «Virreinato del Perú», sin «Era un cargo…», «¿Y qué pasó con él?», «virrey del Perú»; T1 y T7a regenerados, resto de V3 intacto; eleven_v4, ajuste B · 2026-12-12, auditoría de dirección: +2,43 s en 5 silencios añadidos en la onda (ver mapa_v3_a_v4.json)",
- "duracion_s": 178.573,
- "palabras_dichas": 457,
+ "version": "V4 (2026-12-12): cambios de guion de Karma sobre V3 — «Virreinato del Perú», sin «Era un cargo…», «¿Y qué pasó con él?», «virrey del Perú»; T1 y T7a regenerados, resto de V3 intacto; eleven_v4, ajuste B · 2026-12-12, auditoría de dirección: +2,43 s en 5 silencios añadidos en la onda (ver mapa_v3_a_v4.json) · 2026-12-13, apertura V4c (pedido de Karma): «Un comerciante paga…» → «El conde de Cañete, un comerciante, paga…», toma nueva empalmada en la onda; todo lo de después +2,100 s (63 cuadros)",
+ "duracion_s": 180.663,
+ "palabras_dichas": 461,
  "pal_s_global_con_pausas": 2.56,
  "frases": [
   {
@@ -15,26 +15,27 @@
    "pal_s": 2.6,
    "sil_s": 4.87,
    "cubre": 1.0,
-   "pausa_despues": 0.62
+   "pausa_despues": 0.64
   },
   {
-   "frase": "Un comerciante paga doscientos cincuenta mil pesos por ser virrey.",
+   "frase": "El conde de Cañete, un comerciante, paga doscientos cincuenta mil pesos por ser virrey.",
    "parrafo": "P1",
-   "ini": 3.84,
-   "fin": 7.26,
-   "dur": 3.42,
-   "palabras": 10,
-   "sil": 20,
-   "pal_s": 2.92,
-   "sil_s": 5.85,
+   "ini": 3.86,
+   "fin": 9.42,
+   "dur": 5.56,
+   "palabras": 14,
+   "sil": 27,
+   "pal_s": 2.52,
+   "sil_s": 4.86,
    "cubre": 1.0,
-   "pausa_despues": 0.62
+   "pausa_despues": 0.56,
+   "nota": "2026-12-13 (apertura V4c): toma nueva; sil_s incluye las dos pausas de las comas (0,38 y 0,50 s): sin ellas, 27/4,68 = 5,77"
   },
   {
    "frase": "Pagar por ese cargo tenía su lógica.",
    "parrafo": "P1",
-   "ini": 7.88,
-   "fin": 9.88,
+   "ini": 9.98,
+   "fin": 11.98,
    "dur": 2.0,
    "palabras": 7,
    "sil": 13,
@@ -46,8 +47,8 @@
   {
    "frase": "Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.",
    "parrafo": "P1",
-   "ini": 10.36,
-   "fin": 15.36,
+   "ini": 12.46,
+   "fin": 17.46,
    "dur": 5.0,
    "palabras": 15,
    "sil": 32,
@@ -59,8 +60,8 @@
   {
    "frase": "Arriba, en Lima, el virrey gobernaba en nombre del rey de España.",
    "parrafo": "P2",
-   "ini": 16.94,
-   "fin": 21.02,
+   "ini": 19.04,
+   "fin": 23.12,
    "dur": 4.08,
    "palabras": 12,
    "sil": 22,
@@ -72,8 +73,8 @@
   {
    "frase": "Debajo, en cada provincia, mandaba un corregidor.",
    "parrafo": "P3",
-   "ini": 22.14,
-   "fin": 25.48,
+   "ini": 24.24,
+   "fin": 27.58,
    "dur": 3.34,
    "palabras": 7,
    "sil": 17,
@@ -85,8 +86,8 @@
   {
    "frase": "Era la autoridad del rey en su provincia: hacía de juez, castigaba y podía desterrar.",
    "parrafo": "P3",
-   "ini": 26.12,
-   "fin": 31.6,
+   "ini": 28.22,
+   "fin": 33.7,
    "dur": 5.48,
    "palabras": 15,
    "sil": 27,
@@ -98,8 +99,8 @@
   {
    "frase": "Y abajo de todo, cada indio varón adulto debía pagar un tributo.",
    "parrafo": "P3",
-   "ini": 32.667,
-   "fin": 36.707,
+   "ini": 34.767,
+   "fin": 38.807,
    "dur": 4.04,
    "palabras": 12,
    "sil": 23,
@@ -111,8 +112,8 @@
   {
    "frase": "Era lo que el rey les exigía a los indios, el pueblo vencido en la conquista: de cuatro a nueve pesos al año.",
    "parrafo": "P3",
-   "ini": 37.347,
-   "fin": 44.047,
+   "ini": 39.447,
+   "fin": 46.147,
    "dur": 6.7,
    "palabras": 23,
    "sil": 36,
@@ -124,8 +125,8 @@
   {
    "frase": "El corregidor cobraba el tributo, y esa plata tenía que subir hasta las cajas reales, el tesoro del rey, e iba anotada en las cuentas de un libro.",
    "parrafo": "P3",
-   "ini": 44.567,
-   "fin": 52.707,
+   "ini": 46.667,
+   "fin": 54.807,
    "dur": 8.14,
    "palabras": 28,
    "sil": 49,
@@ -137,8 +138,8 @@
   {
    "frase": "Pero en el camino, alguien se quedaba con una parte.",
    "parrafo": "P3",
-   "ini": 53.547,
-   "fin": 56.407,
+   "ini": 55.647,
+   "fin": 58.507,
    "dur": 2.86,
    "palabras": 10,
    "sil": 18,
@@ -150,8 +151,8 @@
   {
    "frase": "Y el cargo de corregidor también se vendía.",
    "parrafo": "P4",
-   "ini": 57.9,
-   "fin": 60.52,
+   "ini": 60.0,
+   "fin": 62.62,
    "dur": 2.62,
    "palabras": 8,
    "sil": 13,
@@ -163,8 +164,8 @@
   {
    "frase": "Desde mil seiscientos setenta y ocho, la Corona lo vendía, sobre todo a criollos ricos, hijos de españoles nacidos en América.",
    "parrafo": "P4",
-   "ini": 61.18,
-   "fin": 68.64,
+   "ini": 63.28,
+   "fin": 70.74,
    "dur": 7.46,
    "palabras": 21,
    "sil": 42,
@@ -176,8 +177,8 @@
   {
    "frase": "Y el que lo compraba también esperaba recuperar su plata, cobrando en su provincia.",
    "parrafo": "P4",
-   "ini": 69.16,
-   "fin": 73.42,
+   "ini": 71.26,
+   "fin": 75.52,
    "dur": 4.26,
    "palabras": 14,
    "sil": 27,
@@ -189,8 +190,8 @@
   {
    "frase": "El corregidor cobraba incluso a los que la ley eximía, es decir, a los que no tenían que pagar.",
    "parrafo": "P5",
-   "ini": 74.5,
-   "fin": 80.16,
+   "ini": 76.6,
+   "fin": 82.26,
    "dur": 5.66,
    "palabras": 19,
    "sil": 31,
@@ -202,8 +203,8 @@
   {
    "frase": "Eran los menores de dieciocho, los mayores de cincuenta y cinco, los que tenían una discapacidad y los caciques, jefes de su comunidad.",
    "parrafo": "P5",
-   "ini": 80.8,
-   "fin": 88.44,
+   "ini": 82.9,
+   "fin": 90.54,
    "dur": 7.64,
    "palabras": 23,
    "sil": 43,
@@ -215,8 +216,8 @@
   {
    "frase": "Al que no podía pagar, se lo sacaban igual: con amenazas o por la fuerza.",
    "parrafo": "P5",
-   "ini": 89.16,
-   "fin": 93.72,
+   "ini": 91.26,
+   "fin": 95.82,
    "dur": 4.56,
    "palabras": 15,
    "sil": 24,
@@ -228,8 +229,8 @@
   {
    "frase": "A fines de la década de mil setecientos veinte, con el virrey Castelfuerte, un militar estricto, se volvió a contar a los indios.",
    "parrafo": "P6",
-   "ini": 94.8,
-   "fin": 102.54,
+   "ini": 96.9,
+   "fin": 104.64,
    "dur": 7.74,
    "palabras": 23,
    "sil": 41,
@@ -241,8 +242,8 @@
   {
    "frase": "Ese recuento se llamaba revisita, y servía para saber cuántos tenían que pagar.",
    "parrafo": "P6",
-   "ini": 103.16,
-   "fin": 108.2,
+   "ini": 105.26,
+   "fin": 110.3,
    "dur": 5.04,
    "palabras": 13,
    "sil": 26,
@@ -254,8 +255,8 @@
   {
    "frase": "Y la revisita descubrió el truco: con ayuda de caciques y curas, los corregidores llevaban dos cuentas para ganar más.",
    "parrafo": "P6",
-   "ini": 109.253,
-   "fin": 116.613,
+   "ini": 111.353,
+   "fin": 118.713,
    "dur": 7.36,
    "palabras": 20,
    "sil": 38,
@@ -267,8 +268,8 @@
   {
    "frase": "En una anotaban a los indios que cobraban.",
    "parrafo": "P6",
-   "ini": 117.273,
-   "fin": 119.533,
+   "ini": 119.373,
+   "fin": 121.633,
    "dur": 2.26,
    "palabras": 8,
    "sil": 15,
@@ -280,8 +281,8 @@
   {
    "frase": "En la otra, a los que declaraban ante las cajas reales.",
    "parrafo": "P6",
-   "ini": 120.053,
-   "fin": 123.113,
+   "ini": 122.153,
+   "fin": 125.213,
    "dur": 3.06,
    "palabras": 11,
    "sil": 18,
@@ -293,8 +294,8 @@
   {
    "frase": "La segunda era más corta.",
    "parrafo": "P6",
-   "ini": 123.693,
-   "fin": 125.073,
+   "ini": 125.793,
+   "fin": 127.173,
    "dur": 1.38,
    "palabras": 5,
    "sil": 9,
@@ -306,8 +307,8 @@
   {
    "frase": "La diferencia se la quedaba el corregidor.",
    "parrafo": "golpe",
-   "ini": 125.673,
-   "fin": 128.293,
+   "ini": 127.773,
+   "fin": 130.393,
    "dur": 2.62,
    "palabras": 7,
    "sil": 15,
@@ -319,8 +320,8 @@
   {
    "frase": "La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete.",
    "parrafo": "P7",
-   "ini": 130.053,
-   "fin": 135.993,
+   "ini": 132.153,
+   "fin": 138.093,
    "dur": 5.94,
    "palabras": 18,
    "sil": 31,
@@ -332,8 +333,8 @@
   {
    "frase": "¿Y qué pasó con él?",
    "parrafo": "P7",
-   "ini": 136.453,
-   "fin": 137.493,
+   "ini": 138.553,
+   "fin": 139.593,
    "dur": 1.04,
    "palabras": 5,
    "sil": 5,
@@ -345,8 +346,8 @@
   {
    "frase": "Se llamaba Francisco Núñez de Villavicencio.",
    "parrafo": "P7",
-   "ini": 138.113,
-   "fin": 140.633,
+   "ini": 140.213,
+   "fin": 142.733,
    "dur": 2.52,
    "palabras": 6,
    "sil": 15,
@@ -358,8 +359,8 @@
   {
    "frase": "Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla.",
    "parrafo": "P7",
-   "ini": 141.093,
-   "fin": 145.833,
+   "ini": 143.193,
+   "fin": 147.933,
    "dur": 4.74,
    "palabras": 14,
    "sil": 30,
@@ -371,8 +372,8 @@
   {
    "frase": "Antes ya había comprado un título de noble, el de conde de Cañete.",
    "parrafo": "P7",
-   "ini": 146.933,
-   "fin": 150.533,
+   "ini": 149.033,
+   "fin": 152.633,
    "dur": 3.6,
    "palabras": 13,
    "sil": 23,
@@ -384,8 +385,8 @@
   {
    "frase": "Y luego, el de virrey del Perú.",
    "parrafo": "P7",
-   "ini": 151.073,
-   "fin": 152.773,
+   "ini": 153.173,
+   "fin": 154.873,
    "dur": 1.7,
    "palabras": 7,
    "sil": 9,
@@ -397,8 +398,8 @@
   {
    "frase": "Pero nunca se sentó en el sillón.",
    "parrafo": "P7",
-   "ini": 153.293,
-   "fin": 154.893,
+   "ini": 155.393,
+   "fin": 156.993,
    "dur": 1.6,
    "palabras": 7,
    "sil": 11,
@@ -410,8 +411,8 @@
   {
    "frase": "Murió en el viaje, antes de llegar a Lima.",
    "parrafo": "P7",
-   "ini": 155.533,
-   "fin": 157.693,
+   "ini": 157.633,
+   "fin": 159.793,
    "dur": 2.16,
    "palabras": 9,
    "sil": 14,
@@ -423,8 +424,8 @@
   {
    "frase": "Cayó enfermo en Acapulco, mientras esperaba el barco al Perú.",
    "parrafo": "P7",
-   "ini": 158.273,
-   "fin": 162.153,
+   "ini": 160.373,
+   "fin": 164.253,
    "dur": 3.88,
    "palabras": 10,
    "sil": 22,
@@ -436,8 +437,8 @@
   {
    "frase": "¿Era corrupto?",
    "parrafo": "P7",
-   "ini": 163.453,
-   "fin": 164.233,
+   "ini": 165.553,
+   "fin": 166.333,
    "dur": 0.78,
    "palabras": 2,
    "sil": 5,
@@ -449,8 +450,8 @@
   {
    "frase": "No alcanzó a gobernar, así que no se le conoce ningún robo.",
    "parrafo": "P7",
-   "ini": 165.053,
-   "fin": 168.673,
+   "ini": 167.153,
+   "fin": 170.773,
    "dur": 3.62,
    "palabras": 12,
    "sil": 21,
@@ -462,8 +463,8 @@
   {
    "frase": "Lo único seguro es lo que pagó y el título que le dieron.",
    "parrafo": "P7",
-   "ini": 169.313,
-   "fin": 172.813,
+   "ini": 171.413,
+   "fin": 174.913,
    "dur": 3.5,
    "palabras": 13,
    "sil": 20,
@@ -475,8 +476,8 @@
   {
    "frase": "Por tan solo doscientos cincuenta mil pesos.",
    "parrafo": "P7",
-   "ini": 173.753,
-   "fin": 176.473,
+   "ini": 175.853,
+   "fin": 178.573,
    "dur": 2.72,
    "palabras": 7,
    "sil": 13,
@@ -491,10 +492,10 @@
    "despues_de": "abajo.",
    "antes_de": "Arriba,",
    "objetivo_s": 1.5,
-   "inicio_s": 15.36,
+   "inicio_s": 17.46,
    "palabra_a_palabra_s": 1.58,
    "silencio_medido_s": 1.52,
-   "silencio_desde_s": 15.384,
+   "silencio_desde_s": 17.484,
    "dentro_de_tolerancia": true
   },
   {
@@ -502,10 +503,10 @@
    "despues_de": "España.",
    "antes_de": "Debajo,",
    "objetivo_s": 1.0,
-   "inicio_s": 21.02,
+   "inicio_s": 23.12,
    "palabra_a_palabra_s": 1.12,
    "silencio_medido_s": 1.0,
-   "silencio_desde_s": 21.058,
+   "silencio_desde_s": 23.158,
    "dentro_de_tolerancia": true
   },
   {
@@ -513,7 +514,7 @@
    "despues_de": "desterrar.",
    "antes_de": "Y",
    "objetivo_s": 1.0,
-   "inicio_s": 31.6,
+   "inicio_s": 33.7,
    "palabra_a_palabra_s": 1.067,
    "silencio_medido_s": null,
    "silencio_desde_s": null,
@@ -525,10 +526,10 @@
    "despues_de": "libro.",
    "antes_de": "Pero",
    "objetivo_s": 0.8,
-   "inicio_s": 52.707,
+   "inicio_s": 54.807,
    "palabra_a_palabra_s": 0.84,
    "silencio_medido_s": 0.808,
-   "silencio_desde_s": 52.729,
+   "silencio_desde_s": 54.829,
    "dentro_de_tolerancia": true
   },
   {
@@ -536,10 +537,10 @@
    "despues_de": "parte.",
    "antes_de": "Y",
    "objetivo_s": 1.5,
-   "inicio_s": 56.407,
+   "inicio_s": 58.507,
    "palabra_a_palabra_s": 1.493,
    "silencio_medido_s": 1.442,
-   "silencio_desde_s": 56.417,
+   "silencio_desde_s": 58.517,
    "dentro_de_tolerancia": true
   },
   {
@@ -547,10 +548,10 @@
    "despues_de": "provincia.",
    "antes_de": "El",
    "objetivo_s": 1.0,
-   "inicio_s": 73.42,
+   "inicio_s": 75.52,
    "palabra_a_palabra_s": 1.08,
    "silencio_medido_s": 1.012,
-   "silencio_desde_s": 73.446,
+   "silencio_desde_s": 75.546,
    "dentro_de_tolerancia": true
   },
   {
@@ -558,10 +559,10 @@
    "despues_de": "fuerza.",
    "antes_de": "A",
    "objetivo_s": 1.0,
-   "inicio_s": 93.72,
+   "inicio_s": 95.82,
    "palabra_a_palabra_s": 1.08,
    "silencio_medido_s": 1.011,
-   "silencio_desde_s": 93.74,
+   "silencio_desde_s": 95.84,
    "dentro_de_tolerancia": true
   },
   {
@@ -569,7 +570,7 @@
    "despues_de": "pagar.",
    "antes_de": "Y",
    "objetivo_s": 1.0,
-   "inicio_s": 108.2,
+   "inicio_s": 110.3,
    "palabra_a_palabra_s": 1.053,
    "silencio_medido_s": null,
    "silencio_desde_s": null,
@@ -581,10 +582,10 @@
    "despues_de": "corta.",
    "antes_de": "La",
    "objetivo_s": 0.5,
-   "inicio_s": 125.073,
+   "inicio_s": 127.173,
    "palabra_a_palabra_s": 0.6,
    "silencio_medido_s": 0.509,
-   "silencio_desde_s": 125.097,
+   "silencio_desde_s": 127.197,
    "dentro_de_tolerancia": true
   },
   {
@@ -592,10 +593,10 @@
    "despues_de": "corregidor.",
    "antes_de": "La",
    "objetivo_s": 1.6,
-   "inicio_s": 128.293,
+   "inicio_s": 130.393,
    "palabra_a_palabra_s": 1.76,
    "silencio_medido_s": 1.615,
-   "silencio_desde_s": 128.351,
+   "silencio_desde_s": 130.451,
    "dentro_de_tolerancia": true
   },
   {
@@ -603,7 +604,7 @@
    "despues_de": "Sevilla.",
    "antes_de": "Antes",
    "objetivo_s": 1.0,
-   "inicio_s": 145.833,
+   "inicio_s": 147.933,
    "palabra_a_palabra_s": 1.1,
    "silencio_medido_s": null,
    "silencio_desde_s": null,
@@ -615,10 +616,10 @@
    "despues_de": "Lima.",
    "antes_de": "Cayó",
    "objetivo_s": 0.5,
-   "inicio_s": 157.693,
+   "inicio_s": 159.793,
    "palabra_a_palabra_s": 0.58,
    "silencio_medido_s": 0.513,
-   "silencio_desde_s": 157.734,
+   "silencio_desde_s": 159.834,
    "dentro_de_tolerancia": true
   },
   {
@@ -626,10 +627,10 @@
    "despues_de": "Perú.",
    "antes_de": "¿Era",
    "objetivo_s": 1.2,
-   "inicio_s": 162.153,
+   "inicio_s": 164.253,
    "palabra_a_palabra_s": 1.3,
    "silencio_medido_s": 1.213,
-   "silencio_desde_s": 162.233,
+   "silencio_desde_s": 164.333,
    "dentro_de_tolerancia": true
   },
   {
@@ -637,73 +638,74 @@
    "despues_de": "dieron.",
    "antes_de": "Por",
    "objetivo_s": 0.9,
-   "inicio_s": 172.813,
+   "inicio_s": 174.913,
    "palabra_a_palabra_s": 0.94,
    "silencio_medido_s": 0.913,
-   "silencio_desde_s": 172.823,
+   "silencio_desde_s": 174.923,
    "dentro_de_tolerancia": true
   }
  ],
  "ritmo": {
   "P1": {
    "ini": 0.14,
-   "fin": 15.36,
-   "palabras": 40,
+   "fin": 17.46,
+   "palabras": 44,
    "pal_s_con_pausas_internas": 2.63,
    "pal_s_de_habla": 2.96,
-   "sil_s_de_habla": 5.93
+   "sil_s_de_habla": 5.93,
+   "nota_v4c": "2026-12-13: con «El conde de Cañete,» (+4 palabras); pal_s y sil_s de P1 son de antes de la apertura V4c (no recalculados)"
   },
   "P2": {
-   "ini": 16.94,
-   "fin": 21.02,
+   "ini": 19.04,
+   "fin": 23.12,
    "palabras": 12,
    "pal_s_con_pausas_internas": 2.94,
    "pal_s_de_habla": 2.94,
    "sil_s_de_habla": 5.39
   },
   "P3": {
-   "ini": 22.14,
-   "fin": 56.407,
+   "ini": 24.24,
+   "fin": 58.507,
    "palabras": 95,
    "pal_s_con_pausas_internas": 2.77,
    "pal_s_de_habla": 3.11,
    "sil_s_de_habla": 5.56
   },
   "P4": {
-   "ini": 57.9,
-   "fin": 73.42,
+   "ini": 60.0,
+   "fin": 75.52,
    "palabras": 43,
    "pal_s_con_pausas_internas": 2.77,
    "pal_s_de_habla": 3.0,
    "sil_s_de_habla": 5.72
   },
   "P5": {
-   "ini": 74.5,
-   "fin": 93.72,
+   "ini": 76.6,
+   "fin": 95.82,
    "palabras": 57,
    "pal_s_con_pausas_internas": 2.97,
    "pal_s_de_habla": 3.19,
    "sil_s_de_habla": 5.49
   },
   "P6": {
-   "ini": 94.8,
-   "fin": 125.073,
+   "ini": 96.9,
+   "fin": 127.173,
    "palabras": 80,
    "pal_s_con_pausas_internas": 2.64,
    "pal_s_de_habla": 2.98,
    "sil_s_de_habla": 5.48
   },
   "golpe": {
-   "ini": 125.673,
-   "fin": 128.293,
+   "ini": 127.773,
+   "fin": 130.393,
    "palabras": 7,
    "pal_s_con_pausas_internas": 2.67,
    "pal_s_de_habla": 2.67,
    "sil_s_de_habla": 5.73
   },
   "P7": {
-   "ini": 130.053,
-   "fin": 176.473,
+   "ini": 132.153,
+   "fin": 178.573,
    "palabras": 123,
    "pal_s_con_pausas_internas": 2.65,
    "pal_s_de_habla": 3.25,
@@ -721,17 +723,17 @@
  },
  "hits": {
   "golpe_ini": {
-   "s": 125.673,
-   "cuadro": 3770
+   "s": 127.773,
+   "cuadro": 3833
   },
   "golpe_corregidor": {
-   "s": 127.673,
-   "fin_s": 128.293,
-   "cuadro": 3830
+   "s": 129.773,
+   "fin_s": 130.393,
+   "cuadro": 3893
   },
   "silencio_desde": {
-   "s": 128.351,
-   "cuadro": 3851
+   "s": 130.451,
+   "cuadro": 3914
   },
   "fps": 30
  },

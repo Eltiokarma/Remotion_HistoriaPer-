@@ -471,5 +471,359 @@
   "ajustes_nota": "recortes de borde para que los silencios medidos con silencedetect a −50 dB queden como en V3 (1,52 / 1,615 / 0,512) y el del corte en 1,00",
   "master": "sin limitador nuevo sobre lo de V3; +0,4 dB a todo antes de codificar porque el libmp3lame de este contenedor baja 0,4–0,5 dB en mono (medido con un seno de 1 kHz, ruido rosa y la propia V3 recodificada); MP3 mono 128 kb/s (libmp3lame)",
   "empalmes_clic": "medido: en los cuatro empalmes la derivada máxima en ±50 ms queda entre −62 y −49 dBFS (la voz vecina llega a −16), así que no hay salto de muestra; no se escuchó"
+ },
+ "apertura_v4c": {
+  "fecha": "2026-12-13",
+  "pedido": "Karma: «Al principio del video decimos \"Un comerciante\"... tenemos que decir \"El Conde de cañete\"». Dato: biblia.md l. 36–37 (Quiroz p. 71, n. 25: «El comerciante Francisco de Villavicencio, conde de Cañete»)",
+  "cambio": {
+   "antes": "Un comerciante paga doscientos cincuenta mil pesos por ser virrey.",
+   "despues": "El conde de Cañete, un comerciante, paga doscientos cincuenta mil pesos por ser virrey.",
+   "como": "solo esa frase regenerada; empalmada en la onda de V4"
+  },
+  "voz": "sku3dGbfu1taqEDqvHsQ (Joder Jolines)",
+  "modelo": "eleven_v4",
+  "ajuste": "B: stability 0.35, similarity_boost 0.8, style 0.35, language_code es; sin speed",
+  "continuidad": "previous_text = «Virreinato del Perú, mil seiscientos noventa y seis.»; next_text = las dos frases siguientes de T1 («Pagar por ese cargo… de abajo.»)",
+  "referencia_vecinas": {
+   "Virreinato…1696 (V4 0–3,4 s)": {
+    "LUFS": -16.0,
+    "centroide_hz": 327,
+    "graves_db": 3.6,
+    "agudos_db": -19.4,
+    "f0_mediana_hz": 116
+   },
+   "Un comerciante…virrey (V4 3,7–7,5 s, la que se reemplaza)": {
+    "LUFS": -16.2,
+    "centroide_hz": 379,
+    "graves_db": 1.6,
+    "agudos_db": -19.5,
+    "f0_mediana_hz": 119
+   },
+   "Pagar…abajo (V4 7,7–15,5 s)": {
+    "LUFS": -15.6,
+    "centroide_hz": 508,
+    "graves_db": -2.1,
+    "agudos_db": -21.8,
+    "f0_mediana_hz": 114
+   },
+   "como": "graves = energía 80–300 Hz sobre 300–3000 Hz en tramos sonoros (cercanía al micrófono); agudos = 4–10 kHz sobre 300–3000 Hz; f0 por autocorrelación (estimación gruesa). Script en el scratch de la sesión (rasgos.py, f0.py), no se guardó en el repo."
+  },
+  "tomas": [
+   {
+    "toma": "T1c_t1",
+    "elegida": true,
+    "motivo": "elegida: la que más se parece a la voz que la rodea. Final de «virrey.» que cae (≈ 96 Hz de mediana, como el «virrey.» de la toma vieja, ≈ 93 Hz) y «Cañete,» que queda suspendido (104 → 107 Hz); espectro: centroide 325 Hz y graves −80–300 Hz +3,2 dB sobre 300–3000 Hz, entre los de las frases vecinas (+3,6 «Virreinato…» y −2,1 «Pagar…»). Pausas de las comas 0,36 y 0,50 s.",
+    "pedido": {
+     "text": "[calm] [serious] El conde de Cañete, un comerciante, paga doscientos cincuenta mil pesos por ser virrey.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "Virreinato del Perú, mil seiscientos noventa y seis.",
+     "next_text": "Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo."
+    },
+    "duracion_archivo_s": 6.113,
+    "habla_s": 5.56,
+    "palabras": [
+     [
+      "El",
+      0.12,
+      0.22
+     ],
+     [
+      "conde",
+      0.3,
+      0.6
+     ],
+     [
+      "de",
+      0.62,
+      0.7
+     ],
+     [
+      "Cañete,",
+      0.76,
+      1.22
+     ],
+     [
+      "un",
+      1.58,
+      1.68
+     ],
+     [
+      "comerciante,",
+      1.74,
+      2.4
+     ],
+     [
+      "paga",
+      2.9,
+      3.12
+     ],
+     [
+      "250",
+      3.46,
+      4.2
+     ],
+     [
+      "000",
+      4.24,
+      4.38
+     ],
+     [
+      "pesos",
+      4.5,
+      4.8
+     ],
+     [
+      "por",
+      4.9,
+      5.0
+     ],
+     [
+      "ser",
+      5.08,
+      5.24
+     ],
+     [
+      "virrey.",
+      5.28,
+      5.68
+     ]
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "El conde de Cañete, un comerciante, paga 250 000 pesos por ser virrey.",
+    "rasgos_toma_cruda": {
+     "LUFS": -22.3,
+     "centroide_hz": 325,
+     "graves_db": 3.2,
+     "agudos_db": -21.3,
+     "f0_mediana_hz": 119
+    }
+   },
+   {
+    "toma": "T1c_t2",
+    "elegida": false,
+    "motivo": "descartada: «virrey.» con fundamental estimada alta (mediana ≈ 191 Hz, final ≈ 257 Hz): puede ser un error de octava del estimador, pero si no lo es, la frase termina en suspenso y choca con «Pagar» (inferido; no escuchado)",
+    "pedido": {
+     "text": "[calm] [serious] El conde de Cañete, un comerciante, paga doscientos cincuenta mil pesos por ser virrey.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "Virreinato del Perú, mil seiscientos noventa y seis.",
+     "next_text": "Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo."
+    },
+    "duracion_archivo_s": 6.113,
+    "habla_s": 5.5,
+    "palabras": [
+     [
+      "El",
+      0.12,
+      0.2
+     ],
+     [
+      "conde",
+      0.28,
+      0.56
+     ],
+     [
+      "de",
+      0.58,
+      0.66
+     ],
+     [
+      "Cañete,",
+      0.72,
+      1.16
+     ],
+     [
+      "un",
+      1.58,
+      1.68
+     ],
+     [
+      "comerciante,",
+      1.72,
+      2.4
+     ],
+     [
+      "paga",
+      2.84,
+      3.06
+     ],
+     [
+      "250",
+      3.4,
+      4.12
+     ],
+     [
+      "000",
+      4.16,
+      4.3
+     ],
+     [
+      "pesos",
+      4.44,
+      4.76
+     ],
+     [
+      "por",
+      4.84,
+      4.96
+     ],
+     [
+      "ser",
+      5.04,
+      5.18
+     ],
+     [
+      "virrey.",
+      5.24,
+      5.62
+     ]
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "El conde de Cañete, un comerciante, paga 250 000 pesos por ser virrey.",
+    "rasgos_toma_cruda": {
+     "LUFS": -22.3,
+     "centroide_hz": 340,
+     "graves_db": 3.0,
+     "agudos_db": -20.8,
+     "f0_mediana_hz": 119
+    }
+   },
+   {
+    "toma": "T1c_t3",
+    "elegida": false,
+    "motivo": "descartada por poco: casi igual a t1; el final de «pesos» cae antes (≈ 98 Hz) y «virrey.» tiene un final dudoso en el estimador (350 Hz = sin tono fiable); graves +2,3 dB, el más lejos de las vecinas",
+    "pedido": {
+     "text": "[calm] [serious] El conde de Cañete, un comerciante, paga doscientos cincuenta mil pesos por ser virrey.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "Virreinato del Perú, mil seiscientos noventa y seis.",
+     "next_text": "Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo."
+    },
+    "duracion_archivo_s": 6.113,
+    "habla_s": 5.52,
+    "palabras": [
+     [
+      "El",
+      0.12,
+      0.2
+     ],
+     [
+      "conde",
+      0.28,
+      0.56
+     ],
+     [
+      "de",
+      0.58,
+      0.66
+     ],
+     [
+      "Cañete,",
+      0.72,
+      1.18
+     ],
+     [
+      "un",
+      1.6,
+      1.68
+     ],
+     [
+      "comerciante,",
+      1.74,
+      2.4
+     ],
+     [
+      "paga",
+      2.88,
+      3.1
+     ],
+     [
+      "250",
+      3.44,
+      4.16
+     ],
+     [
+      "000",
+      4.2,
+      4.36
+     ],
+     [
+      "pesos",
+      4.5,
+      4.8
+     ],
+     [
+      "por",
+      4.9,
+      5.0
+     ],
+     [
+      "ser",
+      5.08,
+      5.22
+     ],
+     [
+      "virrey.",
+      5.26,
+      5.64
+     ]
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "El conde de Cañete, un comerciante, paga 250 000 pesos por ser virrey.",
+    "rasgos_toma_cruda": {
+     "LUFS": -22.4,
+     "centroide_hz": 351,
+     "graves_db": 2.3,
+     "agudos_db": -21.3,
+     "f0_mediana_hz": 119
+    }
+   }
+  ],
+  "montaje": {
+   "piezas": [
+    {
+     "v4_s": [
+      0.0,
+      3.8075
+     ],
+     "origen": "V4 anterior hasta el mínimo de energía (−72 dBFS) entre la inspiración tras «1696.» y «Un»"
+    },
+    {
+     "v4_s": [
+      3.8075,
+      9.5585
+     ],
+     "origen": "T1c_t1 de 0,0645 s (−91 dBFS) a 5,8155 s (−83 dBFS), +6,17 dB (iguala la sonoridad integrada de la frase que reemplaza, −16,2 LUFS) y alimiter a −2,2 dBFS sobremuestreado a 176,4 kHz, como en V3/V4; fundidos cruzados de 10 ms en aire"
+    },
+    {
+     "v4_s": [
+      9.5585,
+      180.6305
+     ],
+     "origen": "V4 anterior desde 7,4585 s (aire a −80 dBFS antes de «Pagar»): el agregado queda en 2,100 s exactos (63 cuadros)"
+    }
+   ],
+   "pausas": "tras «1696.» 0,64 s (antes 0,62); tras «virrey.» 0,56 s palabra a palabra (antes 0,62), silencio a −50 dB ≈ 0,59 s",
+   "empalmes_clic": "medido: derivada máxima en ±5 ms del empalme 1: −62 dBFS; en ±50 ms del empalme 2: −63 dBFS (no hay salto de muestra). No se escuchó.",
+   "master": "MP3 mono 128 kb/s con +0,4 dB (la codificación baja ~0,4 LU): −16,0 LUFS, LRA 3,9, pico −2,0 dBTP (ebur128 peak=true). Copia de public/ a 80 kb/s con −0,1 dB: −16,5 LUFS (la composición le suma +0,5 dB), pico −2,3 dBTP. Lo que no cambió pasa por una cuarta codificación MP3.",
+   "duracion_ffprobe_s": 180.663
+  },
+  "costo": "3 tomas de text-to-speech (≈ 90 caracteres cada una) y 4 llamadas a Scribe (3 tomas + el MP3 final); créditos no medidos (la clave no tiene permiso user_read)"
  }
 }

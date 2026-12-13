@@ -159,3 +159,42 @@ energía de cada pausa (−71 a −82 dBFS), un número entero de cuadros cada u
 - `palabras.json`, `tiempos.json` y `mapa_v3_a_v4.json` llevan los tiempos ya desplazados (no se volvió a transcribir: el desplazamiento
   es exacto, comprobado por correlación con la onda anterior, ≤ 2 muestras). El mapa lista los puntos en `silencios_añadidos`.
   `cotejo.json` y `generacion.json` siguen con los tiempos de antes de los silencios.
+
+## Apertura V4c: «El conde de Cañete» (2026-12-13)
+
+Pedido de Karma: «Al principio del video decimos "Un comerciante"... tenemos que decir "El Conde de cañete", porque luego no
+mencionamos ese título hasta cuando preguntamos "qué pasó con el conde..?"». Dato: `../../biblia.md` l. 36–37 (Quiroz p. 71, n. 25:
+«El comerciante Francisco de Villavicencio, conde de Cañete»).
+
+| Antes | Ahora | Cómo |
+|---|---|---|
+| «Un comerciante paga doscientos cincuenta mil pesos por ser virrey.» | «**El conde de Cañete, un comerciante,** paga doscientos cincuenta mil pesos por ser virrey.» | solo esa frase regenerada (3 tomas) y empalmada en la onda |
+
+- **Voz y ajuste:** los de siempre («Joder Jolines», `eleven_v4`, ajuste B, `language_code` es, sin `speed`). `previous_text` = «Virreinato
+  del Perú, mil seiscientos noventa y seis.»; `next_text` = las dos frases siguientes de T1. Pedidos y tomas en `generacion.json` ·
+  `apertura_v4c`.
+- **Toma elegida: T1c_t1** (medido / inferido). Las tres dicen el texto completo (Scribe) y sin eventos de audio. Elegí la t1 porque es la
+  que más se parece a la voz que la rodea: su espectro (centroide 325 Hz; graves 80–300 Hz a +3,2 dB sobre 300–3000 Hz) queda entre el
+  de «Virreinato… 1696» (327 Hz, +3,6 dB) y el de «Pagar… abajo» (508 Hz, −2,1 dB), y su «virrey.» cae como el de la toma vieja
+  (fundamental ≈ 96 Hz contra ≈ 93 Hz). La t2 parece terminar «virrey.» en alto (≈ 191 Hz; puede ser un error de octava del estimador);
+  la t3 es casi igual a la t1, con los graves más lejos de las vecinas. **Nadie la escuchó todavía.**
+- **Empalme:** la onda V4 se corta en 3,8075 s (−72 dBFS, después de la inspiración que sigue a «1696.», justo antes de «Un») y se
+  retoma en el aire antes de «Pagar» (7,4585 s, −80 dBFS); en medio, la toma (0,0645–5,8155 s) con +6,17 dB (iguala la sonoridad de la
+  frase que reemplaza, −16,2 LUFS) y el limitador de V3/V4 (−2,2 dBFS). Fundidos cruzados de 10 ms en aire. Derivada máxima junto a los
+  empalmes: −62 y −63 dBFS (sin salto de muestra).
+- **El tic de «noventa y seis» y la pausa:** el tic suena en el cuadro V3 29 (0,97 s → V4 ≈ 1,65 s, en «mil seiscientos…»), antes del empalme: no se mueve. La pausa tras
+  «1696.» queda en 0,64 s palabra a palabra (antes 0,62) con la inspiración original; la de «virrey.» → «Pagar», en 0,56 s (antes 0,62).
+- **Lo que se agrega:** **+2,100 s exactos = 63 cuadros** (92 610 muestras) **desde 3,81 s**. Todo lo que sigue se corrió eso mismo: en
+  `palabras.json`, `tiempos.json` (frases, pausas, ritmo, hits: el golpe pasa al cuadro 3833) y `mapa_v3_a_v4.json` (anclas, tramos de
+  desfase constante, cambios y `silencios_añadidos` · `v4_s`). Comprobado con Scribe sobre el MP3 final: 426 de las 428 palabras
+  posteriores caen a ±0,05 s del tiempo corrido (las otras dos, «4» y «¿Era», son ruido de Scribe ya conocido).
+- **Duración:** 180,663 s por ffprobe (antes 178,573); `DURACION_V4` 5358 → **5420** cuadros. (El MP3 nuevo trae 10 ms menos de relleno
+  al final: por eso son 62 cuadros más de composición y no 63.)
+- **Nivel:** `sh03_v4_voz.mp3` a 128 kb/s con +0,4 dB: **−16,0 LUFS**, LRA 3,9 LU, pico **−2,0 dBTP**. La copia de
+  `public/shorts/ep1/sh03/animatic_v4/` a 80 kb/s con −0,1 dB: −16,5 LUFS (la composición le suma +0,5 dB), pico −2,3 dBTP.
+- **Cotejo:** 461 de 461 palabras (100 %), sin diferencias ni eventos de audio (`cotejo.json`).
+- **Costo:** lo que no cambió pasa por una **cuarta** codificación MP3 (desconocido de oído). Las tomas siguen sin estar en R2 (están en
+  el scratchpad de la sesión, como las de V3 y V4).
+- **La imagen:** en el mapa, «Un» (V3) corresponde a «un» (V4); para la IMAGEN, `retiempo.ts` · `APERTURA` hace entrar al comerciante con
+  «El» y estira su pose quieta sobre «conde de Cañete, un comerciante» hasta «paga». El rótulo «el conde de Cañete / comerciante» entra
+  con «conde» y su segunda línea con «comerciante» (`PlanosB1B2` · P1). Informe completo: `../apertura_v4c.md`.
