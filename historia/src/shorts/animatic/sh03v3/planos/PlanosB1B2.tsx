@@ -93,21 +93,26 @@ const PilaYEtiqueta: React.FC<{ conv?: number }> = ({ conv = 0 }) => (
  * (27,468 g de ley 0,9306, estándar de 1497) = 6 390 kg ≈ 205 400 onzas troy; × 43,7–45,1 USD/oz (10–12 dic. 2026) =
  * 9,0–9,3 millones de dólares → «≈ US$ 9 millones». Soles: × 3,472 (SUNAT, 10 dic. 2026) ≈ 31–32 millones → «≈ S/ 31 millones».
  */
-export const CONVERSION = { usd: '≈ US$ 9 millones*', nota: ['*valor de su plata al precio', 'de hoy (dic. 2026)'], soles: '≈ S/ 31 millones' } as const;
-/** la tira de la conversión, colgada bajo la etiqueta del precio (coordenadas de la etiqueta: origen arriba a la izquierda) */
-export const Conversion: React.FC<{ k: number; e?: number }> = ({ k, e = 1 }) => (k <= 0.002 ? null : (
-  <g opacity={k} transform={`translate(26 ${ETQ.h + 12 - 14 * (1 - k)}) scale(${e})`}>
-    <path d="M0 0H600V84H0Z" fill={TINTA.papel} stroke={TINTA.tinta} strokeWidth={4} strokeLinejoin="round" />
-    <text x={22} y={60} fontFamily={fuente.maquina} fontSize={54} fill={TINTA.tinta}>{CONVERSION.usd}</text>
+export const CONVERSION = { usd: '≈ US$ 9 millones*', nota: ['*valor de su plata al precio', 'de hoy (dic. 2026)'], soles: '≈ S/ 31 millones*' } as const;
+/** alto de una tira de la conversión y el aire entre dos tiras colgadas */
+const TIRA = { h: 84, aire: 10 } as const;
+/**
+ * La tira de la conversión, colgada bajo la etiqueta del precio (coordenadas de la etiqueta: origen arriba a la izquierda). `fila` 0 es
+ * la de los dólares; la 1 (los soles, solo en el plano final, cierre V4d) cuelga debajo, igual de ancha y del mismo cuerpo.
+ */
+export const Conversion: React.FC<{ k: number; e?: number; fila?: 0 | 1 }> = ({ k, e = 1, fila = 0 }) => (k <= 0.002 ? null : (
+  <g opacity={k} transform={`translate(26 ${ETQ.h + 12 + fila * (TIRA.h + TIRA.aire) * e - 14 * (1 - k)}) scale(${e})`}>
+    <path d={`M0 0H600V${TIRA.h}H0Z`} fill={TINTA.papel} stroke={TINTA.tinta} strokeWidth={4} strokeLinejoin="round" />
+    <text x={22} y={60} fontFamily={fuente.maquina} fontSize={54} fill={TINTA.tinta}>{fila === 0 ? CONVERSION.usd : CONVERSION.soles}</text>
   </g>
 ));
 /**
- * La nota del asterisco: pantalla (1080 × 1920), abajo a la izquierda sobre una banda de papel. `soles` agrega la cifra en soles
- * (solo en el plano final, donde queda quieta). Dura lo que tarda en leerse a 17 c/s (47 caracteres ≈ 2,8 s) o queda quieta.
+ * La nota del asterisco: pantalla (1080 × 1920), abajo a la izquierda sobre una banda de papel. Dura lo que tarda en leerse a 17 c/s
+ * (47 caracteres ≈ 2,8 s) o queda quieta. (Cierre V4d: los soles ya no van aquí; en el plano final cuelgan en su propia tira.)
  */
-export const NotaPlata: React.FC<{ k: number; soles?: boolean; y?: number }> = ({ k, soles = false, y = 1720 }) => {
+export const NotaPlata: React.FC<{ k: number; y?: number }> = ({ k, y = 1720 }) => {
   if (k <= 0.002) return null;
-  const lineas = soles ? [...CONVERSION.nota.slice(0, 1), `${CONVERSION.nota[1]}: ${CONVERSION.soles}`] : [...CONVERSION.nota];
+  const lineas = [...CONVERSION.nota];
   // banda con el mismo aire arriba y abajo (18 px sobre la altura de mayúsculas, 18 bajo los descendentes)
   const h = 74 + (lineas.length - 1) * 50;
   return (

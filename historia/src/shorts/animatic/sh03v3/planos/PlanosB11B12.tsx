@@ -48,6 +48,9 @@ export const BR = {
   /** Karma 12-12: la conversión entra con «doscientos» («250» V3 175,62 s = V4 172,44 s). Auditoría de dirección (2026-12-12):
    *  en 5250 caía en «solo», 0,61 s antes de la cifra (medido con palabras.json): se leía «≈ US$ 9 millones» antes de oír el precio */
   conversion: 5269,
+  /** cierre V4d (Karma, 2026-12-13: «pasa a soles la tira grande del final»): «≈ S/ 31 millones*» cuelga bajo los dólares cuando la
+   *  voz termina «pesos.» (V3 177,22 s = 5317 → V4 178,40 s): no pisa la cifra dicha ni el último golpe del tema, que cae en «pesos» */
+  soles: 5318,
 } as const;
 
 /* ═════════════════════ piezas comunes ═════════════════════ */
@@ -111,20 +114,22 @@ const EtiquetaPrecio: React.FC = () => (
   </g>
 );
 /** la pila y la etiqueta (giro: grados que se suman a la inclinación de la etiqueta) */
-const PilaYEtiqueta: React.FC<{ giro?: number; conv?: number }> = ({ giro = 0, conv = 0 }) => (
+const PilaYEtiqueta: React.FC<{ giro?: number; conv?: number; soles?: number }> = ({ giro = 0, conv = 0, soles = 0 }) => (
   <g>
     {PILA.map((p, i) => <Moneda key={i} x={p.x} y={p.y} />)}
-    <g transform={`translate(${ETQ.x} ${ETQ.y}) rotate(${(ETQ.rot + giro).toFixed(3)})`}><EtiquetaPrecio /><Conversion k={conv} e={1.35} /></g>
+    <g transform={`translate(${ETQ.x} ${ETQ.y}) rotate(${(ETQ.rot + giro).toFixed(3)})`}>
+      <EtiquetaPrecio /><Conversion k={conv} e={1.35} /><Conversion k={soles} e={1.35} fila={1} />
+    </g>
   </g>
 );
 const desdeP2 = (S: { x: number; y: number; s: number }) => `translate(${S.x} ${S.y}) scale(${S.s / S2.s}) translate(${-S2.x} ${-S2.y})`;
 
 /** El sillón (apagado o encendido) con la pila y la etiqueta, al pie `S`. `luz` = cuánto se encendió el tapiz. */
-const SillonConPrecio: React.FC<{ S: { x: number; y: number; s: number }; luz?: number; conv?: number }> = ({ S, luz = 1, conv = 0 }) => (
+const SillonConPrecio: React.FC<{ S: { x: number; y: number; s: number }; luz?: number; conv?: number; soles?: number }> = ({ S, luz = 1, conv = 0, soles = 0 }) => (
   <g>
     {luz < 0.999 ? <Obj fig={SITIAL_APAGADO} x={S.x} y={S.y} s={S.s} /> : null}
     <Obj fig={SITIAL_LUZ} x={S.x} y={S.y} s={S.s} op={luz} />
-    <g transform={desdeP2(S)}><PilaYEtiqueta conv={conv} /></g>
+    <g transform={desdeP2(S)}><PilaYEtiqueta conv={conv} soles={soles} /></g>
   </g>
 );
 
@@ -477,16 +482,18 @@ const CENTRO10: Pt = { x: 540, y: 1000 };
 const R10: React.FC<{ f: number }> = ({ f }) => {
   // el único movimiento de cámara del tramo: hacia el cojín vacío, y se detiene en «pesos»
   const e = 1 + 0.06 * tramo(f, BR.por, BR.pesos - BR.por, 'solemne');
-  // Karma 12-12: «≈ US$ 9 millones*» cuelga de la etiqueta mientras la voz dice la cifra; la nota (con soles) queda quieta hasta
-  // el último cuadro: 5289–5380 = 3,0 s para 64 caracteres (auditoría 12-12: entra con «doscientos»; los primeros 47, «*valor de su
-  // plata al precio de hoy (dic. 2026)», ya se leyeron en P2: lo nuevo es «≈ S/ 31 millones», 16 c en 3,0 s). Fuera del grupo con empuje: no se mueve
+  // Karma 12-12: «≈ US$ 9 millones*» cuelga de la etiqueta mientras la voz dice la cifra (entra con «doscientos»). Cierre V4d (Karma,
+  // 2026-12-13): «≈ S/ 31 millones*» cuelga debajo, otra tira del mismo tamaño, cuando la voz termina «pesos.» (V4 178,43 s → último
+  // cuadro 180,47 s: 2,0 s para 17 caracteres, 1,0 s a 17 c/s). Un rótulo nuevo a la vez; encendidos: etiqueta, dólares, nota, soles = 4.
+  // La nota ya no repite los soles: solo «*valor de su plata al precio de hoy (dic. 2026)» (47 c, ya leídos en P2), quieta hasta el
+  // final, fuera del grupo con empuje: no se mueve
   return (
     <>
     <g transform={`translate(${CENTRO10.x} ${CENTRO10.y}) scale(${e.toFixed(5)}) translate(${-CENTRO10.x} ${-CENTRO10.y})`}>
       <Fondo><FondoSalon cx={S_R10.x} piso={S_R10.y} e={1.25} /></Fondo>
-      <SillonConPrecio S={S_R10} conv={tramo(f, BR.conversion, 8, 'ligero')} />
+      <SillonConPrecio S={S_R10} conv={tramo(f, BR.conversion, 8, 'ligero')} soles={tramo(f, BR.soles, 8, 'ligero')} />
     </g>
-    <NotaPlata k={tramo(f, BR.conversion + 12, 8, 'ligero')} soles />
+    <NotaPlata k={tramo(f, BR.conversion + 12, 8, 'ligero')} />
     </>
   );
 };
