@@ -100,10 +100,10 @@ const TIRA = { h: 84, aire: 10 } as const;
  * La tira de la conversión, colgada bajo la etiqueta del precio (coordenadas de la etiqueta: origen arriba a la izquierda). `fila` 0 es
  * la de los dólares; la 1 (los soles, solo en el plano final, cierre V4d) cuelga debajo, igual de ancha y del mismo cuerpo.
  */
-export const Conversion: React.FC<{ k: number; e?: number; fila?: 0 | 1 }> = ({ k, e = 1, fila = 0 }) => (k <= 0.002 ? null : (
+export const Conversion: React.FC<{ k: number; e?: number; fila?: 0 | 1; texto?: string }> = ({ k, e = 1, fila = 0, texto }) => (k <= 0.002 ? null : (
   <g opacity={k} transform={`translate(26 ${ETQ.h + 12 + fila * (TIRA.h + TIRA.aire) * e - 14 * (1 - k)}) scale(${e})`}>
     <path d={`M0 0H600V${TIRA.h}H0Z`} fill={TINTA.papel} stroke={TINTA.tinta} strokeWidth={4} strokeLinejoin="round" />
-    <text x={22} y={60} fontFamily={fuente.maquina} fontSize={54} fill={TINTA.tinta}>{fila === 0 ? CONVERSION.usd : CONVERSION.soles}</text>
+    <text x={22} y={60} fontFamily={fuente.maquina} fontSize={54} fill={TINTA.tinta}>{texto ?? (fila === 0 ? CONVERSION.usd : CONVERSION.soles)}</text>
   </g>
 ));
 /**

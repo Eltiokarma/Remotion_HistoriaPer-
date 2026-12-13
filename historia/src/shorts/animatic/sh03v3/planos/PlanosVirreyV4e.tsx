@@ -58,7 +58,7 @@ const CORONA = corona2();
 const SITIAL = sitial2(true);
 
 /* ─────────── la etiqueta de un precio o de un cargo (la misma forma que la de P2: rectángulo con punta y ojal) ─────────── */
-const Tag: React.FC<{ w: number; h: number; texto?: string; tam?: number; escribe?: number; ojal?: string }> = ({ w, h, texto, tam = 44, escribe = 1, ojal = FONDO3.ocre }) => (
+export const Tag: React.FC<{ w: number; h: number; texto?: string; tam?: number; escribe?: number; ojal?: string }> = ({ w, h, texto, tam = 44, escribe = 1, ojal = FONDO3.ocre }) => (
   <g strokeLinejoin="round">
     <path d={`M0 0H${w}L${w + h * 0.32} ${h / 2}L${w} ${h}H0Z`} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} />
     <circle cx={w + 2} cy={h / 2} r={h * 0.08} fill={ojal} stroke={TINTA.tinta} strokeWidth={3} />
@@ -265,16 +265,16 @@ const FARDOS = (() => {
   const r = azar(semillaDe('sh03-v4e-fardos'));
   return [{ x: 190, y: 1310, w: 250, h: 130 }, { x: 130, y: 1182, w: 220, h: 120 }, { x: 300, y: 1184, w: 200, h: 116 }].map((b, i) => ({ ...b, rot: r.rango(-4, 4), d: [0, 4, 8][i] }));
 })();
-const Fardo: React.FC<{ w: number; h: number }> = ({ w, h }) => (
+export const Fardo: React.FC<{ w: number; h: number }> = ({ w, h }) => (
   <g strokeLinejoin="round">
     <path d={`M${-w / 2} 0Q${-w / 2 - 8} ${-h / 2} ${-w / 2} ${-h}H${w / 2}Q${w / 2 + 8} ${-h / 2} ${w / 2} 0Z`} fill={TINTA.medio} stroke={TINTA.tinta} strokeWidth={6} />
     <path d={`M${-w * 0.22} 0V${-h}M${w * 0.22} 0V${-h}M${-w / 2} ${-h / 2}H${w / 2}`} stroke={TINTA.tinta} strokeWidth={4} fill="none" />
   </g>
 );
 /** la cédula real: un pliego con la coronita y el lacre (rojo apagado: un sello, no la culpa) */
-const ROJO_APAGADO = '#8A4B3C';
-const CEDULA = { w: 230, h: 300 };
-const Cedula: React.FC = () => {
+export const ROJO_APAGADO = '#8A4B3C';
+export const CEDULA = { w: 230, h: 300 };
+export const Cedula: React.FC = () => {
   const { w, h } = CEDULA;
   return (
     <g strokeLinejoin="round">
