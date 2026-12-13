@@ -627,3 +627,31 @@ Datos que la voz o la pantalla usan desde la regrabación de s02, s08 y s09 (sin
 - **La Fuente**: Q, p. 158 (ministro de Hacienda de Vidal en 1843; la sospecha de los 23 000 dólares, ya registrada arriba).
 - **La Mar**: Q, p. 146 (la elección de 1827 y la cuenta de Quiroz, «SEGÚN QUIROZ · P. 146, N. 48»).
 - **Actas con seis campos** (NIVEL_EP1): Monteagudo, Q, p. 131 (ministro de San Martín, 1821-1822; salida obligada del Perú); Bolívar, Q, p. 133 (más de un millón de pesos, premio del Congreso en 1826; el libro no cuenta ningún castigo); Quirós, Q, p. 154, n. 69 y p. 165 (el contrato de 1840 por 90 000 pesos, rescindido en 1841). Donde el libro no da el monto, el campo dice «NO CONSTA EN EL LIBRO».
+
+## Añadidos del guion v9 (13 de diciembre de 2026): el contexto de los caudillos
+
+Datos nuevos de `guion-v9.md` (escenas nuevas s07 y s08 y frases `NUEVA v9`). Página impresa de Quiroz = página del PDF + 1
+(`bibliografia/quiroz-2013-texto/`). Cotejados por una segunda pasada independiente: `flujo/vueltas/V1-episodio/cotejo_v9_2026-12-13.md`.
+
+| Dato | Fuente |
+|---|---|
+| Monteagudo, asesinado en Lima en 1825 | Q, p. 130, n. 4 |
+| Sayán 1821 (58 testigos, el capitán Juan Delgado); Chincha Baja 1825 (29 vecinos, el gobernador Juan Pablo Santa Cruz, protegido de La Fuente); «peor que el de los españoles» | Q, pp. 132–133 |
+| Gamarra, prefecto del Cuzco: bienes eclesiásticos y 580 medallas (80 de oro) para Bolívar | Q, p. 134 |
+| Bolívar deja el poder en 1826; Bolívar y Sucre formaron a los primeros caudillos | Q, p. 134 |
+| El golpe que lleva a Riva-Agüero a la presidencia (1823); su grado militar | Q, pp. 138 y 145 |
+| La ley de pena de muerte para el empleado de aduanas cómplice del contrabando, rara vez aplicada | Q, p. 144 |
+| Caudillos como cabezas de redes de patronazgo; Gamarra y La Fuente, prefectos del sur | Q, pp. 144–145, 151 |
+| La Mar, elegido en 1827, «uno de los pocos» honestos; la guerra con Colombia, el golpe de 1829 y el fin del único gobierno «más o menos honrado» | Q, pp. 146–147 (Seminario 2016, p. 411, da 1828 para la guerra; va el año de Quiroz) |
+| El millón pedido al Congreso; «ordeñar» las rentas del sur; Puno 49 000 pesos; unos 300 000 en total; la carta de Gamarra (Piura, 17 de junio de 1829) | Q, pp. 147–148 y n. 51 |
+| Préstamos forzosos después de casi cualquier rebelión | Q, p. 149 |
+| El abono de aduanas (90 % en promedio); mil oficiales para cuatro mil hombres según el cónsul británico (1834) | Q, p. 151 y n. 59 |
+| Orbegoso y el destierro de Gamarra; Salaverry, 1835, su manifiesto (Quiroz lo fecha «1825»: errata por 1835) y las contribuciones según el diplomático de EE. UU.; la salida de La Fuente en 1831 | Q, p. 153 y n. 68 |
+| Quirós nombrado prefecto de Junín por Gamarra (1833) y su respaldo a Gamarra | Q, p. 154 |
+| Santa Cruz, presidente de Bolivia; la Confederación; las recompensas de 1836; Elías y las haciendas; el millón de 1839 | Q, pp. 146 y 156 |
+| Otero, 1838, «hasta» dos millones (Quiroz lo toma de Basadre, que cita a Vidal) | Q, p. 131, n. 6 |
+| La muerte de Gamarra en la guerra con Bolivia (1841) y la anarquía que siguió | Q, p. 158; Markham 1892, pp. 333–334 |
+| Castilla presidente tras vencer a Vivanco (1844–1845) | Q, pp. 158 y 160 |
+| Préstamos de urgencia de las décadas de 1830 y 1840, pagados «en parte» por conexiones con los caudillos | Q, p. 169 |
+| Cuadro A.7: colonia tardía 41 %, independencia temprana 139 %, Gamarra/La Fuente 80 %, Castilla 1.º 41 %; «muy alta corrupción» es más del 30 % | Q, pp. 551 y 554 |
+| La definición de la Confederación («juntó a los dos países bajo su mando») | `[DEF]` nuestra, con Bruno Seminario, *El desarrollo de la economía peruana en la era moderna. Precios, población, demanda y producción desde 1700* (e-book, 2016), p. 411 («Después de Bolívar, estalló la lucha por el poder y la guerra civil. El episodio más destacado fue la Confederación Peruano-Boliviana»), cotejada en `bibliografia/seminario-2016-texto/` |

@@ -1165,12 +1165,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [V1-episodio/decision.md](historia/videos/002-saqueo-patriota/flujo/vueltas/V1-episodio/decision.md) · [V1-episodio/pieza.md](historia/videos/002-saqueo-patriota/flujo/vueltas/V1-episodio/pieza.md) · [V1-episodio/tira_v1b.jpg](historia/videos/002-saqueo-patriota/flujo/vueltas/V1-episodio/tira_v1b.jpg)
 - [ ] **Ep. 2: guion v9, un solo episodio largo con el contexto de los caudillos (1826–1849)** `e2-v9-guion` — 🔄 en curso
-  - Entregable: historia/videos/002-saqueo-patriota/guion-v9.md (borrador): dos escenas nuevas (s07 «Los caudillos», s08 «El segundo millón»), más casos del saqueo patriota en s02, s03, s04, s06, s09, s10 y s11; las viejas s07–s09 pasan a s09–s11. ≈ 25 min de voz. Escrita con Taller de Mairena y Escribidor Escribano, con cotejo independiente contra Quiroz. Las frases aprobadas que cambian van marcadas CAMBIA v9 y esperan el sí de Gerson.
+  - Entregable: historia/videos/002-saqueo-patriota/guion-v9.md (borrador): dos escenas nuevas (s07 «Los caudillos», s08 «El segundo millón»), más casos del saqueo patriota en s02, s03, s04, s06, s09, s10 y s11; las viejas s07–s09 pasan a s09–s11. ≈ 25 min 20 s de voz. Escrita con Taller de Mairena y Escribidor Escribano, con cotejo independiente contra Quiroz (1 alto, 9 medios y 12 bajos, aplicados). Las frases aprobadas que cambian van marcadas CAMBIA v9 y esperan el sí de Gerson.
   - Depende de: `e2-v1-tira`
   - Prevista: — · Real: 2026-12-13 → …
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Bloqueo: Aprobación de Gerson de la v9 y de las frases CAMBIA v9
-  - Evidencia: [002-saqueo-patriota/guion-v9.md](historia/videos/002-saqueo-patriota/guion-v9.md)
+  - Evidencia: [002-saqueo-patriota/guion-v9.md](historia/videos/002-saqueo-patriota/guion-v9.md) · [V1-episodio/cotejo_v9_2026-12-13.md](historia/videos/002-saqueo-patriota/flujo/vueltas/V1-episodio/cotejo_v9_2026-12-13.md)
 - [ ] **Ep. 2: regrabar la voz de la v8 en ElevenLabs («Joder Jolines», eleven_v4), las 10 escenas, por acto** `e2-v8-regrabar` — ⏳ pendiente
   - Entregable: Una toma por escena, en ElevenLabs por regla de Gerson (2026-12-12), de las 10 escenas: las tomas de hoy son del clon de Higgsfield, y mezclarlas cambiaría el timbre en las costuras. Cada toma cotejada contra la v8, con −16 LUFS y un salto de tono menor a 2 semitonos en las costuras. Primero el acto piloto. Solo en un acto con fe (acta_fe_v8_2026-12-12.md: los cinco la tienen).
   - Depende de: `e2-v0-largos`

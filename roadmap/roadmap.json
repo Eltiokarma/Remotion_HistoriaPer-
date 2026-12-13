@@ -4108,7 +4108,7 @@
       "id": "e2-v9-guion",
       "fase": "e2",
       "titulo": "Ep. 2: guion v9, un solo episodio largo con el contexto de los caudillos (1826–1849)",
-      "entregable": "historia/videos/002-saqueo-patriota/guion-v9.md (borrador): dos escenas nuevas (s07 «Los caudillos», s08 «El segundo millón»), más casos del saqueo patriota en s02, s03, s04, s06, s09, s10 y s11; las viejas s07–s09 pasan a s09–s11. ≈ 25 min de voz. Escrita con Taller de Mairena y Escribidor Escribano, con cotejo independiente contra Quiroz. Las frases aprobadas que cambian van marcadas CAMBIA v9 y esperan el sí de Gerson.",
+      "entregable": "historia/videos/002-saqueo-patriota/guion-v9.md (borrador): dos escenas nuevas (s07 «Los caudillos», s08 «El segundo millón»), más casos del saqueo patriota en s02, s03, s04, s06, s09, s10 y s11; las viejas s07–s09 pasan a s09–s11. ≈ 25 min 20 s de voz. Escrita con Taller de Mairena y Escribidor Escribano, con cotejo independiente contra Quiroz (1 alto, 9 medios y 12 bajos, aplicados). Las frases aprobadas que cambian van marcadas CAMBIA v9 y esperan el sí de Gerson.",
       "estado": "en_curso",
       "depende_de": [
         "e2-v1-tira"
@@ -4120,7 +4120,8 @@
       },
       "bloqueo": "Aprobación de Gerson de la v9 y de las frases CAMBIA v9",
       "evidencia": [
-        "historia/videos/002-saqueo-patriota/guion-v9.md"
+        "historia/videos/002-saqueo-patriota/guion-v9.md",
+        "historia/videos/002-saqueo-patriota/flujo/vueltas/V1-episodio/cotejo_v9_2026-12-13.md"
       ],
       "tiempo": {
         "humano_min": null,
