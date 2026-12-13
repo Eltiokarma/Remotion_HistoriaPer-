@@ -204,7 +204,7 @@ export const MapaCorregimientos: React.FC<{
       ) : null}
       {/* «Lima», nombre de lugar en cursiva, con la flecha hacia afuera del cuadro: el mando entra desde ahí */}
       <text x={30} y={yLima - 40} fontFamily={fuente.imprentaItalica} fontSize={50} fill={TINTA.tinta} opacity={kLima}>‹ Lima</text>
-      <Rotulo id="v4c-p10-corr" texto="corregimientos" x={560} y={300} k={tramo(f, provincia + 2, 10, 'ligero')} />
+      <Rotulo id="v4c-p10-corr" texto="corregimientos" x={330} y={300} k={tramo(f, provincia + 2, 10, 'ligero')} />
     </g>
   );
 };
