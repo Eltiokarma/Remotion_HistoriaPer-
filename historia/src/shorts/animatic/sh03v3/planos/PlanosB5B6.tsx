@@ -158,7 +158,7 @@ const CRIOLLO_R5 = armar('comerciante', rigDe2('comerciante', 'quieto'), { ...OP
  * 3,98:1 (medido; ≥ 3:1 de parte gráfica).
  */
 export const ROJO_BANDERA = '#B8543E';
-const BANDERA = { x0: 4, y0: -342, w: 130, h: 90 };
+export const BANDERA = { x0: 4, y0: -342, w: 130, h: 90 };
 /** un brazo del aspa: tronco con nudos (muñones cortados) alternados a cada lado */
 const TroncoNudoso: React.FC<{ a: [number, number]; b: [number, number] }> = ({ a, b }) => {
   const dx = b[0] - a[0], dy = b[1] - a[1];
@@ -190,7 +190,8 @@ const Bandera: React.FC<{ ola: number }> = ({ ola }) => {
   );
 };
 /** la nave: casco de tinta (viene de la Corona), velas claras. Origen = la línea de flotación */
-const Nave: React.FC<{ x: number; y: number; s: number; cabeceo: number; ola?: number }> = ({ x, y, s, cabeceo, ola = 0 }) => (
+/** `pabellon` (sh10, propuestas): otra tela en lugar de la Cruz de Borgoña (el pabellón blanco de las naves francesas). */
+export const Nave: React.FC<{ x: number; y: number; s: number; cabeceo: number; ola?: number; pabellon?: React.ReactNode }> = ({ x, y, s, cabeceo, ola = 0, pabellon }) => (
   <g transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${cabeceo.toFixed(2)}) scale(${s})`} strokeLinejoin="round">
     <line x1={0} y1={-10} x2={0} y2={BANDERA.y0 - 8} stroke={TINTA.tinta} strokeWidth={7} />
     <line x1={-70} y1={-10} x2={-70} y2={-150} stroke={TINTA.tinta} strokeWidth={6} />
@@ -198,7 +199,7 @@ const Nave: React.FC<{ x: number; y: number; s: number; cabeceo: number; ola?: n
     <path d="M-64 -140C-14 -118 -12 -60 -64 -30Z" fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} />
     <path d="M-150 -26H140L104 30H-118Z" fill={TINTA.tinta} stroke={TINTA.tinta} strokeWidth={5} />
     <path d="M70 -26L140 -60V-26Z" fill={TINTA.tinta} />
-    <Bandera ola={ola} />
+    {pabellon ?? <Bandera ola={ola} />}
   </g>
 );
 const R5: React.FC<{ f: number }> = ({ f }) => {
