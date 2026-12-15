@@ -12,7 +12,7 @@ Actualizado: **2026-12-15**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **119** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **120** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -58,6 +58,7 @@ gantt
   Convertir el Compendio de historia económica del Perú, tomo 5 (Contreras ed. 2020) a Markdown :done, f0contreras2020tomo5markdown, 2026-12-15, 1d
   Índice para navegar el Compendio (tomos 2 a 5) índice temático e índice de cada libro enlazado a las páginas :done, f0compendioindice, 2026-12-15, 1d
   Catálogo de cuadros, gráficos, mapas e imágenes del Compendio (tomos 2 a 5) :done, f0compendiocatalogo, 2026-12-15, 1d
+  Cuadros del Compendio (tomos 2 a 5) rearmados como tablas, con su estado de verificación :done, f0compendiocuadros, 2026-12-15, 1d
   section Fase 1 · Tanda 1 de muestras (5 s)
   01 Diez monedas → 30 % (Manim) :done, t1manim, 2026-11-03, 1d
   02 Cordillera, lago y barco en tinta (SVG + Rough.js) :done, t1tinta, 2026-11-03, 1d
@@ -299,6 +300,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: 214 cuadros, 103 gráficos, 10 mapas, 1 figura y 5 imágenes sin número en los capítulos, y 294 cuadros del apéndice. Gráficos, mapas e imágenes solo tienen título y página: no están en el texto. Enlaces comprobados, ninguno roto.
   - Evidencia: [contreras-2020-tomo2-texto/Catalogo_cuadros_y_figuras.md](historia/bibliografia/contreras-2020-tomo2-texto/Catalogo_cuadros_y_figuras.md) · [contreras-2020-tomo3-texto/Catalogo_cuadros_y_figuras.md](historia/bibliografia/contreras-2020-tomo3-texto/Catalogo_cuadros_y_figuras.md) · [contreras-2020-tomo4-texto/Catalogo_cuadros_y_figuras.md](historia/bibliografia/contreras-2020-tomo4-texto/Catalogo_cuadros_y_figuras.md) · [contreras-2020-tomo5-texto/Catalogo_cuadros_y_figuras.md](historia/bibliografia/contreras-2020-tomo5-texto/Catalogo_cuadros_y_figuras.md)
+- [x] **Cuadros del Compendio (tomos 2 a 5) rearmados como tablas, con su estado de verificación** `f0-compendio-cuadros` — ✅ hecho
+  - Entregable: Cuadros_reconstruidos.md en la carpeta de texto de cada tomo, con los cuadros que se pueden rearmar sin adivinar, marcados verificados o sin verificar, y una columna de estado en cada catálogo con el motivo de los que no se rearmaron.
+  - Depende de: `f0-compendio-catalogo`
+  - Prevista: — · Real: 2026-12-15
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: De 508 cuadros (capítulos y apéndice): 9 rearmados y verificados (totales o sumas que cuadran), 137 rearmados sin verificar (sin totales, o con alguno que no cuadra, dicho en cada uno) y 362 no rearmados porque el texto extraído no permite alinear las cifras sin adivinar. Ninguna cifra corregida ni completada; no hubo cotejo con el PDF.
+  - Evidencia: [contreras-2020-tomo2-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo2-texto/Cuadros_reconstruidos.md) · [contreras-2020-tomo3-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo3-texto/Cuadros_reconstruidos.md) · [contreras-2020-tomo4-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo4-texto/Cuadros_reconstruidos.md) · [contreras-2020-tomo5-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo5-texto/Cuadros_reconstruidos.md)
 
 ### Fase 1 · Tanda 1 de muestras (5 s)
 
