@@ -4370,6 +4370,33 @@
         "render_s": null,
         "maquina": null
       }
+    },
+    {
+      "id": "f0-contreras-cueto-2007-markdown",
+      "fase": "f0",
+      "titulo": "Convertir Historia del Perú contemporáneo (Contreras y Cueto 2007) a Markdown, limpiando el OCR",
+      "entregable": "Un archivo por capítulo con ancla por página impresa, índice de páginas, registro de correcciones y de tramos dudosos del OCR, control de conversión y LEEME con método, tasa de corrección y páginas que faltan.",
+      "estado": "hecho",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-15",
+        "fin": "2026-12-15"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/bibliografia/contreras-cueto-2007-texto/LEEME.md",
+        "historia/bibliografia/contreras-cueto-2007-texto/Correcciones_OCR.csv",
+        "historia/bibliografia/contreras-cueto-2007-texto/Dudosos_OCR.csv",
+        "historia/bibliografia/contreras-cueto-2007-texto/Control_conversion.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "421 páginas de PDF; 13 sin texto en el OCR (mapas, láminas y páginas en blanco). 7.653 cambios en el texto (4,7 % de 162.139 palabras), casi todos palabras partidas que se juntaron; 673 tramos dudosos marcados ⟦ ⟧. Sin cotejo con el PDF: citas y cifras se comprueban ahí."
     }
   ]
 }

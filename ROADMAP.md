@@ -12,7 +12,7 @@ Actualizado: **2026-12-15**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **120** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
+✅ hecho: **121** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -60,6 +60,7 @@ gantt
   Índice para navegar el Compendio (tomos 2 a 5) índice temático e índice de cada libro enlazado a las páginas :done, f0compendioindice, 2026-12-15, 1d
   Catálogo de cuadros, gráficos, mapas e imágenes del Compendio (tomos 2 a 5) :done, f0compendiocatalogo, 2026-12-15, 1d
   Cuadros del Compendio (tomos 2 a 5) rearmados como tablas, con su estado de verificación :done, f0compendiocuadros, 2026-12-15, 1d
+  Convertir Historia del Perú contemporáneo (Contreras y Cueto 2007) a Markdown, limpiando el OCR :done, f0contrerascueto2007markdown, 2026-12-15, 1d
   section Fase 1 · Tanda 1 de muestras (5 s)
   01 Diez monedas → 30 % (Manim) :done, t1manim, 2026-11-03, 1d
   02 Cordillera, lago y barco en tinta (SVG + Rough.js) :done, t1tinta, 2026-11-03, 1d
@@ -314,6 +315,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: —
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Bloqueo: Faltan los PDF de los tomos 2 a 5: solo se recibió el texto extraído, que no trae las figuras.
+- [x] **Convertir Historia del Perú contemporáneo (Contreras y Cueto 2007) a Markdown, limpiando el OCR** `f0-contreras-cueto-2007-markdown` — ✅ hecho
+  - Entregable: Un archivo por capítulo con ancla por página impresa, índice de páginas, registro de correcciones y de tramos dudosos del OCR, control de conversión y LEEME con método, tasa de corrección y páginas que faltan.
+  - Prevista: — · Real: 2026-12-15
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: 421 páginas de PDF; 13 sin texto en el OCR (mapas, láminas y páginas en blanco). 7.653 cambios en el texto (4,7 % de 162.139 palabras), casi todos palabras partidas que se juntaron; 673 tramos dudosos marcados ⟦ ⟧. Sin cotejo con el PDF: citas y cifras se comprueban ahí.
+  - Evidencia: [contreras-cueto-2007-texto/LEEME.md](historia/bibliografia/contreras-cueto-2007-texto/LEEME.md) · [contreras-cueto-2007-texto/Correcciones_OCR.csv](historia/bibliografia/contreras-cueto-2007-texto/Correcciones_OCR.csv) · [contreras-cueto-2007-texto/Dudosos_OCR.csv](historia/bibliografia/contreras-cueto-2007-texto/Dudosos_OCR.csv) · [contreras-cueto-2007-texto/Control_conversion.json](historia/bibliografia/contreras-cueto-2007-texto/Control_conversion.json)
 
 ### Fase 1 · Tanda 1 de muestras (5 s)
 
