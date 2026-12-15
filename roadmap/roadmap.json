@@ -4237,7 +4237,35 @@
         "render_s": null,
         "maquina": null
       },
-      "nota": "547 posiciones de página: 473 folios leídos, 74 inferidos. Las páginas 1 y 549 del PDF no se leyeron en la extracción. Los cuadros quedaron como texto corrido, sin reconstruir: una cifra de un cuadro se coteja con el PDF. Del Compendio faltan los tomos 1 (prehispánico) y 5 (1930-1980)."
+      "nota": "547 posiciones de página: 473 folios leídos, 74 inferidos. Las páginas 1 y 549 del PDF no se leyeron en la extracción. Los cuadros quedaron como texto corrido, sin reconstruir: una cifra de un cuadro se coteja con el PDF."
+    },
+    {
+      "id": "f0-contreras-2020-tomo5-markdown",
+      "fase": "f0",
+      "titulo": "Convertir el Compendio de historia económica del Perú, tomo 5 (Contreras ed. 2020) a Markdown",
+      "entregable": "Un archivo por capítulo con ancla por página impresa, índice de páginas, control de conversión y LEEME con criterios y límites.",
+      "estado": "hecho",
+      "depende_de": [
+        "f0-contreras-2020-tomo4-markdown"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-15",
+        "fin": "2026-12-15"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/bibliografia/contreras-2020-tomo5.md",
+        "historia/bibliografia/contreras-2020-tomo5-texto/LEEME.md",
+        "historia/bibliografia/contreras-2020-tomo5-texto/Control_conversion.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "665 posiciones de página: 535 folios leídos, 130 inferidos. Las páginas 1 y 667 del PDF no se leyeron en la extracción. Los cuadros quedaron como texto corrido, sin reconstruir: una cifra de un cuadro se coteja con el PDF. Del Compendio falta solo el tomo 1 (prehispánico)."
     }
   ]
 }
