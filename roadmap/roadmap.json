@@ -4180,6 +4180,30 @@
         "render_s": null,
         "maquina": "contenedor"
       }
+    },
+    {
+      "id": "e1-investigacion-guerra-sucesion",
+      "fase": "f0",
+      "titulo": "Ep. 1 · investigación: la guerra de Sucesión, el comercio y el contrabando (1700–1724)",
+      "entregable": "historia/videos/005-la-plata-y-el-mercurio/investigacion_guerra_sucesion_2026-12-15.md: qué movía el contrabando, la guerra y la feria de Portobelo, los barcos franceses, las salidas de la plata, ganadores y perdedores, los virreyes 1689–1736, y opciones para el Ep. 1 largo (contexto, extender o partir). Cada afirmación con su nivel de evidencia (Quiroz y Seminario con página; web sin abrir; memoria). Aviso a la cuenta largos en el buzón.",
+      "estado": "hecho",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-15",
+        "fin": "2026-12-15"
+      },
+      "nota": "Quedan pendientes (§7 del archivo): abrir los artículos web, verificar cuatro virreyes y la Real Cédula de 1701. Lo sigue la cuenta largos con Karma.",
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/investigacion_guerra_sucesion_2026-12-15.md",
+        "historia/videos/largos/buzon/2026-12-15_1638_flujo-a-largos_guerra-de-sucesion-ep1.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      }
     }
   ]
 }

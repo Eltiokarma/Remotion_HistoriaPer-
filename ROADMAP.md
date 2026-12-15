@@ -12,7 +12,7 @@ Actualizado: **2026-12-11**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **113** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
+✅ hecho: **114** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -53,6 +53,7 @@ gantt
   Texturas que Remotion no espera (Papel y otras) prevención común :done, infrapapel, 2026-11-03, 1d
   Convertir las partes 2 a 6 de Quiroz 2013 a Markdown :done, f0quirozmarkdownpartes26, 2026-11-30, 1d
   Convertir la parte 1 de Quiroz 2013 a Markdown y recotejar el Ep. 1 con ella :done, f0quirozmarkdownparte1, 2026-12-01, 1d
+  Ep. 1 · investigación la guerra de Sucesión, el comercio y el contrabando (1700–1724) :done, e1investigacionguerrasucesion, 2026-12-15, 1d
   section Fase 1 · Tanda 1 de muestras (5 s)
   01 Diez monedas → 30 % (Manim) :done, t1manim, 2026-11-03, 1d
   02 Cordillera, lago y barco en tinta (SVG + Rough.js) :done, t1tinta, 2026-11-03, 1d
@@ -259,6 +260,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Bloqueo: Esperando que Karma apruebe el texto antes de generar la voz (FLUJO_SHORTS.md, regla de la chicha, punto 17)
   - Evidencia: [v1/guion.md](historia/videos/shorts/ep1/sh10/v1/guion.md) · [v1/voz_trabajo.txt](historia/videos/shorts/ep1/sh10/v1/voz_trabajo.txt)
+- [x] **Ep. 1 · investigación: la guerra de Sucesión, el comercio y el contrabando (1700–1724)** `e1-investigacion-guerra-sucesion` — ✅ hecho
+  - Entregable: historia/videos/005-la-plata-y-el-mercurio/investigacion_guerra_sucesion_2026-12-15.md: qué movía el contrabando, la guerra y la feria de Portobelo, los barcos franceses, las salidas de la plata, ganadores y perdedores, los virreyes 1689–1736, y opciones para el Ep. 1 largo (contexto, extender o partir). Cada afirmación con su nivel de evidencia (Quiroz y Seminario con página; web sin abrir; memoria). Aviso a la cuenta largos en el buzón.
+  - Prevista: — · Real: 2026-12-15
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Quedan pendientes (§7 del archivo): abrir los artículos web, verificar cuatro virreyes y la Real Cédula de 1701. Lo sigue la cuenta largos con Karma.
+  - Evidencia: [005-la-plata-y-el-mercurio/investigacion_guerra_sucesion_2026-12-15.md](historia/videos/005-la-plata-y-el-mercurio/investigacion_guerra_sucesion_2026-12-15.md) · [buzon/2026-12-15_1638_flujo-a-largos_guerra-de-sucesion-ep1.md](historia/videos/largos/buzon/2026-12-15_1638_flujo-a-largos_guerra-de-sucesion-ep1.md)
 
 ### Fase 1 · Tanda 1 de muestras (5 s)
 
