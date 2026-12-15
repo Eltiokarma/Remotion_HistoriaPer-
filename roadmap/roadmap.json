@@ -4351,6 +4351,84 @@
         "maquina": null
       },
       "nota": "436 entradas de índice; la página de cada una se comprobó buscando el título en el texto y 5 no se encontraron (marcadas con asterisco). El índice temático es una búsqueda de palabras, no una lectura."
+    },
+    {
+      "id": "f0-compendio-catalogo",
+      "fase": "f0",
+      "titulo": "Catálogo de cuadros, gráficos, mapas e imágenes del Compendio (tomos 2 a 5)",
+      "entregable": "Catalogo_cuadros_y_figuras.md en la carpeta de texto de cada tomo, con número, tipo, título, fuente y enlace a la página de cada cuadro, gráfico, mapa e imagen, y el índice del apéndice cuantitativo; enlazado desde contreras-2020-compendio.md y los LEEME.",
+      "estado": "hecho",
+      "depende_de": [
+        "f0-compendio-indice"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-15",
+        "fin": "2026-12-15"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/bibliografia/contreras-2020-tomo2-texto/Catalogo_cuadros_y_figuras.md",
+        "historia/bibliografia/contreras-2020-tomo3-texto/Catalogo_cuadros_y_figuras.md",
+        "historia/bibliografia/contreras-2020-tomo4-texto/Catalogo_cuadros_y_figuras.md",
+        "historia/bibliografia/contreras-2020-tomo5-texto/Catalogo_cuadros_y_figuras.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "214 cuadros, 103 gráficos, 10 mapas, 1 figura y 5 imágenes sin número en los capítulos, y 294 cuadros del apéndice. Gráficos, mapas e imágenes solo tienen título y página: no están en el texto. Enlaces comprobados, ninguno roto."
+    },
+    {
+      "id": "f0-compendio-cuadros",
+      "fase": "f0",
+      "titulo": "Cuadros del Compendio (tomos 2 a 5) rearmados como tablas, con su estado de verificación",
+      "entregable": "Cuadros_reconstruidos.md en la carpeta de texto de cada tomo, con los cuadros que se pueden rearmar sin adivinar, marcados verificados o sin verificar, y una columna de estado en cada catálogo con el motivo de los que no se rearmaron.",
+      "estado": "hecho",
+      "depende_de": [
+        "f0-compendio-catalogo"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-15",
+        "fin": "2026-12-15"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/bibliografia/contreras-2020-tomo2-texto/Cuadros_reconstruidos.md",
+        "historia/bibliografia/contreras-2020-tomo3-texto/Cuadros_reconstruidos.md",
+        "historia/bibliografia/contreras-2020-tomo4-texto/Cuadros_reconstruidos.md",
+        "historia/bibliografia/contreras-2020-tomo5-texto/Cuadros_reconstruidos.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "De 508 cuadros (capítulos y apéndice): 9 rearmados y verificados (totales o sumas que cuadran), 137 rearmados sin verificar (sin totales, o con alguno que no cuadra, dicho en cada uno) y 362 no rearmados porque el texto extraído no permite alinear las cifras sin adivinar. Ninguna cifra corregida ni completada; no hubo cotejo con el PDF."
+    },
+    {
+      "id": "f0-compendio-figuras",
+      "fase": "f0",
+      "titulo": "Gráficos, mapas e imágenes del Compendio (tomos 2 a 5) extraídos del PDF",
+      "entregable": "Imagen de cada gráfico, mapa e imagen del catálogo, subida a R2 con su manifiesto y enlazada desde Catalogo_cuadros_y_figuras.md; de paso, cotejar con el PDF los cuadros que no se pudieron rearmar.",
+      "estado": "bloqueado",
+      "depende_de": [
+        "f0-compendio-catalogo"
+      ],
+      "prevista": null,
+      "real": null,
+      "bloqueo": "Faltan los PDF de los tomos 2 a 5: solo se recibió el texto extraído, que no trae las figuras.",
+      "evidencia": [],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      }
     }
   ]
 }

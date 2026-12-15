@@ -23,6 +23,8 @@ Un archivo por capítulo (cada uno con su autor). Dentro, cada página impresa t
 
 - **Indice_paginas.csv**: correspondencia de cada posición de la extracción con su página impresa, su archivo y su ancla, y si el número se leyó del folio o se infirió.
 - **Control_conversion.json**: conteos de la conversión.
+- **Catalogo_cuadros_y_figuras.md**: todos los cuadros, gráficos, mapas e imágenes que el texto rotula, de los capítulos y del apéndice cuantitativo, con su número, título, fuente y enlace a la página. Los gráficos, mapas e imágenes no están en el texto: el catálogo dice en qué página impresa verlos en el PDF.
+- **Cuadros_reconstruidos.md**: los cuadros que se pudieron rearmar como tabla a partir del texto, con su estado, su página, sus notas y su fuente.
 
 ## Criterios y límites
 
@@ -34,5 +36,5 @@ Un archivo por capítulo (cada uno con su autor). Dentro, cada página impresa t
 - Las líneas se unen en párrafos por longitud de línea y puntuación final. Los títulos de apertura de capítulo quedan pegados al primer párrafo, y algún párrafo puede quedar partido o unido de más.
 - Los cortes de palabra marcados en la extracción se cierran cuando ambos lados son minúsculas; los demás conservan el guion.
 - Las notas al pie quedan en la página donde aparecen, con su número original, sin marcar. Las llamadas de nota quedan como cifra pegada a la palabra.
-- **Cuadros, gráficos e imágenes no están reconstruidos**: los cuadros salen como texto corrido, celda tras celda, y en el apéndice las cifras de columnas o filas vecinas pueden quedar pegadas. Para citar una cifra de un cuadro, cotejarla con el PDF.
+- **Cuadros, gráficos e imágenes.** En el texto de los capítulos los cuadros salen como texto corrido, celda tras celda, y en el apéndice las cifras de columnas o filas vecinas pueden quedar pegadas. Los que se pudieron rearmar sin adivinar están como tablas en Cuadros_reconstruidos.md, marcados *verificados* (sus totales o sumas cuadran) o *sin verificar*; el catálogo dice el estado de cada uno y, si no se rearmó, por qué. Ninguna cifra se corrigió ni completó. Los gráficos, mapas e imágenes no están en el texto. Para citar una cifra de un cuadro, cotejarla con el PDF.
 - No hubo cotejo visual ni revisión editorial palabra por palabra. Las citas para los videos se copian de aquí con su página y, si la cifra importa, se comprueban en el PDF.

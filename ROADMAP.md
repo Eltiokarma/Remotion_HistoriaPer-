@@ -12,7 +12,7 @@ Actualizado: **2026-12-15**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **118** · 🔄 en curso: **17** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
+✅ hecho: **120** · 🔄 en curso: **17** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **7** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -33,6 +33,7 @@ Actualizado: **2026-12-15**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 - `serie-biblioteca-referencias-r2-20261204` Biblioteca R2 completa para la nueva tanda de recursos: La descarga íntegra requiere una conexión de nube con acceso de lectura a historia-recursos.
 - `e1-investigacion-guerra-sucesion` Ep. 1 · Verificar la investigación de flujo sobre la guerra de Sucesión, el comercio y el contrabando (1700–1724) y proponer qué hacer con el episodio: Gerson decidió el 15-XII-2026 ordenar el Ep. 1 en orden cronológico (1560–1821) y cambiar el gancho de Huancavelica. Falta que elija partir en 2 o en 3 y el nuevo gancho. No se toca el guion hasta que apruebe.
 - `f0-flujo-largos` Flujo de trabajo de los videos largos (desde el Ep. 3), diseñado por la mesa de skills, y buzón entre cuentas: Esperando la aprobación de Gerson (FLUJO_LARGOS.md §11), incluido el pedido permanente del render de revisión por acto (§11, punto 3; historia/CLAUDE.md §14)
+- `f0-compendio-figuras` Gráficos, mapas e imágenes del Compendio (tomos 2 a 5) extraídos del PDF: Faltan los PDF de los tomos 2 a 5: solo se recibió el texto extraído, que no trae las figuras.
 
 ## Vista temporal
 
@@ -58,6 +59,8 @@ gantt
   Convertir el Compendio de historia económica del Perú, tomo 4 (Contreras ed. 2020) a Markdown :done, f0contreras2020tomo4markdown, 2026-12-15, 1d
   Convertir el Compendio de historia económica del Perú, tomo 5 (Contreras ed. 2020) a Markdown :done, f0contreras2020tomo5markdown, 2026-12-15, 1d
   Índice para navegar el Compendio (tomos 2 a 5) índice temático e índice de cada libro enlazado a las páginas :done, f0compendioindice, 2026-12-15, 1d
+  Catálogo de cuadros, gráficos, mapas e imágenes del Compendio (tomos 2 a 5) :done, f0compendiocatalogo, 2026-12-15, 1d
+  Cuadros del Compendio (tomos 2 a 5) rearmados como tablas, con su estado de verificación :done, f0compendiocuadros, 2026-12-15, 1d
   section Fase 1 · Tanda 1 de muestras (5 s)
   01 Diez monedas → 30 % (Manim) :done, t1manim, 2026-11-03, 1d
   02 Cordillera, lago y barco en tinta (SVG + Rough.js) :done, t1tinta, 2026-11-03, 1d
@@ -178,7 +181,7 @@ gantt
   Ep. 2 V0 de diagnóstico con el flujo de los largos (biblia y guion v8) :done, e2v0largos, 2026-12-11, 2d
 ```
 
-Sin fecha (35): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e1-guion-v7-virreyes` (🔄 en curso), `e1-investigacion-guerra-sucesion` (⛔ bloqueado), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `e2-v8-regrabar` (⏳ pendiente).
+Sin fecha (36): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `f0-compendio-figuras` (⛔ bloqueado), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e1-guion-v7-virreyes` (🔄 en curso), `e1-investigacion-guerra-sucesion` (⛔ bloqueado), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `e2-v8-regrabar` (⏳ pendiente).
 
 ## Tareas
 
@@ -292,6 +295,26 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: 436 entradas de índice; la página de cada una se comprobó buscando el título en el texto y 5 no se encontraron (marcadas con asterisco). El índice temático es una búsqueda de palabras, no una lectura.
   - Evidencia: [bibliografia/contreras-2020-compendio.md](historia/bibliografia/contreras-2020-compendio.md)
+- [x] **Catálogo de cuadros, gráficos, mapas e imágenes del Compendio (tomos 2 a 5)** `f0-compendio-catalogo` — ✅ hecho
+  - Entregable: Catalogo_cuadros_y_figuras.md en la carpeta de texto de cada tomo, con número, tipo, título, fuente y enlace a la página de cada cuadro, gráfico, mapa e imagen, y el índice del apéndice cuantitativo; enlazado desde contreras-2020-compendio.md y los LEEME.
+  - Depende de: `f0-compendio-indice`
+  - Prevista: — · Real: 2026-12-15
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: 214 cuadros, 103 gráficos, 10 mapas, 1 figura y 5 imágenes sin número en los capítulos, y 294 cuadros del apéndice. Gráficos, mapas e imágenes solo tienen título y página: no están en el texto. Enlaces comprobados, ninguno roto.
+  - Evidencia: [contreras-2020-tomo2-texto/Catalogo_cuadros_y_figuras.md](historia/bibliografia/contreras-2020-tomo2-texto/Catalogo_cuadros_y_figuras.md) · [contreras-2020-tomo3-texto/Catalogo_cuadros_y_figuras.md](historia/bibliografia/contreras-2020-tomo3-texto/Catalogo_cuadros_y_figuras.md) · [contreras-2020-tomo4-texto/Catalogo_cuadros_y_figuras.md](historia/bibliografia/contreras-2020-tomo4-texto/Catalogo_cuadros_y_figuras.md) · [contreras-2020-tomo5-texto/Catalogo_cuadros_y_figuras.md](historia/bibliografia/contreras-2020-tomo5-texto/Catalogo_cuadros_y_figuras.md)
+- [x] **Cuadros del Compendio (tomos 2 a 5) rearmados como tablas, con su estado de verificación** `f0-compendio-cuadros` — ✅ hecho
+  - Entregable: Cuadros_reconstruidos.md en la carpeta de texto de cada tomo, con los cuadros que se pueden rearmar sin adivinar, marcados verificados o sin verificar, y una columna de estado en cada catálogo con el motivo de los que no se rearmaron.
+  - Depende de: `f0-compendio-catalogo`
+  - Prevista: — · Real: 2026-12-15
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: De 508 cuadros (capítulos y apéndice): 9 rearmados y verificados (totales o sumas que cuadran), 137 rearmados sin verificar (sin totales, o con alguno que no cuadra, dicho en cada uno) y 362 no rearmados porque el texto extraído no permite alinear las cifras sin adivinar. Ninguna cifra corregida ni completada; no hubo cotejo con el PDF.
+  - Evidencia: [contreras-2020-tomo2-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo2-texto/Cuadros_reconstruidos.md) · [contreras-2020-tomo3-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo3-texto/Cuadros_reconstruidos.md) · [contreras-2020-tomo4-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo4-texto/Cuadros_reconstruidos.md) · [contreras-2020-tomo5-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo5-texto/Cuadros_reconstruidos.md)
+- [ ] **Gráficos, mapas e imágenes del Compendio (tomos 2 a 5) extraídos del PDF** `f0-compendio-figuras` — ⛔ bloqueado
+  - Entregable: Imagen de cada gráfico, mapa e imagen del catálogo, subida a R2 con su manifiesto y enlazada desde Catalogo_cuadros_y_figuras.md; de paso, cotejar con el PDF los cuadros que no se pudieron rearmar.
+  - Depende de: `f0-compendio-catalogo`
+  - Prevista: — · Real: —
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Bloqueo: Faltan los PDF de los tomos 2 a 5: solo se recibió el texto extraído, que no trae las figuras.
 
 ### Fase 1 · Tanda 1 de muestras (5 s)
 
