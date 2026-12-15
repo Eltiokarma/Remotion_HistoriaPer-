@@ -12,7 +12,7 @@ Actualizado: **2026-12-15**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **120** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **120** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -32,6 +32,7 @@ Actualizado: **2026-12-15**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 - `e2-arco-guiones` Guiones del Prólogo (puente) y de los episodios 1 a 4, escritos con escribidor-escribano y diseno-y-animacion y revisados por el Escribano: Espera las decisiones de Gerson: recortes propuestos por el Escribano en cada episodio (el Ep. 3 tiene fe; los Ep. 1, 2 y 4 la tienen al aplicar los recortes) y las frases que son inferencia nuestra. Después: adaptar narracion_construir.py y storyboard a los guiones v2 y regenerar la voz.
 - `serie-biblioteca-referencias-r2-20261204` Biblioteca R2 completa para la nueva tanda de recursos: La descarga íntegra requiere una conexión de nube con acceso de lectura a historia-recursos.
 - `f0-flujo-largos` Flujo de trabajo de los videos largos (desde el Ep. 3), diseñado por la mesa de skills, y buzón entre cuentas: Esperando la aprobación de Gerson (FLUJO_LARGOS.md §11), incluido el pedido permanente del render de revisión por acto (§11, punto 3; historia/CLAUDE.md §14)
+- `f0-compendio-figuras` Gráficos, mapas e imágenes del Compendio (tomos 2 a 5) extraídos del PDF: Faltan los PDF de los tomos 2 a 5: solo se recibió el texto extraído, que no trae las figuras.
 
 ## Vista temporal
 
@@ -179,7 +180,7 @@ gantt
   Ep. 2 V0 de diagnóstico con el flujo de los largos (biblia y guion v8) :done, e2v0largos, 2026-12-11, 2d
 ```
 
-Sin fecha (33): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `e2-v8-regrabar` (⏳ pendiente).
+Sin fecha (34): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `f0-compendio-figuras` (⛔ bloqueado), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `e2-v8-regrabar` (⏳ pendiente).
 
 ## Tareas
 
@@ -307,6 +308,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: De 508 cuadros (capítulos y apéndice): 9 rearmados y verificados (totales o sumas que cuadran), 137 rearmados sin verificar (sin totales, o con alguno que no cuadra, dicho en cada uno) y 362 no rearmados porque el texto extraído no permite alinear las cifras sin adivinar. Ninguna cifra corregida ni completada; no hubo cotejo con el PDF.
   - Evidencia: [contreras-2020-tomo2-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo2-texto/Cuadros_reconstruidos.md) · [contreras-2020-tomo3-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo3-texto/Cuadros_reconstruidos.md) · [contreras-2020-tomo4-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo4-texto/Cuadros_reconstruidos.md) · [contreras-2020-tomo5-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo5-texto/Cuadros_reconstruidos.md)
+- [ ] **Gráficos, mapas e imágenes del Compendio (tomos 2 a 5) extraídos del PDF** `f0-compendio-figuras` — ⛔ bloqueado
+  - Entregable: Imagen de cada gráfico, mapa e imagen del catálogo, subida a R2 con su manifiesto y enlazada desde Catalogo_cuadros_y_figuras.md; de paso, cotejar con el PDF los cuadros que no se pudieron rearmar.
+  - Depende de: `f0-compendio-catalogo`
+  - Prevista: — · Real: —
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Bloqueo: Faltan los PDF de los tomos 2 a 5: solo se recibió el texto extraído, que no trae las figuras.
 
 ### Fase 1 · Tanda 1 de muestras (5 s)
 

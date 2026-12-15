@@ -4350,6 +4350,26 @@
         "maquina": null
       },
       "nota": "De 508 cuadros (capítulos y apéndice): 9 rearmados y verificados (totales o sumas que cuadran), 137 rearmados sin verificar (sin totales, o con alguno que no cuadra, dicho en cada uno) y 362 no rearmados porque el texto extraído no permite alinear las cifras sin adivinar. Ninguna cifra corregida ni completada; no hubo cotejo con el PDF."
+    },
+    {
+      "id": "f0-compendio-figuras",
+      "fase": "f0",
+      "titulo": "Gráficos, mapas e imágenes del Compendio (tomos 2 a 5) extraídos del PDF",
+      "entregable": "Imagen de cada gráfico, mapa e imagen del catálogo, subida a R2 con su manifiesto y enlazada desde Catalogo_cuadros_y_figuras.md; de paso, cotejar con el PDF los cuadros que no se pudieron rearmar.",
+      "estado": "bloqueado",
+      "depende_de": [
+        "f0-compendio-catalogo"
+      ],
+      "prevista": null,
+      "real": null,
+      "bloqueo": "Faltan los PDF de los tomos 2 a 5: solo se recibió el texto extraído, que no trae las figuras.",
+      "evidencia": [],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      }
     }
   ]
 }
