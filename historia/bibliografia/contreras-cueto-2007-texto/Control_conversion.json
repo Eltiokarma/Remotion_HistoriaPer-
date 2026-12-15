@@ -23,8 +23,8 @@
  "cambios_por_regla": {
   "rejunte": 6889,
   "cb→ch": 3,
-  "espacio ante puntuación": 396,
-  "cifra": 200,
+  "espacio ante puntuación": 395,
+  "cifra": 201,
   "m→rn": 38,
   "I→T": 1,
   "H→II (número romano)": 1,
@@ -58,6 +58,6 @@
   "15": "15_indice-de-nombres-y-lugares.md"
  },
  "bloques_tabla": 93,
- "titulos": 140,
+ "titulos": 141,
  "recuadros": 79
 }

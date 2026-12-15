@@ -670,7 +670,9 @@ Otra de las medidas del régimen fue la promulgación de una nueva Constitución
 
 sidente con grandes poderes de carácter vitalicio y un Senado del mismo tipo. De hecho, significaba casi un regreso a la monarquía, aquella que el propio Bolívar reprochara a San Martín en Guayaquil. La salida de Bolívar llevó a que esta Constitución no llegara a ponerse en práctica, aunque no fue derogada sino hasta 1828.
 
-1 0. Significado de la independencia Entre los historiadores peruanos ha habido un fuerte debate acerca del significado que tuvo la independencia en la historia peruana. Como dijimos al comienzo: una corriente cuestionó que ella realmente implicara una transformación de las estructuras sociales y económicas del país. Unicamente habría significado un cambio político formal, que no hizo más que convertir una antigua colonia española en una “neocolonia” británica. La situación de marginación de los indígenas se mantuvo, así como la naturaleza dependiente de la economía.
+### 10. Significado de la independencia
+
+Entre los historiadores peruanos ha habido un fuerte debate acerca del significado que tuvo la independencia en la historia peruana. Como dijimos al comienzo: una corriente cuestionó que ella realmente implicara una transformación de las estructuras sociales y económicas del país. Unicamente habría significado un cambio político formal, que no hizo más que convertir una antigua colonia española en una “neocolonia” británica. La situación de marginación de los indígenas se mantuvo, así como la naturaleza dependiente de la economía.
 
 En años recientes se ha revisado esta tesis, proponiendo que, aunque la independencia no realizara todas las promesas de libertad e igualdad que generó, sí trajo como consecuencia profundos cambios económicos, sociales y políticos.
 
@@ -742,7 +744,7 @@ EL comercio exterior se abrió tímidamente; con las casas comerciales inglesas 
 
 Por el lado financiero, ya en 1822, antes de que la independencia se hubiese consolidado, se contrató un préstamo en Londres por 1.2 millones de libras esterlinas para solventar, sobre todo, los urgentes gastos militares. Pero si en la conciencia de los peruanos subsiste todavía la idea de la independencia como una ilusión frustrada, es porque la gran promesa que ella trajo consigo (una sociedad igualitaria y próspera) no alcanzó a plasmarse. No porque la independencia fuera un error, cuanto por el hecho de que la consolidación del nuevo Estado y la integración de la sociedad tenían que ser necesariamente lentas, y también por políticas económicas y sociales equivocadas tomadas durante el nuevo régimen republicano.
 
-### LECTURAS RECOMENDADAS
+### Lecturas recomendadas
 
 Anna, Timothy 2003 La caída del gobierno español en el Perú. El dilema de la independencia.
 

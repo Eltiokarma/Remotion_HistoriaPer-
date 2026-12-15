@@ -669,7 +669,7 @@ Bustamante y pusiera sus expectativas en un gobierno de las Fuerzas Armadas como
 
 En los primeros días de octubre de 1948 el Apra alentó una sublevación en el Callao de la tropa de la Marina. El alzamiento fue reprimido con dureza por el gobierno de Bustamante, que suspendió las garantías constitucionales, declaró fuera de la ley al Apra y reanudó la persecución a sus militantes. El fin del régimen democrático ocurrió unas semanas después, cuando se sublevó en Arequipa el general Manuel A. Odría, ex ministro de gobierno de Bustamante. De esta manera el gobierno de Bustamante fue finalmente un esfuerzo fallido de la instauración de un régimen democrático en el Perú, procurando la inclusión del partido reformista más importante en el poder.
 
-### LECTURAS RECOMENDADAS
+### Lecturas recomendadas
 
 Caravedo Molinari, Baltazar 1976 Burguesía e industria en el Perú, 1933-1945. Lima: IEP.
 

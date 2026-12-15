@@ -59,8 +59,8 @@ El OCR partía muchas palabras con espacios («independen cia», «Ar ana») y c
 |---|---|
 | rejunte | 6.889 |
 | espacio dentro de un número (índice) | 1.024 |
-| espacio ante puntuación | 396 |
-| cifra | 200 |
+| espacio ante puntuación | 395 |
+| cifra | 201 |
 | ruido del margen | 93 |
 | m→rn | 38 |
 | letra capitular | 11 |
@@ -83,7 +83,7 @@ Los tramos que no se pudieron leer con seguridad están entre ⟦ ⟧: trozos de
 
 - Las páginas se separan por los saltos de página del OCR. La página impresa es siempre la del PDF más 3: 336 páginas toman el número del folio impreso y 85 (preliminares, portadillas, aperturas y láminas) lo infieren de sus vecinas. Ningún número sale duplicado.
 - Se retiraron los folios y los titulillos de página («NN CARLOS CONTRERAS / MARCOS CUETO», «1/ LA REVOLUCIÓN DE INDEPENDENCIA NN»).
-- Los títulos de capítulo, de parte y de sección (los numerados del índice del libro, y «Lecturas recomendadas») van como encabezados `###`. Se reconocieron 140 secciones.
+- Los títulos de capítulo, de parte y de sección (los numerados del índice del libro, y «Lecturas recomendadas») van como encabezados `###`. Se reconocieron 141 secciones.
 - Los recuadros (documentos y datos en letra chica) van como cita `>`, con su título en negrita cuando se pudo separar. Se detectaron 79, contra 84 que lista el índice de recuadros: algunos quedaron unidos o no se separaron del texto.
 - Las tablas de cifras van en bloques de texto, línea por línea como en el OCR, sin rearmar columnas (93 bloques). Una cifra se coteja con el PDF antes de usarla.
 - El índice de nombres y lugares es una lista con cada número de página enlazado a su ancla.

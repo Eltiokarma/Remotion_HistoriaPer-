@@ -876,7 +876,7 @@ Cuando un siglo nuevo comienza, es más oportuno que nunca un examen de nuestro 
 
 <!-- Página 407 del PDF; número impreso leído del folio. -->
 
-### LECTURAS RECOMENDADAS
+### Lecturas recomendadas
 
 ⟦Be r g, Ulla D⟧. y Karsten PiErre ⟦g⟧ a a ⟦r d (eds⟧.)
 

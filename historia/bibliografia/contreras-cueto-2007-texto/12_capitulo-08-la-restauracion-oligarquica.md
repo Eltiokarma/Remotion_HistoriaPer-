@@ -483,7 +483,7 @@ Los partidos de oposición comenzaron a sacar partido de la crisis, ya con la mi
 
 <!-- Página 321 del PDF; número impreso leído del folio. -->
 
-### LECTURAS RECOMENDADAS
+### Lecturas recomendadas
 
 Bourricaud, Frangois 1989 Poder y sociedad en el Perú. Lima: IEP-IFEA.
 

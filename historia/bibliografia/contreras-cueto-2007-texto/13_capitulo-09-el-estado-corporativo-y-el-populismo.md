@@ -788,7 +788,7 @@ pesar de haber nacido en Arequipa. Asimismo, existió un marcado temor, alentado
 
 El programa de gobierno del nuevo presidente era un enigma y para algunos materia de honda preocupación.
 
-### LECTURAS RECOMENDADAS
+### Lecturas recomendadas
 
 Balbi, Carmen Rosa 1989 Identidad clasista en el sindicalismo. Su impacto en las fábricas. Lima:
 

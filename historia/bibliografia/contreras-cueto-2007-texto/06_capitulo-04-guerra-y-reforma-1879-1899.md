@@ -626,7 +626,7 @@ En los fastos carnavalescos con que en las principales residencias de Lima se de
 
 Piérola, los dos caudillos del período de la Reconstrucción, se les ha reprochado luego haber terminado pactando con los civilistas, no realizando la liquidación del pasado que el desastre del 79 reclamaba. Pero en realidad ninguno de los dos presentó un proyecto de reforma alternativo. El civilismo, además del poder económico, tenía el monopolio de la inteligencia, al punto de poder hacer pasar sus ideas por simple sentido común. Se mostró además como una corriente permeable a nuevas ideas e incluso nuevos hombres y en ese sentido efectuó su propia liquidación y balance de la era pasada.
 
-### LECTURAS RECOMENDADAS
+### Lecturas recomendadas
 
 Bardella, Gianfranco 1989 Un siglo en la vida económica del Perú. Lima: Banco de Crédito del Perú; caps. I-IV y VI-VII.
 

@@ -974,7 +974,7 @@ Un serio problema para que el Estado peruano consiguiera el monopolio de los fer
 
 dicha estabilización tuvo una base frágil por la naturaleza patrimonialista de las rentas fiscales. El Estado se consolidó, no sobre la base de una sociedad civil más estable, sino al margen de ella. Lo que permitió una estabilización que esquivaba una revolución liberal que cancelara más drásticamente el carácter de “antiguo régimen” de gran parte del sistema social del país. La guerra con Chile cumpliría en cierta forma el rol de esa postergada revolución liberal.
 
-### LECTURAS RECOMENDADAS
+### Lecturas recomendadas
 
 Aguirre, Carlos 1993 Agentes de su propia libertad. Los esclavos de Lima y la desintegración de la esclavitud, 1821-1854. Lima: PUCP.
 

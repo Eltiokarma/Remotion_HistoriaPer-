@@ -566,7 +566,7 @@ En estos años el país ya había inaugurado una nueva etapa en su historia pol�
 
 <!-- Página 257 del PDF; número impreso leído del folio. -->
 
-### LECTURAS RECOMENDADAS
+### Lecturas recomendadas
 
 Bardella, Gianfranco 1989 Un siglo en la vida económica del Perú 1889-1989. Lima: Banco de Crédito; caps. XII-XV.
 

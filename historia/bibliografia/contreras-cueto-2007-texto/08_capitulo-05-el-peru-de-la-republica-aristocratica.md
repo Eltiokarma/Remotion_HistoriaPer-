@@ -603,7 +603,7 @@ A fines de la Primera Guerra Mundial se desataron con mayor intensidad los confl
 
 en 1919 una reforma universitaria en la que los estudiantes criticaban a los profesores y los cursos tradicionales, atravesó las aulas de la Universidad de San Marcos. Con el desgaste de la sucesión de varios gobiernos, el aparato productivo jaqueado por las luchas laborales y seriamente cuestionada la hegemonía intelectual del civilismo, la República Aristocrática se resquebrajaba irremisiblemente.
 
-### LECTURAS RECOMENDADAS
+### Lecturas recomendadas
 
 BASADRE,Jorge 1983 Historia de la república del Perú. Lima: Editorial Universitaria. Ts.
 

@@ -689,7 +689,7 @@ quien firmó el Tratado Vivanco-Pareja con España, considerado infamante por la
 
 Del caos político resultó al fin triunfante un caudillo llamado a ejercer profunda influencia en el Perú del siglo XIX: Ramón Castilla. Con él el Estado caudillista elevóse a su expresión más institucionalizada y se inició un proceso de tímidas reformas liberales.
 
-### LECTURAS RECOMENDADAS
+### Lecturas recomendadas
 
 Aguirre, Carlos y Charles Walker (eds.)
 
