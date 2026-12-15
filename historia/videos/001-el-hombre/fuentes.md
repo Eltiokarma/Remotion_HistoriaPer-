@@ -394,3 +394,7 @@ heráldico; la fundación, 1917, sí es el dato conocido de la universidad. Gast
 **s01, puente a la ventana (v21, 2026-12-13): DESCARTADO.** Gerson aprobó el clip en fal (720p, $0,40) y lo rechazó al verlo:
 cuadro a cuadro funde dos ciudades y le quita el color al amanecer («está peor»). Se volvió al video del estudio de v20 (fundido de
 1 s). El clip queda en R2 solo como registro; no se usa. Gasto del video ≈ $3,11 de $7 (los $0,40 ya se gastaron).
+
+**s01, paso a la ventana armado con los cuadros (v22, 2026-12-15).** Gerson: «hazlo con las imágenes, sin gastar». No hay imagen
+nueva: `estudio_video.py` arma un cruce de 2 s con los cuadros del clip 2 (acercamiento) y del clip 3 (amanecer), que ya estaban.
+Gasto: nada (video ≈ $3,11 de $7).

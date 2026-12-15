@@ -547,3 +547,16 @@ Gerson, al verlo a 1–2 cuadros por segundo: «está terrible… se quitó el c
 Se volvió al video del estudio de v20 (`estudio-quiroz.mp4` con el fundido de 1 s; `DUR_ESTUDIO` 25,21). Lección: con dos vistas
 de la ciudad distintas, el modelo de video las funde en vez de mover la cámara; antes de pagar un clip entre dos cuadros clave
 muy distintos, probar primero un parche con imágenes (un cuadro intermedio pintado y un movimiento de cámara de la Mesa).
+
+## v22 — s01, el paso a la ventana con los cuadros (2026-12-15)
+
+Gerson: «Hazlo con las imágenes, sin gastar». En `estudio_video.py` el fundido de 1 s pasa a un cruce de 2 s hecho con los cuadros
+de los dos clips:
+- el último cuadro del acercamiento se sostiene 0,5 s, y el cruce va de 17,5 a 19,5 s; el amanecer queda armado justo antes de
+  «celebra» (19,8 s);
+- la mezcla va en luz lineal (en sRGB la mitad del cruce se oscurece y se ensucia);
+- los dos cuadros se desenfocan hasta 9 px a mitad del cruce: nunca se ven dos ciudades nítidas a la vez, que fue lo que falló con fal;
+- la cámara sigue el empuje del acercamiento (×1,06) y se asienta al llegar al amanecer, sin salto de escala;
+- el color del amanecer es el del clip 3, sin tocar.
+Revisado a 2 y 4 cuadros por segundo. El video del estudio pasa de 25,2 a 24,7 s y sigue tapando hasta que entra la mesa de
+«Murió». Render `out/prologo-costuras/v22-s01.mp4`. Gasto: nada.
