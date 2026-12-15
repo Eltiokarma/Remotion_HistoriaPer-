@@ -1,5 +1,8 @@
 # Ep. 1 · Escenas totales y cómo partirlo (propuesta, 15 de diciembre de 2026)
 
+> **Decisión de Gerson (15-XII-2026): orden cronológico.** Las secciones 1 a 5 (orden del libro, gancho en
+> Huancavelica) quedan **superadas** por la sección 6. El gancho se elige después.
+
 Solo análisis: el guion no se toca hasta que Gerson decida. Los tiempos de v7.2 salen de `youtube_v7.md`
 (estimados, no medidos); los de las escenas nuevas son estimaciones a 150 palabras por minuto.
 
@@ -69,3 +72,57 @@ Desbalance: la segunda pesa más y junta dos asuntos (contrabando y rebelión).
 - **Cierres:** cada parte termina con su «Próximo»; solo la 3 dice «Saqueo patriota».
 - **Parte 1 ya montada:** v6 (21:35, con voz y animatic) cubre buena parte de la parte 1 y de la 3; lo nuevo es
   casi todo la parte 2.
+
+## 6. Orden cronológico (decidido por Gerson; manda sobre lo anterior)
+
+Para que nadie se pierda, el video va de 1560 a 1821 sin saltos. Huancavelica 1758 deja de ser el gancho y pasa
+a su lugar en el tiempo. Tres escenas se parten porque mezclaban épocas (marcadas *a* y *b*).
+
+| # | Años | Escena | Idea principal | Sale de | Min. |
+|---|---|---|---|---|---|
+| **I · La máquina** |||||
+| 1 | 1563–1700 | La mina del rey | Huancavelica, el monopolio, la piña y el quinto; Potosí, Oruro y Chucuito daban 70–75 % de la plata | 5a + Puno | 1:45 |
+| 2 | 1560–1622 | Lo de abajo | Corregidor, tributo y mita; derrumbes en 1622; Guamán Poma | 4a | 1:30 |
+| 3 | 1584–1648 | Cómo se mandaba el Perú | El virrey gobernaba con una red (Villar, Mancera, Julca Guamán) | 1A | 2:05 |
+| 4 | 1633– | Cargos en venta | Quien compraba el cargo venía a recuperarlo | 2 | 1:20 |
+| 5 | 1660–1666 | Quién vigilaba al virrey | Residencias y visitas que acababan en acomodo (Laicacota) | 1B | 2:05 |
+| **II · La guerra y el contrabando** |||||
+| 6 | 1701–1714 | La guerra que abrió el Pacífico | Sin galeones entran los franceses: aislados de España, no del mundo | N1 | 4:00 |
+| 7 | 1707–1710 | El virrey que llegó endeudado | Castelldosrius, socio de los barcos franceses | 3 | 3:20 |
+| 8 | 1710–1716 | La red sigue | Ladrón de Guevara y los 80 000 pesos en el barco francés; el denunciante despedido | 3A-a | 1:00 |
+| 9 | 1713–1740 | Después de Utrecht | El contrabando cambia de dueño: navío inglés y Buenos Aires | N2 | 2:00 |
+| 10 | 1717–1718 | Cerrar Huancavelica | Santo Buono quiso cerrar la mina | N3 | 1:00 |
+| **III · Los testigos** |||||
+| 11 | 1724–1736 | Castelfuerte | Patrullas y un tercio para el denunciante: el único que apretó | 3A-b | 0:40 |
+| 12 | 1729–1749 | El informe secreto | «Corruptela» en 1729; Ulloa y Juan viajan en 1735; Superunda y el terremoto; el informe de 1749 | 1 + 3A-c | 2:20 |
+| **IV · Ulloa en Huancavelica** |||||
+| 13 | 1750s | El reparto se vuelve ley | Mulas a 36 pesos; al norte del Titicaca, una por tributario | 4b | 0:45 |
+| 14 | 1758 | Ulloa llega a la mina | 30 000 pesos donde las cuentas decían 200; el mercurio desviado paga el contrabando | 0 + 5b | 3:30 |
+| 15 | 1758–1764 | Ulloa contra la red | Subió la producción y aun así perdió | 6 | 2:45 |
+| **V · Rebelión y reforma** |||||
+| 16 | 1761–1776 | Amat | Sus corruptelas y la Perricholi | 8a | 1:30 |
+| 17 | 1765–1784 | La rebelión y la reforma | Gálvez, el plumazo de 1776, Túpac Amaru, intendencias | 7 | 3:45 |
+| 18 | 1776–1786 | Residencias que no castigaban | Amat y Guirior salen bien librados; la mina se hunde en 1786 | 8b | 2:15 |
+| **VI · Cierre** |||||
+| 19 | 1680–1820 | La cuenta | 6 de cada 10 pesos en los cincuenta; 9 de cada 10 en los años diez | 9 | 2:40 |
+| 20 | 1804–1821 | Lo que hereda la república | Avilés, Abascal, Pezuela, La Serna; próximo: saqueo patriota | 10 + Avilés | 2:30 |
+
+**Total aproximado: 43 min** (estimado, no medido).
+
+### Cómo se parte sin romper el orden
+
+- **En 2:** parte 1, bloques I y II (1560–1718, unos 20 min), cierra con Santo Buono queriendo cerrar la mina;
+  parte 2, bloques III a VI (1724–1821, unos 23 min).
+- **En 3:** parte 1, bloque I + escenas 6 y 7 (1560–1710, unos 16 min), cierra con la caída de Castelldosrius;
+  parte 2, escenas 8 a 15 (1710–1764, unos 14 min), de Utrecht a Ulloa; parte 3, bloques V y VI (1761–1821,
+  unos 13 min).
+
+### Lo que trae el orden cronológico
+
+- **Los testigos llegan tarde.** Varias escenas tempranas (2, 4, 5) citan «según Ulloa y Juan», que recién
+  aparecen en la 12. El nuevo gancho tiene que presentarlos, o esas citas se cambian por Quiroz.
+- **El Prólogo cambia:** la línea 339 («desde mil setecientos cincuenta») y la tarjeta de la línea 397
+  («PRÓXIMO · HUANCAVELICA, 1758») ya no valen.
+- **La cuenta:** puede quedarse al final o repartirse, una cifra al cierre de cada parte (cuadros 1.1 y 1.2,
+  por periodos desde 1680; el pico 1710–1719 cae al final del bloque II).
+- **Lo montado de la v6** se reordena: la voz y el animatic sirven, pero los cortes cambian.

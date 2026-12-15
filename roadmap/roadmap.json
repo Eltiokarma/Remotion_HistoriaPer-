@@ -4034,11 +4034,12 @@
         "inicio": "2026-12-15",
         "fin": null
       },
-      "bloqueo": "Espera la decisión de Gerson entre (a) párrafo, (b) acto sobre la guerra y (c) partir el Ep. 1 en dos. No se toca el guion hasta que apruebe.",
+      "bloqueo": "Gerson decidió el 15-XII-2026 ordenar el Ep. 1 en orden cronológico (1560–1821) y cambiar el gancho de Huancavelica. Falta que elija partir en 2 o en 3 y el nuevo gancho. No se toca el guion hasta que apruebe.",
       "evidencia": [
         "historia/videos/005-la-plata-y-el-mercurio/investigacion_guerra_sucesion_2026-12-15.md",
         "historia/videos/largos/buzon/2026-12-15_1638_flujo-a-largos_guerra-de-sucesion-ep1.md",
-        "historia/videos/005-la-plata-y-el-mercurio/investigacion_contreras_2026-12-15.md"
+        "historia/videos/005-la-plata-y-el-mercurio/investigacion_contreras_2026-12-15.md",
+        "historia/videos/005-la-plata-y-el-mercurio/escenas_y_particion_2026-12-15.md"
       ],
       "tiempo": {
         "humano_min": null,
