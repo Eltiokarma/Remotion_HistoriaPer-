@@ -1,0 +1,20 @@
+{
+ "posiciones": 469,
+ "folios_leidos": 395,
+ "inferidas": 74,
+ "sin_texto": [
+  1
+ ],
+ "duplicadas": [],
+ "ancho_ref": 153.0,
+ "archivos": {
+  "00": "00_preliminares-e-introduccion.md",
+  "01": "01_poblacion-produccion-agraria-y-mercado-interno-170.md",
+  "02": "02_la-mineria-en-el-peru-en-la-epoca-colonial-tardia-.md",
+  "03": "03_industria-urbana-y-rural-en-el-peru-colonial-tardi.md",
+  "04": "04_el-comercio-colonial-a-lo-largo-del-siglo-xviii-y-.md",
+  "05": "05_fiscalidad-y-gastos-de-gobierno-en-el-peru-borboni.md",
+  "06": "06_apendice-cuantitativo-el-peru-entre-1700-1821.md",
+  "07": "07_sobre-los-autores.md"
+ }
+}
