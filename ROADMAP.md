@@ -12,7 +12,7 @@ Actualizado: **2026-12-15**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **115** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **116** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -54,6 +54,7 @@ gantt
   Convertir la parte 1 de Quiroz 2013 a Markdown y recotejar el Ep. 1 con ella :done, f0quirozmarkdownparte1, 2026-12-01, 1d
   Convertir el Compendio de historia económica del Perú, tomo 2 (Contreras ed. 2020) a Markdown :done, f0contreras2020tomo2markdown, 2026-12-15, 1d
   Convertir el Compendio de historia económica del Perú, tomo 3 (Contreras ed. 2020) a Markdown :done, f0contreras2020tomo3markdown, 2026-12-15, 1d
+  Convertir el Compendio de historia económica del Perú, tomo 4 (Contreras ed. 2020) a Markdown :done, f0contreras2020tomo4markdown, 2026-12-15, 1d
   section Fase 1 · Tanda 1 de muestras (5 s)
   01 Diez monedas → 30 % (Manim) :done, t1manim, 2026-11-03, 1d
   02 Cordillera, lago y barco en tinta (SVG + Rough.js) :done, t1tinta, 2026-11-03, 1d
@@ -267,6 +268,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: 469 posiciones de página: 395 folios leídos, 74 inferidos. Las páginas 1 y 471 del PDF no se leyeron en la extracción. Los cuadros quedaron como texto corrido, sin reconstruir: una cifra de un cuadro se coteja con el PDF.
   - Evidencia: [bibliografia/contreras-2020-tomo3.md](historia/bibliografia/contreras-2020-tomo3.md) · [contreras-2020-tomo3-texto/LEEME.md](historia/bibliografia/contreras-2020-tomo3-texto/LEEME.md) · [contreras-2020-tomo3-texto/Control_conversion.json](historia/bibliografia/contreras-2020-tomo3-texto/Control_conversion.json)
+- [x] **Convertir el Compendio de historia económica del Perú, tomo 4 (Contreras ed. 2020) a Markdown** `f0-contreras-2020-tomo4-markdown` — ✅ hecho
+  - Entregable: Un archivo por capítulo con ancla por página impresa, índice de páginas, control de conversión y LEEME con criterios y límites.
+  - Depende de: `f0-contreras-2020-tomo3-markdown`
+  - Prevista: — · Real: 2026-12-15
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: 547 posiciones de página: 473 folios leídos, 74 inferidos. Las páginas 1 y 549 del PDF no se leyeron en la extracción. Los cuadros quedaron como texto corrido, sin reconstruir: una cifra de un cuadro se coteja con el PDF. Del Compendio faltan los tomos 1 (prehispánico) y 5 (1930-1980).
+  - Evidencia: [bibliografia/contreras-2020-tomo4.md](historia/bibliografia/contreras-2020-tomo4.md) · [contreras-2020-tomo4-texto/LEEME.md](historia/bibliografia/contreras-2020-tomo4-texto/LEEME.md) · [contreras-2020-tomo4-texto/Control_conversion.json](historia/bibliografia/contreras-2020-tomo4-texto/Control_conversion.json)
 
 ### Fase 1 · Tanda 1 de muestras (5 s)
 

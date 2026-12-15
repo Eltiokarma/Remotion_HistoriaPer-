@@ -1,0 +1,20 @@
+{
+ "posiciones": 547,
+ "folios_leidos": 473,
+ "inferidas": 74,
+ "sin_texto": [
+  1
+ ],
+ "duplicadas": [],
+ "ancho_ref": 153.0,
+ "archivos": {
+  "00": "00_preliminares-e-introduccion.md",
+  "01": "01_poblacion-y-mercado-laboral-1827-1940.md",
+  "02": "02_tierras-mercados-y-poder-el-sector-agrario-en-la-p.md",
+  "03": "03_guano-salitre-mineria-y-petroleo-en-la-economia-pe.md",
+  "04": "04_industria-y-mercado-interno-1821-1930.md",
+  "05": "05_las-finanzas-publicas-entre-1821-y-1930.md",
+  "06": "06_apendice-cuantitativo-el-peru-entre-1821-y-1930.md",
+  "07": "07_sobre-los-autores.md"
+ }
+}
