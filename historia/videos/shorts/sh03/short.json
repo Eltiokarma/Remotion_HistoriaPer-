@@ -1,0 +1,795 @@
+{
+ "id": "sh03",
+ "titulo": "El que denunció el fraude fue el acusado",
+ "serie": "Historia de la corrupción",
+ "episodio": "Ep. 1 · La plata y el mercurio",
+ "fps": 30,
+ "ancho": 1080,
+ "alto": 1920,
+ "duracion_s": 40.7,
+ "paleta": {
+  "fondo": "#1c1b19",
+  "papel": "#ede4d3",
+  "ocre": "#c2a878",
+  "rojo": "#b3261e",
+  "verde": "#5e6b4e"
+ },
+ "voz": [
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s00.mp3",
+   "en": 0.1,
+   "recorte_desde": 9.48,
+   "recorte_hasta": 14.94,
+   "id": "a"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s00.mp3",
+   "en": 5.56,
+   "recorte_desde": 0.1,
+   "recorte_hasta": 3.4,
+   "id": "b"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s00.mp3",
+   "en": 8.86,
+   "recorte_desde": 3.64,
+   "recorte_hasta": 9.42,
+   "id": "c"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s06.mp3",
+   "en": 15.04,
+   "recorte_desde": 31.1,
+   "recorte_hasta": 39.62,
+   "id": "d"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s06.mp3",
+   "en": 23.86,
+   "recorte_desde": 71.76,
+   "recorte_hasta": 79.66,
+   "id": "e"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s06.mp3",
+   "en": 32.04,
+   "recorte_desde": 79.94,
+   "recorte_hasta": 80.86,
+   "id": "f"
+  },
+  {
+   "src": "videos/005-la-plata-y-el-mercurio/voz/s00.mp3",
+   "en": 34.56,
+   "recorte_desde": 15.54,
+   "recorte_hasta": 19.08,
+   "id": "g"
+  }
+ ],
+ "musica": [
+  {
+   "src": "videos/shorts/sh03/musica-0.mp3",
+   "en": 0.0,
+   "hasta": 40.7,
+   "recorte_desde": 0.0,
+   "nivel_db": 0.0,
+   "duck_db": -10.0,
+   "origen": "005-la-plata-y-el-mercurio/musica/s00-m3.mp3",
+   "origen_desde": 0.0,
+   "ganancia_db": 11.1
+  }
+ ],
+ "sfx": [
+  {
+   "nombre": "nota-final",
+   "en": 38.2,
+   "db": -10.0,
+   "dura": 1.5
+  }
+ ],
+ "ambientes": [
+  {
+   "nombre": "viento",
+   "en": 32.76,
+   "hasta": 34.76,
+   "db": -38.0,
+   "en_silencio": true
+  }
+ ],
+ "silencios": [
+  {
+   "desde": 32.76,
+   "hasta": 34.56
+  }
+ ],
+ "subtitulos": [
+  {
+   "p": "Intenta",
+   "d": -0.04,
+   "h": 0.58,
+   "g": 0
+  },
+  {
+   "p": "castigar",
+   "d": 0.58,
+   "h": 1.06,
+   "g": 0
+  },
+  {
+   "p": "a",
+   "d": 1.06,
+   "h": 1.16,
+   "g": 0
+  },
+  {
+   "p": "los",
+   "d": 1.16,
+   "h": 1.26,
+   "g": 0
+  },
+  {
+   "p": "responsables",
+   "d": 1.26,
+   "h": 1.98,
+   "g": 1
+  },
+  {
+   "p": "y,",
+   "d": 1.98,
+   "h": 2.42,
+   "g": 1
+  },
+  {
+   "p": "en",
+   "d": 2.42,
+   "h": 2.82,
+   "g": 2
+  },
+  {
+   "p": "menos",
+   "d": 2.82,
+   "h": 3.08,
+   "g": 2
+  },
+  {
+   "p": "de",
+   "d": 3.08,
+   "h": 3.28,
+   "g": 2
+  },
+  {
+   "p": "6",
+   "d": 3.28,
+   "h": 3.58,
+   "g": 2,
+   "clave": true
+  },
+  {
+   "p": "años,",
+   "d": 3.58,
+   "h": 3.96,
+   "g": 3
+  },
+  {
+   "p": "el",
+   "d": 3.96,
+   "h": 4.5,
+   "g": 4
+  },
+  {
+   "p": "acusado",
+   "d": 4.5,
+   "h": 4.98,
+   "g": 4,
+   "clave": true
+  },
+  {
+   "p": "es",
+   "d": 4.98,
+   "h": 5.14,
+   "g": 4
+  },
+  {
+   "p": "él.",
+   "d": 5.14,
+   "h": 5.34,
+   "g": 4
+  },
+  {
+   "p": "Huancavelica,",
+   "d": 5.46,
+   "h": 6.44,
+   "g": 5
+  },
+  {
+   "p": "1758.",
+   "d": 6.44,
+   "h": 8.56,
+   "g": 6,
+   "clave": true
+  },
+  {
+   "p": "Antonio",
+   "d": 9.06,
+   "h": 9.18,
+   "g": 7
+  },
+  {
+   "p": "de",
+   "d": 9.3,
+   "h": 9.54,
+   "g": 7
+  },
+  {
+   "p": "Ulloa",
+   "d": 9.54,
+   "h": 9.92,
+   "g": 7,
+   "clave": true
+  },
+  {
+   "p": "llega",
+   "d": 9.92,
+   "h": 10.1,
+   "g": 7
+  },
+  {
+   "p": "a",
+   "d": 10.1,
+   "h": 10.32,
+   "g": 8
+  },
+  {
+   "p": "gobernar",
+   "d": 10.32,
+   "h": 10.66,
+   "g": 8
+  },
+  {
+   "p": "este",
+   "d": 10.66,
+   "h": 10.9,
+   "g": 8
+  },
+  {
+   "p": "pueblo",
+   "d": 10.9,
+   "h": 11.26,
+   "g": 8
+  },
+  {
+   "p": "y",
+   "d": 11.26,
+   "h": 11.44,
+   "g": 9
+  },
+  {
+   "p": "su",
+   "d": 11.44,
+   "h": 11.65,
+   "g": 9
+  },
+  {
+   "p": "mina,",
+   "d": 11.65,
+   "h": 11.86,
+   "g": 9
+  },
+  {
+   "p": "donde",
+   "d": 11.86,
+   "h": 12.36,
+   "g": 10
+  },
+  {
+   "p": "encuentra",
+   "d": 12.36,
+   "h": 12.74,
+   "g": 10
+  },
+  {
+   "p": "fraudes",
+   "d": 12.74,
+   "h": 13.28,
+   "g": 11,
+   "clave": true
+  },
+  {
+   "p": "en",
+   "d": 13.28,
+   "h": 13.48,
+   "g": 11
+  },
+  {
+   "p": "las",
+   "d": 13.48,
+   "h": 13.58,
+   "g": 11
+  },
+  {
+   "p": "rentas",
+   "d": 13.58,
+   "h": 13.96,
+   "g": 11
+  },
+  {
+   "p": "del",
+   "d": 13.96,
+   "h": 14.14,
+   "g": 12
+  },
+  {
+   "p": "rey.",
+   "d": 14.14,
+   "h": 14.56,
+   "g": 12
+  },
+  {
+   "p": "Pero",
+   "d": 15.24,
+   "h": 15.36,
+   "g": 13
+  },
+  {
+   "p": "el",
+   "d": 15.36,
+   "h": 15.48,
+   "g": 13
+  },
+  {
+   "p": "nuevo",
+   "d": 15.48,
+   "h": 15.66,
+   "g": 13
+  },
+  {
+   "p": "virrey,",
+   "d": 15.66,
+   "h": 16.16,
+   "g": 13
+  },
+  {
+   "p": "Manuel",
+   "d": 16.44,
+   "h": 16.64,
+   "g": 14
+  },
+  {
+   "p": "de",
+   "d": 16.64,
+   "h": 16.88,
+   "g": 14
+  },
+  {
+   "p": "Amat,",
+   "d": 16.88,
+   "h": 17.18,
+   "g": 14
+  },
+  {
+   "p": "y",
+   "d": 17.18,
+   "h": 17.54,
+   "g": 15
+  },
+  {
+   "p": "Holgado",
+   "d": 17.54,
+   "h": 17.98,
+   "g": 15
+  },
+  {
+   "p": "iniciaron",
+   "d": 17.98,
+   "h": 18.72,
+   "g": 15
+  },
+  {
+   "p": "nuevas",
+   "d": 18.72,
+   "h": 19.02,
+   "g": 16
+  },
+  {
+   "p": "investigaciones",
+   "d": 19.02,
+   "h": 19.92,
+   "g": 16
+  },
+  {
+   "p": "y",
+   "d": 19.92,
+   "h": 20.26,
+   "g": 17
+  },
+  {
+   "p": "lo",
+   "d": 20.26,
+   "h": 20.36,
+   "g": 17
+  },
+  {
+   "p": "acusaron",
+   "d": 20.36,
+   "h": 20.74,
+   "g": 17
+  },
+  {
+   "p": "de",
+   "d": 20.74,
+   "h": 20.88,
+   "g": 17
+  },
+  {
+   "p": "los",
+   "d": 20.88,
+   "h": 21.02,
+   "g": 18
+  },
+  {
+   "p": "mismos",
+   "d": 21.02,
+   "h": 21.4,
+   "g": 18
+  },
+  {
+   "p": "delitos",
+   "d": 21.4,
+   "h": 21.94,
+   "g": 18
+  },
+  {
+   "p": "que",
+   "d": 21.94,
+   "h": 22.2,
+   "g": 18
+  },
+  {
+   "p": "él",
+   "d": 22.2,
+   "h": 22.4,
+   "g": 19
+  },
+  {
+   "p": "había",
+   "d": 22.4,
+   "h": 22.64,
+   "g": 19
+  },
+  {
+   "p": "denunciado.",
+   "d": 22.64,
+   "h": 23.32,
+   "g": 19
+  },
+  {
+   "p": "Quiroz",
+   "d": 24.06,
+   "h": 24.18,
+   "g": 20
+  },
+  {
+   "p": "lo",
+   "d": 24.36,
+   "h": 24.48,
+   "g": 20
+  },
+  {
+   "p": "resume",
+   "d": 24.48,
+   "h": 24.82,
+   "g": 20
+  },
+  {
+   "p": "así:",
+   "d": 24.82,
+   "h": 25.1,
+   "g": 20
+  },
+  {
+   "p": "«Ulloa",
+   "d": 25.62,
+   "h": 25.96,
+   "g": 21,
+   "clave": true
+  },
+  {
+   "p": "se",
+   "d": 25.96,
+   "h": 26.1,
+   "g": 21
+  },
+  {
+   "p": "enfrentó",
+   "d": 26.1,
+   "h": 26.56,
+   "g": 21
+  },
+  {
+   "p": "a",
+   "d": 26.56,
+   "h": 26.64,
+   "g": 21
+  },
+  {
+   "p": "un",
+   "d": 26.64,
+   "h": 26.74,
+   "g": 22
+  },
+  {
+   "p": "bastión",
+   "d": 26.74,
+   "h": 27.14,
+   "g": 22
+  },
+  {
+   "p": "de",
+   "d": 27.14,
+   "h": 27.3,
+   "g": 22
+  },
+  {
+   "p": "intereses",
+   "d": 27.3,
+   "h": 27.78,
+   "g": 23
+  },
+  {
+   "p": "corruptos,",
+   "d": 27.78,
+   "h": 28.48,
+   "g": 23
+  },
+  {
+   "p": "coludidos",
+   "d": 28.72,
+   "h": 29.18,
+   "g": 24
+  },
+  {
+   "p": "con",
+   "d": 29.18,
+   "h": 29.38,
+   "g": 24
+  },
+  {
+   "p": "las",
+   "d": 29.38,
+   "h": 29.56,
+   "g": 24
+  },
+  {
+   "p": "más",
+   "d": 29.56,
+   "h": 29.82,
+   "g": 24
+  },
+  {
+   "p": "altas",
+   "d": 29.82,
+   "h": 30.22,
+   "g": 25
+  },
+  {
+   "p": "autoridades",
+   "d": 30.22,
+   "h": 30.76,
+   "g": 25
+  },
+  {
+   "p": "coloniales,",
+   "d": 30.76,
+   "h": 31.58,
+   "g": 26
+  },
+  {
+   "p": "y",
+   "d": 32.24,
+   "h": 32.36,
+   "g": 27
+  },
+  {
+   "p": "perdió».",
+   "d": 32.32,
+   "h": 32.78,
+   "g": 27,
+   "clave": true
+  },
+  {
+   "p": "¿Hasta",
+   "d": 34.46,
+   "h": 34.96,
+   "g": 28
+  },
+  {
+   "p": "qué",
+   "d": 34.96,
+   "h": 35.18,
+   "g": 28
+  },
+  {
+   "p": "nivel",
+   "d": 35.18,
+   "h": 35.46,
+   "g": 28
+  },
+  {
+   "p": "había",
+   "d": 35.46,
+   "h": 35.78,
+   "g": 28
+  },
+  {
+   "p": "llegado",
+   "d": 35.78,
+   "h": 36.16,
+   "g": 29
+  },
+  {
+   "p": "la",
+   "d": 36.16,
+   "h": 36.3,
+   "g": 29
+  },
+  {
+   "p": "corrupción",
+   "d": 36.3,
+   "h": 36.82,
+   "g": 29
+  },
+  {
+   "p": "durante",
+   "d": 36.82,
+   "h": 37.1,
+   "g": 30
+  },
+  {
+   "p": "el",
+   "d": 37.1,
+   "h": 37.32,
+   "g": 30
+  },
+  {
+   "p": "virreinato?",
+   "d": 37.32,
+   "h": 37.88,
+   "g": 30
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "portada",
+   "desde": 0.0,
+   "hasta": 5.66,
+   "entra": "corte",
+   "oculta_subtitulos": false,
+   "beats": {},
+   "props": {
+    "sobre": "HUANCAVELICA",
+    "texto": "EL QUE DENUNCIÓ EL FRAUDE"
+   }
+  },
+  {
+   "tipo": "sello",
+   "desde": 4.3,
+   "hasta": 5.66,
+   "entra": "corte",
+   "beats": {
+    "cae": 0.2
+   },
+   "props": {
+    "texto": "ACUSADO",
+    "color": "tinta",
+    "y": 1090
+   }
+  },
+  {
+   "tipo": "ficha",
+   "desde": 5.66,
+   "hasta": 8.96,
+   "entra": "corte",
+   "beats": {
+    "l0": 0.2,
+    "l1": 0.78
+   },
+   "props": {
+    "lineas": [
+     "HUANCAVELICA",
+     "1758"
+    ]
+   }
+  },
+  {
+   "tipo": "persona",
+   "desde": 8.96,
+   "hasta": 15.14,
+   "entra": "corte",
+   "beats": {
+    "datos": 0.58,
+    "nota": 3.78
+   },
+   "props": {
+    "nombre": "Antonio de Ulloa",
+    "cargo": "Gobernador de Huancavelica",
+    "rotulo": "1758",
+    "nota": "fraudes en las rentas del rey"
+   }
+  },
+  {
+   "tipo": "cadena",
+   "desde": 15.14,
+   "hasta": 23.96,
+   "entra": "corte",
+   "beats": {
+    "p0": 0.1,
+    "p1": 1.74,
+    "p2": 5.88
+   },
+   "props": {
+    "titulo": "LA CONTRADENUNCIA",
+    "pasos": [
+     "ULLOA DENUNCIA",
+     "EL VIRREY AMAT Y HOLGADO INVESTIGAN",
+     "LO ACUSAN DE LOS MISMOS DELITOS"
+    ],
+    "ultimo_rojo": true
+   }
+  },
+  {
+   "tipo": "cita",
+   "desde": 23.96,
+   "hasta": 32.14,
+   "entra": "corte",
+   "beats": {
+    "subraya": 3.82,
+    "resto": 4.76
+   },
+   "props": {
+    "texto": "Ulloa se enfrentó a un bastión de intereses corruptos,",
+    "resto": "coludidos con las más altas autoridades coloniales,",
+    "fuente": "Quiroz, pp. 83–84",
+    "subrayado": "intereses corruptos"
+   }
+  },
+  {
+   "tipo": "palabra",
+   "desde": 32.14,
+   "hasta": 34.66,
+   "entra": "corte",
+   "peso": "solemne",
+   "beats": {},
+   "props": {
+    "texto": "PERDIÓ",
+    "sub": "Quiroz, pp. 83–84",
+    "color": "tinta"
+   }
+  },
+  {
+   "tipo": "portada",
+   "desde": 34.66,
+   "hasta": 38.2,
+   "entra": "funde",
+   "beats": {
+    "acento": 0.52
+   },
+   "props": {
+    "sobre": "EPISODIO 1",
+    "texto": "¿Hasta qué nivel llegó la corrupción?",
+    "acento": "nivel"
+   }
+  },
+  {
+   "tipo": "final",
+   "desde": 38.2,
+   "hasta": 40.7,
+   "entra": "iris",
+   "beats": {},
+   "props": {
+    "serie": "Historia de la corrupción en el Perú",
+    "episodio": "Ep. 1 · La plata y el mercurio",
+    "titulo": "Ulloa contra la red",
+    "minuto": "en el minuto 10:56"
+   }
+  }
+ ]
+}

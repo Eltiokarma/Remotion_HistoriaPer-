@@ -1,0 +1,643 @@
+{
+  "id": "ep1-S06v3",
+  "salida": "s06_v3.json",
+  "titulo": "De la piña al fraude",
+  "guion": "videos/shorts/ep1/guiones/v3/S06.md",
+  "folio": 6,
+  "duracion_c": 2390,
+  "riel": [
+    {
+      "anio": "1758",
+      "x": 140
+    },
+    {
+      "anio": "1764",
+      "x": 420
+    }
+  ],
+  "master_db": 1.7,
+  "nota_master": "−14 ±1 LUFS integrado y pico ≤ −1 dBTP (dirección v2 §7): con +2 dB midió −14,0 LUFS y −0,8 dBTP; +1,7 deja el pico bajo −1",
+  "voz": [
+    {
+      "id": "1",
+      "toma": "ep1·s05·f20",
+      "desde": 94.56,
+      "hasta": 96.35,
+      "c": 3,
+      "entra_c": 0,
+      "nota": "valle de −27 dB entre «Así» y «el»: el fundido de 10 ms no cabe en un cuadro (33 ms); arranca sin fundido en el valle"
+    },
+    {
+      "id": "2",
+      "toma": "ep1·s05·f1",
+      "desde": 5.0,
+      "hasta": 10.4,
+      "c": 68
+    },
+    {
+      "id": "3",
+      "toma": "ep1·s05·f16",
+      "desde": 69.3,
+      "hasta": 76.35,
+      "c": 243
+    },
+    {
+      "id": "4",
+      "toma": "ep1·s05·f3",
+      "desde": 16.9,
+      "hasta": 18.8,
+      "c": 478
+    },
+    {
+      "id": "5-6",
+      "toma": "ep1·s05·f4",
+      "desde": 18.9,
+      "hasta": 26.4,
+      "c": 553
+    },
+    {
+      "id": "7",
+      "toma": "ep1·s05·f8",
+      "desde": 36.05,
+      "hasta": 40.95,
+      "c": 828,
+      "sale_c": 3
+    },
+    {
+      "id": "8-10",
+      "toma": "ep1·s05·f9",
+      "desde": 43.1,
+      "hasta": 52.95,
+      "c": 1004
+    },
+    {
+      "id": "11",
+      "toma": "ep1·s05·f14",
+      "desde": 63.55,
+      "hasta": 66.8,
+      "c": 1314
+    },
+    {
+      "id": "12",
+      "toma": "ep1·s05·f15",
+      "desde": 67.75,
+      "hasta": 69.25,
+      "c": 1448
+    },
+    {
+      "id": "13-15",
+      "toma": "ep1·s05·f17",
+      "desde": 76.45,
+      "hasta": 94.15,
+      "c": 1513
+    },
+    {
+      "id": "16",
+      "toma": "ep1·s05·f20",
+      "desde": 94.2,
+      "hasta": 99.3,
+      "c": 2067
+    },
+    {
+      "id": "17",
+      "toma": "ep1·s05·f23",
+      "desde": 117.76,
+      "hasta": 121.15,
+      "c": 2261,
+      "sale_c": 1,
+      "nota": "salida de 40 ms: un cuadro"
+    }
+  ],
+  "claves": [
+    "monopolio",
+    "piña",
+    "quinto",
+    "fraude",
+    "Lima",
+    "dos"
+  ],
+  "beats": {
+    "libro1": {
+      "c": 29,
+      "palabra": "1:dos"
+    },
+    "libro2": 33,
+    "portada": 45,
+    "ficha_sale": 60,
+    "a_cerro": {
+      "c": 75,
+      "palabra": "2:mercurio"
+    },
+    "cano": 80,
+    "monopolio": {
+      "c": 107,
+      "palabra": "2:monopolio"
+    },
+    "almacen": {
+      "c": 153,
+      "palabra": "2:solo"
+    },
+    "entran": {
+      "c": 181,
+      "palabra": "2:comprarlo"
+    },
+    "reparto": {
+      "c": 203,
+      "palabra": "2:repartirlo"
+    },
+    "salen_a": 225,
+    "m1": 226,
+    "esquema": 300,
+    "desvio": {
+      "c": 316,
+      "palabra": "3:vendían"
+    },
+    "traba": 331,
+    "particulares": {
+      "c": 368,
+      "palabra": "3:particulares"
+    },
+    "vacia": {
+      "c": 407,
+      "palabra": "3:entregarlo"
+    },
+    "almacen2": {
+      "c": 427,
+      "palabra": "3:almacén"
+    },
+    "salen_g": 445,
+    "m2": 446,
+    "horno_amb": 470,
+    "gota": {
+      "c": 513,
+      "palabra": "4:mercurio"
+    },
+    "prediccion": 531,
+    "barba": {
+      "c": 562,
+      "palabra": "5-6:sacar"
+    },
+    "roca": {
+      "c": 598,
+      "palabra": "5-6:mineral"
+    },
+    "parte": {
+      "c": 612,
+      "palabra": "5-6:molía"
+    },
+    "gota_cae": {
+      "c": 635,
+      "palabra": "5-6:mezclaba"
+    },
+    "contacto": 648,
+    "abre": {
+      "c": 681,
+      "palabra": "5-6:mercurio"
+    },
+    "pega": {
+      "c": 700,
+      "palabra": "5-6:pega"
+    },
+    "plata": {
+      "c": 719,
+      "palabra": "5-6:plata"
+    },
+    "separa": {
+      "c": 740,
+      "palabra": "5-6:separa"
+    },
+    "molido_sale": 774,
+    "pano": 776,
+    "exprime": 790,
+    "pano_sale": 801,
+    "pella_cae": 801,
+    "calienta": 804,
+    "lamina_horno": 801,
+    "exprime_sale": 832,
+    "vapor": {
+      "c": 840,
+      "palabra": "7:quedaba"
+    },
+    "lamina_horno_sale": 862,
+    "a_pina": {
+      "c": 866,
+      "palabra": "7:masa"
+    },
+    "poros": {
+      "c": 886,
+      "palabra": "7:esponjosa"
+    },
+    "cono": {
+      "c": 931,
+      "palabra": "7:cono"
+    },
+    "pina": {
+      "c": 958,
+      "palabra": "7:piña"
+    },
+    "salen_b": 972,
+    "m3": 973,
+    "sello_vacio": {
+      "c": 1066,
+      "palabra": "8-10:legal"
+    },
+    "recua": {
+      "c": 1094,
+      "palabra": "8-10:llevarla"
+    },
+    "camina": 1102,
+    "fundicion": {
+      "c": 1119,
+      "palabra": "8-10:fundición"
+    },
+    "baja": 1180,
+    "a_barra": {
+      "c": 1190,
+      "palabra": "8-10:barras"
+    },
+    "flecha_quinto": {
+      "c": 1245,
+      "palabra": "8-10:parte"
+    },
+    "quinto_real": {
+      "c": 1272,
+      "palabra": "8-10:quinto"
+    },
+    "sello": 1300,
+    "quintar": 1302,
+    "fundicion_sale": 1318,
+    "venta": {
+      "c": 1331,
+      "palabra": "11:prohibía"
+    },
+    "barrera": {
+      "c": 1348,
+      "palabra": "11:vender"
+    },
+    "salen_quintar": 1405,
+    "pregunta2": 1410,
+    "renglones_tinta": {
+      "c": 1455,
+      "palabra": "12:Ahí"
+    },
+    "fraude": {
+      "c": 1478,
+      "palabra": "12:fraude"
+    },
+    "fraude_sale": 1508,
+    "m4": 1509,
+    "desvio2": 1571,
+    "quiroz84": {
+      "c": 1574,
+      "palabra": "13-15:Quiroz"
+    },
+    "lamina_noche": 1595,
+    "pina2": {
+      "c": 1610,
+      "palabra": "13-15:piña"
+    },
+    "asiento_vacio": {
+      "c": 1627,
+      "palabra": "13-15:nadie"
+    },
+    "sin_sellar2": {
+      "c": 1675,
+      "palabra": "13-15:pagaba"
+    },
+    "lamina_noche_sale": 1670,
+    "renglon1": 1699,
+    "salen_attr": 1727,
+    "sello_vacio2": {
+      "c": 1746,
+      "palabra": "13-15:sin"
+    },
+    "fardo": {
+      "c": 1781,
+      "palabra": "13-15:comprar"
+    },
+    "trueque1": {
+      "c": 1851,
+      "palabra": "13-15:pagar"
+    },
+    "trueque2": 1859,
+    "contrabando": {
+      "c": 1882,
+      "palabra": "13-15:contrabando"
+    },
+    "salen_e": 1897,
+    "m5": 1898,
+    "esquema2": 1972,
+    "viaje": {
+      "c": 1972,
+      "palabra": "13-15:contrabando"
+    },
+    "comerciantes": {
+      "c": 2009,
+      "palabra": "13-15:comerciantes"
+    },
+    "lima": {
+      "c": 2035,
+      "palabra": "13-15:Lima"
+    },
+    "golpe": {
+      "c": 2104,
+      "palabra": "16:dos"
+    },
+    "repaso": {
+      "c": 2141,
+      "palabra": "16:quinto"
+    },
+    "renglon2": {
+      "c": 2179,
+      "palabra": "16:impuesto"
+    },
+    "alcabala": {
+      "c": 2195,
+      "palabra": "16:mercancía"
+    },
+    "corte_musica": 2223,
+    "bucle": 2262,
+    "tachon": {
+      "c": 2291,
+      "palabra": "17:rey"
+    },
+    "otros": {
+      "c": 2343,
+      "palabra": "17:otros"
+    },
+    "rubrica": 2356,
+    "folio_sig": 2374,
+    "dur_m1": 72,
+    "dur_m2": 72,
+    "dur_m3": 66,
+    "dur_m4": 61,
+    "dur_m5": 72
+  },
+  "textos": {
+    "ficha": "HUANCAVELICA · MINA DEL REY",
+    "del_rey": "del rey",
+    "para_otros": "para otros",
+    "pregunta_1": "¿Cómo se defraudaba al rey",
+    "pregunta_2": "en su propia mina?",
+    "mina": "mina de azogue",
+    "monopolio": "monopolio de la Corona",
+    "monopolio_f": "Quiroz, pp. 59, 85",
+    "almacen": "almacén del rey",
+    "esquema": "esquema, no a escala",
+    "despojo": "despojo",
+    "particulares": "particulares",
+    "ulloa": "según Ulloa · Quiroz, p. 86",
+    "azogue": "azogue (mercurio)",
+    "barba": "esquema · Barba, 1640",
+    "molido": "mineral molido",
+    "plata": "plata + mercurio",
+    "exprime": "se exprime",
+    "calienta": "se calienta",
+    "pina": "piña",
+    "pina_f": "DLE, piña, acep. de ingeniería",
+    "sin_sellar": "sin sellar ni quintar",
+    "q92": "Quiroz, p. 92",
+    "fundicion": "fundición oficial",
+    "quinto": "QUINTO REAL",
+    "quintar": "quintar = pagar al rey el quinto",
+    "quintar_f": "DLE, quintar, 3.ª acep.",
+    "venta": "venta",
+    "prohibido_1": "prohibido venderla",
+    "prohibido_2": "antes de quintarla",
+    "q129": "Quiroz, p. 129 (n. 2)",
+    "pregunta3": "¿Y si no la quintaban?",
+    "fraude": "FRAUDE",
+    "q84": "Quiroz, p. 84",
+    "contrabando": "contrabando",
+    "q9293": "Quiroz, pp. 92-93",
+    "comerciantes": "comerciantes de Lima",
+    "q93": "según Quiroz, p. 93",
+    "renglon1": "el quinto, sin pagar",
+    "renglon2": "impuesto de la mercancía",
+    "alcabala": "alcabala · las dos: Quiroz, p. 122"
+  },
+  "musica": {
+    "piezas": [
+      {
+        "src": "videos/005-la-plata-y-el-mercurio/musica/s06-m3a.mp3",
+        "en_c": 0,
+        "hasta_c": 2224,
+        "recorte_desde": 14.65,
+        "entra_c": 6,
+        "sale_c": 0,
+        "origen": "ep1-golpe_v1 pista 14,54–88,65 (pieza = pista + 0,11); corte en seco propio de la pieza"
+      },
+      {
+        "src": "videos/005-la-plata-y-el-mercurio/musica/s06-m3b.mp3",
+        "en_c": 2261,
+        "hasta_c": 2368,
+        "recorte_desde": 0,
+        "entra_c": 0,
+        "sale_c": 15,
+        "origen": "ep2-recorrido_v1 desde 0 s de la pieza (entra desde −54 dB)"
+      }
+    ],
+    "nota_g0": "s06-m3a 14,65–88,76 s mide −36,3 LUFS: G0 = −2 dB deja la cama a −38 (22 dB bajo la voz)",
+    "nivel": [
+      {
+        "c": 0,
+        "db": -2
+      },
+      {
+        "c": 952,
+        "db": -2
+      },
+      {
+        "c": 958,
+        "db": 0
+      },
+      {
+        "c": 972,
+        "db": 0
+      },
+      {
+        "c": 978,
+        "db": -2
+      },
+      {
+        "c": 1399,
+        "db": -2
+      },
+      {
+        "c": 1405,
+        "db": -4
+      },
+      {
+        "c": 1447,
+        "db": -4
+      },
+      {
+        "c": 1453,
+        "db": -5
+      },
+      {
+        "c": 1580,
+        "db": -5
+      },
+      {
+        "c": 1586,
+        "db": -2
+      },
+      {
+        "c": 1628,
+        "db": -2
+      },
+      {
+        "c": 1634,
+        "db": 0
+      },
+      {
+        "c": 1934,
+        "db": 0
+      },
+      {
+        "c": 1940,
+        "db": -2
+      },
+      {
+        "c": 2064,
+        "db": -2
+      },
+      {
+        "c": 2070,
+        "db": 2
+      },
+      {
+        "c": 2224,
+        "db": 2
+      },
+      {
+        "c": 2255,
+        "db": -2
+      }
+    ]
+  },
+  "sfx": [
+    {
+      "nombre": "traba",
+      "c": 331,
+      "db": -15.7,
+      "nota": "−34 (medido −18,3)"
+    },
+    {
+      "nombre": "higgsfield/23-mercurio",
+      "c": 607,
+      "db": -11.8,
+      "nota": "−34 (medido −22,2); su golpe a 1,38 s del archivo cae en c 648"
+    },
+    {
+      "nombre": "tic",
+      "c": 1134,
+      "db": -18,
+      "nota": "−38 (0,13 s, media −20,6 dB); un cuadro después de que la pata delantera cruza cada asiento (x 360, 480, 600)"
+    },
+    {
+      "nombre": "tic",
+      "c": 1156,
+      "db": -18
+    },
+    {
+      "nombre": "tic",
+      "c": 1178,
+      "db": -18
+    },
+    {
+      "nombre": "higgsfield/26-punzon-barra-a",
+      "c": 1301,
+      "db": -17,
+      "nota": "−34 (medido −17,0)"
+    },
+    {
+      "nombre": "lapiz",
+      "c": 2357,
+      "db": -16.7,
+      "nota": "−36 (medido −19,3)"
+    }
+  ],
+  "ambientes": [
+    {
+      "nombre": "higgsfield/13-tono-sala-mesa",
+      "duck_db": 0,
+      "nota": "−42 todo el short (medido −30,4); +4 dB en el silencio",
+      "puntos": [
+        {
+          "c": 0,
+          "db": -12
+        },
+        {
+          "c": 2217,
+          "db": -12
+        },
+        {
+          "c": 2223,
+          "db": -8
+        },
+        {
+          "c": 2261,
+          "db": -8
+        },
+        {
+          "c": 2267,
+          "db": -12
+        },
+        {
+          "c": 2390,
+          "db": -12
+        }
+      ]
+    },
+    {
+      "nombre": "higgsfield/07-horno-desazogar",
+      "duck_db": -8,
+      "suelta_c": 10,
+      "nota": "−30, −8 con voz; J 12 desde c 470, L 15 hasta c 1023",
+      "puntos": [
+        {
+          "c": 470,
+          "db": -90
+        },
+        {
+          "c": 482,
+          "db": 0
+        },
+        {
+          "c": 1008,
+          "db": 0
+        },
+        {
+          "c": 1023,
+          "db": -90
+        }
+      ]
+    },
+    {
+      "nombre": "higgsfield/08-fuego-clandestino",
+      "duck_db": -8,
+      "nota": "−30, −8 con voz; J 12 desde c 1537, L 15 hasta c 1913",
+      "puntos": [
+        {
+          "c": 1537,
+          "db": -90
+        },
+        {
+          "c": 1549,
+          "db": 0
+        },
+        {
+          "c": 1898,
+          "db": 0
+        },
+        {
+          "c": 1913,
+          "db": -90
+        }
+      ]
+    }
+  ],
+  "nota_camara": "M1–M5 en `solemne` y 61–72 cuadros (el guion: `pesado`, 40–43): medido, con `pesado` el pico pasa de 2000 px/s y no baja de 1000 sin 86–102 cuadros; `solemne` es el peso de la cámara más plano del canal que no es `natural`"
+}

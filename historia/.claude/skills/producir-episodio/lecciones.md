@@ -92,6 +92,13 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
   o la voz lo cuenta con el libro o la pieza sale. El Escribano corrige las inferencias que el libro no afirma («desplazado», «por eso
   llegaba endeudado», «esos barcos», «el virrey puso») y los nombres («Ginovés» es apellido, no gentilicio). **[Gerson]** (Ep. 1 H4,
   I1, I6 y decisiones de la ronda I; Dirección §28.1 y §28.6.)
+- **G26. La chicha del guion vale también para los largos (Karma, 2026-12-12).** Lo aprendido al corregir sh03 es la esencia del
+  canal: anclar lugar y año; decir el puente (por qué alguien haría eso) en voz alta; explicar cada cargo y concepto en palabras
+  simples la primera vez; contar el esquema como cadena completa hasta dónde llega la plata; abrir una promesa antes de la
+  respuesta; exagerar el tono y nunca los datos, con lo deducido dicho como deducción; usar la palabra de la fuente aunque sea
+  dura; nombres y títulos exactos; un remate humano que dice con honestidad lo que no se sabe y cierra el anillo. Lista completa,
+  con el antes y el después: `videos/shorts/FLUJO_SHORTS.md`, «Regla de Karma: la chicha del guion y de la narración».
+  **[Karma]** (sh03 V1 → V3, `videos/shorts/ep1/sh03/v3/guion_apertura.md` §8 y `guion_resto.md` §9–12.)
 
 ## Voz
 
@@ -252,8 +259,8 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
   `correcciones_pantalla_2026-12-03`, aplicadas en el commit 8a7f868.)
 - **P16. Las cifras grandes se ven grandes:** «cerca de cien millones» son muchas barras; la comparación usa cuadrados de área
   proporcional. **[Gerson]** (notas A4 n.º 17; Dirección §20.12; notas A6 n.º 16.)
-- **P17. Equivalencias en soles de hoy: solo en pantalla, nunca en la voz;** más chicas que la cifra, con «≈» y asterisco; por
-  sueldos (1 peso ≈ S/ 100, de «4 pesos a la semana», Q p. 85); «soles», nunca «nuevos soles»; la primera vez la nota larga con el
+- **P17. Equivalencias en soles de hoy: solo en pantalla, nunca en la voz;** más chicas que la cifra, con «≈» y asterisco; por el valor
+  de la plata al precio de hoy (Karma, 2026-12-13: «hay que quedarnos con la que decimos en el short», sh03; antes, por sueldos, 1 peso ≈ S/ 100); «soles», nunca «nuevos soles»; la primera vez la nota larga con el
   método y después la corta; entran en el respiro que sigue a la cifra, nunca junto con ella; no se convierten porcentajes. Si no
   cabe, no se fuerza. **[Gerson]** (Dirección §26; Ep. 1 `equivalencia_pesos_soles_2026-12-03`; pedido del 21-nov en el Ep. 3.)
 - **P18. El riel con memoria:** deja a la vista las dos fechas anteriores ya nombradas por la voz, más apagadas, y escribe los
@@ -611,7 +618,8 @@ Reglas que chocan entre documentos. Aquí se listan; el árbitro decide cuál ma
 6. **Umbral del salto de tono.** El control del Ep. 3 exige < 2 st (2,0 no pasa); el Ep. 2 aceptó s08→s09 con −3,1 st y el Ep. 1
    tenía saltos de −3,0. Gerson no ha fijado el umbral.
 7. **Equivalencia en soles.** Ep. 1: por sueldos, 1 peso ≈ S/ 100 (aprobado). Ep. 2 y 3: por precios de EE. UU. y £1 ≈ 575
-   soles, «hasta que Gerson decida» (Dirección §26.7). La carta de Elías del Ep. 3 ya lleva «≈ 70–85 millones de soles de hoy».
+   soles, «hasta que Gerson decida» (Dirección §26.7). La carta de Elías del Ep. 3 ya lleva «≈ 70–85 millones de soles de hoy». **Resuelta por Karma el 2026-12-13:** el método del
+   short sh03 (valor de la plata al precio de hoy); ver «Resueltas», n.º 7.
 8. **Cuánto texto escribir.** CLAUDE §5 (29-nov) pide escribir cada dato clave cuando se dice; Lecciones §11–16 y §20.7 piden no
    repetir la voz, con tope de dos rótulos; la auditoría del Ep. 2 contó 14,8 rótulos nuevos por minuto y 25 cuadros con más de
    dos. Falta un tope numérico por minuto.
@@ -649,10 +657,32 @@ Reglas que chocan entre documentos. Aquí se listan; el árbitro decide cuál ma
   deliberado). La «música continua» de `LECCIONES_ANIMATIC` §21 queda solo para animatics provisionales. **[Gerson]**
 - **3. Rojo:** va en rojo el **corrector** (subrayar, tachar, señalar), la **culpa** (la deuda inflada, la flecha de culpa) y el
   **castigo** (IMPUNE y los sellos de castigo: APRESADO, EJECUTADO). Nada más. **[Gerson]**
-- **7. Soles de hoy:** en toda la serie, **por sueldos** (método del Ep. 1: 1 peso ≈ S/ 100). Las cifras de los Ep. 2 y 3 hechas
-  por precios de EE. UU. se rehacen con ese método. **[Gerson]**
+- **7. Soles de hoy:** en toda la serie, **por el valor de la plata al precio de hoy**, como dice el short sh03 (≈ US$ 9 millones,
+  ≈ S/ 31 millones* por 250 000 pesos). **[Karma, 2026-12-13]**, reemplaza al método por sueldos (1 peso ≈ S/ 100) de Gerson; las cifras
+  ya hechas por sueldos o por precios de EE. UU. no se han rehecho.
 - **8. Rótulos por minuto:** sin tope fijo; lo decide el árbitro de la auditoría visual de cada episodio, midiendo la
   saturación (sigue valiendo: no más de dos a la vez). **[Gerson]**
 
 Las demás (2, 4, 9–11, 13, 15) las decide el árbitro de cada episodio con el orden de autoridad de `SKILL.md` §4, o
 Gerson cuando el árbitro las marca **[Gerson]**.
+
+## Shorts y TikToks (sh03 del Ep. 1, 2026-12-13)
+
+Las lecciones completas de los shorts están en [`videos/shorts/LECCIONES_SHORTS.md`](../../../videos/shorts/LECCIONES_SHORTS.md)
+(de la V1 a la V4e de sh03, aprobada por Karma el 2026-12-13). Las que más vueltas costaron:
+
+1. **Cada actor de la cadena dice qué paga, qué cobra y qué gana.** Faltó el virrey hasta la V4e, y Karma lo preguntó. Antes de
+   grabar, la tabla actor → gana → fuente.
+2. **La voz nombra al principio lo que el cierre retoma**, no solo el rótulo («El conde de Cañete, un comerciante…»).
+3. **Nada de casitas ni polígonos de relleno, ni imágenes que adelanten la explicación.** Va la cosa real: la actividad, el lugar,
+   la persona. Karma lo pidió dos veces.
+4. **Si la voz dice un lugar, va su mapa real.** Virreinato, corregimientos, Flandes–Sevilla: sobre Natural Earth, sin fronteras
+   ni bordes inventados, en puntos, con «límites aproximados».
+5. **Planos cercanos con cortes duros, un cambio cada ≤ 3 s y una imagen por frase.** Se renderiza por bloques o por tramos a
+   540 × 960.
+6. **Los cambios de guion se empalman en la onda y se corren con un solo mapa de tiempos** (`retiempo.ts`). A Karma se le manda
+   primero el audio solo y recién después se hace el video.
+7. **Las pausas se miden en cada voz nueva** (≤ 25 s sin una pausa de 1 s). En sh03 se aceptó un tramo de 39 s una sola vez, y no
+   es precedente.
+8. **Música en todo el short, con piezas de Suno escritas para el tramo** (Drive en `musica/BIBLIOTECA.md`). Suno no respeta el
+   final pedido, así que el adelgazamiento se hace en el montaje.

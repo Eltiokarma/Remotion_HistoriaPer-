@@ -1,0 +1,29 @@
+# Fe del Escribano · V0 de los shorts del Ep. 1
+
+Escribano (skill `escribidor-escribano`, escala 1: la verdad), 2026-12-11. Revisé `SERIE_V0.md` y las nueve biblias contra
+`escribano.md`, `rigor_direccion.md` y el texto de Quiroz (2013). No edité las biblias. Gravedad: **A**, enseña algo falso;
+**M**, deja algo impreciso.
+
+**Lo general.** No queda ninguna de las 12 afirmaciones prohibidas: no aparecen «robo», «impune», «cumpleaños», ni la tasa del
+quinto ni cifras de muertos, y no se le atribuye a Castelldosrius la compra del cargo. Las cautelas de Quiroz se conservan
+(«según Ulloa», «la mayoría de las veces», «tal vez», «a sus herederos», el [EXT] del 18 de mayo de 1781). **U9 = 3,4 M**
+(cuadro 1.2, p. 125, década de 1750), confirmado. No encontré ninguna A. Los reparos son M y se corrigen con una palabra o una
+frase, sin cambiar el ángulo.
+
+## Una línea por short
+
+- **sh01 · doy fe con reparos.** 1 M: el Giro corta la cita entre comillas («…por el día de su santo»), y la cautela de la misma biblia lo prohíbe. **Corrección:** citarla entera, «recibían regalos en la forma de barras de plata por el día de su santo o cuando quiera que enfrentaban alguna dificultad» (p. 85), o dejarla sin comillas: «las más altas autoridades recibían barras de plata por el día de su santo».
+- **sh02 · doy fe con reparos.** Ángulo nuevo verificado: la cita es textual (p. 72, f. 830), es Quiroz quien dice que «aquellos» eran el virrey, y las fechas 1748-1749, 1826 y «más de siete décadas» están en las pp. 60-61. Hay 2 M. (1) El gancho y la Intención dicen «le escribieron al rey», pero el manuscrito era «para uso particular y confidencial de los ministros del rey Fernando VI» (p. 60). **Corrección:** «Dos oficiales del rey les escribieron a sus ministros dónde empezaba el abuso»; el cuadro 0, «¿Qué decía el informe confidencial?». (2) En el gancho alterno, «Lo escribieron en 1749» debe decir «Lo escribieron entre 1748 y 1749». Reparo menor en el gancho de escena: «habían ido a medir la Tierra» debe decir «habían ido a ayudar a medir la Tierra», porque «asistirían en la medición de un arco del meridiano» (p. 63).
+- **sh03 · doy fe con reparos.** La doble cuenta es textual en la p. 68 y no hace falta «según Ulloa y Juan», porque Quiroz la da como hecho, confirmado por una revisita de Castelfuerte. La cita de Cañete está completa en la n. 25. 1 M: el Giro dice «vendían mercancías y mulas», y así se pierde lo que hace abuso al reparto. **Corrección:** «además los obligaban a comprar mercancías y mulas “a precios exorbitantes” (p. 68)». La p. 68 habla de «venta forzada o reparto».
+- **sh04 · doy fe con reparos.** Las citas de las pp. 68-69 son textuales, incluido «Aun así». 1 M: el Ángulo y la Paradoja dicen «una de las mejores pruebas», un superlativo que no está en el libro. **Corrección:** «es hoy una fuente importante para saber lo que pasó» («importantes fuentes históricas», p. 69).
+- **sh05 · doy fe con reparos.** El short ya no da ninguna tasa, y lo de las pp. 92-93 y 122 es textual. Hay 2 M. (1) La Paradoja dice «los cobradores del rey», y en el libro son «oficiales reales» de las cajas. **Corrección:** «Los oficiales del rey pedían que les pagaran con plata que no le había pagado al rey». (2) El Ángulo y la Intención dicen «sus propios oficiales pedían», cuando Quiroz habla de «los oficiales corruptos de las cajas reales en provincias» (p. 92). **Corrección:** «y algunos de sus propios oficiales pedían…».
+- **sh06 · doy fe.** Todo coincide con el libro: octubre de 1760, Campuzano, Afino y Gordillo (p. 87), la liberación a fines de 1761, la acusación de Amat y Holgado y el soborno de 10 000 pesos «según Ulloa» (p. 88), y «…y perdió» (pp. 83-84).
+- **sh08 · doy fe con reparos.** Son textuales la lista (p. 113), «apresado y ejecutado», «paradójicamente también con Condorcanqui», 1784 (p. 114) y «prosiguió» (p. 117). 1 M: el Ángulo, la Intención y el gancho llaman «abusos» a los cuatro pedidos, pero el tributo y la mita eran ley, y Quiroz habla de una «postura reformista» (p. 113). **Corrección:** «Pidió quitar cuatro cargas. Lo ejecutaron. Tres años después, quitaron dos», y en el Ángulo, «dos de las cuatro cosas que pedía». En `SERIE_V0.md`, la línea «(1780, p. 113)» pasa a «(1780, p. 112)».
+- **sh09 · doy fe con reparos.** Las cifras son exactas: 2,0, 48, 3,4, 59 % y 4 %; también las áreas, 24 veces y 1,7 veces. 1 M: el Cierre y el Rigor ponen entre comillas «provisional» y «conservadora», y la p. 122 dice «provisionalmente, de modo conservador». **Corrección:** «Y Quiroz advierte que estima “provisionalmente, de modo conservador” (p. 122)», o la misma idea sin comillas.
+- **sh10 · doy fe con reparos.** La tarjeta es fiel a las pp. 94-95: el 25 % de la carga, la disputa en torno al Consulado, la denuncia ante el Consejo de Indias, el «burdel» del fiscal y la frase «…a sus herederos». 1 M en Enseñar: la pregunta de transferencia supone que Cañete pudo usar el cargo para ganar, y Cañete murió antes de llegar (n. 25; cautela de sh03). **Corrección:** «Cañete pagó por el cargo y murió antes de usarlo; Castelldosrius no pagó y llegó endeudado. ¿Qué empujaba a Castelldosrius a usar el cargo para ganar?».
+
+## Los [VERIFICAR] que quedan
+
+- **Año de Cañete (sh03):** sigue abierto. La n. 25 solo dice «El comerciante Francisco de Villavicencio, conde de Cañete» y remite a Domínguez Ortiz (1965). La biblia no da año ni siglo, y así está bien: mientras no se abra esa fuente, no se dice.
+- **Glosa de alcabala (sh05):** Quiroz no la define en ninguna página; en la p. 122 solo la nombra junto al quinto, como «rentas no recabadas». Recuerdo que el DLE la define como un tributo sobre el precio que el vendedor pagaba en la compraventa, así que «impuesto a las ventas» sería fiel, pero lo digo de memoria y queda por confirmar: no abrí el DLE.
+- **Licencias de Higgsfield y Suno:** quedan fuera de mi escala. No las verifiqué y siguen abiertas antes de publicar.
