@@ -12,7 +12,7 @@ Actualizado: **2026-12-15**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **121** · 🔄 en curso: **19** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
+✅ hecho: **122** · 🔄 en curso: **18** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -117,6 +117,7 @@ gantt
   Ep. 1 · Apuntes de Gerson sobre los dos primeros minutos (G1–G13) :done, e1revisiongerson20261205, 2026-12-05, 1d
   Ep. 1 · Segunda y tercera ronda de apuntes de Gerson (H1–H7, I1–I9) y música continua de la serie :done, e1revisiongerson20261205hi, 2026-12-05, 1d
   Ep. 1 · Verificar la investigación de flujo sobre la guerra de Sucesión, el comercio y el contrabando (1700–1724) y proponer qué hacer con el episodio :done, e1investigacionguerrasucesion, 2026-12-15, 1d
+  Ep. 1 · primera parte (1560–1749) V0 del flujo de largos y guion con fe del Escribano :done, e1p1v0guion, 2026-12-15, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -181,7 +182,7 @@ gantt
   Ep. 2 V0 de diagnóstico con el flujo de los largos (biblia y guion v8) :done, e2v0largos, 2026-12-11, 2d
 ```
 
-Sin fecha (37): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `f0-compendio-figuras` (⛔ bloqueado), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e1-guion-v7-virreyes` (🔄 en curso), `e1p1-v0-guion` (🔄 en curso), `e1p2-v0-guion` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `e2-v8-regrabar` (⏳ pendiente).
+Sin fecha (36): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `f0-compendio-figuras` (⛔ bloqueado), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e1-guion-v7-virreyes` (🔄 en curso), `e1p2-v0-guion` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `e2-v8-regrabar` (⏳ pendiente).
 
 ## Tareas
 
@@ -753,20 +754,20 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Pedido de Gerson del 2026-12-15, a partir del AVISO de flujo. Leídos: los dos artículos de Sillares (González Balderas 2024; Alencar 2024) y las fichas de los virreyes en Wikipedia y genealog.cl. El PDF de la PUCP dio 403 y quedó sin abrir. La cédula de 1701 permitía entrar, abastecerse y carenar, y vender solo hasta 500 pesos. Se descartaron los 133 barcos y el 211 %, que no aparecen en las fuentes. Se agregó a la tabla la Audiencia de marzo a agosto de 1716. Correcciones a flujo: «Asia → México → Perú (sedas)» no está en Quiroz; el hierro, la cera y el papel los traían los franceses por el Pacífico; la ropa se abarató un 40 % entre 1706 y 1716 según la serie de Seminario (V-75). Series para graficar: las importaciones no reportadas llegan al 60 % entre 1712 y 1714 (V-79, p. 730). Duraciones estimadas, no medidas. Mismo día, a pedido de Gerson: lectura de Contreras 2020, tomos 2 y 3 (comercio, minería y fisco). Hallazgos: 13 años sin galeones después de la feria de 1708; el ataque a esa feria, en el que se perdieron 5 millones [VERIFICAR]; la caja de Lima vacía en 1706; Flores llama corruptos a Castelldosrius y a Santo Buono; con Ulloa, la producción de azogue subió de 4602 a 6721 quintales; el derrumbe de 1786, con unos 200 muertos; Chucuito/Puno, con Potosí y Oruro, dio el 70-75 % de la plata hasta 1776; Santo Buono quiso cerrar Huancavelica en 1717-1718. Se queda la frase «única fuente americana importante» (Quiroz, p. 59). Decisión de Gerson (15-XII): orden cronológico y dos partes, antes y después de Ulloa (Ep. 1 · primera parte, 1560–1749; segunda parte, 1750–1821).
   - Evidencia: [005-la-plata-y-el-mercurio/investigacion_guerra_sucesion_2026-12-15.md](historia/videos/005-la-plata-y-el-mercurio/investigacion_guerra_sucesion_2026-12-15.md) · [buzon/2026-12-15_1638_flujo-a-largos_guerra-de-sucesion-ep1.md](historia/videos/largos/buzon/2026-12-15_1638_flujo-a-largos_guerra-de-sucesion-ep1.md) · [005-la-plata-y-el-mercurio/investigacion_contreras_2026-12-15.md](historia/videos/005-la-plata-y-el-mercurio/investigacion_contreras_2026-12-15.md) · [005-la-plata-y-el-mercurio/escenas_y_particion_2026-12-15.md](historia/videos/005-la-plata-y-el-mercurio/escenas_y_particion_2026-12-15.md)
-- [ ] **Ep. 1 · primera parte (1560–1749): V0 del flujo de largos y guion v1 con fe del Escribano** `e1p1-v0-guion` — 🔄 en curso
-  - Entregable: historia/videos/007-ep1-primera-parte/flujo/ (biblia, vueltas/V0-episodio) + guion-v1.md
+- [x] **Ep. 1 · primera parte (1560–1749): V0 del flujo de largos y guion con fe del Escribano** `e1p1-v0-guion` — ✅ hecho
+  - Entregable: historia/videos/007-ep1-primera-parte/flujo/ (vueltas/V0-episodio) + guion-v3.md
+  - Depende de: `e1-investigacion-guerra-sucesion`
+  - Prevista: — · Real: 2026-12-15
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Pedido de Gerson del 2026-12-15: flujo de largos con todas las sillas; sin voz, imágenes ni render en esta tanda. Tres vueltas de texto (v1→v3) con cotejo y fe por separado; cotejo v3 sin bloqueos; fe en los seis actos tras aplicar M1 y M2. Quedan para Gerson: gancho de Cañete, prólogo y título.
+  - Evidencia: [flujo/ep1_dos_partes.md](historia/videos/005-la-plata-y-el-mercurio/flujo/ep1_dos_partes.md) · [V0-episodio/decision.md](historia/videos/007-ep1-primera-parte/flujo/vueltas/V0-episodio/decision.md) · [V0-episodio/fe_escribano_v3_2026-12-15.md](historia/videos/007-ep1-primera-parte/flujo/vueltas/V0-episodio/fe_escribano_v3_2026-12-15.md) · [V0-episodio/cotejo_v3_2026-12-15.md](historia/videos/007-ep1-primera-parte/flujo/vueltas/V0-episodio/cotejo_v3_2026-12-15.md)
+- [ ] **Ep. 1 · segunda parte (1750–1821): V0 del flujo de largos y guion con fe del Escribano** `e1p2-v0-guion` — 🔄 en curso
+  - Entregable: historia/videos/005-la-plata-y-el-mercurio/flujo/ (vueltas/V0-episodio) + guion-p2-v3.md
   - Depende de: `e1-investigacion-guerra-sucesion`
   - Prevista: — · Real: 2026-12-15 → …
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Pedido de Gerson del 2026-12-15: flujo de largos con todas las sillas; sin voz, imágenes ni render en esta tanda.
-  - Evidencia: [flujo/ep1_dos_partes.md](historia/videos/005-la-plata-y-el-mercurio/flujo/ep1_dos_partes.md)
-- [ ] **Ep. 1 · segunda parte (1750–1821): V0 del flujo de largos y guion v1 con fe del Escribano** `e1p2-v0-guion` — 🔄 en curso
-  - Entregable: historia/videos/005-la-plata-y-el-mercurio/flujo/ (biblia, vueltas/V0-episodio) + guion-p2-v1.md
-  - Depende de: `e1-investigacion-guerra-sucesion`
-  - Prevista: — · Real: 2026-12-15 → …
-  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Pedido de Gerson del 2026-12-15: flujo de largos con todas las sillas; sin voz, imágenes ni render en esta tanda.
-  - Evidencia: [flujo/ep1_dos_partes.md](historia/videos/005-la-plata-y-el-mercurio/flujo/ep1_dos_partes.md)
+  - Evidencia: [flujo/ep1_dos_partes.md](historia/videos/005-la-plata-y-el-mercurio/flujo/ep1_dos_partes.md) · [V0-episodio/decision.md](historia/videos/005-la-plata-y-el-mercurio/flujo/vueltas/V0-episodio/decision.md) · [V0-episodio/cotejo_p2_v3_2026-12-15.md](historia/videos/005-la-plata-y-el-mercurio/flujo/vueltas/V0-episodio/cotejo_p2_v3_2026-12-15.md)
 
 ### Episodio 0·3 · La deuda defraudada
 
