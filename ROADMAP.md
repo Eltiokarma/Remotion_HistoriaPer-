@@ -12,7 +12,7 @@ Actualizado: **2026-12-15**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **122** · 🔄 en curso: **18** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
+✅ hecho: **123** · 🔄 en curso: **17** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -118,6 +118,7 @@ gantt
   Ep. 1 · Segunda y tercera ronda de apuntes de Gerson (H1–H7, I1–I9) y música continua de la serie :done, e1revisiongerson20261205hi, 2026-12-05, 1d
   Ep. 1 · Verificar la investigación de flujo sobre la guerra de Sucesión, el comercio y el contrabando (1700–1724) y proponer qué hacer con el episodio :done, e1investigacionguerrasucesion, 2026-12-15, 1d
   Ep. 1 · primera parte (1560–1749) V0 del flujo de largos y guion con fe del Escribano :done, e1p1v0guion, 2026-12-15, 1d
+  Ep. 1 · segunda parte (1750–1821) V0 del flujo de largos y guion con fe del Escribano :done, e1p2v0guion, 2026-12-15, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -182,7 +183,7 @@ gantt
   Ep. 2 V0 de diagnóstico con el flujo de los largos (biblia y guion v8) :done, e2v0largos, 2026-12-11, 2d
 ```
 
-Sin fecha (36): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `f0-compendio-figuras` (⛔ bloqueado), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e1-guion-v7-virreyes` (🔄 en curso), `e1p2-v0-guion` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `e2-v8-regrabar` (⏳ pendiente).
+Sin fecha (35): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `f0-compendio-figuras` (⛔ bloqueado), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e1-guion-v7-virreyes` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `e2-v8-regrabar` (⏳ pendiente).
 
 ## Tareas
 
@@ -761,13 +762,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Pedido de Gerson del 2026-12-15: flujo de largos con todas las sillas; sin voz, imágenes ni render en esta tanda. Tres vueltas de texto (v1→v3) con cotejo y fe por separado; cotejo v3 sin bloqueos; fe en los seis actos tras aplicar M1 y M2. Quedan para Gerson: gancho de Cañete, prólogo y título.
   - Evidencia: [flujo/ep1_dos_partes.md](historia/videos/005-la-plata-y-el-mercurio/flujo/ep1_dos_partes.md) · [V0-episodio/decision.md](historia/videos/007-ep1-primera-parte/flujo/vueltas/V0-episodio/decision.md) · [V0-episodio/fe_escribano_v3_2026-12-15.md](historia/videos/007-ep1-primera-parte/flujo/vueltas/V0-episodio/fe_escribano_v3_2026-12-15.md) · [V0-episodio/cotejo_v3_2026-12-15.md](historia/videos/007-ep1-primera-parte/flujo/vueltas/V0-episodio/cotejo_v3_2026-12-15.md)
-- [ ] **Ep. 1 · segunda parte (1750–1821): V0 del flujo de largos y guion con fe del Escribano** `e1p2-v0-guion` — 🔄 en curso
+- [x] **Ep. 1 · segunda parte (1750–1821): V0 del flujo de largos y guion con fe del Escribano** `e1p2-v0-guion` — ✅ hecho
   - Entregable: historia/videos/005-la-plata-y-el-mercurio/flujo/ (vueltas/V0-episodio) + guion-p2-v3.md
   - Depende de: `e1-investigacion-guerra-sucesion`
-  - Prevista: — · Real: 2026-12-15 → …
+  - Prevista: — · Real: 2026-12-15
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Pedido de Gerson del 2026-12-15: flujo de largos con todas las sillas; sin voz, imágenes ni render en esta tanda.
-  - Evidencia: [flujo/ep1_dos_partes.md](historia/videos/005-la-plata-y-el-mercurio/flujo/ep1_dos_partes.md) · [V0-episodio/decision.md](historia/videos/005-la-plata-y-el-mercurio/flujo/vueltas/V0-episodio/decision.md) · [V0-episodio/cotejo_p2_v3_2026-12-15.md](historia/videos/005-la-plata-y-el-mercurio/flujo/vueltas/V0-episodio/cotejo_p2_v3_2026-12-15.md)
+  - Nota: Pedido de Gerson del 2026-12-15: flujo de largos con todas las sillas; sin voz, imágenes ni render en esta tanda. Tres vueltas de texto (v1→v3) con cotejo y fe por separado; cotejo v3 con un solo bloqueo (Vega), corregido; 8 Medias finales del Escribano aplicadas por Dirección. Duración estimada ~20 min, justo en el tope: se mide con la voz.
+  - Evidencia: [flujo/ep1_dos_partes.md](historia/videos/005-la-plata-y-el-mercurio/flujo/ep1_dos_partes.md) · [V0-episodio/decision.md](historia/videos/005-la-plata-y-el-mercurio/flujo/vueltas/V0-episodio/decision.md) · [V0-episodio/cotejo_p2_v3_2026-12-15.md](historia/videos/005-la-plata-y-el-mercurio/flujo/vueltas/V0-episodio/cotejo_p2_v3_2026-12-15.md) · [V0-episodio/fe_escribano_p2_v3_2026-12-15.md](historia/videos/005-la-plata-y-el-mercurio/flujo/vueltas/V0-episodio/fe_escribano_p2_v3_2026-12-15.md)
 
 ### Episodio 0·3 · La deuda defraudada
 

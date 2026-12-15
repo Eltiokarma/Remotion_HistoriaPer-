@@ -59,7 +59,7 @@ Huancavelica, mil setecientos cincuenta y ocho: Antonio de Ulloa toma el mando d
 
 ¿Hasta qué nivel había llegado la corrupción durante el virreinato? [PAUSA 1s]
 
-Ulloa dejó anotado que el gobernador interino anterior, un cargo provisional, ganó por medios ilícitos más de treinta mil pesos al año. [PAUSA 0,4s] La fuente principal es el libro Historia de la corrupción en el Perú, del historiador peruano Alfonso Quiroz. [PAUSA 0,4s] Según Quiroz, un trabajador minero libre cobraba en cambio unos doscientos pesos al año. [PAUSA 1s]
+Ulloa dejó anotado que el gobernador interino anterior ganó por medios ilícitos más de treinta mil pesos al año, aunque su cargo era provisional. [PAUSA 0,4s] La fuente principal es el libro Historia de la corrupción en el Perú, del historiador peruano Alfonso Quiroz. [PAUSA 0,4s] Según Quiroz, un trabajador minero libre cobraba en cambio unos doscientos pesos al año. [PAUSA 1s]
 
 Ulloa encuentra fraudes en las rentas del rey e intenta castigar a los responsables; años después, el acusado es él. [PAUSA 0,8s]
 
@@ -115,7 +115,7 @@ En mil setecientos cincuenta y ocho, el abuso que Ulloa y Jorge Juan habían den
 **Cambio:** de «una mina con gobernador» a «una mina sin cuentas, cuyo mercurio paga contrabando y cuyas autoridades cobran en barras de santo». **Intensidad:** 3. **Conector:** POR ESO Ulloa actúa.
 
 **VO:**
-El mercurio de Huancavelica se mezclaba con el mineral molido para separar la plata de la piedra, y solo la Corona podía venderlo. [PAUSA 0,5s] Con el calor, quedaba la piña, la plata ya separada, que debía pagar el quinto, la parte del rey, antes de salir a la venta. [PAUSA 1s]
+El mercurio de Huancavelica se mezclaba con el mineral molido para separar la plata de la piedra, y solo la Corona podía venderlo. [PAUSA 0,5s] Con el calor quedaba la piña, que era la plata ya separada. [PAUSA 0,5s] Antes de salir a la venta, la piña debía pagar el quinto, la parte del rey. [PAUSA 1s]
 
 Según Ulloa, los mineros vendían parte del mercurio a particulares en vez de entregarlo al rey. [PAUSA 0,5s] Con ese mercurio, según Quiroz, se hacía piña sin registrar para pagar contrabando, mercancía sin permiso ni impuestos. [PAUSA 0,5s] El rey dejaba así de cobrar el quinto y el impuesto de la mercancía. [PAUSA 1s]
 
@@ -289,7 +289,7 @@ El juicio de residencia de Amat es de los más largos y complicados. [PAUSA 0,5s
 
 Quiroz llama a esos juicios mecanismos «de prominente ineficacia»: la mayoría de las veces absolvían o reprendían apenas, con tecnicismos y plazos vencidos. [PAUSA 0,5s] Quiroz recuerda que el historiador no debe hacer de juez del pasado: la falta de sentencias condenatorias no implica que no haya habido corrupción. [PAUSA 1s]
 
-Quiroz estima el premio de Amat, lo que cobraba ilegalmente, en unos trescientos mil pesos al año. [PAUSA 0,5s] Entonces, el expediente de Amat dice qué hizo y cuánto se llevó, según esa estimación, pero no registra pena alguna tras quince años de gobierno. [PAUSA 1s]
+Amat cobraba un premio, una ganancia ilegal que Quiroz estima en unos trescientos mil pesos al año. [PAUSA 0,5s] Entonces, el expediente de Amat dice qué hizo y cuánto se llevó, según esa estimación, pero no registra pena alguna tras quince años de gobierno. [PAUSA 1s]
 
 **Pantalla:** El acta de Amat con tres líneas: `QUÉ HIZO · MÚLTIPLES CORRUPTELAS · SEGÚN QUIROZ`, `CUÁNTO SE LLEVÓ · ~300 000 AL AÑO · ESTIMADO DE QUIROZ`, `QUÉ LE PASÓ · SIN PENA REGISTRADA` (el sello al cerrar la escena). Rótulos nuevos de a dos: `FIADORES · 100 000` y `DEMANDAS · +750 000` (esta con la nota `RECLAMOS PARTICULARES · ENTRE TODOS`); luego `RESIDENCIA · 121 PIEZAS`. El rojo del culpable no aparece (la culpa queda sin sentencia).
 
@@ -343,9 +343,9 @@ Para llevar la reforma al Perú, Gálvez envió al visitador José Antonio de Ar
 
 Aquí lo esperaba el virrey Manuel Guirior, rodeado de asesores criollos de la élite de Lima que se oponían al alza de impuestos. [PAUSA 0,5s] Areche le exigió despedir a esos asesores, y Guirior se negó. [PAUSA 1s]
 
-Gálvez retiró al virrey, y este se enteró por su sucesor, Jáuregui, al llegar al Callao en julio de mil setecientos ochenta. [PAUSA 1s]
+Gálvez retiró al virrey, y este se enteró por su sucesor, Jáuregui, que llegó al Callao en julio de mil setecientos ochenta. [PAUSA 1s]
 
-El juez de la residencia de Guirior lo declaró buen virrey. [PAUSA 0,5s] Según Areche, se equivocó: era amigo cercano de los agentes del virrey. [PAUSA 1s]
+El juez de la residencia de Guirior lo declaró buen virrey. [PAUSA 0,5s] Según Areche, se equivocó: el juez era amigo cercano de los agentes de Guirior. [PAUSA 1s]
 
 **Pantalla:** El pliego del informe **abierto** sobre el escritorio de Areche (única aparición abierta; lacre quebrado, la pieza no afirma que el informe se leyó antes). Dos fichas enfrentadas, Areche y Guirior; los asesores criollos se pegan a la de Guirior. Rótulos nuevos de a dos: `29-X-1779 · CARTA RESERVADA A GÁLVEZ` y `JULIO 1780 · CALLAO · JÁUREGUI`; la ficha del juez dice `FERNANDO MÁRQUEZ DE LA PLATA` **[VERIFICAR identidad; no se dice en voz]** (no se dice «La Plata» sola).
 
@@ -368,9 +368,9 @@ El juez de la residencia de Guirior lo declaró buen virrey. [PAUSA 0,5s] Según
 **Cambio:** de «la reforma por papeles» a «la reforma pedida con las armas termina en la plaza del Cuzco». **Intensidad:** 4. **Conector:** POR ESO la Corona cambia algo.
 
 **VO:**
-Ese mismo año de mil setecientos ochenta estalló en el Cuzco la rebelión de José Gabriel Condorcanqui, que tomó el nombre de Túpac Amaru Segundo. [PAUSA 0,5s] Era un cacique, jefe de comunidades indígenas, con un negocio de mulas en Tinta. [PAUSA 0,5s] Sus reclamos legales ante la Audiencia de Lima, el tribunal del rey, fracasaron. [PAUSA 1s]
+Ese mismo año de mil setecientos ochenta estalló en el Cuzco la rebelión de José Gabriel Condorcanqui, que tomó el nombre de Túpac Amaru Segundo. [PAUSA 0,5s] Era un cacique, jefe de comunidades indígenas, con un negocio de mulas en Tinta. [PAUSA 0,5s] Sus reclamos legales fracasaron ante la Audiencia de Lima, el tribunal del rey. [PAUSA 1s]
 
-Pedía abolir cuatro cosas, y dos ya las conocemos: el corregidor y el reparto. [PAUSA 0,5s] Las otras eran el tributo y la mita, el trabajo forzado de los indios en las minas. [PAUSA 0,8s]
+Túpac Amaru pedía abolir cuatro cosas, y dos ya las conocemos: el corregidor y el reparto. [PAUSA 0,5s] Las otras eran el tributo y la mita, el trabajo forzado de los indios en las minas. [PAUSA 0,8s]
 
 Según la historiadora Laviana, el dieciocho de mayo de mil setecientos ochenta y uno ejecutaron a Túpac Amaru en la Plaza Mayor del Cuzco. [PAUSA 1s]
 
@@ -486,7 +486,7 @@ La reforma se detuvo desde arriba, y los vicios que combatía regresaron. [PAUSA
 **VO:**
 En mil ochocientos cuatro, el virrey Gabriel de Avilés dejó de fiar mercurio a los mineros. [PAUSA 0,5s] Era otro Avilés, no el general Jerónimo de Avilés de antes. [PAUSA 0,5s] Dejó de fiar en parte porque los mineros no pagaban, y en mil ochocientos seis esas deudas sumaban quinientos cincuenta mil pesos. [PAUSA 1s]
 
-A Avilés lo siguió José de Abascal, y según Quiroz, a pesar de su honestidad personal, tuvo que tolerar la corrupción administrativa. [PAUSA 0,5s] Según Quiroz y Contreras, la mina cerró hacia mil ochocientos doce o trece, y el mercurio se traía de Almadén, en España. [PAUSA 1s]
+A Avilés lo siguió José de Abascal, y según Quiroz, a pesar de su honestidad personal, tuvo que tolerar la corrupción administrativa. [PAUSA 0,5s] Según Quiroz y Contreras, la mina cerró hacia mil ochocientos doce o trece. [PAUSA 0,5s] Para entonces el mercurio ya se traía de Almadén, en España. [PAUSA 1s]
 
 En mil ochocientos dieciocho, Manuel González le escribió al exvirrey Abascal una carta contra Pezuela, el virrey de entonces. [PAUSA 0,5s] Según González, por trescientos mil pesos de unos comerciantes, Pezuela permitió cargar azúcar y tabaco sin impuestos en los barcos de una expedición. [PAUSA 1s] Es la acusación de un crítico de Pezuela, no un hecho probado. [PAUSA 1s]
 
@@ -520,7 +520,7 @@ En los años cincuenta, cuando Ulloa llegó a Huancavelica, lo desviado promedi�
 
 Contra el gasto del virreinato, lo desviado equivalía en los años cincuenta a casi seis de cada diez pesos. [PAUSA 1s]
 
-Desde mil setecientos setenta y siete el libro de Quiroz mide solo el territorio que quedó, y no lo comparamos con los cincuenta. [PAUSA 0,5s] Con esa base, fue de casi cuatro de cada diez en los ochenta y bajó a menos de tres de cada diez en los noventa. [PAUSA 1s] Después volvió a subir, hasta algo más de cuatro de cada diez en la última década antes de la independencia. [PAUSA 1s]
+Desde que el Perú perdió Potosí, el libro de Quiroz mide solo el territorio que le quedó, y no lo comparamos con los cincuenta. [PAUSA 0,5s] Con esa base, en los ochenta lo desviado fue casi cuatro de cada diez pesos, y en los noventa bajó a menos de tres. [PAUSA 1s] Después volvió a subir, hasta algo más de cuatro de cada diez en la última década antes de la independencia. [PAUSA 1s]
 
 Entonces, ¿hasta qué nivel había llegado la corrupción durante el virreinato? [PAUSA 1,5s]
 
