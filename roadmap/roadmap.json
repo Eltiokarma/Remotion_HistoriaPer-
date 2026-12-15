@@ -4025,16 +4025,15 @@
       "fase": "e1",
       "titulo": "Ep. 1 · Verificar la investigación de flujo sobre la guerra de Sucesión, el comercio y el contrabando (1700–1724) y proponer qué hacer con el episodio",
       "entregable": "historia/videos/005-la-plata-y-el-mercurio/investigacion_guerra_sucesion_2026-12-15.md, §9 (verificación: cédula de 1701, datos B, virreyes, series de Seminario, correcciones) y §10 (tres opciones con su costo; se recomienda partir el Ep. 1 en dos) + investigacion_contreras_2026-12-15.md (Contreras ed. 2020, tomos 2 y 3: pepitas por episodio, con página; tres agentes de lectura, con las citas recotejadas)",
-      "estado": "bloqueado",
+      "estado": "hecho",
       "depende_de": [
         "e1-guion-v7-virreyes"
       ],
       "prevista": null,
       "real": {
         "inicio": "2026-12-15",
-        "fin": null
+        "fin": "2026-12-15"
       },
-      "bloqueo": "Gerson decidió el 15-XII-2026 ordenar el Ep. 1 en orden cronológico (1560–1821) y cambiar el gancho de Huancavelica. Falta que elija partir en 2 o en 3 y el nuevo gancho. No se toca el guion hasta que apruebe.",
       "evidencia": [
         "historia/videos/005-la-plata-y-el-mercurio/investigacion_guerra_sucesion_2026-12-15.md",
         "historia/videos/largos/buzon/2026-12-15_1638_flujo-a-largos_guerra-de-sucesion-ep1.md",
@@ -4047,7 +4046,57 @@
         "render_s": null,
         "maquina": "contenedor de la sesión"
       },
-      "nota": "Pedido de Gerson del 2026-12-15, a partir del AVISO de flujo. Leídos: los dos artículos de Sillares (González Balderas 2024; Alencar 2024) y las fichas de los virreyes en Wikipedia y genealog.cl. El PDF de la PUCP dio 403 y quedó sin abrir. La cédula de 1701 permitía entrar, abastecerse y carenar, y vender solo hasta 500 pesos. Se descartaron los 133 barcos y el 211 %, que no aparecen en las fuentes. Se agregó a la tabla la Audiencia de marzo a agosto de 1716. Correcciones a flujo: «Asia → México → Perú (sedas)» no está en Quiroz; el hierro, la cera y el papel los traían los franceses por el Pacífico; la ropa se abarató un 40 % entre 1706 y 1716 según la serie de Seminario (V-75). Series para graficar: las importaciones no reportadas llegan al 60 % entre 1712 y 1714 (V-79, p. 730). Duraciones estimadas, no medidas. Mismo día, a pedido de Gerson: lectura de Contreras 2020, tomos 2 y 3 (comercio, minería y fisco). Hallazgos: 13 años sin galeones después de la feria de 1708; el ataque a esa feria, en el que se perdieron 5 millones [VERIFICAR]; la caja de Lima vacía en 1706; Flores llama corruptos a Castelldosrius y a Santo Buono; con Ulloa, la producción de azogue subió de 4602 a 6721 quintales; el derrumbe de 1786, con unos 200 muertos; Chucuito/Puno, con Potosí y Oruro, dio el 70-75 % de la plata hasta 1776; Santo Buono quiso cerrar Huancavelica en 1717-1718. Se queda la frase «única fuente americana importante» (Quiroz, p. 59)."
+      "nota": "Pedido de Gerson del 2026-12-15, a partir del AVISO de flujo. Leídos: los dos artículos de Sillares (González Balderas 2024; Alencar 2024) y las fichas de los virreyes en Wikipedia y genealog.cl. El PDF de la PUCP dio 403 y quedó sin abrir. La cédula de 1701 permitía entrar, abastecerse y carenar, y vender solo hasta 500 pesos. Se descartaron los 133 barcos y el 211 %, que no aparecen en las fuentes. Se agregó a la tabla la Audiencia de marzo a agosto de 1716. Correcciones a flujo: «Asia → México → Perú (sedas)» no está en Quiroz; el hierro, la cera y el papel los traían los franceses por el Pacífico; la ropa se abarató un 40 % entre 1706 y 1716 según la serie de Seminario (V-75). Series para graficar: las importaciones no reportadas llegan al 60 % entre 1712 y 1714 (V-79, p. 730). Duraciones estimadas, no medidas. Mismo día, a pedido de Gerson: lectura de Contreras 2020, tomos 2 y 3 (comercio, minería y fisco). Hallazgos: 13 años sin galeones después de la feria de 1708; el ataque a esa feria, en el que se perdieron 5 millones [VERIFICAR]; la caja de Lima vacía en 1706; Flores llama corruptos a Castelldosrius y a Santo Buono; con Ulloa, la producción de azogue subió de 4602 a 6721 quintales; el derrumbe de 1786, con unos 200 muertos; Chucuito/Puno, con Potosí y Oruro, dio el 70-75 % de la plata hasta 1776; Santo Buono quiso cerrar Huancavelica en 1717-1718. Se queda la frase «única fuente americana importante» (Quiroz, p. 59). Decisión de Gerson (15-XII): orden cronológico y dos partes, antes y después de Ulloa (Ep. 1 · primera parte, 1560–1749; segunda parte, 1750–1821)."
+    },
+    {
+      "id": "e1p1-v0-guion",
+      "fase": "e1",
+      "titulo": "Ep. 1 · primera parte (1560–1749): V0 del flujo de largos y guion v1 con fe del Escribano",
+      "entregable": "historia/videos/007-ep1-primera-parte/flujo/ (biblia, vueltas/V0-episodio) + guion-v1.md",
+      "estado": "en_curso",
+      "depende_de": [
+        "e1-investigacion-guerra-sucesion"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-15",
+        "fin": null
+      },
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/flujo/ep1_dos_partes.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor de la sesión"
+      },
+      "nota": "Pedido de Gerson del 2026-12-15: flujo de largos con todas las sillas; sin voz, imágenes ni render en esta tanda."
+    },
+    {
+      "id": "e1p2-v0-guion",
+      "fase": "e1",
+      "titulo": "Ep. 1 · segunda parte (1750–1821): V0 del flujo de largos y guion v1 con fe del Escribano",
+      "entregable": "historia/videos/005-la-plata-y-el-mercurio/flujo/ (biblia, vueltas/V0-episodio) + guion-p2-v1.md",
+      "estado": "en_curso",
+      "depende_de": [
+        "e1-investigacion-guerra-sucesion"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-15",
+        "fin": null
+      },
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/flujo/ep1_dos_partes.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor de la sesión"
+      },
+      "nota": "Pedido de Gerson del 2026-12-15: flujo de largos con todas las sillas; sin voz, imágenes ni render en esta tanda."
     },
     {
       "id": "e2-nivel-ep1",
