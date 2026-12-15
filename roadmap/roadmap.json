@@ -4266,6 +4266,32 @@
         "maquina": null
       },
       "nota": "665 posiciones de página: 535 folios leídos, 130 inferidos. Las páginas 1 y 667 del PDF no se leyeron en la extracción. Los cuadros quedaron como texto corrido, sin reconstruir: una cifra de un cuadro se coteja con el PDF. Del Compendio falta solo el tomo 1 (prehispánico)."
+    },
+    {
+      "id": "f0-compendio-indice",
+      "fase": "f0",
+      "titulo": "Índice para navegar el Compendio (tomos 2 a 5): índice temático e índice de cada libro enlazado a las páginas",
+      "entregable": "historia/bibliografia/contreras-2020-compendio.md con un índice temático para los videos y el índice de capítulos, secciones y subsecciones de los cuatro tomos, cada entrada enlazada a su página.",
+      "estado": "hecho",
+      "depende_de": [
+        "f0-contreras-2020-tomo5-markdown"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-15",
+        "fin": "2026-12-15"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/bibliografia/contreras-2020-compendio.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "436 entradas de índice; la página de cada una se comprobó buscando el título en el texto y 5 no se encontraron (marcadas con asterisco). El índice temático es una búsqueda de palabras, no una lectura."
     }
   ]
 }

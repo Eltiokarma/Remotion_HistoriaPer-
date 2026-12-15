@@ -12,7 +12,7 @@ Actualizado: **2026-12-15**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **117** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **118** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -56,6 +56,7 @@ gantt
   Convertir el Compendio de historia económica del Perú, tomo 3 (Contreras ed. 2020) a Markdown :done, f0contreras2020tomo3markdown, 2026-12-15, 1d
   Convertir el Compendio de historia económica del Perú, tomo 4 (Contreras ed. 2020) a Markdown :done, f0contreras2020tomo4markdown, 2026-12-15, 1d
   Convertir el Compendio de historia económica del Perú, tomo 5 (Contreras ed. 2020) a Markdown :done, f0contreras2020tomo5markdown, 2026-12-15, 1d
+  Índice para navegar el Compendio (tomos 2 a 5) índice temático e índice de cada libro enlazado a las páginas :done, f0compendioindice, 2026-12-15, 1d
   section Fase 1 · Tanda 1 de muestras (5 s)
   01 Diez monedas → 30 % (Manim) :done, t1manim, 2026-11-03, 1d
   02 Cordillera, lago y barco en tinta (SVG + Rough.js) :done, t1tinta, 2026-11-03, 1d
@@ -283,6 +284,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: 665 posiciones de página: 535 folios leídos, 130 inferidos. Las páginas 1 y 667 del PDF no se leyeron en la extracción. Los cuadros quedaron como texto corrido, sin reconstruir: una cifra de un cuadro se coteja con el PDF. Del Compendio falta solo el tomo 1 (prehispánico).
   - Evidencia: [bibliografia/contreras-2020-tomo5.md](historia/bibliografia/contreras-2020-tomo5.md) · [contreras-2020-tomo5-texto/LEEME.md](historia/bibliografia/contreras-2020-tomo5-texto/LEEME.md) · [contreras-2020-tomo5-texto/Control_conversion.json](historia/bibliografia/contreras-2020-tomo5-texto/Control_conversion.json)
+- [x] **Índice para navegar el Compendio (tomos 2 a 5): índice temático e índice de cada libro enlazado a las páginas** `f0-compendio-indice` — ✅ hecho
+  - Entregable: historia/bibliografia/contreras-2020-compendio.md con un índice temático para los videos y el índice de capítulos, secciones y subsecciones de los cuatro tomos, cada entrada enlazada a su página.
+  - Depende de: `f0-contreras-2020-tomo5-markdown`
+  - Prevista: — · Real: 2026-12-15
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: 436 entradas de índice; la página de cada una se comprobó buscando el título en el texto y 5 no se encontraron (marcadas con asterisco). El índice temático es una búsqueda de palabras, no una lectura.
+  - Evidencia: [bibliografia/contreras-2020-compendio.md](historia/bibliografia/contreras-2020-compendio.md)
 
 ### Fase 1 · Tanda 1 de muestras (5 s)
 
