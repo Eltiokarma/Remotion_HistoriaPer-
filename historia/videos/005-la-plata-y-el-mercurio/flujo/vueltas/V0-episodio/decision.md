@@ -47,3 +47,8 @@ Lee: `cotejo_p2_v2_2026-12-15.md` (7 filas bloquean la voz) y `fe_escribano_p2_v
 | E6 | Incisos entre sujeto y verbo se deshacen; los «Así,» de cierre bajan a tres como mucho; los cambios de v1 que faltan (3.4, 6.3, 11.1, 15.2, 16.1, 17.4, «venderlo / venderse») se aplican. | escribidor §9.3 |
 | E7 | **Empuje al Ep. 2** (D13 ya habilitada): el cotejo verificó el cuadro A.7 (Q p. 551): 41 % en 1810–20 y 139 % en 1821–29. Una oración antes de «Próximo: Saqueo patriota», sin repetir la cuenta de s17. | §7 bucles |
 | E8 | Costura: se queda como está (D12). La repetición de 1749 es la bisagra: quien llega sin la primera parte la necesita. Si la pregunta pasa de 15 s con la voz real, sale «en secreto». | G15 |
+
+## 5. Cierre del texto de V0 · cotejo p2 v3 (2026-12-15)
+
+- Aplicado: Vega, «Ulloa logró una orden para sacarlo de Huancavelica» (Q p. 87) y su rótulo; «el historiador no debe hacer de juez del pasado» (Q p. 43: «jueces anacrónicos del pasado»; la línea aprobada se conserva en su sentido, G18); Marroquín «director de labores de la mina» (Contreras).
+- Túpac Amaru se queda atribuido a la historiadora Laviana: la ficha transcrita está en `fuentes_amat_tupac_2026-12-03.md` y Walker 2014 p. 57 confirma fecha y plaza. Antes de grabar, reabrir una de las dos.
