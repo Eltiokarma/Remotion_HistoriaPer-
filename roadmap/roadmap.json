@@ -3994,7 +3994,7 @@
       "id": "e1-guion-v7-virreyes",
       "fase": "e1",
       "titulo": "Ep. 1 · Guion v7: cómo se gobernaba el virreinato, la Guerra de Sucesión detrás de Castelldosrius, la galería de virreyes y las reformas borbónicas",
-      "entregable": "historia/videos/005-la-plata-y-el-mercurio/guion-v7.md (escenas nuevas 1A, 1B y 3A; ESC 3, 7, 8, 9 y 10 ampliadas; fuente única Quiroz, cap. 1) + cotejo independiente revision_manuscrito_v7.md + v7.1 (prosa revisada con Mairena y el Escribidor) y acta_escribano_v7_1.md",
+      "entregable": "historia/videos/005-la-plata-y-el-mercurio/guion-v7.md (escenas nuevas 1A, 1B y 3A; ESC 3, 7, 8, 9 y 10 ampliadas; fuente única Quiroz, cap. 1) + cotejo independiente revision_manuscrito_v7.md + v7.1 (prosa revisada con Mairena y el Escribidor) y acta_escribano_v7_1.md + v7.2 (escenas de la v6, apertura y reenganches para YouTube) con acta_escribano_v7_2.md y youtube_v7.md",
       "estado": "en_curso",
       "depende_de": [
         "e1-revision-v8-2026-12-05"
@@ -4008,7 +4008,9 @@
       "evidencia": [
         "historia/videos/005-la-plata-y-el-mercurio/guion-v7.md",
         "historia/videos/005-la-plata-y-el-mercurio/revision_manuscrito_v7.md",
-        "historia/videos/005-la-plata-y-el-mercurio/acta_escribano_v7_1.md"
+        "historia/videos/005-la-plata-y-el-mercurio/acta_escribano_v7_1.md",
+        "historia/videos/005-la-plata-y-el-mercurio/acta_escribano_v7_2.md",
+        "historia/videos/005-la-plata-y-el-mercurio/youtube_v7.md"
       ],
       "tiempo": {
         "humano_min": null,
@@ -4016,7 +4018,7 @@
         "render_s": null,
         "maquina": "contenedor de la sesión"
       },
-      "nota": "Pedido de Gerson del 2026-12-13: más casos de corrupción de virreyes con fuente y más contexto (cómo gobernaba España, por qué llegó Castelldosrius, reformas borbónicas); Laicacota mencionada sin centrarla; el video puede alargarse. Unas 1770 palabras de voz más: estimado (no medido) de 21:35 a unos 32-33 min. Sin voz ni imágenes nuevas hasta el visto bueno de Gerson. Cotejo independiente (agente aparte, 114 filas): 1 alta (el pico de 1710-1719 no era «la década de Castelldosrius») y 10 medias, aplicadas; 36 bajas pendientes para el Escribano. v7.1 (mismo día): Gerson sintió frases muy cortas; se reescribió la voz de las 8 escenas con Mairena y el Escribidor (oraciones de 10 a 25 palabras) y la revisó el Escribano en otro agente (0 altas, 20 medias y 17 bajas; aplicadas las 20 medias y 14 bajas). +212 palabras: estimado 33-34 min. Las escenas de la v6 sin tocar (0, 1, 2, 4-6) siguen con frases cortas."
+      "nota": "Pedido de Gerson del 2026-12-13: más casos de corrupción de virreyes con fuente y más contexto (cómo gobernaba España, por qué llegó Castelldosrius, reformas borbónicas); Laicacota mencionada sin centrarla; el video puede alargarse. Unas 1770 palabras de voz más: estimado (no medido) de 21:35 a unos 32-33 min. Sin voz ni imágenes nuevas hasta el visto bueno de Gerson. Cotejo independiente (agente aparte, 114 filas): 1 alta (el pico de 1710-1719 no era «la década de Castelldosrius») y 10 medias, aplicadas; 36 bajas pendientes para el Escribano. v7.1 (mismo día): Gerson sintió frases muy cortas; se reescribió la voz de las 8 escenas con Mairena y el Escribidor (oraciones de 10 a 25 palabras) y la revisó el Escribano en otro agente (0 altas, 20 medias y 17 bajas; aplicadas las 20 medias y 14 bajas). +212 palabras: estimado 33-34 min. Las escenas de la v6 sin tocar (0, 1, 2, 4-6) siguen con frases cortas. v7.2 (2026-12-15): Gerson pidió pasar por los skills las escenas de la v6 y usar el skill de YouTube para «antojar». Apertura con prueba, promesa y plan; reenganches; títulos y miniaturas en youtube_v7.md. Escribano: 3 altas, 13 medias y 10 bajas, todas aplicadas. Todo el texto de voz con oraciones de 10 a 25 palabras. Estimado (no medido): unas 5170 palabras, unos 32 min."
     },
     {
       "id": "e2-nivel-ep1",

@@ -1,7 +1,7 @@
-# EPISODIO 1 — La plata y el mercurio (1750–1820) · versión 7.1: cómo se gobernaba y la galería de virreyes
+# EPISODIO 1 — La plata y el mercurio (1750–1820) · versión 7.2: cómo se gobernaba y la galería de virreyes
 
 **Serie:** Historia de la corrupción en el Perú (basada en Alfonso W. Quiroz, *Historia de la corrupción en el Perú*, IEP/IDL, 2013) · episodio 1
-**Estado:** versión 7.1 del 13 de diciembre de 2026, sobre `guion-v6.md` (el de la muestra v8, que no se toca: es el historial). **Borrador para Gerson; sin voz ni imágenes nuevas.** La v7 pasó un cotejo independiente frase por frase ([`revision_manuscrito_v7.md`](revision_manuscrito_v7.md): 114 filas, 1 alta y 10 medias, aplicadas). La **v7.1** reescribe la voz de las escenas 1A, 1B, 3, 3A, 7, 8, 9 y 10 con el Taller de Mairena y el Escribidor (Gerson: «hay frases muy cortas»), y pasó por el Escribano en otro agente ([`acta_escribano_v7_1.md`](acta_escribano_v7_1.md): 0 altas, 20 medias y 17 bajas; aplicadas las 20 medias y 14 bajas). Ver «Qué cambia en la v7.1». Pendiente: la lectura de Gerson.
+**Estado:** versión 7.2 del 15 de diciembre de 2026, sobre `guion-v6.md` (el de la muestra v8, que no se toca: es el historial). **Borrador para Gerson; sin voz ni imágenes nuevas.** v7: cotejo independiente ([`revision_manuscrito_v7.md`](revision_manuscrito_v7.md), 1 alta y 10 medias aplicadas). v7.1: voz de 1A, 1B, 3, 3A, 7, 8, 9 y 10 reescrita con Mairena y el Escribidor ([`acta_escribano_v7_1.md`](acta_escribano_v7_1.md), 20 medias aplicadas). **v7.2:** la misma pasada a las escenas que venían de la v6 (0, 1, 2, 4, 5, 6, el comienzo de la 9 y el final de la 10), con la apertura y los reenganches del skill de YouTube ([`youtube_v7.md`](youtube_v7.md)) y el Escribano en otro agente ([`acta_escribano_v7_2.md`](acta_escribano_v7_2.md): 3 altas, 13 medias y 10 bajas, todas aplicadas). Ahora **todo** el texto de voz está escrito con oraciones de 10 a 25 palabras. Pendiente: la lectura de Gerson.
 **Pedido de Gerson (13 dic. 2026):** el episodio terminaba contando un robo chico; quiere más casos de corrupción de los virreyes, con fuente, y más contexto: cómo gobernaba España sus virreinatos, qué había detrás de la llegada de Castelldosrius y las reformas borbónicas. Laicacota (Puno) se menciona, sin volverla el centro. «No importa si el video se extiende bastante más.»
 **Fuente única:** Quiroz, cap. 1 (pp. 59-126), cotejado contra `../../bibliografia/quiroz-2013-texto/` (`Parte_01_PDF_001-103.md` y `Parte_02_PDF_104-206.md`). No se usa ninguna fuente fuera del libro.
 **Pregunta central:** la de la v6.2, sin cambio: ¿hasta qué nivel había llegado la corrupción durante el virreinato? Los bloques nuevos la responden mejor: no era un gobernador interino, era el sistema entero, de Madrid al corregidor.
@@ -43,9 +43,61 @@ Gerson leyó la v7 y la sintió entrecortada: «hay frases muy cortas». Tenía 
 
 ---
 
-## ESC 0 y ESC 1
+## Qué cambia en la v7.2 (las escenas de la v6 y la apertura para YouTube)
 
-Iguales que la v6.
+Pedido de Gerson (15 dic.): pasar por los skills las escenas que quedaban de la v6, y usar el skill de YouTube para «antojar más a la gente».
+
+- **Apertura (ESC 0):** los primeros diez segundos y la pregunta no cambian. Después de la pregunta entran la **prueba** (el libro de Quiroz), la **promesa** con tres casos que el video paga más tarde (la cuarta parte del contrabando de tres barcos franceses, el palacio que un fiscal llamó «burdel» y la actriz que amasó una fortuna con los favores del virrey) y el **plan** («Empezamos con Ulloa, seguimos con los virreyes que gobernaron antes y después que él, y antes de cerrar vemos la cuenta»). El plan avisa del desvío de las escenas 1A a 3A, que es el mayor riesgo de abandono (hipótesis en `youtube_v7.md`).
+- **Reenganches:** el cierre de la ESC 1 anuncia que se vuelve a Ulloa, y la ESC 5 lo trae de vuelta en su primera frase («la que Ulloa tenía que gobernar»).
+- **Escribidor:** todas las oraciones de la voz van de 10 a 25 palabras, salvo la tarjeta «Próximo episodio: Saqueo patriota.». Las cortas se integraron con la vecina («Pagó todo eso y murió antes de llegar a Lima, sin gobernar un solo día»; «La ley prohibía vender la plata antes de quintarla, y justamente ahí entraba el fraude»).
+- **Escribano (otro agente), altas aplicadas:** la cuarta parte era del contrabando de **tres barcos franceses**, no de todo el contrabando (Q, p. 94; corregido también en la ESC 3); la fortuna de la Perricholi vino de «los favores del virrey» (Q, p. 106); los diez mil pesos de Amat van «según Ulloa». También se aplicaron las 13 medias (el plan que no calzaba con el orden, «corruptela» sin el «hoy casi no se usa», el sujeto del informe, criollo como «nacido aquí de padres españoles», «Esa práctica duró casi dos siglos», «casi seis años después de llegar», el nombre de Alasta, «cuatro partidas», «pedido prestado») y las 10 bajas.
+- **No cambian:** el silencio después de «y perdió», las citas textuales, las cautelas y la pregunta central.
+- **Por confirmar:** que el informe secreto se publicó en Londres en 1826 está en la v6 y en `fuentes.md`. El Escribano solo encontró la ficha de la edición de 1826, no el pasaje del libro.
+- **Duración estimada (no medida):** unas 5170 palabras de voz en total, **unos 32 minutos** con aire.
+
+---
+
+## ESC 0 — Gancho: Huancavelica, 1758 (v7.2)
+
+**VO:**
+Huancavelica, mil setecientos cincuenta y ocho: Antonio de Ulloa llega a gobernar este pueblo y su mina, y encuentra fraudes en las rentas del rey. [PAUSA 0,5s] Intenta castigar a los responsables y, en menos de seis años, el acusado es él. [PAUSA 1,2s]
+
+¿Hasta qué nivel había llegado la corrupción durante el virreinato? [PAUSA 1,5s]
+
+La respuesta está en el primer capítulo de Historia de la corrupción en el Perú, el libro de Alfonso Quiroz. [PAUSA 0,5s] Ahí hay un virrey que se quedó con la cuarta parte del contrabando de tres barcos franceses, y un palacio que un fiscal llamó «burdel». [PAUSA 0,5s] Hay otro virrey que mantuvo un amorío público con una actriz, y según Quiroz ella amasó una fortuna gracias a los favores del virrey. [PAUSA 1,2s]
+
+Para responder la pregunta vamos a abrir expedientes, y de cada persona vamos a anotar qué hizo, cuánto dinero se llevó y qué le pasó. [PAUSA 0,5s] Empezamos con Ulloa, seguimos con los virreyes que gobernaron antes y después que él, y antes de cerrar vemos la cuenta que sacó Quiroz. [PAUSA 1,2s]
+
+Ulloa era marino y hombre de ciencia, y la mina que le tocó gobernar era la única fuente importante de mercurio en América. [PAUSA 0,5s] A ese metal también se le llamaba azogue, y era fundamental para refinar la plata del Perú. [PAUSA 1,2s]
+
+Hasta que llegó Ulloa, mandaba un gobernador interino, es decir, provisional, que tenía que entregarle las cuentas al llegar el nuevo gobernador. [PAUSA 0,5s] No se las entregó: ni las del tesoro, ni las de los mineros, ni las del mercurio. [PAUSA 1,2s]
+
+Según Ulloa, el interino había ganado por medios ilícitos más de treinta mil pesos al año; un trabajador libre de la mina, unos doscientos. [PAUSA 1,2s]
+
+El primer expediente que abrimos es el de ese gobernador interino, que se llamaba Vega. [PAUSA 0,5s] Qué hizo: según Ulloa, la mina se explotaba sin cuidar que se derrumbara, y la venta del mercurio se volvió un negocio privado. [PAUSA 1s] Cuánto dinero se llevó: esos más de treinta mil pesos al año, según Ulloa; qué le pasó: el libro no lo cuenta. [PAUSA 0,5s] Sí cuenta por qué se permitían esas ganancias: las más altas autoridades recibían de regalo barras de plata el día de su santo. [PAUSA 1,5s]
+
+**Fuentes, línea, piezas e imagen:** las de la v6 (`guion-v6.md`, misma escena). Solo cambia la redacción de la voz (v7.2: Mairena, Escribidor, YouTube y el acta del Escribano, `acta_escribano_v7_2.md`).
+
+**Apertura (v7.2, YouTube):** después de la pregunta entran la prueba (el libro), la promesa con tres casos que el video paga después (Castelldosrius y el «burdel», ESC 3; Amat y la Perricholi, ESC 8) y el plan. Los primeros diez segundos y la pregunta no cambian. Ver `youtube_v7.md`.
+
+---
+
+## ESC 1 — El informe secreto (v7.2)
+
+**VO:**
+No era la primera vez que Ulloa denunciaba algo así, y su primera denuncia había empezado veintitrés años antes, con un viaje. [PAUSA 0,5s] En mil setecientos treinta y cinco, el rey Felipe Quinto lo mandó a Quito con otro joven marino, Jorge Juan. [PAUSA 1s] Oficialmente iban a ayudar a unos científicos franceses a medir la forma de la Tierra. [PAUSA 0,5s] Pero llevaban además instrucciones separadas: enviar información sobre los lugares que recorrieran y sobre su gente. [PAUSA 1,2s]
+
+En mil setecientos cuarenta y cuatro volvieron a España en barcos separados, para no perderlo todo si uno naufragaba. [PAUSA 0,5s] Juan llegó sin problemas; el barco de Ulloa, en cambio, lo capturó la marina británica. [PAUSA 0,5s] Antes de que lo apresaran, Ulloa echó al mar los papeles secretos que llevaba. [PAUSA 0,5s] Aun así, en Londres lo trataron bien, y la Royal Society, la sociedad científica inglesa, lo hizo miembro. [PAUSA 1,2s]
+
+En mil setecientos cuarenta y nueve, Ulloa y Juan escribieron un informe secreto para los ministros de la Corona. [PAUSA 0,5s] Hacia el final, lo resumieron en una sola línea: [PAUSA 0,5s] «Empieza el abuso del Perú desde aquellos que debieran corregirlo». [PAUSA 1,5s]
+
+Hablaban del virrey, que gobernaba en nombre del rey, coludido con los grupos de poder de aquí. [PAUSA 0,5s] Para Quiroz, ese informe puede considerarse un texto fundador de la tradición anticorrupción. [PAUSA 1,2s]
+
+Para ese abuso, la época ya tenía una palabra: corruptela. [PAUSA 0,5s] El diccionario de mil setecientos veintinueve la definía así: «mala costumbre, o abuso, introducido contra la ley». [PAUSA 1,5s]
+
+Antes de volver a Huancavelica, hay que ver cómo funcionaba ese abuso por dentro: ahí está la razón de lo que le pasó a Ulloa. [PAUSA 1,5s]
+
+**Fuentes, línea, piezas e imagen:** las de la v6 (`guion-v6.md`, misma escena). Solo cambia la redacción de la voz (v7.2: Mairena, Escribidor, YouTube y el acta del Escribano, `acta_escribano_v7_2.md`).
 
 ---
 
@@ -129,12 +181,22 @@ Para Quiroz, el virreinato se sostuvo así durante casi dos siglos y medio, con 
 
 ---
 
-## ESC 2 — Cargos en venta (dos frases cambian)
+## ESC 2 — Cargos en venta (v7.2)
 
-Igual que la v6, salvo:
+**VO:**
+Y había algo que el Consejo de Indias dejó casi de lado: la venta de cargos. [PAUSA 0,5s] Según Ulloa y Juan, la Corona vendía en el Perú los puestos de su tesoro desde mil seiscientos treinta y tres. [PAUSA 1s] Eso empezó en el reinado de Felipe Cuarto, y después se sumaron otros cargos más altos, hasta el de juez. [PAUSA 0,5s] Los que compraban eran sobre todo criollos ricos, es decir, nacidos aquí de padres españoles. [PAUSA 0,5s] A eso se le llamaba un cargo venal: un cargo que se pagaba para obtenerlo. [PAUSA 1,2s]
 
-- **Frase 1.** v6: «Pero el abuso que denunciaban venía de mucho antes.» → v7: **«Y había algo que el Consejo dejó de lado: la venta de cargos.»** (Q, p. 104: fue el Consejo el que la dejó «mayormente ignorada»). La frase siguiente («Según Ulloa y Juan, desde mil seiscientos treinta y tres…») queda igual.
-- **La carta.** v6: «Según Quiroz, una carta anónima de mil seiscientos sesenta lo explicaba: el que compraba un cargo también vendía.» → v7: **«La misma carta anónima de mil seiscientos sesenta lo explicaba: el que compraba un cargo también vendía.»** (Q, p. 103, n. 98).
+Según Quiroz, la Corona los vendía para pagar sus guerras en Europa sin cobrarles más impuestos a las élites de aquí. [PAUSA 1,2s]
+
+Se llegó a vender hasta el cargo de virrey, y el conde de Cañete lo compró por doscientos cincuenta mil pesos. [PAUSA 0,5s] Pagó todo eso y murió antes de llegar a Lima, sin gobernar un solo día. [PAUSA 0,5s] La misma carta anónima de mil seiscientos sesenta lo explicaba: el que compraba un cargo también vendía. [PAUSA 2,5s] Esa práctica duró casi dos siglos: se abolió recién en mil ochocientos doce. [PAUSA 1,2s]
+
+Para lo que el virrey ganaba ilegalmente desde su puesto, Quiroz usa una palabra: su premio. [PAUSA 2,5s]
+
+Entonces, la Corona vendía los cargos, y el que pagaba por uno venía a sacar de él lo que había pagado. [PAUSA 2s]
+
+**Fuentes, línea, piezas e imagen:** las de la v6 (`guion-v6.md`, misma escena). Solo cambia la redacción de la voz (v7.2: Mairena, Escribidor, YouTube y el acta del Escribano, `acta_escribano_v7_2.md`).
+
+Ya incluye los dos cambios de la v7 (el Consejo que dejó casi de lado la venta de cargos y «la misma carta anónima»).
 
 **Línea:** el viaje 1749 → 1633 de la v6 pasa a ser 1666 → 1633 (33 años hacia atrás): el viaje de más de un siglo ya lo hizo la 1A.
 
@@ -153,7 +215,7 @@ La nueva dinastía se propuso perseguir el contrabando, y aquí aparece la parad
 
 Era el marqués de Castelldosrius, que llegó a Lima en mil setecientos siete y que no había comprado el cargo. [PAUSA 0,5s] Como embajador de España en la corte de Luis Catorce, había apoyado sin condiciones a Felipe Quinto. [PAUSA 0,5s] El rey le dio el virreinato en mil setecientos dos como recompensa, pero la guerra en el mar lo retuvo hasta mil setecientos seis. [PAUSA 1s] Esa misma guerra le costó sus propiedades en Barcelona, que había caído en manos del bando rival. [PAUSA 0,5s] Según Quiroz, el futuro virrey estaba «fuertemente endeudado», prometía devolver favores y tal vez contaba con recuperar su fortuna en el Perú. [PAUSA 0,5s] Pidió la licencia de viaje de costumbre, pero para un séquito inusualmente grande, en el que había muchos franceses. [PAUSA 1,2s]
 
-En Lima imitó a Luis Catorce: organizó concursos literarios, música y una academia con los mejores intelectos de aquí, y buscó aliados en la élite. [PAUSA 0,5s] Se asoció con comerciantes de alto rango, nacidos en España, que, contra las órdenes de la Corona, hacían contrabando con capitanes de barcos franceses. [PAUSA 0,5s] De ese negocio, de unos tres millones de pesos, el virrey se quedó con la cuarta parte. [PAUSA 1s] Esa parte no la cobraba él mismo, sino Antonio Marí, un hombre de su confianza, con la ayuda de un sobrino del virrey. [PAUSA 0,5s] Marí manejaba también lo que el virrey cobraba por nombrar corregidores interinos. [PAUSA 0,5s] En Pisco, el puerto adonde llegaban los barcos franceses, un interino nombrado así ocupó el lugar del titular, Francisco Espinosa. [PAUSA 1,2s]
+En Lima imitó a Luis Catorce: organizó concursos literarios, música y una academia con los mejores intelectos de aquí, y buscó aliados en la élite. [PAUSA 0,5s] Se asoció con comerciantes de alto rango, nacidos en España, que, contra las órdenes de la Corona, hacían contrabando con capitanes de barcos franceses. [PAUSA 0,5s] Del contrabando de tres barcos franceses, de unos tres millones de pesos, el virrey se quedó con la cuarta parte. [PAUSA 1s] Esa parte no la cobraba él mismo, sino Antonio Marí, un hombre de su confianza, con la ayuda de un sobrino del virrey. [PAUSA 0,5s] Marí manejaba también lo que el virrey cobraba por nombrar corregidores interinos. [PAUSA 0,5s] En Pisco, el puerto adonde llegaban los barcos franceses, un interino nombrado así ocupó el lugar del titular, Francisco Espinosa. [PAUSA 1,2s]
 
 Al virrey lo denunció ante el Consejo de Indias la facción de Espinosa, que reunía a muchos comerciantes vascos contrarios a ese contrabando «corrupto». [PAUSA 0,5s] En Madrid, el fiscal del caso calculó que, en diez años, los franceses se habían llevado cerca de cien millones de pesos en plata. [PAUSA 0,5s] Y sostuvo que el palacio del virrey se había convertido en un «burdel». [PAUSA 1,2s]
 
@@ -217,9 +279,70 @@ Entonces, los virreyes cambiaban y la red se quedaba en su sitio, de un gobierno
 
 ---
 
-## ESC 4, ESC 5 y ESC 6
+## ESC 4 — Lo que se sacaba desde abajo (v7.2)
 
-Iguales que la v6. (La ESC 4 abre con «Abajo estaba, por ejemplo, el corregidor»: engancha igual con el nuevo final de la 3A.)
+**VO:**
+Abajo estaba, por ejemplo, el corregidor, la autoridad del rey en una provincia. [PAUSA 0,5s] Él cobraba el tributo, el pago anual que la ley les imponía a los indios varones adultos. [PAUSA 0,5s] Según Ulloa y Juan, se lo exigía también a los que la ley dejaba fuera. [PAUSA 0,5s] Y con ayuda de caciques y curas llevaba doble cuenta: reportaba menos indios y se quedaba con la diferencia. [PAUSA 1,2s]
+
+Además estaba el reparto: el corregidor obligaba a los indios a comprarle mercancías y mulas a precios exorbitantes. [PAUSA 0,5s] Las quejas contra ese cargo venían desde que se creó, en la década de mil quinientos sesenta. [PAUSA 1,2s]
+
+Y estaba la mita, el trabajo forzado al que se obligaba a los indios en las minas. [PAUSA 0,5s] Ya en mil seiscientos veintidós se denunciaba que en Huancavelica los derrumbes mataban a muchos indios. [PAUSA 2s]
+
+Unos años antes, el cronista indígena Guamán Poma había dibujado los abusos de corregidores y curas. [PAUSA 0,5s] Quiroz considera su obra el primer tratado contra la corrupción que causaba el maltrato a los indios. [PAUSA 1,2s]
+
+El juicio de residencia tampoco frenaba a corregidores y virreyes: según Ulloa y Juan, sobornaban al juez para evitar el castigo. [PAUSA 1,2s]
+
+Entonces, el ciclo tenía tres pasos: pagar por el cargo, recuperarlo desde abajo y comprar al juez. [PAUSA 2s]
+
+**Fuentes, línea, piezas e imagen:** las de la v6 (`guion-v6.md`, misma escena). Solo cambia la redacción de la voz (v7.2: Mairena, Escribidor, YouTube y el acta del Escribano, `acta_escribano_v7_2.md`).
+
+La residencia ya se definió en la 1B: aquí vuelve, cambiada («tampoco frenaba»).
+
+---
+
+## ESC 5 — La mina del rey (v7.2)
+
+**VO:**
+Pero no solo se exprimía a los indios: también al rey, en su propia mina, la que Ulloa tenía que gobernar. [PAUSA 0,5s] El mercurio era un monopolio de la Corona: solo el rey podía comprarlo y repartirlo. [PAUSA 0,5s] Para asegurarse esa compra, el tesoro real les adelantaba dinero a los mineros de Huancavelica. [PAUSA 1,2s]
+
+¿Y para qué servía todo ese mercurio que salía de Huancavelica? [PAUSA 0,6s] Para sacar la plata, el mineral se molía y se mezclaba con mercurio, que se pega a la plata y la separa de la piedra. [PAUSA 0,5s] Esa pasta de plata y mercurio se exprimía en un paño y después se calentaba. [PAUSA 1s] Con el calor, el mercurio se iba en vapor, y una parte se recogía para usarla otra vez. [PAUSA 0,5s] Lo que quedaba era una masa de plata esponjosa, en forma de cono, a la que llamaban la piña. [PAUSA 2,5s]
+
+Pero una piña todavía no era plata legal: había que llevarla a la fundición oficial, donde la fundían en barras. [PAUSA 0,5s] Allí el rey cobraba su parte, que se llamaba el quinto real. [PAUSA 1s] El nombre venía de cuando era la quinta parte; en los años de Ulloa, en el Perú ya se pagaba la décima. [PAUSA 0,5s] Pagar esa parte se llamaba quintar, y la barra ya quintada salía con su sello. [PAUSA 0,5s] La ley prohibía vender la plata antes de quintarla, y justamente ahí entraba el fraude. [PAUSA 1,2s]
+
+Según Ulloa, los mineros de Huancavelica vendían mercurio por su cuenta a particulares, en vez de entregarlo al almacén del rey. [PAUSA 0,5s] Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto. [PAUSA 1s] Y una piña sin quintar servía para comprar: era el medio preferido para pagar la mercancía de contrabando. [PAUSA 0,5s] Según Quiroz, los que más ganaban con ese contrabando eran los comerciantes de Lima. [PAUSA 0,5s] Así el rey perdía dos veces: el quinto de la plata y el impuesto de la mercancía. [PAUSA 2s]
+
+Y según Ulloa, las deudas de los mineros pasaron años sin cobrarse, por un descuido fraudulento. [PAUSA 0,5s] Algunos sacaban mineral de la misma roca que sostenía la mina, y tapaban el hueco con desmonte. [PAUSA 1,2s]
+
+Entonces, el virrey cobraba su premio, el corregidor exprimía a los indios, y el mercurio del rey terminaba haciendo plata para otros. [PAUSA 2s]
+
+**Fuentes, línea, piezas e imagen:** las de la v6 (`guion-v6.md`, misma escena). Solo cambia la redacción de la voz (v7.2: Mairena, Escribidor, YouTube y el acta del Escribano, `acta_escribano_v7_2.md`).
+
+---
+
+## ESC 6 — Ulloa contra la red (v7.2)
+
+**VO:**
+Por eso, en octubre de mil setecientos sesenta, Ulloa metió presos a los veedores, los encargados de vigilar la mina. [PAUSA 0,5s] Los acusó de permitir que la mina se explotara de una forma peligrosa. [PAUSA 1,2s]
+
+Pero los detenidos tenían defensores con contactos en la corte del virrey. [PAUSA 0,5s] A fines de mil setecientos sesenta y uno, un juez de Lima llegó de visita, soltó a los presos y cortó su proceso. [PAUSA 1,2s]
+
+Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia, y las primeras decisiones fueron a su favor. [PAUSA 0,5s] Pero el nuevo virrey, Manuel de Amat, y Holgado iniciaron nuevas investigaciones y lo acusaron de los mismos delitos que él había denunciado. [PAUSA 1,2s]
+
+Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos. [PAUSA 0,5s] Así lo escribió Ulloa a Madrid, y si es cierto, el cargo de gobernador de Huancavelica tenía un precio que no figuraba en ningún papel. [PAUSA 0,5s] Eran, según Ulloa, diez mil pesos que el virrey cobraba para su propio bolsillo. [PAUSA 1,2s]
+
+Ulloa pidió una y otra vez que lo relevaran, y llamó a su gobierno «un purgatorio de continuos desabrimientos». [PAUSA 0,5s] En mil setecientos sesenta y cuatro, casi seis años después de llegar a Huancavelica, dejó el Perú. [PAUSA 0,5s] Quiroz lo resume así: «Ulloa se enfrentó a un bastión de intereses corruptos, coludidos con las más altas autoridades coloniales, [PAUSA 0,5s] y perdió». [SILENCIO 2s]
+
+Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida. [PAUSA 1,2s]
+
+Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey. [PAUSA 0,5s] No era una denuncia, sino un reproche, cáustico y dirigido al propio Amat. [PAUSA 0,5s] En ella, Ulloa le reclamaba que, siendo virrey, había dejado delitos sin castigar, y se los enumeró uno por uno. [PAUSA 1,2s]
+
+Quiroz la cita de una copia que mandó a Madrid el propio Amat, para pedir que la conducta de Ulloa no quedara sin castigo. [PAUSA 1,2s]
+
+Ulloa ya estaba fuera del Perú, pero Juan de Alasta, su partidario y su fiador, seguía aquí. [PAUSA 0,5s] Un fiador respondía por otro con sus propios bienes, y en venganza, Amat metió preso a Alasta. [PAUSA 0,5s] Y en la cárcel, Alasta terminó mostrando señales de locura. [PAUSA 2s]
+
+**Fuentes, línea, piezas e imagen:** las de la v6 (`guion-v6.md`, misma escena). Solo cambia la redacción de la voz (v7.2: Mairena, Escribidor, YouTube y el acta del Escribano, `acta_escribano_v7_2.md`).
+
+El único silencio del episodio sigue después de «y perdió».
 
 ---
 
@@ -320,7 +443,20 @@ Entonces, ¿hasta qué nivel había llegado la corrupción durante el virreinato
 
 **Cambio:** el de la v6, más: «y la cuenta sube y baja: el pico fue en la década que siguió a Castelldosrius».
 
-**VO:** igual que la v6 hasta «No son dos resultados que se contradicen: son los mismos dos millones, medidos contra dos cosas de tamaño muy distinto. [PAUSA 2s]». Después, en lugar de «Las otras décadas del episodio se calculan igual, con las mismas dos medidas»:
+**VO:**
+Por eso Quiroz no se fijó en las condenas de los juicios de residencia: sacó la cuenta de lo desviado. [PAUSA 0,5s] Sumó cuatro partidas: el premio del virrey, lo que sacaban los cargos, las deudas sin cobrar y los impuestos perdidos por el contrabando. [PAUSA 0,5s] Y advierte que su cálculo es provisional y conservador, es decir, calculado por lo bajo. [PAUSA 1,2s]
+
+Tomemos una sola década, la de mil setecientos cincuenta, cuando Ulloa llegó a Huancavelica. [PAUSA 0,5s] En esa década, y en promedio, lo desviado sumó unos dos millones de pesos al año. [PAUSA 0,5s] Por cuenta nuestra, eso alcanzaba para el sueldo de un año de diez mil trabajadores libres de la mina. [PAUSA 1,2s]
+
+¿Dos millones al año es mucho o es poco para un virreinato entero? [PAUSA 0,6s] Depende de contra qué se mida, y Quiroz lo mide contra dos cosas. [PAUSA 1,2s]
+
+La primera es el gasto, todo lo que gastaba en un año el gobierno del virreinato: unos tres millones y medio de pesos. [PAUSA 0,5s] Es decir, por cada diez pesos que gastaba el gobierno, lo desviado equivalía a casi seis. [PAUSA 1,2s]
+
+La segunda es mucho más grande: el PBI, todo lo que producía el virreinato en un año. [PAUSA 0,5s] A partir de la plata que salía de las minas, Quiroz lo estima en unos cuarenta y ocho millones de pesos. [PAUSA 0,5s] Contra esa medida, los mismos dos millones equivalían a cuatro de cada cien pesos. [PAUSA 1,2s]
+
+No son dos resultados que se contradicen: son los mismos dos millones, medidos contra dos cosas de tamaño muy distinto. [PAUSA 2s]
+
+Lo que sigue es lo nuevo de la v7:
 
 Con las mismas dos medidas, la cuenta sube y baja de una década a otra. [PAUSA 0,5s] El pico fue la década de mil setecientos diez, cuando lo desviado equivalía a casi nueve de cada diez pesos del gasto. [PAUSA 1s] Según Quiroz, ahí se juntaron la corrupción heredada del siglo diecisiete y una fuerte caída de la producción de plata y de las rentas. [PAUSA 0,5s] El punto más bajo llegó en los años noventa, con las intendencias, cuando lo desviado bajó a menos de tres de cada diez. [PAUSA 1,2s]
 
@@ -356,7 +492,15 @@ Con Joaquín de la Pezuela, el penúltimo virrey, la corrupción militar y el fa
 
 En mil ochocientos veintiuno, Pezuela fue depuesto, según Quiroz, «por sus claras falencias, defectos militares y venalidad». [PAUSA 0,5s] De esa venalidad hay un caso en una carta enviada desde Lima en mil ochocientos dieciocho. [PAUSA 1s] Por trescientos mil pesos de unos comerciantes, Pezuela les permitió cargar azúcar y tabaco libres de impuestos en los barcos de una expedición militar. [PAUSA 0,5s] A Pezuela lo depuso el general La Serna, y para Quiroz quizás fue el primer golpe militar moderno del Perú. [PAUSA 1,5s]
 
-Después, igual que la v6, desde «La colonia dejó también deudas…» hasta el final.
+La colonia dejó también deudas, porque los gastos militares vaciaban el tesoro del virreinato. [PAUSA 0,5s] Y la élite de Lima prefería prestarle dinero al gobierno antes que pagar impuestos directos. [PAUSA 0,5s] En mil setecientos setenta y siete se establecieron préstamos con interés: Quiroz lo llama un embrionario sistema de crédito público. [PAUSA 1,2s]
+
+La república se quedó con ese sistema y con esa deuda. [PAUSA 0,5s] Y los caudillos de la república, según Quiroz, «heredaron la influencia de los oficiales militares del tardío sistema colonial». [PAUSA 1,2s]
+
+El informe secreto de Ulloa y Juan se publicó recién en mil ochocientos veintiséis, en Londres. [PAUSA 0,5s] Un comerciante inglés lo editó para advertir sobre las malas condiciones políticas y de inversión que heredaban las nuevas repúblicas. [PAUSA 0,5s] Para ese año, el Perú ya había pedido prestado dinero en Londres, dos veces, en nombre de su independencia. [PAUSA 1,2s]
+
+Entonces, la colonia se fue, pero dejó sus militares, sus préstamos y sus redes de favores. [PAUSA 0,5s] Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos. [PAUSA 1,2s]
+
+Falta saber quién pagó la guerra de la independencia, y a dónde fue a parar la plata. [PAUSA 0,5s] Próximo episodio: Saqueo patriota. [PAUSA 1,5s]
 
 **Cambios en lo que ya estaba:** «En mil ochocientos veintiuno, el virrey Pezuela fue depuesto…» → «Pezuela» (ya se presentó). Sale «De los virreyes que Quiroz compara, los que más ganancias privadas amasaron con el cargo fueron tres: Castelldosrius, Amat y Pezuela» (pasa a la ESC 9).
 
@@ -392,7 +536,7 @@ ESC 3   El primer virrey Borbón llega endeudado y cobra la cuarta parte del con
         → PERO su caída no rompió la red:
 ESC 3A  Cambian cuatro virreyes y la red sigue; lo del virrey era lo más chico.
         → POR ESO lo grueso hay que buscarlo abajo:
-ESC 4 a 6  Igual que la v6.
+ESC 4 a 6  El ciclo de abajo, la mina del rey y Ulloa contra la red (v7.2).
 ESC 7   Madrid quiere recortar al virrey; Guirior choca con Areche; la rebelión; la reforma da marcha atrás.
         → PERO a los que abusaban casi nunca los castigaron:
 ESC 8   Amat y Guirior salen sin pena; Huancavelica se cae y se cierra.
