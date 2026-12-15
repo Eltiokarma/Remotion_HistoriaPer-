@@ -63,3 +63,4 @@ Lee: `cotejo_v2_2026-12-15.md` (6 frases bloquean la voz y un rótulo) y `fe_esc
 
 - Cotejo v3: no bloquea. Se aplican dos retoques en s06: «el virrey en funciones, el conde de Santisteban» (Q p. 104 dice «virrey o virreyes en funciones») y «En mil seiscientos sesenta y cinco» en lugar de «Cinco años después de la carta» (la carta es de 1660 en la n. 97 y de 1662 en la p. 102).
 - **No se aplica** el retoque de s00: «la década de 1690» es frase de Quiroz (p. 71) y la nota 25 de esa misma oración nombra a Villavicencio; la atribución se sostiene.
+- Fe del Escribano v3: da fe en cinco actos; el acto 3 queda con M1 y M2, aplicados aquí con sus «después» (s07 partida en dos y cierre sin «cargo más alto»; s06 «los controles volvían al controlado»). Aplicadas también dos Bajas: «avancemos» y «más de dos tercios» (70–75 %, Contreras; la cifra exacta va en pantalla). Con esto, **el texto de V0 de la primera parte queda cerrado**; las demás Bajas pasan a V1.

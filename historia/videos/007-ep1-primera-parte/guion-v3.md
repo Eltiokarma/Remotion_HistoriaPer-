@@ -81,9 +81,9 @@
 
 > Pero a esos mismos indios el rey les pedía más que dinero: trabajo por turnos y a la fuerza, llamado mita, en una mina suya. La mina era Huancavelica, a unos tres mil seiscientos metros de altura. Guardaba mercurio, un metal líquido que se pega a la plata y la separa de la roca. [PAUSA 1s]
 >
-> Según Quiroz, Huancavelica era la única fuente americana importante de mercurio, y la plata se refinaba con él. Según Contreras, la plata salía sobre todo de Potosí, Oruro y Chucuito, este último con minas dispersas por la región de Puno. [PAUSA 0,5s] Hasta mil setecientos setenta y seis, esos tres producían del setenta al setenta y cinco por ciento de toda la plata del virreinato. Y solo el rey entregaba el mercurio, porque nadie más podía venderlo. [PAUSA 1s]
+> Según Quiroz, Huancavelica era la única fuente americana importante de mercurio, y la plata se refinaba con él. Según Contreras, la plata salía sobre todo de Potosí, Oruro y Chucuito, este último con minas dispersas por la región de Puno. [PAUSA 0,5s] Hasta mil setecientos setenta y seis, esos tres producían más de dos tercios de toda la plata del virreinato. Y solo el rey entregaba el mercurio, porque nadie más podía venderlo. [PAUSA 1s]
 >
-> Esa mina también tenía su red, y para verla adelantemos a los años cuarenta del siglo diecisiete, con el virrey Mancera. Según Quiroz, Mancera le encargó a Constantino de Vasconcelos, un especialista de notable integridad, que propusiera cómo arreglar la mina. [PAUSA 1s]
+> Esa mina también tenía su red, y para verla avancemos a los años cuarenta del siglo diecisiete, con el virrey Mancera. Según Quiroz, Mancera le encargó a Constantino de Vasconcelos, un especialista de notable integridad, que propusiera cómo arreglar la mina. [PAUSA 1s]
 >
 > La asesoría de Vasconcelos chocó con la oposición de personas interesadas en seguir con las prácticas de siempre. Después rechazó las propuestas del especialista el nuevo gobernador de Huancavelica, un hombre del círculo íntimo del virrey.
 
@@ -190,7 +190,7 @@
 >
 > La visita estuvo a cargo del oidor Juan Cornejo y debía alcanzar también al virrey en funciones, el conde de Santisteban. En mil seiscientos sesenta y cinco, en Laicacota, un pueblo minero de Puno, dos bandos de mineros se enfrentaron y murieron muchos. Según Cornejo, el virrey tomó el partido de un bando y arrestó a los jefes del otro, presionado por sus protegidos y su familia. [PAUSA 1s]
 >
-> Cuando murió el rey, Madrid ordenó acabar la visita, que logró poco, salvo documentar los abusos. Entonces, los controles terminaban en manos del controlado, y la venta de cargos, que el Consejo había ignorado, no se detuvo.
+> Cuando murió el rey, Madrid ordenó acabar la visita, que logró poco, salvo documentar los abusos. Entonces, los controles volvían al controlado, y no se detuvo la venta de cargos, que el Consejo había ignorado.
 
 **Cambio:** de «el rey tenía controles» a «los controles volvían al controlado».
 **Pantalla:** «residencia», «visita» (2 nuevos); «Juan Cornejo, visitador»; «Laicacota · Puno · 1665». Al decir «mil seiscientos sesenta»: «carta fechada en Lima, 12-XI-1660».
@@ -214,9 +214,9 @@
 
 ## s07 · El techo (1690s, intensidad 4)
 
-> Treinta años después, la venta llegó al cargo más alto. Según Quiroz, por lo menos dos virreyes compraron su puesto mediante un contrato privado con la Corona: uno del Perú y otro de México. El del Perú era Francisco de Villavicencio, conde de Cañete, un comerciante: pagó doscientos cincuenta mil pesos, pero murió antes de llegar a Lima. [PAUSA 1,5s]
+> Treinta años después, la venta llegó al cargo más alto. Según Quiroz, por lo menos dos virreyes compraron su puesto mediante un contrato privado con la Corona: uno del Perú y otro de México. El del Perú era Francisco de Villavicencio, conde de Cañete, un comerciante. Pagó doscientos cincuenta mil pesos, pero murió antes de llegar a Lima. [PAUSA 1,5s]
 >
-> Ese era el comerciante con el que empezamos, y su caso muestra hasta dónde llegaba la venta de cargos: hasta el cargo más alto.
+> Ese era el comerciante con el que empezamos, y su caso muestra hasta dónde llegaba la venta de cargos.
 
 **Cambio:** de «los cargos de abajo se venden» a «también se vende el de arriba».
 **Pantalla:** «Conde de Cañete (no marqués: el marqués de Cañete fue un virrey del siglo XVI) · 250 000 pesos · murió antes de llegar a Lima». Vuelve el rótulo de s00 (retorno con cambio).
