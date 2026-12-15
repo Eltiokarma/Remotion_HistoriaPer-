@@ -54,3 +54,9 @@ el Escribano les da fe a la vez. Los términos se recuerdan en la segunda parte 
   pregunta) van por canales distintos, como propone Estructura: el derrumbe por imagen y silencio, la cuenta por cifra.
 - «Sello roto» contra «sin abrir»: el libro no dice si el informe se leyó; se dibuja **sin abrir** (no se afirma lo que el libro
   no dice).
+
+## Añadido tras Pantalla
+
+- Se acepta `#d4443a` como rojo sobre tinta **solo para marcas no textuales** (subrayados, tachas, barras, flechas: ≥ 3:1).
+  Ningún texto en rojo sobre tinta (FLUJO §6 pide 4,5:1 para texto); el texto rojo va sobre papel o no va. El rojo apagado de
+  pérdida `#9a5a50` también solo en marcas. Se mide de nuevo en V2 sobre los cuadros reales.
