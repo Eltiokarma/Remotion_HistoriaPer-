@@ -219,7 +219,7 @@ s = "s01"
 mur = W(s, 6, "murió")
 sal = W(s, 7, "libro")
 V10 = H + "v10/"  # el video del estudio (Gerson, 2026-12-09)
-DUR_ESTUDIO = 24.67  # lo que mide estudio-quiroz.mp4 (ffprobe); v22: cruce de 2 s armado con los cuadros (estudio_video.py)
+DUR_ESTUDIO = 25.21  # lo que mide estudio-quiroz.mp4 (ffprobe); v23: el amanecer pintado en la misma ventana (estudio_video.py)
 # el estudio dibujado que quedaba debajo del video se quitó (lo propuso la conversación del estudio): el video va de 0 a
 # mur + 1,1 y la mesa lo cubre desde mur − 0,2, así que nunca se veía
 g1 = [mesa(0.5),

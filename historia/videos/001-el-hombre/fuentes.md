@@ -398,3 +398,8 @@ cuadro a cuadro funde dos ciudades y le quita el color al amanecer («está peor
 **s01, paso a la ventana armado con los cuadros (v22, 2026-12-15).** Gerson: «hazlo con las imágenes, sin gastar». No hay imagen
 nueva: `estudio_video.py` arma un cruce de 2 s con los cuadros del clip 2 (acercamiento) y del clip 3 (amanecer), que ya estaban.
 Gasto: nada (video ≈ $3,11 de $7).
+
+**s01, el amanecer en la misma ventana (v23, 2026-12-15).** Gerson: «parece que eres tú mismo viendo desde otra ventana… tiene que
+parecer real». `estudio-clip3-amanecer.mp4` (otra ventana, otra ciudad) deja de usarse. El amanecer se pinta con código sobre el
+último cuadro de `estudio-clip2-ventana.mp4` (`diseno/alba_ventana.py`): máscara del cielo, frente de luz desde el horizonte a la
+derecha, degradado del ocre al azul de la noche. No hay imagen ni modelo nuevo. Gasto: nada (video ≈ $3,11 de $7).

@@ -560,3 +560,19 @@ de los dos clips:
 - el color del amanecer es el del clip 3, sin tocar.
 Revisado a 2 y 4 cuadros por segundo. El video del estudio pasa de 25,2 a 24,7 s y sigue tapando hasta que entra la mesa de
 «Murió». Render `out/prologo-costuras/v22-s01.mp4`. Gasto: nada.
+
+## v23 — s01, el amanecer en la misma ventana (2026-12-15)
+
+Gerson: «hay un cambio de la imagen que él ve por la ventana a la imagen que nosotros ponemos en la ventana… La torre grande no
+cambia de posición… parece que eres tú mismo viendo desde otra ventana… lo importante es mantener ese pequeño contraste entre la
+luz que sale al amanecer y la noche que cede. Es como si ganara la luz terreno frente a la corrupción».
+- El clip del amanecer era otra ventana con otra ciudad: se quitó. Ahora son clip 1 + clip 2 + un amanecer pintado sobre el último
+  cuadro del clip 2, la misma vista que él mira (`diseno/alba_ventana.py`), encadenados y sin fundidos.
+- La luz nace sobre el horizonte a la derecha y gana el cielo hacia la izquierda en 3 s (curva `solemne`), con «el nacimiento de su
+  hijo». Arriba a la izquierda queda noche con estrellas: la noche cede, no desaparece. Las ventanas encendidas bajan un poco y la
+  madera del marco toma algo de luz cálida.
+- Del ocre de la paleta en el horizonte al lavanda y al azul de la noche, mezclado en luz lineal; la cámara sigue empujando
+  despacio (×1,045) para que el cuadro no quede congelado.
+- Queda a la vista: el humo y el cuadro de fondo quedan quietos (es un solo cuadro); de cerca, algunos bordes de los edificios del
+  fondo a la derecha se ven recortados.
+El video del estudio vuelve a durar 25,2 s, como en v20. Render `out/prologo-costuras/v23-s01.mp4`. Gasto: nada.
