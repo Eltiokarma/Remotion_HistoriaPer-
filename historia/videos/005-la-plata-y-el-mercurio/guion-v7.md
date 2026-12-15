@@ -11,13 +11,13 @@
 
 | Escena | Qué pasa | Por qué |
 |---|---|---|
-| ESC 0 y ESC 1 | Igual que la v6 | — |
+| ESC 0 y ESC 1 | Igual que la v6 en la v7; reescritas en la v7.2 (apertura para YouTube) | Ver «Qué cambia en la v7.2» |
 | **ESC 1A (nueva)** · Cómo se mandaba el Perú | El rey en Madrid, el Consejo de Indias, el virrey que reparte cargos, su séquito, la Audiencia. Dos casos: el conde del Villar (1584-1589) y el marqués de Mancera (1639-1648), con la queja de Lázaro Julca Guamán | Contexto que Gerson pidió: cómo gobernaba España. Antes se nombraba al virrey sin decir qué poder tenía ni con quién llegaba |
 | **ESC 1B (nueva)** · Quién vigilaba al virrey | La residencia y la visita; la carta anónima de 1660 completa (denuncias que vuelven al denunciado, «camaleones», «tantos virreyes como hijos»); la visita de Cornejo, el hueco de Cailloma y **Laicacota** en dos frases; Quiroz: el virreinato se sostuvo con un acomodo de favores | Cómo se controlaba (y por qué no) antes de contar la venta de cargos |
 | ESC 2 | Cambian dos frases para engancharse con la 1B | La carta de 1660 ya se presentó en la 1B |
 | **ESC 3 (ampliada)** · Castelldosrius | Lo que había detrás: el cambio de dinastía, la Guerra de Sucesión, los franceses aliados en el Pacífico, Portobelo cerrado de 1707 a 1720 y la paradoja de Quiroz. Además: su corte a lo Luis XIV, el nombre de su cobrador (Marí, con un sobrino del virrey) y su residencia de 1717, sin pena seria | Pedido de Gerson: por qué llegó aquí |
 | **ESC 3A (nueva)** · La red sigue | Ladrón de Guevara y Munive (80 000 pesos a un barco francés), Morcillo, Castelfuerte (el que sí persiguió y fue acusado) y Superunda, el virrey de los años de Ulloa | Más virreyes con casos concretos; muestra que cambiar de virrey no rompía la red |
-| ESC 4, 5 y 6 | Igual que la v6 | — |
+| ESC 4, 5 y 6 | Igual que la v6 en la v7; reescritas en la v7.2 | Ver «Qué cambia en la v7.2» |
 | **ESC 7 (ampliada)** · Las reformas | Qué buscaban las reformas borbónicas, Gálvez, el virreinato de La Plata (1776) y el fin del monopolio (1778); Guirior contra Areche; la marcha atrás después de 1787 (Croix, intendentes que vendían subdelegaciones) | Pedido de Gerson: las reformas, con su porqué |
 | **ESC 8 (ampliada)** · Residencias | Amat completo (la Perricholi, su asesor Salas, la tropa inflada, la venalidad que él mismo admitió); la residencia de Guirior con juez amigo; el final de Huancavelica (Avilés, 550 000 pesos de deuda, la mina cerrada en 1812) | El caso grande de Amat no estaba contado |
 | **ESC 9 (ampliada)** · La cuenta | Los ciclos (el pico de los años 1710, el piso de los 1790) y la cuenta por gobierno del cuadro 1.1 | La cuenta por virrey no se mostraba |
