@@ -1,0 +1,32 @@
+# Decisión de Dirección general · V0 · Ep. 1, segunda parte (1750–1821) · guion p2 v1 → v2 · 2026-12-15
+
+Lee: `cotejo_p2_v1_2026-12-15.md`, `fe_escribano_p2_v1_2026-12-15.md`, `notas_ensenar.md`, `notas_plataforma.md`,
+`notas_direccion.md`, `notas_sonido.md` y los asientos de V0. Manda el orden de `direccion-historia` §0: verdad, emoción,
+historia, ritmo, imagen, adorno.
+
+## 1. Se aplica (Texto escribe `guion-p2-v2.md`)
+
+| # | Decisión | Regla | De quién |
+|---|---|---|---|
+| D1 | **Todo lo que bloquea la voz en el cotejo**: «en menos de seis años» sale; los permisos falsos eran de los mineros; «masa esponjosa» y «perdía dos veces» salen o se atribuyen; «uno de ellos» y «proceso en su contra» se corrigen; «casi siempre» → «la mayoría de las veces»; Chucuito vuelve al Perú en 1796; los dos Avilés (Jerónimo y Gabriel) se separan; el Consejo **rechazó** suprimir las intendencias (1801–02); la mina cierra en 1813 según Contreras (atribuido); «deuda por gastos militares» sale. | §1.1·2, G20 | Cotejo |
+| D2 | **La lista de cambios del Escribano**, con sus «después». Las dos Altas primero: «mineral molido» (no «plata molida») con su referente, y la causa de s08 en el orden de Quiroz p. 107. | escribidor §6 | Escribano |
+| D3 | **30 000 frente a 200, con su unidad**: 30 000 pesos es lo que se llevaba Vega al año por vías ilícitas; 200 pesos, el jornal anual de un minero libre. Se dice que es al año en los dos. | G5 una base | Escribano (registro) |
+| D4 | **El expediente que pidió Gerson** vuelve: por cada personaje central, qué hizo, cuánto se llevó y qué le pasó. | Gerson, §1.3 | Dirección P2 |
+| D5 | **Se restituyen dos líneas aprobadas**: el silencio de «y perdió» vuelve a 2,35 s; «el historiador no es un juez» vuelve. | G18 | Dirección P2 |
+| D6 | **La cuenta honesta sin trampa de territorio**: 59 % y 28 % no se comparan si miden territorios distintos; desde 1777 solo el Bajo Perú. «De 31 a 11 millones» se dice como cambio de territorio, no como caída. Se mantiene «bajó a la mitad y volvió a subir» solo si la base es la misma. | G5, cautela | Cotejo, Escribano |
+| D7 | **Orden cronológico**: Escobedo (1787) antes que Carlos III (1788); el reparto, «en los años cincuenta»; el salto de 16 años s15→s16 se dice en voz. Se quita el falso «por eso» s14→s15; s15 y s17 dejan de contradecirse. | Gerson 2026-12-15, §2.2 | Dirección P2, Enseñar |
+| D8 | **Conceptos antes de usarlos**: «tributo» se define donde se usa por primera vez (s02); «virrey» una vez; Amat con su cargo; Escobedo y Croix presentados; «La Plata» (la audiencia) se distingue de la plata metal; «reparto» con un solo sentido. La mita tiene su pago. | §8 | Enseñar |
+| D9 | **«Habrían pagado»** pasa a la cautela de la primera parte (misma fórmula). La carta de 1818 se atribuye. El pico del azogue es 1768 (Beranger). | cautela del autor | Dirección P2, Escribano |
+| D10 | **La actriz llega antes**: la Perricholi asoma en el primer tercio (como promesa) y se paga donde corresponde. | §7 bucles | Plataforma |
+| D11 | **«Entonces» no abre más de 4 escenas**; ningún tramo de voz > 25 s sin `[PAUSA 1s]`; «legado» sale. | §2.7, §8 | Dirección P2, Sonido |
+| D12 | **Costura**: el final de la primera parte dice el año del nombramiento (1757, Q p. 59). La segunda abre «Huancavelica, mil setecientos cincuenta y ocho: Antonio de Ulloa toma el mando…» y luego **«En mil setecientos cuarenta y nueve, este marino había denunciado en secreto…»**: el año explícito en lugar de «nueve años antes», para que no se oiga «ocho» y luego «nueve». Se mantiene el orden de apertura aprobado en V0 (A); la propuesta P1a de Plataforma no se aplica: el dato duro (30 000 frente a 200) se adelanta recortando, no reordenando. | §0 verdad, G15 | Dirección general |
+| D13 | **Empuje al Ep. 2** con 41 % → 139 % solo si se coteja el cuadro A.7; si no, sale y queda «Próximo: Saqueo patriota». | §1.1·2 | Plataforma |
+
+## 2. No se aplica
+
+- Título: queda para Gerson (Plataforma recomienda el A).
+- Reordenar la apertura (P1a): ver D12.
+
+## 3. Siguiente
+
+Texto escribe `guion-p2-v2.md` con D1–D13. Después, cotejo de las Altas y de lo que cambie de fuente, y fe del Escribano.
