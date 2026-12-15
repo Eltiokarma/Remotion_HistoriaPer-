@@ -58,3 +58,8 @@ Lee: `cotejo_v2_2026-12-15.md` (6 frases bloquean la voz y un rótulo) y `fe_esc
 | E6 | El resto de la lista de 37 del Escribano, con sus «después», salvo donde un inciso quede entre sujeto y verbo (F09, F17, F37: se corrige la construcción). Sin asteriscos dentro de la voz. | escribidor §9.3 |
 | E7 | «Felipe V, el primer rey Borbón» y «la Inquisición, tribunal de la Iglesia» se quedan como glosa breve (conocimiento general, no es un dato que se pueda discutir); la fuente que lo implica va en la tabla. | G20 |
 | E8 | s14 «uno de ellos»: se queda sin nombre a propósito (el nombre lo paga la segunda parte); es la espera de la costura. | taller §3 la espera |
+
+## 6. Cierre del texto de V0 · cotejo v3 (2026-12-15)
+
+- Cotejo v3: no bloquea. Se aplican dos retoques en s06: «el virrey en funciones, el conde de Santisteban» (Q p. 104 dice «virrey o virreyes en funciones») y «En mil seiscientos sesenta y cinco» en lugar de «Cinco años después de la carta» (la carta es de 1660 en la n. 97 y de 1662 en la p. 102).
+- **No se aplica** el retoque de s00: «la década de 1690» es frase de Quiroz (p. 71) y la nota 25 de esa misma oración nombra a Villavicencio; la atribución se sostiene.

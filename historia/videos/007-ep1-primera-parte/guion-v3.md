@@ -188,7 +188,7 @@
 >
 > El Consejo de Indias era el organismo de Madrid para los asuntos de América. Aceptó como ciertos la mayoría de los puntos de la carta, pero no la venta de cargos, que quedó casi ignorada. Propuso al rey una visita a la Audiencia, la primera desde mil seiscientos veintidós. [PAUSA 1s]
 >
-> La visita estuvo a cargo del oidor Juan Cornejo y debía alcanzar también al virrey Santisteban. Cinco años después de la carta, en Laicacota, un pueblo minero de Puno, dos bandos de mineros se enfrentaron y murieron muchos. Según Cornejo, el virrey tomó el partido de un bando y arrestó a los jefes del otro, presionado por sus protegidos y su familia. [PAUSA 1s]
+> La visita estuvo a cargo del oidor Juan Cornejo y debía alcanzar también al virrey en funciones, el conde de Santisteban. En mil seiscientos sesenta y cinco, en Laicacota, un pueblo minero de Puno, dos bandos de mineros se enfrentaron y murieron muchos. Según Cornejo, el virrey tomó el partido de un bando y arrestó a los jefes del otro, presionado por sus protegidos y su familia. [PAUSA 1s]
 >
 > Cuando murió el rey, Madrid ordenó acabar la visita, que logró poco, salvo documentar los abusos. Entonces, los controles terminaban en manos del controlado, y la venta de cargos, que el Consejo había ignorado, no se detuvo.
 
