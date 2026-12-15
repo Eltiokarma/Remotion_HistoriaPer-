@@ -4021,6 +4021,33 @@
       "nota": "Pedido de Gerson del 2026-12-13: más casos de corrupción de virreyes con fuente y más contexto (cómo gobernaba España, por qué llegó Castelldosrius, reformas borbónicas); Laicacota mencionada sin centrarla; el video puede alargarse. Unas 1770 palabras de voz más: estimado (no medido) de 21:35 a unos 32-33 min. Sin voz ni imágenes nuevas hasta el visto bueno de Gerson. Cotejo independiente (agente aparte, 114 filas): 1 alta (el pico de 1710-1719 no era «la década de Castelldosrius») y 10 medias, aplicadas; 36 bajas pendientes para el Escribano. v7.1 (mismo día): Gerson sintió frases muy cortas; se reescribió la voz de las 8 escenas con Mairena y el Escribidor (oraciones de 10 a 25 palabras) y la revisó el Escribano en otro agente (0 altas, 20 medias y 17 bajas; aplicadas las 20 medias y 14 bajas). +212 palabras: estimado 33-34 min. Las escenas de la v6 sin tocar (0, 1, 2, 4-6) siguen con frases cortas. v7.2 (2026-12-15): Gerson pidió pasar por los skills las escenas de la v6 y usar el skill de YouTube para «antojar». Apertura con prueba, promesa y plan; reenganches; títulos y miniaturas en youtube_v7.md. Escribano: 3 altas, 13 medias y 10 bajas, todas aplicadas. Todo el texto de voz con oraciones de 10 a 25 palabras. Estimado (no medido): unas 5170 palabras, unos 32 min."
     },
     {
+      "id": "e1-investigacion-guerra-sucesion",
+      "fase": "e1",
+      "titulo": "Ep. 1 · Verificar la investigación de flujo sobre la guerra de Sucesión, el comercio y el contrabando (1700–1724) y proponer qué hacer con el episodio",
+      "entregable": "historia/videos/005-la-plata-y-el-mercurio/investigacion_guerra_sucesion_2026-12-15.md, §9 (verificación: cédula de 1701, datos B, virreyes, series de Seminario, correcciones) y §10 (tres opciones con su costo; se recomienda partir el Ep. 1 en dos)",
+      "estado": "bloqueado",
+      "depende_de": [
+        "e1-guion-v7-virreyes"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-15",
+        "fin": null
+      },
+      "bloqueo": "Espera la decisión de Gerson entre (a) párrafo, (b) acto sobre la guerra y (c) partir el Ep. 1 en dos. No se toca el guion hasta que apruebe.",
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/investigacion_guerra_sucesion_2026-12-15.md",
+        "historia/videos/largos/buzon/2026-12-15_1638_flujo-a-largos_guerra-de-sucesion-ep1.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor de la sesión"
+      },
+      "nota": "Pedido de Gerson del 2026-12-15, a partir del AVISO de flujo. Leídos: los dos artículos de Sillares (González Balderas 2024; Alencar 2024) y las fichas de los virreyes en Wikipedia y genealog.cl. El PDF de la PUCP dio 403 y quedó sin abrir. La cédula de 1701 permitía entrar, abastecerse y carenar, y vender solo hasta 500 pesos. Se descartaron los 133 barcos y el 211 %, que no aparecen en las fuentes. Se agregó a la tabla la Audiencia de marzo a agosto de 1716. Correcciones a flujo: «Asia → México → Perú (sedas)» no está en Quiroz; el hierro, la cera y el papel los traían los franceses por el Pacífico; la ropa se abarató un 40 % entre 1706 y 1716 según la serie de Seminario (V-75). Series para graficar: las importaciones no reportadas llegan al 60 % entre 1712 y 1714 (V-79, p. 730). Duraciones estimadas, no medidas."
+    },
+    {
       "id": "e2-nivel-ep1",
       "fase": "e2",
       "titulo": "Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md): riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones",

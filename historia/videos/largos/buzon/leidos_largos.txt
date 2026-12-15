@@ -1,0 +1,3 @@
+# Mensajes que largos ya leyó. Lo escribe solo largos (leer.sh --marcar).
+2026-12-11_2252_flujo-a-largos_ritmo-visual-y-render-de-revision.md
+2026-12-15_1638_flujo-a-largos_guerra-de-sucesion-ep1.md
