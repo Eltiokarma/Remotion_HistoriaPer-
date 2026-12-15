@@ -29,6 +29,7 @@ Un archivo por capítulo, por introducción de parte y por bloque de preliminare
 | [14_capitulo-10-reformas-liberales-y-alianza-militar-el-fujimora.md](14_capitulo-10-reformas-liberales-y-alianza-militar-el-fujimora.md) | Capítulo 10. Reformas liberales y alianza militar: el fujimorato | 367–410 |
 | [15_indice-de-nombres-y-lugares.md](15_indice-de-nombres-y-lugares.md) | Índice de nombres y lugares | 411–424 |
 
+- **[../contreras-cueto-2007.md](../contreras-cueto-2007.md)**: la entrada del libro, con el índice de partes, capítulos y secciones enlazado a las páginas, el catálogo de recuadros, mapas e ilustraciones, y un índice temático con los mismos temas que el Compendio.
 - **Indice_paginas.csv**: cada página del PDF con su página impresa, si el número se leyó del folio o se infirió, sus caracteres, su archivo y su ancla.
 - **Correcciones_OCR.csv**: cada cambio hecho al texto del OCR, con su página, la regla que lo justifica, el texto antes y el texto después.
 - **Dudosos_OCR.csv**: cada tramo marcado como dudoso, con su página.

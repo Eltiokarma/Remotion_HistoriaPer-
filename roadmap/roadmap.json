@@ -4397,6 +4397,34 @@
         "maquina": null
       },
       "nota": "421 páginas de PDF; 13 sin texto en el OCR (mapas, láminas y páginas en blanco). 7.653 cambios en el texto (4,7 % de 162.139 palabras), casi todos palabras partidas que se juntaron; 673 tramos dudosos marcados ⟦ ⟧. Sin cotejo con el PDF: citas y cifras se comprueban ahí."
+    },
+    {
+      "id": "f0-contreras-cueto-2007-indice",
+      "fase": "f0",
+      "titulo": "Índice para navegar Historia del Perú contemporáneo (Contreras y Cueto 2007) y cruce con el Compendio",
+      "entregable": "historia/bibliografia/contreras-cueto-2007.md con el índice de partes, capítulos y secciones enlazado a las páginas, el catálogo de recuadros, mapas e ilustraciones y un índice temático; el índice temático del Compendio enlaza a este libro.",
+      "estado": "hecho",
+      "depende_de": [
+        "f0-contreras-cueto-2007-markdown",
+        "f0-compendio-indice"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-15",
+        "fin": "2026-12-15"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/bibliografia/contreras-cueto-2007.md",
+        "historia/bibliografia/contreras-2020-compendio.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Todas las secciones del índice impreso se encontraron como título en el texto. 153 recuadros, mapas e ilustraciones catalogados; 5 caen en páginas que el OCR no leyó. El índice temático es una búsqueda de palabras, no una lectura; 79 de 82 temas aparecen en el libro. 4.819 enlaces comprobados, ninguno roto."
     }
   ]
 }
