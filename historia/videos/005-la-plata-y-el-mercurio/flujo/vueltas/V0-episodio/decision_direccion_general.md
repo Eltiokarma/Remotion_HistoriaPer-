@@ -45,3 +45,12 @@ el Escribano les da fe a la vez. Los términos se recuerdan en la segunda parte 
 - **Palabra clave de la primera parte: sí lleva una** (gramática de la serie, CLAUDE §1.3: una por episodio, y cada parte es un
   video). Se rechaza la propuesta de dejarla sin palabra. Candidata: `CORRUPTELA` (llega con el diccionario de 1729 y nombra lo
   que la parte mostró); Texto puede proponer otra con su razón.
+
+## Añadido tras Estructura
+
+- **Pruebas de imprenta:** abren y cierran **cada parte** (cada parte es un video; CLAUDE §1.3). La primera cierra con el
+  libro abierto en la página del informe; la segunda abre en esa misma página.
+- **Negros con letra grande:** tres por parte como máximo. Los dos picos de la segunda (s14, golpe emocional; s17, pago de la
+  pregunta) van por canales distintos, como propone Estructura: el derrumbe por imagen y silencio, la cuenta por cifra.
+- «Sello roto» contra «sin abrir»: el libro no dice si el informe se leyó; se dibuja **sin abrir** (no se afirma lo que el libro
+  no dice).
