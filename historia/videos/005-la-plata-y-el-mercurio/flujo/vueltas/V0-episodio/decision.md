@@ -30,3 +30,20 @@ historia, ritmo, imagen, adorno.
 ## 3. Siguiente
 
 Texto escribe `guion-p2-v2.md` con D1–D13. Después, cotejo de las Altas y de lo que cambie de fuente, y fe del Escribano.
+
+---
+
+## 4. Segunda pasada · guion p2 v2 → v3 (2026-12-15)
+
+Lee: `cotejo_p2_v2_2026-12-15.md` (7 filas bloquean la voz) y `fe_escribano_p2_v2_2026-12-15.md` (0 Altas, 20 Medias, 28 Bajas).
+
+| # | Decisión | Regla |
+|---|---|---|
+| E1 | Las 7 correcciones del cotejo: Vega fue sacado de Huancavelica por orden que logró Ulloa (Q p. 87); los fraudes de s08 son **cargos** contra su gobierno (p. 106); **Amat sí tiene cifra**: Quiroz estima su «premio» en 0,3 millones de pesos al año (cuadro 1.1, p. 124) y la pantalla deja de decir «EL LIBRO NO DA CIFRA»; 1784 son las intendencias (p. 114); s16 sin «dieciséis años después»; Almadén «se traía» (p. 119); el tesoro «se fue drenando» (p. 119). Glosas: estribos sin «de roca», Consejo de Indias y subdelegado como propone el cotejo; mita «hacia 1811». | §1.1·2 |
+| E2 | **Quiroz se presenta una vez en la voz** al inicio (historiador peruano, el libro *Historia de la corrupción en el Perú*), y «el libro» se dice siempre con antecedente. La parte se oye sola (G15). | G15 |
+| E3 | «El historiador no es un juez» se queda (G18). Si hay página de Quiroz que lo sostenga, se atribuye con su página; si no, lo dice la voz del canal, sin «Quiroz advierte». | G18, §1.1·2 |
+| E4 | s14: la frase dice que los operarios **murieron** sepultados solo si la fuente lo dice; si no, «quedaron sepultados» con la cifra y su página. | verdad |
+| E5 | Carta de 1818: destinatario y cargo como estén en la página; si Abascal ya no era virrey, no se le llama virrey. Que no choquen «dieciocho» y «dieciséis» en la misma oración. Jorge Juan siempre con su nombre completo. | escribidor §9.5 |
+| E6 | Incisos entre sujeto y verbo se deshacen; los «Así,» de cierre bajan a tres como mucho; los cambios de v1 que faltan (3.4, 6.3, 11.1, 15.2, 16.1, 17.4, «venderlo / venderse») se aplican. | escribidor §9.3 |
+| E7 | **Empuje al Ep. 2** (D13 ya habilitada): el cotejo verificó el cuadro A.7 (Q p. 551): 41 % en 1810–20 y 139 % en 1821–29. Una oración antes de «Próximo: Saqueo patriota», sin repetir la cuenta de s17. | §7 bucles |
+| E8 | Costura: se queda como está (D12). La repetición de 1749 es la bisagra: quien llega sin la primera parte la necesita. Si la pregunta pasa de 15 s con la voz real, sale «en secreto». | G15 |
