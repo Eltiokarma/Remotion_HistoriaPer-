@@ -39,3 +39,9 @@ Regla de fondo: decisiones de Gerson (cronología, dos partes, gancho nuevo, tem
 
 La última frase de la primera parte y la primera de la segunda se escriben juntas (Texto P1 y Texto P2 las reciben iguales) y
 el Escribano les da fe a la vez. Los términos se recuerdan en la segunda parte como dice Enseñar.
+
+## Añadido tras Animación
+
+- **Palabra clave de la primera parte: sí lleva una** (gramática de la serie, CLAUDE §1.3: una por episodio, y cada parte es un
+  video). Se rechaza la propuesta de dejarla sin palabra. Candidata: `CORRUPTELA` (llega con el diccionario de 1729 y nombra lo
+  que la parte mostró); Texto puede proponer otra con su razón.
