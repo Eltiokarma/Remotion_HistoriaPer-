@@ -2,7 +2,7 @@
 
 <!-- GENERADO por roadmap/generar.mjs a partir de roadmap/roadmap.json. No editar a mano: editar el JSON y regenerar. -->
 
-Actualizado: **2026-12-11**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
+Actualizado: **2026-12-15**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
 
 - Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.
 - Tiempo humano y tokens: null = desconocido (no medido). No se estiman.
@@ -12,7 +12,7 @@ Actualizado: **2026-12-11**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **113** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **114** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -52,6 +52,7 @@ gantt
   Texturas que Remotion no espera (Papel y otras) prevención común :done, infrapapel, 2026-11-03, 1d
   Convertir las partes 2 a 6 de Quiroz 2013 a Markdown :done, f0quirozmarkdownpartes26, 2026-11-30, 1d
   Convertir la parte 1 de Quiroz 2013 a Markdown y recotejar el Ep. 1 con ella :done, f0quirozmarkdownparte1, 2026-12-01, 1d
+  Convertir el Compendio de historia económica del Perú, tomo 2 (Contreras ed. 2020) a Markdown :done, f0contreras2020tomo2markdown, 2026-12-15, 1d
   section Fase 1 · Tanda 1 de muestras (5 s)
   01 Diez monedas → 30 % (Manim) :done, t1manim, 2026-11-03, 1d
   02 Cordillera, lago y barco en tinta (SVG + Rough.js) :done, t1tinta, 2026-11-03, 1d
@@ -252,6 +253,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Bloqueo: Esperando la aprobación de Gerson (FLUJO_LARGOS.md §11), incluido el pedido permanente del render de revisión por acto (§11, punto 3; historia/CLAUDE.md §14)
   - Evidencia: [largos/FLUJO_LARGOS.md](historia/videos/largos/FLUJO_LARGOS.md) · [mesa/arbitraje.md](historia/videos/largos/mesa/arbitraje.md) · [buzon/README.md](historia/videos/largos/buzon/README.md) · [buzon/2026-12-11_2252_flujo-a-largos_ritmo-visual-y-render-de-revision.md](historia/videos/largos/buzon/2026-12-11_2252_flujo-a-largos_ritmo-visual-y-render-de-revision.md)
+- [x] **Convertir el Compendio de historia económica del Perú, tomo 2 (Contreras ed. 2020) a Markdown** `f0-contreras-2020-tomo2-markdown` — ✅ hecho
+  - Entregable: Un archivo por capítulo con ancla por página impresa, índice de páginas, control de conversión y LEEME con criterios y límites.
+  - Prevista: — · Real: 2026-12-15
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: 607 posiciones de página: 568 folios leídos, 39 inferidos, 1 sin texto. Los cuadros y gráficos quedaron como texto corrido, sin reconstruir: una cifra de un cuadro se coteja con el PDF.
+  - Evidencia: [bibliografia/contreras-2020-tomo2.md](historia/bibliografia/contreras-2020-tomo2.md) · [contreras-2020-tomo2-texto/LEEME.md](historia/bibliografia/contreras-2020-tomo2-texto/LEEME.md) · [contreras-2020-tomo2-texto/Control_conversion.json](historia/bibliografia/contreras-2020-tomo2-texto/Control_conversion.json)
 
 ### Fase 1 · Tanda 1 de muestras (5 s)
 

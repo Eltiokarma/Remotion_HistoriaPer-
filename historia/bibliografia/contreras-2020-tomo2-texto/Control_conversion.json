@@ -1,0 +1,19 @@
+{
+ "posiciones": 607,
+ "folios_leidos": 568,
+ "inferidas": 39,
+ "sin_texto": [
+  1
+ ],
+ "duplicadas": [],
+ "ancho_ref": 160.0,
+ "archivos": {
+  "00": "00_preliminares-e-introduccion.md",
+  "01": "01_la-transicion-del-sistema-prehispanico-al-sistema-.md",
+  "02": "02_mineria-y-moneda-en-la-epoca-colonial-temprana.md",
+  "03": "03_el-peru-en-el-mundo-atlantico-1520-1739.md",
+  "04": "04_propiedad-de-la-tierra-agricultura-y-comercio-1570.md",
+  "05": "05_manufacturas-y-precios-en-el-peru-colonial-la-prod.md",
+  "06": "06_anexo-cuantitativo-el-peru-en-los-siglos-xvi-xvii.md"
+ }
+}
