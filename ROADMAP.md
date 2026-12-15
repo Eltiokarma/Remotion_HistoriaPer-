@@ -12,7 +12,7 @@ Actualizado: **2026-12-15**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **118** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **119** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -57,6 +57,7 @@ gantt
   Convertir el Compendio de historia económica del Perú, tomo 4 (Contreras ed. 2020) a Markdown :done, f0contreras2020tomo4markdown, 2026-12-15, 1d
   Convertir el Compendio de historia económica del Perú, tomo 5 (Contreras ed. 2020) a Markdown :done, f0contreras2020tomo5markdown, 2026-12-15, 1d
   Índice para navegar el Compendio (tomos 2 a 5) índice temático e índice de cada libro enlazado a las páginas :done, f0compendioindice, 2026-12-15, 1d
+  Catálogo de cuadros, gráficos, mapas e imágenes del Compendio (tomos 2 a 5) :done, f0compendiocatalogo, 2026-12-15, 1d
   section Fase 1 · Tanda 1 de muestras (5 s)
   01 Diez monedas → 30 % (Manim) :done, t1manim, 2026-11-03, 1d
   02 Cordillera, lago y barco en tinta (SVG + Rough.js) :done, t1tinta, 2026-11-03, 1d
@@ -291,6 +292,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: 436 entradas de índice; la página de cada una se comprobó buscando el título en el texto y 5 no se encontraron (marcadas con asterisco). El índice temático es una búsqueda de palabras, no una lectura.
   - Evidencia: [bibliografia/contreras-2020-compendio.md](historia/bibliografia/contreras-2020-compendio.md)
+- [x] **Catálogo de cuadros, gráficos, mapas e imágenes del Compendio (tomos 2 a 5)** `f0-compendio-catalogo` — ✅ hecho
+  - Entregable: Catalogo_cuadros_y_figuras.md en la carpeta de texto de cada tomo, con número, tipo, título, fuente y enlace a la página de cada cuadro, gráfico, mapa e imagen, y el índice del apéndice cuantitativo; enlazado desde contreras-2020-compendio.md y los LEEME.
+  - Depende de: `f0-compendio-indice`
+  - Prevista: — · Real: 2026-12-15
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: 214 cuadros, 103 gráficos, 10 mapas, 1 figura y 5 imágenes sin número en los capítulos, y 294 cuadros del apéndice. Gráficos, mapas e imágenes solo tienen título y página: no están en el texto. Enlaces comprobados, ninguno roto.
+  - Evidencia: [contreras-2020-tomo2-texto/Catalogo_cuadros_y_figuras.md](historia/bibliografia/contreras-2020-tomo2-texto/Catalogo_cuadros_y_figuras.md) · [contreras-2020-tomo3-texto/Catalogo_cuadros_y_figuras.md](historia/bibliografia/contreras-2020-tomo3-texto/Catalogo_cuadros_y_figuras.md) · [contreras-2020-tomo4-texto/Catalogo_cuadros_y_figuras.md](historia/bibliografia/contreras-2020-tomo4-texto/Catalogo_cuadros_y_figuras.md) · [contreras-2020-tomo5-texto/Catalogo_cuadros_y_figuras.md](historia/bibliografia/contreras-2020-tomo5-texto/Catalogo_cuadros_y_figuras.md)
 
 ### Fase 1 · Tanda 1 de muestras (5 s)
 

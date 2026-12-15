@@ -20,6 +20,7 @@ Un archivo por capítulo (cada uno con su autor). Dentro, cada página impresa t
 
 - **Indice_paginas.csv**: correspondencia de cada posición de la extracción con su página impresa, su archivo y su ancla, y si el número se leyó del folio o se infirió.
 - **Control_conversion.json**: conteos de la conversión.
+- **Catalogo_cuadros_y_figuras.md**: todos los cuadros, gráficos, mapas e imágenes que el texto rotula, de los capítulos y del apéndice cuantitativo, con su número, título, fuente y enlace a la página. Los gráficos, mapas e imágenes no están en el texto: el catálogo dice en qué página impresa verlos en el PDF.
 
 ## Criterios y límites
 

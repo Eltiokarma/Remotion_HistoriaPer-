@@ -4292,6 +4292,35 @@
         "maquina": null
       },
       "nota": "436 entradas de índice; la página de cada una se comprobó buscando el título en el texto y 5 no se encontraron (marcadas con asterisco). El índice temático es una búsqueda de palabras, no una lectura."
+    },
+    {
+      "id": "f0-compendio-catalogo",
+      "fase": "f0",
+      "titulo": "Catálogo de cuadros, gráficos, mapas e imágenes del Compendio (tomos 2 a 5)",
+      "entregable": "Catalogo_cuadros_y_figuras.md en la carpeta de texto de cada tomo, con número, tipo, título, fuente y enlace a la página de cada cuadro, gráfico, mapa e imagen, y el índice del apéndice cuantitativo; enlazado desde contreras-2020-compendio.md y los LEEME.",
+      "estado": "hecho",
+      "depende_de": [
+        "f0-compendio-indice"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-15",
+        "fin": "2026-12-15"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/bibliografia/contreras-2020-tomo2-texto/Catalogo_cuadros_y_figuras.md",
+        "historia/bibliografia/contreras-2020-tomo3-texto/Catalogo_cuadros_y_figuras.md",
+        "historia/bibliografia/contreras-2020-tomo4-texto/Catalogo_cuadros_y_figuras.md",
+        "historia/bibliografia/contreras-2020-tomo5-texto/Catalogo_cuadros_y_figuras.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "214 cuadros, 103 gráficos, 10 mapas, 1 figura y 5 imágenes sin número en los capítulos, y 294 cuadros del apéndice. Gráficos, mapas e imágenes solo tienen título y página: no están en el texto. Enlaces comprobados, ninguno roto."
     }
   ]
 }

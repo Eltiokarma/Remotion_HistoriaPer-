@@ -6,12 +6,12 @@ Todas las páginas que se citan aquí son **las del libro impreso**. Cada enlace
 
 ## Los tomos
 
-| Tomo | Período | Texto | Entrada |
-|---|---|---|---|
-| 2. Economía del período colonial temprano | 1532-1700 | [LEEME del texto](contreras-2020-tomo2-texto/LEEME.md) | [contreras-2020-tomo2.md](contreras-2020-tomo2.md) |
-| 3. Economía del período colonial tardío | 1700-1821 | [LEEME del texto](contreras-2020-tomo3-texto/LEEME.md) | [contreras-2020-tomo3.md](contreras-2020-tomo3.md) |
-| 4. Economía de la primera centuria independiente | 1821-1930 | [LEEME del texto](contreras-2020-tomo4-texto/LEEME.md) | [contreras-2020-tomo4.md](contreras-2020-tomo4.md) |
-| 5. La economía peruana entre la gran depresión y el reformismo militar, 1930-1980 | 1930-1980 | [LEEME del texto](contreras-2020-tomo5-texto/LEEME.md) | [contreras-2020-tomo5.md](contreras-2020-tomo5.md) |
+| Tomo | Período | Texto | Cuadros y figuras | Entrada |
+|---|---|---|---|---|
+| 2. Economía del período colonial temprano | 1532-1700 | [LEEME del texto](contreras-2020-tomo2-texto/LEEME.md) | [catálogo](contreras-2020-tomo2-texto/Catalogo_cuadros_y_figuras.md) | [contreras-2020-tomo2.md](contreras-2020-tomo2.md) |
+| 3. Economía del período colonial tardío | 1700-1821 | [LEEME del texto](contreras-2020-tomo3-texto/LEEME.md) | [catálogo](contreras-2020-tomo3-texto/Catalogo_cuadros_y_figuras.md) | [contreras-2020-tomo3.md](contreras-2020-tomo3.md) |
+| 4. Economía de la primera centuria independiente | 1821-1930 | [LEEME del texto](contreras-2020-tomo4-texto/LEEME.md) | [catálogo](contreras-2020-tomo4-texto/Catalogo_cuadros_y_figuras.md) | [contreras-2020-tomo4.md](contreras-2020-tomo4.md) |
+| 5. La economía peruana entre la gran depresión y el reformismo militar, 1930-1980 | 1930-1980 | [LEEME del texto](contreras-2020-tomo5-texto/LEEME.md) | [catálogo](contreras-2020-tomo5-texto/Catalogo_cuadros_y_figuras.md) | [contreras-2020-tomo5.md](contreras-2020-tomo5.md) |
 
 El tomo 1 (economía prehispánica) todavía no está en el repositorio.
 
