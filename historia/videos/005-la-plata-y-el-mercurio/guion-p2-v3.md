@@ -119,13 +119,13 @@ El mercurio de Huancavelica se mezclaba con el mineral molido para separar la pl
 
 Según Ulloa, los mineros vendían parte del mercurio a particulares en vez de entregarlo al rey. [PAUSA 0,5s] Con ese mercurio, según Quiroz, se hacía piña sin registrar para pagar contrabando, mercancía sin permiso ni impuestos. [PAUSA 0,5s] El rey dejaba así de cobrar el quinto y el impuesto de la mercancía. [PAUSA 1s]
 
-El primer expediente es el de Vega, el interino anterior, que no entregó las cuentas de la tesorería, de los mineros ni del mercurio. [PAUSA 0,5s] Qué hizo: según Ulloa, explotó la mina sin cuidar que se derrumbara. [PAUSA 0,5s] Cuánto se llevó: esos más de treinta mil pesos al año, según Ulloa. [PAUSA 1s] Qué le pasó: Ulloa logró sacarlo de Huancavelica, y el libro de Quiroz no cuenta que lo castigaran. [PAUSA 1s]
+El primer expediente es el de Vega, el interino anterior, que no entregó las cuentas de la tesorería, de los mineros ni del mercurio. [PAUSA 0,5s] Qué hizo: según Ulloa, explotó la mina sin cuidar que se derrumbara. [PAUSA 0,5s] Cuánto se llevó: esos más de treinta mil pesos al año, según Ulloa. [PAUSA 1s] Qué le pasó: Ulloa logró una orden para sacarlo de Huancavelica, y el libro de Quiroz no cuenta que lo castigaran. [PAUSA 1s]
 
 Según Quiroz, que cita a Ulloa, las más altas autoridades toleraban a Vega porque recibían de regalo barras de plata el día de su santo. [PAUSA 0,5s] Con permisos falsificados, los mineros sacaban mineral de los estribos, los soportes que sostenían la mina. [PAUSA 1s]
 
 Entonces, el mercurio del rey terminaba haciendo plata para otros, mientras por dentro la mina se vaciaba de sus propios soportes. [PAUSA 1s]
 
-**Pantalla:** La galería de la mina **en pie** (encuadre de referencia, pilares de roca a los lados; la cámara no entra a la mina antes de la s14). Un tablero que acumula: mercurio → pasta → `PIÑA` → sello `QUINTO`; la piña sin sello se desvía a un barco de contrabando. El expediente de Vega: acta con `QUÉ HIZO`, `CUÁNTO SE LLEVÓ · 30 000 AL AÑO · SEGÚN ULLOA`, `QUÉ LE PASÓ · SACADO DE HUANCAVELICA · SIN CASTIGO REGISTRADO`. Barras de plata con la fecha de un santo, solo con efecto. Rótulos nuevos de a dos: `PIÑA` y `QUINTO`; después `VEGA · INTERINO` y `BARRAS · DÍA DEL SANTO`.
+**Pantalla:** La galería de la mina **en pie** (encuadre de referencia, pilares de roca a los lados; la cámara no entra a la mina antes de la s14). Un tablero que acumula: mercurio → pasta → `PIÑA` → sello `QUINTO`; la piña sin sello se desvía a un barco de contrabando. El expediente de Vega: acta con `QUÉ HIZO`, `CUÁNTO SE LLEVÓ · 30 000 AL AÑO · SEGÚN ULLOA`, `QUÉ LE PASÓ · ORDEN DE SACARLO DE HUANCAVELICA · SIN CASTIGO REGISTRADO`. Barras de plata con la fecha de un santo, solo con efecto. Rótulos nuevos de a dos: `PIÑA` y `QUINTO`; después `VEGA · INTERINO` y `BARRAS · DÍA DEL SANTO`.
 
 **Fuentes:**
 
@@ -287,7 +287,7 @@ Antes de irse, a Amat le exigieron garantizar con cien mil pesos que responderí
 
 El juicio de residencia de Amat es de los más largos y complicados. [PAUSA 0,5s] Una nota de Quiroz da ciento veintiuna piezas, es decir, secciones del expediente, y su libro no dice cómo terminó. [PAUSA 1s]
 
-Quiroz llama a esos juicios mecanismos «de prominente ineficacia»: la mayoría de las veces absolvían o reprendían apenas, con tecnicismos y plazos vencidos. [PAUSA 0,5s] Quiroz recuerda que el historiador no es un juez del pasado: la falta de sentencias condenatorias no implica que no haya habido corrupción. [PAUSA 1s]
+Quiroz llama a esos juicios mecanismos «de prominente ineficacia»: la mayoría de las veces absolvían o reprendían apenas, con tecnicismos y plazos vencidos. [PAUSA 0,5s] Quiroz recuerda que el historiador no debe hacer de juez del pasado: la falta de sentencias condenatorias no implica que no haya habido corrupción. [PAUSA 1s]
 
 Quiroz estima el premio de Amat, lo que cobraba ilegalmente, en unos trescientos mil pesos al año. [PAUSA 0,5s] Entonces, el expediente de Amat dice qué hizo y cuánto se llevó, según esa estimación, pero no registra pena alguna tras quince años de gobierno. [PAUSA 1s]
 
@@ -428,7 +428,7 @@ Entonces, cambiaron los nombres de los cargos, pero los abusos de los corregidor
 **Cambio:** de «todos decían que se iba a caer» a «unos doscientos sepultados». **Intensidad:** 5. **Conector:** (el golpe; no lleva «por eso»). **Silencio 2 de 2** (rima con el de la s07).
 
 **VO:**
-Según Contreras, Francisco Marroquín dirigía la mina y sacó mineral de las columnas y arcos que sostenían las galerías. [PAUSA 0,8s] Por cuenta nuestra, el método se parecía al que Ulloa había denunciado años antes. [PAUSA 0,8s]
+Según Contreras, Francisco Marroquín, director de labores de la mina, sacó mineral de las columnas y arcos que sostenían las galerías. [PAUSA 0,8s] Por cuenta nuestra, el método se parecía al que Ulloa había denunciado años antes. [PAUSA 0,8s]
 
 Un minero viejo declaró después que, desde que Ulloa entregó la mina, todos decían que aquella parte debía caerse o hundirse. [PAUSA 1s]
 
