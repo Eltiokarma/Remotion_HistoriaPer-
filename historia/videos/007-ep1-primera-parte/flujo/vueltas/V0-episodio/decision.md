@@ -40,3 +40,21 @@ historia, ritmo, imagen, adorno.
 
 Texto escribe `guion-v2.md` con D1–D14. Después, otra pasada de cotejo sobre las nueve Altas y fe del Escribano. Si da fe,
 se cierra el texto de V0.
+
+---
+
+## 5. Segunda pasada · guion v2 → v3 (2026-12-15)
+
+Lee: `cotejo_v2_2026-12-15.md` (6 frases bloquean la voz y un rótulo) y `fe_escribano_v2_2026-12-15.md` (0 Altas, 25 Medias,
+17 Bajas; lista de 37 cambios).
+
+| # | Decisión | Regla |
+|---|---|---|
+| E1 | Las 6 correcciones de voz del cotejo (05.4, 06.5, 06.9, 08.4, 12.3, 13.5) y el rótulo 12.5 (solo Machado de Chaves usa «corruptela» tal cual; Aponte no), con su tabla de fuentes. H48: «según Quiroz» delante de los tres millones. | §1.1·2 |
+| E2 | Al quitar «comprarlo no era todavía el abuso» (05.4) desaparece la contradicción con s07 (F22). s05 se cierra con una oración que diga su `cambio` (falta #19). | §2.1 |
+| E3 | **«Corruptela» se oye por primera vez en s12**: en s01 la voz dice «abusos», para no quemar el golpe de la palabra clave (F03). | §1.3 |
+| E4 | «Premio» del virrey lleva su calificación («lo que ganaba por fuera de la ley») en s05 y en s11 (F16). | escribidor §6 |
+| E5 | **Ninguna oración de voz pasa de 25 palabras**: se parten las 20 largas por su juntura natural, sin volver a la ráfaga (mínimo 10, salvo las dos excepciones declaradas). | §8, escribidor §9.4 |
+| E6 | El resto de la lista de 37 del Escribano, con sus «después», salvo donde un inciso quede entre sujeto y verbo (F09, F17, F37: se corrige la construcción). Sin asteriscos dentro de la voz. | escribidor §9.3 |
+| E7 | «Felipe V, el primer rey Borbón» y «la Inquisición, tribunal de la Iglesia» se quedan como glosa breve (conocimiento general, no es un dato que se pueda discutir); la fuente que lo implica va en la tabla. | G20 |
+| E8 | s14 «uno de ellos»: se queda sin nombre a propósito (el nombre lo paga la segunda parte); es la espera de la costura. | taller §3 la espera |
