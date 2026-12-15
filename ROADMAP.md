@@ -12,7 +12,7 @@ Actualizado: **2026-12-15**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **122** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
+✅ hecho: **123** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -32,7 +32,7 @@ Actualizado: **2026-12-15**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 - `e2-arco-guiones` Guiones del Prólogo (puente) y de los episodios 1 a 4, escritos con escribidor-escribano y diseno-y-animacion y revisados por el Escribano: Espera las decisiones de Gerson: recortes propuestos por el Escribano en cada episodio (el Ep. 3 tiene fe; los Ep. 1, 2 y 4 la tienen al aplicar los recortes) y las frases que son inferencia nuestra. Después: adaptar narracion_construir.py y storyboard a los guiones v2 y regenerar la voz.
 - `serie-biblioteca-referencias-r2-20261204` Biblioteca R2 completa para la nueva tanda de recursos: La descarga íntegra requiere una conexión de nube con acceso de lectura a historia-recursos.
 - `f0-flujo-largos` Flujo de trabajo de los videos largos (desde el Ep. 3), diseñado por la mesa de skills, y buzón entre cuentas: Esperando la aprobación de Gerson (FLUJO_LARGOS.md §11), incluido el pedido permanente del render de revisión por acto (§11, punto 3; historia/CLAUDE.md §14)
-- `f0-compendio-figuras` Gráficos, mapas e imágenes del Compendio (tomos 2 a 5) extraídos del PDF: Faltan los PDF de los tomos 2 a 5: solo se recibió el texto extraído, que no trae las figuras.
+- `f0-compendio-figuras` Gráficos, mapas e imágenes del Compendio (tomos 2 a 5) extraídos del PDF: Tomos 3 a 5: las 95 figuras ya están recortadas del PDF (23, 6 y 66; 7,4 MB) y guardadas en la carpeta compartida del proyecto, pero R2 no responde desde la sesión que las hizo y falta decidir si se suben a R2 o al repositorio. Tomo 2: falta su PDF.
 
 ## Vista temporal
 
@@ -60,6 +60,7 @@ gantt
   Índice para navegar el Compendio (tomos 2 a 5) índice temático e índice de cada libro enlazado a las páginas :done, f0compendioindice, 2026-12-15, 1d
   Catálogo de cuadros, gráficos, mapas e imágenes del Compendio (tomos 2 a 5) :done, f0compendiocatalogo, 2026-12-15, 1d
   Cuadros del Compendio (tomos 2 a 5) rearmados como tablas, con su estado de verificación :done, f0compendiocuadros, 2026-12-15, 1d
+  Cuadros del Compendio (tomos 3 a 5) cotejados y rearmados desde el PDF, y texto cotejado con el PDF :done, f0compendiocuadrospdf, 2026-12-15, 1d
   Convertir Historia del Perú contemporáneo (Contreras y Cueto 2007) a Markdown, limpiando el OCR :done, f0contrerascueto2007markdown, 2026-12-15, 1d
   Índice para navegar Historia del Perú contemporáneo (Contreras y Cueto 2007) y cruce con el Compendio :done, f0contrerascueto2007indice, 2026-12-15, 1d
   section Fase 1 · Tanda 1 de muestras (5 s)
@@ -310,12 +311,20 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: De 508 cuadros (capítulos y apéndice): 9 rearmados y verificados (totales o sumas que cuadran), 137 rearmados sin verificar (sin totales, o con alguno que no cuadra, dicho en cada uno) y 362 no rearmados porque el texto extraído no permite alinear las cifras sin adivinar. Ninguna cifra corregida ni completada; no hubo cotejo con el PDF.
   - Evidencia: [contreras-2020-tomo2-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo2-texto/Cuadros_reconstruidos.md) · [contreras-2020-tomo3-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo3-texto/Cuadros_reconstruidos.md) · [contreras-2020-tomo4-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo4-texto/Cuadros_reconstruidos.md) · [contreras-2020-tomo5-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo5-texto/Cuadros_reconstruidos.md)
-- [ ] **Gráficos, mapas e imágenes del Compendio (tomos 2 a 5) extraídos del PDF** `f0-compendio-figuras` — ⛔ bloqueado
-  - Entregable: Imagen de cada gráfico, mapa e imagen del catálogo, subida a R2 con su manifiesto y enlazada desde Catalogo_cuadros_y_figuras.md; de paso, cotejar con el PDF los cuadros que no se pudieron rearmar.
-  - Depende de: `f0-compendio-catalogo`
-  - Prevista: — · Real: —
+- [x] **Cuadros del Compendio (tomos 3 a 5) cotejados y rearmados desde el PDF, y texto cotejado con el PDF** `f0-compendio-cuadros-pdf` — ✅ hecho
+  - Entregable: Los cuadros que el texto no dejaba rearmar o comprobar, rehechos con la posición de cada cifra en el PDF y comprobados con sus totales; catálogos con el estado y el origen de cada cuadro; LEEME con las páginas que de verdad faltan.
+  - Depende de: `f0-compendio-cuadros`
+  - Prevista: — · Real: 2026-12-15
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Bloqueo: Faltan los PDF de los tomos 2 a 5: solo se recibió el texto extraído, que no trae las figuras.
+  - Nota: Verificados pasan de 7 a 34 y los no reconstruidos bajan de 285 a 65; 325 de los reconstruidos salen del PDF. Ninguna página perdió texto: lo que la extracción no leyó son la cubierta, la contracubierta y una página en blanco. El PDF del tomo 4 esconde ceros de relleno en blanco que la extracción leía como cifras (0.850 por 850). Los PDF no se suben al repositorio. Tomo 2 y Contreras y Cueto esperan su PDF.
+  - Evidencia: [contreras-2020-tomo3-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo3-texto/Cuadros_reconstruidos.md) · [contreras-2020-tomo3-texto/Catalogo_cuadros_y_figuras.md](historia/bibliografia/contreras-2020-tomo3-texto/Catalogo_cuadros_y_figuras.md) · [contreras-2020-tomo3-texto/LEEME.md](historia/bibliografia/contreras-2020-tomo3-texto/LEEME.md) · [contreras-2020-tomo4-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo4-texto/Cuadros_reconstruidos.md) · [contreras-2020-tomo4-texto/Catalogo_cuadros_y_figuras.md](historia/bibliografia/contreras-2020-tomo4-texto/Catalogo_cuadros_y_figuras.md) · [contreras-2020-tomo4-texto/LEEME.md](historia/bibliografia/contreras-2020-tomo4-texto/LEEME.md) · [contreras-2020-tomo5-texto/Cuadros_reconstruidos.md](historia/bibliografia/contreras-2020-tomo5-texto/Cuadros_reconstruidos.md) · [contreras-2020-tomo5-texto/Catalogo_cuadros_y_figuras.md](historia/bibliografia/contreras-2020-tomo5-texto/Catalogo_cuadros_y_figuras.md) · [contreras-2020-tomo5-texto/LEEME.md](historia/bibliografia/contreras-2020-tomo5-texto/LEEME.md)
+- [ ] **Gráficos, mapas e imágenes del Compendio (tomos 2 a 5) extraídos del PDF** `f0-compendio-figuras` — ⛔ bloqueado
+  - Entregable: Imagen de cada gráfico, mapa e imagen del catálogo, subida a R2 con su manifiesto y enlazada desde Catalogo_cuadros_y_figuras.md.
+  - Depende de: `f0-compendio-catalogo`
+  - Prevista: — · Real: 2026-12-15 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Bloqueo: Tomos 3 a 5: las 95 figuras ya están recortadas del PDF (23, 6 y 66; 7,4 MB) y guardadas en la carpeta compartida del proyecto, pero R2 no responde desde la sesión que las hizo y falta decidir si se suben a R2 o al repositorio. Tomo 2: falta su PDF.
+  - Nota: El cotejo de los cuadros con el PDF, que estaba aquí, pasó a f0-compendio-cuadros-pdf.
 - [x] **Convertir Historia del Perú contemporáneo (Contreras y Cueto 2007) a Markdown, limpiando el OCR** `f0-contreras-cueto-2007-markdown` — ✅ hecho
   - Entregable: Un archivo por capítulo con ancla por página impresa, índice de páginas, registro de correcciones y de tramos dudosos del OCR, control de conversión y LEEME con método, tasa de corrección y páginas que faltan.
   - Prevista: — · Real: 2026-12-15

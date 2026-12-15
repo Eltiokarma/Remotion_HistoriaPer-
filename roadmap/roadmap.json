@@ -4352,24 +4352,62 @@
       "nota": "De 508 cuadros (capítulos y apéndice): 9 rearmados y verificados (totales o sumas que cuadran), 137 rearmados sin verificar (sin totales, o con alguno que no cuadra, dicho en cada uno) y 362 no rearmados porque el texto extraído no permite alinear las cifras sin adivinar. Ninguna cifra corregida ni completada; no hubo cotejo con el PDF."
     },
     {
+      "id": "f0-compendio-cuadros-pdf",
+      "fase": "f0",
+      "titulo": "Cuadros del Compendio (tomos 3 a 5) cotejados y rearmados desde el PDF, y texto cotejado con el PDF",
+      "entregable": "Los cuadros que el texto no dejaba rearmar o comprobar, rehechos con la posición de cada cifra en el PDF y comprobados con sus totales; catálogos con el estado y el origen de cada cuadro; LEEME con las páginas que de verdad faltan.",
+      "estado": "hecho",
+      "depende_de": [
+        "f0-compendio-cuadros"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-15",
+        "fin": "2026-12-15"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/bibliografia/contreras-2020-tomo3-texto/Cuadros_reconstruidos.md",
+        "historia/bibliografia/contreras-2020-tomo3-texto/Catalogo_cuadros_y_figuras.md",
+        "historia/bibliografia/contreras-2020-tomo3-texto/LEEME.md",
+        "historia/bibliografia/contreras-2020-tomo4-texto/Cuadros_reconstruidos.md",
+        "historia/bibliografia/contreras-2020-tomo4-texto/Catalogo_cuadros_y_figuras.md",
+        "historia/bibliografia/contreras-2020-tomo4-texto/LEEME.md",
+        "historia/bibliografia/contreras-2020-tomo5-texto/Cuadros_reconstruidos.md",
+        "historia/bibliografia/contreras-2020-tomo5-texto/Catalogo_cuadros_y_figuras.md",
+        "historia/bibliografia/contreras-2020-tomo5-texto/LEEME.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Verificados pasan de 7 a 34 y los no reconstruidos bajan de 285 a 65; 325 de los reconstruidos salen del PDF. Ninguna página perdió texto: lo que la extracción no leyó son la cubierta, la contracubierta y una página en blanco. El PDF del tomo 4 esconde ceros de relleno en blanco que la extracción leía como cifras (0.850 por 850). Los PDF no se suben al repositorio. Tomo 2 y Contreras y Cueto esperan su PDF."
+    },
+    {
       "id": "f0-compendio-figuras",
       "fase": "f0",
       "titulo": "Gráficos, mapas e imágenes del Compendio (tomos 2 a 5) extraídos del PDF",
-      "entregable": "Imagen de cada gráfico, mapa e imagen del catálogo, subida a R2 con su manifiesto y enlazada desde Catalogo_cuadros_y_figuras.md; de paso, cotejar con el PDF los cuadros que no se pudieron rearmar.",
+      "entregable": "Imagen de cada gráfico, mapa e imagen del catálogo, subida a R2 con su manifiesto y enlazada desde Catalogo_cuadros_y_figuras.md.",
       "estado": "bloqueado",
       "depende_de": [
         "f0-compendio-catalogo"
       ],
       "prevista": null,
-      "real": null,
-      "bloqueo": "Faltan los PDF de los tomos 2 a 5: solo se recibió el texto extraído, que no trae las figuras.",
+      "real": {
+        "inicio": "2026-12-15",
+        "fin": null
+      },
+      "bloqueo": "Tomos 3 a 5: las 95 figuras ya están recortadas del PDF (23, 6 y 66; 7,4 MB) y guardadas en la carpeta compartida del proyecto, pero R2 no responde desde la sesión que las hizo y falta decidir si se suben a R2 o al repositorio. Tomo 2: falta su PDF.",
       "evidencia": [],
       "tiempo": {
         "humano_min": null,
         "agente": null,
         "render_s": null,
         "maquina": null
-      }
+      },
+      "nota": "El cotejo de los cuadros con el PDF, que estaba aquí, pasó a f0-compendio-cuadros-pdf."
     },
     {
       "id": "f0-contreras-cueto-2007-markdown",
