@@ -1,0 +1,22 @@
+{
+ "posiciones": 665,
+ "folios_leidos": 535,
+ "inferidas": 130,
+ "sin_texto": [
+  1
+ ],
+ "duplicadas": [],
+ "ancho_ref": 103.0,
+ "archivos": {
+  "00": "00_preliminares-e-introduccion.md",
+  "01": "01_peru-1920-1980-contexto-internacional-politicas-pu.md",
+  "02": "02_extractivismo-y-crecimiento-economico-en-el-peru-1.md",
+  "03": "03_historia-de-la-agricultura-peruana-1930-1980.md",
+  "04": "04_los-sectores-no-primarios-y-el-mercado-interno-193.md",
+  "05": "05_peru-politicas-monetarias-y-cambiarias-1930-1980.md",
+  "06": "06_politica-fiscal-del-peru-1920-1980.md",
+  "07": "07_el-gasto-publico-y-la-inversion-para-el-desarrollo.md",
+  "08": "08_apendice-cuantitativo-el-peru-entre-1930-y-1980.md",
+  "09": "09_sobre-los-autores.md"
+ }
+}
