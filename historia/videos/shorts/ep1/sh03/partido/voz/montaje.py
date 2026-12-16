@@ -1,0 +1,77 @@
+import json,subprocess,numpy as np,re,sys
+SR=44100
+V4='/home/user/Remotion_HistoriaPer-/historia/videos/shorts/ep1/sh03/v4/voz/sh03_v4_voz.mp3'
+def load(f):
+  return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,dtype=np.float32).copy()
+def save(x,f):
+  subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','1','-i','-',f],input=x.astype(np.float32).tobytes())
+def lufs_arr(x):
+  save(x,'/tmp/claude-0/s/737114051591/scratchpad/voz/_t.wav')
+  L=subprocess.run(['ffmpeg','-v','info','-i','/tmp/claude-0/s/737114051591/scratchpad/voz/_t.wav','-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr
+  return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',L)[-1])
+def limit(x):
+  save(x,'_in.wav')
+  subprocess.run(['ffmpeg','-v','error','-y','-i','_in.wav','-af','aresample=176400,alimiter=limit=%f:level=false:attack=5:release=50,aresample=44100'%(10**(-2.2/20)),'-f','f32le','-ac','1','_out.raw'])
+  y=np.fromfile('_out.raw',dtype=np.float32); n=len(x)
+  return np.pad(y,(0,max(0,n-len(y))))[:n]
+v4=load(V4)
+def minE(a,b,win=0.01):
+  i0,i1=int(a*SR),int(b*SR); w=int(win*SR)
+  seg=v4[i0:i1]; e=[(seg[k:k+w]**2).mean() for k in range(0,len(seg)-w,w//4)]
+  k=int(np.argmin(e)); return (i0+k*(w//4)+w//2)/SR, 10*np.log10(e[k]+1e-20)
+# tomas
+def toma(nombre, ref_lufs):
+  x=load(nombre+'.mp3'); d=json.load(open(nombre+'.scribe.json')); ws=[w for w in d['words'] if w['type']=='word']
+  a=max(0,ws[0]['start']-0.06); b=ws[-1]['end']+0.12
+  y=x[int(a*SR):int(b*SR)]
+  g=ref_lufs-lufs_arr(y); y=limit(y*10**(g/20))
+  return y, g, ws, a
+F=json.load(open('/home/user/Remotion_HistoriaPer-/historia/videos/shorts/ep1/sh03/v4/voz/tiempos.json'))['frases']
+fr=lambda i:(F[i]['ini'],F[i]['fin'])
+ref_N1=lufs_arr(np.concatenate([v4[int(0.14*SR):int(3.22*SR)],v4[int(78.685*SR):int(90.925*SR)]]))
+ref_N2=lufs_arr(np.concatenate([v4[int(143.178*SR):int(145.798*SR)],v4[int(147.558*SR):int(153.498*SR)]]))
+N1,gN1,wsN1,aN1=toma('N1_t3',ref_N1)
+N2,gN2,wsN2,aN2=toma('N2_t2',ref_N2)
+print('ref',ref_N1,ref_N2,'ganancia N1 %.2f N2 %.2f'%(gN1,gN2))
+FADE=int(0.01*SR)
+def pieza_v4(a,b):
+  y=v4[int(round(a*SR)):int(round(b*SR))].copy()
+  return y
+def silencio(s): return np.zeros(int(round(s*SR)),dtype=np.float32)
+def armar(piezas,nombre):
+  out=[];t=0.0;mapa=[]
+  for p in piezas:
+    if p[0]=='v4': y=pieza_v4(p[1],p[2]); mapa.append(dict(tipo='v4',sal=[t,t+len(y)/SR],v4=[p[1],p[1]+len(y)/SR]))
+    elif p[0]=='sil': y=silencio(p[1]); mapa.append(dict(tipo='sil',sal=[t,t+len(y)/SR],despues_de=p[2]))
+    else:
+      y={'N1':N1,'N2':N2}[p[0]].copy(); ws={'N1':wsN1,'N2':wsN2}[p[0]]; a0={'N1':aN1,'N2':aN2}[p[0]]
+      mapa.append(dict(tipo=p[0],sal=[t,t+len(y)/SR],palabras=[[w['text'],round(t+w['start']-a0,3),round(t+w['end']-a0,3)] for w in ws]))
+    if len(y)>2*FADE:
+      y[:FADE]*=np.linspace(0,1,FADE); y[-FADE:]*=np.linspace(1,0,FADE)
+    out.append(y); t+=len(y)/SR
+  x=np.concatenate(out)
+  return x,mapa
+c=lambda a,b: round(minE(a,b)[0],4)
+# PARTE 1
+c1=c(23.30,23.80); c2=c(34.20,34.70); c3=c(38.85,39.30); c4=c(48.30,48.64); c5=c(74.25,74.9); c6=c(146.6,147.45)
+c7=c(179.75,180.85)
+for nm,v in [('c1',c1),('c2',c2),('c3',c3),('c4',c4),('c5',c5),('c6',c6),('c7',c7)]: print(nm,v,'%.1f dB'%minE(v-0.005,v+0.006)[1])
+p_esp=(c1-23.12)+(34.767-c2); p_trib=(c3-38.807)+(48.667-c4); p_proh=(c5-74.14)+(147.558-c6)
+print('pausas parte1: España %.2f tributo %.2f prohibirlos %.2f'%(p_esp,p_trib,p_proh))
+c_lib=c(54.85,55.6)
+P1=[('v4',0,c1),('sil',max(0,1.0-p_esp),'España.'),('v4',c2,c3),('sil',max(0,0.6-p_trib),'tributo.'),('v4',c4,c_lib),('sil',max(0,1.0-0.853),'libro.'),('v4',c_lib,c5),('sil',max(0,1.2-p_proh),'prohibirlos.'),('v4',c6,c7),('sil',0.5,'al Perú.'),('v4',c7,len(v4)/SR)]
+x1,m1=armar(P1,'p1')
+# PARTE 2
+d1=c(3.30,3.80); d2=c(78.10,78.62); d3=c(46.2,46.62); d4=c(90.98,91.9); d5=c(91.0,91.95)
+print('d',d1,d2,d3,d4,d5)
+# pausa tras 1696: (d1-3.22)+lead N1 (0.06) -> objetivo 0.64
+P2=[('v4',0,d1),('sil',max(0,0.64-((d1-3.22)+(wsN1[0]['start']-aN1))),'1696.'),('N1',),('sil',max(0,0.66-(0.12+(78.685-d2))),'comprara.'),
+    ('v4',d2,d4),('sil',max(0,1.0-((d4-90.925)+(46.667-d3))),'provincia.'),('v4',d3,c_lib),('sil',max(0,0.8-((c_lib-54.807)+(92.005-d5))),'libro.'),
+    ('v4',d5,c6),('N2',),('sil',0.0,'fin')]
+x2,m2=armar(P2,'p2')
+for x,m,n in [(x1,m1,'parte1'),(x2,m2,'parte2')]:
+  L=lufs_arr(x); g=-16.0-L+0.5
+  y=x*10**(g/20); print(n,'dur %.3f'%(len(y)/SR),'LUFS antes %.2f'%L,'pico %.2f'%(20*np.log10(np.abs(y).max())))
+  save(y,n+'.wav')
+  subprocess.run(['ffmpeg','-v','error','-y','-i',n+'.wav','-c:a','libmp3lame','-b:a','128k',n+'_voz.mp3'])
+  json.dump(dict(mapa=m),open(n+'_mapa.json','w'),ensure_ascii=False,indent=1)
