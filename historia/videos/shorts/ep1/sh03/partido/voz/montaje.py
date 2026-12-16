@@ -71,8 +71,8 @@ x1,m1=armar(P1,'p1')
 d1=c(3.30,3.80); d2=c(78.10,78.62); d3=c(46.2,46.62); d4=c(90.98,91.9); d5=c(91.0,91.95)
 print('d',d1,d2,d3,d4,d5)
 # pausa tras 1696: (d1-3.22)+lead N1 (0.06) -> objetivo 0.64
-# Ronda 1: 1,0 s más de pausa tras «en cada provincia,» (el mapa con cinco ciudades necesita tiempo para reconocerlas); el
-# corte, en el mínimo de energía de la toma entre «provincia,» y «un» (segundos desde el inicio del recorte de N1)
+# Ronda 1: se probó 1,0 s más de pausa tras «en cada provincia,»; en la ronda 2 Karma la sintió como un vacío («corriendo el
+# audio un segundo hacia atrás»): se quita. Queda la función por si hace falta abrir otra pausa dentro de una toma.
 def minN(y,a,b,win=0.01):
   i0,i1=int(a*SR),int(b*SR); w=int(win*SR); seg=y[i0:i1]
   e=[(seg[k:k+w]**2).mean() for k in range(0,len(seg)-w,w//4)]; k=int(np.argmin(e)); return round((i0+k*(w//4)+w//2)/SR,4), 10*np.log10(e[k]+1e-20)
@@ -80,7 +80,7 @@ fin_prov=[w for w in wsN1 if w['text'].startswith('provincia')][0]['end']-aN1; i
 n1p,eN=minN(N1,fin_prov+0.03,ini_un-0.03); print('N1 corte',n1p,'%.1f dB'%eN)
 # Ronda 1 de Karma (2026-12-16): fuera la frase 9 («El corregidor cobraba el tributo… un libro.», era 33,9–42,9 s): «provincia.»
 # sigue a «El corregidor cobraba incluso» con la pausa original de la V4 (90,925 → 92,005 s). Al final, tras N2, el cierre N3.
-P2=[('v4',0,d1),('sil',max(0,0.64-((d1-3.22)+(wsN1[0]['start']-aN1))),'1696.'),('N1',0,n1p),('sil',1.0,'provincia,'),('N1',n1p,len(N1)/SR),('sil',max(0,0.66-(0.12+(78.685-d2))),'comprara.'),
+P2=[('v4',0,d1),('sil',max(0,0.64-((d1-3.22)+(wsN1[0]['start']-aN1))),'1696.'),('N1',),('sil',max(0,0.66-(0.12+(78.685-d2))),'comprara.'),
     ('v4',d2,c6),('N2',),('sil',max(0,1.1-(0.12+(wsN3[0]['start']-aN3))),'1812.'),('N3',),('sil',0.0,'fin')]
 x2,m2=armar(P2,'p2')
 for x,m,n in [(x1,m1,'parte1'),(x2,m2,'parte2')][(1 if 'solo2' in sys.argv else 0):]:
