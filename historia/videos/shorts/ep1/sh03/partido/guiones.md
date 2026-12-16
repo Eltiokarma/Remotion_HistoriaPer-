@@ -1,4 +1,4 @@
-# sh03 partido en dos · guiones (propuesta, pendiente de Karma)
+# sh03 partido en dos · guiones (aprobados por Karma con cambios, 2026-12-16)
 
 **Pedido de Karma (2026-12-15):** «cortemos el video 1 de tiktok que tenemos hecho, en dos partes, es muy largo … Que se
 entienda, que no pierda coherencia, chicha y que se sienta genial de ver, que informe, que tenga algo que decir.»
@@ -33,9 +33,8 @@ y no por la mitad del reloj.
 | 1 | R | El conde de Cañete, un comerciante, paga doscientos cincuenta mil pesos por ser virrey. |
 | 2–3 | R | Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo. [PAUSA 1.5] |
 | 4 | R | Arriba, en Lima, el virrey gobernaba en nombre del rey de España. [PAUSA 1.0] |
-| 5 | R | Debajo, en cada provincia, mandaba un corregidor. |
 | 7 | R | Y abajo de todo, cada indio varón adulto debía pagar un tributo. |
-| 9 | R | El corregidor cobraba el tributo, y esa plata tenía que subir hasta las cajas reales, el tesoro del rey, e iba anotada en las cuentas de un libro. [PAUSA 1.0, era 0.8] |
+| 9 (cola) | R | Y esa plata tenía que subir hasta las cajas reales, el tesoro del rey, e iba anotada en las cuentas de un libro. [PAUSA 1.0, era 0.8] · **cambio de Karma:** sin «Debajo, en cada provincia, mandaba un corregidor» ni «El corregidor cobraba el tributo»; la frase 9 entra desde «y esa plata» (falta medir que haya aire antes de «y») |
 | 10–13 | R | Así, la Corona ganaba dos veces: cobraba por los cargos y recibía el tributo en sus cajas. ¿Y el virrey, cómo recuperaba lo que pagó? Repartiendo puestos: el que quería uno le llevaba regalos. También cobraba comisiones y hacía negocios por su cuenta, aunque el rey ya empezaba a prohibirlos. [PAUSA 1.2] |
 | 27–28 | R | La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. ¿Y qué pasó con él? |
 | 29–32 | R | Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete. Y luego, el de virrey del Perú. |
@@ -57,20 +56,18 @@ y no por la mitad del reloj.
 | # | | Frase |
 |---|---|---|
 | 0 | R | Virreinato del Perú, mil seiscientos noventa y seis. |
-| N1 | **N** | **Ahí, hasta el cargo de virrey se compraba con plata.** |
-| 5 | R | Debajo, en cada provincia, mandaba un corregidor. |
-| 6 | R | Era la autoridad del rey en su provincia: hacía de juez, castigaba y podía desterrar. |
-| 7–8 | R | Y abajo de todo, cada indio varón adulto debía pagar un tributo. Era lo que el rey les exigía a los indios, el pueblo vencido en la conquista: de cuatro a nueve pesos al año. |
-| 9 | R | El corregidor cobraba el tributo, y esa plata tenía que subir hasta las cajas reales, el tesoro del rey, e iba anotada en las cuentas de un libro. [PAUSA 1.0] |
-| 14–16 | R | Y el cargo de corregidor también se vendía. Desde mil seiscientos setenta y ocho, la Corona lo vendía, sobre todo a criollos ricos, hijos de españoles nacidos en América. Y el que lo compraba también esperaba recuperar su plata, cobrando en su provincia. [PAUSA 1.0] |
+| N1 | **N** | **En una tierra donde el cargo de virrey se compraba, en cada provincia, un corregidor les exigía a los indios, el pueblo conquistado, de cuatro a nueve pesos al año: el tributo para el rey. Aunque no es de sorprender que este cargo también se comprara.** (texto de Karma, 2026-12-16, pulido solo en norma: «les», «de cuatro a nueve», «se comprara») |
+| 15–16 | R | Desde mil seiscientos setenta y ocho, la Corona lo vendía, sobre todo a criollos ricos, hijos de españoles nacidos en América. Y el que lo compraba también esperaba recuperar su plata, cobrando en su provincia. [PAUSA 1.0] |
+| 9 | R | El corregidor cobraba el tributo, y esa plata tenía que subir hasta las cajas reales, el tesoro del rey, e iba anotada en las cuentas de un libro. [PAUSA 0.8] · **propuesta, no de Karma:** la reponemos aquí porque el golpe habla de «declaraban ante las cajas reales» y del libro; sin ella esas dos palabras llegan sin explicar. Si Karma no la quiere, se quita sin tocar nada más. |
 | 17–19 | R | El corregidor cobraba incluso a los que la ley eximía, es decir, a los que no tenían que pagar. Eran los menores de dieciocho, los mayores de cincuenta y cinco, los que tenían una discapacidad y los caciques, jefes de su comunidad. Al que no podía pagar, se lo sacaban igual: con amenazas o por la fuerza. [PAUSA 1.0] |
 | 20–25 | R | A fines de la década de mil setecientos veinte, con el virrey Castelfuerte, un militar estricto, se volvió a contar a los indios. Ese recuento se llamaba revisita, y servía para saber cuántos tenían que pagar. Y la revisita descubrió el truco: con ayuda de caciques y curas, los corregidores llevaban dos cuentas para ganar más. En una anotaban a los indios que cobraban. En la otra, a los que declaraban ante las cajas reales. La segunda era más corta. |
 | 26 | R | **La diferencia se la quedaba el corregidor.** [SILENCIO 1.6] |
 | N2 | **N** | **Y aun así, la venta de cargos duró hasta mil ochocientos doce.** |
 
 - **Dos tomas nuevas, unos 7 s en total.**
-  - **N1, el gancho.** Le da a «Debajo» su arriba y a «también se vendía» su primero, así que las frases 5, 14 y 16 se reusan sin
-    tocarlas. Fuente: el cargo de virrey se pagaba a la Corona por «contrato privado» (Quiroz, p. 71).
+  - **N1, el gancho (texto de Karma).** Reemplaza N1 original y las frases 5, 6, 7, 8 y 14 de sh03. Hay que cotejar con
+    Quiroz el año (Karma escribió «1668»; la biblia da 1678, p. 70, y la voz reusada ya dice 1678) y la cifra (Karma escribió
+    «4 de 9»; la biblia da «de 4 a 9 pesos al año», p. 67).
   - **N2, el cierre.** La frase 27 de sh03 no sirve aquí porque termina en «el conde de Cañete», que la parte 2 no presenta. Lo
     nuevo es el «aun así»: la revisita destapó el truco y aun así se siguieron vendiendo cargos. Fuente: la venta «sería abolida
     solo en 1812» (Quiroz, p. 72).
