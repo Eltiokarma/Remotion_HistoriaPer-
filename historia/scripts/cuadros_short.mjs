@@ -1,5 +1,5 @@
 // Cuadros fijos de un short (composición registrada) en una lista de cuadros, empaquetando una sola vez.
-//   node scripts/cuadros_short.mjs short-ep1-S06 videos/shorts/ep1/muestra/cuadros 0,35,330 [--escala 1] [--reusar] [--png]
+//   node scripts/cuadros_short.mjs short-ep1-S06 videos/shorts/ep1/muestra/cuadros 0,35,330 [--escala 1] [--reusar] [--png] [--paquete out/.paquete-x]
 // Salen como cNNNN.jpg (o .png). Para revisar la composición sin renderizar el MP4 (CLAUDE §14).
 import { bundle } from '@remotion/bundler';
 import { openBrowser, renderStill, selectComposition } from '@remotion/renderer';
@@ -10,7 +10,7 @@ const arg = (n, d) => (process.argv.includes(n) ? process.argv[process.argv.inde
 const [id, carpeta, lista] = process.argv.slice(2);
 const escala = Number(arg('--escala', '1'));
 const png = process.argv.includes('--png');
-const paquete = path.resolve('out/.paquete-cuadros-short');
+const paquete = path.resolve(arg('--paquete', 'out/.paquete-cuadros-short'));
 fs.mkdirSync(carpeta, { recursive: true });
 let serveUrl = paquete;
 if (!process.argv.includes('--reusar') || !fs.existsSync(path.join(paquete, 'index.html'))) {
