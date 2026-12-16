@@ -100,7 +100,9 @@ que está escrito en pantalla) y «cambiemos el final, es muy súbito… como nu
 
   Elegida **N3_t3**: las pausas más largas (en «juicio» y «juez», donde cae el peso) y la caída más grave en «castigo» (cierra).
   Nadie la escuchó.
-- **Parte 2 nueva:** 103,116 s; −16,0 LUFS integrados (ebur128 sobre el MP3), LRA 4,3 LU; Scribe completo («¿Y los corregidores?…
+- **Pausa tras «en cada provincia,»:** +1,0 s (el mapa lleva ahora cinco ciudades rotuladas, pedido de Karma, y necesita tiempo para
+  reconocerlas). N1 se corta en el mínimo de energía entre «provincia,» y «un» (−68,6 dB, a 4,552 s del recorte).
+- **Parte 2 nueva:** 104,116 s; −16,0 LUFS integrados (ebur128 sobre el MP3), LRA 4,4 LU; Scribe completo («¿Y los corregidores?…
   se iban sin castigo.»), sin eventos de audio. `montaje.py solo2` rehace solo la parte 2 (la parte 1 no se tocó).
-  Mapa: v4[0–3,375] · silencio · N1 [3,80–20,06] · silencio · v4[78,357–147,381] → 20,272 · N2 [89,296–93,716] · silencio ·
-  N3 [94,656–103,116].
+  Mapa: v4[0–3,375] · silencio · N1 [3,80–8,352] · silencio 1,0 · N1 [9,352–21,06] · silencio · v4[78,357–147,381] → 21,272 ·
+  N2 [90,296–94,716] · silencio · N3 [95,656–104,116].

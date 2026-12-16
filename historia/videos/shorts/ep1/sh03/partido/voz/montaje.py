@@ -47,7 +47,11 @@ def armar(piezas,nombre):
     elif p[0]=='sil': y=silencio(p[1]); mapa.append(dict(tipo='sil',sal=[t,t+len(y)/SR],despues_de=p[2]))
     else:
       y={'N1':N1,'N2':N2,'N3':N3}[p[0]].copy(); ws={'N1':wsN1,'N2':wsN2,'N3':wsN3}[p[0]]; a0={'N1':aN1,'N2':aN2,'N3':aN3}[p[0]]
-      mapa.append(dict(tipo=p[0],sal=[t,t+len(y)/SR],palabras=[[w['text'],round(t+w['start']-a0,3),round(t+w['end']-a0,3)] for w in ws]))
+      # ('N1', desde, hasta): un trozo de la toma, en segundos desde el inicio del recorte (para abrir una pausa dentro)
+      i0,i1=(p[1],p[2]) if len(p)>1 else (0,len(y)/SR)
+      y=y[int(round(i0*SR)):int(round(i1*SR))]
+      ws=[w for w in ws if i0<=w['start']-a0<i1]
+      mapa.append(dict(tipo=p[0],sal=[t,t+len(y)/SR],toma=[i0,i0+len(y)/SR],palabras=[[w['text'],round(t+w['start']-a0-i0,3),round(t+w['end']-a0-i0,3)] for w in ws]))
     if len(y)>2*FADE:
       y[:FADE]*=np.linspace(0,1,FADE); y[-FADE:]*=np.linspace(1,0,FADE)
     out.append(y); t+=len(y)/SR
@@ -67,9 +71,16 @@ x1,m1=armar(P1,'p1')
 d1=c(3.30,3.80); d2=c(78.10,78.62); d3=c(46.2,46.62); d4=c(90.98,91.9); d5=c(91.0,91.95)
 print('d',d1,d2,d3,d4,d5)
 # pausa tras 1696: (d1-3.22)+lead N1 (0.06) -> objetivo 0.64
+# Ronda 1: 1,0 s más de pausa tras «en cada provincia,» (el mapa con cinco ciudades necesita tiempo para reconocerlas); el
+# corte, en el mínimo de energía de la toma entre «provincia,» y «un» (segundos desde el inicio del recorte de N1)
+def minN(y,a,b,win=0.01):
+  i0,i1=int(a*SR),int(b*SR); w=int(win*SR); seg=y[i0:i1]
+  e=[(seg[k:k+w]**2).mean() for k in range(0,len(seg)-w,w//4)]; k=int(np.argmin(e)); return round((i0+k*(w//4)+w//2)/SR,4), 10*np.log10(e[k]+1e-20)
+fin_prov=[w for w in wsN1 if w['text'].startswith('provincia')][0]['end']-aN1; ini_un=[w for w in wsN1 if w['text']=='un'][0]['start']-aN1
+n1p,eN=minN(N1,fin_prov+0.03,ini_un-0.03); print('N1 corte',n1p,'%.1f dB'%eN)
 # Ronda 1 de Karma (2026-12-16): fuera la frase 9 («El corregidor cobraba el tributo… un libro.», era 33,9–42,9 s): «provincia.»
 # sigue a «El corregidor cobraba incluso» con la pausa original de la V4 (90,925 → 92,005 s). Al final, tras N2, el cierre N3.
-P2=[('v4',0,d1),('sil',max(0,0.64-((d1-3.22)+(wsN1[0]['start']-aN1))),'1696.'),('N1',),('sil',max(0,0.66-(0.12+(78.685-d2))),'comprara.'),
+P2=[('v4',0,d1),('sil',max(0,0.64-((d1-3.22)+(wsN1[0]['start']-aN1))),'1696.'),('N1',0,n1p),('sil',1.0,'provincia,'),('N1',n1p,len(N1)/SR),('sil',max(0,0.66-(0.12+(78.685-d2))),'comprara.'),
     ('v4',d2,c6),('N2',),('sil',max(0,1.1-(0.12+(wsN3[0]['start']-aN3))),'1812.'),('N3',),('sil',0.0,'fin')]
 x2,m2=armar(P2,'p2')
 for x,m,n in [(x1,m1,'parte1'),(x2,m2,'parte2')][(1 if 'solo2' in sys.argv else 0):]:
