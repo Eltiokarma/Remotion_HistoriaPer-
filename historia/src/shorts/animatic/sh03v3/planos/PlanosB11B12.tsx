@@ -9,6 +9,7 @@
  * El borde de entrada (4499 → 4500): R1 es un primer plano del comerciante solo, sobre ocre plano, sin nada que continúe del
  * plano anterior, para cortar limpio desde lo que haya en 4499 (lo arma otro constructor).
  */
+import { createContext, useContext } from 'react';
 import { Audio, interpolate, Sequence, staticFile } from 'remotion';
 import { asienta, impacto, mix, tramo } from '../../../../direction/anim';
 import { DURACION_V4, v3DeV4s, v4DeV3 } from '../retiempo';
@@ -395,11 +396,17 @@ const LIBRO7_CERRADO = libro2(false);
 const aLibro7 = (x: number, y: number): Pt => ({ x: LIBRO7.x + LIBRO7.s * x, y: LIBRO7.y + LIBRO7.s * y });
 /** las rayas de más de COBRÓ (6.ª a 11.ª), en unidades del libro */
 const DEMAS = { x0: -92, x1: -36, y0: -124, y1: -36 };
+/**
+ * sh03 partido en dos (2026-12-16): en la parte 1 no se cuenta la historia del corregidor, así que el plano de «ningún robo» no
+ * puede señalar con el arco rojo al que sí cobró: queda el recuadro y sale el arco (`../partido/guiones.md`, parte 1 · Imagen).
+ */
+export const VarianteR7 = createContext<{ sinArco: boolean }>({ sinArco: false });
 const R7: React.FC<{ f: number }> = ({ f }) => {
+  const { sinArco } = useContext(VarianteR7);
   const kCamino = 0.68 * tramo(f, BR.gobernar, 14, 'pesado');
   const kAbre = tramo(f, BR.conoce, 8, 'natural');
   const kRecuadro = tramo(f, BR.robo, 14, 'solemne');
-  const kArco = tramo(f, BR.robo + 10, 12, 'ligero');
+  const kArco = sinArco ? 0 : tramo(f, BR.robo + 10, 12, 'ligero');
   const a = aLibro7(DEMAS.x0, DEMAS.y0), b = aLibro7(DEMAS.x1, DEMAS.y1);
   const rec = `M${a.x} ${a.y}H${b.x}V${b.y}H${a.x}Z`;
   // el arco rojo va de las rayas de más al pecho del que cobró (no a su mano, que ya está sobre el libro)
@@ -536,6 +543,7 @@ const CAMA_4 = v4DeV3(INICIO_B11B12);
 const TEMA_4 = v4DeV3(BR.pesos) - Math.round(15.42 * FPS);
 const FIN_VOZ_4 = v4DeV3(BR.finVoz);
 const FIN_4 = DURACION_V4;
+/** La música del tramo (cama y tema); el efecto va en `EfectosB11B12`. */
 export const SonidoB11B12: React.FC = () => (
   <>
     {/* auditoría de sonido V4 (2026-12-12): la cama se iba en TEMA_4+6…+60 y el tema abre callado (−18 LUFS sus primeros 3 s, −13
@@ -549,7 +557,10 @@ export const SonidoB11B12: React.FC = () => (
       <Audio src={staticFile(TEMA)}
         volume={(f) => db(interpolate(f + TEMA_4, [TEMA_4, TEMA_4 + 24, FIN_VOZ_4, FIN_VOZ_4 + 12, FIN_4 - 12, FIN_4], [-40, -24, -24, -15, -15, -60], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }))} />
     </Sequence>
-    <Sfx nombre="higgsfield/33-hoja-a" en={(BR.titulo + CAE_TIT) / FPS} fps={FPS} volumen={0.16} dura={0.8} />
   </>
+);
+/** El único efecto del tramo, aparte de la música (partido en dos, 2026-12-16: las partes ponen su propia música). */
+export const EfectosB11B12: React.FC = () => (
+  <Sfx nombre="higgsfield/33-hoja-a" en={(BR.titulo + CAE_TIT) / FPS} fps={FPS} volumen={0.16} dura={0.8} />
 );
 

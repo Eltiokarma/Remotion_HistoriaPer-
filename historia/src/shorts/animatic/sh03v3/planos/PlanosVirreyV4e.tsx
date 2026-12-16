@@ -22,7 +22,7 @@
 import { Sequence } from 'remotion';
 import { asienta, clamp, impacto, mix, tramo } from '../../../../direction/anim';
 import { azar, semillaDe } from '../../../../direction/azar';
-import { Sfx as SfxBase } from '../../../../components/audio/Sfx';
+import { SfxEnV4 as SfxBase } from '../SfxV4'; // en segundos V4e; en las partes, llevado a su salida
 import { fuente } from '../../../../estilo/fuentes';
 import { TINTA } from '../../../tinta/estilo';
 import { FONDO3 } from '../Lima';

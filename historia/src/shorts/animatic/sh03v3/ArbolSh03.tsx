@@ -7,7 +7,7 @@ import { PlanosB1B2, SonidoB1B2 } from './planos/PlanosB1B2';
 import { FIN_B2, FIN_B4, FIN_PLANOS } from './planos/tiempos';
 import { PlanosB3B4, SonidoB3B4 } from './planos/PlanosB3B4';
 import { PlanosB5B6, SonidoB5B6 } from './planos/PlanosB5B6';
-import { INICIO_B11B12, PlanosB11B12, SonidoB11B12 } from './planos/PlanosB11B12'; // B11B12
+import { EfectosB11B12, INICIO_B11B12, PlanosB11B12, SonidoB11B12 } from './planos/PlanosB11B12'; // B11B12
 import { FIN_B9B10, INICIO_B9B10, PlanosB9B10, SonidoB9B10 } from './planos/PlanosB9B10'; // B9B10
 import { B7B8, PlanosB7B8, SonidoB7B8 } from './planos/PlanosB7B8'; // B7B8
 import { fuente } from '../../../estilo/fuentes';
@@ -544,9 +544,12 @@ const MusicaHueco: React.FC = () => {
   );
 };
 
-export const ArbolSh03: React.FC = () => {
+/**
+ * Lo visual de sh03 en un cuadro de la voz V4e (`f4`, puede ser fraccionario). Partido en dos (2026-12-16): las partes
+ * (`partido/ParteSh03.tsx`) dibujan esto con su propio mapa de tiempos; `ArbolSh03` lo dibuja en el cuadro de la composición.
+ */
+export const ImagenSh03: React.FC<{ f4: number }> = ({ f4 }) => {
   // V4: TODO lo visual se dibuja en el cuadro V3 que corresponde a este cuadro de la voz V4 (retiempo.ts)
-  const f4 = useCurrentFrame();
   const frame = v3DeV4(f4);
   // V4e: de «Así» a «Y el cargo» el texto no tiene cuadros V3; se dibujan los planos del virrey en segundos de la voz V4
   const virrey = enVirrey(f4);
@@ -583,7 +586,7 @@ export const ArbolSh03: React.FC = () => {
     </g>
   );
   return (
-    <AbsoluteFill style={{ backgroundColor: TINTA.papel }}>
+    <>
       {/* el papel y su grano, fijos en pantalla: la cámara no los mueve */}
       <Img src={textura.papel} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: 0.16, mixBlendMode: 'multiply' }} />
       <svg width={width} height={height} viewBox={`0 0 ${W} ${H}`} style={{ position: 'absolute', inset: 0 }}>
@@ -631,26 +634,43 @@ export const ArbolSh03: React.FC = () => {
       </svg>
       {/* el grano, encima de todo y fijo */}
       <Img src={textura.grano(0)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: 0.05, mixBlendMode: 'multiply', pointerEvents: 'none' }} />
+    </>
+  );
+};
+
+/** Los efectos de sh03 (sin voz ni música), en segundos V4e: `SfxV4` los lleva a la salida de cada parte si hay un `MapaSonidoSh03`. */
+export const EfectosSh03: React.FC = () => (
+  <>
+    {/* A3 · tic del disco · A7 · bolsa sorda en «pesos» · B4–B5 · una chinche por ficha */}
+    <Sfx nombre="tic" en={B.disco / FPS} fps={FPS} volumen={0.11} />
+    {/* v3e · 0–30 s: golpe del precio, bolsa solo cuando se mueve llena, monedas, chinches (planos/PlanosB1B2.tsx) */}
+    <SonidoB1B2 />
+    {/* v3e · 30–60 s: sello, monedas en la mano, pluma (planos/PlanosB3B4.tsx) */}
+    <SonidoB3B4 />
+    {/* V4e · 55,7–75,4 s V4: monedas en «cajas», saco, hoja del cargo, fardos, hoja de la cédula (planos/PlanosVirreyV4e.tsx) */}
+    <SonidoVirreyV4e />
+    {/* B7B8 · 90–120 s: tic de la regla, hojas del padrón, pluma, tapa del libro (planos/PlanosB7B8.tsx) */}
+    <SonidoB7B8 />
+    {/* B9B10 · 120–150 s: pluma, sello, roce del rojo, tic, bolsa, chinche (planos/PlanosB9B10.tsx) */}
+    <SonidoB9B10 />
+    {/* v3e · 60–90 s: la etiqueta en la vara, la bolsa que se vacía, monedas en las pausas (planos/PlanosB5B6.tsx) */}
+    <SonidoB5B6 />
+    <EfectosB11B12 />
+  </>
+);
+
+export const ArbolSh03: React.FC = () => {
+  const f4 = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ backgroundColor: TINTA.papel }}>
+      <ImagenSh03 f4={f4} />
       {/* +0,5 dB: la copia a 80 kb/s mide −16,5 LUFS (la segunda codificación baja 0,5 dB; medido con ebur128): vuelve a −16 */}
       <Audio src={staticFile(VOZ)} volume={VOZ_GANANCIA} />
       <Audio src={staticFile(MUSICA)} trimBefore={MUSICA_DESDE} volume={nivelMusica} />
       <MusicaHueco />
-      {/* A3 · tic del disco · A7 · bolsa sorda en «pesos» · B4–B5 · una chinche por ficha */}
-      <Sfx nombre="tic" en={B.disco / FPS} fps={FPS} volumen={0.11} />
-      {/* v3e · 0–30 s: golpe del precio, bolsa solo cuando se mueve llena, monedas, chinches (planos/PlanosB1B2.tsx) */}
-      <SonidoB1B2 />
-      {/* v3e · 30–60 s: sello, monedas en la mano, pluma (planos/PlanosB3B4.tsx) */}
-      <SonidoB3B4 />
-      {/* V4e · 55,7–75,4 s V4: monedas en «cajas», saco, hoja del cargo, fardos, hoja de la cédula (planos/PlanosVirreyV4e.tsx) */}
-      <SonidoVirreyV4e />
-      {/* B7B8 · 90–120 s: tic de la regla, hojas del padrón, pluma, tapa del libro (planos/PlanosB7B8.tsx) */}
-      <SonidoB7B8 />
-      {/* B9B10 · 120–150 s: pluma, sello, roce del rojo, tic, bolsa, chinche (planos/PlanosB9B10.tsx) */}
-      <SonidoB9B10 />
-      {/* v3e · 60–90 s: la etiqueta en la vara, la bolsa que se vacía, monedas en las pausas (planos/PlanosB5B6.tsx) */}
-      <SonidoB5B6 />
       {/* B11B12 · 150–179,3 s: cama y tema del canal propios, el papel del título (planos/PlanosB11B12.tsx) */}
       <SonidoB11B12 />
+      <EfectosSh03 />
     </AbsoluteFill>
   );
 };

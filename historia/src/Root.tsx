@@ -19,6 +19,7 @@ import { ANIMATICS } from './shorts/animatic/registro';
 import { duracionAnimatic } from './shorts/animatic/tipos';
 import { ArbolSh03 } from './shorts/animatic/sh03v3/ArbolSh03';
 import { DURACION_V4 as DURACION_SH03V4 } from './shorts/animatic/sh03v3/retiempo';
+import { DURACION_PARTE, ParteSh03 } from './shorts/animatic/sh03v3/partido/ParteSh03';
 import { DURACION_SH10_PROPUESTAS, Sh10Propuestas } from './shorts/animatic/sh10/Sh10Propuestas';
 
 /** Valida el JSON, mide la voz de cada escena y calcula la duración total. */
@@ -71,6 +72,9 @@ export const RemotionRoot: React.FC = () => (
       ))}
       {/* animatic de sh03: el árbol de tinta de la V3 (v3/plan_animacion_v3.md) llevado a la voz V4 (v4/reajuste_v4.md): 176,144 s */}
       <Composition id="animatic-sh03-v3" component={ArbolSh03} durationInFrames={DURACION_SH03V4} fps={30} width={540} height={960} />
+      {/* sh03 partido en dos (Karma, 2026-12-16): videos/shorts/ep1/sh03/partido/guiones.md */}
+      <Composition id="sh03-parte1" component={ParteSh03} defaultProps={{ parte: 1 as const }} durationInFrames={DURACION_PARTE[1]} fps={30} width={540} height={960} />
+      <Composition id="sh03-parte2" component={ParteSh03} defaultProps={{ parte: 2 as const }} durationInFrames={DURACION_PARTE[2]} fps={30} width={540} height={960} />
       {/* sh10 · imágenes propuestas (cuadros fijos, una lámina cada 10 cuadros): videos/shorts/ep1/sh10/v2/propuestas/README.md */}
       <Composition id="sh10-propuestas" component={Sh10Propuestas} defaultProps={{ lamina: '', rejilla: false }} durationInFrames={DURACION_SH10_PROPUESTAS} fps={30} width={540} height={960} />
       {/* hoja de estilo de tinta de la serie (Vuelta S): videos/shorts/ep1/S/README.md */}
