@@ -1,0 +1,86 @@
+# sh03 partido en dos · armado y render (2026-12-16)
+
+Pedido de Karma: «Arma los video… no se va a cambiar el propósito de lo que se dice». Guiones: `guiones.md` (con el cotejo con
+Quiroz). Voz: `voz/README.md`.
+
+## Cómo está hecho
+
+Ninguna imagen nueva: cada parte es un **montaje de trozos de la V4e** aprobada. El código está en
+`historia/src/shorts/animatic/sh03v3/partido/`:
+
+- `tramos.ts` dice, para cada segundo de la parte, qué segundo de la V4e se dibuja. Un tramo empieza con un corte duro; dentro, la
+  imagen sigue sus anclas (palabra de la parte ↔ palabra de la V4e) y se sostiene en `hasta`, para que en las pausas no asome el
+  plano siguiente de la V4e.
+- `ParteSh03.tsx` dibuja `ImagenSh03` (lo visual de `ArbolSh03`, separado de su sonido) en ese segundo, pone la voz de la parte, su
+  música, y los efectos de la V4e llevados a la parte (`MapaSonidoSh03` en `SfxV4.tsx`: un efecto suena si su momento se ve a
+  velocidad casi real y cabe entero antes del corte; si no, no suena).
+- Composiciones `sh03-parte1` (3144 cuadros) y `sh03-parte2` (3154), 540 × 960, en `src/Root.tsx`. La V4e (`animatic-sh03-v3`)
+  queda igual: solo se separó su imagen de su sonido. Único cambio audible en la V4e: los cinco efectos del virrey pasan por el `Sfx`
+  de sh03, cuyo fundido de salida llega a 0 un cuadro antes (el arreglo del clic de la auditoría del 12-12).
+
+## Parte 1 · «El virrey que pagó 250 000 pesos» (104,81 s)
+
+| Segundos | Voz | Imagen (plano de la V4e) |
+|---|---|---|
+| 0–23,3 | «Virreinato…» hasta «…rey de España.» | P0–P8 tal cual; P8 se sostiene en la pausa |
+| 24,1–28,8 | «Y abajo de todo, cada indio varón adulto…» | Q4, la fila de tributarios; se sostiene en la pausa |
+| 28,8–55,6 | «y esa plata…» hasta «…prohibirlos.» | Q10–Q12 (sin Q9, el corregidor que cobra) y los planos del virrey de la V4e |
+| 55,6–89,5 | «La venta de cargos…» hasta «…al Perú.» | T5 en adelante, tal cual; R5 (el barco) se estira a 0,56 sobre el silencio nuevo |
+| 89,5–104,8 | «¿Era corrupto?…» hasta «…pesos.» | R6–R10; **en R7 («ningún robo») sale el arco rojo y queda el recuadro** (guion) |
+
+Música: aprender-a-medir (bajo, presente en los respiros de «abajo» y «España») → sillón vacío (Suno) en la pausa tras
+«prohibirlos» → la cama s06-puente → **se retira desde «Pero nunca se sentó» y calla con «al Perú»** → 1,6 s de silencio → el tema
+del canal entra con «¿Era corrupto?» y su último ataque cae en «pesos».
+
+## Parte 2 · «Las dos cuentas del corregidor» (105,13 s)
+
+| Segundos | Voz | Imagen |
+|---|---|---|
+| 0–3,9 | «Virreinato del Perú, 1696.» | P0, el mapa |
+| 3,9–7,0 | N1: «En una tierra donde el cargo de virrey se compraba,» | P3: el sillón con «250 000 pesos ≈ US$ 9 millones*»; el rótulo «virrey» entra con «virrey» |
+| 7,0–8,4 | «en cada provincia,» | P10, los corregimientos |
+| 8,4–9,1 | «un corregidor» | P11, con su rótulo |
+| 9,1–16,9 | «les exigía a los indios, el pueblo conquistado, de cuatro a nueve pesos al año: el tributo para el rey.» | Q5–Q8 anclados palabra por palabra (la V4e decía casi lo mismo); «4 a 9 pesos al año» en pantalla |
+| 16,9–20,3 | «Aunque no es de sorprender que este cargo también se comprara.» | R1 de B5B6: la etiqueta del cargo cae sobre la vara en «comprara» |
+| 20,3–33,9 | «Desde 1678…» hasta «…en su provincia.» | B5B6 tal cual (la etiqueta «en venta desde 1678») |
+| 33,9–42,9 | frase 9, repuesta: «El corregidor cobraba el tributo… un libro.» | Q9–Q12 |
+| 42,9–98,3 | «El corregidor cobraba incluso…» hasta el golpe y su silencio | B5B6 R9 → T4 tal cual; el golpe con su arco rojo |
+| 98,3–99,5 | N2: «Y aun así,» | el golpe, quieto |
+| 99,5–105,1 | «la venta de cargos duró hasta 1812.» | T5: la línea 1696 → 1812, anclada a «mil ochocientos doce» |
+
+Música: aprender-a-medir (bajo; presente en el respiro tras «provincia») → sh03-dos-cuentas (Suno) con el mismo relevo y la misma
+alineación con la voz que en la V4e, que adelgaza hasta el golpe → **silencio del golpe** → el tema del canal entra con «Y aun así» y
+su último ataque cae en «doce».
+
+**Cambio respecto del guion:** el guion ponía N2 «sobre el libro de las dos cuentas, quieto». Va sobre el golpe quieto solo en «Y aun
+así»; con «la venta de cargos» corta a la línea 1696 → 1812 de la V4e, porque el año es un dato clave que tiene que estar en
+pantalla cuando se dice (`historia/CLAUDE.md` §5) y ocho segundos de la misma imagen quieta rompen el cambio cada 3 s.
+
+## Mediciones (MP4 renderizados en el contenedor, 540 × 960)
+
+| | Parte 1 | Parte 2 |
+|---|---|---|
+| Composición | `sh03-parte1` | `sh03-parte2` |
+| Archivo (en `historia/out/sh03-partido/`, fuera de git) | `sh03_parte1.mp4` | `sh03_parte2.mp4` |
+| Duración (ffprobe) | 104,81 s (3144 cuadros) | 105,15 s (3154 cuadros) |
+| Sonoridad integrada (ebur128) | −15,9 LUFS | −16,0 LUFS |
+| LRA | 3,7 LU | 4,0 LU |
+| Pico | −3,8 dBFS | −4,5 dBFS |
+| Tramos bajo −50 dB de 0,4 s o más | uno: 87,76–89,37 s (el silencio tras «al Perú») | uno: 96,79–98,33 s (el silencio del golpe) |
+| Render | no se midió el inicio | 300 s de pared (del fin de la parte 1 al fin de la parte 2, con el empaquetado) |
+
+- **Cortes de plano** (`select=gt(scene,0.25)`): caen donde los pone `tramos.ts`; ningún plano de 1 a 3 cuadros entre dos cortes
+  (no hay destellos del plano siguiente de la V4e). El plano más corto del gancho de la parte 2 es «un corregidor» (0,73 s).
+- **Cuadros revisados** a 270 × 480 en los cortes y en los planos nuevos (hojas en el scratchpad de la sesión): todo lo que se ve es de
+  la V4e; en R7 de la parte 1 no está el arco.
+- **No medido:** la música bajo la voz en dB (los niveles son los de la V4e: −20,6 dB la temporal, −22 dB las de Suno, −24 dB el tema
+  bajo la voz), si los cruces de música caen en pulso, y cómo suenan los empalmes. **Nadie lo escuchó.**
+
+## Lo que queda para Karma
+
+1. **La frase 9 en la parte 2** («El corregidor cobraba el tributo, y esa plata…»): es la propuesta nuestra del guion, y Karma no dijo
+   nada de ella. Está puesta. Si no la quiere, se quita sin tocar lo demás (−9 s).
+2. **El corregidor sin presentar en la parte 1.** En Q4 («Y abajo de todo…») se ve arriba, chico y sin rótulo, la figura negra del
+   corregidor (el plano de la V4e tenía la pirámide), y en R7 («ningún robo») queda el recuadro rojo sobre su libro (lo pedía el guion).
+   La parte 1 ya no lo nombra. Si molesta, la salida es dibujar esos dos planos sin él.
+3. **N1 va rápido:** unas 6,3 sílabas por segundo en las tres tomas (la referencia es 5,8). Si se oye apurado, se regenera con `[slow]`.

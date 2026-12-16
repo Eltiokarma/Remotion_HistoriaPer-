@@ -1,5 +1,9 @@
 # Retomar: sh03 partido en dos (2026-12-16)
 
+> **Actualizado el 2026-12-16 (Claude Code):** los pasos 1 y 3 a 7 de «Falta» están hechos. Cotejo en `guiones.md`; voz en `voz/`;
+> armado, render y lo que queda para Karma en `armado.md`. El paso 2 (la frase 9 en la parte 2) quedó puesto y es una de las
+> preguntas para Karma.
+
 Karma pidió partir sh03 (Ep. 1, «El sillón de 250 000 pesos», V4e de 3:16, aprobada el 2026-12-13) en dos TikToks que se
 sostengan solos. El trabajo sigue en una sesión de Claude Code.
 
