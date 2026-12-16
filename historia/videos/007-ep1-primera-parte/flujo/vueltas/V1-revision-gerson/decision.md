@@ -23,3 +23,15 @@ historia, ritmo.
 | F15 | R18 | Lo que pedían, en serio: abolir los repartos, prohibir negocios a los corregidores, castigos estrictos y pagar a los indios como trabajadores libres en vez de la mita; Quiroz lo llama un «cambio sistémico de reglas» (p. 70). Lo de los curas, solo si se coteja con una edición moderna; si no, fuera. |
 | F16 | R19 costura | La costura no repite el informe. Propuesta: «Ocho años después, el rey nombró a uno de esos marinos gobernador de Huancavelica, la mina de mercurio. Ahora le tocaba corregir a él.» |
 | F17 | Duración | ≤ 20 min con pausas (G17). Lo nuevo se paga cortando: la feria de 1708, *L'Eclair*, Julca Guamán, los dos virreyes (solo el del Perú), parte de Castelfuerte, lo que no sirva a la pregunta. Lista de cortes declarada. |
+
+## Pasada sobre v4 → v5 (2026-12-16)
+
+Lee `cotejo_v4_2026-12-16.md` (4 bloqueos) y `fe_escribano_v4_2026-12-16.md` (2 Altas, 33 Medias).
+
+| # | Decisión |
+|---|---|
+| G1 | Los 4 bloqueos del cotejo: Laicacota en orden (el rey muere en 1665 antes que Santisteban en 1666); «con uno u otro bando»; el cepo de Guamán Poma con don Cristóbal de León y «desterrallo a las galeras o ahorcallo»; sale «no hay prueba de que el rey la leyera» (queda Quiroz: ignorada y archivada; hoy en Copenhague). Correcciones menores: «quemó en persona a treinta acusados, quince de ellos vivos»; «de catorce a dieciséis»; «la venta de cargos» en lugar de «al rey que vendía cargos»; el riesgo del regreso dicho como Quiroz («disminuir el riesgo de perder»). |
+| G2 | Las 2 Altas del Escribano (s06): el Consejo **dejó de lado** la venta de cargos; Laicacota con cada persona presentada antes de actuar (Salcedo, Peredo, de quién es el parecer) y sin «andaluces criollos» ambiguo: se dice como lo diga Quiroz p. 104. |
+| G3 | Las Medias del Escribano con sus «después», con prioridad a lo que Gerson marcó: Mancera (por qué los sueldos a criados son corrupción, el puente a la mina, quién se opuso a Vasconcelos y por qué, cierre concreto, solo con lo que diga Q pp. 80–81); Villar (qué es excomulgar, causa antes del efecto, sin «Entonces» falso); Utrecht en orden (1713 antes del cierre de Ladrón de Guevara en 1716) y «cuatro mil ochocientos esclavos al año»; Quito (por qué importaba el «usía»), el peligro del regreso era la captura enemiga; «Jorge Juan y Ulloa» siempre así; «Entonces» de cierre ≤ 3. |
+| G4 | Las sospechas del Escribano se resuelven abriendo la página; lo que no esté en la fuente no se dice. |
+| G5 | Tope: ≤ 20 min con pausas (≤ 2850 palabras). |
