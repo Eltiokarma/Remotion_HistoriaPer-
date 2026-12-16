@@ -79,6 +79,19 @@ y no por la mitad del reloj.
   «Debajo» entra el corregidor de sh03, y desde ahí todo es de sh03, con su golpe y su silencio. N2 va sobre el libro de las dos
   cuentas, quieto, y el bucle vuelve al mapa.
 
+## Cotejo con Quiroz (2013), antes de grabar N1 (2026-12-16)
+
+Leído en `historia/bibliografia/quiroz-2013-texto/Parte_01_PDF_001-103.md` (páginas impresas).
+
+| Dato | Texto de Karma | Quiroz | Qué se hace |
+|---|---|---|---|
+| Año de la venta del corregimiento | «Desde 1668…» | «La venta de cargos se extendió para incluir al de corregidor en **1678**» (p. 70) | Se queda **1678**. No toca N1: el año lo dice la frase 15, que se reusa tal cual y ya dice «mil seiscientos setenta y ocho». Quiroz no trae 1668 en ninguna página de este tema; en la biblia, 1668 es el año del título de conde de Cañete (dato de TEMPUS, marcado [VERIFICAR] contra 1688), no el del corregimiento. |
+| El tributo | «4 de 9 pesos al año» | «Los indios varones adultos debían pagar un tributo anual de entre cuatro y nueve pesos» (p. 67) | «de cuatro a nueve pesos al año», como ya estaba. Es un rango, no una fracción. |
+| A quién | «a los indios» | «los indios varones adultos» (p. 67) | Se deja el texto de Karma. Lo que se pierde es precisión, no verdad: la frase 18 (los exentos, menores de 18 y mayores de 55) ya lo acota. Se le avisa a Karma. |
+| El fin de la venta (N2) | — | «sería abolida solo en 1812» (p. 72) | Como en el guion. |
+
+**La fuente no cambia nada del texto de N1.** El único dato de Karma que no coincide (1668) cae en la voz reusada, que ya dice 1678.
+
 ## Duración
 
 Estimada con los tiempos de la voz V4e, más 1 s por cada toma nueva y 2,5 s de cola de música. Se mide al montar.
