@@ -34,43 +34,53 @@ export const PARTE1: readonly Tramo[] = [
 export const DURACION_PARTE1_S = 104.8;
 
 /**
- * PARTE 2 · «Las dos cuentas del corregidor» (voz 102,766 s). N1 (3,80–20,06 s) no tiene imagen propia en la V4e: se arma con los
- * planos de la V4e que dicen lo mismo, cortados en sus palabras (planos cercanos con cortes duros, como sh03):
+ * PARTE 2 · «Las dos cuentas del corregidor» (voz 104,116 s, ronda 1 de Karma del 2026-12-16). N1 (3,80–21,06 s) no tiene imagen propia
+ * en la V4e: se arma con los planos de la V4e que dicen lo mismo, cortados en sus palabras (planos cercanos con cortes duros, como sh03):
  *   «En una tierra donde el cargo de virrey se compraba» → P3, el sillón con su precio y el rótulo «virrey»
- *   «en cada provincia» → P10, los corregimientos;  «un corregidor» → P11, con su rótulo
+ *   «en cada provincia» + 1,0 s de pausa → P10, los corregimientos, con cinco ciudades rotuladas (variante `ciudades`)
+ *   «un corregidor» → P11, con su rótulo
  *   «les exigía a los indios, el pueblo conquistado, de cuatro a nueve pesos al año: el tributo para el rey» → Q5–Q8 (la V4e decía
  *     casi lo mismo: «Era lo que el rey les exigía a los indios, el pueblo vencido en la conquista: de cuatro a nueve pesos al año»)
  *   «Aunque no es de sorprender que este cargo también se comprara» → R1 de B5B6: la etiqueta cae sobre la vara en «comprara»,
- *     como caía en «vendía»; desde ahí la V4e sigue tal cual con «Desde 1678».
+ *     como caía en «vendía»; desde ahí la V4e sigue tal cual con «Desde 1678» y, sin la frase 9 (Karma: «Quitar 0.33 al 0.42»), sigue
+ *     de corrido hasta R9 («El corregidor cobraba incluso…»), como en la V4e.
+ * R10 (la chuspa que se amarra, «No se entiende el 48s») no se dibuja: R9 se sostiene en «es decir, a los que no tenían que pagar» con
+ * el rótulo «exentos por ley» (variante `exentos`) y corta a R11 en «Eran».
+ * El final (N3, «¿Y los corregidores?… sin castigo.») es un plano propio de la parte: `FinalSh03.tsx`, encima de todo desde 95,656 s.
  */
 export const PARTE2: readonly Tramo[] = [
   { que: 'P0 · el mapa del virreinato; se sostiene en la pausa tras «1696»', anclas: [[0, 0]], hasta: 3.06 },
   { que: 'P3 · el sillón con su precio; el rótulo «virrey» entra con «virrey»', anclas: [[3.86, 8.999], [5.3, 8.999], [6.96, 10.66]], hasta: 11.49 },
-  { que: 'P10 · los corregimientos, desde «provincia»', anclas: [[6.96, 25.2]], hasta: 26.97 },
-  { que: 'P11 · el corregidor y su rótulo', anclas: [[8.4, 26.99]], hasta: 29.04 },
+  {
+    que: 'P10 · los corregimientos, desde «en»: el pulso a media carrera, la cámara a ×1,5 de velocidad y las cinco ciudades de a una; se sostiene en la pausa',
+    anclas: [[6.96, 24.6], [8.2, 26.45]],
+    hasta: 26.97,
+  },
+  { que: 'P11 · el corregidor y su rótulo', anclas: [[9.4, 26.99]], hasta: 29.04 },
   {
     que: 'Q5–Q8 · el tributario, su cara, la fila y los 4 a 9 pesos, palabra por palabra',
     anclas: [
-      [9.12, 40.167], [9.3, 40.347], [10.14, 41.147], [10.82, 41.827], [11.26, 42.327], [12.36, 44.067], [12.58, 44.267],
-      [13.26, 44.967], [14.16, 45.887], [14.4, 46.147], [16.84, 46.63],
+      [10.12, 40.167], [10.3, 40.347], [11.14, 41.147], [11.82, 41.827], [12.26, 42.327], [13.36, 44.067], [13.58, 44.267],
+      [14.26, 44.967], [15.16, 45.887], [15.4, 46.147], [17.84, 46.63],
     ],
     hasta: 46.64,
   },
   {
-    que: 'R1 de B5B6 · la etiqueta del cargo; luego la V4e tal cual («Desde 1678…» hasta «provincia»)',
-    anclas: [[16.86, 75.43], [19.48, 77.585], [19.94, 78.025], [20.272, 78.357]],
-    hasta: 91.95,
+    que: 'R1 de B5B6 · la etiqueta del cargo; luego la V4e tal cual («Desde 1678…», «provincia», R9 «El corregidor cobraba incluso…»); R9 se sostiene con «exentos por ley»',
+    anclas: [[17.86, 75.43], [20.48, 77.585], [20.94, 78.025], [21.272, 78.357]],
+    hasta: 95.27,
   },
-  { que: 'Q9–Q12 · frase 9 repuesta: «El corregidor cobraba el tributo… un libro»', anclas: [[33.865, 46.656]], hasta: 55.6 },
-  { que: 'R9 de B5B6 en adelante · los exentos, la fuerza, la revisita, las dos cuentas y el golpe (T4), quieto en el silencio y en «Y aun así»', anclas: [[42.894, 91.96]], hasta: 147.5 },
+  { que: 'R11 en adelante · los exentos, la fuerza, la revisita, las dos cuentas y el golpe (T4), quieto en el silencio y en «Y aun así»', anclas: [[41.215, 98.3]], hasta: 147.5 },
   {
     que: 'T5 · la línea del tiempo hasta 1812, con «la venta de cargos duró hasta mil ochocientos doce»',
-    anclas: [[99.495, 147.558], [101.235, 149.238], [102.635, 150.438]],
+    anclas: [[91.476, 147.558], [93.216, 149.238], [94.616, 150.438]],
     hasta: 150.93,
   },
 ];
-/** voz 102,766 s; «1812.» termina en 102,635 s; cola de 2,5 s */
-export const DURACION_PARTE2_S = 105.135;
+/** voz 104,116 s; «castigo.» termina en ~103,95 s; cola de 3,0 s con el sello quieto y el tema que cierra (final triste, Karma) */
+export const DURACION_PARTE2_S = 107.0;
+/** «es decir» (R9 sostenido): entra el rótulo «exentos por ley» */
+export const EXENTOS_P2_S = 38.25;
 
 const inicio = (t: Tramo) => t.anclas[0][0];
 
