@@ -112,3 +112,22 @@ de 4 cuadros. Render: 305 s de pared en el contenedor. **Nadie lo escuchó.**
 
 La V4e (`animatic-sh03-v3`) y la parte 1 no cambian: todo va por `src/shorts/animatic/sh03v3/variante.ts` y solo la parte 2 lo
 enciende. Las reglas que salieron de esta ronda están en `historia/videos/shorts/FLUJO_SHORTS.md` (19–23).
+
+## Ronda 2 de Karma sobre la parte 2 (2026-12-16)
+
+| Pedido | Qué se hizo |
+|---|---|
+| Vacío entre 8 y 9,5 s | Fuera la pausa de 1 s tras «en cada provincia» (voz idéntica bit a bit a la de la ronda 1 sin pausa) y todo re-anclado: −1,0 s |
+| Unir el corregidor y los corregimientos | `MapaCorregidor.tsx` (6,96–9,12 s): el mapa arriba (70 %) con las cinco ciudades y casi todos los corregimientos (zoom 2,35); el corregidor abajo (30 %), cortado a media sotana, sube con «un» y se rotula «corregidor» |
+| Color en los objetos (teoría del color) | Matiz leve y oscuro, lejos del ocre: cuero `#8E6A46` (látigo, vara, tapas), tejido `#3F6A72` (chuspa), tela `#5F7A52` (bolsa), plata `#7A8A94` (monedas, pomo). Pendiente: la moneda de B1B2 sigue en luz |
+| Negritas (tipografía) | La máquina (Special Elite) no tiene negrita: la línea 1 de los rótulos y las cifras clave («1678», «250 000») van en Plex Mono 600 |
+| Fondos con más detalle, sin exagerar | Salón, plaza y altiplano redibujados (sillares, cornisa, cerros en capas, pasto); las paredes lisas pasan a `MuroMesa`/`Liso` con textura |
+| Sombras | Sombra de contacto bajo objetos y de pie bajo las figuras enteras, y bajo el sitial |
+| Efectos de sonido (Audiovisión 1 y 2) | `SonidoParte2.tsx`: destello en «virrey», piedritas en el pulso del mapa, un tic por ciudad, carpeta al subir el corregidor, clics de madera en las etiquetas, roce de tela en la bolsa; viento de puna y murmullo en el juicio. **Sin látigo**: la V4e decidió no sonorizar la violencia. FAL no tiene credencial en la sesión y la clave de ElevenLabs no tiene permiso de `sound_generation` (401): todo sale de la biblioteca |
+| (visto en la hoja) | La fuente del final iba en tinta sobre la sotana negra y no se leía: ahora va sobre una placa de papel |
+
+Todo lo visual va detrás de la variante `pulido`, que solo enciende la parte 2: la V4e sale idéntica al píxel (8 cuadros
+comparados) y la parte 1 no cambia.
+
+**Medido sobre el MP4 (540 × 960):** 106,005 s; −16,0 LUFS integrados, LRA 4,6 LU, pico −4,4 dBFS; tramos bajo −45 dB de 0,8 s
+o más: el silencio del golpe (87,76–89,31 s) y el fundido final (104,96–106,0 s). Render: 307 s de pared. **Nadie lo escuchó.**
