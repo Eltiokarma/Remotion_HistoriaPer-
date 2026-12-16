@@ -35,3 +35,9 @@ Lee `cotejo_v4_2026-12-16.md` (4 bloqueos) y `fe_escribano_v4_2026-12-16.md` (2 
 | G3 | Las Medias del Escribano con sus «después», con prioridad a lo que Gerson marcó: Mancera (por qué los sueldos a criados son corrupción, el puente a la mina, quién se opuso a Vasconcelos y por qué, cierre concreto, solo con lo que diga Q pp. 80–81); Villar (qué es excomulgar, causa antes del efecto, sin «Entonces» falso); Utrecht en orden (1713 antes del cierre de Ladrón de Guevara en 1716) y «cuatro mil ochocientos esclavos al año»; Quito (por qué importaba el «usía»), el peligro del regreso era la captura enemiga; «Jorge Juan y Ulloa» siempre así; «Entonces» de cierre ≤ 3. |
 | G4 | Las sospechas del Escribano se resuelven abriendo la página; lo que no esté en la fuente no se dice. |
 | G5 | Tope: ≤ 20 min con pausas (≤ 2850 palabras). |
+
+## Dirección sobre v5 (2026-12-16)
+
+- **Repuesto (R18):** «También pedían pagar a los indios como trabajadores libres, en vez de forzarlos a la mita» (Q p. 70). Gerson pidió ahondar en los pedidos; el agente lo había cortado.
+- **Pagado con:** s01 pierde «Casi dos siglos después, el informe secreto… todavía describía al corregidor» (el gancho ya anuncia el informe); s11 pierde «Llegó siete años tarde», que repetía «llevaba muerto siete años».
+- Balance: 2839 palabras con títulos fuera, ~19,9 min estimados. Queda ≤ 20 min.

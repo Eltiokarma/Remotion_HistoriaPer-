@@ -58,7 +58,7 @@
 >
 > El primer peldaño del poder español era el corregidor, la autoridad que el rey ponía al frente de una provincia de indios. Desde la década de mil quinientos sesenta, las quejas contra él ya aparecían en los juicios y en la correspondencia oficial. [PAUSA 1s]
 >
-> Casi dos siglos después, el informe secreto que veremos al final todavía describía al corregidor. Su trabajo era cobrar el tributo, una cuota anual que casi todo indio varón adulto debía pagar al rey, de cuatro a nueve pesos. [PAUSA 1s]
+> El corregidor cobraba el tributo, una cuota anual que casi todo indio varón adulto debía pagar al rey, de cuatro a nueve pesos. [PAUSA 1s]
 >
 > La ley eximía a varios grupos, entre ellos los incapacitados y los caciques, que eran los jefes indígenas. Pero el corregidor también les cobraba a los exentos, con extorsión y con fuerza. [PAUSA 1s]
 >
@@ -357,7 +357,7 @@
 >
 > El otro permiso era el navío de permiso: un barco inglés al año, con quinientas toneladas de mercancías, no de esclavos. Según Contreras, uno de esos barcos llegó a cargar novecientas setenta y cuatro toneladas, casi el doble de lo permitido. [PAUSA 1s]
 >
-> La residencia de Castelldosrius se hizo por fin en mil setecientos diecisiete, cuando él llevaba muerto siete años. Esa residencia no impuso ninguna pena seria a sus herederos. Llegó siete años tarde, y la red de contrabando había seguido con el virrey siguiente.
+> La residencia de Castelldosrius se hizo por fin en mil setecientos diecisiete, cuando él llevaba muerto siete años. Esa residencia no impuso ninguna pena seria a sus herederos, y la red de contrabando había seguido con el virrey siguiente.
 
 **Cambio:** de «cae un virrey» a «cae un virrey y todo sigue».
 **Pantalla:** «Utrecht · 1713», «asiento: unos 4800 esclavos al año, 30 años (Donoso Anes, p. 58) · Contreras t3 p. 243 da 40 000: no coincide», «navío de permiso: 500 t de mercancías → 974 t, 30 % más barato (Contreras t3 pp. 238, 240)», «Munive, asesor», «residencia: 7 años después de su muerte». **NO ESTÁ EN QUIROZ:** el asiento (Donoso Anes), el navío inglés (Contreras t3). Santo Buono y el cierre de Huancavelica van en una línea de pantalla: «Santo Buono, 1716–1720: intento de cerrar Huancavelica (Q p. 96)». *L'Eclair* en Arica salió (F17).
@@ -438,7 +438,7 @@
 >
 > En mil setecientos cuarenta y nueve, los dos marinos escribieron un informe secreto, que tardó más de setenta años en publicarse. El informe describía los cobros del corregidor, la venta de cargos, la red del virrey y el contrabando. [PAUSA 1s]
 >
-> Pedían acabar con los repartos, prohibirles a los corregidores los negocios propios y castigarlos con dureza si abusaban. [PAUSA 0,5s] Sabían que casi todos se opondrían, y lo escribieron así: «todo el mundo gritaría en el Perú». [PAUSA 1s]
+> Pedían acabar con los repartos, prohibirles a los corregidores los negocios propios y castigarlos con dureza si abusaban. También pedían pagar a los indios como trabajadores libres, en vez de forzarlos a la mita. [PAUSA 0,5s] Sabían que casi todos se opondrían, y lo escribieron así: «todo el mundo gritaría en el Perú». [PAUSA 1s]
 >
 > Lo que pedían era, para Quiroz, un cambio de reglas de todo el sistema, porque nombrar unas cuantas autoridades honestas no bastaba. Los marinos señalaron la causa del mal, que según Quiroz era la alianza del virrey con los grupos locales: [PAUSA 1s]
 >
