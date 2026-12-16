@@ -3,7 +3,9 @@
  * un valor del ocre a la luz, un solo contorno, nada más oscuro que el muro (la tinta queda para el poder). Por qué está cada
  * fondo: `videos/shorts/ep1/sh03/v3/b1b2_v3e_planos.md` §2.
  */
+import { useContext } from 'react';
 import { FONDO3 } from '../Lima';
+import { VarianteSh03 } from '../variante';
 
 const f1 = (n: number) => Math.round(n * 10) / 10;
 export const M = (pts: [number, number][], cierra = true) => 'M' + pts.map(([x, y]) => `${f1(x)} ${f1(y)}`).join('L') + (cierra ? 'Z' : '');
@@ -99,6 +101,7 @@ export const Pueblo: React.FC<{ x: number; y: number; e: number; espejo?: boolea
 export const FondoPueblo: React.FC<{ y0: number; alto: number; pueblo: number; espejo?: boolean; e?: number; horizonte?: number }> = ({
   y0, alto, pueblo, espejo, e = 1, horizonte,
 }) => {
+  const { sinPueblo } = useContext(VarianteSh03);
   const hz = y0 + (horizonte ?? alto * 0.42);
   const yP = hz + 40 * e;
   const sx = espejo ? -1 : 1;
@@ -108,8 +111,9 @@ export const FondoPueblo: React.FC<{ y0: number; alto: number; pueblo: number; e
       <rect x={0} y={y0} width={1080} height={alto} fill={FONDO3.cielo} />
       <Con d={M([[-20, hz], [150, hz - 70 * e], [330, hz - 30 * e], [560, hz - 110 * e], [820, hz - 50 * e], [1100, hz - 90 * e], [1100, hz + 4], [-20, hz + 4]])} fill={FONDO3.cerro} linea={FONDO3.lineaLejos} ancho={3} />
       <Con d={R(-20, hz, 1120, y0 + alto - hz)} fill={FONDO3.campo} linea={FONDO3.lineaMedia} ancho={3} />
-      <Con d={camino} fill={FONDO3.camino} linea={FONDO3.caminoBorde} ancho={3} />
-      <Pueblo x={pueblo} y={yP} e={e} espejo={espejo} />
+      {/* variante `sinPueblo` (Karma, 2026-12-16): queda el altiplano, sin iglesia, casas ni camino */}
+      {sinPueblo ? null : <Con d={camino} fill={FONDO3.camino} linea={FONDO3.caminoBorde} ancho={3} />}
+      {sinPueblo ? null : <Pueblo x={pueblo} y={yP} e={e} espejo={espejo} />}
     </g>
   );
 };

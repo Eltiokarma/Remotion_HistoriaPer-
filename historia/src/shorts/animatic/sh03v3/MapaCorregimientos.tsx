@@ -1,6 +1,6 @@
 import { geoGraticule10, geoMercator, geoPath, type GeoProjection } from 'd3-geo';
 import type { Feature, FeatureCollection, MultiPolygon, Polygon } from 'geojson';
-import { useMemo } from 'react';
+import { useContext, useMemo } from 'react';
 import { feature, merge } from 'topojson-client';
 import type { GeometryCollection, Topology } from 'topojson-specification';
 import paises50 from 'world-atlas/countries-50m.json';
@@ -15,6 +15,7 @@ import { MapaVirreinato } from './MapaVirreinato';
 import { medidaRotulo } from './personajes2/Rotulo2';
 import { FONDO2 } from './personajes2/Personaje2';
 import titicaca from './titicaca_ne50.json';
+import { VarianteSh03 } from './variante';
 
 /**
  * sh03 · LOS CORREGIMIENTOS DEL VIRREINATO.
@@ -251,6 +252,22 @@ const ROT_CORR = { x: 96, y: 140 };
 const ROT_ELEGIDO = { x: 640, y: 800 };
 
 /**
+ * Variante `ciudades` (parte 2, Karma 2026-12-16: «tienes que poner 5 importantes, para que la gente vea y diga: oye, mira, mi ciudad
+ * era una provincia… ¿por qué no una en Puno?»). Cinco cabeceras de corregimiento que la gente reconoce hoy, de norte a sur (el
+ * orden en que el ojo las recorre); se rotulan con el nombre de la CIUDAD, que es lo que marca el punto. Puno era la cabecera del
+ * corregimiento de Paucarcolla desde 1668 (`biblia.md`), así que el punto de Paucarcolla se rotula «Puno» y conserva su anillo.
+ * `dx`, `dy`: dónde va la caja respecto del punto (px de pantalla, con el mapa ya en ×2,6); se miran en la hoja de cuadros.
+ * Excepción declarada: con «corregimientos» son seis rótulos encendidos (la regla dice cuatro); lo pidió Karma y entran de a uno.
+ */
+const CIUDADES: { id: string; texto: string; dx: number; dy: number }[] = [
+  { id: 'trujillo', texto: 'Trujillo', dx: 40, dy: -100 },
+  { id: 'cuzco', texto: 'Cuzco', dx: 50, dy: -120 },
+  { id: 'arequipa', texto: 'Arequipa', dx: -330, dy: 40 },
+  { id: 'paucarcolla', texto: 'Puno', dx: 60, dy: -110 },
+  { id: 'lapaz', texto: 'La Paz', dx: 40, dy: 50 },
+];
+
+/**
  * P10 · «Debajo, en cada provincia, mandaba un corregidor» (V4e, Karma 2026-12-13: «Debes de poner el mapa del virreinato del Perú
  * y poner los corregimientos, no solo los de Puno»). El MISMO mapa del virreinato de la apertura y de P7 (Sudamérica entera, el ocre
  * de 1696, Lima con su punto y su anillo en el mismo lugar de pantalla), para que se reconozca.
@@ -274,6 +291,7 @@ export const MapaCorregimientos: React.FC<{
   Rotulo: React.FC<{ id: string; x: number; y: number; texto: string; linea2?: string; ancla?: Pt; k: number }>;
 }> = ({ f, debajo, provincia, fin, Rotulo }) => {
   const L = MAPA.pantalla;
+  const { ciudades } = useContext(VarianteSh03);
   const puntos = useMemo(() => {
     const p = proyVirr();
     const r = azar(1696);
@@ -324,8 +342,8 @@ export const MapaCorregimientos: React.FC<{
       })}
       {/* Lima: el anillo de la apertura, que se queda (el origen del mando) */}
       <circle cx={L.x} cy={L.y} r={MAPA.anillo} fill="none" stroke={TINTA.tinta} strokeWidth={4} />
-      {/* el hilo del mando hasta Paucarcolla */}
-      {kHilo > 0.002 ? (
+      {/* el hilo del mando hasta Paucarcolla (en la variante `ciudades` no hay hilo: el ojo recorre las cinco ciudades) */}
+      {kHilo > 0.002 && !ciudades ? (
         <path d={`M${L.x} ${L.y}Q${ctrl.x} ${ctrl.y} ${E.x} ${E.y}`} fill="none" stroke={TINTA.tinta} strokeWidth={5} strokeLinecap="round"
           pathLength={1} strokeDasharray={`${kHilo} 1`} />
       ) : null}
@@ -334,8 +352,18 @@ export const MapaCorregimientos: React.FC<{
         <circle cx={E.x} cy={E.y} r={rAnillo} fill="none" stroke={TINTA.tinta} strokeWidth={5} opacity={clamp(kAnillo * 2)} />
       ) : null}
       <Rotulo id="v4e-p10-corr" texto="corregimientos" x={ROT_CORR.x} y={ROT_CORR.y} k={tramo(f, provincia + 2, 10, 'ligero')} />
-      <Rotulo id="v4e-p10-pauc" texto={elegido.nombre} x={Math.min(1080 - 54 - rotE.w, ROT_ELEGIDO.x)} y={ROT_ELEGIDO.y}
-        ancla={{ x: E.x + 0.6 * rAnillo, y: E.y - 0.8 * rAnillo }} k={tramo(f, debajo + 58, 10, 'ligero')} />
+      {ciudades ? CIUDADES.map((cd, i) => {
+        const c = puntos.find((q) => q.id === cd.id)!;
+        const P = aPantalla(c.q);
+        const m = medidaRotulo(cd.texto);
+        const x = Math.max(54, Math.min(1080 - 54 - m.w, P.x + cd.dx));
+        // entran de a uno, de norte a sur, cuando la cámara ya frenó (d+50: la misma cita que el hilo de la V4e)
+        return <Rotulo key={cd.id} id={`p2-p10-${cd.id}`} texto={cd.texto} x={x} y={P.y + cd.dy} ancla={{ x: P.x, y: P.y }}
+          k={tramo(f, debajo + 48 + 5 * i, 9, 'ligero')} />;
+      }) : (
+        <Rotulo id="v4e-p10-pauc" texto={elegido.nombre} x={Math.min(1080 - 54 - rotE.w, ROT_ELEGIDO.x)} y={ROT_ELEGIDO.y}
+          ancla={{ x: E.x + 0.6 * rAnillo, y: E.y - 0.8 * rAnillo }} k={tramo(f, debajo + 58, 10, 'ligero')} />
+      )}
     </g>
   );
 };

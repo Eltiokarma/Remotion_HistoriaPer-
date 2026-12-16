@@ -16,6 +16,8 @@ import { entrePoses2, filaTributarios, rigDe2, type Opciones2 } from '../persona
 import { mano, SUELO, type P, type Rig } from '../personajes2/figura';
 import { bolsaObj, corona2 } from '../personajes2/objetos2';
 import { FiguraPlana } from '../personajes2/Personaje2';
+import { useContext } from 'react';
+import { VarianteSh03 } from '../variante';
 import { Con, FondoPlaza, FondoPueblo, FondoSalon, R } from './fondos';
 import { BolsaPunteada, Fondo, Obj } from './PlanosB1B2';
 import { BOCA8, CHUSPA8, Cinta, MonedaL, PalmaCorregidor } from './PlanosB3B4';
@@ -305,7 +307,12 @@ const FIGS9: Fig9[] = [
     return { a: armar('tributario', v.rig as Rig, { entero: true, ...v.opciones }, c), c, exento: false };
   }),
 ];
-const R9: React.FC<{ f: number }> = ({ f }) => (
+/** variante `exentos` (parte 2): el rótulo sobre los cuatro exentos, en lugar de R10; arriba a la derecha (libre de cintas), con el hilo
+ *  bajando a la cabeza del primero */
+const ROT_EXENTOS = { x: 600, y: 300, texto: 'exentos por ley' };
+const R9: React.FC<{ f: number }> = ({ f }) => {
+  const { exentos } = useContext(VarianteSh03);
+  return (
   <g>
     <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} /></Fondo>
     <defs><clipPath id="v3e-r9-nivel"><rect x={0} y={0} width={1080} height={NIVEL9} /></clipPath></defs>
@@ -331,8 +338,13 @@ const R9: React.FC<{ f: number }> = ({ f }) => (
           k={tramo(f, en, 16, 'pesado')} ancho={7} punta={false} />
       );
     })}
+    {exentos > 0.002 ? (
+      <Rotulo3 id="p2-r9-exentos" texto={ROT_EXENTOS.texto} x={ROT_EXENTOS.x} y={ROT_EXENTOS.y}
+        ancla={{ x: FIGS9[0].a.anclas.cabeza.x, y: FIGS9[0].a.anclas.cabeza.y - 70 }} k={exentos} />
+    ) : null}
   </g>
-);
+  );
+};
 
 /* ═════════════════════ R10 · «es decir, a los que no tenían que pagar.» ═════════════════════ */
 /** el puño claro que sostiene su chuspa, de pie (la boca arriba) */
