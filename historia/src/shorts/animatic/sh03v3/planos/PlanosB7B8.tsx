@@ -11,6 +11,7 @@
 import { clamp, mix, tramo } from '../../../../direction/anim';
 import { Sfx } from '../SfxV4'; // en segundos V3: suena en V4 (retiempo.ts)
 import { fuente } from '../../../../estilo/fuentes';
+import { useContext } from 'react';
 import { TINTA } from '../../../tinta/estilo';
 import { FlechaFlujo } from '../../../tinta/Flechas';
 import { FONDO3 } from '../Lima';
@@ -19,9 +20,10 @@ import type { Pt } from '../mundo3';
 import { filaTributarios, rigDe2, type Tipo2 } from '../personajes2/elenco';
 import { mezclaRig, SUELO, type Figura2, type Rig } from '../personajes2/figura';
 import { libro2, padron2 } from '../personajes2/objetos2';
-import { FiguraPlana } from '../personajes2/Personaje2';
+import { COLOR_OBJETO, FiguraPlana } from '../personajes2/Personaje2';
+import { VarianteSh03 } from '../variante';
 import { ROT } from '../personajes2/Rotulo2';
-import { Con, FondoPueblo, FondoSalon, R } from './fondos';
+import { Altiplano, Con, FondoPueblo, FondoSalon, Liso, MuroMesa, R, SombraPie } from './fondos';
 import { Fondo, Obj } from './PlanosB1B2';
 
 const FPS = 30;
@@ -68,8 +70,7 @@ const Pluma: React.FC<{ p: Pt; e?: number }> = ({ p, e = 1 }) => (
 /** Muro del salón y la mesa (como Q12): el libro es de la misma casa que el arca. */
 const FondoMesa: React.FC<{ mesa?: number }> = ({ mesa = 1180 }) => (
   <Fondo>
-    <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.palacio} />
-    <Con d={R(-20, mesa, 1120, 1940 - mesa)} fill={FONDO3.plaza} />
+    <MuroMesa borde={mesa} />
   </Fondo>
 );
 
@@ -109,13 +110,14 @@ const R1: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo>
-        <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} />
+        <Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} />
         <Con d={R(-20, NIVEL1, 1120, 1120)} fill={FONDO3.campo} linea={FONDO3.lineaMedia} ancho={3} />
       </Fondo>
       <defs><clipPath id="v3e-r1-nivel"><rect x={0} y={0} width={1080} height={NIVEL1} /></clipPath></defs>
+      <SombraPie c={C1C} />
       <Plana id="v3e-r1-corr" fig={CORR1.fig} c={C1C} clipMundo="v3e-r1-nivel" />
       <line x1={0} y1={NIVEL1} x2={1080} y2={NIVEL1} stroke={TINTA.tinta} strokeWidth={6} strokeLinecap="round" />
-      {EX1.map((g, i) => <Plana key={i} id={`v3e-r1-ex${i}`} fig={g.a.fig} c={g.c} />)}
+      {EX1.map((g, i) => <g key={i}><SombraPie c={g.c} /><Plana id={`v3e-r1-ex${i}`} fig={g.a.fig} c={g.c} /></g>)}
       {EX1.map((g, i) => {
         const cab = g.a.anclas.cabeza;
         return (
@@ -134,7 +136,8 @@ const R2: React.FC<{ f: number }> = ({ f }) => {
   const a = armar('tributario', rigNoPuede(k), { ...UNO.opciones }, C2);
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.campo} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.campo} /></Fondo>
+      <SombraPie c={C2} />
       <Plana id="v3e-r2-t" fig={a.fig} c={C2} />
     </g>
   );
@@ -162,6 +165,8 @@ const enCub = ([p0, p1, p2, p3]: Cubica, t: number): Pt => {
 };
 /** tralla de grosor w0 (en la mano) a w1 (en la punta), con un nudo de cuero al final */
 const Tralla: React.FC<{ c: Cubica; w0: number; w1: number }> = ({ c, w0, w1 }) => {
+  const { pulido } = useContext(VarianteSh03); // ronda 2: cuero propio con contorno de tinta; sin la bandera, tinta plana
+  const cuero = pulido ? COLOR_OBJETO.cuero : TINTA.tinta;
   const N = 28;
   const pts = Array.from({ length: N + 1 }, (_, i) => enCub(c, i / N));
   const izq: Pt[] = [], der: Pt[] = [];
@@ -176,18 +181,26 @@ const Tralla: React.FC<{ c: Cubica; w0: number; w1: number }> = ({ c, w0, w1 }) 
   const fin = pts[N];
   return (
     <g>
-      <path d={d} fill={TINTA.tinta} stroke={TINTA.tinta} strokeWidth={1.5} strokeLinejoin="round" />
-      <circle cx={fin.x} cy={fin.y} r={w1 * 1.2} fill={TINTA.tinta} />
+      {pulido ? <path d={d} fill="none" stroke={TINTA.tinta} strokeWidth={5} strokeLinejoin="round" /> : null}
+      <path d={d} fill={cuero} stroke={pulido ? cuero : TINTA.tinta} strokeWidth={1.5} strokeLinejoin="round" />
+      {pulido ? <circle cx={fin.x} cy={fin.y} r={w1 * 1.2 + 2.5} fill={TINTA.tinta} /> : null}
+      <circle cx={fin.x} cy={fin.y} r={w1 * 1.2} fill={pulido ? TINTA.tinta : cuero} />
     </g>
   );
 };
 /** el mango: un palo corto de tinta desde el puño, con su remate */
-const Mango: React.FC<{ g: Pt; ang: number; largo: number; s: number }> = ({ g, ang, largo, s }) => (
-  <g transform={`translate(${g.x.toFixed(1)} ${g.y.toFixed(1)}) rotate(${ang.toFixed(2)}) scale(${s})`}>
-    <rect x={-22} y={-9} width={largo + 22} height={18} rx={8} fill={TINTA.tinta} />
-    <circle cx={-22} cy={0} r={13} fill={TINTA.tinta} />
-  </g>
-);
+const Mango: React.FC<{ g: Pt; ang: number; largo: number; s: number }> = ({ g, ang, largo, s }) => {
+  const { pulido } = useContext(VarianteSh03);
+  const cuero = pulido ? COLOR_OBJETO.cuero : TINTA.tinta;
+  return (
+    <g transform={`translate(${g.x.toFixed(1)} ${g.y.toFixed(1)}) rotate(${ang.toFixed(2)}) scale(${s})`}>
+      {pulido ? <rect x={-25} y={-12} width={largo + 28} height={24} rx={11} fill={TINTA.tinta} /> : null}
+      {pulido ? <circle cx={-22} cy={0} r={16} fill={TINTA.tinta} /> : null}
+      <rect x={-22} y={-9} width={largo + 22} height={18} rx={8} fill={cuero} />
+      <circle cx={-22} cy={0} r={13} fill={cuero} />
+    </g>
+  );
+};
 const puntaMango = (g: Pt, ang: number, largo: number, s: number): Pt => ({
   x: g.x + Math.cos((ang * Math.PI) / 180) * largo * s, y: g.y + Math.sin((ang * Math.PI) / 180) * largo * s,
 });
@@ -220,9 +233,11 @@ const R3: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo><FondoPueblo y0={0} alto={1920} pueblo={780} e={0.8} horizonte={1080} /></Fondo>
+      <SombraPie c={C3C} />
       <Plana id="v3e-r3-corr" fig={a.fig} c={C3C} />
       <Tralla c={tr} w0={13 * s} w1={4 * s} />
       <Mango g={g} ang={angM} largo={70} s={s} />
+      <SombraPie c={C3T} />
       <Plana id="v3e-r3-t" fig={T3.fig} c={C3T} />
     </g>
   );
@@ -254,8 +269,7 @@ const R4: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo>
-        <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.cielo} />
-        <Con d={R(-20, 1240, 1120, 700)} fill={FONDO3.campo} linea={FONDO3.lineaMedia} ancho={3} />
+        <Altiplano hz={1240} />
       </Fondo>
       <ellipse cx={C4.x} cy={SUELO4 + 6} rx={150} ry={16} fill={TINTA.tinta} opacity={0.12} />
       {/* detrás de la persona: el látigo nunca pasa por encima de ella */}
@@ -334,6 +348,7 @@ const R6: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo><FondoSalon cx={C6.x + 60} piso={1720} e={1.25} /></Fondo>
+      <SombraPie c={C6} op={tramo(f, PLANOS78.R6[0], 10, 'natural')} />
       <Plana id="v3e-r6-c" fig={CAST6.fig} c={C6} k={tramo(f, PLANOS78.R6[0], 10, 'natural')} caja={[-320, 460]} />
       <RotuloCastelfuerte f={f} ancla={{ x: cab.x + 60, y: cab.y - 150 }} />
     </g>
@@ -348,7 +363,8 @@ const R7: React.FC<{ f: number }> = ({ f }) => {
   const cab = a.anclas.cabeza;
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.palacio} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.palacio} /></Fondo>
+      <SombraPie c={C7} />
       <Plana id="v3e-r7-c" fig={a.fig} c={C7} />
       <RotuloCastelfuerte f={f} ancla={{ x: cab.x + 140, y: cab.y - 330 }} />
     </g>
@@ -382,9 +398,9 @@ const Fila: React.FC<{ f: number; rayas: boolean }> = ({ f, rayas }) => {
   const grueso = rayas ? tramo(f, BR.pagar, 6, 'ligero') : 0;
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} /></Fondo>
       <line x1={0} y1={PIE8 + 4} x2={1080} y2={PIE8 + 4} stroke={FONDO3.lineaMedia} strokeWidth={4} />
-      {FILA11.map((g, i) => <Plana key={i} id={`v3e-r8-${i}`} fig={g.a.fig} c={g.c} />)}
+      {FILA11.map((g, i) => <g key={i}><SombraPie c={g.c} /><Plana id={`v3e-r8-${i}`} fig={g.a.fig} c={g.c} /></g>)}
       {/* un punto de tinta sobre cada cabeza: los contaban */}
       {FILA11.map((g, i) => {
         const k = rayas ? 1 : tramo(f, BR.indios + CASCADA[i], 4, 'ligero');
@@ -425,7 +441,7 @@ const R9: React.FC<{ f: number }> = ({ f }) => {
   const punta: Pt = k < 0.999 ? { x: mix(PAD9.x + 70, 1060, k), y: y0 + 6 * Math.sin(k * 60) } : { x: 1060 + 40 * tramo(f, BR.recuento + 26, 10, 'natural'), y: y0 - 60 * tramo(f, BR.recuento + 26, 10, 'natural') };
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} /></Fondo>
       <Obj fig={padron2(760, 1)} x={PAD9.x} y={PAD9.y} s={PAD9.s} />
       {/* los puntos de la fila, ya anotados en el borde de arriba del padrón (la misma cuenta de R8, de cerca) */}
       {k > 0.002 ? <path d={ESCRITURA9} fill="none" stroke={TINTA.tinta} strokeWidth={4} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={`${k} 1`} /> : null}
@@ -502,8 +518,10 @@ const R12: React.FC<{ f: number }> = ({ f }) => {
   const manoB = CURA12.anclas.breviario ?? CURA12.anclas.cabeza;
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.palacio} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.palacio} /></Fondo>
+      <SombraPie c={C12A} op={kA} />
       <Plana id="v3e-r12-a" fig={CAC12.fig} c={C12A} k={kA} caja={[-260, 800]} />
+      <SombraPie c={C12B} op={kB} />
       <Plana id="v3e-r12-b" fig={CURA12.fig} c={C12B} k={kB} caja={[-260, 900]} />
       {/* la mesa delante de los dos: el libro está sobre ella */}
       <Con d={R(-20, MESA12, 1120, 1940 - MESA12)} fill={FONDO3.plaza} />
@@ -526,7 +544,8 @@ const R13: React.FC<{ f: number }> = ({ f }) => {
   const x = mix(1360, 600, k);
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.palacio} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.palacio} /></Fondo>
+      <SombraPie c={C13} />
       <Plana id="v3e-r13-c" fig={CORR13.fig} c={C13} />
       <Con d={R(-20, MESA13, 1120, 640)} fill={FONDO3.plaza} />
       <ellipse cx={x} cy={MESA13 + 252} rx={250} ry={18} fill={TINTA.tinta} opacity={0.14} />

@@ -23,8 +23,9 @@ import { rigDe2 } from '../personajes2/elenco';
 import { LINEA, type Figura2 } from '../personajes2/figura';
 import { libro2, sitial2 } from '../personajes2/objetos2';
 import { FONDO2, FiguraPlana } from '../personajes2/Personaje2';
+import { TextoClave } from '../personajes2/Rotulo2';
 import { aD } from '../personajes/geometria';
-import { Con, FondoSalon, M, R } from './fondos';
+import { Con, FondoSalon, Liso, M, R } from './fondos';
 import { Conversion, Fondo, Moneda, NotaPlata, Obj } from './PlanosB1B2';
 
 const FPS = 30;
@@ -111,7 +112,7 @@ const EtiquetaPrecio: React.FC = () => (
     <path d={`M0 0H${ETQ.w}V${ETQ.h}H0Z`} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} strokeLinejoin="round" />
     <path d={`M${ETQ.w - 6} 10L${ETQ.w + 34} ${ETQ.h / 2}L${ETQ.w - 6} ${ETQ.h - 10}`} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} strokeLinejoin="round" />
     <circle cx={ETQ.w + 8} cy={ETQ.h / 2} r={8} fill={FONDO3.palacio} stroke={TINTA.tinta} strokeWidth={3} />
-    <text x={22} y={ETQ.h / 2 + ETQ.tam * 0.36} fontFamily={fuente.maquina} fontSize={ETQ.tam} fill={TINTA.tinta}>250 000 pesos</text>
+    <TextoClave x={22} y={ETQ.h / 2 + ETQ.tam * 0.36} fontSize={ETQ.tam} fill={TINTA.tinta}>250 000 pesos</TextoClave>
   </g>
 );
 /** la pila y la etiqueta (giro: grados que se suman a la inclinación de la etiqueta) */
@@ -146,7 +147,7 @@ const EtiquetaTitulo: React.FC<{ n1?: number; n2?: number; T?: typeof TIT }> = (
     <path d={`M36 ${-TIT_H / 2}H${36 + TIT_W}V${TIT_H / 2}H36Z`} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} />
     <path d={`M42 ${-TIT_H / 2 + 10}L2 0L42 ${TIT_H / 2 - 10}`} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} />
     <circle cx={16} cy={0} r={7} fill={TINTA.tinta} />
-    {n1 > 0 ? <text x={36 + T.padX} y={-TIT_H / 2 + 14 + T.tam1 * 0.8} fontFamily={fuente.maquina} fontSize={T.tam1} fill={TINTA.tinta}>{T.l1.slice(0, n1)}</text> : null}
+    {n1 > 0 ? <TextoClave x={36 + T.padX} y={-TIT_H / 2 + 14 + T.tam1 * 0.8} fontSize={T.tam1} fill={TINTA.tinta}>{T.l1.slice(0, n1)}</TextoClave> : null}
     {n2 > 0 ? <text x={36 + T.padX} y={TIT_H / 2 - 18} fontFamily={fuente.maquina} fontSize={T.tam2} fill={TINTA.sombra}>{T.l2.slice(0, n2)}</text> : null}
   </g>
 );
@@ -200,7 +201,7 @@ const R1: React.FC<{ f: number }> = ({ f }) => {
   const n2 = Math.floor(TIT.l2.length * tramo(f, BR.canete, 10, 'ligero'));
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO2.ocre} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO2.ocre} /></Fondo>
       <Figura fig={R1C.a.fig} c={R1C.c} />
       {f >= BR.titulo ? (
         <TituloColgado golilla={R1_GOL} ojal={ojal} e={1} giro={8 + asienta(t, toca, 5, 9, 3)} aplasta={impacto(t, toca, 0.025)} n1={n1} n2={n2} />
@@ -291,7 +292,7 @@ const R4: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo>
-        <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.cielo} />
+        <Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.cielo} />
         <Mar y0={HORIZONTE4} />
       </Fondo>
       <LimaLejos p={LIMA4} e={0.9} k={kLima} />
@@ -338,7 +339,7 @@ const R5: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo>
-        <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.cielo} />
+        <Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.cielo} />
         {/* el cerro de la bahía, a la izquierda, y la punta del otro lado, lejos */}
         <Con d={`M-20 ${HORIZONTE5 + 30}V700C80 690 200 760 300 860C380 940 470 1010 560 ${HORIZONTE5 + 30}Z`} fill={FONDO3.cerro} linea={FONDO3.lineaMedia} ancho={3} />
         <Con d={`M820 ${HORIZONTE5}C870 1010 960 960 1100 950V${HORIZONTE5}Z`} fill={FONDO3.cerroLejos} linea={FONDO3.lineaLejos} ancho={3} />
@@ -353,10 +354,10 @@ const R5: React.FC<{ f: number }> = ({ f }) => {
         <g opacity={kFicha}>
           <rect x={FICHA5.x + 5} y={FICHA5.y + 5} width={FICHA5_W} height={FICHA5_H} fill={TINTA.tinta} opacity={0.25} />
           <rect x={FICHA5.x} y={FICHA5.y} width={FICHA5_W} height={FICHA5_H} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={4} />
-          <text x={FICHA5.x + 22} y={FICHA5.y + FICHA5_H / 2 + FICHA5.tam * 0.34} fontFamily={fuente.maquina} fontSize={FICHA5.tam} fill={TINTA.tinta}>
+          <TextoClave x={FICHA5.x + 22} y={FICHA5.y + FICHA5_H / 2 + FICHA5.tam * 0.34} fontSize={FICHA5.tam} fill={TINTA.tinta}>
             {FICHA5.l1.slice(0, n1)}
-            {n2 > 0 ? <tspan fill={TINTA.sombra}>{FICHA5.l2.slice(0, n2)}</tspan> : null}
-          </text>
+            {n2 > 0 ? <tspan fontFamily={fuente.maquina} fontWeight={400} fill={TINTA.sombra}>{FICHA5.l2.slice(0, n2)}</tspan> : null}
+          </TextoClave>
         </g>
       ) : null}
     </g>
@@ -376,7 +377,7 @@ const R6: React.FC<{ f: number }> = ({ f }) => {
   const cab = R6C.a.anclas.cabeza;
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO2.ocre} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO2.ocre} /></Fondo>
       <Hueco id="v3e-r6-hueco" fig={R6C.a.fig} c={R6C.c} />
       <Rotulo3 id="v3e-r6-preg" texto={PREGUNTA} x={PREG_X} y={216} ancla={{ x: cab.x + 40, y: cab.y - 128 * R6_S - 10 }} k={tramo(f, BR.corrupto, 10, 'ligero')} />
     </g>
@@ -476,7 +477,7 @@ const R9: React.FC<{ f: number }> = ({ f }) => {
   const k2 = tramo(f, BR.cargo + 2, 6, 'ligero');
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO2.ocre} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO2.ocre} /></Fondo>
       <Hueco id="v3e-r9-hueco" fig={R9C.a.fig} c={R9C.c} />
       {k2 > 0.002 ? <g opacity={k2}><TituloColgado golilla={R9_GOL} ojal={R9_OJAL2} e={0.92} giro={4} T={TIT_VIRREY} /></g> : null}
       <TituloColgado golilla={R9_GOL} ojal={R9_OJAL} e={0.92} giro={8} velo={velo} />

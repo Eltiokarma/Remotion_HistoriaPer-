@@ -11,7 +11,6 @@ import { asienta, clamp, impacto, mix, tramo } from '../../../../direction/anim'
 import { azar } from '../../../../direction/azar';
 import { v3DeV4s } from '../retiempo';
 import { Sfx } from '../SfxV4'; // en segundos V3: suena en V4 (retiempo.ts)
-import { fuente } from '../../../../estilo/fuentes';
 import { TINTA } from '../../../tinta/estilo';
 import { FONDO3 } from '../Lima';
 import { armar, medidaRotulo, Plana, Rotulo3 } from '../elenco3';
@@ -19,8 +18,9 @@ import type { Pt } from '../mundo3';
 import { entrePoses2, rigDe2 } from '../personajes2/elenco';
 import type { Figura2, P } from '../personajes2/figura';
 import { corona2, libro2, sitial2 } from '../personajes2/objetos2';
+import { TextoClave } from '../personajes2/Rotulo2';
 import { MapaFlandes } from '../MapaFlandes';
-import { Con, FondoSalon, R } from './fondos';
+import { Con, FondoSalon, Liso, MuroMesa, R, SombraPie } from './fondos';
 import { Fondo, Obj } from './PlanosB1B2';
 
 /** con `soloFiguras` (medir ocupación) la mesa y el escalón de luz no se pintan: son fondo, no figura */
@@ -96,7 +96,7 @@ const Libro: React.FC<{ id: string; f: number; L: Lib }> = ({ id, f, L }) => {
   const cabecera = (texto: string, c: { x: number; w: number }, k: number, clip: string) => (k <= 0.002 ? null : (
     <g opacity={op < 0.999 ? op : undefined}>
       {k < 0.999 ? <defs><clipPath id={clip}><rect x={c.x - 2} y={CAB.y - 24} width={(c.w + 6) * k} height={32} /></clipPath></defs> : null}
-      <text x={c.x} y={CAB.y} fontFamily={fuente.maquina} fontSize={CAB.tam} fill={TINTA.tinta} clipPath={k < 0.999 ? `url(#${clip})` : undefined}>{texto}</text>
+      <TextoClave x={c.x} y={CAB.y} fontSize={CAB.tam} fill={TINTA.tinta} clipPath={k < 0.999 ? `url(#${clip})` : undefined}>{texto}</TextoClave>
     </g>
   ));
   return (
@@ -138,8 +138,7 @@ const Pluma: React.FC<{ p: Pt; e?: number }> = ({ p, e = 1 }) => (
 /** la mesa: el muro del salón arriba y el tablero abajo, liso */
 const Mesa: React.FC<{ borde: number }> = ({ borde }) => (
   <Fondo>
-    <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.palacio} />
-    <Con d={R(-20, borde, 1120, 1960 - borde)} fill={FONDO3.plaza} />
+    <MuroMesa borde={borde} />
   </Fondo>
 );
 
@@ -273,7 +272,7 @@ const T4: React.FC<{ f: number }> = ({ f: f0 }) => {
   return (
     <g>
       <Fondo>
-        <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.palacio} />
+        <Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.palacio} />
       </Fondo>
       <defs>
         <radialGradient id="b910-t4-escalon" cx={0.42} cy={0.55} r={0.75}>
@@ -281,6 +280,7 @@ const T4: React.FC<{ f: number }> = ({ f: f0 }) => {
           <stop offset={1} stopColor={TINTA.sombra} stopOpacity={0.55} />
         </radialGradient>
       </defs>
+      <SombraPie c={{ ...C4, y: C4.y + dy }} />
       <Plana id="b910-t4-corr" fig={corr.fig} c={{ ...C4, y: C4.y + dy }} />
       {SOLO ? null : <Con d={R(-20, BORDE4, 1120, 1960 - BORDE4)} fill={FONDO3.plaza} />}
       {escalon > 0.002 && !SOLO ? <rect x={0} y={0} width={1080} height={1920} fill="url(#b910-t4-escalon)" opacity={escalon} /> : null}
@@ -319,7 +319,7 @@ const Texto: React.FC<{ x: number; y: number; texto: string; k: number; tam?: nu
   return (
     <g>
       {k < 0.999 ? <defs><clipPath id={id}><rect x={x0 - 4} y={y - tam} width={(w + 8) * k} height={tam * 1.4} /></clipPath></defs> : null}
-      <text x={x0} y={y} fontFamily={fuente.maquina} fontSize={tam} fill={color} clipPath={k < 0.999 ? `url(#${id})` : undefined}>{texto}</text>
+      <TextoClave x={x0} y={y} fontSize={tam} fill={color} clipPath={k < 0.999 ? `url(#${id})` : undefined}>{texto}</TextoClave>
     </g>
   );
 };
@@ -336,7 +336,7 @@ const T5: React.FC<{ f: number }> = ({ f }) => {
   const xm = mix(REGLA.x0, REGLA.x1, kMarcador(f));
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} /></Fondo>
       {/* el sitial chico en 1696: el primer cargo comprado */}
       <Obj fig={SITIAL_LUZ} x={REGLA.x0 + 10} y={REGLA.y - 10} s={0.95} />
       {/* lo que falta, punteado; lo recorrido, tinta */}
@@ -371,12 +371,13 @@ const T6: React.FC<{ f: number }> = ({ f }) => {
   const llave = `M${REGLA6.x0} ${ly + 26}Q${REGLA6.x0} ${ly} ${REGLA6.x0 + 30} ${ly}H${600}Q${630} ${ly} ${640} ${ly - 26}Q${650} ${ly} ${680} ${ly}H1120`;
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} /></Fondo>
       <line x1={REGLA6.x0} y1={REGLA6.y} x2={1100} y2={REGLA6.y} stroke={TINTA.tinta} strokeWidth={9} strokeLinecap="round" />
       <circle cx={REGLA6.x0} cy={REGLA6.y} r={18} fill={TINTA.tinta} />
       <Texto id="b910-t6-1696" x={REGLA6.x0 - 54} y={REGLA6.y + 120} texto="1696" k={1} tam={72} />
       {kLlave > 0.002 ? <path d={llave} fill="none" stroke={TINTA.tinta} strokeWidth={5} strokeLinecap="round" pathLength={1} strokeDasharray={`${kLlave} 1`} /> : null}
       <Texto id="b910-t6-116" x={640} y={ly - 50} texto="116 años" k={tramo(f, BT.cien + 4, 10, 'ligero')} ancla="middle" tam={72} />
+      <SombraPie c={C6} op={tramo(f, BT.conde, 12, 'natural')} />
       <Plana id="b910-t6-com" fig={COM6.fig} c={C6} k={tramo(f, BT.conde, 12, 'natural')} caja={[-260, 920]} />
       <Rotulo3 id="b910-t6-r" texto={ROT_CONDE} x={936 - medidaRotulo(ROT_CONDE).w} y={600} ancla={{ x: cab.x + 70, y: cab.y - 60 }}
         k={tramo(f, BT.conde + 2, 10, 'ligero')} />
@@ -406,7 +407,7 @@ const EtiquetaPrecio: React.FC<{ giro: number }> = ({ giro }) => {
       <g transform="translate(-10 70)">
         <path d={`M0 ${h / 2}L-34 0H${-w}V${h}H-34Z`} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={4} strokeLinejoin="round" />
         <circle cx={-18} cy={h / 2} r={6} fill={FONDO3.palacio} stroke={TINTA.tinta} strokeWidth={2.5} />
-        <text x={-w + 22} y={h / 2 + tam * 0.36} fontFamily={fuente.maquina} fontSize={tam} fill={TINTA.tinta}>250 000 pesos</text>
+        <TextoClave x={-w + 22} y={h / 2 + tam * 0.36} fontSize={tam} fill={TINTA.tinta}>250 000 pesos</TextoClave>
       </g>
     </g>
   );
@@ -418,6 +419,7 @@ const T7: React.FC<{ f: number }> = ({ f }) => {
       <Fondo><FondoSalon cx={S7.x} piso={S7.y} e={1.05} /></Fondo>
       <Obj fig={SITIAL_APAGADO} x={S7.x} y={S7.y} s={S7.s} />
       <EtiquetaPrecio giro={-2 + asienta(t, PASO_V4 / FPS, 3, 8, 3.2)} />
+      <SombraPie c={C7} />
       <Plana id="b910-t7-com" fig={COM7.fig} c={C7} />
     </g>
   );
@@ -436,7 +438,8 @@ const T8: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <g transform={`translate(540 700) scale(${e.toFixed(5)}) translate(-540 -700)`}>
-        <Fondo><rect x={-100} y={-100} width={1280} height={2120} fill={FONDO3.palacio} /></Fondo>
+        <Fondo><Liso x={-100} y={-100} width={1280} height={2120} fill={FONDO3.palacio} /></Fondo>
+        <SombraPie c={C8} />
         <Plana id="b910-t8-com" fig={COM8.fig} c={C8} />
       </g>
       <Rotulo3 id="b910-t8-r" texto={ROT_NOMBRE.texto} linea2={ROT_NOMBRE.linea2} x={936 - medidaRotulo(ROT_NOMBRE.texto, ROT_NOMBRE.linea2).w} y={1520}
@@ -459,7 +462,8 @@ const T9: React.FC<{ f: number }> = ({ f }) => {
   const hilo = `M${cuello.x.toFixed(1)} ${cuello.y.toFixed(1)}C${cuello.x - 120} ${cuello.y - 160} ${180} ${300} -60 ${120}`;
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.palacio} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.palacio} /></Fondo>
+      <SombraPie c={c} />
       <Plana id="b910-t9-com" fig={a.fig} c={c} />
       {kHilo > 0.002 ? <path d={hilo} fill="none" stroke={TINTA.tinta} strokeWidth={5} strokeLinecap="round" pathLength={1} strokeDasharray={`${kHilo} 1`} /> : null}
     </g>
@@ -484,6 +488,7 @@ const T11: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo><FondoSalon cx={820} piso={1620} e={1.2} /></Fondo>
+      <SombraPie c={C11} />
       <Plana id="b910-t11-com" fig={a.fig} c={C11} />
     </g>
   );

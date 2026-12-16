@@ -8,31 +8,46 @@
  * el color del fondo). `opacidad` de las piezas: el cruce de manos al mezclar poses.
  */
 import { aD } from '../personajes/geometria';
+import { useContext } from 'react';
 import { TINTA } from '../../../tinta/estilo';
-import { espejar2, LINEA, type Figura2, type Pieza, type Rig, type Valor } from './figura';
+import { VarianteSh03 } from '../variante';
+import { espejar2, LINEA, VALOR_BASE, type Figura2, type Pieza, type Rig, type Valor } from './figura';
 import { figura2, rigDe2, type Opciones2, type Tipo2 } from './elenco';
 
 /** Fondos: el OCRE DEL CANAL (paleta de los episodios, `escenas.json`) y el papel de la serie. */
 export const FONDO2 = { papel: TINTA.papel, ocre: '#C2A878' } as const;
 /** El ocre de acento de la figura es el mismo del fondo (el ribete del chullo): lo separa el contorno. */
-export const COLOR2: Record<Valor, string> = { tinta: TINTA.tinta, luz: TINTA.luz, ocre: FONDO2.ocre };
+export const COLOR2: Record<Valor, string> = { tinta: TINTA.tinta, luz: TINTA.luz, ocre: FONDO2.ocre, cuero: TINTA.tinta, tejido: TINTA.luz, tela: TINTA.luz, plata: TINTA.luz };
+/**
+ * Ronda 2 (`pulido`, Karma: «el látigo y la chuspa parecen una extensión de la mano»): color propio de los OBJETOS, desaturado, de
+ * papel y tinta. Contrastes WCAG medidos (parte gráfica ≥ 3:1 contra lo que tocan; el contorno de tinta cierra el resto contra el ocre):
+ * cuero #8E6A46 (látigo, mango, vara, tapas del libro) 3,17 contra la manga de tinta y 4,05 contra la mano de luz;
+ * tejido #3F6A72 (chuspa; azul pizarra, el complementario frío del ocre) 4,95 contra la luz y 2,61 contra el ocre;
+ * tela #5F7A52 (bolsa de monedas; verde musgo) 3,96 contra la luz; plata #7A8A94 (monedas, pomo) 4,35 contra la tinta, 2,96 contra la luz.
+ * Ninguno se acerca al rojo del canal (#B3261E: 1,3 como máximo en luminancia, y otro matiz). Sin la bandera, `VALOR_BASE`.
+ */
+export const COLOR_OBJETO: Record<'cuero' | 'tejido' | 'tela' | 'plata', string> = { cuero: '#8E6A46', tejido: '#3F6A72', tela: '#5F7A52', plata: '#7A8A94' };
+const colorDe = (v: Valor, pulido: boolean): string => (pulido && v in COLOR_OBJETO ? COLOR_OBJETO[v as keyof typeof COLOR_OBJETO] : COLOR2[VALOR_BASE[v]]);
 
-const PiezaSvg: React.FC<{ p: Pieza; silueta?: boolean }> = ({ p, silueta }) => {
+const PiezaSvg: React.FC<{ p: Pieza; silueta?: boolean; pulido: boolean }> = ({ p, silueta, pulido }) => {
+  // el hilo de lo tejido y de la tela va en luz (rayas de la chuspa, pliegues de la bolsa): sobre el color propio la tinta no se lee
+  const hilo = pulido && (p.valor === 'tejido' || p.valor === 'tela');
   const d = p.formas.map((f) => aD(f)).join('');
   const g = p.grosor ?? 1;
   return (
     <g>
       {d && p.halo && !silueta ? <path d={d} fill="none" stroke={TINTA.luz} strokeWidth={LINEA * 3.4 * g} /> : null}
       {d && !p.sinContorno ? <path d={d} fill="none" stroke={TINTA.tinta} strokeWidth={LINEA * 2 * g} /> : null}
-      {d ? <path d={d} fill={silueta ? TINTA.tinta : COLOR2[p.valor]} /> : null}
+      {d ? <path d={d} fill={silueta ? TINTA.tinta : colorDe(p.valor, pulido)} /> : null}
       {!silueta ? (p.lineas ?? []).map((l, j) => (l.lleno
-        ? <path key={j} d={aD(l.segs, true)} fill={COLOR2[l.lleno]} />
-        : <path key={j} d={aD(l.segs, !!l.cerrado)} fill="none" stroke={COLOR2[l.color ?? 'tinta']} strokeWidth={LINEA * (l.ancho ?? 1)} />)) : null}
+        ? <path key={j} d={aD(l.segs, true)} fill={colorDe(l.lleno, pulido)} />
+        : <path key={j} d={aD(l.segs, !!l.cerrado)} fill="none" stroke={colorDe(l.color ?? (hilo ? 'luz' : 'tinta'), pulido)} strokeWidth={LINEA * (l.ancho ?? 1)} />)) : null}
     </g>
   );
 };
 
 export const FiguraPlana: React.FC<{ fig: Figura2; silueta?: boolean; apagado?: boolean; fondo?: string }> = ({ fig, silueta, apagado, fondo = FONDO2.ocre }) => {
+  const { pulido } = useContext(VarianteSh03);
   if (apagado) {
     // la silueta exterior discontinua: todos los contornos dobles punteados y encima todos los rellenos del color del fondo
     const ds = fig.piezas.map((p) => p.formas.map((f) => aD(f)).join('')).filter(Boolean);
@@ -54,7 +69,7 @@ export const FiguraPlana: React.FC<{ fig: Figura2; silueta?: boolean; apagado?: 
     <g strokeLinecap="round" strokeLinejoin="round">
       {grupos.map((gr, i) => (
         <g key={i} opacity={gr.op < 1 ? gr.op : undefined}>
-          {gr.ps.map((p, j) => <PiezaSvg key={j} p={p} silueta={silueta} />)}
+          {gr.ps.map((p, j) => <PiezaSvg key={j} p={p} silueta={silueta} pulido={pulido} />)}
         </g>
       ))}
     </g>

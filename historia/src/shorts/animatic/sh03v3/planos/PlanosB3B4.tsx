@@ -8,6 +8,7 @@
 import { getPointAtLength as gpal, getTangentAtLength as gtal, getLength } from '@remotion/paths';
 import { asienta, clamp, mix, tramo } from '../../../../direction/anim';
 import { Sfx } from '../SfxV4'; // en segundos V3: suena en V4 (retiempo.ts)
+import { useContext } from 'react';
 import { TINTA } from '../../../tinta/estilo';
 import { FlechaFlujo } from '../../../tinta/Flechas';
 import { FONDO3 } from '../Lima';
@@ -16,8 +17,9 @@ import type { Pt } from '../mundo3';
 import { entrePoses2, filaTributarios, rigDe2 } from '../personajes2/elenco';
 import { cap, forma, esq, linea, mano, SUELO, type Figura2, type P, type Pieza, type Rig } from '../personajes2/figura';
 import { corona2, libro2 } from '../personajes2/objetos2';
-import { FiguraPlana } from '../personajes2/Personaje2';
-import { Con, FondoPueblo, M, R } from './fondos';
+import { COLOR_OBJETO, FiguraPlana } from '../personajes2/Personaje2';
+import { VarianteSh03 } from '../variante';
+import { Altiplano, FondoPueblo, Liso, M, MuroMesa, R, SombraPie } from './fondos';
 import { Fondo, Obj } from './PlanosB1B2';
 import { MedallonProvincia } from '../MapaCorregimientos';
 import { BOCAMINA, R_MED, VinetaChacra, VinetaGanado, VinetaMina } from './vinetasPlata';
@@ -130,6 +132,7 @@ const Provincia: React.FC<{ f: number; destierro?: boolean }> = ({ f, destierro 
     <g>
       <Fondo><FondoPueblo y0={0} alto={1920} pueblo={760} e={0.8} horizonte={1100} /></Fondo>
       <MedallonProvincia id={destierro ? 'v4c-q3-med' : 'v4c-q1-med'} x={MED.x} y={MED.y} r={MED.r} k={kMed} />
+      <SombraPie c={c} />
       <Plana id="v3e-q1-corr" fig={fig.fig} c={c} />
       {destierro ? <Coronita f={f} en={0} base={base} s={0.7 * C1.s} /> : <Coronita f={f} en={BQ.rey1} base={base} s={0.7 * C1.s} />}
       {kDes > 0.01 ? (
@@ -179,6 +182,7 @@ const Q2: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo><FondoPueblo y0={0} alto={1920} pueblo={820} e={1.3} horizonte={1240} /></Fondo>
+      <SombraPie c={{ ...C2, y: C2.y + dy }} />
       <Plana id="v3e-q2-corr" fig={a.fig} c={{ ...C2, y: C2.y + dy }} />
       <Rotulo3 id="v3e-q2-r" texto={ROT_JUEZ.texto} linea2={ROT_JUEZ.linea2} x={ROT_JUEZ_X} y={216} ancla={{ x: cab.x + 40, y: cab.y - 70 }} k={tramo(f, BQ.juez, 10, 'ligero')} />
     </g>
@@ -205,8 +209,9 @@ const Q4: React.FC<{ f: number }> = ({ f }) => {
   const cab = FIG4[1].a.anclas.cabeza;
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} /></Fondo>
       <defs><clipPath id="v3e-q4-nivel"><rect x={0} y={0} width={1080} height={NIVEL4} /></clipPath></defs>
+      <SombraPie c={C4C} />
       <Plana id="v3e-q4-corr" fig={CORR4.fig} c={C4C} clipMundo="v3e-q4-nivel" />
       <line x1={0} y1={NIVEL4} x2={600} y2={NIVEL4} stroke={TINTA.tinta} strokeWidth={6} strokeLinecap="round" />
       {kSuelo > 0.002 ? (
@@ -220,6 +225,7 @@ const Q4: React.FC<{ f: number }> = ({ f }) => {
         return (
           <g key={k}>
             {kLleno < 0.999 ? <Plana id={`v3e-q4-s${k}`} fig={FIG4[k].a.fig} c={FIG4[k].c} k={kSil} caja={[-300, 640]} apagado fondo={SIL4} /> : null}
+            <SombraPie c={FIG4[k].c} op={kLleno} />
             <Plana id={`v3e-q4-t${k}`} fig={FIG4[k].a.fig} c={FIG4[k].c} k={kLleno} caja={[-300, 640]} />
           </g>
         );
@@ -239,6 +245,7 @@ const Q5: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo><FondoPueblo y0={0} alto={1920} pueblo={230} e={1.0} horizonte={1120} /></Fondo>
+      <SombraPie c={C5} />
       <Plana id="v3e-q5-t" fig={T5.fig} c={C5} />
       <FlechaFlujo id="v3e-q5-trib" desde={{ x: ch.x + 40, y: ch.y - 20 }} hasta={{ x: CORONA5.x, y: CORONA5.y + 40 }} sagita={-90} k={k}
         color={TINTA.tinta} relleno={TINTA.luz} contorno={4} anchoCinta={22} />
@@ -258,7 +265,8 @@ const Q6: React.FC<{ f: number }> = ({ f }) => {
   const e = 1 + 0.04 * tramo(f, t0, PLANOS34.Q6[1] - t0, 'natural');
   return (
     <g transform={`translate(540 760) scale(${e.toFixed(5)}) translate(-540 -760)`}>
-      <Fondo><rect x={-100} y={-100} width={1280} height={2120} fill={FONDO3.cielo} /></Fondo>
+      <Fondo><Liso x={-100} y={-100} width={1280} height={2120} fill={FONDO3.cielo} /></Fondo>
+      <SombraPie c={c} />
       <Plana id="v3e-q6-t" fig={a.fig} c={c} />
     </g>
   );
@@ -281,14 +289,13 @@ const SURCOS = [0, 1, 2, 3, 4].map((i) => {
 const Q7: React.FC<{ f: number }> = ({ f }) => (
   <g>
     <Fondo>
-      <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.cielo} />
-      <Con d={R(-20, 1180, 1120, 760)} fill={FONDO3.campo} linea={FONDO3.lineaMedia} ancho={3} />
+      <Altiplano hz={1180} matas={false} />
     </Fondo>
     {SURCOS.map((d, i) => (
       <path key={i} d={d} fill="none" stroke={FONDO3.lineaCerca} strokeWidth={9 + i * 2} strokeLinecap="round" pathLength={1}
         strokeDasharray={`${tramo(f, PLANOS34.Q7[0] + 2 + i * 3, 24, 'natural')} 1`} />
     ))}
-    {FIG7.map((g, j) => <Plana key={j} id={`v3e-q7-${j}`} fig={g.a.fig} c={g.c} />)}
+    {FIG7.map((g, j) => <g key={j}><SombraPie c={g.c} /><Plana id={`v3e-q7-${j}`} fig={g.a.fig} c={g.c} /></g>)}
   </g>
 );
 
@@ -323,26 +330,29 @@ const PUNO8: Pt = { x: 400, y: 470 };
 const giro8 = (f: number) => mix(-72, 18, tramo(f, Q8_0, 9, 'natural'));
 /** la chuspa en coordenadas del puño: el FONDO en el agarre (0, 0), el cuerpo cuelga hacia +y, la boca en +y */
 export const CHUSPA8: Pieza[] = [
-  { nombre: 'cuerpo', valor: 'luz', formas: [forma([[-30, -14], [30, -14], [36, 40], [30, 88], esq([22, 98]), esq([-22, 98]), [-30, 88], [-36, 40]])],
+  { nombre: 'cuerpo', valor: 'tejido', formas: [forma([[-30, -14], [30, -14], [36, 40], [30, 88], esq([22, 98]), esq([-22, 98]), [-30, 88], [-36, 40]])],
     lineas: [
       linea([[-34, 34], [34, 34]], { ancho: 1.1 }), linea([[-35, 58], [35, 58]], { ancho: 1.1 }),
       // una franja de rombos entre las dos rayas (el tejido), no rayas sueltas: ya no se lee como dedos de guante
       linea([[-30, 46], [-22, 38], [-14, 46], [-6, 38], [2, 46], [10, 38], [18, 46], [26, 38], [32, 44]].map(([x, y]) => [x, y] as P), { ancho: 0.9 }),
     ] },
-  { nombre: 'boca', valor: 'luz', formas: [forma([esq([-22, 98]), esq([22, 98]), esq([28, 112]), esq([-28, 112])])] },
+  { nombre: 'boca', valor: 'tejido', formas: [forma([esq([-22, 98]), esq([22, 98]), esq([28, 112]), esq([-28, 112])])] },
 ];
 export const BOCA8: P = [0, 112];
 const rotar = (p: P, g: number): P => { const a = (g * Math.PI) / 180; return [p[0] * Math.cos(a) - p[1] * Math.sin(a), p[0] * Math.sin(a) + p[1] * Math.cos(a)]; };
 const puno8Mundo = (p: P, g: number): Pt => { const q = rotar(p, g); return { x: PUNO8.x + SM * q[0], y: PUNO8.y + SM * q[1] }; };
 
 const MONEDA_RX = 22, MONEDA_RY = 7.5;
-export const MonedaL: React.FC<{ c: P; punteada?: boolean; r?: number }> = ({ c, punteada, r = 1 }) => (
+export const MonedaL: React.FC<{ c: P; punteada?: boolean; r?: number }> = ({ c, punteada, r = 1 }) => {
+  const { pulido } = useContext(VarianteSh03); // ronda 2: plata propia (COLOR_OBJETO); sin la bandera, luz como siempre
+  return (
   <g>
-    <ellipse cx={c[0]} cy={c[1]} rx={MONEDA_RX * r} ry={MONEDA_RY * r} fill={TINTA.luz} fillOpacity={punteada ? 0.25 : 1} stroke={TINTA.tinta} strokeWidth={1.5}
+    <ellipse cx={c[0]} cy={c[1]} rx={MONEDA_RX * r} ry={MONEDA_RY * r} fill={pulido ? COLOR_OBJETO.plata : TINTA.luz} fillOpacity={punteada ? 0.25 : 1} stroke={TINTA.tinta} strokeWidth={1.5}
       strokeDasharray={punteada ? '4 3' : undefined} />
     {punteada ? null : <ellipse cx={c[0]} cy={c[1]} rx={MONEDA_RX * 0.55 * r} ry={MONEDA_RY * 0.55 * r} fill="none" stroke={TINTA.tinta} strokeWidth={0.9} />}
   </g>
-);
+  );
+};
 
 /**
  * La PALMA DEL CORREGIDOR (elenco: `mano` abierta, palma arriba, dedos simplificados), con la manga negra y el puño claro de la
@@ -393,7 +403,7 @@ const Q8: React.FC<{ f: number }> = ({ f }) => {
   const ancho = 16 * SM * 2;
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.campo} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.campo} /></Fondo>
       {/* la manga clara del que paga, con el puño de tinta del unku (como en el elenco) */}
       <g opacity={pago < 0.999 ? pago : undefined}>
         <line x1={codo.x} y1={codo.y} x2={muneca.x} y2={muneca.y} stroke={TINTA.tinta} strokeWidth={ancho + 10} strokeLinecap="round" />
@@ -436,10 +446,11 @@ const Q9: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo>
-        <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.cielo} />
-        <Con d={R(-20, 1000, 1120, 940)} fill={FONDO3.campo} linea={FONDO3.lineaMedia} ancho={3} />
+        <Altiplano hz={1000} />
       </Fondo>
+      <SombraPie c={C9C} />
       <Plana id="v3e-q9-corr" fig={CORR9.fig} c={C9C} />
+      <SombraPie c={C9T} />
       <Plana id="v3e-q9-t" fig={a.fig} c={C9T} />
       <FlechaFlujo id="v3e-q9-cobra" desde={{ x: desde.x + 20, y: desde.y - 60 }} hasta={{ x: palma.x + 10, y: palma.y + 20 }} sagita={-70} k={k}
         color={TINTA.tinta} relleno={TINTA.luz} contorno={4} anchoCinta={20} />
@@ -532,7 +543,7 @@ const Tablero: React.FC<{ f: number }> = ({ f }) => {
   const bocaPotosi: Pt = { x: MED_POS[0].x + BOCAMINA.x, y: MED_POS[0].y + BOCAMINA.y };
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} /></Fondo>
       {/* el arca (quien cobra), arriba: punteada en «hasta» (el destino se anuncia), cae llena en «cajas» */}
       {kArca < 0.999 && f >= HASTA10 ? (
         <g opacity={tramo(f, HASTA10, 5, 'ligero') * (1 - kArca)} transform={`translate(${ARCA.x} ${ARCA_BASE}) scale(${ARCA_S}) translate(${-ARCA.x} ${-ARCA.base})`}>
@@ -617,8 +628,7 @@ const Q12: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo>
-        <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.palacio} />
-        <Con d={R(-20, 1180, 1120, 760)} fill={FONDO3.plaza} />
+        <MuroMesa borde={1180} />
       </Fondo>
       <Obj fig={LIBRO_FIG} x={LIBRO.x} y={LIBRO.y} s={LIBRO.s} />
       <g transform={`translate(${LIBRO.x} ${LIBRO.y}) scale(${LIBRO.s})`}>

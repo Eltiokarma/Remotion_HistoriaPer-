@@ -12,7 +12,7 @@ import { TINTA } from '../../tinta/estilo';
 import { figura2, type Opciones2, type Tipo2 } from './personajes2/elenco';
 import { espejar2, type Figura2, type P, type Rig } from './personajes2/figura';
 import { FiguraPlana } from './personajes2/Personaje2';
-import { medidaRotulo, ROT } from './personajes2/Rotulo2';
+import { medidaRotulo, ROT, useClave } from './personajes2/Rotulo2';
 import type { Pt } from './mundo3';
 
 export type Colocar = { x: number; y: number; s: number; mira?: 1 | -1 };
@@ -68,6 +68,7 @@ export const Plana: React.FC<{
 export const Rotulo3: React.FC<{ id: string; x: number; y: number; texto: string; linea2?: string; ancla?: Pt; k: number; k2?: number; sale?: number }> = ({
   id, x, y, texto, linea2, ancla, k, k2, sale = 0,
 }) => {
+  const clave = useClave();
   if (k <= 0.002 || sale >= 0.999) return null;
   const { w, h: h2 } = medidaRotulo(texto, linea2);
   const h1 = medidaRotulo(texto).h;
@@ -105,7 +106,7 @@ export const Rotulo3: React.FC<{ id: string; x: number; y: number; texto: string
           ) : null}
           <g clipPath={kT < 0.999 ? `url(#${id}-escribe)` : undefined}>
             <rect x={x} y={y} width={w} height={h} rx={6} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={ROT.borde} />
-            <text x={x + ROT.padX} y={y + ROT.padY + ROT.grande * 0.78} fontFamily={fuente.maquina} fontSize={ROT.grande} fill={TINTA.tinta}>{texto}</text>
+            <text x={x + ROT.padX} y={y + ROT.padY + ROT.grande * 0.78} {...clave} fontSize={ROT.grande} fill={TINTA.tinta}>{texto}</text>
             {linea2 && kL2 > 0.002 ? (
               <g>
                 {kL2 < 0.999 ? (

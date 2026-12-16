@@ -31,6 +31,7 @@ import type { Pt } from '../mundo3';
 import { entrePoses2, rigDe2 } from '../personajes2/elenco';
 import { corona2, sitial2 } from '../personajes2/objetos2';
 import { FiguraPlana } from '../personajes2/Personaje2';
+import { TextoClave } from '../personajes2/Rotulo2';
 import { Con, FondoSalon, R } from './fondos';
 import { BolsaPunteada, Fondo, Obj } from './PlanosB1B2';
 import { Arca, ARCA, Cinta, CORONA11, CORONITA, Flujo, Peso } from './PlanosB3B4';
@@ -63,7 +64,7 @@ export const Tag: React.FC<{ w: number; h: number; texto?: string; tam?: number;
     <path d={`M0 0H${w}L${w + h * 0.32} ${h / 2}L${w} ${h}H0Z`} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} />
     <circle cx={w + 2} cy={h / 2} r={h * 0.08} fill={ojal} stroke={TINTA.tinta} strokeWidth={3} />
     {texto && escribe > 0.002 ? (
-      <text x={18} y={h / 2 + tam * 0.36} fontFamily={fuente.maquina} fontSize={tam} fill={TINTA.tinta} opacity={clamp(escribe)}>{texto}</text>
+      <TextoClave x={18} y={h / 2 + tam * 0.36} fontSize={tam} fill={TINTA.tinta} opacity={clamp(escribe)}>{texto}</TextoClave>
     ) : null}
   </g>
 );

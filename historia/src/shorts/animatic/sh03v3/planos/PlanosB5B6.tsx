@@ -18,7 +18,8 @@ import { bolsaObj, corona2 } from '../personajes2/objetos2';
 import { FiguraPlana } from '../personajes2/Personaje2';
 import { useContext } from 'react';
 import { VarianteSh03 } from '../variante';
-import { Con, FondoPlaza, FondoPueblo, FondoSalon, R } from './fondos';
+import { claveTipo } from '../personajes2/Rotulo2';
+import { Altiplano, Con, FondoPlaza, FondoPueblo, FondoSalon, Liso, SombraPie } from './fondos';
 import { BolsaPunteada, Fondo, Obj } from './PlanosB1B2';
 import { BOCA8, CHUSPA8, Cinta, MonedaL, PalmaCorregidor } from './PlanosB3B4';
 
@@ -45,16 +46,27 @@ const ROT_1678 = 'en venta desde 1678';
 /* ═════════════════════ la etiqueta del cargo (rima con la del sillón, P2) ═════════════════════ */
 /** Coordenadas locales: el OJAL en (0, 0), la punta hacia −x, el cuerpo hacia +x. `letras` = cuántas letras se ven. */
 const ETQ = { w: 760, h: 140, tam: 60 };
-const EtiquetaCargo: React.FC<{ letras?: number; texto?: boolean }> = ({ letras = 99, texto = true }) => (
+const EtiquetaCargo: React.FC<{ letras?: number; texto?: boolean }> = ({ letras = 99, texto = true }) => {
+  const { pulido } = useContext(VarianteSh03);
+  return (
   <g>
     <path d={`M40 ${-ETQ.h / 2}H${40 + ETQ.w}V${ETQ.h / 2}H40L0 ${ETQ.h / 2 - 34}V${-ETQ.h / 2 + 34}Z`} fill={TINTA.luz} stroke={TINTA.tinta}
       strokeWidth={5} strokeLinejoin="round" />
     <circle cx={22} cy={0} r={10} fill={FONDO3.ocre} stroke={TINTA.tinta} strokeWidth={3} />
     {texto ? (
-      <text x={66} y={ETQ.tam * 0.36} fontFamily={fuente.maquina} fontSize={ETQ.tam} fill={TINTA.tinta}>{ROT_1678.slice(0, letras)}</text>
+      pulido ? (
+        // ronda 2: el año es el dato; el resto, apoyo en regular
+        <text x={66} y={ETQ.tam * 0.36} fontFamily={fuente.maquina} fontSize={ETQ.tam} fill={TINTA.tinta}>
+          {ROT_1678.slice(0, Math.min(letras, ROT_1678.length - 4))}
+          {letras > ROT_1678.length - 4 ? <tspan {...claveTipo(true)}>{ROT_1678.slice(ROT_1678.length - 4, letras)}</tspan> : null}
+        </text>
+      ) : (
+        <text x={66} y={ETQ.tam * 0.36} fontFamily={fuente.maquina} fontSize={ETQ.tam} fill={TINTA.tinta}>{ROT_1678.slice(0, letras)}</text>
+      )
     ) : null}
   </g>
-);
+  );
+};
 /** la etiqueta colgada de un punto (el pomo de la vara) por un cordón; `giro` = balanceo en grados */
 const Colgada: React.FC<{ de: Pt; largo: number; s: number; giro: number; letras?: number; texto?: boolean; cae?: number }> = ({ de, largo, s, giro, letras, texto, cae = 0 }) => {
   const a = ((90 - giro) * Math.PI) / 180;
@@ -84,6 +96,7 @@ const R1: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo><FondoPueblo y0={0} alto={1920} pueblo={820} e={1.3} horizonte={1240} /></Fondo>
+      <SombraPie c={C_R1} />
       <Plana id="v3e-r1-corr" fig={armar('corregidor', rigR1(f), {}, C_R1).fig} c={C_R1} />
       {f >= BR.vendia1 ? <Colgada de={POMO_R1} largo={520} s={0.5} giro={giro} texto={false} cae={(1 - kCae) * 900} /> : null}
     </g>
@@ -99,7 +112,7 @@ const R2: React.FC<{ f: number }> = ({ f }) => {
   const letras = Math.floor(ROT_1678.length * clamp((f - BR.mil + 4) / 30));
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.cielo} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.cielo} /></Fondo>
       {/* el palo de la vara y su pomo: el cargo es del corregidor */}
       <line x1={POMO_R2.x} y1={POMO_R2.y + 30} x2={POMO_R2.x - 30} y2={2000} stroke={TINTA.tinta} strokeWidth={46} strokeLinecap="round" />
       <circle cx={POMO_R2.x} cy={POMO_R2.y} r={44} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={8} />
@@ -133,6 +146,7 @@ const R4: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo><FondoPlaza portada={500} e={1.3} piso={1560} /></Fondo>
+      <SombraPie c={C_R4} />
       <Plana id="v3e-r4-cri" fig={CRIOLLO_R4.fig} c={C_R4} />
       <Rotulo3 id="v3e-r4-r" texto="criollos ricos" x={110} y={360} ancla={{ x: cab.x - 30, y: cab.y - 150 }} k={tramo(f, BR.criollos, 8, 'ligero')} />
     </g>
@@ -213,7 +227,7 @@ const R5: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo>
-        <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.cielo} />
+        <Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.cielo} />
         <rect x={0} y={MAR_Y} width={1080} height={ORILLA_Y - MAR_Y + 40} fill={FONDO3.cerroLejos} />
         {[0, 1, 2].map((i) => (
           <path key={i} d={`M${-40 + i * 60} ${MAR_Y + 60 + i * 60}c60 -14 120 14 180 0s120 14 180 0s120 14 180 0s120 14 180 0s120 14 180 0s120 14 180 0`}
@@ -223,6 +237,7 @@ const R5: React.FC<{ f: number }> = ({ f }) => {
       </Fondo>
       <line x1={xN + 170} y1={MAR_Y + 262} x2={1120} y2={MAR_Y + 262} stroke={TINTA.tinta} strokeWidth={6} strokeDasharray="2 22" strokeLinecap="round" />
       <Nave x={xN} y={MAR_Y + 250} s={1.3} cabeceo={cabeceo} ola={5 * Math.sin(t * 3.1)} />
+      <SombraPie c={C_R5} op={tramo(f, BR.nacidos - 2, 12, 'natural')} />
       <Plana id="v3e-r5-cri" fig={CRIOLLO_R5.fig} c={C_R5} k={tramo(f, BR.nacidos - 2, 12, 'natural')} caja={[-300, 700]} />
     </g>
   );
@@ -237,7 +252,7 @@ const R6: React.FC<{ f: number }> = ({ f }) => {
   const dy = vacia ? asienta(t, (BR.compraba + 16) / FPS, 10, 12, 7) : 0;
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.plaza} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.plaza} /></Fondo>
       <g transform="translate(150 360) rotate(10) scale(0.85)"><EtiquetaCargo /></g>
       <Obj fig={vacia ? BOLSA_VACIA : BOLSA_LLENA} x={420} y={1420 + dy} s={4.2} />
       {/* la plata del criollo sube a la etiqueta: compra el cargo */}
@@ -256,6 +271,7 @@ const R7: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo><FondoPueblo y0={0} alto={1920} pueblo={820} e={1.3} horizonte={1240} espejo /></Fondo>
+      <SombraPie c={C_R7} />
       <Plana id="v3e-r7-corr" fig={CORR_R7.fig} c={C_R7} />
       <Colgada de={CORR_R7.anclas.vara} largo={200} s={0.42} giro={0} texto={false} />
       {/* lo que espera recuperar: la bolsa punteada (rima con P5, el comerciante) baja a la palma del corregidor */}
@@ -279,6 +295,7 @@ const R8: React.FC<{ f: number }> = ({ f }) => {
         <Cinta key={i} d={`M${p.x} ${p.y}Q${(p.x + palma.x) / 2} ${Math.max(p.y, palma.y) + 60} ${palma.x} ${palma.y + 10}`}
           k={tramo(f, BR.provincia - 14 + [0, 6, 11, 15][i], 22, 'pesado')} ancho={14} />
       ))}
+      <SombraPie c={C_R8} />
       <Plana id="v3e-r8-corr" fig={CORR_R8.fig} c={C_R8} />
     </g>
   );
@@ -314,8 +331,9 @@ const R9: React.FC<{ f: number }> = ({ f }) => {
   const { exentos } = useContext(VarianteSh03);
   return (
   <g>
-    <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} /></Fondo>
+    <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} /></Fondo>
     <defs><clipPath id="v3e-r9-nivel"><rect x={0} y={0} width={1080} height={NIVEL9} /></clipPath></defs>
+    <SombraPie c={C9C} />
     <Plana id="v3e-r9-corr" fig={CORR9.fig} c={C9C} clipMundo="v3e-r9-nivel" />
     <line x1={0} y1={NIVEL9} x2={600} y2={NIVEL9} stroke={TINTA.tinta} strokeWidth={6} strokeLinecap="round" />
     <line x1={lugar9(10).x - 90} y1={lugar9(10).pie - 4} x2={lugar9(0).x + 120} y2={lugar9(0).pie + 6} stroke={TINTA.tinta} strokeWidth={6} strokeLinecap="round" />
@@ -326,6 +344,7 @@ const R9: React.FC<{ f: number }> = ({ f }) => {
       return (
         <g key={i}>
           {g.exento && kLleno < 0.999 ? <Plana id={`v3e-r9-s${i}`} fig={g.a.fig} c={g.c} apagado fondo={FONDO3.cerro} /> : null}
+          <SombraPie c={g.c} op={kLleno} />
           <Plana id={`v3e-r9-f${i}`} fig={g.a.fig} c={g.c} k={kLleno} caja={[-300, 700]} />
         </g>
       );
@@ -357,7 +376,7 @@ const R10: React.FC<{ f: number }> = ({ f }) => {
   const puno = mano('v3e-r10-puno', [-24, 0], 0, -1, 'agarra');
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.campo} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.campo} /></Fondo>
       {/* la manga clara del que no tenía que pagar, desde abajo a la izquierda */}
       <line x1={-200} y1={2100} x2={x - 20} y2={PUNO10.y + 70} stroke={TINTA.tinta} strokeWidth={16 * SM10 * 2 + 10} strokeLinecap="round" />
       <line x1={-200} y1={2100} x2={x - 20} y2={PUNO10.y + 70} stroke={TINTA.luz} strokeWidth={16 * SM10 * 2} strokeLinecap="round" />
@@ -402,7 +421,7 @@ const R11: React.FC<{ f: number }> = ({ f }) => {
   const ancho = 13 * SM11 * 2;
   return (
     <g>
-      <Fondo><rect x={0} y={0} width={1080} height={1920} fill={FONDO3.campo} /></Fondo>
+      <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.campo} /></Fondo>
       {/* el brazo desnudo del muchacho (claro, más delgado que el del adulto de Q8) */}
       <line x1={codo.x} y1={codo.y} x2={muneca.x} y2={muneca.y} stroke={TINTA.tinta} strokeWidth={ancho + 10} strokeLinecap="round" />
       <line x1={codo.x} y1={codo.y} x2={muneca.x} y2={muneca.y} stroke={TINTA.luz} strokeWidth={ancho} strokeLinecap="round" />
@@ -437,11 +456,12 @@ const R12: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo>
-        <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.cielo} />
-        <Con d={R(-20, 1640, 1120, 300)} fill={FONDO3.campo} linea={FONDO3.lineaMedia} ancho={3} />
+        <Altiplano hz={1640} />
       </Fondo>
       <PalmaCorregidor id="v3e-r12-palma" x={PALMA12.x + 60} y={PALMA12.y} s={2.6} pila={2} rot={-10} />
+      <SombraPie c={C_R12A} />
       <Plana id="v3e-r12-anc" fig={ANC12.fig} c={C_R12A} />
+      <SombraPie c={C_R12M} op={kM} />
       <Plana id="v3e-r12-mul" fig={MUL12.fig} c={C_R12M} k={kM} caja={[-300, 700]} />
       <Cinta d={`M${cA.x + 40} ${cA.y - 60}C${cA.x + 120} ${cA.y - 400} 640 360 ${PALMA12.x - 40} ${PALMA12.y + 30}`} k={tramo(f, BR.mayores + 14, 20, 'pesado')} ancho={12} />
       <Cinta d={`M${cM.x - 20} ${cM.y - 60}C${cM.x - 40} ${cM.y - 300} 860 520 ${PALMA12.x - 20} ${PALMA12.y + 40}`} k={tramo(f, BR.discapacidad + 10, 18, 'pesado')} ancho={12} />
@@ -459,6 +479,7 @@ const R13: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo><FondoPueblo y0={0} alto={1920} pueblo={820} e={1.3} horizonte={1240} /></Fondo>
+      <SombraPie c={C_R13} op={tramo(f, BR.caciques - 6, 12, 'natural')} />
       <Plana id="v3e-r13-cac" fig={CAC13.fig} c={C_R13} k={tramo(f, BR.caciques - 6, 12, 'natural')} caja={[-360, 1000]} />
       <Rotulo3 id="v3e-r13-r" texto="cacique" linea2="jefe de su comunidad" x={96} y={216} ancla={{ x: cab.x - 30, y: cab.y - 120 }} k={tramo(f, BR.caciques - 4, 10, 'ligero')} />
       {/* auditoría 12-12: entraba en «caciques» + 2 y el plano corta en 2700: 1,36 s para 27 c (19,9 c/s); con − 4, 1,57 s (17,2 c/s) */}

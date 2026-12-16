@@ -14,7 +14,9 @@ import {
   capsula, circulo, conExtremos, contorno, elipse, extremos, girar, largo, mapa, mezcla, resta, suma, type Nodo, type P, type Seg,
 } from '../personajes/geometria';
 
-export type Valor = 'tinta' | 'luz' | 'ocre';
+export type Valor = 'tinta' | 'luz' | 'ocre' | 'cuero' | 'tejido' | 'tela' | 'plata';
+/** Ronda 2 (`pulido`): los objetos llevan color propio; sin la bandera cada uno cae a su valor de siempre (`FiguraPlana`). */
+export const VALOR_BASE: Record<Valor, 'tinta' | 'luz' | 'ocre'> = { tinta: 'tinta', luz: 'luz', ocre: 'ocre', cuero: 'tinta', tejido: 'luz', tela: 'luz', plata: 'luz' };
 /** Un trazo interior (pliegue, ceja, botón, raya). `lleno` = forma rellena sin contorno (ojo, botón). */
 export type Linea = { segs: Seg[]; color?: Valor; cerrado?: boolean; ancho?: number; lleno?: Valor };
 /**

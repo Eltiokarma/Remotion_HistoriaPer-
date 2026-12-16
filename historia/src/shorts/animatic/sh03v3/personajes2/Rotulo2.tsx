@@ -7,9 +7,11 @@
  * Qué rótulo va, en qué beat y con qué fuente: `ROTULOS2` (y `videos/shorts/ep1/sh03/v3/personajes2/rotulos.md`). Solo salen en
  * pantalla los de estado `listo`; los `[VERIFICAR]` se quedan en el README hasta tener folio.
  */
+import { useContext } from 'react';
 import { fuente } from '../../../../estilo/fuentes';
 import { TINTA } from '../../../tinta/estilo';
 import type { P } from './figura';
+import { VarianteSh03 } from '../variante';
 
 export const ROT = {
   /** cuerpos (px del lienzo de 1080): el del plan para rótulos (52) y el de la tira de exentos (40) */
@@ -20,6 +22,18 @@ export const ROT = {
   /** caracteres por segundo de lectura (`direccion-historia` §4.2) */
   cps: 17,
 } as const;
+
+/**
+ * Voz del DATO CLAVE (ronda 2, bandera `pulido`; revisión tipográfica de Karma 2026-12-16). «HA Maquina» (Special Elite) solo trae
+ * el peso regular y no se simula negrita (`font-synthesis`); la voz firme es «HA Mono» (IBM Plex Mono 600, de lomo igual: 0,6 em por
+ * carácter, así que no cambia el ancho de la caja que mide `medidaRotulo`). Sin `pulido` queda la máquina, como en la V4e.
+ * Regla: una negrita por nivel; el dato (nombre, cargo, cifra, año) en negrita y el apoyo (prenda, definición, nota) en regular.
+ */
+export const claveTipo = (pulido: boolean) =>
+  (pulido ? { fontFamily: fuente.mono, fontWeight: 600 } : { fontFamily: fuente.maquina }) as { fontFamily: string; fontWeight?: number };
+export const useClave = () => claveTipo(useContext(VarianteSh03).pulido);
+/** `<text>` del dato clave: con `pulido`, «HA Mono» 600; sin él, «HA Maquina» regular (igual que la V4e). No pasar `fontFamily`. */
+export const TextoClave: React.FC<React.SVGProps<SVGTextElement>> = (props) => <text {...useClave()} {...props} />;
 
 /** Segundos mínimos en pantalla para leer el rótulo (17 caracteres por segundo, nunca menos de 1 s). */
 export const lecturaS = (...lineas: (string | undefined)[]) => Math.max(1, lineas.filter(Boolean).join(' ').length / ROT.cps);
@@ -37,6 +51,7 @@ export const medidaRotulo = (texto: string, linea2?: string) => {
 export const RotuloSvg: React.FC<{ x: number; y: number; texto: string; linea2?: string; ancla?: P; k?: number; opacidad?: number }> = ({
   x, y, texto, linea2, ancla, k = 1, opacidad = 1,
 }) => {
+  const clave = useClave();
   const { w, h } = medidaRotulo(texto, linea2);
   // el hilo sale del borde de la tira más cercano al ancla
   let hilo: [P, P] | null = null;
@@ -56,7 +71,7 @@ export const RotuloSvg: React.FC<{ x: number; y: number; texto: string; linea2?:
         </g>
       ) : null}
       <rect x={x} y={y} width={w} height={h} rx={6} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={ROT.borde} />
-      <text x={x + ROT.padX} y={y + ROT.padY + ROT.grande * 0.78} fontFamily={fuente.maquina} fontSize={ROT.grande} fill={TINTA.tinta}>{texto}</text>
+      <text x={x + ROT.padX} y={y + ROT.padY + ROT.grande * 0.78} {...clave} fontSize={ROT.grande} fill={TINTA.tinta}>{texto}</text>
       {linea2 ? (
         <text x={x + ROT.padX} y={y + ROT.padY + ROT.grande * 0.82 + 10 + ROT.chico * 0.78} fontFamily={fuente.maquina} fontSize={ROT.chico} fill={TINTA.tinta}>{linea2}</text>
       ) : null}

@@ -95,11 +95,11 @@ export const bolsaPiezas = (o: P, abre: number, lleno = 1, brillo = false, nombr
   const mon: P[] = [[-20, -150], [4, -160], [24, -146]];
   const atras: Pieza[] = s > 0.01 ? mon.map((m, i) => {
     const c = suma(o, [m[0] * s, (-132 + (m[1] + 132) * s) * ky]);
-    return { nombre: `${nombre}-moneda${i}`, valor: 'luz' as Valor, formas: [conExtremos(elipse(c, 15 * s, 15 * s))], lineas: [{ segs: conExtremos(elipse(c, 8 * s, 8 * s)), cerrado: true, ancho: 0.7 }] };
+    return { nombre: `${nombre}-moneda${i}`, valor: 'plata' as Valor, formas: [conExtremos(elipse(c, 15 * s, 15 * s))], lineas: [{ segs: conExtremos(elipse(c, 8 * s, 8 * s)), cerrado: true, ancho: 0.7 }] };
   }) : [];
   const arrugas = lleno < 0.6 ? [linea(R([[-30, -40], [-10, -30], [12, -42]]), { ancho: 0.7 }), linea(R([[-20, -70], [4, -62]]), { ancho: 0.7 })] : [];
   const cuerpo: Pieza[] = [
-    { nombre, valor: 'luz', formas: [forma(R(nodos))],
+    { nombre, valor: 'tela', formas: [forma(R(nodos))],
       lineas: [linea(R([[-10, -78], [-20, -48], [-16, -18]]), { ancho: 0.7 }), linea(R([[22, -72], [30, -40]]), { ancho: 0.7 }), ...arrugas] },
     { nombre: `${nombre}-cordon`, valor: 'tinta', formas: [forma(R([[-w - 2, yc - 4], [0, yc - 1], [w + 2, yc - 4], [w + 3, yc + 6], [0, yc + 9], [-w - 3, yc + 6]]))] },
   ];
@@ -118,8 +118,8 @@ const palo = (nombre: string, F: P, arriba: number, abajo: number, giro: number,
   const tope = girar(suma(F, [0, -arriba - pomo * 0.9]), F, giro);
   return {
     piezas: [
-      { nombre, valor: 'tinta', formas: [cap(a, r, b, r)], halo: true },
-      { nombre: `${nombre}-pomo`, valor: 'luz', formas: [conExtremos(elipse(tope, pomo, pomo * 1.1, giro))],
+      { nombre, valor: 'cuero', formas: [cap(a, r, b, r)], halo: true },
+      { nombre: `${nombre}-pomo`, valor: 'plata', formas: [conExtremos(elipse(tope, pomo, pomo * 1.1, giro))],
         lineas: [linea([girar(suma(a, [-pomo * 0.9, 12 - pomo * 0.9]), a, giro), girar(suma(a, [pomo * 0.9, 12 - pomo * 0.9]), a, giro)], { ancho: 0.8 })] },
     ],
     punta: b, tope,
@@ -128,7 +128,7 @@ const palo = (nombre: string, F: P, arriba: number, abajo: number, giro: number,
 
 /** Monedas apiladas en el cuenco (de canto: elipses). */
 const pila = (base: P, n: number): Pieza[] => Array.from({ length: n }, (_, i) => ({
-  nombre: `pila${i}`, valor: 'luz' as Valor, formas: [conExtremos(elipse(suma(base, [i % 2 ? 3 : -2, -i * 11]), 27, 9))],
+  nombre: `pila${i}`, valor: 'plata' as Valor, formas: [conExtremos(elipse(suma(base, [i % 2 ? 3 : -2, -i * 11]), 27, 9))],
 }));
 
 /* ───────────────────────── cuerpo ───────────────────────── */
@@ -290,7 +290,7 @@ export const figura2 = (tipo: Tipo2, r: Rig, o: Opciones2 = {}): Figura2 => {
   const chuspaP = (ch: P, vacia: boolean, k = 1): Pieza => {
     const R = (ps: P[]) => ps.map(([x, y]) => suma(ch, [x * k, y * k]));
     return {
-      nombre: 'chuspa', valor: 'luz',
+      nombre: 'chuspa', valor: 'tejido',
       formas: [forma(R(vacia ? [[-30, -6], [30, -6], [28, 52], [-28, 52]] : [[-32, -6], [32, -6], [36, 50], [0, 62], [-36, 50]]).map((p, i) => (i < 2 ? esq(p) : p)))],
       lineas: [10, 22, 34].map((y) => linea(R([[-32, y], [32, y]]), { ancho: 1.3 })),
     };

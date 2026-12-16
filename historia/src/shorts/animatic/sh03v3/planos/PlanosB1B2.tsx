@@ -23,8 +23,9 @@ import { bolsaPiezas, entrePoses2, rigDe2 } from '../personajes2/elenco';
 import { mano, cap, type Figura2, type P, type Pieza } from '../personajes2/figura';
 import { bolsaObj, corona2, sitial2 } from '../personajes2/objetos2';
 import { FiguraPlana } from '../personajes2/Personaje2';
+import { TextoClave } from '../personajes2/Rotulo2';
 import { aD } from '../personajes/geometria';
-import { Con, FondoPlaza, FondoPueblo, FondoSalon, M, Pueblo, R } from './fondos';
+import { Con, FondoPlaza, FondoPueblo, FondoSalon, Liso, M, Pueblo, R, SombraContacto, SombraPie } from './fondos';
 import { APERTURA_V4, BE, PLANOS, planoEn } from './tiempos';
 import { v4sImagen } from '../retiempo';
 
@@ -74,7 +75,7 @@ const Etiqueta: React.FC<{ escribe?: number }> = ({ escribe = 1 }) => (
     <path d={`M0 0H${ETQ.w}V${ETQ.h}H0Z`} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} strokeLinejoin="round" />
     <path d={`M${ETQ.w - 6} 10L${ETQ.w + 34} ${ETQ.h / 2}L${ETQ.w - 6} ${ETQ.h - 10}`} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} strokeLinejoin="round" />
     <circle cx={ETQ.w + 8} cy={ETQ.h / 2} r={8} fill={FONDO3.palacio} stroke={TINTA.tinta} strokeWidth={3} />
-    <text x={22} y={ETQ.h / 2 + ETQ.tam * 0.36} fontFamily={fuente.maquina} fontSize={ETQ.tam} fill={TINTA.tinta} opacity={escribe}>250 000 pesos</text>
+    <TextoClave x={22} y={ETQ.h / 2 + ETQ.tam * 0.36} fontSize={ETQ.tam} fill={TINTA.tinta} opacity={escribe}>250 000 pesos</TextoClave>
   </g>
 );
 
@@ -103,7 +104,7 @@ const TIRA = { h: 84, aire: 10 } as const;
 export const Conversion: React.FC<{ k: number; e?: number; fila?: 0 | 1; texto?: string }> = ({ k, e = 1, fila = 0, texto }) => (k <= 0.002 ? null : (
   <g opacity={k} transform={`translate(26 ${ETQ.h + 12 + fila * (TIRA.h + TIRA.aire) * e - 14 * (1 - k)}) scale(${e})`}>
     <path d={`M0 0H600V${TIRA.h}H0Z`} fill={TINTA.papel} stroke={TINTA.tinta} strokeWidth={4} strokeLinejoin="round" />
-    <text x={22} y={60} fontFamily={fuente.maquina} fontSize={54} fill={TINTA.tinta}>{texto ?? (fila === 0 ? CONVERSION.usd : CONVERSION.soles)}</text>
+    <TextoClave x={22} y={60} fontSize={54} fill={TINTA.tinta}>{texto ?? (fila === 0 ? CONVERSION.usd : CONVERSION.soles)}</TextoClave>
   </g>
 ));
 /**
@@ -142,6 +143,7 @@ const P1: React.FC<{ f: number }> = ({ f }) => {
   return (
     <g>
       <Fondo><FondoPlaza portada={860} e={1.3} piso={1560} /></Fondo>
+      <SombraPie c={C1} op={tramo(f, BE.comerciante, 10, 'natural')} />
       <Plana id="v3e-com1" fig={a.fig} c={C1} k={tramo(f, BE.comerciante, 10, 'natural')} caja={[-260, 920]} />
       {/* el nombre se escribe con «conde» y la segunda línea con «comerciante» (Karma 12-13: el título no se decía hasta el final) */}
       <Rotulo3 id="v3e-r-com" texto={ROT_CONDE.texto} linea2={ROT_CONDE.linea2} x={96} y={330} ancla={sombrero}
@@ -284,6 +286,7 @@ const P3: React.FC<{ f: number }> = ({ f }) => {
     <g>
       <g transform={`translate(${centro.x} ${centro.y}) scale(${e.toFixed(5)}) translate(${-centro.x} ${-centro.y})`}>
         <Fondo><FondoSalon cx={S3.x} piso={S3.y} e={1.25} /></Fondo>
+        <SombraContacto x={S3.x + 8} y={S3.y - 6} rx={74 * S3.s} ry={15 * S3.s} />
         <Obj fig={SITIAL_APAGADO} x={S3.x} y={S3.y} s={S3.s} />
         <Obj fig={SITIAL_LUZ} x={S3.x} y={S3.y} s={S3.s} op={luz} />
         <g transform={desdeP2(S3)}><PilaYEtiqueta conv={1} /></g>
@@ -312,6 +315,7 @@ const P4: React.FC<{ f: number }> = ({ f }) => {
         <FondoPlaza portada={SITIAL_P4.x} e={0.9} piso={SITIAL_P4.y} />
         <Obj fig={SITIAL_LUZ} x={SITIAL_P4.x} y={SITIAL_P4.y} s={SITIAL_P4.s} />
       </Fondo>
+      <SombraPie c={C4} />
       <Plana id="v3e-com4" fig={a.fig} c={C4} />
       <Rotulo3 id="v3e-r-inv" texto="inversión" x={600} y={1424} ancla={sitial} k={tramo(f, BE.inversion, 10, 'ligero')} />
     </g>
@@ -595,7 +599,7 @@ const P9: React.FC<{ f: number; cerca?: boolean }> = ({ f, cerca }) => {
             <g transform={`translate(${chinche.x} ${chinche.y - 50 * (1 - cae)}) rotate(${(fi.rot + asienta(t, fi.cae / FPS, 1.6, 9, 2.4)).toFixed(3)}) scale(${g.sx.toFixed(4)} ${g.sy.toFixed(4)}) translate(${-FICHA.w / 2} -20)`}>
               <rect x={5} y={5} width={FICHA.w} height={FICHA.h} fill={TINTA.tinta} opacity={0.25} />
               <rect x={0} y={0} width={FICHA.w} height={FICHA.h} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={4} />
-              <text x={22} y={66} fontFamily={fuente.maquina} fontSize={FICHA.tam} fill={TINTA.tinta}>{fi.l1}</text>
+              <TextoClave x={22} y={66} fontSize={FICHA.tam} fill={TINTA.tinta}>{fi.l1}</TextoClave>
               <text x={22} y={114} fontFamily={fuente.maquina} fontSize={FICHA.tam} fill={TINTA.sombra}>{fi.l2}</text>
             </g>
             {kChi > 0.002 ? (
@@ -631,7 +635,7 @@ export const RAMAL10 = ['M540 420C470 520 330 600 280 740', 'M540 420C640 560 76
 /** El fondo de Q10 y Q13 (b3b4): el camino real que baja de la muralla de Lima y se abre hacia tres pueblos. */
 export const FondoProvincias: React.FC = () => (
   <Fondo>
-    <rect x={0} y={0} width={1080} height={1920} fill={FONDO3.campo} />
+    <Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.campo} />
     {/* cerros entre los pueblos */}
     <Con d={M([[-20, 1040], [120, 960], [300, 1010], [420, 980], [380, 1120], [-20, 1160]])} fill={FONDO3.cerro} linea={FONDO3.lineaLejos} ancho={3} />
     <Con d={M([[700, 1180], [880, 1090], [1100, 1140], [1100, 1300], [760, 1280]])} fill={FONDO3.cerro} linea={FONDO3.lineaLejos} ancho={3} />
@@ -667,6 +671,7 @@ const P11: React.FC<{ f: number }> = ({ f }) => {
       <Fondo><FondoPueblo y0={0} alto={1920} pueblo={720} e={1.0} horizonte={1250} /></Fondo>
       <path d={`M${pomo.x + 120} -20C${pomo.x + 100} ${pomo.y * 0.5} ${pomo.x + 30} ${pomo.y - 60} ${pomo.x} ${pomo.y - 20}`} fill="none" stroke={TINTA.tinta} strokeWidth={9} strokeLinecap="round"
         pathLength={1} strokeDasharray={`${kMando} 1`} />
+      <SombraPie c={C11} op={tramo(f, BE.corregidor, 10, 'natural')} />
       <Plana id="v3e-corr" fig={CORR11.fig} c={C11} k={tramo(f, BE.corregidor, 10, 'natural')} caja={[-300, 920]} />
       <Rotulo3 id="v3e-r-corr" texto="corregidor" x={ROT_CORR.x} y={ROT_CORR.y} ancla={{ x: CORR11.anclas.cabeza.x + 70, y: CORR11.anclas.cabeza.y - 40 }} k={tramo(f, BE.corregidor + 3, 10, 'ligero')} />
     </g>

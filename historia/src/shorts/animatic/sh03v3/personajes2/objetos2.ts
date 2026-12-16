@@ -103,11 +103,11 @@ export const libro2 = (abierto = true, filas: [number, number] = [11, 5]): Figur
   const ps: Pieza[] = [];
   if (!abierto) {
     ps.push({ nombre: 'hojas', valor: 'luz', formas: [forma([esq([-140, -20]), esq([140, -20]), esq([146, -6]), esq([-134, -6])])] });
-    ps.push({ nombre: 'tapa', valor: 'tinta', formas: [forma([esq([-150, -24]), esq([-140, -220]), esq([150, -220]), esq([150, -24]), [0, -20]])],
+    ps.push({ nombre: 'tapa', valor: 'cuero', formas: [forma([esq([-150, -24]), esq([-140, -220]), esq([150, -220]), esq([150, -24]), [0, -20]])],
       lineas: [{ segs: forma([esq([-120, -200]), esq([130, -200]), esq([130, -44]), esq([-124, -44])]), cerrado: true, color: 'luz', ancho: 0.7 }] });
     return fin(ps, { centro: [0, -120], lomo: [-150, -120] });
   }
-  ps.push({ nombre: 'tapas', valor: 'tinta', formas: [forma([esq([-168, -10]), [-160, -226], [-80, -238], esq([0, -222]), [80, -238], [160, -226], esq([168, -10]), [80, -2], esq([0, 8]), [-80, -2]])] });
+  ps.push({ nombre: 'tapas', valor: 'cuero', formas: [forma([esq([-168, -10]), [-160, -226], [-80, -238], esq([0, -222]), [80, -238], [160, -226], esq([168, -10]), [80, -2], esq([0, 8]), [-80, -2]])] });
   const pagina = (s: 1 | -1) => forma([esq([0, -6]), [s * 40, -22], [s * 100, -20], esq([s * 154, -14]), esq([s * 150, -220]), [s * 100, -226], [s * 40, -228], esq([0, -214])]);
   const ancla: Record<string, P> = { centro: [0, -110] };
   const rayas = (s: 1 | -1, n: number) => Array.from({ length: n }, (_, i) => {
