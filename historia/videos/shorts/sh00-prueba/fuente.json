@@ -1,0 +1,25 @@
+{
+ "id": "sh00-prueba",
+ "titulo": "Prueba técnica del motor vertical",
+ "episodio": "Ep. 2 · Saqueo patriota",
+ "inicio": 0.5,
+ "cola": 1.8,
+ "clips": [
+  {"id": "a", "toma": "ep2·s00·f0", "pausa": 0.3},
+  {"id": "b", "toma": "ep2·s00·f1", "pausa": 0.3},
+  {"id": "c", "toma": "ep2·s00·f2", "pausa": 1.2},
+  {"id": "d", "toma": "ep2·s00·f6", "pausa": 0.5},
+  {"id": "e", "toma": "ep2·s00·f7", "pausa": 0.4}
+ ],
+ "claves": ["Londres", "España", "libras", "mitad"],
+ "planos": [
+  {"tipo": "portada", "desde": 0, "hasta": "a", "entra": "corte", "props": {"sobre": "Londres, 1822", "texto": "El Perú nació debiendo", "acento": "debiendo"}},
+  {"tipo": "ficha", "desde": "a", "hasta": "b", "entra": "funde", "props": {"lineas": ["LONDRES", "OCTUBRE DE 1822"]}},
+  {"tipo": "ruta", "desde": "b", "hasta": "c", "entra": "empuje", "beats": {"sale": "b:firma", "llega": "b.fin"}, "props": {"a": {"nombre": "Londres", "sub": "el préstamo"}, "b": {"nombre": "Lima", "sub": "en guerra con España"}, "objeto": "barco", "etiqueta": "primer préstamo extranjero"}},
+  {"tipo": "unidades", "desde": "c", "hasta": "d", "entra": "barrido", "beats": {"llega": "c:100", "marca": "c:75"}, "props": {"total": 100, "columnas": 10, "quitadas": 25, "modo": "caen", "simbolo": "£", "etiqueta": "promete devolver 100 libras", "etiqueta_quedan": "recibe 75", "etiqueta_quitadas": "25 no llegan"}},
+  {"tipo": "cifra", "desde": "d", "hasta": "e", "entra": "iris", "beats": {"cuenta": "d:mitad-0.6"}, "props": {"de": 100, "a": 50, "sufijo": "%", "etiqueta": "lo que llegó de los dos préstamos", "sub": "la mitad", "color": "rojo"}},
+  {"tipo": "palabra", "desde": "e", "hasta": "fin", "entra": "corte", "props": {"texto": "1826", "sub": "el Perú dejó de pagar", "color": "rojo"}}
+ ],
+ "sfx": [{"nombre": "golpe-tecla", "en": "a", "db": -14}, {"nombre": "monedas", "en": "c:75", "db": -12}, {"nombre": "sello", "en": "e:pagar", "db": -8}],
+ "musica": [{"pista": "001-el-hombre/musica/s00-tajadas.mp3", "desde": 0, "hasta": "fin", "nivel_db": -12, "duck_db": -10}]
+}

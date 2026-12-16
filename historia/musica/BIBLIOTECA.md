@@ -15,6 +15,7 @@
 
 ## Cómo entra una pista nueva
 
+0. **Dónde las sube Gerson/Karma:** la carpeta de Drive de la música de Suno, https://drive.google.com/drive/folders/1Pby76VzXJkx20H__H7yDofhrZanm-oA0 (compartida por enlace; Karma, 2026-12-13). Se baja sin conector: el HTML de la carpeta trae el `data-id` de cada archivo, y `https://drive.usercontent.google.com/download?id=<id>&export=download&confirm=t` entrega el WAV.
 1. WAV y stems (si los hay) a `historia/musica/suno/drive/` (fuera de git, CLAUDE §1.1·5); el MP3 recortado de cada escena sí va a git.
 2. Una fila en la tabla de abajo: origen, identificador de la canción (Suno lo escribe en el comentario del WAV), fecha, duración, LUFS, tonalidad y tempo (`python3` con librosa; `scripts/musica_compas.py` guarda los pulsos en `musica/rejillas.json`), carácter y licencia.
 3. El prompt, siguiendo `docs/REGLAS_SUNO.md` (v5/v5.5, LYRICS con instrumentos y acordes).
@@ -36,6 +37,8 @@ Instrumentales, con los prompts de `musica/prompts-suno-ep1-a-ep4.md` y de la au
 | `ep1-golpe_v1` | 146,4 s | −13,3 | do menor (el prompt pedía mi) | ≈ 61 BPM | 0,1–145,4 s | no | **Golpe.** La más pesada; picos de 78 a 90 s y de 108 a 118 s; cola de do y sol de 138 a 145 s (sirve de «nota» grave). |
 | `ep1-rebelion_v1` | 144,1 s | −16,0 | sol menor | ≈ 57 BPM | 0,4–143,2 s | no | **Protagonista / crecimiento.** Comienzo quieto; sube hacia el 102; golpe grave final en 138 s que decae hasta 141,5 s. |
 | `ep1-cierre_v1` | 150,0 s | −15,9 | do mayor (el prompt pedía terminar en la mayor) | ≈ 58 BPM | 0,4–148,3 s | no | **Cierre / chacona cansada.** Bordón de do grave de 138 a 148 s. |
+| `sh03-dos-cuentas_v1` | 94,8 s | −15,9 | (por medir) | (por medir) | ≈ 0–93 s | no | **sh03, las dos cuentas** (prompt en `videos/shorts/ep1/sh03/v4/musica_suno.md` §1). Bajada de Drive el 13-dic-2026 (archivo «sh03-dos-cuentas v1 1.wav»). Medido: nivel parejo de −16 a −23 dB por ventanas de 3 s; **no adelgaza al final** como pedía el prompt: el adelgazamiento se hace en el montaje. **Usada (V4e, 13-dic):** pista 0–58,3 s en sh03 87,7–145,8 s, con paso bajo a 320 Hz desde 51,5 s y salida 56,4–58,3 s (`public/shorts/ep1/sh03/animatic_v4/sh03-dos-cuentas_v1_tramo.mp3`, 160 kb/s, a −22 dB). |
+| `sh03-sillon-vacio_v1` | 94,6 s | (por medir) | (por medir) | (por medir) | ≈ 0–93 s | no | **sh03, el sillón vacío** (prompt en `musica_suno.md` §2). Bajada de Drive el 13-dic-2026 (archivo «sh03-sillon-vacio v1 1.wav»). **Usada (V4e, 13-dic):** pista 0,8–21,8 s en sh03 147,6–166,9 s, de «La venta de cargos» al cruce con la cama (`public/shorts/ep1/sh03/animatic_v4/sh03-sillon-vacio_v1_tramo.mp3`, 160 kb/s, a −22 dB). |
 | `serie-mascotas_v1` | 89,6 s | −15,7 | la menor | ≈ 105 BPM | 0,0–87,9 s | no | **Mascotas.** Pizzicato pícaro de 0 a 6 s; nota grave de la de 84 a 88 s. Es motivo del gato, no cama. |
 | `ep2-recorrido_v1` | 144,8 s | −15,9 | sol dórico / sib mayor (ambiguo) | ≈ 75 BPM | 0,4–142,5 s | no | **Recorrido «el mar».** Pensada para el Ep. 2 (el préstamo que llega por el Atlántico y la plata que se va por el Pacífico). Identificador de Suno y fecha: **[VERIFICAR]** (no constan). Usada ya en Ep. 1 s06–s07 (música v3) y en el Ep. 2 v4 (propuesta, columna del episodio: tres tramos seguidos de la pista, `tp` 1,2–141,4 s, en s03–s08). |
 

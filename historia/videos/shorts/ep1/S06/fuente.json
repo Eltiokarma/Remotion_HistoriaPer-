@@ -1,0 +1,541 @@
+{
+  "id": "ep1-S06",
+  "titulo": "De la piña al fraude",
+  "guion": "videos/shorts/ep1/guiones/v2/S06.md",
+  "folio": 6,
+  "fps": 30,
+  "duracion_c_guion": 3112,
+  "aires": [
+    {
+      "c": 1276,
+      "mas": 39,
+      "motivo": "§5.6 del arbitraje: el pan de 140 cuadros pasa de 1000 px/s de pico; el aire de f9 → f10 sube de 1,2 a 2,5 s para tener 180 cuadros de pan"
+    }
+  ],
+  "riel": [
+    {
+      "anio": "1758",
+      "x": 140
+    },
+    {
+      "anio": "1764",
+      "x": 420
+    }
+  ],
+  "voz": [
+    {
+      "id": "f1",
+      "toma": "ep1·s05·f1",
+      "en": 0.2
+    },
+    {
+      "id": "f2",
+      "toma": "ep1·s05·f2",
+      "en": 5.52
+    },
+    {
+      "id": "f3",
+      "toma": "ep1·s05·f3",
+      "en": 11.94
+    },
+    {
+      "id": "f4",
+      "toma": "ep1·s05·f4",
+      "en": 14.28
+    },
+    {
+      "id": "f5",
+      "toma": "ep1·s05·f5",
+      "en": 18.4
+    },
+    {
+      "id": "f6",
+      "toma": "ep1·s05·f6",
+      "en": 21.82
+    },
+    {
+      "id": "f7",
+      "toma": "ep1·s05·f7",
+      "en": 26.28
+    },
+    {
+      "id": "f8",
+      "toma": "ep1·s05·f8",
+      "en": 32.02
+    },
+    {
+      "id": "f9",
+      "toma": "ep1·s05·f9",
+      "en": 39.02
+    },
+    {
+      "id": "f10",
+      "toma": "ep1·s05·f10",
+      "en": 42.54
+    },
+    {
+      "id": "f11",
+      "toma": "ep1·s05·f11",
+      "en": 46.52
+    },
+    {
+      "id": "f12",
+      "toma": "ep1·s05·f12",
+      "en": 49.78
+    },
+    {
+      "id": "f13",
+      "toma": "ep1·s05·f13",
+      "en": 55.6
+    },
+    {
+      "id": "f14",
+      "toma": "ep1·s05·f14",
+      "en": 60.34
+    },
+    {
+      "id": "f15",
+      "toma": "ep1·s05·f15",
+      "en": 64.58
+    },
+    {
+      "id": "f16",
+      "toma": "ep1·s05·f16",
+      "en": 66.12
+    },
+    {
+      "id": "f17",
+      "toma": "ep1·s05·f17",
+      "en": 73.14
+    },
+    {
+      "id": "f18",
+      "toma": "ep1·s05·f18",
+      "en": 80.24
+    },
+    {
+      "id": "f19",
+      "toma": "ep1·s05·f19",
+      "en": 86.34
+    },
+    {
+      "id": "f20",
+      "toma": "ep1·s05·f20",
+      "en": 91.44
+    },
+    {
+      "id": "f23b",
+      "toma": "ep1·s05·f23",
+      "en": 99.04,
+      "desde": 117.76,
+      "hasta": 120.96,
+      "motivo": "tramo final de f23 («y el mercurio del rey terminaba haciendo plata para otros»), corte medido en el guion §1"
+    }
+  ],
+  "claves": [
+    "monopolio",
+    "Corona",
+    "piña",
+    "quinto",
+    "décima",
+    "quintar",
+    "fraude",
+    "Ulloa",
+    "Quiroz",
+    "Lima",
+    "dos"
+  ],
+  "beats": {
+    "ficha_sale": 60,
+    "monopolio": {
+      "c": 35,
+      "palabra": "f1:monopolio"
+    },
+    "adelantaba": {
+      "c": 242,
+      "palabra": "f2:adelantaba"
+    },
+    "pano1": 321,
+    "lamina": 339,
+    "gota": 404,
+    "atenua": 428,
+    "nodo1": {
+      "c": 468,
+      "palabra": "f4:mineral"
+    },
+    "flecha1": 478,
+    "gota_cae": 491,
+    "contacto": {
+      "c": 505,
+      "palabra": "f4:mezclaba"
+    },
+    "rastro1": 552,
+    "nombre2": {
+      "c": 572,
+      "palabra": "f5:pega"
+    },
+    "calentaba": {
+      "c": 759,
+      "palabra": "f6:calentaba"
+    },
+    "vapor": {
+      "c": 843,
+      "palabra": "f7:vapor"
+    },
+    "pina": {
+      "c": 1083,
+      "palabra": "f8:piña"
+    },
+    "pano2": 1119,
+    "pan": 1155,
+    "fundicion": {
+      "c": 1304,
+      "palabra": "f10:fundición"
+    },
+    "quinto": {
+      "c": 1455,
+      "palabra": "f11:quinto"
+    },
+    "decima": {
+      "c": 1642,
+      "palabra": "f12:décima"
+    },
+    "quintar": {
+      "c": 1705,
+      "palabra": "f13:quintar"
+    },
+    "sello": {
+      "c": 1787,
+      "palabra": "f13:sello"
+    },
+    "prohibia": {
+      "c": 1818,
+      "palabra": "f14:prohibía"
+    },
+    "placa_sale": 1983,
+    "almacen": {
+      "c": 2158,
+      "palabra": "f16:almacén"
+    },
+    "despojo": {
+      "c": 2175,
+      "palabra": "f16:rey"
+    },
+    "corte": 2185,
+    "quiroz": {
+      "c": 2244,
+      "palabra": "f17:Quiroz"
+    },
+    "sin_quintar": {
+      "c": 2422,
+      "palabra": "f18:sin"
+    },
+    "dos": {
+      "c": 2772,
+      "palabra": "f20:dos"
+    },
+    "suspension": 2884,
+    "pano3": 2929,
+    "rey_final": {
+      "c": 2999,
+      "palabra": "f23b:rey"
+    },
+    "otros": {
+      "c": 3051,
+      "palabra": "f23b:otros"
+    },
+    "rubrica": 3076,
+    "folio_sig": 3094,
+    "fin": 3112
+  },
+  "duraciones": {
+    "pan": 180
+  },
+  "textos": {
+    "ficha": "HUANCAVELICA · MINA DEL REY",
+    "del_rey": "del rey",
+    "pregunta_1": "¿Cómo se roba al rey",
+    "pregunta_2": "en su propia mina?",
+    "monopolio": "monopolio de la Corona",
+    "adelantos": "adelantos del tesoro a los mineros",
+    "azogue": "azogue (mercurio)",
+    "nodo1": "mineral molido",
+    "verbo1": "se mezcla",
+    "nodo2": "plata + mercurio",
+    "verbo2": "se calienta",
+    "nodo3": "piña",
+    "mina": "mina",
+    "fundicion": "fundición",
+    "almacen": "almacén del rey",
+    "recua": "recua de plata",
+    "quinto": "QUINTO REAL",
+    "decima": "(ya era la décima · fuente externa)",
+    "quintar": "quintar",
+    "ley_1": "prohibido venderla antes de quintarla",
+    "ley_2": "Quiroz, pp. 92 y 129 (n. 2)",
+    "despojo": "despojo",
+    "segun_ulloa": "según Ulloa",
+    "quiroz": "Quiroz, p. 84",
+    "alcabala": "y la alcabala",
+    "para_otros": "para otros"
+  },
+  "musica": {
+    "pista": "ep2-recorrido_v1",
+    "alinear": {
+      "beat": "dos",
+      "rango_inicio": [
+        0.75,
+        1.6
+      ]
+    },
+    "piezas": [
+      {
+        "src": "videos/005-la-plata-y-el-mercurio/musica/s06-m3b.mp3",
+        "pista0": 0.75,
+        "valido": [
+          0.75,
+          74.28
+        ],
+        "nota": "Ep. 1 música v3, s06 (segunda pieza): ep2-recorrido_v1 0,73–74,29 s, sola"
+      },
+      {
+        "src": "videos/005-la-plata-y-el-mercurio/musica/s07-m3.mp3",
+        "pista0": 73.78,
+        "valido": [
+          73.78,
+          94.3
+        ],
+        "nota": "Ep. 1 música v3, s07: ep2-recorrido_v1 73,39–99,27 s; rebelión entra a los 20,98 s del archivo"
+      },
+      {
+        "src": "videos/002-saqueo-patriota/musica/s06-m4.mp3",
+        "pista0": 85.757,
+        "valido": [
+          85.76,
+          117.5
+        ],
+        "nota": "Ep. 2 música v4, s06: ep2-recorrido_v1 85,36–117,93 s; alineada con s07-m3 por correlación (0,998)"
+      }
+    ],
+    "cruces": [
+      {
+        "pista": 74.28,
+        "tipo": "suma"
+      },
+      {
+        "pista": 90.0,
+        "cuadros": 15
+      }
+    ],
+    "ganancia_db": 0,
+    "nivel": [
+      {
+        "c": 0,
+        "db": 0
+      },
+      {
+        "c": 1083,
+        "db": 0
+      },
+      {
+        "c": 1095,
+        "db": 3
+      },
+      {
+        "c": 1165,
+        "db": 3
+      },
+      {
+        "c": 1176,
+        "db": 0
+      },
+      {
+        "c": 1880,
+        "db": 0
+      },
+      {
+        "c": 1892,
+        "db": -3
+      },
+      {
+        "c": 1935,
+        "db": -3
+      },
+      {
+        "c": 1941,
+        "db": 1
+      },
+      {
+        "c": 2590,
+        "db": 1
+      },
+      {
+        "c": 2766,
+        "db": 5
+      },
+      {
+        "c": 2820,
+        "db": 3
+      },
+      {
+        "c": 2884,
+        "db": 3
+      },
+      {
+        "c": 2890,
+        "db": -6
+      },
+      {
+        "c": 2908,
+        "db": -6
+      },
+      {
+        "c": 2929,
+        "db": -4
+      },
+      {
+        "c": 2941,
+        "db": 0
+      },
+      {
+        "c": 2971,
+        "db": -2
+      },
+      {
+        "c": 3067,
+        "db": -2
+      },
+      {
+        "c": 3075,
+        "db": -90
+      }
+    ]
+  },
+  "sfx": [
+    {
+      "nombre": "higgsfield/23-mercurio",
+      "c": 506,
+      "db": -9.8,
+      "nota": "−32 (medido −22,2 LUFS)"
+    },
+    {
+      "nombre": "higgsfield/26-punzon-barra-a",
+      "c": 1788,
+      "db": -17,
+      "nota": "−34 (medido −17,0)"
+    },
+    {
+      "nombre": "traba",
+      "c": 2185,
+      "db": -15.7,
+      "nota": "−34 (medido −18,3)"
+    },
+    {
+      "nombre": "higgsfield/28-tachon-a",
+      "c": 2429,
+      "db": -18,
+      "nota": "−34 (medido −16,0)"
+    },
+    {
+      "nombre": "lapiz",
+      "c": 3076,
+      "db": -16.7,
+      "nota": "−36 (medido −19,3)"
+    }
+  ],
+  "ambientes": [
+    {
+      "nombre": "higgsfield/13-tono-sala-mesa",
+      "duck_db": 0,
+      "nota": "tono de sala a −42 (medido −30,4): suelo de la foja; lo reemplaza el ambiente de cada lámina",
+      "puntos": [
+        {
+          "c": 0,
+          "db": -12
+        },
+        {
+          "c": 345,
+          "db": -12
+        },
+        {
+          "c": 357,
+          "db": -90
+        },
+        {
+          "c": 1155,
+          "db": -90
+        },
+        {
+          "c": 1170,
+          "db": -12
+        },
+        {
+          "c": 2181,
+          "db": -12
+        },
+        {
+          "c": 2185,
+          "db": -90
+        },
+        {
+          "c": 2965,
+          "db": -90
+        },
+        {
+          "c": 2980,
+          "db": -12
+        },
+        {
+          "c": 3112,
+          "db": -12
+        }
+      ]
+    },
+    {
+      "nombre": "higgsfield/07-horno-desazogar",
+      "duck_db": -8,
+      "nota": "−30, con la lámina del horno (J de 12, L de 15)",
+      "puntos": [
+        {
+          "c": 345,
+          "db": -90
+        },
+        {
+          "c": 357,
+          "db": 0
+        },
+        {
+          "c": 1155,
+          "db": 0
+        },
+        {
+          "c": 1170,
+          "db": -90
+        }
+      ]
+    },
+    {
+      "nombre": "higgsfield/08-fuego-clandestino",
+      "duck_db": -8,
+      "nota": "−30, desde el corte duro (J de 4 bajo la traba) hasta el paño (L de 15)",
+      "puntos": [
+        {
+          "c": 2181,
+          "db": -90
+        },
+        {
+          "c": 2185,
+          "db": 0
+        },
+        {
+          "c": 2965,
+          "db": 0
+        },
+        {
+          "c": 2980,
+          "db": -90
+        }
+      ]
+    }
+  ]
+}

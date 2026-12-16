@@ -1,0 +1,2081 @@
+{
+ "fecha": "2026-12-12",
+ "voz": "sku3dGbfu1taqEDqvHsQ (Joder Jolines)",
+ "modelo": "eleven_v4",
+ "ajuste": "B: stability 0.35, similarity_boost 0.8, style 0.35, language_code es (igual que V3; sin speed, que no hace nada en eleven_v4)",
+ "endpoint": "POST /v1/text-to-speech/{voz}?output_format=mp3_44100_192, por el proxy de la sesión; Scribe: POST /v1/speech-to-text model_id=scribe_v1, language_code=spa, timestamps_granularity=word, tag_audio_events=true",
+ "texto_fuente": "videos/shorts/ep1/sh03/v4/voz_trabajo.txt (cambios dictados por Karma el 2026-12-12 sobre el guion de V3)",
+ "cambios_de_guion": [
+  {
+   "n": 1,
+   "antes": "Perú, mil seiscientos noventa y seis.",
+   "despues": "Virreinato del Perú, mil seiscientos noventa y seis.",
+   "como": "T1 regenerado entero"
+  },
+  {
+   "n": 2,
+   "antes": "Era un cargo que se podía conseguir de más de una forma. [PAUSA 1.5] (+ fichas)",
+   "despues": "(nada) [PAUSA 1.0]",
+   "como": "cortado en la onda de V3, sin regenerar"
+  },
+  {
+   "n": 3,
+   "antes": "[curious] ¿Y el comerciante que compró el virreinato?",
+   "despues": "[curious] ¿Y qué pasó con él?",
+   "como": "T7a regenerado entero"
+  },
+  {
+   "n": 4,
+   "antes": "Y luego, el de virrey.",
+   "despues": "Y luego, el de virrey del Perú.",
+   "como": "en la misma toma de T7a"
+  }
+ ],
+ "base": "V3 tal cual (v3/voz/sh03_v3_voz.mp3, decodificado a 44,1 kHz mono). Las tomas originales de V3 no se guardaron, así que lo que no cambia sale del MP3 de V3 y pasa por una segunda codificación MP3 (128 kb/s).",
+ "preparacion": [
+  "se quitan las notas entre llaves {…}",
+  "las etiquetas de tono se mandan tal cual",
+  "previous_text y next_text: el texto plano del tramo vecino, ya con el guion nuevo (T1: next_text = P2 sin «Era un cargo…»; T7a: previous_text = el golpe, next_text = T7b)"
+ ],
+ "tomas": {
+  "T1": [
+   {
+    "toma": "T1_t1",
+    "elegida": true,
+    "motivo": "elegida: puente a 6,50 y 6,43 síl/s (el más lento de los tres en «Quien lo compraba…»), apertura a 4,87 síl/s; pausas entre frases 0,62 / 0,62 / 0,50 s, las más cercanas a V3 (0,66 / 0,60 / 0,58)",
+    "pedido": {
+     "text": "[calm] [serious] Virreinato del Perú, mil seiscientos noventa y seis. Un comerciante paga doscientos cincuenta mil pesos por ser virrey. [thoughtful] Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "next_text": "Arriba, en Lima, el virrey gobernaba en nombre del rey de España."
+    },
+    "habla_s": 15.22,
+    "frases": [
+     {
+      "frase": "Virreinato del Perú, mil seiscientos noventa y seis.",
+      "ini": 0.14,
+      "fin": 3.22,
+      "sil_s": 4.87,
+      "pausa_despues": 0.62
+     },
+     {
+      "frase": "Un comerciante paga doscientos cincuenta mil pesos por ser virrey.",
+      "ini": 3.84,
+      "fin": 7.26,
+      "sil_s": 5.85,
+      "pausa_despues": 0.62
+     },
+     {
+      "frase": "Pagar por ese cargo tenía su lógica.",
+      "ini": 7.88,
+      "fin": 9.88,
+      "sil_s": 6.5,
+      "pausa_despues": 0.5
+     },
+     {
+      "frase": "Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.",
+      "ini": 10.38,
+      "fin": 15.36,
+      "sil_s": 6.43
+     }
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "Virreinato del Perú, 1696. Un comerciante paga 250 000 pesos por ser virrey. Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata y más, cobrándoles a los funcionarios de abajo."
+   },
+   {
+    "toma": "T1_t2",
+    "elegida": false,
+    "motivo": "descartada: «Pagar por ese cargo…» a 6,70 síl/s y pausa de 0,48 s antes de «Quien»",
+    "pedido": {
+     "text": "[calm] [serious] Virreinato del Perú, mil seiscientos noventa y seis. Un comerciante paga doscientos cincuenta mil pesos por ser virrey. [thoughtful] Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "next_text": "Arriba, en Lima, el virrey gobernaba en nombre del rey de España."
+    },
+    "habla_s": 15.26,
+    "frases": [
+     {
+      "frase": "Virreinato del Perú, mil seiscientos noventa y seis.",
+      "ini": 0.1,
+      "fin": 3.28,
+      "sil_s": 4.72,
+      "pausa_despues": 0.66
+     },
+     {
+      "frase": "Un comerciante paga doscientos cincuenta mil pesos por ser virrey.",
+      "ini": 3.94,
+      "fin": 7.34,
+      "sil_s": 5.88,
+      "pausa_despues": 0.6
+     },
+     {
+      "frase": "Pagar por ese cargo tenía su lógica.",
+      "ini": 7.94,
+      "fin": 9.88,
+      "sil_s": 6.7,
+      "pausa_despues": 0.48
+     },
+     {
+      "frase": "Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.",
+      "ini": 10.36,
+      "fin": 15.36,
+      "sil_s": 6.4
+     }
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "Virreinato del Perú, 1696. Un comerciante paga 250 000 pesos por ser virrey. Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata y más, cobrándoles a los funcionarios de abajo."
+   },
+   {
+    "toma": "T1_t3",
+    "elegida": false,
+    "motivo": "descartada por poco: igual a t1 salvo «Quien lo compraba…» a 6,53 síl/s y pausa de 0,48 s antes de «Quien»",
+    "pedido": {
+     "text": "[calm] [serious] Virreinato del Perú, mil seiscientos noventa y seis. Un comerciante paga doscientos cincuenta mil pesos por ser virrey. [thoughtful] Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "next_text": "Arriba, en Lima, el virrey gobernaba en nombre del rey de España."
+    },
+    "habla_s": 15.1,
+    "frases": [
+     {
+      "frase": "Virreinato del Perú, mil seiscientos noventa y seis.",
+      "ini": 0.16,
+      "fin": 3.2,
+      "sil_s": 4.93,
+      "pausa_despues": 0.66
+     },
+     {
+      "frase": "Un comerciante paga doscientos cincuenta mil pesos por ser virrey.",
+      "ini": 3.86,
+      "fin": 7.32,
+      "sil_s": 5.78,
+      "pausa_despues": 0.56
+     },
+     {
+      "frase": "Pagar por ese cargo tenía su lógica.",
+      "ini": 7.88,
+      "fin": 9.88,
+      "sil_s": 6.5,
+      "pausa_despues": 0.48
+     },
+     {
+      "frase": "Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo.",
+      "ini": 10.36,
+      "fin": 15.26,
+      "sil_s": 6.53
+     }
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "Virreinato del Perú, 1696. Un comerciante paga 250 000 pesos por ser virrey. Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata y más, cobrándoles a los funcionarios de abajo."
+   }
+  ],
+  "T7a": [
+   {
+    "toma": "T7a_t1",
+    "elegida": true,
+    "motivo": "elegida: la pregunta «¿Y qué pasó con él?» con más aire (0,46 s antes y 0,60 s después, como V3: 0,48 / 0,58) y a 4,72 síl/s; «Murió en el viaje…» baja de 6,93 (V3) a 6,54",
+    "pedido": {
+     "text": "[calm] La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. [curious] ¿Y qué pasó con él? [calm] Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete. Y luego, el de virrey del Perú. [serious] Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "La diferencia se la quedaba el corregidor.",
+     "next_text": "Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos."
+    },
+    "habla_s": 27.34,
+    "frases": [
+     {
+      "frase": "La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete.",
+      "ini": 0.12,
+      "fin": 6.06,
+      "sil_s": 5.22,
+      "pausa_despues": 0.46
+     },
+     {
+      "frase": "¿Y qué pasó con él?",
+      "ini": 6.52,
+      "fin": 7.58,
+      "sil_s": 4.72,
+      "pausa_despues": 0.6
+     },
+     {
+      "frase": "Se llamaba Francisco Núñez de Villavicencio.",
+      "ini": 8.18,
+      "fin": 10.7,
+      "sil_s": 5.95,
+      "pausa_despues": 0.46
+     },
+     {
+      "frase": "Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla.",
+      "ini": 11.16,
+      "fin": 15.9,
+      "sil_s": 6.33,
+      "pausa_despues": 0.8
+     },
+     {
+      "frase": "Antes ya había comprado un título de noble, el de conde de Cañete.",
+      "ini": 16.7,
+      "fin": 20.3,
+      "sil_s": 6.39,
+      "pausa_despues": 0.54
+     },
+     {
+      "frase": "Y luego, el de virrey del Perú.",
+      "ini": 20.84,
+      "fin": 22.54,
+      "sil_s": 5.29,
+      "pausa_despues": 0.52
+     },
+     {
+      "frase": "Pero nunca se sentó en el sillón.",
+      "ini": 23.06,
+      "fin": 24.66,
+      "sil_s": 6.87,
+      "pausa_despues": 0.66
+     },
+     {
+      "frase": "Murió en el viaje, antes de llegar a Lima.",
+      "ini": 25.32,
+      "fin": 27.46,
+      "sil_s": 6.54
+     }
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "La venta de cargos duró hasta 1812, más de 100 años después del conde de Cañete. ¿Y qué pasó con él? Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete, y luego el de virrey del Perú. Pero nunca se sentó en el sillón. Murió en el viaje antes de llegar a Lima."
+   },
+   {
+    "toma": "T7a_t2",
+    "elegida": false,
+    "motivo": "descartada: la más rápida en «Antes ya había comprado…» (6,57) y la pregunta pegada (0,40 s antes, 0,48 después); «Pero nunca se sentó» a 6,55, mejor que t1",
+    "pedido": {
+     "text": "[calm] La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. [curious] ¿Y qué pasó con él? [calm] Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete. Y luego, el de virrey del Perú. [serious] Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "La diferencia se la quedaba el corregidor.",
+     "next_text": "Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos."
+    },
+    "habla_s": 26.68,
+    "frases": [
+     {
+      "frase": "La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete.",
+      "ini": 0.12,
+      "fin": 5.96,
+      "sil_s": 5.31,
+      "pausa_despues": 0.4
+     },
+     {
+      "frase": "¿Y qué pasó con él?",
+      "ini": 6.36,
+      "fin": 7.32,
+      "sil_s": 5.21,
+      "pausa_despues": 0.48
+     },
+     {
+      "frase": "Se llamaba Francisco Núñez de Villavicencio.",
+      "ini": 7.8,
+      "fin": 10.3,
+      "sil_s": 6.0,
+      "pausa_despues": 0.44
+     },
+     {
+      "frase": "Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla.",
+      "ini": 10.74,
+      "fin": 15.46,
+      "sil_s": 6.36,
+      "pausa_despues": 0.7
+     },
+     {
+      "frase": "Antes ya había comprado un título de noble, el de conde de Cañete.",
+      "ini": 16.16,
+      "fin": 19.66,
+      "sil_s": 6.57,
+      "pausa_despues": 0.54
+     },
+     {
+      "frase": "Y luego, el de virrey del Perú.",
+      "ini": 20.2,
+      "fin": 21.88,
+      "sil_s": 5.36,
+      "pausa_despues": 0.54
+     },
+     {
+      "frase": "Pero nunca se sentó en el sillón.",
+      "ini": 22.42,
+      "fin": 24.1,
+      "sil_s": 6.55,
+      "pausa_despues": 0.58
+     },
+     {
+      "frase": "Murió en el viaje, antes de llegar a Lima.",
+      "ini": 24.68,
+      "fin": 26.8,
+      "sil_s": 6.6
+     }
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "La venta de cargos duró hasta 1812, más de 100 años después del conde de Cañete. ¿Y qué pasó con él? Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete, y luego el de virrey del Perú. Pero nunca se sentó en el sillón. Murió en el viaje antes de llegar a Lima."
+   },
+   {
+    "toma": "T7a_t3",
+    "elegida": false,
+    "motivo": "descartada por poco: ritmo parecido a t1 («Su fortuna…» 6,17, mejor) pero la pregunta entra a 0,36 s de «Cañete.», menos aire que en V3",
+    "pedido": {
+     "text": "[calm] La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete. [curious] ¿Y qué pasó con él? [calm] Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete. Y luego, el de virrey del Perú. [serious] Pero nunca se sentó en el sillón. Murió en el viaje, antes de llegar a Lima.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "La diferencia se la quedaba el corregidor.",
+     "next_text": "Cayó enfermo en Acapulco, mientras esperaba el barco al Perú. ¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo. Lo único seguro es lo que pagó y el título que le dieron. Por tan solo doscientos cincuenta mil pesos."
+    },
+    "habla_s": 26.78,
+    "frases": [
+     {
+      "frase": "La venta de cargos duró hasta mil ochocientos doce, más de cien años después del conde de Cañete.",
+      "ini": 0.12,
+      "fin": 5.98,
+      "sil_s": 5.29,
+      "pausa_despues": 0.36
+     },
+     {
+      "frase": "¿Y qué pasó con él?",
+      "ini": 6.34,
+      "fin": 7.36,
+      "sil_s": 4.9,
+      "pausa_despues": 0.52
+     },
+     {
+      "frase": "Se llamaba Francisco Núñez de Villavicencio.",
+      "ini": 7.88,
+      "fin": 10.44,
+      "sil_s": 5.86,
+      "pausa_despues": 0.38
+     },
+     {
+      "frase": "Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla.",
+      "ini": 10.82,
+      "fin": 15.68,
+      "sil_s": 6.17,
+      "pausa_despues": 0.6
+     },
+     {
+      "frase": "Antes ya había comprado un título de noble, el de conde de Cañete.",
+      "ini": 16.28,
+      "fin": 19.88,
+      "sil_s": 6.39,
+      "pausa_despues": 0.46
+     },
+     {
+      "frase": "Y luego, el de virrey del Perú.",
+      "ini": 20.34,
+      "fin": 22.04,
+      "sil_s": 5.29,
+      "pausa_despues": 0.5
+     },
+     {
+      "frase": "Pero nunca se sentó en el sillón.",
+      "ini": 22.54,
+      "fin": 24.14,
+      "sil_s": 6.87,
+      "pausa_despues": 0.64
+     },
+     {
+      "frase": "Murió en el viaje, antes de llegar a Lima.",
+      "ini": 24.78,
+      "fin": 26.9,
+      "sil_s": 6.6
+     }
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "La venta de cargos duró hasta 1812, más de 100 años después del conde de Cañete. ¿Y qué pasó con él? Se llamaba Francisco Núñez de Villavicencio. Su fortuna venía de la familia de su madre, comerciantes flamencos asentados en Sevilla. Antes ya había comprado un título de noble, el de conde de Cañete, y luego el de virrey del Perú. Pero nunca se sentó en el sillón. Murió en el viaje antes de llegar a Lima."
+   }
+  ]
+ },
+ "montaje": {
+  "script": "montaje.py de la sesión (no se guardó en el repo); por muestras, a 44,1 kHz",
+  "ganancia_db": {
+   "T1": 7.6,
+   "T7a": 7.9
+  },
+  "ganancia_nota": "a cada toma nueva se le da la ganancia que iguala su sonoridad integrada con la del tramo de V3 que reemplaza (V3 T1 0–14,8 s: −15,9 LUFS; V3 T7a 131,5–158,9 s: −15,8 LUFS), y pasa por el mismo limitador de V3: alimiter a −2,2 dBFS sobremuestreado a 176,4 kHz",
+  "piezas": [
+   {
+    "v4_s": [
+     0.0,
+     15.385
+    ],
+    "origen": "T1_t1, de 0,01 s hasta el fin de voz tras «abajo.» (RMS < −60 dB) − 0,03 s; fundido de entrada de 5 ms"
+   },
+   {
+    "v4_s": [
+     15.385,
+     21.158
+    ],
+    "origen": "V3 14,775–20,548 s: el aire de la [PAUSA 1.5] y P2 hasta «España.» + 0,10 s; empalme con fundido cruzado de 15 ms en aire"
+   },
+   {
+    "v4_s": [
+     21.143,
+     128.233
+    ],
+    "origen": "V3 24,421–131,511 s: los últimos 0,915 s de la pausa de párrafo antes de «Debajo» (aire ya bajado en V3), P3–P6, el golpe y el [SILENCIO 1.6] entero; fundido cruzado de 15 ms en aire. Esto es el corte 2: se van V3 20,548–24,421 s («Era un cargo… una forma.» y 0,6 s de la pausa)"
+   },
+   {
+    "v4_s": [
+     128.233,
+     155.718
+    ],
+    "origen": "T7a_t1, desde 0,02 s antes de su arranque de voz (RMS > −50 dB) hasta el fin de voz tras «Lima.» − 0,06 s; fundido de entrada de 20 ms"
+   },
+   {
+    "v4_s": [
+     155.703,
+     176.097
+    ],
+    "origen": "V3 158,883 s hasta el final: el aire tras «Lima.» y T7b entero con su cola; fundido cruzado de 15 ms en aire"
+   }
+  ],
+  "ajustes_finos_s": {
+   "T1_fin": -0.03,
+   "corte": -0.015,
+   "T7a_ini": 0.0,
+   "T7a_fin": -0.06
+  },
+  "ajustes_nota": "recortes de borde para que los silencios medidos con silencedetect a −50 dB queden como en V3 (1,52 / 1,615 / 0,512) y el del corte en 1,00",
+  "master": "sin limitador nuevo sobre lo de V3; +0,4 dB a todo antes de codificar porque el libmp3lame de este contenedor baja 0,4–0,5 dB en mono (medido con un seno de 1 kHz, ruido rosa y la propia V3 recodificada); MP3 mono 128 kb/s (libmp3lame)",
+  "empalmes_clic": "medido: en los cuatro empalmes la derivada máxima en ±50 ms queda entre −62 y −49 dBFS (la voz vecina llega a −16), así que no hay salto de muestra; no se escuchó"
+ },
+ "apertura_v4c": {
+  "fecha": "2026-12-13",
+  "pedido": "Karma: «Al principio del video decimos \"Un comerciante\"... tenemos que decir \"El Conde de cañete\"». Dato: biblia.md l. 36–37 (Quiroz p. 71, n. 25: «El comerciante Francisco de Villavicencio, conde de Cañete»)",
+  "cambio": {
+   "antes": "Un comerciante paga doscientos cincuenta mil pesos por ser virrey.",
+   "despues": "El conde de Cañete, un comerciante, paga doscientos cincuenta mil pesos por ser virrey.",
+   "como": "solo esa frase regenerada; empalmada en la onda de V4"
+  },
+  "voz": "sku3dGbfu1taqEDqvHsQ (Joder Jolines)",
+  "modelo": "eleven_v4",
+  "ajuste": "B: stability 0.35, similarity_boost 0.8, style 0.35, language_code es; sin speed",
+  "continuidad": "previous_text = «Virreinato del Perú, mil seiscientos noventa y seis.»; next_text = las dos frases siguientes de T1 («Pagar por ese cargo… de abajo.»)",
+  "referencia_vecinas": {
+   "Virreinato…1696 (V4 0–3,4 s)": {
+    "LUFS": -16.0,
+    "centroide_hz": 327,
+    "graves_db": 3.6,
+    "agudos_db": -19.4,
+    "f0_mediana_hz": 116
+   },
+   "Un comerciante…virrey (V4 3,7–7,5 s, la que se reemplaza)": {
+    "LUFS": -16.2,
+    "centroide_hz": 379,
+    "graves_db": 1.6,
+    "agudos_db": -19.5,
+    "f0_mediana_hz": 119
+   },
+   "Pagar…abajo (V4 7,7–15,5 s)": {
+    "LUFS": -15.6,
+    "centroide_hz": 508,
+    "graves_db": -2.1,
+    "agudos_db": -21.8,
+    "f0_mediana_hz": 114
+   },
+   "como": "graves = energía 80–300 Hz sobre 300–3000 Hz en tramos sonoros (cercanía al micrófono); agudos = 4–10 kHz sobre 300–3000 Hz; f0 por autocorrelación (estimación gruesa). Script en el scratch de la sesión (rasgos.py, f0.py), no se guardó en el repo."
+  },
+  "tomas": [
+   {
+    "toma": "T1c_t1",
+    "elegida": true,
+    "motivo": "elegida: la que más se parece a la voz que la rodea. Final de «virrey.» que cae (≈ 96 Hz de mediana, como el «virrey.» de la toma vieja, ≈ 93 Hz) y «Cañete,» que queda suspendido (104 → 107 Hz); espectro: centroide 325 Hz y graves −80–300 Hz +3,2 dB sobre 300–3000 Hz, entre los de las frases vecinas (+3,6 «Virreinato…» y −2,1 «Pagar…»). Pausas de las comas 0,36 y 0,50 s.",
+    "pedido": {
+     "text": "[calm] [serious] El conde de Cañete, un comerciante, paga doscientos cincuenta mil pesos por ser virrey.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "Virreinato del Perú, mil seiscientos noventa y seis.",
+     "next_text": "Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo."
+    },
+    "duracion_archivo_s": 6.113,
+    "habla_s": 5.56,
+    "palabras": [
+     [
+      "El",
+      0.12,
+      0.22
+     ],
+     [
+      "conde",
+      0.3,
+      0.6
+     ],
+     [
+      "de",
+      0.62,
+      0.7
+     ],
+     [
+      "Cañete,",
+      0.76,
+      1.22
+     ],
+     [
+      "un",
+      1.58,
+      1.68
+     ],
+     [
+      "comerciante,",
+      1.74,
+      2.4
+     ],
+     [
+      "paga",
+      2.9,
+      3.12
+     ],
+     [
+      "250",
+      3.46,
+      4.2
+     ],
+     [
+      "000",
+      4.24,
+      4.38
+     ],
+     [
+      "pesos",
+      4.5,
+      4.8
+     ],
+     [
+      "por",
+      4.9,
+      5.0
+     ],
+     [
+      "ser",
+      5.08,
+      5.24
+     ],
+     [
+      "virrey.",
+      5.28,
+      5.68
+     ]
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "El conde de Cañete, un comerciante, paga 250 000 pesos por ser virrey.",
+    "rasgos_toma_cruda": {
+     "LUFS": -22.3,
+     "centroide_hz": 325,
+     "graves_db": 3.2,
+     "agudos_db": -21.3,
+     "f0_mediana_hz": 119
+    }
+   },
+   {
+    "toma": "T1c_t2",
+    "elegida": false,
+    "motivo": "descartada: «virrey.» con fundamental estimada alta (mediana ≈ 191 Hz, final ≈ 257 Hz): puede ser un error de octava del estimador, pero si no lo es, la frase termina en suspenso y choca con «Pagar» (inferido; no escuchado)",
+    "pedido": {
+     "text": "[calm] [serious] El conde de Cañete, un comerciante, paga doscientos cincuenta mil pesos por ser virrey.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "Virreinato del Perú, mil seiscientos noventa y seis.",
+     "next_text": "Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo."
+    },
+    "duracion_archivo_s": 6.113,
+    "habla_s": 5.5,
+    "palabras": [
+     [
+      "El",
+      0.12,
+      0.2
+     ],
+     [
+      "conde",
+      0.28,
+      0.56
+     ],
+     [
+      "de",
+      0.58,
+      0.66
+     ],
+     [
+      "Cañete,",
+      0.72,
+      1.16
+     ],
+     [
+      "un",
+      1.58,
+      1.68
+     ],
+     [
+      "comerciante,",
+      1.72,
+      2.4
+     ],
+     [
+      "paga",
+      2.84,
+      3.06
+     ],
+     [
+      "250",
+      3.4,
+      4.12
+     ],
+     [
+      "000",
+      4.16,
+      4.3
+     ],
+     [
+      "pesos",
+      4.44,
+      4.76
+     ],
+     [
+      "por",
+      4.84,
+      4.96
+     ],
+     [
+      "ser",
+      5.04,
+      5.18
+     ],
+     [
+      "virrey.",
+      5.24,
+      5.62
+     ]
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "El conde de Cañete, un comerciante, paga 250 000 pesos por ser virrey.",
+    "rasgos_toma_cruda": {
+     "LUFS": -22.3,
+     "centroide_hz": 340,
+     "graves_db": 3.0,
+     "agudos_db": -20.8,
+     "f0_mediana_hz": 119
+    }
+   },
+   {
+    "toma": "T1c_t3",
+    "elegida": false,
+    "motivo": "descartada por poco: casi igual a t1; el final de «pesos» cae antes (≈ 98 Hz) y «virrey.» tiene un final dudoso en el estimador (350 Hz = sin tono fiable); graves +2,3 dB, el más lejos de las vecinas",
+    "pedido": {
+     "text": "[calm] [serious] El conde de Cañete, un comerciante, paga doscientos cincuenta mil pesos por ser virrey.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "Virreinato del Perú, mil seiscientos noventa y seis.",
+     "next_text": "Pagar por ese cargo tenía su lógica. Quien lo compraba esperaba recuperar esa plata, y más, cobrándoles a los funcionarios de abajo."
+    },
+    "duracion_archivo_s": 6.113,
+    "habla_s": 5.52,
+    "palabras": [
+     [
+      "El",
+      0.12,
+      0.2
+     ],
+     [
+      "conde",
+      0.28,
+      0.56
+     ],
+     [
+      "de",
+      0.58,
+      0.66
+     ],
+     [
+      "Cañete,",
+      0.72,
+      1.18
+     ],
+     [
+      "un",
+      1.6,
+      1.68
+     ],
+     [
+      "comerciante,",
+      1.74,
+      2.4
+     ],
+     [
+      "paga",
+      2.88,
+      3.1
+     ],
+     [
+      "250",
+      3.44,
+      4.16
+     ],
+     [
+      "000",
+      4.2,
+      4.36
+     ],
+     [
+      "pesos",
+      4.5,
+      4.8
+     ],
+     [
+      "por",
+      4.9,
+      5.0
+     ],
+     [
+      "ser",
+      5.08,
+      5.22
+     ],
+     [
+      "virrey.",
+      5.26,
+      5.64
+     ]
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "El conde de Cañete, un comerciante, paga 250 000 pesos por ser virrey.",
+    "rasgos_toma_cruda": {
+     "LUFS": -22.4,
+     "centroide_hz": 351,
+     "graves_db": 2.3,
+     "agudos_db": -21.3,
+     "f0_mediana_hz": 119
+    }
+   }
+  ],
+  "montaje": {
+   "piezas": [
+    {
+     "v4_s": [
+      0.0,
+      3.8075
+     ],
+     "origen": "V4 anterior hasta el mínimo de energía (−72 dBFS) entre la inspiración tras «1696.» y «Un»"
+    },
+    {
+     "v4_s": [
+      3.8075,
+      9.5585
+     ],
+     "origen": "T1c_t1 de 0,0645 s (−91 dBFS) a 5,8155 s (−83 dBFS), +6,17 dB (iguala la sonoridad integrada de la frase que reemplaza, −16,2 LUFS) y alimiter a −2,2 dBFS sobremuestreado a 176,4 kHz, como en V3/V4; fundidos cruzados de 10 ms en aire"
+    },
+    {
+     "v4_s": [
+      9.5585,
+      180.6305
+     ],
+     "origen": "V4 anterior desde 7,4585 s (aire a −80 dBFS antes de «Pagar»): el agregado queda en 2,100 s exactos (63 cuadros)"
+    }
+   ],
+   "pausas": "tras «1696.» 0,64 s (antes 0,62); tras «virrey.» 0,56 s palabra a palabra (antes 0,62), silencio a −50 dB ≈ 0,59 s",
+   "empalmes_clic": "medido: derivada máxima en ±5 ms del empalme 1: −62 dBFS; en ±50 ms del empalme 2: −63 dBFS (no hay salto de muestra). No se escuchó.",
+   "master": "MP3 mono 128 kb/s con +0,4 dB (la codificación baja ~0,4 LU): −16,0 LUFS, LRA 3,9, pico −2,0 dBTP (ebur128 peak=true). Copia de public/ a 80 kb/s con −0,1 dB: −16,5 LUFS (la composición le suma +0,5 dB), pico −2,3 dBTP. Lo que no cambió pasa por una cuarta codificación MP3.",
+   "duracion_ffprobe_s": 180.663
+  },
+  "costo": "3 tomas de text-to-speech (≈ 90 caracteres cada una) y 4 llamadas a Scribe (3 tomas + el MP3 final); créditos no medidos (la clave no tiene permiso user_read)"
+ },
+ "cierre_v4d": {
+  "fecha": "2026-12-13",
+  "pedido": "Karma: «Sobre cambiar la voz, sí, cámbiala.» El virreinato era un cargo, no un título (el rótulo de R9 ya dice «virrey del Perú · cargo comprado»)",
+  "cambio": {
+   "antes": "Lo único seguro es lo que pagó y el título que le dieron.",
+   "despues": "Lo único seguro es lo que pagó y el cargo que le dieron.",
+   "como": "solo esa frase regenerada; empalmada en la onda de V4"
+  },
+  "voz": "sku3dGbfu1taqEDqvHsQ (Joder Jolines)",
+  "modelo": "eleven_v4",
+  "ajuste": "B: stability 0.35, similarity_boost 0.8, style 0.35, language_code es; sin speed",
+  "continuidad": "previous_text = «¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo.»; next_text = «Por tan solo doscientos cincuenta mil pesos.»; etiqueta [calm], como en voz_trabajo.txt",
+  "referencia_vecinas": {
+   "¿Era corrupto?…robo (V4 165,4–170,9 s)": {
+    "LUFS": -15.9,
+    "centroide_hz": 387,
+    "graves_db": 2.7,
+    "agudos_db": -22.0,
+    "f0_mediana_hz": 112
+   },
+   "Lo único…el título que le dieron (V4 171,3–175,0 s, la que se reemplaza)": {
+    "LUFS": -15.2,
+    "centroide_hz": 306,
+    "graves_db": 2.5,
+    "agudos_db": -27.1,
+    "f0_mediana_hz": 121,
+    "f0_final_dieron_hz": 218,
+    "sil_s": 5.71,
+    "pausas_internas_s": [
+     0.24,
+     0.32
+    ]
+   },
+   "Por tan solo…pesos (V4 175,8–178,7 s)": {
+    "LUFS": -18.0,
+    "centroide_hz": 357,
+    "graves_db": 3.2,
+    "agudos_db": -17.3,
+    "f0_mediana_hz": 107
+   },
+   "como": "los mismos rasgos que en apertura_v4c (rasgos.py y f0.py de la sesión, no guardados en el repo); f0 por autocorrelación, estimación gruesa"
+  },
+  "tomas": [
+   {
+    "toma": "T7c_t1",
+    "elegida": true,
+    "motivo": "elegida: la más parecida a la frase vieja y a sus vecinas. Graves +0,3 dB (las otras −1,1 y −0,1; la vieja +2,5, las vecinas +2,7 y +3,2): la más cercana al micrófono de las tres; «dieron» termina en suspenso como el viejo (sube a ≈ 198 Hz; el viejo ≈ 218 Hz) y deja la frase abierta hacia «Por tan solo»; pausas internas 0,22 y 0,32 s (la vieja 0,24 y 0,32). Es la más rápida (5,79 síl/s contra 5,71 de la vieja), dentro de lo que ya tiene el tramo.",
+    "pedido": {
+     "text": "[calm] Lo único seguro es lo que pagó y el cargo que le dieron.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo.",
+     "next_text": "Por tan solo doscientos cincuenta mil pesos."
+    },
+    "duracion_archivo_s": 3.52,
+    "palabras": [
+     [
+      "Lo",
+      0.1,
+      0.18
+     ],
+     [
+      "único",
+      0.24,
+      0.5
+     ],
+     [
+      "seguro",
+      0.58,
+      0.98
+     ],
+     [
+      "es",
+      1.2,
+      1.3
+     ],
+     [
+      "lo",
+      1.34,
+      1.4
+     ],
+     [
+      "que",
+      1.46,
+      1.58
+     ],
+     [
+      "pagó",
+      1.62,
+      1.9
+     ],
+     [
+      "y",
+      2.22,
+      2.26
+     ],
+     [
+      "el",
+      2.32,
+      2.44
+     ],
+     [
+      "cargo",
+      2.5,
+      2.76
+     ],
+     [
+      "que",
+      2.8,
+      2.88
+     ],
+     [
+      "le",
+      2.92,
+      3.0
+     ],
+     [
+      "dieron.",
+      3.04,
+      3.38
+     ]
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "Lo único seguro es lo que pagó y el cargo que le dieron.",
+    "rasgos_toma_cruda": {
+     "LUFS": -22.5,
+     "centroide_hz": 365,
+     "graves_db": 0.3,
+     "agudos_db": -25.6,
+     "f0_mediana_hz": 118,
+     "f0_final_dieron_hz": 198,
+     "dur_habla_s": 3.28,
+     "sil_s": 5.79,
+     "pausas_internas_s": [
+      0.22,
+      0.32
+     ]
+    }
+   },
+   {
+    "toma": "T7c_t2",
+    "elegida": false,
+    "motivo": "descartada: «dieron» sube más (≈ 252 Hz: más pregunta que suspenso, inferido) y graves −1,1 dB, la más lejana del micrófono",
+    "pedido": {
+     "text": "[calm] Lo único seguro es lo que pagó y el cargo que le dieron.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo.",
+     "next_text": "Por tan solo doscientos cincuenta mil pesos."
+    },
+    "duracion_archivo_s": 3.68,
+    "palabras": [
+     [
+      "Lo",
+      0.14,
+      0.22
+     ],
+     [
+      "único",
+      0.28,
+      0.54
+     ],
+     [
+      "seguro",
+      0.64,
+      1.06
+     ],
+     [
+      "es",
+      1.28,
+      1.38
+     ],
+     [
+      "lo",
+      1.42,
+      1.48
+     ],
+     [
+      "que",
+      1.54,
+      1.68
+     ],
+     [
+      "pagó",
+      1.72,
+      2.0
+     ],
+     [
+      "y",
+      2.32,
+      2.36
+     ],
+     [
+      "el",
+      2.4,
+      2.5
+     ],
+     [
+      "cargo",
+      2.6,
+      2.86
+     ],
+     [
+      "que",
+      2.92,
+      3.0
+     ],
+     [
+      "le",
+      3.04,
+      3.12
+     ],
+     [
+      "dieron.",
+      3.16,
+      3.5
+     ]
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "Lo único seguro es lo que pagó y el cargo que le dieron.",
+    "rasgos_toma_cruda": {
+     "LUFS": -21.6,
+     "centroide_hz": 376,
+     "graves_db": -1.1,
+     "agudos_db": -24.8,
+     "f0_mediana_hz": 126,
+     "f0_final_dieron_hz": 252,
+     "dur_habla_s": 3.36,
+     "sil_s": 5.65,
+     "pausas_internas_s": [
+      0.22,
+      0.32
+     ]
+    }
+   },
+   {
+    "toma": "T7c_t3",
+    "elegida": false,
+    "motivo": "descartada por poco: «dieron» arranca muy alto (≈ 286 Hz) y cae a ≈ 205; graves −0,1 dB; la más lenta (5,59 síl/s)",
+    "pedido": {
+     "text": "[calm] Lo único seguro es lo que pagó y el cargo que le dieron.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "¿Era corrupto? No alcanzó a gobernar, así que no se le conoce ningún robo.",
+     "next_text": "Por tan solo doscientos cincuenta mil pesos."
+    },
+    "duracion_archivo_s": 3.68,
+    "palabras": [
+     [
+      "Lo",
+      0.1,
+      0.18
+     ],
+     [
+      "único",
+      0.24,
+      0.5
+     ],
+     [
+      "seguro",
+      0.58,
+      1.0
+     ],
+     [
+      "es",
+      1.26,
+      1.36
+     ],
+     [
+      "lo",
+      1.4,
+      1.48
+     ],
+     [
+      "que",
+      1.54,
+      1.66
+     ],
+     [
+      "pagó",
+      1.7,
+      2.0
+     ],
+     [
+      "y",
+      2.3,
+      2.36
+     ],
+     [
+      "el",
+      2.4,
+      2.54
+     ],
+     [
+      "cargo",
+      2.6,
+      2.86
+     ],
+     [
+      "que",
+      2.92,
+      3.0
+     ],
+     [
+      "le",
+      3.04,
+      3.14
+     ],
+     [
+      "dieron.",
+      3.18,
+      3.5
+     ]
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "Lo único seguro es lo que pagó y el cargo que le dieron.",
+    "rasgos_toma_cruda": {
+     "LUFS": -22.7,
+     "centroide_hz": 386,
+     "graves_db": -0.1,
+     "agudos_db": -26.0,
+     "f0_mediana_hz": 122,
+     "f0_final_dieron_hz": 205,
+     "dur_habla_s": 3.4,
+     "sil_s": 5.59,
+     "pausas_internas_s": [
+      0.26,
+      0.3
+     ]
+    }
+   }
+  ],
+  "montaje": {
+   "piezas": [
+    {
+     "v4_s": [
+      0.0,
+      171.3
+     ],
+     "origen": "V4 anterior hasta 171,30 s (aire a −79 dBFS entre «robo.» y «Lo»)"
+    },
+    {
+     "v4_s": [
+      171.3,
+      174.82
+     ],
+     "origen": "T7c_t1 entera (0–3,520 s; empieza a −84 dBFS, termina a −75), +7.7 dB (iguala la sonoridad integrada de la frase que reemplaza, -15.2 LUFS en 171,3–175,0 s) y alimiter a −2,2 dBFS sobremuestreado a 176,4 kHz, como en V3/V4; fundidos cruzados de 10 ms en aire"
+    },
+    {
+     "v4_s": [
+      174.82,
+      180.4305
+     ],
+     "origen": "V4 anterior desde 175,02 s (aire a −80 dBFS antes de «Por»): se quitan 0,200 s exactos (6 cuadros)"
+    }
+   ],
+   "pausas": "tras «robo.» 0,65 s palabra a palabra (antes 0,64), silencio a −50 dB 0,49 s; tras «dieron,» 0,97 s palabra a palabra (antes 0,94), silencio a −50 dB 0,914 s (antes 0,913)",
+   "empalmes_clic": "medido: derivada máxima en ±5 ms del empalme 1 (171,30 s): −81 dBFS; del empalme 2 (174,82 s): −70 dBFS (no hay salto de muestra). No se escuchó.",
+   "master": "MP3 mono 128 kb/s con +0,5 dB (la codificación bajó 0,5 LU con +0,4): −16,0 LUFS, LRA 3,8, pico −1,9 dBTP (ebur128 peak=true). Copia de public/ a 80 kb/s sin ganancia: −16,5 LUFS (la composición le suma +0,5 dB), pico −2,1 dBTP. Lo que no cambió pasa por una quinta codificación MP3.",
+   "duracion_ffprobe_s": 180.48
+  },
+  "costo": "3 tomas y 4 transcripciones (créditos: desconocido). Las tomas están en el scratchpad de la sesión (v4d/), no en R2."
+ },
+ "virrey_v4e": {
+  "fecha": "2026-12-13",
+  "pedido": "Decisión de Karma (dueño), aprobada tras oír el borrador: se quita «Pero en el camino, alguien se quedaba con una parte.» y entra el párrafo del virrey",
+  "cambio": {
+   "antes": "Pero en el camino, alguien se quedaba con una parte.",
+   "despues": "Así, la Corona ganaba dos veces: cobraba por los cargos y recibía el tributo en sus cajas. ¿Y el virrey, cómo recuperaba lo que pagó? Repartiendo puestos: el que quería uno le llevaba regalos. También cobraba comisiones y hacía negocios por su cuenta, aunque el rey ya empezaba a prohibirlos.",
+   "como": "el párrafo nuevo en una toma (tres tomas, se eligió la t2), empalmado en la onda de V4"
+  },
+  "fuentes": "Quiroz 2013, pp. 68, 70–71 (n. 25) y 122; ver biblia.md · «V4e · el virrey»",
+  "voz": "sku3dGbfu1taqEDqvHsQ (Joder Jolines)",
+  "modelo": "eleven_v4",
+  "ajuste": "B: stability 0.35, similarity_boost 0.8, style 0.35, language_code es; sin speed",
+  "continuidad": "previous_text = «El corregidor cobraba el tributo, y esa plata… de un libro.»; next_text = «Y el cargo de corregidor también se vendía.»; etiquetas [serious], [curious], [calm]",
+  "tomas": [
+   {
+    "toma": "T3v_t1",
+    "elegida": false,
+    "motivo": "no elegida: Karma eligió la t2 al oír el borrador",
+    "pedido": {
+     "text": "[serious] Así, la Corona ganaba dos veces: cobraba por los cargos y recibía el tributo en sus cajas. [curious] ¿Y el virrey, cómo recuperaba lo que pagó? [calm] Repartiendo puestos: el que quería uno le llevaba regalos. También cobraba comisiones y hacía negocios por su cuenta, aunque el rey ya empezaba a prohibirlos.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "El corregidor cobraba el tributo, y esa plata tenía que subir hasta las cajas reales, el tesoro del rey, e iba anotada en las cuentas de un libro.",
+     "next_text": "Y el cargo de corregidor también se vendía."
+    },
+    "palabras": [
+     [
+      "Así,",
+      0.1,
+      0.42
+     ],
+     [
+      "la",
+      0.82,
+      0.9
+     ],
+     [
+      "corona",
+      0.96,
+      1.28
+     ],
+     [
+      "ganaba",
+      1.34,
+      1.68
+     ],
+     [
+      "dos",
+      1.78,
+      1.98
+     ],
+     [
+      "veces:",
+      2.06,
+      2.46
+     ],
+     [
+      "cobraba",
+      2.96,
+      3.34
+     ],
+     [
+      "por",
+      3.42,
+      3.52
+     ],
+     [
+      "los",
+      3.56,
+      3.68
+     ],
+     [
+      "cargos",
+      3.76,
+      4.16
+     ],
+     [
+      "y",
+      4.36,
+      4.4
+     ],
+     [
+      "recibía",
+      4.48,
+      4.94
+     ],
+     [
+      "el",
+      4.98,
+      5.06
+     ],
+     [
+      "tributo",
+      5.1,
+      5.48
+     ],
+     [
+      "en",
+      5.5,
+      5.58
+     ],
+     [
+      "sus",
+      5.62,
+      5.78
+     ],
+     [
+      "cajas.",
+      5.82,
+      6.24
+     ],
+     [
+      "¿Y",
+      6.72,
+      6.84
+     ],
+     [
+      "el",
+      6.88,
+      6.96
+     ],
+     [
+      "virrey",
+      7.0,
+      7.42
+     ],
+     [
+      "cómo",
+      7.78,
+      7.96
+     ],
+     [
+      "recuperaba",
+      8.0,
+      8.54
+     ],
+     [
+      "lo",
+      8.58,
+      8.64
+     ],
+     [
+      "que",
+      8.7,
+      8.82
+     ],
+     [
+      "pagó?",
+      8.84,
+      9.1
+     ],
+     [
+      "Repartiendo",
+      9.64,
+      10.14
+     ],
+     [
+      "puestos.",
+      10.22,
+      10.68
+     ],
+     [
+      "El",
+      11.12,
+      11.2
+     ],
+     [
+      "que",
+      11.24,
+      11.34
+     ],
+     [
+      "quería",
+      11.38,
+      11.68
+     ],
+     [
+      "uno,",
+      11.8,
+      11.98
+     ],
+     [
+      "le",
+      12.14,
+      12.22
+     ],
+     [
+      "llevaba",
+      12.26,
+      12.58
+     ],
+     [
+      "regalos.",
+      12.64,
+      13.08
+     ],
+     [
+      "También",
+      13.62,
+      13.9
+     ],
+     [
+      "cobraba",
+      13.94,
+      14.24
+     ],
+     [
+      "comisiones",
+      14.32,
+      15.0
+     ],
+     [
+      "y",
+      15.08,
+      15.12
+     ],
+     [
+      "hacía",
+      15.16,
+      15.4
+     ],
+     [
+      "negocios",
+      15.44,
+      15.88
+     ],
+     [
+      "por",
+      15.94,
+      16.04
+     ],
+     [
+      "su",
+      16.1,
+      16.16
+     ],
+     [
+      "cuenta,",
+      16.239,
+      16.58
+     ],
+     [
+      "aunque",
+      16.96,
+      17.16
+     ],
+     [
+      "el",
+      17.18,
+      17.24
+     ],
+     [
+      "rey",
+      17.32,
+      17.48
+     ],
+     [
+      "ya",
+      17.54,
+      17.6
+     ],
+     [
+      "empezaba",
+      17.64,
+      18.04
+     ],
+     [
+      "a",
+      18.06,
+      18.08
+     ],
+     [
+      "prohibirlos.",
+      18.14,
+      18.76
+     ]
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "Así, la corona ganaba dos veces: cobraba por los cargos y recibía el tributo en sus cajas. ¿Y el virrey cómo recuperaba lo que pagó? Repartiendo puestos. El que quería uno, le llevaba regalos. También cobraba comisiones y hacía negocios por su cuenta, aunque el rey ya empezaba a prohibirlos.",
+    "archivo": "scratchpad de la sesión: v4e/t1.mp3 (no está en R2)",
+    "duracion_archivo_s": 18.991
+   },
+   {
+    "toma": "T3v_t2",
+    "elegida": true,
+    "motivo": "elegida por Karma al oír el borrador con las tres tomas (2026-12-13); el orquestador la empalmó y Karma aprobó ese empalme",
+    "pedido": {
+     "text": "[serious] Así, la Corona ganaba dos veces: cobraba por los cargos y recibía el tributo en sus cajas. [curious] ¿Y el virrey, cómo recuperaba lo que pagó? [calm] Repartiendo puestos: el que quería uno le llevaba regalos. También cobraba comisiones y hacía negocios por su cuenta, aunque el rey ya empezaba a prohibirlos.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "El corregidor cobraba el tributo, y esa plata tenía que subir hasta las cajas reales, el tesoro del rey, e iba anotada en las cuentas de un libro.",
+     "next_text": "Y el cargo de corregidor también se vendía."
+    },
+    "palabras": [
+     [
+      "Así,",
+      0.06,
+      0.36
+     ],
+     [
+      "la",
+      0.74,
+      0.8
+     ],
+     [
+      "corona",
+      0.88,
+      1.18
+     ],
+     [
+      "ganaba",
+      1.22,
+      1.58
+     ],
+     [
+      "dos",
+      1.7,
+      1.88
+     ],
+     [
+      "veces:",
+      1.96,
+      2.32
+     ],
+     [
+      "cobraba",
+      2.8,
+      3.14
+     ],
+     [
+      "por",
+      3.22,
+      3.32
+     ],
+     [
+      "los",
+      3.36,
+      3.48
+     ],
+     [
+      "cargos",
+      3.56,
+      3.96
+     ],
+     [
+      "y",
+      4.14,
+      4.18
+     ],
+     [
+      "recibía",
+      4.24,
+      4.72
+     ],
+     [
+      "el",
+      4.76,
+      4.82
+     ],
+     [
+      "tributo",
+      4.9,
+      5.28
+     ],
+     [
+      "en",
+      5.3,
+      5.36
+     ],
+     [
+      "sus",
+      5.4,
+      5.56
+     ],
+     [
+      "cajas.",
+      5.62,
+      6.02
+     ],
+     [
+      "¿Y",
+      6.48,
+      6.6
+     ],
+     [
+      "el",
+      6.66,
+      6.74
+     ],
+     [
+      "virrey",
+      6.78,
+      7.2
+     ],
+     [
+      "cómo",
+      7.48,
+      7.68
+     ],
+     [
+      "recuperaba",
+      7.74,
+      8.26
+     ],
+     [
+      "lo",
+      8.3,
+      8.36
+     ],
+     [
+      "que",
+      8.4,
+      8.52
+     ],
+     [
+      "pagó?",
+      8.54,
+      8.78
+     ],
+     [
+      "Repartiendo",
+      9.32,
+      9.82
+     ],
+     [
+      "puestos.",
+      9.92,
+      10.38
+     ],
+     [
+      "El",
+      10.86,
+      10.92
+     ],
+     [
+      "que",
+      10.96,
+      11.06
+     ],
+     [
+      "quería",
+      11.1,
+      11.42
+     ],
+     [
+      "uno",
+      11.52,
+      11.7
+     ],
+     [
+      "le",
+      11.84,
+      11.92
+     ],
+     [
+      "llevaba",
+      11.96,
+      12.28
+     ],
+     [
+      "regalos.",
+      12.34,
+      12.78
+     ],
+     [
+      "También",
+      13.3,
+      13.58
+     ],
+     [
+      "cobraba",
+      13.64,
+      13.94
+     ],
+     [
+      "comisiones",
+      14.0,
+      14.68
+     ],
+     [
+      "y",
+      14.78,
+      14.82
+     ],
+     [
+      "hacía",
+      14.86,
+      15.12
+     ],
+     [
+      "negocios",
+      15.16,
+      15.56
+     ],
+     [
+      "por",
+      15.62,
+      15.72
+     ],
+     [
+      "su",
+      15.78,
+      15.84
+     ],
+     [
+      "cuenta,",
+      15.92,
+      16.26
+     ],
+     [
+      "aunque",
+      16.62,
+      16.86
+     ],
+     [
+      "el",
+      16.9,
+      16.96
+     ],
+     [
+      "rey",
+      17.04,
+      17.24
+     ],
+     [
+      "ya",
+      17.34,
+      17.42
+     ],
+     [
+      "empezaba",
+      17.46,
+      17.88
+     ],
+     [
+      "a",
+      17.9,
+      17.92
+     ],
+     [
+      "prohibirlos.",
+      17.98,
+      18.58
+     ]
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "Así, la corona ganaba dos veces: cobraba por los cargos y recibía el tributo en sus cajas. ¿Y el virrey cómo recuperaba lo que pagó? Repartiendo puestos. El que quería uno le llevaba regalos. También cobraba comisiones y hacía negocios por su cuenta, aunque el rey ya empezaba a prohibirlos.",
+    "archivo": "scratchpad de la sesión: v4e/t2.mp3 (no está en R2)",
+    "duracion_archivo_s": 18.834
+   },
+   {
+    "toma": "T3v_t3",
+    "elegida": false,
+    "motivo": "no elegida: Karma eligió la t2 al oír el borrador",
+    "pedido": {
+     "text": "[serious] Así, la Corona ganaba dos veces: cobraba por los cargos y recibía el tributo en sus cajas. [curious] ¿Y el virrey, cómo recuperaba lo que pagó? [calm] Repartiendo puestos: el que quería uno le llevaba regalos. También cobraba comisiones y hacía negocios por su cuenta, aunque el rey ya empezaba a prohibirlos.",
+     "model_id": "eleven_v4",
+     "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.35
+     },
+     "language_code": "es",
+     "previous_text": "El corregidor cobraba el tributo, y esa plata tenía que subir hasta las cajas reales, el tesoro del rey, e iba anotada en las cuentas de un libro.",
+     "next_text": "Y el cargo de corregidor también se vendía."
+    },
+    "palabras": [
+     [
+      "Así,",
+      0.06,
+      0.42
+     ],
+     [
+      "la",
+      0.74,
+      0.8
+     ],
+     [
+      "corona",
+      0.88,
+      1.2
+     ],
+     [
+      "ganaba",
+      1.24,
+      1.6
+     ],
+     [
+      "dos",
+      1.72,
+      1.92
+     ],
+     [
+      "veces:",
+      2.0,
+      2.38
+     ],
+     [
+      "cobraba",
+      2.82,
+      3.2
+     ],
+     [
+      "por",
+      3.26,
+      3.38
+     ],
+     [
+      "los",
+      3.4,
+      3.52
+     ],
+     [
+      "cargos",
+      3.62,
+      4.019
+     ],
+     [
+      "y",
+      4.2,
+      4.24
+     ],
+     [
+      "recibía",
+      4.32,
+      4.76
+     ],
+     [
+      "el",
+      4.8,
+      4.86
+     ],
+     [
+      "tributo",
+      4.92,
+      5.3
+     ],
+     [
+      "en",
+      5.34,
+      5.4
+     ],
+     [
+      "sus",
+      5.44,
+      5.58
+     ],
+     [
+      "cajas.",
+      5.66,
+      6.1
+     ],
+     [
+      "¿Y",
+      6.58,
+      6.68
+     ],
+     [
+      "el",
+      6.74,
+      6.82
+     ],
+     [
+      "virrey",
+      6.86,
+      7.26
+     ],
+     [
+      "cómo",
+      7.56,
+      7.74
+     ],
+     [
+      "recuperaba",
+      7.78,
+      8.3
+     ],
+     [
+      "lo",
+      8.34,
+      8.4
+     ],
+     [
+      "que",
+      8.44,
+      8.54
+     ],
+     [
+      "pagó?",
+      8.58,
+      8.8
+     ],
+     [
+      "Repartiendo",
+      9.32,
+      9.82
+     ],
+     [
+      "puestos.",
+      9.9,
+      10.38
+     ],
+     [
+      "El",
+      10.76,
+      10.82
+     ],
+     [
+      "que",
+      10.86,
+      10.96
+     ],
+     [
+      "quería",
+      10.98,
+      11.28
+     ],
+     [
+      "uno,",
+      11.4,
+      11.58
+     ],
+     [
+      "le",
+      11.68,
+      11.76
+     ],
+     [
+      "llevaba",
+      11.78,
+      12.1
+     ],
+     [
+      "regalos.",
+      12.16,
+      12.64
+     ],
+     [
+      "También",
+      13.02,
+      13.32
+     ],
+     [
+      "cobraba",
+      13.36,
+      13.68
+     ],
+     [
+      "comisiones",
+      13.74,
+      14.42
+     ],
+     [
+      "y",
+      14.46,
+      14.5
+     ],
+     [
+      "hacía",
+      14.52,
+      14.74
+     ],
+     [
+      "negocios",
+      14.78,
+      15.18
+     ],
+     [
+      "por",
+      15.26,
+      15.36
+     ],
+     [
+      "su",
+      15.4,
+      15.48
+     ],
+     [
+      "cuenta,",
+      15.54,
+      15.88
+     ],
+     [
+      "aunque",
+      16.18,
+      16.4
+     ],
+     [
+      "el",
+      16.42,
+      16.5
+     ],
+     [
+      "rey",
+      16.58,
+      16.78
+     ],
+     [
+      "ya",
+      16.86,
+      16.96
+     ],
+     [
+      "empezaba",
+      17.0,
+      17.42
+     ],
+     [
+      "a",
+      17.44,
+      17.46
+     ],
+     [
+      "prohibirlos.",
+      17.54,
+      18.14
+     ]
+    ],
+    "eventos_de_audio": [],
+    "scribe_texto": "Así, la corona ganaba dos veces: cobraba por los cargos y recibía el tributo en sus cajas. ¿Y el virrey cómo recuperaba lo que pagó? Repartiendo puestos. El que quería uno, le llevaba regalos. También cobraba comisiones y hacía negocios por su cuenta, aunque el rey ya empezaba a prohibirlos.",
+    "archivo": "scratchpad de la sesión: v4e/t3.mp3 (no está en R2)",
+    "duracion_archivo_s": 18.364
+   }
+  ],
+  "montaje": {
+   "base": "sh03_v4_voz.mp3 del cierre V4d (180,48 s), decodificado (la misma onda que v4e/orig.wav, ±1,5e-5)",
+   "corte_c1_s": 55.549569,
+   "corte_c1_muestra": 2449736,
+   "corte_c1_que": "punto de menor energía entre «libro.» y «Pero»",
+   "retoma_c2_s": 59.764875,
+   "retoma_c2_muestra": 2635631,
+   "retoma_c2_que": "0,24 s antes de «Y el cargo»",
+   "piezas": [
+    "V4 [0, c1)",
+    "0,02 s de silencio digital (882 muestras)",
+    "T3v_t2 [0, 18,75 s) (826 875 muestras) con +6,1 dB, fundidos lineales de 10 ms y alimiter a −2,2 dBFS sobremuestreado a 176,4 kHz (level=disabled, latency=1), como en V3/V4",
+    "0,85 s de silencio digital (37 485 muestras)",
+    "V4 [c2, fin)"
+   ],
+   "agregado_s": 15.404694,
+   "agregado_muestras": 679347,
+   "agregado_cuadros": 462.14,
+   "limitador_nota": "el borrador que oyó Karma (v4e/voz_v4e.wav, PCM 16 bits) recortaba en seco 164 muestras de la toma (+6,1 dB sobre un pico de −3,1 dBFS); su versión para oír (sh03_v4e_voz_completa.mp3) pasó por un limitador. Aquí la toma pasa por el limitador de siempre antes de sumarse: en el tramo nuevo, la diferencia con lo que oyó Karma es −30,7 dB (residuo, medido por correlación; fuera del tramo, −48,8 dB, ruido de codificación)",
+   "derivada_max_empalmes_dbfs": [
+    -75.8,
+    -66.8,
+    -76.8,
+    -75.9
+   ],
+   "master": "+0,5 dB a todo y MP3 mono 128 kb/s (libmp3lame), como en V4d; la copia de public/ a 80 kb/s sin ganancia"
+  },
+  "nivel": {
+   "sh03_v4_voz.mp3": {
+    "LUFS": -16.0,
+    "LRA": 3.7,
+    "pico_dBTP": -1.9
+   },
+   "public_80k": {
+    "LUFS": -16.5,
+    "pico_dBTP": -2.1
+   }
+  },
+  "duracion_s": 195.866122
+ }
+}

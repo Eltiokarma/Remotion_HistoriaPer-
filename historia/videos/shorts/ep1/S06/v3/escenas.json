@@ -1,0 +1,34 @@
+{
+  "id": "ep1-S06v3",
+  "titulo": "La plata piña: así perdía el rey dos veces en su propia mina",
+  "formato": "short 9:16",
+  "fps": 30,
+  "duracion_c": 2390,
+  "guion": "videos/shorts/ep1/guiones/v3/S06.md",
+  "pregunta_central": "¿Cómo se defraudaba al rey en su propia mina?",
+  "excepciones": [
+    { "regla": "gota", "escenas": ["P3"], "motivo": "la gota de mercurio es la excepción visual de S6 en la serie (dirección §10)" },
+    { "regla": "ensenar", "escenas": ["todas"], "motivo": "short de proceso: cada concepto (monopolio, amalgama, piña, quinto, quintar) se escribe cuando se dice; las pausas de 2,0 / 1,6 / 1,2 / 1,0 / 1,7 s son los respiros (ARB2-12)" },
+    { "regla": "paleta", "escenas": ["todas"], "motivo": "la paleta de la foja de la serie (#2a231c, #5f666c, #7a705c, #5a1f38), pendiente de Gerson" }
+  ],
+  "camara": [
+    { "id": "M1", "c": 226, "dura_c": 72, "de": "A", "a": "G", "peso": "solemne", "motivo": "ver por dónde se va el mercurio (f16)" },
+    { "id": "M2", "c": 446, "dura_c": 72, "de": "G", "a": "B", "peso": "solemne", "motivo": "entrar al «para qué» (f3)" },
+    { "id": "M3", "c": 973, "dura_c": 66, "de": "B", "a": "C", "peso": "solemne", "motivo": "la piña sale del horno al camino (viaja con la cámara)" },
+    { "id": "M4", "c": 1509, "dura_c": 61, "de": "C", "a": "E", "peso": "solemne", "motivo": "subir al carril sin renglones (f17, «ese mercurio desviado»)" },
+    { "id": "M5", "c": 1898, "dura_c": 72, "de": "E", "a": "G", "peso": "solemne", "motivo": "abrir el mapa entero para Lima y el golpe" }
+  ],
+  "escenas": [
+    { "id": "P0", "c": [0, 74], "intensidad": 3, "cambio": "de no saber de quién es la piña a ver que es «del rey» y que el rey pierde dos veces (dos renglones vacíos)", "intencion": "promesa y bucle visibles en el segundo 1" },
+    { "id": "P1", "c": [75, 225], "intensidad": 2, "cambio": "de la piña al cerro: el mercurio es del rey y va a su almacén", "intencion": "la forma que se vuelve otra ata el objeto al lugar" },
+    { "id": "P2", "c": [226, 451], "intensidad": 3, "cambio": "del caño del rey al desvío: el mercurio se va a particulares antes del almacén", "intencion": "el robo adelantado, en el plano general, sin cifra" },
+    { "id": "P3", "c": [452, 972], "intensidad": 4, "cambio": "de no saber para qué sirve el mercurio a ver cómo atrapa la plata y deja la piña", "intencion": "la animación explica la relación (Mayer); predicción de 24 cuadros y la piña como 4" },
+    { "id": "P4", "c": [973, 1508], "intensidad": 4, "cambio": "de la piña legal a la ley: sin quinto no hay venta; ahí entra el fraude", "intencion": "el camino sobre renglones del libro mayor: lo oficial se asienta; FRAUDE como palabra clave única" },
+    { "id": "P5", "c": [1509, 1897], "intensidad": 3, "cambio": "del carril oficial al desvío: la piña sin sello no paga el quinto (renglón 1) y compra contrabando", "intencion": "papel liso, sin asiento: lo que no pasó queda punteado y mudo" },
+    { "id": "P6", "c": [1898, 2261], "intensidad": 5, "cambio": "de dos pérdidas sueltas a una cuenta: el rey perdía dos veces (renglón 2) y ganaban los de Lima", "intencion": "golpe en el plano general con el corrector, después 1,3 s de silencio pleno" },
+    { "id": "P7", "c": [2262, 2389], "intensidad": 2, "cambio": "de «del rey» a «para otros»", "intencion": "corte duro declarado al cuadro 0, cambiado: el bucle", "transicion_entrada": "duro" }
+  ],
+  "audio": {
+    "silencio": { "c": [2224, 2261], "nota": "corte en seco propio de la pieza; solo tono de sala +4 dB" }
+  }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<style>
+.mono{font-family:'HA Mono',monospace}.serif{font-family:'HA Garamond',Georgia,serif}
+</style>
+<defs>
+<filter id="pluma" x="-5%" y="-5%" width="110%" height="110%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="2" seed="7" result="r"/>
+  <feDisplacementMap in="SourceGraphic" in2="r" scale="2.2" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="aguada" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="contacto" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="9"/></filter>
+<filter id="grano" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="11" result="n"/>
+  <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.35 0.2"/>
+  <feComposite in2="SourceGraphic" operator="in"/></filter>
+</defs><path d="M230 660 Q130.6 449 120 216" fill="none" stroke="#F1E9DA" stroke-width="14" stroke-linecap="round"/><path d="M230 660 Q130.6 449 120 216" fill="none" stroke="#B3261E" stroke-width="6" stroke-linecap="round" opacity="1"/><path d="M420 650 Q513.4 443 520 216" fill="none" stroke="#F1E9DA" stroke-width="16" stroke-linecap="round"/><path d="M420 650 Q513.4 443 520 216" fill="none" stroke="#B3261E" stroke-width="8" stroke-linecap="round" opacity="1"/><path d="M640 660 Q753.3 452.4 760 216" fill="none" stroke="#F1E9DA" stroke-width="14" stroke-linecap="round"/><path d="M640 660 Q753.3 452.4 760 216" fill="none" stroke="#B3261E" stroke-width="6" stroke-linecap="round" opacity="1"/><path d="M700 900 Q905 634.5 930 300" fill="none" stroke="#F1E9DA" stroke-width="14" stroke-linecap="round"/><path d="M700 900 Q905 634.5 930 300" fill="none" stroke="#B3261E" stroke-width="6" stroke-linecap="round" opacity="1"/></svg>
