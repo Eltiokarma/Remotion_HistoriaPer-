@@ -84,3 +84,31 @@ pantalla cuando se dice (`historia/CLAUDE.md` §5) y ocho segundos de la misma i
    corregidor (el plano de la V4e tenía la pirámide), y en R7 («ningún robo») queda el recuadro rojo sobre su libro (lo pedía el guion).
    La parte 1 ya no lo nombra. Si molesta, la salida es dibujar esos dos planos sin él.
 3. **N1 va rápido:** unas 6,3 sílabas por segundo en las tres tomas (la referencia es 5,8). Si se oye apurado, se regenera con `[slow]`.
+
+## Ronda 1 de Karma sobre la parte 2 (2026-12-16)
+
+Lo que pidió, al ver la parte 2: «Quitar: 0.33 al 0.42» (la frase 9: «se repite y también es redundante con el texto»), «No se
+entiende el 48s» (R10, la chuspa que se amarra), «quitemos todos los fondos de casitas cuando no sea preciso», cinco ciudades en el
+mapa con una en Puno, y «cambiemos el final. Es muy súbito… como nunca se les castigó, el final es triste y eso está bien».
+
+| Segundos (nuevos) | Voz | Imagen | Cambio |
+|---|---|---|---|
+| 6,96–9,40 | «en cada provincia,» + 1,0 s de pausa | P10 con **Trujillo, Cuzco, Arequipa, Puno y La Paz** rotuladas de a una | antes: solo Paucarcolla, 1,4 s |
+| 17,86–38,19 | «Aunque no es de sorprender…» hasta «…eximía,» | R1 → R9 de corrido, como en la V4e | **fuera la frase 9** (−9,0 s) |
+| 38,19–41,22 | «es decir, a los que no tenían que pagar.» | R9 sostenido con el rótulo **«exentos por ley»** | **fuera R10** (la chuspa) |
+| todo | — | `FondoPueblo` sin iglesia, casas ni camino (variante `sinPueblo`) | **sin casitas** |
+| 95,66–107,0 | N3: «¿Y los corregidores? Al dejar el cargo, a cada uno le hacían un juicio. Pero le pagaban al juez… y se iban sin castigo.» | plano nuevo en el salón (`FinalSh03.tsx`): el corregidor, «juicio de residencia», la bolsa a la mano del «juez», el sello **IMPUNE** en «castigo» y la fuente | **final nuevo** |
+
+Fuente del final: Quiroz (2013), p. 68, citando el «Discurso» de Jorge Juan y Antonio de Ulloa: «simplemente sobornaban al juez
+encargado de la tradicional averiguación oficial, para evitar el castigo efectivo».
+
+Música: igual que antes hasta el golpe (el relevo a «dos cuentas» se corre a «El corregidor cobraba incluso», 34,9 s, leída desde
+4,86 s de su pista para que su golpe siga cayendo en el de la voz); el tema del canal entra con «Y aun así» y su último ataque cae
+en el sello (103,68 s); −24 dB bajo la voz, −18 dB después, se apaga en el último 1,5 s.
+
+**Medido sobre el MP4 (540 × 960):** 107,008 s (3210 cuadros); −16,0 LUFS integrados, LRA 4,6 LU, pico −4,6 dBFS; tramos bajo
+−50 dB de 0,4 s o más: el silencio del golpe (88,77–90,31 s) y el fundido final (106,14–107,0 s). Cortes de plano: ninguno de menos
+de 4 cuadros. Render: 305 s de pared en el contenedor. **Nadie lo escuchó.**
+
+La V4e (`animatic-sh03-v3`) y la parte 1 no cambian: todo va por `src/shorts/animatic/sh03v3/variante.ts` y solo la parte 2 lo
+enciende. Las reglas que salieron de esta ronda están en `historia/videos/shorts/FLUJO_SHORTS.md` (19–23).
