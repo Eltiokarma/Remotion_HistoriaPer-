@@ -20,7 +20,7 @@ def f0(x):
 def sil(t): return len(re.findall(r'[aeiouáéíóúü]+',t.lower()))
 for nom,ss,t in [('V4 frase0',0.14,3.08),('V4 frase15',78.685,7.46),('V4 golpe26',143.178,2.62),('V4 frase27',147.558,5.94)]:
   x=load(V4,ss,t); g,c=banda(x); print(nom,'graves-medios %.1f dB centroide %d'%(g,c))
-for f in ['N1_t1','N1_t2','N1_t3','N2_t1','N2_t2','N2_t3']:
+for f in ['N1_t1','N1_t2','N1_t3','N2_t1','N2_t2','N2_t3','N3_t1','N3_t2','N3_t3']:
   d=json.load(open(f+'.scribe.json')); ws=[w for w in d['words'] if w['type']=='word']
   x=load(f+'.mp3'); a,b=ws[0]['start'],ws[-1]['end']; g,c=banda(x[int(a*44100):int(b*44100)])
   pz=sum(ws[i+1]['start']-ws[i]['end'] for i in range(len(ws)-1) if ws[i+1]['start']-ws[i]['end']>0.15)

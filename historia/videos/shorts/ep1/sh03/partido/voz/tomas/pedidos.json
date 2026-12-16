@@ -1,0 +1,104 @@
+{
+ "N1_t1": {
+  "text": "[serious] En una tierra donde el cargo de virrey se compraba, en cada provincia, un corregidor les exigía a los indios, el pueblo conquistado, de cuatro a nueve pesos al año: el tributo para el rey. [thoughtful] Aunque no es de sorprender que este cargo también se comprara.",
+  "previous_text": "Virreinato del Perú, mil seiscientos noventa y seis.",
+  "next_text": "Desde mil seiscientos setenta y ocho, la Corona lo vendía, sobre todo a criollos ricos, hijos de españoles nacidos en América.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35
+  },
+  "language_code": "es"
+ },
+ "N1_t2": {
+  "text": "[serious] En una tierra donde el cargo de virrey se compraba, en cada provincia, un corregidor les exigía a los indios, el pueblo conquistado, de cuatro a nueve pesos al año: el tributo para el rey. [thoughtful] Aunque no es de sorprender que este cargo también se comprara.",
+  "previous_text": "Virreinato del Perú, mil seiscientos noventa y seis.",
+  "next_text": "Desde mil seiscientos setenta y ocho, la Corona lo vendía, sobre todo a criollos ricos, hijos de españoles nacidos en América.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35
+  },
+  "language_code": "es"
+ },
+ "N1_t3": {
+  "text": "[serious] En una tierra donde el cargo de virrey se compraba, en cada provincia, un corregidor les exigía a los indios, el pueblo conquistado, de cuatro a nueve pesos al año: el tributo para el rey. [thoughtful] Aunque no es de sorprender que este cargo también se comprara.",
+  "previous_text": "Virreinato del Perú, mil seiscientos noventa y seis.",
+  "next_text": "Desde mil seiscientos setenta y ocho, la Corona lo vendía, sobre todo a criollos ricos, hijos de españoles nacidos en América.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35
+  },
+  "language_code": "es"
+ },
+ "N2_t1": {
+  "text": "[calm] Y aun así, la venta de cargos duró hasta mil ochocientos doce.",
+  "previous_text": "La diferencia se la quedaba el corregidor.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35
+  },
+  "language_code": "es"
+ },
+ "N2_t2": {
+  "text": "[calm] Y aun así, la venta de cargos duró hasta mil ochocientos doce.",
+  "previous_text": "La diferencia se la quedaba el corregidor.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35
+  },
+  "language_code": "es"
+ },
+ "N2_t3": {
+  "text": "[calm] Y aun así, la venta de cargos duró hasta mil ochocientos doce.",
+  "previous_text": "La diferencia se la quedaba el corregidor.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35
+  },
+  "language_code": "es"
+ },
+ "N3_t1": {
+  "text": "[serious] ¿Y los corregidores? Al dejar el cargo, a cada uno le hacían un juicio. [sad] Pero le pagaban al juez… y se iban sin castigo.",
+  "previous_text": "Y aun así, la venta de cargos duró hasta mil ochocientos doce.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35
+  },
+  "language_code": "es"
+ },
+ "N3_t2": {
+  "text": "[serious] ¿Y los corregidores? Al dejar el cargo, a cada uno le hacían un juicio. [sad] Pero le pagaban al juez… y se iban sin castigo.",
+  "previous_text": "Y aun así, la venta de cargos duró hasta mil ochocientos doce.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35
+  },
+  "language_code": "es"
+ },
+ "N3_t3": {
+  "text": "[serious] ¿Y los corregidores? Al dejar el cargo, a cada uno le hacían un juicio. [sad] Pero le pagaban al juez… y se iban sin castigo.",
+  "previous_text": "Y aun así, la venta de cargos duró hasta mil ochocientos doce.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35
+  },
+  "language_code": "es"
+ }
+}

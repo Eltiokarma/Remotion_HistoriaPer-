@@ -32,6 +32,8 @@ ref_N1=lufs_arr(np.concatenate([v4[int(0.14*SR):int(3.22*SR)],v4[int(78.685*SR):
 ref_N2=lufs_arr(np.concatenate([v4[int(143.178*SR):int(145.798*SR)],v4[int(147.558*SR):int(153.498*SR)]]))
 N1,gN1,wsN1,aN1=toma('N1_t3',ref_N1)
 N2,gN2,wsN2,aN2=toma('N2_t2',ref_N2)
+# Karma 2026-12-16 (ronda 1 de la parte 2): el final N3, a la misma referencia que N2
+N3,gN3,wsN3,aN3=toma('N3_t3',ref_N2)
 print('ref',ref_N1,ref_N2,'ganancia N1 %.2f N2 %.2f'%(gN1,gN2))
 FADE=int(0.01*SR)
 def pieza_v4(a,b):
@@ -44,7 +46,7 @@ def armar(piezas,nombre):
     if p[0]=='v4': y=pieza_v4(p[1],p[2]); mapa.append(dict(tipo='v4',sal=[t,t+len(y)/SR],v4=[p[1],p[1]+len(y)/SR]))
     elif p[0]=='sil': y=silencio(p[1]); mapa.append(dict(tipo='sil',sal=[t,t+len(y)/SR],despues_de=p[2]))
     else:
-      y={'N1':N1,'N2':N2}[p[0]].copy(); ws={'N1':wsN1,'N2':wsN2}[p[0]]; a0={'N1':aN1,'N2':aN2}[p[0]]
+      y={'N1':N1,'N2':N2,'N3':N3}[p[0]].copy(); ws={'N1':wsN1,'N2':wsN2,'N3':wsN3}[p[0]]; a0={'N1':aN1,'N2':aN2,'N3':aN3}[p[0]]
       mapa.append(dict(tipo=p[0],sal=[t,t+len(y)/SR],palabras=[[w['text'],round(t+w['start']-a0,3),round(t+w['end']-a0,3)] for w in ws]))
     if len(y)>2*FADE:
       y[:FADE]*=np.linspace(0,1,FADE); y[-FADE:]*=np.linspace(1,0,FADE)
@@ -65,11 +67,12 @@ x1,m1=armar(P1,'p1')
 d1=c(3.30,3.80); d2=c(78.10,78.62); d3=c(46.2,46.62); d4=c(90.98,91.9); d5=c(91.0,91.95)
 print('d',d1,d2,d3,d4,d5)
 # pausa tras 1696: (d1-3.22)+lead N1 (0.06) -> objetivo 0.64
+# Ronda 1 de Karma (2026-12-16): fuera la frase 9 («El corregidor cobraba el tributo… un libro.», era 33,9–42,9 s): «provincia.»
+# sigue a «El corregidor cobraba incluso» con la pausa original de la V4 (90,925 → 92,005 s). Al final, tras N2, el cierre N3.
 P2=[('v4',0,d1),('sil',max(0,0.64-((d1-3.22)+(wsN1[0]['start']-aN1))),'1696.'),('N1',),('sil',max(0,0.66-(0.12+(78.685-d2))),'comprara.'),
-    ('v4',d2,d4),('sil',max(0,1.0-((d4-90.925)+(46.667-d3))),'provincia.'),('v4',d3,c_lib),('sil',max(0,0.8-((c_lib-54.807)+(92.005-d5))),'libro.'),
-    ('v4',d5,c6),('N2',),('sil',0.0,'fin')]
+    ('v4',d2,c6),('N2',),('sil',max(0,1.1-(0.12+(wsN3[0]['start']-aN3))),'1812.'),('N3',),('sil',0.0,'fin')]
 x2,m2=armar(P2,'p2')
-for x,m,n in [(x1,m1,'parte1'),(x2,m2,'parte2')]:
+for x,m,n in [(x1,m1,'parte1'),(x2,m2,'parte2')][(1 if 'solo2' in sys.argv else 0):]:
   L=lufs_arr(x); g=-16.0-L+0.5
   y=x*10**(g/20); print(n,'dur %.3f'%(len(y)/SR),'LUFS antes %.2f'%L,'pico %.2f'%(20*np.log10(np.abs(y).max())))
   save(y,n+'.wav')

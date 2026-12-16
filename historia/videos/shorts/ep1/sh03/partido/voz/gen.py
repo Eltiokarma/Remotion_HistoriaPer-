@@ -6,6 +6,9 @@ P={
   next_text="Desde mil seiscientos setenta y ocho, la Corona lo vendía, sobre todo a criollos ricos, hijos de españoles nacidos en América."),
  'N2':dict(text="[calm] Y aun así, la venta de cargos duró hasta mil ochocientos doce.",
   previous_text="La diferencia se la quedaba el corregidor.", next_text=""),
+ # Karma 2026-12-16: «cambiemos el final, es muy súbito… como nunca se les castigó, el final es triste». Quiroz p. 68 (el «Discurso» de Juan y Ulloa).
+ 'N3':dict(text="[serious] ¿Y los corregidores? Al dejar el cargo, a cada uno le hacían un juicio. [sad] Pero le pagaban al juez… y se iban sin castigo.",
+  previous_text="Y aun así, la venta de cargos duró hasta mil ochocientos doce.", next_text=""),
 }
 pedidos={}
 for k,p in P.items():

@@ -78,3 +78,29 @@ Silencios a −50 dB de 0,75 s o más (fin, duración): parte 1 en 19,0 (1,52), 
 99,6 (0,91); parte 2 en 33,8 (0,97), 42,9 (0,86), 63,2 (1,01), 77,7 (0,98), 98,3 (1,54).
 
 **Costo:** lo que viene de la V4e pasa por otra codificación MP3 (la séptima en lo que no cambió desde V3). Desconocido de oído.
+
+## Ronda 1 de Karma sobre la parte 2 (2026-12-16)
+
+Karma vio la parte 2: «Quitar 0.33 al 0.42» (la frase 9, «El corregidor cobraba el tributo… un libro», repetía lo que N1 ya dice y lo
+que está escrito en pantalla) y «cambiemos el final, es muy súbito… como nunca se les castigó, el final es triste y eso está bien».
+
+- **Fuera la frase 9.** «provincia.» sigue a «El corregidor cobraba incluso» con la pausa original de la V4e (1,08 s): la V4e ya
+  iba así, así que es una sola pieza continua `v4[78,357–147,381]`.
+- **El final N3**, tras N2 y 1,1 s de pausa: «[serious] ¿Y los corregidores? Al dejar el cargo, a cada uno le hacían un juicio.
+  [sad] Pero le pagaban al juez… y se iban sin castigo.» Fuente: Quiroz (2013), p. 68, citando el «Discurso» de Jorge Juan y
+  Antonio de Ulloa: «al finalizar su mandato, los corregidores y otras autoridades locales, incluidos los virreyes, simplemente
+  sobornaban al juez encargado de la tradicional averiguación oficial, para evitar el castigo efectivo» (el juicio de residencia,
+  pp. 68–69 de la ficha). Tres tomas (`gen.py`, mismos ajustes), las tres completas en Scribe y sin eventos de audio:
+
+  | toma | habla | síl/s | f0 última | pausas |
+  |---|---|---|---|---|
+  | N3_t1 | 7,86 s | 6,51 | 114 Hz | 0,62 · 0,26 · 0,60 · 0,54 |
+  | N3_t2 | 8,12 s | 6,27 | 124 Hz | 0,56 · 0,30 · 0,62 · 0,58 |
+  | **N3_t3** | 8,30 s | 6,38 | 109 Hz | 0,64 · 0,24 · 0,68 · 0,62 |
+
+  Elegida **N3_t3**: las pausas más largas (en «juicio» y «juez», donde cae el peso) y la caída más grave en «castigo» (cierra).
+  Nadie la escuchó.
+- **Parte 2 nueva:** 103,116 s; −16,0 LUFS integrados (ebur128 sobre el MP3), LRA 4,3 LU; Scribe completo («¿Y los corregidores?…
+  se iban sin castigo.»), sin eventos de audio. `montaje.py solo2` rehace solo la parte 2 (la parte 1 no se tocó).
+  Mapa: v4[0–3,375] · silencio · N1 [3,80–20,06] · silencio · v4[78,357–147,381] → 20,272 · N2 [89,296–93,716] · silencio ·
+  N3 [94,656–103,116].
