@@ -1,0 +1,61 @@
+import { mix, tramo } from '../../../../direction/anim';
+import { TINTA } from '../../../tinta/estilo';
+import { armar, Plana, Rotulo3 } from '../elenco3';
+import { FONDO3 } from '../Lima';
+import { MapaCorregimientos } from '../MapaCorregimientos';
+import { rigDe2 } from '../personajes2/elenco';
+
+/**
+ * PARTE 2 · «en cada provincia, un corregidor» (6,96–9,12 s) en UN plano (ronda 2 de Karma, 2026-12-16: «entre el segundo 8 y 9,5
+ * hay un error… hay un vacío… la imagen del corregidor y arriba los corregimientos, sería muy chévere que se unan. No importa si el
+ * corregidor sale cortado… arriba que los corregimientos salgan… todos. El corregidor puede ser una proporción de 70-30»).
+ *
+ * Arriba (70 %, y 0–1344): el mapa de corregimientos de la V4e con sus cinco ciudades (variante `ciudades`), con la cámara que llega a
+ * ×2,35 (no a ×2,6) para que los 85 puntos queden encima del panel. Abajo (30 %, y 1344–1920): el corregidor de la V4e, grande y
+ * cortado por el borde, en su panel ocre con el filo de tinta, como el plano partido del golpe.
+ *
+ * Tiempo: el mapa de la V4e se dibuja con su propio reloj (cuadros V3) a 1,5× desde la mitad del pulso, para que el zoom y las cinco
+ * ciudades terminen antes de «un»: `fMapa = 10 + (t − 6,96) × 45`.
+ * | Pieza | Papel | Entra | Movimiento y peso |
+ * | pulso y puntos | protagonista (en CADA provincia) | «en» (a media carrera) | como en la V4e |
+ * | cámara ×1 → ×2,35 | apoyo | 7,09–7,71 | pesado |
+ * | «corregimientos» | apoyo | «provincia» | rótulo |
+ * | Trujillo, Cuzco, Arequipa, Puno, La Paz | protagonistas (reconocerse) | 7,58–8,25, de a una | rótulos |
+ * | panel del corregidor | protagonista | «un» (8,40) | sube desde el borde, pesado, 9 cuadros |
+ * | «corregidor» | apoyo | «corregidor» (8,54) | rótulo |
+ */
+export const MAPA_P2 = { desde: 6.96, hasta: 9.12, un: 8.4, corregidor: 8.54 } as const;
+const PANEL_Y = 1344;
+const C = { x: 330, y: 1790, s: 1.6 };
+const CORR = armar('corregidor', rigDe2('corregidor', 'quieto'), {}, C);
+
+export const MapaCorregidor: React.FC<{ t: number }> = ({ t }) => {
+  if (t < MAPA_P2.desde || t >= MAPA_P2.hasta) return null;
+  const fMapa = 10 + (t - MAPA_P2.desde) * 45;
+  const provincia = 10 + (7.36 - MAPA_P2.desde) * 45;
+  const kPanel = tramo(t, MAPA_P2.un - 0.05, 9 / 30, 'pesado');
+  const dy = mix(1920 - PANEL_Y + 20, 0, kPanel);
+  const cab = CORR.anclas.cabeza;
+  return (
+    <div style={{ position: 'absolute', inset: 0 }}>
+      <svg width="100%" height="100%" viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0 }}>
+        <rect x={0} y={0} width={1080} height={1920} fill={TINTA.papel} />
+        <MapaCorregimientos f={fMapa} debajo={0} provincia={provincia} fin={999} Rotulo={Rotulo3} zoomFin={2.35} />
+        {kPanel > 0.002 ? (
+          <g transform={`translate(0 ${dy.toFixed(1)})`}>
+            <defs>
+              <clipPath id="p2-mapa-panel"><rect x={0} y={PANEL_Y} width={1080} height={1920 - PANEL_Y} /></clipPath>
+            </defs>
+            <rect x={0} y={PANEL_Y} width={1080} height={1920 - PANEL_Y} fill={FONDO3.ocre} />
+            <g clipPath="url(#p2-mapa-panel)">
+              <Plana id="p2-mapa-corr" fig={CORR.fig} c={C} />
+            </g>
+            <line x1={0} y1={PANEL_Y} x2={1080} y2={PANEL_Y} stroke={TINTA.tinta} strokeWidth={8} />
+            <Rotulo3 id="p2-mapa-corr-r" texto="corregidor" x={600} y={PANEL_Y + 110} ancla={{ x: cab.x + 60, y: cab.y - 20 }}
+              k={tramo(t, MAPA_P2.corregidor, 0.3, 'ligero')} />
+          </g>
+        ) : null}
+      </svg>
+    </div>
+  );
+};

@@ -31,13 +31,13 @@ import { PalmaCorregidor } from '../planos/PlanosB3B4';
  */
 export const FINAL_P2 = {
   /** corte duro al plano: inicio de la pieza N3 */
-  corte: 95.656,
-  juicio: 99.8,
-  pagaban: 101.22,
-  juez: 101.82,
-  castigo: 103.52,
+  corte: 94.656,
+  juicio: 98.8,
+  pagaban: 100.22,
+  juez: 100.82,
+  castigo: 102.52,
   /** el sello golpea en la sílaba fuerte de «castigo» */
-  sello: 103.68,
+  sello: 102.68,
 } as const;
 
 const C = { x: 360, y: 760, s: 1.55 };
@@ -72,8 +72,10 @@ export const FinalSh03: React.FC<{ t: number }> = ({ t }) => {
         <Rotulo3 id="p2-fin-juicio" texto="juicio de residencia" linea2="al dejar el cargo" x={96} y={216} k={tramo(t, F.juicio, 0.33, 'ligero')} />
         <Rotulo3 id="p2-fin-juez-r" texto="juez" x={900} y={1440} ancla={{ x: JUEZ.x + 110, y: JUEZ.y + 60 }} k={tramo(t, F.juez, 0.3, 'ligero')} />
         {t >= F.sello - 0.2 ? (
-          <g fontFamily={fuente.maquina} fontSize={28} fill={TINTA.tinta} textAnchor="end" opacity={tramo(t, F.sello, 0.4, 'natural')}>
-            <text x={1024} y={1816}>Juan y Ulloa, «Discurso» (1749),</text>
+          <g fontFamily={fuente.maquina} fontSize={32} fill={TINTA.tinta} textAnchor="end" opacity={tramo(t, F.sello, 0.4, 'natural')}>
+            {/* placa de papel: la línea larga pasa sobre la sotana negra y sin ella no se lee */}
+            <rect x={420} y={1774} width={628} height={100} rx={6} fill={TINTA.luz} opacity={0.92} stroke={TINTA.tinta} strokeWidth={2} />
+            <text x={1024} y={1810}>Juan y Ulloa, «Discurso» (1749),</text>
             <text x={1024} y={1856}>en Quiroz 2013, p. 68</text>
           </g>
         ) : null}

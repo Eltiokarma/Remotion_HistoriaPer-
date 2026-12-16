@@ -7,6 +7,8 @@ import { MapaSonidoSh03 } from '../SfxV4';
 import { tramo } from '../../../../direction/anim';
 import { VARIANTE_V4E, VarianteSh03 } from '../variante';
 import { FINAL_P2, FinalSh03 } from './FinalSh03';
+import { MapaCorregidor } from './MapaCorregidor';
+import { SonidoParte2 } from './SonidoParte2';
 import { DURACION_PARTE1_S, DURACION_PARTE2_S, EXENTOS_P2_S, PARTE1, PARTE2, salidaDeV4, v4DeParte } from './tramos';
 
 /**
@@ -77,28 +79,27 @@ const MusicaParte1: React.FC = () => {
 };
 
 /**
- * MÚSICA DE LA PARTE 2 (segundos de la parte; palabras de `parte2.json`; ronda 1 de Karma, 2026-12-16).
- * - aprender-a-medir, bajo, desde el cuadro 0, por el gancho (N1); presente en la pausa nueva tras «en cada provincia» (8,0–9,2: el
- *   mapa con las cinco ciudades) y en el respiro tras «provincia» (33,9–34,9), como en la V4e.
- * - «sh03-dos-cuentas» queda alineada con la voz como en la V4e (su golpe en 58,57 s de la pista cae en el golpe de la voz, 88,71):
- *   sin la frase 9 su inicio caería en 30,14 s, dentro del respiro; entra leída desde 4,86 s de la pista, con el relevo de 3,2 s
- *   en «El corregidor cobraba incluso» (34,9–38,1). Su adelgazamiento llega al golpe y se retira en los 8 cuadros que terminan con
+ * MÚSICA DE LA PARTE 2 (segundos de la parte; palabras de `parte2.json`; rondas 1 y 2 de Karma, 2026-12-16).
+ * - aprender-a-medir, bajo, desde el cuadro 0, por el gancho (N1); presente en el respiro tras «provincia» (32,9–33,9), como en la V4e.
+ * - «sh03-dos-cuentas» queda alineada con la voz como en la V4e (su golpe en 58,57 s de la pista cae en el golpe de la voz, 87,71):
+ *   sin la frase 9 su inicio caería en 29,14 s, dentro del respiro; entra leída desde 4,76 s de la pista, con el relevo de 3,2 s
+ *   en «El corregidor cobraba incluso» (33,9–37,1). Su adelgazamiento llega al golpe y se retira en los 8 cuadros que terminan con
  *   «corregidor».
  * - EL SILENCIO del golpe (1,6 s, como en la V4e): nada.
- * - El tema del canal entra con N2 («Y aun así», 90,28) y su último ataque cae en el SELLO del final (103,68: «sin castigo»), no en
+ * - El tema del canal entra con N2 («Y aun así», 89,28) y su último ataque cae en el SELLO del final (102,68: «sin castigo»), no en
  *   «doce»: el final es el sello. Va a −24 dB bajo la voz, sube a −18 dB al terminar la voz (no a −15: el final es triste) y se apaga
  *   en el último segundo y medio.
  */
 const MusicaParte2: React.FC = () => {
   const fin = DURACION_PARTE2_S;
-  const golpe = 96.732 - 8.019, finVoz = 104.0, sello = FINAL_P2.sello, n2 = 90.28;
+  const golpe = 96.732 - 9.019, finVoz = 103.0, sello = FINAL_P2.sello, n2 = 89.28;
   const dosCuentas0 = golpe - 58.57; // donde empezaría la pista para quedar con la voz como en la V4e
-  const relevo = 34.9;
+  const relevo = 33.9;
   return (
     <>
       <Pista nombre="música · aprender-a-medir" src={APRENDER} desde={0} hasta={relevo + 3.2} pista={14 / FPS}
         vol={(f) => interpolate(f, [0, 3], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })
-          * db(curva(f, [[0, BAJO], [8.0, BAJO], [8.35, PRESENTE], [8.9, PRESENTE], [9.25, BAJO], [33.9, BAJO], [34.2, PRESENTE], [34.5, PRESENTE], [34.9, BAJO]]))
+          * db(curva(f, [[0, BAJO], [32.9, BAJO], [33.2, PRESENTE], [33.5, PRESENTE], [33.9, BAJO]]))
           * sale(f, relevo, relevo + 3.2)} />
       <Pista nombre="música · sh03-dos-cuentas_v1 (Suno)" src={HUECO.dosCuentas} desde={relevo} hasta={golpe} pista={relevo - dosCuentas0}
         vol={(f) => db(SUNO) * entra(f, relevo, relevo + 3.2) * sale(f, golpe - 8 / FPS, golpe)} />
@@ -119,13 +120,17 @@ export const ParteSh03: React.FC<{ parte: Parte }> = ({ parte }) => {
     <AbsoluteFill style={{ backgroundColor: TINTA.papel }}>
       <VarianteR7.Provider value={{ sinArco: parte === 1 }}>
         {/* ronda 1 de Karma sobre la parte 2 (2026-12-16): sin casitas, cinco ciudades en el mapa, «exentos por ley» en vez de R10 */}
-        <VarianteSh03.Provider value={parte === 2 ? { sinPueblo: true, ciudades: true, exentos: tramo(t, EXENTOS_P2_S, 0.33, 'ligero') } : VARIANTE_V4E}>
+        <VarianteSh03.Provider value={parte === 2 ? { sinPueblo: true, ciudades: true, exentos: tramo(t, EXENTOS_P2_S, 0.33, 'ligero'), pulido: true } : VARIANTE_V4E}>
           <ImagenSh03 f4={f4} />
+          {/* los planos propios de la parte 2 van dentro de la variante: usan las mismas piezas (mapa, fondos, objetos) */}
+          {parte === 2 ? <MapaCorregidor t={t} /> : null}
+          {parte === 2 ? <FinalSh03 t={t} /> : null}
         </VarianteSh03.Provider>
       </VarianteR7.Provider>
-      {parte === 2 ? <FinalSh03 t={t} /> : null}
       <Audio src={staticFile(VOZ[parte])} />
       {parte === 1 ? <MusicaParte1 /> : <MusicaParte2 />}
+      {/* ronda 2: efectos y ambientes propios de la parte 2 (segundos de la parte, anclados a palabras de `parte2.json`) */}
+      {parte === 2 ? <SonidoParte2 /> : null}
       <MapaSonidoSh03.Provider value={salidaDeV4(tramos, finS)}>
         <EfectosSh03 />
       </MapaSonidoSh03.Provider>

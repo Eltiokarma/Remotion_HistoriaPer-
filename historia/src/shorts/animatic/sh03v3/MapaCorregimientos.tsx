@@ -289,7 +289,9 @@ export const MapaCorregimientos: React.FC<{
   /** cuadro (V3) de «Debajo», de «provincia» y del fin del plano */
   debajo: number; provincia: number; fin: number;
   Rotulo: React.FC<{ id: string; x: number; y: number; texto: string; linea2?: string; ancla?: Pt; k: number }>;
-}> = ({ f, debajo, provincia, fin, Rotulo }) => {
+  /** zoom al que llega la cámara (la parte 2 usa 2,35 para que entren todos los puntos encima del panel del corregidor) */
+  zoomFin?: number;
+}> = ({ f, debajo, provincia, fin, Rotulo, zoomFin = ZOOM_P10 }) => {
   const L = MAPA.pantalla;
   const { ciudades } = useContext(VarianteSh03);
   const puntos = useMemo(() => {
@@ -306,7 +308,7 @@ export const MapaCorregimientos: React.FC<{
   const kPulso = tramo(f, debajo + 2, 26, 'natural');
   const rPulso = RMAX * kPulso;
   // la cámara: de ×1 (el virreinato entero, como en la apertura) a ×2,6 alrededor de Lima, pesada (arranca despacio y frena)
-  const z = Math.exp(Math.log(ZOOM_P10) * tramo(f, debajo + 26, 28, 'pesado'));
+  const z = Math.exp(Math.log(zoomFin) * tramo(f, debajo + 26, 28, 'pesado'));
   const aPantalla = (q: Pt): Pt => ({ x: L.x + z * q.x, y: L.y + z * q.y });
   const rPunto = 4.2 + 1.6 * z;
   const elegido = puntos.find((c) => c.id === ELEGIDO)!;
