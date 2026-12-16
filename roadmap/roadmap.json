@@ -4630,7 +4630,7 @@
       "id": "sh03-partido",
       "fase": "sh",
       "titulo": "Partir sh03 (Ep. 1, el conde de Cañete) en dos shorts que se sostengan solos y armar los videos",
-      "entregable": "Pedido de Karma (2026-12-15/16). Guiones aprobados con sus cambios (parte 1 sin «Debajo… corregidor» ni «El corregidor cobraba el tributo»; parte 2 con su gancho N1). Cotejo con Quiroz: 1678 (p. 70) y «entre cuatro y nueve pesos» (p. 67); la fuente no cambia el texto de N1 (el 1668 de Karma cae en la voz reusada, que ya dice 1678). Tomas nuevas N1 y N2 (eleven_v4, ajuste B, 3 tomas c/u, elegidas N1_t3 y N2_t2, en git); voz de cada parte montada desde la V4e, −16,0 LUFS, Scribe completo. Composiciones sh03-parte1 y sh03-parte2 armadas con la imagen de la V4e (tramos.ts), sin el arco rojo en R7 de la parte 1, música propia; render a 540×960: parte 1 104,81 s (−15,9 LUFS, pico −3,8 dBFS), parte 2 105,15 s (−16,0 LUFS, pico −4,5 dBFS), un solo silencio deliberado en cada una. Nadie lo escuchó.",
+      "entregable": "Pedido de Karma (2026-12-15/16). Guiones aprobados con sus cambios (parte 1 sin «Debajo… corregidor» ni «El corregidor cobraba el tributo»; parte 2 con su gancho N1). Cotejo con Quiroz: 1678 (p. 70) y «entre cuatro y nueve pesos» (p. 67); la fuente no cambia el texto de N1 (el 1668 de Karma cae en la voz reusada, que ya dice 1678). Tomas nuevas N1 y N2 (eleven_v4, ajuste B, 3 tomas c/u, elegidas N1_t3 y N2_t2, en git); voz de cada parte montada desde la V4e, −16,0 LUFS, Scribe completo. Composiciones sh03-parte1 y sh03-parte2 armadas con la imagen de la V4e (tramos.ts), sin el arco rojo en R7 de la parte 1, música propia; render a 540×960: parte 1 104,81 s (−15,9 LUFS, pico −3,8 dBFS), parte 2 105,15 s (−16,0 LUFS, pico −4,5 dBFS), un solo silencio deliberado en cada una. Nadie lo escuchó. Ronda 1 de Karma sobre la parte 2 (2026-12-16): fuera la frase 9 y R10 (la chuspa), sin casitas de fondo, cinco ciudades en el mapa (con Puno), final N3 «sin castigo» (Quiroz p. 68) con sello IMPUNE; parte 2 re-renderizada: 107,01 s, −16,0 LUFS, pico −4,6 dBFS. Reglas 19–23 en FLUJO_SHORTS.md.",
       "estado": "en_curso",
       "depende_de": [
         "sh-ep1"
@@ -4640,19 +4640,22 @@
         "inicio": "2026-12-15",
         "fin": null
       },
-      "bloqueo": "Revisión de Karma de las dos partes (frase 9 en la parte 2, el corregidor sin presentar en la parte 1, ritmo de N1)",
+      "bloqueo": "Revisión de Karma de la parte 2 corregida y sus indicaciones para la parte 1",
       "evidencia": [
-        "historia/videos/shorts/ep1/sh03/partido/guiones.md",
-        "historia/videos/shorts/ep1/sh03/partido/voz/README.md",
-        "historia/videos/shorts/ep1/sh03/partido/armado.md",
+        "historia/public/shorts/ep1/sh03/partido/",
         "historia/src/shorts/animatic/sh03v3/partido/",
-        "historia/public/shorts/ep1/sh03/partido/"
+        "historia/videos/shorts/FLUJO_SHORTS.md",
+        "historia/videos/shorts/LECCIONES_SHORTS.md",
+        "historia/videos/shorts/ep1/sh03/partido/armado.md",
+        "historia/videos/shorts/ep1/sh03/partido/guiones.md",
+        "historia/videos/shorts/ep1/sh03/partido/voz/README.md"
       ],
       "tiempo": {
         "humano_min": null,
         "agente": null,
-        "render_s": 300,
-        "maquina": "contenedor"
+        "render_s": 305,
+        "maquina": "contenedor",
+        "nota": "render de pared medido: parte 2, 300 s (15-dic) y 305 s (ronda 1, 16-dic); parte 1 sin medir"
       }
     }
   ]
