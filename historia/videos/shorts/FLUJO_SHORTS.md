@@ -88,6 +88,27 @@ después, frase por frase, está en `ep1/sh03/v1/voz_trabajo.txt` y `ep1/sh03/v3
     diseño y animación y estructura visual cargados **y comprobados en el registro de cada agente**. Se renderiza en bloques
     de 15 s y Karma ve cada uno.
 
+### Lo que Karma cazó al ver sh03 partido (2026-12-16) · regla fija
+
+> «Hay una sección que vamos a sacar… se repite y también es redundante con el texto. Está muy feo, realmente. Y ese tipo de
+> cosas vamos a tener que cazar y no repetir en el futuro.»
+
+19. **Nada se dice dos veces.** Antes de grabar, hacer la tabla «dato → dónde lo dice la voz → dónde lo escribe la pantalla».
+    Si un dato sale dos veces en la voz (o la voz lo repite cuando ya está escrito en pantalla), la segunda vez sale del guion.
+    Al **partir un short o cambiar un gancho**, la tabla se rehace: en sh03 la frase 9 («El corregidor cobraba el tributo…»)
+    repetía lo que el gancho nuevo ya decía y lo que el rótulo ya mostraba.
+20. **Cada imagen se entiende sola.** Una negación o un concepto («los que no tenían que pagar») no se dibuja con una metáfora
+    (la chuspa que se amarra): se muestra a las personas de las que habla, con el nombre del concepto («exentos por ley»).
+    Prueba: tapar el audio; si el cuadro no dice nada, se cambia.
+21. **Sin casitas de relleno, tampoco de fondo.** Un pueblo, una iglesia o un camino aparecen solo si la voz habla de ese lugar.
+    Si no, el fondo es el altiplano liso o un interior que sume al guion (el salón del juicio, la mesa de las cuentas).
+22. **El mapa es para reconocerse.** Cuando la voz dice «en cada provincia», se rotulan unas cinco ciudades que la gente reconoce
+    hoy, siempre una del altiplano (Puno, aunque el corregimiento se llamara Paucarcolla), con el nombre de la ciudad y una
+    pausa de 1 s o más para encontrarlas.
+23. **El final no es un dato: es lo que les pasó.** Un short no termina en la última cifra («duró hasta 1812»), que corta en seco:
+    termina con la consecuencia para los personajes (castigo, impunidad, muerte), aunque sea triste, con su sello de la serie,
+    el último golpe de la música en ese sello y 2–3 s de cola quieta.
+
 ## 1. Los artefactos
 
 Todo vive en `historia/videos/shorts/<serie>/<short>/`, por ejemplo `shorts/ep1/sh06/`.

@@ -39,6 +39,7 @@ Si esto se hubiera hecho el primer día, se ahorraban la mayoría de las vueltas
    provincias o corregimientos, ciudades. Nunca dibujar contornos inventados.
 5. **Prohibir de entrada las «casitas» y los polígonos de relleno.** Cada imagen muestra la cosa real que la voz nombra (la
    actividad, el lugar, la persona, el objeto) y no adelanta la explicación de después.
+   Tampoco de fondo (Karma, 2026-12-16): un pueblo sale solo si la voz habla de ese pueblo.
 6. **Usar el elenco y el estilo ya aprobados** (`src/shorts/animatic/sh03v3/personajes2/`): tinta plana y luz, un contorno,
    medio cuerpo con cara y manos; negro quien manda o cobra, claro quien paga.
 7. **Planear desde V2 en planos cercanos con cortes duros,** con un cambio visible cada 3 s o menos y una imagen por oración.
@@ -51,6 +52,8 @@ Si esto se hubiera hecho el primer día, se ahorraban la mayoría de las vueltas
 11. **Cuando cambie el texto, mandar a Karma primero solo el audio** y renderizar el video cuando lo apruebe.
 12. **Repartir el trabajo en agentes paralelos desde el principio,** cada uno con sus archivos. Karma: «hay que hacerlo en
     paralelo. No sé por qué no avanzamos así hace tiempo».
+13. **Hacer la tabla de repeticiones antes de grabar** (dato → voz → pantalla) y rehacerla cada vez que se parte un short o
+    cambia un gancho. Lo que sale dos veces se va (`FLUJO_SHORTS.md`, regla 19).
 
 ---
 
@@ -410,6 +413,34 @@ Si esto se hubiera hecho el primer día, se ahorraban la mayoría de las vueltas
 
 ---
 
+## 14. Partir un short (sh03 en dos, 2026-12-16)
+
+Karma pidió partir la V4e (3:16) en dos shorts que se sostengan solos y, al ver la parte 2, mandó la primera ronda.
+
+- **PA1 · Partir sin perder lo aprobado.** Las dos partes son montajes de trozos de la V4e (`src/shorts/animatic/sh03v3/partido/
+  tramos.ts`): no se redibuja nada, se elige qué segundo de la V4e se ve en cada segundo de la parte, con cortes en sus palabras y
+  planos que se sostienen en las pausas. Lo que una parte necesita distinto va por un contexto de React (`variante.ts`,
+  `VarianteR7`) que por defecto deja la V4e tal cual. **Regla:** nunca se edita la pieza aprobada para una variante; se le pasa
+  una bandera.
+- **PA2 · La repetición nace al partir.** El gancho nuevo de la parte 2 («un corregidor les exigía a los indios… el tributo») ya
+  decía lo que la frase 9 repuesta volvía a decir 15 s después, y el rótulo lo tenía escrito. Karma: «se repite y también es
+  redundante con el texto. Está muy feo». **Regla 19 del flujo:** tabla dato → voz → pantalla, rehecha al partir.
+- **PA3 · La metáfora no se entendió.** R10, la chuspa que se amarra en «no tenían que pagar», era una metáfora de «no pagar».
+  Karma: «No se entiende el 48s». Se cambió por el plano anterior (los exentos en la fila, con la cinta del cobro) sostenido con
+  el rótulo «exentos por ley». **Regla 20.**
+- **PA4 · Las casitas de fondo también sobran.** Karma: «quitemos todos los fondos de casitas cuando no sea preciso y cuando
+  podamos mejorar en algo el contexto del guion». La variante `sinPueblo` deja el cerro y el campo. **Regla 21.**
+- **PA5 · El mapa con cinco ciudades.** «No pongas solamente Paucarcolla… pon 5 importantes, para que la gente diga: oye, mira,
+  mi ciudad era una provincia… ¿por qué no una en Puno?». Trujillo, Cuzco, Arequipa, Puno y La Paz, rotuladas de norte a sur,
+  con 1 s más de pausa en la voz. Puno era la cabecera de Paucarcolla desde 1668 (`ep1/sh03/biblia.md`): el punto es el mismo.
+  **Regla 22.** Excepción declarada: seis rótulos encendidos con «corregimientos».
+- **PA6 · El final súbito.** La parte terminaba en «duró hasta 1812» y la línea del tiempo. Karma: «Es muy súbito. Ponle un final
+  sobre que no se castigó a esta gente… el final es triste y eso está bien». Final N3 con fuente (Quiroz, p. 68: sobornaban al
+  juez del juicio de residencia «para evitar el castigo efectivo»), un plano propio en el salón, el sello IMPUNE de la serie y el
+  último golpe del tema en el sello. **Regla 23.**
+
+---
+
 ## Decisiones de Karma ya tomadas (no se vuelven a preguntar)
 
 - **Serie:**
@@ -439,6 +470,8 @@ Si esto se hubiera hecho el primer día, se ahorraban la mayoría de las vueltas
   - El silencio va después del golpe.
   - El gesto del comerciante antes del precio se queda.
 - **Imagen:**
+  - Sin casitas tampoco de fondo, salvo que la voz hable del pueblo (2026-12-16).
+  - El mapa de corregimientos rotula cinco ciudades reconocibles, con Puno (2026-12-16).
   - La bandera de la nave es la Cruz de Borgoña, en rojo bajado.
   - El arma de la amenaza es un látigo, con la flecha del tributo después de la amenaza.
   - No se adelanta la explicación: sin casitas ni polígonos.
@@ -449,6 +482,7 @@ Si esto se hubiera hecho el primer día, se ahorraban la mayoría de las vueltas
     tablero sin corte. La recua de llamas sale.
 - **El virrey y la Corona:** se explica cómo ganaban, con el texto aprobado en V4e. Sale «Pero en el camino…».
 - **Flujo de la voz:** cuando cambia el texto, primero el audio y después el video.
+- **Finales:** el short termina en lo que les pasó a los personajes (castigo o impunidad), aunque sea triste (2026-12-16).
 - **Música:** las pistas de Suno van a la carpeta de Drive de `BIBLIOTECA.md`.
 - **Regla de pausas:** el tramo de 39 s sin pausa de 1 s (35,0–74,2 s) se acepta en sh03, **una sola vez**: «No hay problema si
   nos pasa una sola vez».
