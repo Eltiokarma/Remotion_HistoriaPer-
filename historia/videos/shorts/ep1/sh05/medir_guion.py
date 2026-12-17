@@ -48,7 +48,7 @@ def medir():
         sil = sum(silabas(w) for w in re.findall(r"[A-Za-zÁÉÍÓÚáéíóúÑñü]+", limpio))
         habla = sil / SPS + respiros * RESPIRO
         despues = float(pausa.group(2)) if pausa else AIRE
-        filas.append({'id': fid, 'texto': limpio.replace('  ', ' '), 'silabas': sil, 'palabras': len(limpio.split()),
+        filas.append({'id': fid, 'texto': limpio.replace('  ', ' '), 'silabas': sil, 'n_palabras': len(limpio.split()),
                       'entra_s': round(t, 2), 'sale_s': round(t + habla, 2),
                       'pausa_despues_s': despues, 'tipo_pausa': pausa.group(1) if pausa else 'aire'})
         t += habla + despues
@@ -62,9 +62,9 @@ if __name__ == '__main__':
     (AQUI / 'tiempos_estimados.json').write_text(json.dumps(salida, ensure_ascii=False, indent=1) + '\n')
     sil = sum(f['silabas'] for f in filas)
     print(f'{len(filas)} frases · {sil} sílabas · voz {total:.1f} s · con cola {total + cola:.1f} s')
-    largo = [f for f in filas if f['palabras'] > 25]
+    largo = [f for f in filas if f['n_palabras'] > 25]
     for f in largo:
-        print('MÁS DE 25 PALABRAS:', f['id'], f['palabras'])
+        print('MÁS DE 25 PALABRAS:', f['id'], f['n_palabras'])
     # tramos sin pausa de 1 s (CLAUDE.md §8: ninguno de más de 25 s)
     desde = 0.0
     for f in filas:
