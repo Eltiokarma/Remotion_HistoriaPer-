@@ -1,0 +1,14 @@
+{
+  "name": "logo-ni-medio-peso",
+  "private": true,
+  "type": "module",
+  "description": "Generador del logo del canal «Ni Medio Peso» (SVG + PNG con resvg-js)",
+  "scripts": { "generar": "node generar.mjs" },
+  "dependencies": {
+    "@fontsource/baloo-2": "^5.0.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "opentype.js": "^1.3.4",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}
