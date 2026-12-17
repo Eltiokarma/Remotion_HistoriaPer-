@@ -27,7 +27,8 @@ import { FINAL_P2 } from './FinalSh03';
  */
 
 /** El látigo que toca el suelo en «fuerza». La V4e decidió no sonorizar la violencia (PlanosB7B8); poner `false` lo quita. */
-const LATIGO = false;
+// Karma (ronda 3, 2026-12-17): «Ponle sonido al látigo» (revierte la decisión de la V4e de no sonorizar la violencia)
+const LATIGO = true;
 
 type P = [string, number, number];
 const PALABRAS = voz.palabras as unknown as P[];
@@ -61,7 +62,7 @@ const ETIQUETAS_REGLA = [1706, 1719, 1733, 1748, 1764, 1779, 1796].map(colgar);
 
 type Rampa = { entra: number; plena: number; sale0: number; sale1: number };
 /** viento de la puna: planos de campo (el tributo, el cobro, la fila, la revisita); se retira antes de los libros de las dos cuentas */
-const VIENTO: Rampa = { entra: UN - 0.5, plena: UN + 0.5, sale0: palabra('con', 70) - 0.9, sale1: palabra('con', 70) + 0.5 };
+const VIENTO: Rampa = { entra: UN - 0.8, plena: UN + 1.2, sale0: palabra('con', 70) - 0.9, sale1: palabra('con', 70) + 0.5 };
 /** murmullo del salón: desde el corte al plano del juicio; se retira en la última frase para que el sello caiga en aire limpio */
 const SALON: Rampa = { entra: FINAL_P2.corte, plena: FINAL_P2.corte + 0.8, sale0: FINAL_P2.sello - 1.4, sale1: FINAL_P2.sello - 0.25 };
 
@@ -83,7 +84,8 @@ const Ambiente: React.FC<{ nombre: string; amb: Rampa; vol: number }> = ({ nombr
 export const SonidoParte2: React.FC = () => (
   <>
     {/* ── ambientes ── */}
-    <Ambiente nombre="higgsfield/01-viento-puna" amb={VIENTO} vol={BAJO_VOZ} />
+    {/* Karma (ronda 3): el viento sonaba fuerte, «como estática», al entrar: −5 dB más (0,22 ≈ −13 dB) y entrada de 2 s */}
+    <Ambiente nombre="higgsfield/01-viento-puna" amb={VIENTO} vol={0.22} />
     <Ambiente nombre="higgsfield/14-murmullo-juicio" amb={SALON} vol={BAJO_VOZ * 1.15} />
 
     {/* 1. el sillón se enciende con «virrey»: un destello tenue de oro (valor añadido: el cargo vale) */}
@@ -101,8 +103,10 @@ export const SonidoParte2: React.FC = () => (
     {/* 4. «o por la fuerza»: un solo golpe seco del látigo en el suelo, sin cola larga */}
     {LATIGO ? (
       <>
-        <Sfx nombre="higgsfield/26-punzon-barra-a" en={LATIGO_SUELO} fps={FPS} volumen={0.09} />
-        <Sfx nombre="golpe" en={LATIGO_SUELO} fps={FPS} volumen={0.1} dura={0.8} />
+        {/* chasquido de látigo (Epidemic Sound vía Higgsfield, recortado: el chasquido cae a 0,04 s del inicio) y un golpe sordo
+            bajo para que toque el suelo */}
+        <Sfx nombre="higgsfield/57-latigo" en={LATIGO_SUELO - 0.04} fps={FPS} volumen={0.16} />
+        <Sfx nombre="golpe" en={LATIGO_SUELO + 0.02} fps={FPS} volumen={0.06} dura={0.6} />
       </>
     ) : null}
 
