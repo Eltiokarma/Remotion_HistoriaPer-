@@ -154,12 +154,16 @@ const Provincia: React.FC<{ f: number; destierro?: boolean }> = ({ f, destierro 
   );
 };
 
-const Q1: React.FC<{ f: number }> = ({ f }) => (
-  <g>
-    <Provincia f={f} />
-    <Rotulo3 id="v3e-q1-r" texto="corregidor" x={ROT_CORR.x} y={ROT_CORR.y} ancla={{ x: CAB1.x + 44, y: CAB1.y - 34 }} k={1} />
-  </g>
-);
+const Q1: React.FC<{ f: number }> = ({ f }) => {
+  // ronda 4 (parte 2, `pulido`): el panel de MapaCorregidor acaba de rotularlo y Q3 lo rotula con su autoridad; aquí no se repite
+  const { pulido } = useContext(VarianteSh03);
+  return (
+    <g>
+      <Provincia f={f} />
+      {pulido ? null : <Rotulo3 id="v3e-q1-r" texto="corregidor" x={ROT_CORR.x} y={ROT_CORR.y} ancla={{ x: CAB1.x + 44, y: CAB1.y - 34 }} k={1} />}
+    </g>
+  );
+};
 
 const Q3: React.FC<{ f: number }> = ({ f }) => (
   <g>

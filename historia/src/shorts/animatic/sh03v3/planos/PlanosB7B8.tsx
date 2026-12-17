@@ -289,13 +289,19 @@ const R4: React.FC<{ f: number }> = ({ f }) => {
 
 /* ═════════════════════ R5 · «A fines de la década de 1720»: la regla del tiempo ═════════════════════ */
 const REGLA = { y: 1010, x0: 96, x1: 984, a0: 1690, a1: 1740 };
-const xAnio = (a: number) => mix(REGLA.x0, REGLA.x1, (a - REGLA.a0) / (REGLA.a1 - REGLA.a0));
-const LLAVE = { a: xAnio(1725), b: xAnio(1730), y: REGLA.y - 60 };
+/** ronda 4 (parte 2, `pulido`): la regla arranca en 1678, cuando la Corona empieza a vender el corregimiento (la parte 2 ya no
+ *  dice 1696); en la V4e, 1696 como siempre */
+const reglaDe = (pulido: boolean) => {
+  const a0 = pulido ? 1670 : REGLA.a0, inicio = pulido ? 1678 : 1696;
+  const xAnio = (a: number) => mix(REGLA.x0, REGLA.x1, (a - a0) / (REGLA.a1 - a0));
+  return { a0, inicio, xAnio, LLAVE: { a: xAnio(1725), b: xAnio(1730), y: REGLA.y - 60 } };
+};
 const ROT_FECHA = { texto: 'fines de la década', linea2: 'de 1720' };
 const ROT_FECHA_POS = { x: 936 - medidaRotulo(ROT_FECHA.texto, ROT_FECHA.linea2).w, y: 660 };
 const R5: React.FC<{ f: number }> = ({ f }) => {
+  const { a0, inicio, xAnio, LLAVE } = reglaDe(useContext(VarianteSh03).pulido);
   const k = tramo(f, BR.fines, 30, 'solemne');
-  const xm = mix(xAnio(1696) + 114, (LLAVE.a + LLAVE.b) / 2 - 20, k);
+  const xm = mix(xAnio(inicio) + 114, (LLAVE.a + LLAVE.b) / 2 - 20, k);
   const kL = tramo(f, BR.decada, 8, 'ligero');
   const llave = `M${LLAVE.a} ${LLAVE.y + 14}Q${LLAVE.a} ${LLAVE.y} ${LLAVE.a + 16} ${LLAVE.y}L${(LLAVE.a + LLAVE.b) / 2 - 8} ${LLAVE.y}L${(LLAVE.a + LLAVE.b) / 2} ${LLAVE.y - 14}L${(LLAVE.a + LLAVE.b) / 2 + 8} ${LLAVE.y}L${LLAVE.b - 16} ${LLAVE.y}Q${LLAVE.b} ${LLAVE.y} ${LLAVE.b} ${LLAVE.y + 14}`;
   return (
@@ -303,12 +309,12 @@ const R5: React.FC<{ f: number }> = ({ f }) => {
       <Fondo><rect x={0} y={0} width={1080} height={1920} fill={TINTA.papel} /></Fondo>
       {/* la regla: línea en valor medio, marcas por década; lo recorrido se entinta */}
       <line x1={REGLA.x0} y1={REGLA.y} x2={REGLA.x1} y2={REGLA.y} stroke={TINTA.medio} strokeWidth={10} strokeLinecap="round" />
-      {[1700, 1710, 1720, 1730].map((a) => <line key={a} x1={xAnio(a)} y1={REGLA.y - 36} x2={xAnio(a)} y2={REGLA.y + 36} stroke={TINTA.medio} strokeWidth={6} />)}
-      {Array.from({ length: 50 }, (_, i) => REGLA.a0 + i).filter((a) => a % 10 !== 0).map((a) => <line key={a} x1={xAnio(a)} y1={REGLA.y - 14} x2={xAnio(a)} y2={REGLA.y + 14} stroke={TINTA.medio} strokeWidth={3} />)}
-      <line x1={xAnio(1696) + 114} y1={REGLA.y} x2={xm} y2={REGLA.y} stroke={TINTA.tinta} strokeWidth={16} strokeLinecap="round" />
-      {/* el disco de 1696 (el de la cartela del principio) */}
-      <circle cx={xAnio(1696) + 30} cy={REGLA.y} r={84} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={7} />
-      <text x={xAnio(1696) + 30} y={REGLA.y + 18} textAnchor="middle" fontFamily={fuente.maquina} fontSize={52} fill={TINTA.tinta}>1696</text>
+      {[1680, 1690, 1700, 1710, 1720, 1730].filter((a) => a > a0).map((a) => <line key={a} x1={xAnio(a)} y1={REGLA.y - 36} x2={xAnio(a)} y2={REGLA.y + 36} stroke={TINTA.medio} strokeWidth={6} />)}
+      {Array.from({ length: REGLA.a1 - a0 }, (_, i) => a0 + i).filter((a) => a % 10 !== 0).map((a) => <line key={a} x1={xAnio(a)} y1={REGLA.y - 14} x2={xAnio(a)} y2={REGLA.y + 14} stroke={TINTA.medio} strokeWidth={3} />)}
+      <line x1={xAnio(inicio) + 114} y1={REGLA.y} x2={xm} y2={REGLA.y} stroke={TINTA.tinta} strokeWidth={16} strokeLinecap="round" />
+      {/* el disco del año de partida (1696, el de la cartela del principio; en la parte 2, 1678) */}
+      <circle cx={xAnio(inicio) + 30} cy={REGLA.y} r={84} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={7} />
+      <text x={xAnio(inicio) + 30} y={REGLA.y + 18} textAnchor="middle" fontFamily={fuente.maquina} fontSize={52} fill={TINTA.tinta}>{inicio}</text>
       {/* la punta que recorre los años */}
       {k > 0.002 ? <path d={`M${xm + 46} ${REGLA.y}L${xm - 8} ${REGLA.y - 38}L${xm - 8} ${REGLA.y + 38}Z`} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} strokeLinejoin="round" /> : null}
       {kL > 0.002 ? <path d={llave} fill="none" stroke={TINTA.tinta} strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={`${kL} 1`} /> : null}
