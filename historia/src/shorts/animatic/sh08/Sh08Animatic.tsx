@@ -322,6 +322,7 @@ P.push({
       <Fig tipo="corregidor" pose="recoge" x={320} y={860} s={1.1} />
       <Fig tipo="comerciante" pose="paga" x={820} y={900} s={1.0} mira={-1} k={ap(t, en('F16', 'prestamos'))} />
       <Bolsa x={580} y={1180} s={1} k={ap(t, en('F16', 'prestamos'))} />
+      <Precio x={760} y={420} arriba="mula" abajo="24,6 pesos" k={ap(t, en('F16', 'precio'), 0.4)} />
       <Rotulo3 id="p19a" x={60} y={260} texto="cargo de corregidor" ancla={{ x: 320, y: 700 }} k={R(t, en('F16', 'cargo'))} />
       <Rotulo3 id="p19b" x={300} y={1420} texto="préstamo" linea2="con intereses" ancla={{ x: 580, y: 1180 }} k={R(t, en('F16', 'prestamos'))} k2={R(t, en('F16', 'intereses'))} />
     </g>
@@ -385,7 +386,7 @@ P.push({
       <g>
         <MapaSh08 vista={VISTAS.peru} centroY={900}
           puntos={[
-            { lugar: 'tinta', k: 1, nombre: 'Tinta', rojo: true },
+            { lugar: 'tinta', k: ap(t, en('F20', 'frenar'), 0.4), nombre: 'Tinta', rojo: true },
             { lugar: 'lima', k: ap(t, en('F20', 'audiencia')), nombre: 'Lima', lado: 'izq' },
           ]}
           rutas={[{ de: 'tinta', a: 'lima', k: lleva, apagada: frustra, curva: -0.15 }]} />
@@ -537,7 +538,7 @@ P.push({
       <g>
         <rect x={0} y={0} width={W} height={H} fill={TINTA.papel} />
         <Lista x={210} y={80} s={0.7} e={{ ...LISTA_LLENA, titulo: 1, anio: '1784', tacha: [ap(t, en('F29', 'tacho'), 0.4), ap(t, en('F29', 'tacho') + 0.2, 0.4), 0, 0] }} />
-        <Fig tipo="cacique" x={170} y={360} s={0.32} apagado fondo={TINTA.papel} />
+        <Fig tipo="cacique" x={170} y={360} s={0.32} apagado fondo={TINTA.papel} k={ap(t, en('F29', 'vida'), 0.5)} />
         <Ficha x={240} y={680} texto="en el papel" k={ap(t, papel, 0.5)} cuerpo={50} />
         <g opacity={kC}>
           <rect x={0} y={880} width={W} height={H - 880} fill={OCRE} />
