@@ -6,7 +6,7 @@
 },
 {
 "n": 2,
-"t": "A Huancavelica, una villa minera en la sierra, a tres mil seiscientos metros de altura, llega un nuevo gobernador: el marino Antonio de Ulloa.",
+"t": "A Huancavelica, una villa minera en la sierra, llega un nuevo gobernador: el marino Antonio de Ulloa.",
 "p": 0.3
 },
 {
@@ -26,103 +26,93 @@
 },
 {
 "n": 6,
-"t": "Y el mercurio era indispensable: con él se refinaba la plata. Y de la plata vivía el imperio español.",
+"t": "Con el mercurio se refinaba la plata, y de la plata vivía el imperio español.",
 "p": 1.0
 },
 {
 "n": 7,
-"t": "La mina era del rey, un monopolio: solo el rey podía comprar ese mercurio y repartirlo entre los mineros de plata.",
+"t": "La mina era del rey: solo el rey podía comprar ese mercurio y repartirlo entre los mineros de plata.",
 "p": 0.4
 },
 {
 "n": 8,
-"t": "El gobernador de Huancavelica gobernaba la provincia y vigilaba la mina en nombre del rey.",
-"p": 0.3
-},
-{
-"n": 9,
-"t": "Manejaba el dinero que el tesoro del rey les adelantaba a los mineros del mercurio.",
-"p": 0.3
-},
-{
-"n": 10,
-"t": "Y llevaba tres cuentas: la del tesoro, la de los mineros y la del mercurio.",
+"t": "El gobernador la vigilaba en nombre del rey, y llevaba tres cuentas: la del tesoro, la de los mineros y la del mercurio.",
 "p": 1.0
 },
 {
-"n": 11,
-"t": "Sin esas cuentas, nadie podía saber cuánto dinero y cuánto mercurio del rey habían pasado por sus manos.",
+"n": 9,
+"t": "Sin esas cuentas, nadie podía saber qué había pasado por sus manos.",
 "p": 0.6
 },
 {
-"n": 12,
+"n": 10,
 "t": "En lugar de las cuentas, Vega dejó un desorden enorme.",
 "p": 0.3
 },
 {
-"n": 13,
-"t": "Ulloa escribió lo que escondía ese desorden: fraudes contra el rey. El mercurio del rey se había vuelto un negocio privado. Y en la justicia mandaba el cohecho, es decir, el soborno.",
-"p": 1.0
-},
-{
-"n": 14,
-"t": "¿Y cuánto sacaba Vega por medios ilícitos? Según el mismo Ulloa, más de treinta mil pesos al año.",
+"n": 11,
+"t": "Ulloa escribió lo que escondía ese desorden: fraudes contra el rey. El mercurio del rey se había vuelto un negocio privado.",
 "p": 0.8
 },
 {
-"n": 15,
-"t": "Para tener una idea: un trabajador libre de la mina ganaba cuatro pesos a la semana. Unos doscientos pesos al año.",
+"n": 12,
+"t": "¿Y cuánto sacaba Vega con eso? Según el mismo Ulloa, más de treinta mil pesos al año.",
+"p": 1.0
+},
+{
+"n": 13,
+"t": "Un trabajador libre de la mina ganaba unos doscientos pesos al año.",
 "p": 0.3
 },
 {
-"n": 16,
+"n": 14,
 "t": "Vega sacaba en un año lo que ciento cincuenta trabajadores juntos.",
 "p": 1.5
 },
 {
-"n": 17,
+"n": 15,
 "t": "Y gobernó así unos tres años.",
 "p": 0.5
 },
 {
-"n": 18,
+"n": 16,
 "t": "Según Ulloa, las más altas autoridades permitían esa ganancia. ¿Por qué? Porque recibían regalos: barras de plata.",
 "p": 0.4
 },
 {
-"n": 19,
+"n": 17,
 "t": "Las recibían por el día de su santo, la fiesta del santo de su nombre, o cada vez que tenían alguna dificultad.",
 "p": 1.0
 },
 {
-"n": 20,
+"n": 18,
 "t": "Los que tenían que frenar el abuso… eran los que recibían la plata.",
 "p": 1.6,
 "slow": true
 },
 {
-"n": 21,
+"n": 19,
 "t": "¿Y alguna vez castigaron a Vega por lo que ganó?",
 "p": 0.3
 },
 {
-"n": 22,
-"t": "El historiador que lo cuenta, Alfonso Quiroz, no registra ningún juicio contra él.",
+"n": 20,
+"t": "El historiador Alfonso Quiroz no registra ningún juicio contra él.",
 "p": 0.8
 },
 {
-"n": 23,
+"n": 21,
 "t": "¿Y Ulloa? Él no entró en esa costumbre.",
 "p": 0.4
 },
 {
-"n": 24,
-"t": "En Huancavelica, los mineros solían hacerle regalos al gobernador. Y el gobernador cobraba por las partidas de cartas que se jugaban en su casa.",
+"n": 22,
+"t": "En Huancavelica, los mineros solían hacerle regalos al gobernador.",
 "p": 0.3
 },
 {
-"n": 25,
-"t": "Ulloa rechazó y prohibió esas costumbres.",
+"n": 23,
+"t": "Ulloa rechazó y prohibió esos regalos.",
 "p": 0
 }
 ]
