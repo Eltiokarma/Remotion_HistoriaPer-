@@ -123,16 +123,16 @@ reparte el rey el mercurio) y no tienen fila propia: no ganan ni pagan nada en e
   (arriba recibían plata).
 - **Pregunta de transferencia (en frío):** «Un funcionario con sueldo legal de 400 pesos vive como si ganara 10 000 (caso
   hipotético). ¿Qué papel tendría que entregar al irse para que se descubra, y quién debería revisarlo?»
-- **Prerrequisitos:** ninguno de otro short. Define en la voz: gobernador, monopolio, mercurio (para qué sirve), cohecho, día
-  del santo.
+- **Prerrequisitos:** ninguno de otro short. Define en la voz: gobernador, mercurio (para qué sirve), día del santo; «monopolio» va
+  escrito (V1b: el cohecho salió de la voz).
 
 ## 9. Plataforma (hipótesis, sin línea base)
 
 - **Cuadro 0:** la mesa del gobernador con el cajón de las cuentas vacío y la silueta de Vega saliendo de cuadro. Pregunta
   implícita: «¿qué falta?».
 - **Bucle:** la cola quieta (Ulloa solo, la mesa limpia) empalma con el mapa del cuadro 0.
-- **Duración estimada:** **~2:30** a 5,8 sílabas/s con pausas (voz hasta 147 s más 2,5 s de cola) (cálculo en `guion.md` §3). La V0 estimaba 55–70 s con un
-  guion telegráfico; la regla 13 manda la explicación.
+- **Duración estimada:** **~2:02** a 5,8 sílabas/s con pausas (voz hasta 119,7 s más 2,5 s de cola; cálculo en `guion.md` §3),
+  recortado a pedido de Karma desde los ~2:30 de la V1.
 - **Predicción para V5:** la retención cae menos que en sh03 en el tramo 20–40 s (contexto de la mina) porque la promesa llega
   a los 14 s; el pico de repeticiones, en el golpe.
 
@@ -163,10 +163,11 @@ elegir todavía (lección corta n.º 9: los prompts de Suno, cuando se apruebe l
 
 - **Ulloa:** retrato candidato «Almirante Antonio de Ulloa.jpg» (Wikimedia Commons), óleo de Andrés Cortés, c. 1856 (póstumo),
   etiquetado PD-Art y PD-old-100 con un campo contradictorio **[VERIFICAR licencia]**. Mientras no se verifique, en el animatic va
-  una silueta sin cara con el marco de «retrato pendiente». Si se usa, va como retrato con su pie («retrato póstumo, c. 1856»), no
+  una figura **sin rostro**: el cuerpo del elenco (`castelfuerte`), sin las piezas de cara ni bigote y con la cabeza en sombra
+  (`sinRostro` en `historia/src/shorts/animatic/sh01/comun.tsx`). Si se usa, va como retrato con su pie («retrato póstumo, c. 1856»), no
   como modelo de un personaje animado.
-- **Vega:** sin retrato conocido → silueta sin cara, siempre.
-- **Las más altas autoridades:** siluetas sin cara. El trabajador libre y los mineros: figuras genéricas del elenco (no son
+- **Vega:** sin retrato conocido → figura sin rostro (`funcionario`, `sinRostro`), siempre.
+- **Las más altas autoridades:** figuras sin rostro ni insignia (`virrey`, `sinRostro`): no se dice quiénes eran. El trabajador libre y los mineros: figuras genéricas del elenco (no son
   personas identificables).
 
 ## 14. Registro de decisiones
@@ -180,3 +181,10 @@ elegir todavía (lección corta n.º 9: los prompts de Suno, cuando se apruebe l
   «no registra ningún juicio» [VERIFICAR D19]. Vuelve «interino» en la ficha, no en la voz.
 - 2026-12-17 · V1 · Fuera el oidor y el oficial de caja (dos cargos y dos cifras más); quedan de reserva.
 - 2026-12-17 · V1 · El golpe no dice quién entregaba las barras (Quiroz no lo dice): «recibían la plata».
+- 2026-12-17 · V1b · Karma: «Recorta a dos minutos». De 25 a 23 frases (760 → 603 sílabas, ~2:30 → ~2:02). Salen de la voz
+  los 3 600 m y «monopolio» (quedan en pantalla), los adelantos del tesoro (D8), el cohecho (D12, segunda mitad), «medios
+  ilícitos», los 4 pesos a la semana (quedan en pantalla) y las partidas de cartas (D18, segunda mitad). Los datos siguen aquí
+  con su página. Detalle en `guion.md` §6.
+- 2026-12-17 · V1b · La pausa tras «más de treinta mil pesos al año» sube a 1,0 s: sin ella el tramo de voz 47–77 s pasaba de 25 s.
+- 2026-12-17 · V1b · Karma: la animación era muy básica; pasa al nivel de sh03 (`pulido`). Las personas reales y las anónimas
+  van con figura del elenco sin rostro, en lugar de la silueta plana de la V1.
