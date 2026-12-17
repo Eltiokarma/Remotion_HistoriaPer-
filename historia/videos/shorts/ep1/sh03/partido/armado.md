@@ -221,3 +221,33 @@ Render: 255 s. **Nadie lo escuchó.**
 
 **Medido sobre el MP4 (540 × 960):** 80,213 s; −15,9 LUFS, LRA 4,6 LU, pico −2,3 dBFS. 32 cambios de plano, ninguno de menos de
 1 s salvo el cartel de 1812 que entra en el epílogo (0,6 s, mismo plano). Sin cuadros sueltos. Render: 243 s.
+
+## Ronda 9 de Karma sobre la parte 2 (2026-12-17): ropa de caciques y curas, música y efectos
+
+| Pedido | Qué se hizo |
+|---|---|
+| Ropa más representativa del cacique, con color | Valor nuevo **unku** (`figura.ts`): sin la bandera `pulido` es luz (V4e y parte 1 iguales); con ella, añil #3E5A8A (5,4:1 contra la piel y la banda de tocapu, 3,0 contra el fondo ocre; lejos del rojo del canal y, por el matiz, del verde azulado de la chuspa). La banda de tocapu va sobre tela clara propia, con sus diseños en tinta, y la abertura del cuello en hilo de luz. Vale para todas sus apariciones de la parte 2: el último de los exentos (30 s) y el cacique de la revisita (49 s) |
+| Agrandar la cruz del cura | Cruz latina de ~90 u en el pecho, colgada de un cordón, con `atuendo` (R12 con `pulido`). La del breviario sigue, pero no se leía a tamaño de celular |
+| Otras canciones; «se siente vacío» | Salen `aprender-a-medir` y `sh03-dos-cuentas` (Suno). Entran dos pistas de la **biblioteca**, familia mi menor (correlación 0,99, sin choque de tono): `ep1-tension_v2` (recorte `005/s00-m3`, leído desde 3 s) de 0 a 32,1 s, con su pedal grave creciendo hacia «criollos ricos»; y la **chacona** `ep1-recorrido_v1` (recorte `005/s04-m3`, desde 6 s) de 28,9 s al golpe (63,8 s), con su pico en «Castelfuerte… volvió a contar» y adelgazando hacia el golpe. Relevo de 3,2 s a potencia constante en «Pero el corregidor cobraba». Más presencia: −36 LUFS (20 dB bajo la voz, el borde de arriba de la regla), antes −40,4 y −37,7. El silencio del golpe y el tema del final no cambian |
+| Más efectos de sonido | 12 nuevos, todos sobre una acción que se ve (medida con la diferencia entre cuadros, cada 2 cuadros) y bajos: destello en el corte a la corona (14,4 s), cadena de oro en el corte al criollo (16,9), monedas en la bolsa cuando se le ata la etiqueta (19,0), una moneda en la palma por cada una que cae (26,65 y 27,27), soplo de los arcos de «exentos» (30,0), roce de tela del tributario que abre los brazos (32,8), hoja del libro de la revisita (48,3), lápiz en la línea del cacique y la del cura (49,6 y 50,3), tachón de la llave roja de la diferencia (61,3), pasos del corregidor en el salón (65,9) y la bolsa que arrastra el juez (73,5) |
+| Fal AI para generar sonidos | No está conectado en esta sesión (no hay credencial) y la clave de ElevenLabs no tiene el permiso `sound_generation`. Se usó el catálogo de Epidemic Sound por Higgsfield |
+
+**Efectos nuevos de Epidemic Sound** (vía Higgsfield; licencia de uso por descarga, una por video: este short):
+
+| Archivo | Original | Id | Recorte |
+|---|---|---|---|
+| `higgsfield/58-pasos-salon.mp3` | «Footsteps, Human, Moderate Tempo, Large Hall, Walk, Scuff, Boots» | d572a75b… | 0–2,35 s (tres pasos), −24 LUFS |
+| `higgsfield/59-bolsa-monedas.mp3` | «Money Pouch With Coins In, Movement» | 5c5037ae… | 0,2–2,8 s, −24 LUFS |
+| `higgsfield/60-soplo-cinta.mp3` | «Whoosh, Soft, Short 02» | e62847da… | entero, −24 LUFS |
+
+**Certeza del vestuario:**
+
+| Rasgo | Fuente | Certeza |
+|---|---|---|
+| Unku con banda de tocapu del cacique | Guaman Poma retrata a los caciques principales con unku de tocapu; el añil (índigo) es tinte andino documentado | media: el color exacto es decisión |
+| Cruz grande en el pecho del cura | La cruz pectoral es de obispo; un cura doctrinero llevaba crucifijo o rosario | convención de lectura, pedida para que «se vea que es de la iglesia católica» |
+
+**Medido sobre el MP4 (540 × 960):** 80,213 s; −15,9 LUFS, LRA 4,6 LU, pico −2,3 dBFS; el silencio del golpe (63,9–65,3 s) a
+−82 dB. Efectos igualados en un render sin voz ni música: picos de −29 a −37 dBFS (50 ms), junto al látigo (−32) y el clic de la
+vara (−34); en la primera pasada cinco quedaban entre −40 y −46 (no se oían bajo la voz) y se subieron. 32 cambios de plano, sin
+cuadros sueltos. Render: 254 s. **Nadie lo escuchó todavía.**
