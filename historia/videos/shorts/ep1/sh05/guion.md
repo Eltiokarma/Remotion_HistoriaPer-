@@ -126,7 +126,6 @@ Ancla → **por eso** hay que saber cómo nace la piña → **pero** la piña no
 
 ## 10. Recortables (si Karma lo quiere más corto)
 
-- F12–F13 (el nombre del quinto y la rebaja de 1735): −11 s; el impuesto queda sin nombre, como en la V0.
 - F16 (el veedor): −4 s.
 - «que traían barcos franceses, ingleses y holandeses» (F25): −3 s; queda en pantalla.
 - F32–F35 en dos frases («El que lo denunció, el marino Antonio de Ulloa, tuvo que dejar el Perú en mil setecientos sesenta y cuatro.»):

@@ -7,7 +7,7 @@ de 1750 y los años de Ulloa en Huancavelica, 1758–1764) · publicación n.º 
 sobre la tarjeta aprobada en `../SERIE_V0.md` (el quinto se cobraba al sellar la barra, p. 92; los oficiales «exigían el pago del
 mercurio con plata piña», p. 92; el rey dejaba de cobrar el quinto y el impuesto de la venta, pp. 92-93 y 122). La V0 de Dirección
 (2026-12-11) se conserva en git (`c94e5a8`) y su registro de decisiones sigue abajo. **Pendiente de Karma:** el guion
-(`guion.md`) y tres decisiones marcadas **[DECIDE KARMA]**. **Sin voz:** restricción de Karma del 17-dic.
+(`guion.md`) y dos decisiones marcadas **[DECIDE KARMA]** (la rebaja de 1735 ya la decidió el 2026-12-17: se queda). **Sin voz:** restricción de Karma del 17-dic.
 
 Abreviaturas: **Q** = Quiroz 2013 (página impresa, `bibliografia/quiroz-2013-texto/`); **C** = Contreras (ed.) 2020, tomo 3, cap. 5 de
 Flores Guzmán (`bibliografia/contreras-2020-tomo3-texto/05_…`); **[INF]** = deducción nuestra, dicha como deducción; **[EXT]/[DEF]** =
@@ -87,7 +87,7 @@ a los 93 s, y el anillo la cierra con la misma frase.
   minería y evitar el contrabando, por lo que el impuesto minero terminó siendo conocido como el diezmo» (C p. 336). En los años de
   esta historia ya regía el diezmo. Por eso la voz dice «el impuesto del rey» como término fijo (regla 10), nombra una vez el quinto
   real y su rebaja de 1735, y la pantalla agrega «diezmo · la décima parte». El Ep. 1 largo ya lo resolvió igual (`005-…/fuentes.md`,
-  con Brown y Barragán). **[DECIDE KARMA]** si se dice la rebaja o se vuelve a la V0 sin tasa (se quitan F12–F13, −11 s).
+  con Brown y Barragán). **Decidido por Karma (2026-12-17): la rebaja se dice** (F12–F13 se quedan; la V0 «sin tasa» queda reemplazada).
 - **Cautelas:**
   - «Algunos» oficiales: Quiroz habla de «los oficiales corruptos de las cajas reales en provincias» (p. 92), no de todos.
   - Nada de «robo»: la voz dice lo que hacían (exigían, se quedaban con, sobornaban).
@@ -156,7 +156,7 @@ baja en «El minero se ahorraba…». Efectos: el sello que golpea la barra (F10
 
 ## Encargo de la vuelta siguiente
 
-1. Karma aprueba el texto (`guion.md`) y las tres decisiones **[DECIDE KARMA]**.
+1. Karma aprueba el texto (`guion.md`) y las dos decisiones **[DECIDE KARMA]** que quedan.
 2. Con su sí: voz de trabajo por tramo; se mide y se reemplaza `tiempos_estimados.json` por los tiempos reales (el animatic se retima
    solo; `src/shorts/animatic/sh05/tiempos.ts`).
 3. Cerrar los [VERIFICAR] 1–3.
@@ -171,6 +171,7 @@ baja en «El minero se ahorraba…». Efectos: el sello que golpea la barra (F10
   Ulloa fuera del Perú; epílogo aparte (regla 28); pregunta final que dice qué pregunta (regla 27).
 - 2026-12-17 · **Fuera de la voz por la regla 26:** «en forma de cono» (lo muestra la piña), el cuarto cargo de la caja por nombre (lo
   rotula la pantalla), el año 1633 (va en la etiqueta del cargo), «Tribunal del Consulado» (rótulo).
-- 2026-12-17 · **[DECIDE KARMA]** (1) decir la rebaja de 1735 o volver a «sin tasa»; (2) la duración (~2:40 o recortar a ~2:20);
+- 2026-12-17 · **Karma: la rebaja de 1735 se queda en la voz** (quinto real → diezmo, C p. 336; regla 7: el dato de la fuente con su filo). Reemplaza la cautela «sin tasa» de la V0.
+- 2026-12-17 · **[DECIDE KARMA]** (2) la duración (~2:40 o recortar a ~2:20);
   (3) el cierre en Ulloa (personaje que entra al final) o solo en la impunidad de los oficiales («En la fuente no aparece ni un nombre
   ni un castigo» + anillo, −15 s).

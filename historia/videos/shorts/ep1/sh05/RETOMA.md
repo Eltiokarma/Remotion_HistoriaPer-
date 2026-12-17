@@ -5,7 +5,7 @@
   generar), `tiempos_estimados.json` (`medir_guion.py`), `planos.md` (tabla generada por `medir_planos.ts`), animatic mudo en
   `src/shorts/animatic/sh05/` (entrada propia `index.ts`, composición `sh05-animatic`, 540 × 960) y `leccion_sh05.md`.
 - **Render de revisión:** `historia/out/sh05_animatic_v1.mp4` (fuera de git; se rehace con el comando de abajo).
-- **Espera a Karma:** el texto del guion y las tres decisiones **[DECIDE KARMA]** de la biblia (la rebaja de 1735, la duración y el
+- **Espera a Karma:** el texto del guion y las dos decisiones **[DECIDE KARMA]** que quedan en la biblia (la duración y el
   cierre en Ulloa). Después, la fe del Escribano.
 - **Bloqueado por Karma (17-dic):** voz (ni ElevenLabs ni Higgsfield) e imágenes nuevas de Higgsfield (si se quieren, son 4 créditos:
   `planos.md`).
