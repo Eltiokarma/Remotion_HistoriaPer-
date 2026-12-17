@@ -47,6 +47,6 @@ que toca esos archivos queda aquí como propuesta, para que lo fusione quien los
 - **[VERIFICAR]:** alcabala sobre lo repartido (tasa, C3 cuadro 28, p. 89); reparto en el Cuzco hasta 1795 (C3 pp. 85-86,
   frase cortada por la nota 96; solo va en el epílogo); mapa histórico de 1780.
 - **Decidido por Karma (2026-12-17):** F04 se queda «Lo ejecutaron.».
-- **Decide Karma:** si el dato de que curas y caciques también repartían
-  (C3 p. 85) entra al guion o se queda en la biblia.
+- **Decidido por Karma (2026-12-17):** el dato de que curas y caciques también repartían (C3 p. 85) queda para
+  otro short. Semilla: un short propio sobre quiénes repartían, con el cacique como víctima y cómplice (lección D de sh03).
 - **Escribano:** la pasada la hice yo; falta la de otro agente (el que escribe no se da fe a sí mismo).

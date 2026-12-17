@@ -104,7 +104,7 @@ obtención del puesto», sin decir a quién se pagaba). Por eso la voz dice «pa
   1. El reparto no era un abuso a escondidas: la Corona lo legalizó con una lista oficial de productos y precios (C3 pp. 85-86) y
      cobraba alcabala sobre lo repartido (C3 p. 89 [VERIFICAR]). Entra en la voz (F12–F18).
   2. Los caciques, como Túpac Amaru, también podían repartir (C3 p. 85). **No entra en la voz** en esta vuelta: es verdad general,
-     no de Condorcanqui, y meterla sin explicar confunde (lección D de sh03 con los caciques «víctimas y cómplices»). Decide Karma.
+     no de Condorcanqui, y meterla sin explicar confunde (lección D de sh03 con los caciques «víctimas y cómplices»). **Karma (2026-12-17): queda para otro short.**
 - **Cautelas:**
   - «Dos de las cuatro»; «cuatro cargas», no «abusos»: el tributo y la mita eran ley (Escribano, V0).
   - Sin causalidad entre la rebelión y la reforma: Quiroz da una secuencia (p. 114). La voz dice «tres años después», no «por eso».
@@ -189,3 +189,4 @@ calla 1,6 s después; el tema del canal entra en F29 y su último golpe cae en e
   su etiqueta (regla 28).
 - 2026-12-17 · Túpac Amaru en silueta llena, sin rasgos (encargo: nada de caras inventadas de personas reales).
 - 2026-12-17 · Karma: F04 se queda «Lo ejecutaron.» (promesa que F22 paga con lugar y fecha; se descarta «Le costó la vida.»).
+- 2026-12-17 · Karma: el dato de que curas y caciques también repartían (C3 p. 85) no entra en el sh08; queda para otro short.
