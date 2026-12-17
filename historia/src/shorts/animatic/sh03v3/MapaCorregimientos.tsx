@@ -376,8 +376,9 @@ export const MapaCorregimientos: React.FC<{
  */
 const ELEGIDO_V4E = ELEGIDO;
 export const MedallonProvincia: React.FC<{ x: number; y: number; r: number; k: number; id: string }> = ({ x, y, r, k, id }) => {
-  // ronda 5 (Karma, 2026-12-17: «No pongas Paucarcolla, pon cualquier otro corregimiento»): con `pulido` (parte 2), Azángaro
-  const ELEGIDO = useContext(VarianteSh03).pulido ? 'azangaro' : ELEGIDO_V4E;
+  // ronda 5 (Karma, 2026-12-17: «No pongas Paucarcolla, pon cualquier otro corregimiento»): con `pulido` (parte 2), Azángaro;
+  // ronda 6 (Karma, 2026-12-17: «No pongas Azángaro, pon Arequipa»): Arequipa
+  const ELEGIDO = useContext(VarianteSh03).pulido ? 'arequipa' : ELEGIDO_V4E;
   const elegido = CORREGIMIENTOS.find((c) => c.id === ELEGIDO)!;
   const p = useMemo(() => proyCorr(520, [elegido.lon, elegido.lat - 0.07], [x, y]), [x, y, elegido.lon, elegido.lat]);
   const geo = useMapaCorr(p);
