@@ -251,3 +251,15 @@ Render: 255 s. **Nadie lo escuchó.**
 −82 dB. Efectos igualados en un render sin voz ni música: picos de −29 a −37 dBFS (50 ms), junto al látigo (−32) y el clic de la
 vara (−34); en la primera pasada cinco quedaban entre −40 y −46 (no se oían bajo la voz) y se subieron. 32 cambios de plano, sin
 cuadros sueltos. Render: 254 s. **Nadie lo escuchó todavía.**
+
+## Ronda 10 de Karma sobre la parte 2 (2026-12-17): el viento, la cita de Quiroz y el cartel final
+
+| Pedido | Qué se hizo |
+|---|---|
+| «El viento es más fuerte que la música, no la siento. ¿O hay bugs?» | **Había un bug.** El viento se anclaba a `palabra('Cada')`, que encontraba el «cada» de «en cada provincia» (4,5 s) y no el de «Cada indio» (23,08 s): sonaba desde el mapa, 19 s antes de su plano, donde la música está más baja. Ahora busca desde 20 s. Además baja 4 dB (0,22 → 0,14): medido, el viento iba a −41 LUFS y la música a −36, pero el viento es ruido ancho que la voz no tapa y la música grave sí |
+| Bibliografía de Quiroz como la de Ulloa | Placa de papel igual a la de Ulloa (misma letra, mismo borde derecho, mismo lugar) en el epílogo del 1812: «Quiroz, Historia de la corrupción en el Perú (2013), p. 72» (p. 72: «sería abolida solo en 1812»). Entra cuando la etiqueta se asienta y se queda hasta el final |
+| Cartel «síguenos para más» al final | 2,5 s más de video (80,21 → 82,71 s). El cartel entra 2,9 s después de que cae la etiqueta (lo que se tarda en leerla), en tinta como la etiqueta, encima de la placa, con un clic de madera. El tema sigue hasta el final y se apaga en el último segundo y medio |
+| Cuadros corruptos (encontrados al revisar) | El plano abierto del corregidor (7–12,7 s) salió con cuadros que tienen una copia reducida de sí mismos en tres renders de cuatro (también fue el de la ronda 8). En cuadros sueltos sale bien: falla del render. Se sacaron los cuadros 200–380 sueltos y se empalmaron con ffmpeg (diferencia media en las uniones: 1 nivel de 255) |
+
+**Medido sobre el MP4 (540 × 960):** 82,71 s; −15,9 LUFS, pico −2,3 dBFS; sin cuadros sueltos; el silencio del golpe a −82 dB.
+Renders: 287 s y 254 s (dos con cuadros corruptos) más los cuadros sueltos del tramo. **Nadie lo escuchó todavía.**

@@ -137,6 +137,11 @@ después, frase por frase, está en `ep1/sh03/v1/voz_trabajo.txt` y `ep1/sh03/v3
     lee como destello; un cuadro corrupto del render no sale en los cuadros sueltos, solo en el MP4 (ronda 8: 11,2 s).
 35. **Un pase de un objeto entre dos personas: una acción por persona y algo entre ellas.** Uno lo deja (en la mesa), el otro lo
     toma; las manos no se encuentran en el aire y el objeto no aparece de la nada (ronda 8, la bolsa al juez).
+36. **Un sonido anclado a una palabra se busca desde su frase, no desde el cuadro 0.** `palabra('Cada')` encontró el «cada» de
+    «en cada provincia» y el viento sonó 19 s antes de su plano, tapando la música (ronda 10). Toda palabra común lleva su `desde`.
+37. **Si `cuadros_raros.py` encuentra cuadros corruptos en el mismo plano en dos renders, no se re-renderiza a ciegas:** ese tramo
+    se saca en cuadros sueltos (`cuadros_short.mjs`, que no tiene la falla) y se empalma con ffmpeg (ronda 10: el plano abierto
+    del corregidor, 7–12,7 s, falló en tres renders de cuatro; el render suelto del tramo con `--frames` se colgó).
 
 ## 1. Los artefactos
 
