@@ -118,7 +118,7 @@ gantt
   Ep. 1 · Segunda y tercera ronda de apuntes de Gerson (H1–H7, I1–I9) y música continua de la serie :done, e1revisiongerson20261205hi, 2026-12-05, 1d
   Ep. 1 · Verificar la investigación de flujo sobre la guerra de Sucesión, el comercio y el contrabando (1700–1724) y proponer qué hacer con el episodio :done, e1investigacionguerrasucesion, 2026-12-15, 1d
   Ep. 1 · primera parte (1560–1749) V0 del flujo de largos y guion con fe del Escribano :done, e1p1v0guion, 2026-12-15, 1d
-  Ep. 1 · primera parte V1 con las notas de Gerson (R1–R20) y guion v5 :done, e1p1v1revisiongerson, 2026-12-16, 1d
+  Ep. 1 · primera parte V1 con las notas de Gerson (R1–R20), guion v6 :done, e1p1v1revisiongerson, 2026-12-16, 2d
   Ep. 1 · segunda parte (1750–1821) V0 del flujo de largos y guion con fe del Escribano :done, e1p2v0guion, 2026-12-15, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
@@ -763,12 +763,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Pedido de Gerson del 2026-12-15: flujo de largos con todas las sillas; sin voz, imágenes ni render en esta tanda. Tres vueltas de texto (v1→v3) con cotejo y fe por separado; cotejo v3 sin bloqueos; fe en los seis actos tras aplicar M1 y M2. Quedan para Gerson: gancho de Cañete, prólogo y título.
   - Evidencia: [flujo/ep1_dos_partes.md](historia/videos/005-la-plata-y-el-mercurio/flujo/ep1_dos_partes.md) · [V0-episodio/decision.md](historia/videos/007-ep1-primera-parte/flujo/vueltas/V0-episodio/decision.md) · [V0-episodio/fe_escribano_v3_2026-12-15.md](historia/videos/007-ep1-primera-parte/flujo/vueltas/V0-episodio/fe_escribano_v3_2026-12-15.md) · [V0-episodio/cotejo_v3_2026-12-15.md](historia/videos/007-ep1-primera-parte/flujo/vueltas/V0-episodio/cotejo_v3_2026-12-15.md)
-- [x] **Ep. 1 · primera parte: V1 con las notas de Gerson (R1–R20) y guion v5** `e1p1-v1-revision-gerson` — ✅ hecho
-  - Entregable: historia/videos/007-ep1-primera-parte/guion-v5.md + voz-v5.txt
+- [x] **Ep. 1 · primera parte: V1 con las notas de Gerson (R1–R20), guion v6** `e1p1-v1-revision-gerson` — ✅ hecho
+  - Entregable: historia/videos/007-ep1-primera-parte/guion-v6.md + voz-v6.txt
   - Depende de: `e1p1-v0-guion`
-  - Prevista: — · Real: 2026-12-16
+  - Prevista: — · Real: 2026-12-16 → 2026-12-17
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Investigación de R3–R18, v4 con cotejo y fe, v5 con la pasada de Dirección. Sin voz ni render. Quedan sin fuente: por qué Ulloa echó sus papeles al mar y la fecha de la ejecución de Salcedo.
+  - Nota: Investigación de R3–R18, v4 con cotejo y fe, v5 con la pasada de Dirección. Sin voz ni render. Quedan sin fuente: por qué Ulloa echó sus papeles al mar y la fecha de la ejecución de Salcedo. v6 (2026-12-17): la cuenta pasa al final y se hace una pasada de preposiciones con escribidor-escribano.
   - Evidencia: [007-ep1-primera-parte/revision_gerson_2026-12-16.md](historia/videos/007-ep1-primera-parte/revision_gerson_2026-12-16.md) · [V1-revision-gerson/decision.md](historia/videos/007-ep1-primera-parte/flujo/vueltas/V1-revision-gerson/decision.md) · [V1-revision-gerson/cotejo_v4_2026-12-16.md](historia/videos/007-ep1-primera-parte/flujo/vueltas/V1-revision-gerson/cotejo_v4_2026-12-16.md) · [V1-revision-gerson/fe_escribano_v4_2026-12-16.md](historia/videos/007-ep1-primera-parte/flujo/vueltas/V1-revision-gerson/fe_escribano_v4_2026-12-16.md)
 - [x] **Ep. 1 · segunda parte (1750–1821): V0 del flujo de largos y guion con fe del Escribano** `e1p2-v0-guion` — ✅ hecho
   - Entregable: historia/videos/005-la-plata-y-el-mercurio/flujo/ (vueltas/V0-episodio) + guion-p2-v3.md

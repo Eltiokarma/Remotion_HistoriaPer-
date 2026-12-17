@@ -4079,8 +4079,8 @@
     {
       "id": "e1p1-v1-revision-gerson",
       "fase": "e1",
-      "titulo": "Ep. 1 · primera parte: V1 con las notas de Gerson (R1–R20) y guion v5",
-      "entregable": "historia/videos/007-ep1-primera-parte/guion-v5.md + voz-v5.txt",
+      "titulo": "Ep. 1 · primera parte: V1 con las notas de Gerson (R1–R20), guion v6",
+      "entregable": "historia/videos/007-ep1-primera-parte/guion-v6.md + voz-v6.txt",
       "estado": "hecho",
       "depende_de": [
         "e1p1-v0-guion"
@@ -4088,7 +4088,7 @@
       "prevista": null,
       "real": {
         "inicio": "2026-12-16",
-        "fin": "2026-12-16"
+        "fin": "2026-12-17"
       },
       "evidencia": [
         "historia/videos/007-ep1-primera-parte/revision_gerson_2026-12-16.md",
@@ -4102,7 +4102,7 @@
         "render_s": null,
         "maquina": "contenedor de la sesión"
       },
-      "nota": "Investigación de R3–R18, v4 con cotejo y fe, v5 con la pasada de Dirección. Sin voz ni render. Quedan sin fuente: por qué Ulloa echó sus papeles al mar y la fecha de la ejecución de Salcedo."
+      "nota": "Investigación de R3–R18, v4 con cotejo y fe, v5 con la pasada de Dirección. Sin voz ni render. Quedan sin fuente: por qué Ulloa echó sus papeles al mar y la fecha de la ejecución de Salcedo. v6 (2026-12-17): la cuenta pasa al final y se hace una pasada de preposiciones con escribidor-escribano."
     },
     {
       "id": "e1p2-v0-guion",

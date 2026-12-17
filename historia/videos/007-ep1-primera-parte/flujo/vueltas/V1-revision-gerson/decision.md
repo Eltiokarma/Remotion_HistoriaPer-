@@ -41,3 +41,26 @@ Lee `cotejo_v4_2026-12-16.md` (4 bloqueos) y `fe_escribano_v4_2026-12-16.md` (2 
 - **Repuesto (R18):** «También pedían pagar a los indios como trabajadores libres, en vez de forzarlos a la mita» (Q p. 70). Gerson pidió ahondar en los pedidos; el agente lo había cortado.
 - **Pagado con:** s01 pierde «Casi dos siglos después, el informe secreto… todavía describía al corregidor» (el gancho ya anuncia el informe); s11 pierde «Llegó siete años tarde», que repetía «llevaba muerto siete años».
 - Balance: 2839 palabras con títulos fuera, ~19,9 min estimados. Queda ≤ 20 min.
+
+## Pasada v5 → v6 (2026-12-17, pedido de Gerson)
+
+- **«No hagamos la cuenta a la mitad del episodio.»** La cuenta (antes s11) pasa al final como s13, entre el informe y la costura. Abre con la pregunta central textual, «¿Hasta qué nivel había llegado, entonces, la corrupción durante el virreinato?», y ubica los años sin volver atrás en el relato: «En la década de mil setecientos diez, la del contrabando francés…». Castelfuerte pasa a s11 y el informe a s12. Las tablas internas de cada escena conservan sus números viejos de fila.
+- **«Faltan preposiciones»** (pasada con `escribidor-escribano`, escalas 4 y 5):
+  - Artículos y preposiciones que faltaban: «la corrupción es», «la casa en la que», «el barco en el que», «la mina era la de», «los cargos de corregidor y de oidor», «entrar a los puertos para comprar víveres», «vender mercancías por hasta quinientos pesos», «apoyado por Inglaterra y Holanda».
+  - Aposiciones colgadas pasan a relativas: «los oidores, que eran los jueces de la Audiencia».
+  - Sujetos que faltaban: «el dueño tuvo que pagar», «León se negó», «Guamán Poma escribió», «el informe de Cornejo».
+  - Gerundios: «cuando entregaba», «mientras esperaba».
+  - Concordancia: «Dio por cierta la mayor parte».
+  - Carlos Segundo: «murió sin hijos que heredaran el trono».
+- **Cambios de fuente** (Q p. 102 y Q p. 105, releídos):
+  - Mancera: «asignar a muchos de sus criados y ministros altos sueldos que sumaban 343 000 pesos».
+  - Laicacota: el virrey «arrestó a los jefes de los andaluces» (en Quiroz, «de este bando»).
+- **Cortes para quedar en ≤ 20 min:**
+  - «El informe describía…» repetía lo ya visto.
+  - Copenhague.
+  - «destinatario de la carta anónima» pasa a «el de la carta anónima».
+  - «y la red de contrabando había seguido…» repetía «Cambió el virrey, pero la red no cambió».
+- **Medida:** 2845 palabras y 59,5 s de pausas, unos 19,96 min. Fuera de 10–25 palabras quedan:
+  - las dos excepciones declaradas;
+  - la cita de cierre del informe;
+  - la definición de Quiroz, con 26 palabras.
