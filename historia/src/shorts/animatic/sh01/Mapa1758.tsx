@@ -55,7 +55,7 @@ const Mar: React.FC = () => (
  * 0–3,7: Sudamérica entera · 3,7–8,2: zoom solemne · 7,0: la marca de 3 600 m.
  */
 export const MapaVirreinato1758: React.FC<{ t: number }> = ({ t }) => {
-  const kz = tramo(t, 3.7, 4.5, 'solemne');
+  const kz = tramo(t, 3.7, 3.0, 'solemne');
   const centro: [number, number] = [mix(-62, HUANCAVELICA[0], kz), mix(-24, HUANCAVELICA[1], kz)];
   const escala = mix(1150, 7800, kz);
   const pr = geoMercator().center(centro).scale(escala).translate([W / 2, H * 0.52]);
@@ -64,8 +64,8 @@ export const MapaVirreinato1758: React.FC<{ t: number }> = ({ t }) => {
   const [hx, hy] = pr(HUANCAVELICA) ?? [0, 0];
   const [lx, ly] = pr(LIMA) ?? [0, 0];
   const kH = tramo(t, 4.0, 0.4, 'tenso');
-  const kL = tramo(t, 5.5, 0.4, 'natural');
-  const kAlt = tramo(t, 7.0, 0.9, 'pesado');
+  const kL = tramo(t, 4.6, 0.4, 'natural');
+  const kAlt = tramo(t, 5.3, 0.9, 'pesado');
   return (
     <g>
       <Mar />
@@ -90,7 +90,7 @@ export const MapaVirreinato1758: React.FC<{ t: number }> = ({ t }) => {
         <g>
           <path d={`M${hx} ${hy - 30}V${hy - 30 - 260 * kAlt}`} stroke={TINTA.tinta} strokeWidth={6} />
           <path d={`M${hx - 18} ${hy - 30 - 260 * kAlt + 22}L${hx} ${hy - 30 - 260 * kAlt}L${hx + 18} ${hy - 30 - 260 * kAlt + 22}`} fill="none" stroke={TINTA.tinta} strokeWidth={6} />
-          <Texto x={hx + 30} y={hy - 30 - 210 * kAlt} texto="3 600 m" tam={58} ancla="start" k={tramo(t, 7.3, 0.5)} halo={TINTA.luz} />
+          <Texto x={hx + 30} y={hy - 30 - 210 * kAlt} texto="3 600 m" tam={58} ancla="start" k={tramo(t, 5.6, 0.5)} halo={TINTA.luz} />
         </g>
       ) : null}
       <ReglaTinta t={t} entra={0.8} sale={4.6} y={250} />

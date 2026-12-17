@@ -1,9 +1,11 @@
 /**
  * sh01 · Las barras del día del santo · ANIMATIC sin voz (V1 → base de la V2 de `FLUJO_SHORTS.md`).
  * 540 × 960 (§5.5 del flujo). Dibuja en 1080 × 1920 y lo reduce con el viewBox. Planos: `planos.tsx`; tiempos: `tiempos.ts`.
- * El rótulo de abajo (frase y plano) es de REVISIÓN: dice qué frase del guion corre, porque no hay voz. Se apaga con `guia={false}`.
+ * V1b: estilo «pulido» de sh03 (VarianteSh03) y grano. El rótulo de abajo (frase y plano) es de REVISIÓN: dice qué frase del guion corre, porque no hay voz. Se apaga con `guia={false}`.
  */
-import { AbsoluteFill, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, Img, useCurrentFrame } from 'remotion';
+import { textura } from '../../../estilo/recursos';
+import { VARIANTE_V4E, VarianteSh03 } from '../sh03v3/variante';
 import { fuente } from '../../../estilo/fuentes';
 import { TINTA } from '../../tinta/estilo';
 import { H, W } from './comun';
@@ -22,8 +24,14 @@ export const Sh01: React.FC<{ guia?: boolean }> = ({ guia = true }) => {
   const frase = FRASES_ESTIMADAS.find((x) => t >= x.entra - 0.05 && t <= x.sale + 0.05);
   return (
     <AbsoluteFill style={{ backgroundColor: TINTA.papel }}>
-      <svg viewBox={`0 0 ${W} ${H}`} width="100%" height="100%">
+      <VarianteSh03.Provider value={{ ...VARIANTE_V4E, sinPueblo: true, pulido: true }}>
+      <svg viewBox={`0 0 ${W} ${H}`} width="100%" height="100%" style={{ position: 'absolute', inset: 0 }}>
         <C t={t} />
+      </svg>
+      </VarianteSh03.Provider>
+      {/* el grano del papel, fijo, como en sh03 */}
+      <Img src={textura.grano(0)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: 0.06, mixBlendMode: 'multiply' }} />
+      <svg viewBox={`0 0 ${W} ${H}`} width="100%" height="100%" style={{ position: 'absolute', inset: 0 }}>
         {guia ? (
           <g>
             <rect x={0} y={H - 150} width={W} height={150} fill={TINTA.tinta} opacity={0.78} />

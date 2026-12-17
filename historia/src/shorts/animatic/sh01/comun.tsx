@@ -5,8 +5,10 @@
 import { tramo, mix, clamp } from '../../../direction/anim';
 import { fuente } from '../../../estilo/fuentes';
 import { TINTA } from '../../tinta/estilo';
-import { FONDO2, Personaje2 } from '../sh03v3/personajes2/Personaje2';
-import type { Tipo2 } from '../sh03v3/personajes2/elenco';
+import { FiguraPlana, FONDO2, Personaje2 } from '../sh03v3/personajes2/Personaje2';
+import { figura2, rigDe2, type Opciones2, type Tipo2 } from '../sh03v3/personajes2/elenco';
+import { espejar2, type Pieza, type Rig } from '../sh03v3/personajes2/figura';
+import { medidaRotulo, RotuloSvg } from '../sh03v3/personajes2/Rotulo2';
 
 export const W = 1080;
 export const H = 1920;
@@ -194,3 +196,53 @@ export const ReglaTinta: React.FC<{ t: number; entra: number; sale: number; y?: 
     </g>
   );
 };
+
+/* ───────── V1b (Karma, 17-dic: «mejores gráficos, como en el video más avanzado»): las piezas de sh03 con su estilo pulido ───────── */
+
+/**
+ * Persona del elenco a color, de medio cuerpo. `sinRostro`: persona REAL sin retrato verificado (Ulloa, Vega) o sin nombre en
+ * la fuente («las más altas autoridades»): se quitan los rasgos (la pieza `cara` y el bigote) y la cabeza queda en sombra. Así
+ * no se inventa ninguna cara (biblia §13) y el personaje conserva la ropa, las manos y el gesto del estilo aprobado.
+ */
+export const Persona: React.FC<{
+  tipo: Tipo2; x: number; y: number; s?: number; mira?: 1 | -1; pose?: string | Rig; sinRostro?: boolean; opciones?: Opciones2; op?: number; sombra?: number;
+}> = ({ tipo, x, y, s = 1, mira = 1, pose = 'quieto', sinRostro, opciones, op = 1, sombra = 0.5 }) => {
+  const rig = typeof pose === 'string' ? rigDe2(tipo, pose) : pose;
+  let f = figura2(tipo, rig, opciones);
+  if (sinRostro) {
+    const ps: Pieza[] = [];
+    for (const p of f.piezas) {
+      if (p.nombre === 'cara' || p.nombre === 'bigote') continue;
+      ps.push(p);
+      if (p.nombre === 'cabeza') ps.push({ nombre: 'sombraRostro', valor: 'tinta', formas: p.formas, sinContorno: true, opacidad: sombra });
+    }
+    f = { ...f, piezas: ps };
+  }
+  if (mira < 0) f = espejar2(f);
+  return (
+    <g opacity={op} transform={`translate(${x} ${y}) scale(${s})`}>
+      <FiguraPlana fig={f} />
+    </g>
+  );
+};
+
+/** Dónde queda un ancla de la figura (mano, palma, cabeza) en pantalla, para que un objeto llegue a ella. */
+export const anclaDe = (tipo: Tipo2, pose: string, nombre: string, x: number, y: number, s = 1, mira: 1 | -1 = 1): [number, number] => {
+  const f = figura2(tipo, rigDe2(tipo, pose));
+  const a = f.anclas[nombre] ?? [0, 0];
+  return [x + mira * a[0] * s, y + a[1] * s];
+};
+
+/** Rótulo del estilo aprobado (`RotuloSvg`: tira clara, dato en negrita, hilo al ancla), centrado en x y que aparece en `desde`. */
+export const Rot: React.FC<{ t: number; desde: number; x: number; y: number; texto: string; linea2?: string; ancla?: [number, number]; sale?: number }> = ({
+  t, desde, x, y, texto, linea2, ancla, sale = Infinity,
+}) => {
+  const k = tramo(t, desde, 0.35, 'natural') * (1 - tramo(t, sale, 0.3));
+  if (k <= 0.002) return null;
+  const { w } = medidaRotulo(texto, linea2);
+  return <g transform={`translate(0 ${(1 - k) * 14})`}><RotuloSvg x={x - w / 2} y={y} texto={texto} linea2={linea2} ancla={ancla} opacidad={k} /></g>;
+};
+
+/** Sombra de contacto bajo lo que se apoya (del estilo pulido de sh03). */
+export { SombraContacto, Liso, MuroMesa, FondoSalon, DefsPulido } from '../sh03v3/planos/fondos';
+export { FONDO3, tono } from '../sh03v3/Lima';
