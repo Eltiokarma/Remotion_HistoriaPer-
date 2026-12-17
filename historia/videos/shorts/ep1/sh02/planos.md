@@ -10,8 +10,9 @@ pantalla antes de que la voz lo diga; mapas reales con fuente (lista corta 4); s
 liso o un interior que sume (21); cada imagen se entiende sola (20); personajes del elenco aprobado (`sh03v3/personajes2`): tinta quien
 manda o cobra, luz quien paga (lista corta 6). Cortes duros entre planos (lista corta 7); dentro del plano, los cambios se animan.
 
-**Colores:** papel `#E0D7C7`, tinta `#2A231C`, luz `#F1E9DA`, ocre `#C2A878`; **rojo `#B3261E` solo en dos sitios**: la diferencia de
-la doble cuenta (P17, culpa) y el subrayado de «aquellos» (P25, corrector).
+**Colores:** papel `#E0D7C7`, tinta `#2A231C`, luz `#F1E9DA`, ocre `#C2A878`; **rojo `#B3261E` solo en tres sitios**: la diferencia de
+la doble cuenta (P17, culpa), el subrayado de «aquellos» y su línea al virrey (P25, corrector y culpa) y las reglas tachadas (P28,
+corrector). El sello del final va en tinta.
 
 **Retratos:** Juan y Ulloa con sus retratos póstumos (biblia §8), recortados en óvalo con marco de tinta y la nota `retrato póstumo`.
 Nadie más con cara real: el virrey, el juez y los grupos de intereses son figuras genéricas del elenco; **el virrey va en silueta**
