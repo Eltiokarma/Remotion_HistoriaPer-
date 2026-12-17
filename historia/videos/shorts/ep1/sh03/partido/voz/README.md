@@ -126,3 +126,9 @@ que está escrito en pantalla) y «cambiemos el final, es muy súbito… como nu
 - **Montaje** (`montaje6.py`): sin la frase 21 (V4e 120,175–126,055) ni «La segunda era más corta» (140,832–142,720); pausas
   «indios.» → «Y la revisita» 0,83 s (natural) y «reales.» → golpe 0,90 s; cierra N6. 79,236 s, −16,0 LUFS; Scribe completo, sin
   eventos (Scribe pone el «¿Y» de N6 en 67,96 s, dentro del silencio: el habla empieza en 69,56 s según el mapa).
+
+## Ronda 6 (2026-12-17)
+
+- **Montaje** (`montaje7.py`): N5 se corta tras «año.» (27,657 s de la toma) y sigue en «Pero» (32,239 s): fuera «Esa plata tenía
+  que subir a las cajas reales, el tesoro del rey.». Pausa 0,65 s (0,16 s naturales + 0,49 de silencio). 75,146 s, −16 LUFS
+  (−15,9 medido en el MP4); Scribe completo, sin eventos.

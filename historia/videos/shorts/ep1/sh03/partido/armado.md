@@ -174,3 +174,16 @@ silencio del golpe (75,50–77,07 s) y el fundido final. 31 cortes de plano, nin
 
 **Medido sobre el MP4 (540 × 960):** 84,309 s; −16,0 LUFS, LRA 4,6 LU, pico −3,8 dBFS; bajo −45 dB de 0,8 s o más: el silencio del
 golpe (67,96–69,56 s) y el fundido final. 32 cortes, ninguno de menos de 0,5 s. Render: 253 s. **Nadie lo escuchó.**
+
+## Ronda 6 de Karma sobre la parte 2 (2026-12-17)
+
+| Pedido | Qué se hizo |
+|---|---|
+| Fuera «esa plata tenía que subir… el tesoro del rey» | Voz sin la frase (`montaje7.py`): 0,65 s entre «año.» y «Pero». Sale el tramo Q10–Q11; todo lo que sigue corre 4,09 s antes. Rótulo nuevo «cajas reales / el tesoro del rey» (`RotuloCajas.tsx`) en «declaraban ante las cajas reales», con el hilo al sello de la corona de DECLARÓ |
+| La imagen tras «¿alguna vez castigaron…?» es muy estática; que se entienda el juicio de residencia | `FinalSh03.tsx` rehecho: el juez (rig del virrey: tinta, peluca y golilla) detrás de su mesa con el libro; el corregidor entra caminando; el juez abre la mano con la pregunta; en «Al dejar el cargo» el corregidor suelta la vara (queda apoyada en el muro, clic de madera) y en «juicio» avanza sin ella; en «pagaban» la bolsa pasa a la palma del juez. Siguen el rótulo «juicio de residencia / al dejar el cargo», «juez», el sello IMPUNE y la fuente |
+| Sin la transición entre el mapa 1 y el mapa 2 | `MapaCorregidor` se dibuja desde el cuadro 0: un solo mapa, entero y quieto con la cartela «Virreinato del Perú · 1696», que sale en la pausa (3,6 s); en «En» el pulso y la cámara sobre el mismo mapa. P0 queda debajo solo por el tic del disco |
+| No Azángaro: Arequipa | El medallón «su provincia» centra Arequipa con `pulido` |
+
+**Medido sobre el MP4 (540 × 960):** 80,213 s; −15,9 LUFS, LRA 4,6 LU, pico −2,3 dBFS; bajo −45 dB de 0,8 s o más: el silencio del
+golpe (63,87–65,47 s) y el fundido final. 31 cortes, ninguno de menos de 0,5 s; el primero en 6,67 s (la apertura ya no corta).
+Render: 255 s. **Nadie lo escuchó.**

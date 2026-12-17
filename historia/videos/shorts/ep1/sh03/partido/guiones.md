@@ -141,3 +141,10 @@ Perú, siglo XVII… o finales».
   pregunta igual de explícita que no adelanta «castigo» (la respuesta termina en esa palabra) ni agrega «injustos», que la fuente no
   distingue. Si Karma prefiere la suya, es una toma nueva de 10 s.
 - El 1812 va en su propia etiqueta, al final (`Epilogo1812.tsx`): «se siguió vendiendo / hasta 1812».
+
+## Parte 2 · ronda 6 (Karma, 2026-12-17)
+
+- Fuera «Esa plata tenía que subir a las cajas reales, el tesoro del rey». N5 pasa de «…de cuatro a nueve pesos al año.» a «Pero el
+  corregidor cobraba incluso…». Las cajas reales siguen en «declaraban ante las cajas reales»: ahí se escriben en pantalla
+  («cajas reales / el tesoro del rey», sobre el sello de la corona del libro).
+- La pregunta del final sigue siendo «¿Y alguna vez castigaron a los corregidores?» (Karma no la objetó en esta ronda).

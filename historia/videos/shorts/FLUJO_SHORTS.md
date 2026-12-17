@@ -119,6 +119,14 @@ después, frase por frase, está en `ep1/sh03/v1/voz_trabajo.txt` y `ep1/sh03/v3
     mal y no dice nada; «¿Y alguna vez castigaron a los corregidores?» abre la respuesta que viene.
 28. **Una etiqueta, un dato.** El principio y el fin de una época no van en la misma etiqueta: el fin va aparte, con otra forma
     (invertida, más grande) y su propio momento, como epílogo con peso («se siguió vendiendo / hasta 1812», después del sello).
+29. **Un mapa que sigue es un solo mapa.** Si dos planos muestran el mismo mapa (el virreinato y sus corregimientos), no se corta
+    de uno al otro con la cámara en otro lugar: se dibuja un solo componente desde el primer cuadro, y el cambio lo hace la cámara
+    o lo que aparece encima. Ronda 6 de la parte 2.
+30. **El final se actúa, no se ilustra.** Una pregunta y su respuesta sobre personas (¿los castigaron?) piden a las personas en
+    escena, haciendo lo que dice la voz: el juez a su mesa, el corregidor que deja la vara y le paga. Un personaje solo, quieto
+    hasta el remate, se lee como imagen muerta.
+31. **Si se corta la frase que define un término, el término se define en pantalla donde vuelve a sonar** («cajas reales / el
+    tesoro del rey» sobre el sello del libro, en «declaraban ante las cajas reales»).
 
 ## 1. Los artefactos
 
