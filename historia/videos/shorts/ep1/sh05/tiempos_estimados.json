@@ -1,0 +1,371 @@
+{
+ "short": "sh05",
+ "origen": "estimado (sin voz)",
+ "silabas_por_s": 5.8,
+ "aire_entre_frases_s": 0.25,
+ "cola_s": 2.5,
+ "voz_s": 160.71,
+ "total_s": 163.21,
+ "frases": [
+  {
+   "id": "F01",
+   "texto": "Virreinato del Perú, mediados del siglo dieciocho.",
+   "silabas": 16,
+   "palabras": 7,
+   "entra_s": 0.0,
+   "sale_s": 2.76,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F02",
+   "texto": "En sus minas nacía una plata que el rey nunca veía.",
+   "silabas": 19,
+   "palabras": 11,
+   "entra_s": 3.01,
+   "sale_s": 6.28,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F03",
+   "texto": "Y los que más la pedían eran sus propios oficiales.",
+   "silabas": 17,
+   "palabras": 10,
+   "entra_s": 6.53,
+   "sale_s": 9.47,
+   "pausa_despues_s": 1.0,
+   "tipo_pausa": "PAUSA"
+  },
+  {
+   "id": "F04",
+   "texto": "Para sacar la plata, el mineral molido se mezclaba con mercurio.",
+   "silabas": 22,
+   "palabras": 11,
+   "entra_s": 10.47,
+   "sale_s": 14.26,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F05",
+   "texto": "Esa pasta se exprimía en un paño y se calentaba.",
+   "silabas": 19,
+   "palabras": 10,
+   "entra_s": 14.51,
+   "sale_s": 17.78,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F06",
+   "texto": "El mercurio se iba en vapor, y quedaba una masa de plata esponjosa: la piña.",
+   "silabas": 28,
+   "palabras": 15,
+   "entra_s": 18.03,
+   "sale_s": 22.86,
+   "pausa_despues_s": 1.0,
+   "tipo_pausa": "PAUSA"
+  },
+  {
+   "id": "F07",
+   "texto": "Ese mercurio lo vendía el rey, y muchas veces se lo adelantaba al minero a crédito: lo pagaba después.",
+   "silabas": 37,
+   "palabras": 19,
+   "entra_s": 23.86,
+   "sale_s": 30.24,
+   "pausa_despues_s": 0.8,
+   "tipo_pausa": "PAUSA"
+  },
+  {
+   "id": "F08",
+   "texto": "Pero una piña todavía no era plata legal.",
+   "silabas": 17,
+   "palabras": 8,
+   "entra_s": 31.04,
+   "sale_s": 33.97,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F09",
+   "texto": "Había que llevarla a la caja real, la oficina del tesoro del rey.",
+   "silabas": 24,
+   "palabras": 13,
+   "entra_s": 34.22,
+   "sale_s": 38.36,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F10",
+   "texto": "Ahí la fundían en una barra, cobraban el impuesto del rey y le ponían un sello.",
+   "silabas": 28,
+   "palabras": 16,
+   "entra_s": 38.61,
+   "sale_s": 43.44,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F11",
+   "texto": "Recién con el sello se podía pagar con ella.",
+   "silabas": 15,
+   "palabras": 9,
+   "entra_s": 43.69,
+   "sale_s": 46.27,
+   "pausa_despues_s": 1.0,
+   "tipo_pausa": "PAUSA"
+  },
+  {
+   "id": "F12",
+   "texto": "Ese impuesto se llamaba quinto real, porque al principio era la quinta parte.",
+   "silabas": 26,
+   "palabras": 13,
+   "entra_s": 47.27,
+   "sale_s": 51.76,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F13",
+   "texto": "En mil setecientos treinta y cinco, el rey lo bajó a la mitad, para evitar el contrabando: el comercio a escondidas.",
+   "silabas": 39,
+   "palabras": 21,
+   "entra_s": 52.01,
+   "sale_s": 58.73,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F14",
+   "texto": "Una piña sin sello, en cambio, no le había pagado nada al rey.",
+   "silabas": 22,
+   "palabras": 13,
+   "entra_s": 58.98,
+   "sale_s": 62.77,
+   "pausa_despues_s": 1.0,
+   "tipo_pausa": "PAUSA"
+  },
+  {
+   "id": "F15",
+   "texto": "En cada caja real, cuatro oficiales reales cuidaban esa plata.",
+   "silabas": 23,
+   "palabras": 10,
+   "entra_s": 63.77,
+   "sale_s": 67.74,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F16",
+   "texto": "Uno, el veedor, vigilaba justamente que toda se fundiera y pagara.",
+   "silabas": 25,
+   "palabras": 11,
+   "entra_s": 67.99,
+   "sale_s": 72.3,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F17",
+   "texto": "Pero esos cargos se compraban.",
+   "silabas": 10,
+   "palabras": 5,
+   "entra_s": 72.55,
+   "sale_s": 74.27,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F18",
+   "texto": "Y como habían pagado por él, lo sentían un poco suyo: carta libre para hacer negocios propios con el dinero del Estado.",
+   "silabas": 42,
+   "palabras": 22,
+   "entra_s": 74.52,
+   "sale_s": 81.77,
+   "pausa_despues_s": 1.2,
+   "tipo_pausa": "PAUSA"
+  },
+  {
+   "id": "F19",
+   "texto": "Y eran esos mismos oficiales los que repartían ese mercurio.",
+   "silabas": 22,
+   "palabras": 10,
+   "entra_s": 82.97,
+   "sale_s": 86.76,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F20",
+   "texto": "Y a la hora de cobrarlo, algunos le exigían al minero que se lo pagara con plata piña.",
+   "silabas": 32,
+   "palabras": 18,
+   "entra_s": 87.01,
+   "sale_s": 92.83,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F21",
+   "texto": "Sin sello.",
+   "silabas": 3,
+   "palabras": 2,
+   "entra_s": 93.08,
+   "sale_s": 93.59,
+   "pausa_despues_s": 1.6,
+   "tipo_pausa": "SILENCIO"
+  },
+  {
+   "id": "F22",
+   "texto": "El minero se ahorraba el impuesto.",
+   "silabas": 13,
+   "palabras": 6,
+   "entra_s": 95.19,
+   "sale_s": 97.43,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F23",
+   "texto": "Y el oficial se quedaba con una plata que no figuraba en ningún libro.",
+   "silabas": 25,
+   "palabras": 14,
+   "entra_s": 97.68,
+   "sale_s": 101.99,
+   "pausa_despues_s": 1.0,
+   "tipo_pausa": "PAUSA"
+  },
+  {
+   "id": "F24",
+   "texto": "La fuente no dice qué hizo cada oficial con su piña.",
+   "silabas": 18,
+   "palabras": 11,
+   "entra_s": 102.99,
+   "sale_s": 106.1,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F25",
+   "texto": "Pero sí dice que la plata piña era el medio preferido para comprar contrabando, que traían barcos franceses, ingleses y holandeses.",
+   "silabas": 45,
+   "palabras": 21,
+   "entra_s": 106.35,
+   "sale_s": 114.11,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F26",
+   "texto": "Y que los que más ganaban eran los comerciantes de Lima, que sobornaban a aduaneros y jueces.",
+   "silabas": 31,
+   "palabras": 17,
+   "entra_s": 114.36,
+   "sale_s": 119.7,
+   "pausa_despues_s": 1.0,
+   "tipo_pausa": "PAUSA"
+  },
+  {
+   "id": "F27",
+   "texto": "Así, el rey perdía dos veces.",
+   "silabas": 10,
+   "palabras": 6,
+   "entra_s": 120.7,
+   "sale_s": 122.43,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F28",
+   "texto": "Primero, el impuesto de la plata, que nunca se selló.",
+   "silabas": 17,
+   "palabras": 10,
+   "entra_s": 122.68,
+   "sale_s": 125.61,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F29",
+   "texto": "Después, el impuesto de la mercancía, que entró a escondidas.",
+   "silabas": 20,
+   "palabras": 10,
+   "entra_s": 125.86,
+   "sale_s": 129.31,
+   "pausa_despues_s": 1.2,
+   "tipo_pausa": "PAUSA"
+  },
+  {
+   "id": "F30",
+   "texto": "¿Y alguna vez castigaron a los oficiales que cobraban en piña?",
+   "silabas": 22,
+   "palabras": 11,
+   "entra_s": 130.51,
+   "sale_s": 134.3,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F31",
+   "texto": "En la fuente no aparece ni un nombre ni un castigo.",
+   "silabas": 18,
+   "palabras": 11,
+   "entra_s": 134.55,
+   "sale_s": 137.65,
+   "pausa_despues_s": 0.8,
+   "tipo_pausa": "PAUSA"
+  },
+  {
+   "id": "F32",
+   "texto": "Lo que sí se sabe es qué le pasó al que lo denunció: el marino Antonio de Ulloa.",
+   "silabas": 28,
+   "palabras": 18,
+   "entra_s": 138.45,
+   "sale_s": 143.28,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F33",
+   "texto": "Gobernaba Huancavelica, la mina de mercurio del rey.",
+   "silabas": 18,
+   "palabras": 8,
+   "entra_s": 143.53,
+   "sale_s": 146.63,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  },
+  {
+   "id": "F34",
+   "texto": "Chocó con esos mismos intereses, y en mil setecientos sesenta y cuatro tuvo que dejar el Perú.",
+   "silabas": 32,
+   "palabras": 17,
+   "entra_s": 146.88,
+   "sale_s": 152.4,
+   "pausa_despues_s": 1.0,
+   "tipo_pausa": "PAUSA"
+  },
+  {
+   "id": "F35",
+   "texto": "Siete años después, desde España, se lo contó al rey por escrito.",
+   "silabas": 21,
+   "palabras": 12,
+   "entra_s": 153.4,
+   "sale_s": 157.02,
+   "pausa_despues_s": 1.2,
+   "tipo_pausa": "PAUSA"
+  },
+  {
+   "id": "F36",
+   "texto": "Era la plata que el rey nunca veía.",
+   "silabas": 13,
+   "palabras": 8,
+   "entra_s": 158.22,
+   "sale_s": 160.46,
+   "pausa_despues_s": 0.25,
+   "tipo_pausa": "aire"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+# sh05 · La plata sin sello · texto para la voz (V1, 2026-12-17). Una frase por línea. NO GENERAR VOZ sin el sí de Karma.
+# [PAUSA n] y [SILENCIO n] = segundos de aire después de la frase; // = respiro corto dentro de la frase.
+F01 Virreinato del Perú, mediados del siglo dieciocho.
+F02 En sus minas nacía una plata que el rey nunca veía.
+F03 Y los que más la pedían eran sus propios oficiales. [PAUSA 1.0]
+F04 Para sacar la plata, el mineral molido se mezclaba con mercurio.
+F05 Esa pasta se exprimía en un paño y se calentaba.
+F06 El mercurio se iba en vapor, y quedaba una masa de plata esponjosa: la piña. [PAUSA 1.0]
+F07 Ese mercurio lo vendía el rey, y muchas veces se lo adelantaba al minero a crédito: lo pagaba después. [PAUSA 0.8]
+F08 Pero una piña todavía no era plata legal.
+F09 Había que llevarla a la caja real, la oficina del tesoro del rey.
+F10 Ahí la fundían en una barra, cobraban el impuesto del rey y le ponían un sello.
+F11 Recién con el sello se podía pagar con ella. [PAUSA 1.0]
+F12 Ese impuesto se llamaba quinto real, porque al principio era la quinta parte.
+F13 En mil setecientos treinta y cinco, el rey lo bajó a la mitad, para evitar el contrabando: el comercio a escondidas.
+F14 Una piña sin sello, en cambio, no le había pagado nada al rey. [PAUSA 1.0]
+F15 En cada caja real, cuatro oficiales reales cuidaban esa plata.
+F16 Uno, el veedor, vigilaba justamente que toda se fundiera y pagara.
+F17 Pero esos cargos se compraban.
+F18 Y como habían pagado por él, lo sentían un poco suyo: carta libre para hacer negocios propios con el dinero del Estado. [PAUSA 1.2]
+F19 Y eran esos mismos oficiales los que repartían ese mercurio.
+F20 Y a la hora de cobrarlo, // algunos le exigían al minero que se lo pagara con plata piña.
+F21 Sin sello. [SILENCIO 1.6]
+F22 El minero se ahorraba el impuesto.
+F23 Y el oficial se quedaba con una plata que no figuraba en ningún libro. [PAUSA 1.0]
+F24 La fuente no dice qué hizo cada oficial con su piña.
+F25 Pero sí dice que la plata piña era el medio preferido para comprar contrabando, que traían barcos franceses, ingleses y holandeses.
+F26 Y que los que más ganaban eran los comerciantes de Lima, que sobornaban a aduaneros y jueces. [PAUSA 1.0]
+F27 Así, el rey perdía dos veces.
+F28 Primero, el impuesto de la plata, que nunca se selló.
+F29 Después, el impuesto de la mercancía, que entró a escondidas. [PAUSA 1.2]
+F30 ¿Y alguna vez castigaron a los oficiales que cobraban en piña?
+F31 En la fuente no aparece ni un nombre ni un castigo. [PAUSA 0.8]
+F32 Lo que sí se sabe es qué le pasó al que lo denunció: el marino Antonio de Ulloa.
+F33 Gobernaba Huancavelica, la mina de mercurio del rey.
+F34 Chocó con esos mismos intereses, y en mil setecientos sesenta y cuatro tuvo que dejar el Perú. [PAUSA 1.0]
+F35 Siete años después, desde España, se lo contó al rey por escrito. [PAUSA 1.2]
+F36 Era la plata que el rey nunca veía.
