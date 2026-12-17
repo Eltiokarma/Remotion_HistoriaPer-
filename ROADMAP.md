@@ -2,7 +2,7 @@
 
 <!-- GENERADO por roadmap/generar.mjs a partir de roadmap/roadmap.json. No editar a mano: editar el JSON y regenerar. -->
 
-Actualizado: **2026-12-16**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
+Actualizado: **2026-12-17**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
 
 - Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.
 - Tiempo humano y tokens: null = desconocido (no medido). No se estiman.
@@ -12,7 +12,7 @@ Actualizado: **2026-12-16**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **125** · 🔄 en curso: **19** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
+✅ hecho: **126** · 🔄 en curso: **19** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -187,6 +187,7 @@ gantt
   section Shorts verticales · Prólogo, Ep. 1 y Ep. 2
   Manuscrito de 9 shorts (gancho, guion, 6 auditorías y árbitro) :done, shguion, 2026-12-11, 1d
   Motor vertical 1080×1920 (Short.tsx, 17 piezas, subtítulos palabra por palabra, constructor) :done, shmotor, 2026-12-11, 1d
+  sh01 (Huancavelica 1758) como ejemplo de METODO_SHORTS animatic 9 16 con sonido, marca, placa y cartel :done, sh01metodo, 2026-12-17, 1d
 ```
 
 Sin fecha (37): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `f0-compendio-figuras` (⛔ bloqueado), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `e2-v8-regrabar` (⏳ pendiente), `sh-construir` (🔄 en curso), `sh-ep1` (🔄 en curso), `sh03-partido` (🔄 en curso).
@@ -1289,6 +1290,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 253 s en contenedor · tokens ¿?
   - Bloqueo: Revisión de Karma de la ronda 5 de la parte 2 y sus indicaciones para la parte 1
   - Evidencia: [partido/](historia/public/shorts/ep1/sh03/partido/) · [partido/](historia/src/shorts/animatic/sh03v3/partido/) · [shorts/FLUJO_SHORTS.md](historia/videos/shorts/FLUJO_SHORTS.md) · [shorts/LECCIONES_SHORTS.md](historia/videos/shorts/LECCIONES_SHORTS.md) · [partido/armado.md](historia/videos/shorts/ep1/sh03/partido/armado.md) · [partido/guiones.md](historia/videos/shorts/ep1/sh03/partido/guiones.md) · [voz/README.md](historia/videos/shorts/ep1/sh03/partido/voz/README.md)
+- [x] **sh01 (Huancavelica 1758) como ejemplo de METODO_SHORTS: animatic 9:16 con sonido, marca, placa y cartel** `sh01-metodo` — ✅ hecho
+  - Entregable: Pedido de Karma (2026-12-17): renderizar una vista previa 9:16 de sh01 aplicando la guía METODO_SHORTS tal cual, sin voz ni créditos. Rótulos en el área segura, marca de agua «Ni Medio Peso» (tipográfica: el logo no existe), placa de Quiroz, cartel «síguenos para más», música del 005 con el tema del canal, atmósfera y 41 efectos. Informe de lo aplicado, lo que no se pudo y diez correcciones a la guía. Falta la voz (puerta de Karma).
+  - Depende de: `sh-ep1`
+  - Prevista: — · Real: 2026-12-17
+  - Tiempo: H ¿? · A ¿? · R 134 s en contenedor · tokens ¿?
+  - Evidencia: [sh01/aplicacion_metodo.md](historia/videos/shorts/ep1/sh01/aplicacion_metodo.md) · [sh01/render_r2.json](historia/videos/shorts/ep1/sh01/render_r2.json) · [sh01/SonidoSh01.tsx](historia/src/shorts/animatic/sh01/SonidoSh01.tsx) · [sh01/KitSh01.tsx](historia/src/shorts/animatic/sh01/KitSh01.tsx)
 
 ## Máquinas
 

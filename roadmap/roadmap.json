@@ -1,6 +1,6 @@
 {
   "titulo": "Roadmap del laboratorio y la base de producción",
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "notas": [
     "Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.",
     "Tiempo humano y tokens: null = desconocido (no medido). No se estiman.",
@@ -4656,6 +4656,34 @@
         "render_s": 253,
         "maquina": "contenedor",
         "nota": "render de pared medido: parte 2, 300 s (15-dic), 305 s (ronda 1), 307 s (ronda 2), 299 s (ronda 3), 267 s (ronda 4) y 253 s (ronda 5, 17-dic); parte 1 sin medir"
+      }
+    },
+    {
+      "id": "sh01-metodo",
+      "fase": "sh",
+      "titulo": "sh01 (Huancavelica 1758) como ejemplo de METODO_SHORTS: animatic 9:16 con sonido, marca, placa y cartel",
+      "entregable": "Pedido de Karma (2026-12-17): renderizar una vista previa 9:16 de sh01 aplicando la guía METODO_SHORTS tal cual, sin voz ni créditos. Rótulos en el área segura, marca de agua «Ni Medio Peso» (tipográfica: el logo no existe), placa de Quiroz, cartel «síguenos para más», música del 005 con el tema del canal, atmósfera y 41 efectos. Informe de lo aplicado, lo que no se pudo y diez correcciones a la guía. Falta la voz (puerta de Karma).",
+      "estado": "hecho",
+      "depende_de": [
+        "sh-ep1"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-17",
+        "fin": "2026-12-17"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/shorts/ep1/sh01/aplicacion_metodo.md",
+        "historia/videos/shorts/ep1/sh01/render_r2.json",
+        "historia/src/shorts/animatic/sh01/SonidoSh01.tsx",
+        "historia/src/shorts/animatic/sh01/KitSh01.tsx"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 134,
+        "maquina": "contenedor"
       }
     }
   ]
