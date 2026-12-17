@@ -11,6 +11,7 @@ import { MapaCorregidor } from './MapaCorregidor';
 import { RotuloCajas } from './RotuloCajas';
 import { Epilogo1812 } from './Epilogo1812';
 import { SonidoParte2 } from './SonidoParte2';
+import { MarcaAgua } from './MarcaAgua';
 import { DURACION_PARTE1_S, DURACION_PARTE2_S, EXENTOS_P2_S, PARTE1, PARTE2, salidaDeV4, v4DeParte } from './tramos';
 
 /**
@@ -110,15 +111,20 @@ const MusicaParte2: React.FC = () => {
     <>
       {/* ronda 9 (Karma: «otras canciones… se siente vacío»): la tensión de la biblioteca hasta el relevo y la chacona del
           recorrido hasta el golpe, las dos en mi menor (correlación 0,99: el empalme no se oye como cambio de tono). Más arriba
-          que antes: −36 LUFS, 20 dB bajo la voz (antes −40,4 y −37,7). */}
-      <Pista nombre="música · ep1-tension_v2 (biblioteca)" src={TENSION} desde={0} hasta={relevo + 3.2} pista={3}
+          que antes: −36 LUFS, 20 dB bajo la voz (antes −40,4 y −37,7).
+          Ronda 11 (Karma: «puedes subir la música un poco… como nuestras músicas son originales, no está mal presumir»): +3 dB a
+          todo, −33 LUFS, 17 dB bajo la voz. Rompe a propósito la regla de 20–24 dB (CLAUDE §6), por pedido de Karma. */}
+      {/* en dos tramos de la misma lectura: con una sola curva, el filtro de volumen que arma Remotion para ffmpeg pasaba de 100
+          condiciones anidadas y la mezcla fallaba (ronda 11, render a 1080) */}
+      <Pista nombre="música · ep1-tension_v2 (biblioteca)" src={TENSION} desde={0} hasta={relevo} pista={3}
         vol={(f) => interpolate(f, [0, 3], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })
-          * db(curva(f, [[0, 1], [respiro, 1], [respiro + 0.25, 4], [respiro + 0.6, 4], [respiro + 0.95, 1]]))
-          * sale(f, relevo, relevo + 3.2)} />
+          * db(curva(f, [[0, 4], [respiro, 4], [respiro + 0.25, 7], [respiro + 0.6, 7], [respiro + 0.95, 4]]))} />
+      <Pista nombre="música · ep1-tension_v2, salida" src={TENSION} desde={relevo} hasta={relevo + 3.2} pista={3 + relevo}
+        vol={(f) => db(4) * sale(f, relevo, relevo + 3.2)} />
       <Pista nombre="música · ep1-recorrido_v1, chacona (biblioteca)" src={CHACONA} desde={relevo} hasta={golpe} pista={6}
-        vol={(f) => db(-0.6) * entra(f, relevo, relevo + 3.2) * sale(f, golpe - 8 / FPS, golpe)} />
+        vol={(f) => db(2.4) * entra(f, relevo, relevo + 3.2) * sale(f, golpe - 8 / FPS, golpe)} />
       <Pista nombre="música · tema del canal" src={TEMA} desde={n2} hasta={fin} pista={n2 - sello + TEMA_ATAQUE_S}
-        vol={(f) => db(curva(f, [[n2, -60], [n2 + 0.6, -24], [finVoz, -24], [finVoz + 0.5, -18], [fin - 1.5, -18], [fin, -60]]))} />
+        vol={(f) => db(curva(f, [[n2, -60], [n2 + 0.6, -21], [finVoz, -21], [finVoz + 0.5, -15], [fin - 1.5, -15], [fin, -60]]))} />
     </>
   );
 };
@@ -144,6 +150,8 @@ export const ParteSh03: React.FC<{ parte: Parte }> = ({ parte }) => {
           {parte === 2 ? <Epilogo1812 t={t} /> : null}
         </VarianteSh03.Provider>
       </VarianteR7.Provider>
+      {/* ronda 11: marca de agua del canal (la parte 1 todavía no) */}
+      {parte === 2 ? <MarcaAgua /> : null}
       <Audio src={staticFile(VOZ[parte])} />
       {parte === 1 ? <MusicaParte1 /> : <MusicaParte2 />}
       {/* ronda 2: efectos y ambientes propios de la parte 2 (segundos de la parte, anclados a palabras de `parte2.json`) */}
