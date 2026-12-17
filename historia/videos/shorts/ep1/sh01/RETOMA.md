@@ -1,5 +1,10 @@
 # sh01 · RETOMA (2026-12-17)
 
+> **Actualización (2026-12-17, tarde):** ya están `biblia.md` (V1), `guion.md`, `planos.md`, el animatic sin voz
+> (`historia/src/shorts/animatic/sh01/`, render en `historia/out/sh01_animatic_v1.mp4`) y `leccion_sh01.md`. Lo de abajo es el
+> estado de la mañana y queda como registro. Pendientes: voz (cuando Karma apruebe el texto), [VERIFICAR] de la biblia y la
+> auditoría visual del animatic.
+
 Karma pasó este short a Claude Code. La sesión se detuvo aquí; esto es lo que hay para seguir.
 
 ## Dónde quedé
