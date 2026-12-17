@@ -6,8 +6,8 @@ import { fuente } from '../../../../estilo/fuentes';
 import { TINTA } from '../../../tinta/estilo';
 import { armar, Plana, Rotulo3 } from '../elenco3';
 import { medidaRotulo } from '../personajes2/Rotulo2';
-import { entrePoses2, rigDe2 } from '../personajes2/elenco';
-import { mezclaRig, SUELO, type Figura2 } from '../personajes2/figura';
+import { rigDe2 } from '../personajes2/elenco';
+import { mezclaRig, SUELO, type Brazo, type Figura2, type Rig } from '../personajes2/figura';
 import { FONDO3 } from '../Lima';
 import { Con, R, SombraPie } from '../planos/fondos';
 import { libro2 } from '../personajes2/objetos2';
@@ -82,7 +82,36 @@ const sinVara = (f: Figura2): Figura2 => ({ ...f, piezas: f.piezas.filter((p) =>
 const soloVara = (f: Figura2): Figura2 => ({ piezas: f.piezas.filter((p) => esVara(p.nombre)), anclas: {} });
 /** el corregidor sin la vara: la mano de atrás cae relajada (la del virrey quieto) */
 const quietoSinVara = { ...rigDe2('corregidor', 'quieto'), I: rigDe2('virrey', 'quieto').I };
-const cobraSinVara = { ...rigDe2('corregidor', 'cobra'), I: rigDe2('virrey', 'quieto').I };
+/**
+ * Ronda 8 (Karma, 2026-12-17: «cuando el corregidor le da la bolsa de dinero al juez… no se entiende, se ve un poquito feo»). Las
+ * dos manos se encontraban en el aire, se enredaban y la bolsa aparecía flotando, subía sobre las cabezas y caía en el nudo. Ahora
+ * es UNA acción por persona, y cada una en su lado de la mesa:
+ * | Pieza | Entra | Movimiento y peso |
+ * | la bolsa, colgada del puño del corregidor | tras el paso de «juicio» | la mano sale de la capa con ella, natural |
+ * | el corregidor la DEJA sobre la mesa | «pagaban» | el brazo la lleva y la apoya en el borde de la mesa, pesado; toca con el saco |
+ * | la suelta y retira la mano a la capa | al tocar | natural |
+ * | el juez la AGARRA del cuello y la JALA hacia su lado | «juez» | baja la mano, natural; la arrastra 110 px, pesado |
+ * La mesa queda entre los dos: nadie cruza al otro lado. Poses calculadas para que el puño caiga en el cuello de la bolsa.
+ */
+const brazo = (hombro: number, codo: number, tipo: Brazo['tipo'], escorzo = 1, mano = 0): Brazo => ({ hombro, codo, mano, tipo, escorzo });
+const conD = (r: Rig, D: Brazo): Rig => ({ ...r, D });
+/** la bolsa en la mesa: el fondo, en pantalla; con el juez la arrastra hasta `MESA_FIN` */
+const BOLSA_MESA = { x: 652, y: 1256 };
+const BOLSA_S = 1.2;
+const ESD = (n: string) => n.startsWith('brazoD') || n.startsWith('puñoD') || n.startsWith('manoD');
+const sinD = (f: Figura2): Figura2 => ({ ...f, piezas: f.piezas.filter((p) => !ESD(p.nombre)) });
+const soloD = (f: Figura2): Figura2 => ({ piezas: f.piezas.filter((p) => ESD(p.nombre)), anclas: {} });
+/** corregidor: la mano sale de la capa con la bolsa colgada a su lado; después la lleva a la mesa */
+const LLEVA = conD(quietoSinVara, brazo(84, 96, 'agarra'));
+const DEJA = conD(quietoSinVara, brazo(86, -22, 'agarra'));
+const SUELTA = conD(quietoSinVara, brazo(86, -22, 'abierta'));
+/** juez: de la pregunta a agarrar el cuello de la bolsa y jalarla */
+/** la pregunta del juez, de su lado de la mesa: la palma arriba a la altura del pecho (la de la V4e cruzaba hasta el corregidor) */
+const PREGUNTA_J = conD(rigDe2('juez', 'pregunta'), brazo(100, -40, 'abierta', 0.75, 20));
+/** el corregidor retira la mano vacía y la deja caer a su lado */
+const RETIRA = conD(quietoSinVara, brazo(84, 96, 'relajada'));
+const AGARRA_J = conD(rigDe2('juez', 'quieto'), brazo(108, -6, 'agarra', 0.9));
+const JALA_J = conD(rigDe2('juez', 'quieto'), brazo(148, 20, 'agarra', 0.8));
 const VARA = soloVara(armar('corregidor', rigDe2('corregidor', 'quieto'), { entero: true }, C).fig);
 const PUNTA0 = armar('corregidor', rigDe2('corregidor', 'quieto'), { entero: true }, C).anclas.varaPunta;
 
@@ -100,23 +129,41 @@ export const FinalSh03: React.FC<{ t: number }> = ({ t }) => {
   const kDeja = tramo(t, F.dejar, 0.55, 'pesado');
   const toca = F.dejar + 0.55;
   const kMano = tramo(t, F.dejar + 0.3, 0.35, 'natural');
-  const kPaga = tramo(t, F.pagaban - 0.35, 0.4, 'natural');
-  const rigC = kPaga > 0 ? mezclaRig(quietoSinVara, cobraSinVara, kPaga) : mezclaRig(rigDe2('corregidor', 'quieto'), quietoSinVara, kMano);
+  // la bolsa: sale de la capa colgada del puño (tras el paso), va a la mesa con «pagaban», la suelta; el juez la agarra y la jala
+  const kSaca = tramo(t, F.juicio + 0.55, 0.45, 'natural');
+  const kLleva = tramo(t, F.pagaban - 0.3, 0.55, 'pesado');
+  const tocaMesa = F.pagaban + 0.25;
+  const kSuelta = tramo(t, tocaMesa + 0.05, 0.2, 'natural');
+  const kRetira = tramo(t, tocaMesa + 0.3, 0.45, 'natural');
+  const rigC = kRetira > 0 ? mezclaRig(SUELTA, RETIRA, kRetira)
+    : kSuelta > 0 ? mezclaRig(DEJA, SUELTA, kSuelta)
+      : kLleva > 0 ? mezclaRig(LLEVA, DEJA, kLleva)
+        : kSaca > 0 ? mezclaRig(quietoSinVara, LLEVA, kSaca)
+          : mezclaRig(rigDe2('corregidor', 'quieto'), quietoSinVara, kMano);
   const CC = { ...C, x: C.x + dx, y: C.y + bob };
   const corr = armar('corregidor', rigC, { entero: true }, CC);
   const vx = mix(mix(X_ENTRA - C.x, 0, kCamina), VARA_PUNTA.x - PUNTA0.x, kDeja), vy = mix(bob, VARA_PUNTA.y - PUNTA0.y, kDeja);
   const vGiro = VARA_GIRO * kDeja;
   const golpeVara = impacto(t, toca, 0.035);
-  // el juez: la mano se abre a un lado con la pregunta; con «pagaban» se tiende, palma arriba
+  // el juez: la mano se abre a un lado con la pregunta; con «juez» baja, agarra la bolsa del cuello y la jala a su lado
   const kPreg = tramo(t, F.pregunta, 0.4, 'natural');
-  const kRecibe = tramo(t, F.pagaban - 0.2, 0.45, 'natural');
-  const rigJ = kRecibe > 0 ? entrePoses2('juez', 'pregunta', 'cobra', kRecibe) : entrePoses2('juez', 'quieto', 'pregunta', kPreg);
+  // baja la mano antes de que llegue la bolsa (que las dos manos no se encuentren en el aire)
+  const kBajaJ = tramo(t, F.pagaban - 0.6, 0.35, 'natural');
+  const kAgarra = tramo(t, F.juez, 0.4, 'natural');
+  const kJala = tramo(t, F.juez + 0.5, 0.6, 'pesado');
+  const rigJ = kJala > 0 ? mezclaRig(AGARRA_J, JALA_J, kJala) : kAgarra > 0 ? mezclaRig(rigDe2('juez', 'quieto'), AGARRA_J, kAgarra)
+      : kBajaJ > 0 ? mezclaRig(PREGUNTA_J, rigDe2('juez', 'quieto'), kBajaJ) : mezclaRig(rigDe2('juez', 'quieto'), PREGUNTA_J, kPreg);
   const juez = armar('juez', rigJ, { atuendo: true }, J);
-  const palmaC = corr.anclas.palmaD ?? corr.anclas.cabeza, palmaJ = juez.anclas.palmaD ?? juez.anclas.cabeza;
-  const kBolsa = tramo(t, F.pagaban + 0.1, 0.6, 'pesado');
-  const bx = mix(palmaC.x + 10, palmaJ.x, kBolsa);
-  const by = mix(palmaC.y - 40, palmaJ.y - 50, kBolsa) - 200 * Math.sin(Math.PI * kBolsa);
-  const kAsoma = tramo(t, F.pagaban - 0.25, 0.25, 'natural');
+  // la mano del juez va delante de la mesa cuando está arriba (la pregunta) o agarra la bolsa; caída a su lado, detrás
+  const manoJEncima = kAgarra > 0 || kBajaJ < 0.5;
+  // dónde está la bolsa (su fondo): colgada del puño del corregidor → en la mesa → sigue al puño del juez al jalarla
+  const pC = corr.anclas.puñoD ?? corr.anclas.cabeza, pJ = juez.anclas.puñoD ?? juez.anclas.cabeza;
+  const colgada = { x: pC.x + 8, y: pC.y + 150 * BOLSA_S };
+  const enMesa = t >= tocaMesa;
+  const bx = kJala > 0 ? mix(BOLSA_MESA.x, pJ.x, kJala) : enMesa ? BOLSA_MESA.x : colgada.x;
+  const by = enMesa ? BOLSA_MESA.y : colgada.y;
+  const golpeBolsa = impacto(t, tocaMesa, 0.05);
+  const kAsoma = tramo(t, F.juicio + 0.6, 0.3, 'natural');
   const kEntra = tramo(t, F.corte, 0.3, 'natural');
   const rotJuez = medidaRotulo('juez');
   return (
@@ -125,7 +172,7 @@ export const FinalSh03: React.FC<{ t: number }> = ({ t }) => {
         <FondoSalon cx={540} piso={PISO} e={1.2} />
         <g opacity={kEntra}>
           {/* el juez, detrás de su mesa */}
-          <Plana id="p2-fin-juez" fig={juez.fig} c={J} caja={[-360, 1000]} />
+          <Plana id="p2-fin-juez" fig={manoJEncima ? sinD(juez.fig) : juez.fig} c={J} caja={[-360, 1000]} />
           <Con d={R(MESA.x, MESA.y, 1100 - MESA.x, 1940 - MESA.y)} fill={FONDO3.plaza} />
           <path d={R(MESA.x, MESA.y, 1100 - MESA.x, 14)} fill={TINTA.luz} opacity={0.35} />
           <ellipse cx={LIBRO.x} cy={LIBRO.y + 8} rx={250} ry={16} fill={TINTA.tinta} opacity={0.14} />
@@ -137,8 +184,15 @@ export const FinalSh03: React.FC<{ t: number }> = ({ t }) => {
         </g>
         <SombraPie c={CC} />
         <Plana id="p2-fin-corr" fig={sinVara(corr.fig)} c={CC} caja={[-360, 1000]} />
-        {/* la bolsa: asoma en la mano del corregidor con «pagaban» y viaja en arco a la palma del juez */}
-        <Obj fig={BOLSA} x={bx} y={by} s={1.2} op={kAsoma} />
+        {/* la bolsa: entre el cuerpo y la mano que la sostiene (el puño la agarra por el cuello) */}
+        {kAsoma > 0 ? (
+          <g transform={`translate(${bx.toFixed(1)} ${by.toFixed(1)}) scale(${golpeBolsa.sx} ${golpeBolsa.sy}) translate(${(-bx).toFixed(1)} ${(-by).toFixed(1)})`}>
+            {enMesa ? <ellipse cx={bx} cy={by + 4} rx={70} ry={8} fill={TINTA.tinta} opacity={0.18} /> : null}
+            <Obj fig={BOLSA} x={bx} y={by} s={BOLSA_S} op={kAsoma} />
+          </g>
+        ) : null}
+        <Plana id="p2-fin-corr-d" fig={soloD(corr.fig)} c={CC} caja={[-360, 1000]} />
+        {manoJEncima ? <Plana id="p2-fin-juez-d" fig={soloD(juez.fig)} c={J} caja={[-360, 1000]} /> : null}
         <Rotulo3 id="p2-fin-juicio" texto="juicio de residencia" linea2="al dejar el cargo" x={96} y={216} k={tramo(t, F.juicio, 0.33, 'ligero')} />
         <Rotulo3 id="p2-fin-juez-r" texto="juez" x={1032 - rotJuez.w} y={300} ancla={{ x: juez.anclas.cabeza.x + 20, y: juez.anclas.cabeza.y - 150 }}
           k={tramo(t, F.juez, 0.3, 'ligero')} />
@@ -154,7 +208,7 @@ export const FinalSh03: React.FC<{ t: number }> = ({ t }) => {
       <Sfx nombre="higgsfield/35-clic-madera-b" en={toca - 0.02} fps={fps} volumen={0.3} />
       <SelloCae t={t} en={F.sello} x="42%" y="79%" ancho={300} rot={-8} centrado texto="IMPUNE" clase="impune" id="p2-fin-sello" semilla={1812} soporte="papel" />
       <Sfx nombre="higgsfield/37-sello-b" en={F.sello - 0.02} fps={fps} volumen={0.6} />
-      <Sfx nombre="saco" en={F.pagaban + 0.7} fps={fps} volumen={0.45} />
+      <Sfx nombre="saco" en={F.pagaban + 0.23} fps={fps} volumen={0.45} />
     </div>
   );
 };
