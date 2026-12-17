@@ -1,6 +1,11 @@
 {
   "bucket": "historia-recursos",
   "archivos": {
+    "finales/shorts/ep1/sh03-parte2_las-dos-cuentas-del-corregidor_1080.mp4": {
+      "sha256": "f1539360515931c8d4a8af03c686adca92f5d2dd3c4e1dca751894b9fbc91125",
+      "bytes": 13549369,
+      "subido": "2026-12-17"
+    },
     "public/compartido/imagenes/expediente/barcos/buque-britanico-1825-noche.png": {
       "sha256": "5ee8ab350dead639c0b3c44e2a77717f9055bafa2ed26af294f9af72b35f3421",
       "bytes": 10308788,
