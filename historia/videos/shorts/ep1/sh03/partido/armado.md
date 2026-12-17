@@ -161,3 +161,16 @@ que dice lo mismo, anclado palabra por palabra (`tramos.ts`).
 **Medido sobre el MP4 (540 × 960):** 88,405 s; −15,9 LUFS integrados, LRA 4,7 LU, pico −3,8 dBFS; bajo −45 dB de 0,8 s o más: el
 silencio del golpe (75,50–77,07 s) y el fundido final. 31 cortes de plano, ninguno de menos de 0,5 s. Render: 267 s de pared.
 **Nadie lo escuchó.**
+
+## Ronda 5 de Karma sobre la parte 2 (2026-12-17)
+
+| Pedido | Qué se hizo |
+|---|---|
+| Fuera «se llamaba revisita» | Voz sin la frase 21; la imagen pasa por el rótulo «revisita · recuento de indios» bajo «y la revisita descubrió el truco» |
+| Fuera «la segunda era más corta» (~1:10) | Voz sin la frase; la línea que compara las dos columnas pasa en los 0,9 s de aire antes del golpe |
+| Final con pregunta explícita | N6: «¿Y alguna vez castigaron a los corregidores?…» (ver `guiones.md`) |
+| No Paucarcolla | El medallón «su provincia» (Q1–Q3) centra **Azángaro** con `pulido` |
+| El 1812 en otra etiqueta | La etiqueta del cargo vuelve a «en venta desde 1678». Epílogo nuevo, 1,3 s después del sello: la vara de R2 y una etiqueta **invertida** (tinta con letra de papel), «se siguió vendiendo / **hasta 1812**» (año a 104 px en negrita), que cae con peso (clic de madera y golpe sordo) y se balancea hasta quedar quieta en el centro del cuadro |
+
+**Medido sobre el MP4 (540 × 960):** 84,309 s; −16,0 LUFS, LRA 4,6 LU, pico −3,8 dBFS; bajo −45 dB de 0,8 s o más: el silencio del
+golpe (67,96–69,56 s) y el fundido final. 32 cortes, ninguno de menos de 0,5 s. Render: 253 s. **Nadie lo escuchó.**

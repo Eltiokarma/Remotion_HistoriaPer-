@@ -130,3 +130,14 @@ Perú, siglo XVII… o finales».
   cubre 1678. El 1812 (p. 72) va **solo en pantalla**, en la etiqueta del cargo: «en venta desde 1678 / hasta 1812».
 - «hacía de juez» (N5) rima con «le pagaban al juez» (N3): el que juzgaba termina comprando a su juez.
 - La lista de exentos ya no se dice: queda el rótulo «exentos por ley» y las cuatro figuras.
+
+## Parte 2 · ronda 5 (Karma, 2026-12-17)
+
+- Fuera «Ese recuento se llamaba revisita, y servía para saber cuántos tenían que pagar»: el rótulo «revisita · recuento de indios»
+  lo define en pantalla.
+- Fuera «La segunda era más corta»: la imagen compara las dos columnas.
+- El final es **N6**: «¿Y alguna vez castigaron a los corregidores? Al dejar el cargo, a cada uno le hacían un juicio. Pero le
+  pagaban al juez… y se iban sin castigo.» Karma propuso «¿y había castigo para los corregidores injustos?»; se eligió una
+  pregunta igual de explícita que no adelanta «castigo» (la respuesta termina en esa palabra) ni agrega «injustos», que la fuente no
+  distingue. Si Karma prefiere la suya, es una toma nueva de 10 s.
+- El 1812 va en su propia etiqueta, al final (`Epilogo1812.tsx`): «se siguió vendiendo / hasta 1812».

@@ -118,3 +118,11 @@ que está escrito en pantalla) y «cambiemos el final, es muy súbito… como nu
   111,933 s (frase 20) al silencio del golpe; N3. Salen la frase 0, N1, N2 y las frases 15–19 reusadas.
 - **Medido:** 85,496 s, −16,0 LUFS; Scribe completo, sin eventos. Sigue a ~6,5 síl/s, por encima de la referencia de 5,8
   (`FLUJO_SHORTS.md` regla 13). **Nadie la escuchó.**
+
+## Ronda 5 (2026-12-17)
+
+- **N6** (`gen6.py`, 3 tomas, ajuste B): «¿Y alguna vez castigaron a los corregidores? Al dejar el cargo… y se iban sin castigo.»
+  Elegida **t1**: la pausa más larga tras la pregunta (0,90 s) y el final más grave (126 Hz), cerca de N3 (109 Hz).
+- **Montaje** (`montaje6.py`): sin la frase 21 (V4e 120,175–126,055) ni «La segunda era más corta» (140,832–142,720); pausas
+  «indios.» → «Y la revisita» 0,83 s (natural) y «reales.» → golpe 0,90 s; cierra N6. 79,236 s, −16,0 LUFS; Scribe completo, sin
+  eventos (Scribe pone el «¿Y» de N6 en 67,96 s, dentro del silencio: el habla empieza en 69,56 s según el mapa).
