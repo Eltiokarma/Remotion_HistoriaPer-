@@ -1,0 +1,14 @@
+{
+  "nota": "Renders de sh01 en R2 (bucket historia-recursos). recursos.mjs no sube renders: se subieron con curl a la API de R2 y se cotejó la huella al bajarlos.",
+  "renders": [
+    {
+      "clave": "renders/shorts/ep1/sh01/sh01_animatic_v2_metodo.mp4",
+      "sha256": "eff0d2e8f9f8d2331351abd5ccecbbb9bab59aba332d8b1bee6510e719784e1e",
+      "bytes": 11237619,
+      "fecha": "2026-12-17",
+      "commit_codigo": "bd820ab0",
+      "que_es": "animatic 540x960, 124,7 s, sin voz, con música, atmósfera, efectos, marca de agua, placa y cartel (METODO_SHORTS v1)",
+      "render_s": 134
+    }
+  ]
+}
