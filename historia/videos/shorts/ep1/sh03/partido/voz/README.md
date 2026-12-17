@@ -107,3 +107,14 @@ que está escrito en pantalla) y «cambiemos el final, es muy súbito… como nu
   se iban sin castigo.»), sin eventos de audio. `montaje.py solo2` rehace solo la parte 2 (la parte 1 no se tocó).
   Mapa: v4[0–3,375] · silencio · N1 [3,80–20,06] · silencio · v4[78,357–147,381] → 20,272 · N2 [89,296–93,716] · silencio ·
   N3 [94,656–103,116].
+
+## Ronda 4 (2026-12-17): la parte 2 rearmada
+
+- **N5** (`gen5.py`): de «Virreinato del Perú, fines del siglo diecisiete» a «por la fuerza» (texto en `../guiones.md`), mismo ajuste B;
+  `next_text` = la frase 20. t1 sin etiqueta de ritmo, t2 y t3 con `[slow]` (casi no frena: 6,7 / 6,5 / 6,4 síl/s). **Elegida t2**:
+  las pausas más largas, final que cae (163 Hz) y graves +0,8 dB, entre la frase 0 (+5,9) y la 20 (−1,0). N4 (`gen4.py`, el mismo
+  texto sin el ancla) quedó en `tomas/` sin usar: Karma cambió el ancla mientras se generaba.
+- **Montaje** (`montaje4.py`): N5 con dos pausas de párrafo abiertas a 1,0 s (tras «desterrar.» y «provincia.»); 1,08 s; la V4e de
+  111,933 s (frase 20) al silencio del golpe; N3. Salen la frase 0, N1, N2 y las frases 15–19 reusadas.
+- **Medido:** 85,496 s, −16,0 LUFS; Scribe completo, sin eventos. Sigue a ~6,5 síl/s, por encima de la referencia de 5,8
+  (`FLUJO_SHORTS.md` regla 13). **Nadie la escuchó.**

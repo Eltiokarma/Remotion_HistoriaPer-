@@ -143,3 +143,21 @@ o más: el silencio del golpe (87,76–89,31 s) y el fundido final (104,96–106
 
 **Medido sobre el MP4 (540 × 960):** 106,005 s; −16,0 LUFS integrados, LRA 4,6 LU, pico −4,4 dBFS; el látigo llega a −8,7 dBFS.
 Render: 299 s de pared. **Nadie lo escuchó.**
+
+## Ronda 4 de Karma sobre la parte 2 (2026-12-17): guion rearmado
+
+Voz nueva (N5 + V4e 20–26 + N3, 85,50 s; ver `guiones.md` y `voz/README.md`). Imagen: cada frase de N5 sobre el plano de la V4e
+que dice lo mismo, anclado palabra por palabra (`tramos.ts`).
+
+| Pantalla | Qué cambió |
+|---|---|
+| Fuera | el sillón del virrey con sus 250 000 pesos (era la parte 1), «hijos de españoles», la lista de exentos (R11), la regla hasta 1812 (T5) |
+| El 1812 | en la etiqueta del cargo, segunda línea «hasta 1812», escrita justo después de «1678» (R2) y a la vista en la Corona y la bolsa |
+| La regla de la revisita | arranca en 1678 (la venta del corregimiento) y no en 1696 (el conde, que esta parte no nombra) |
+| Rótulos | «corregidor» una sola vez (el panel del mapa); Q1 ya no lo repite. Etiqueta en dos líneas alineadas a la izquierda; las dos cifras en la negrita de los datos |
+| Color | el rojo queda para la culpa: las cintas de los exentos y el sello IMPUNE. El 1812 va en tinta, como el 1678 |
+| Sonido | sin el destello del sillón ni los clics de la regla; el viento entra con la fila de tributarios (no en el mapa); la música sube en el respiro tras «provincia.», releva a «dos cuentas» en «Pero el corregidor» y el tema entra con N3 |
+
+**Medido sobre el MP4 (540 × 960):** 88,405 s; −15,9 LUFS integrados, LRA 4,7 LU, pico −3,8 dBFS; bajo −45 dB de 0,8 s o más: el
+silencio del golpe (75,50–77,07 s) y el fundido final. 31 cortes de plano, ninguno de menos de 0,5 s. Render: 267 s de pared.
+**Nadie lo escuchó.**

@@ -111,3 +111,22 @@ Si Karma las quiere más cortas, estas frases se pueden sacar sin romper la cade
 1. Generar N1 y N2 y empalmarlas (`v4/voz/README.md`), y mandar a Karma **el audio de las dos partes**, sin video (V6).
 2. Con su visto bueno, armar las dos composiciones en Remotion reusando los planos de sh03 con un mapa de tiempos por parte,
    ajustar la música en los cortes y renderizar a 540 × 960.
+
+## Parte 2 · ronda 4 (Karma, 2026-12-17): el guion rearmado
+
+Karma sintió redundancia y confusión. Diagnóstico (sobre la voz que sonaba): «se compra» cuatro veces en 25 s; el gancho N1, una
+sola frase de 35 palabras que abría por el virrey; la regla de quién pagaba, sin decir; los caciques, víctimas y cómplices sin
+explicación; «cajas reales» sin explicar desde que salió la frase 9; tres finales seguidos (golpe, 1812, sin castigo). Karma: «renderiza
+no ma, como lo propones, pero pon en pantalla, donde convenga, que el cargo se siguió vendiendo hasta esa fecha» y «Virreinato del
+Perú, siglo XVII… o finales».
+
+| # | | Frase |
+|---|---|---|
+| N5 | **N** | **Virreinato del Perú, fines del siglo diecisiete. En cada provincia mandaba un corregidor. Era la autoridad del rey: hacía de juez, castigaba y podía desterrar. [PAUSA 1.0] Desde mil seiscientos setenta y ocho, la Corona vendía ese cargo, sobre todo a criollos ricos. Y el que lo compraba esperaba recuperar su plata, cobrando en su provincia. [PAUSA 1.0] Cada indio varón adulto debía pagar un tributo: de cuatro a nueve pesos al año. Esa plata tenía que subir a las cajas reales, el tesoro del rey. Pero el corregidor cobraba incluso a los que la ley eximía. Y al que no podía pagar, se lo sacaba igual: con amenazas o por la fuerza.** [PAUSA 1.0] |
+| 20–26 | R | A fines de la década de mil setecientos veinte… La segunda era más corta. **La diferencia se la quedaba el corregidor.** [SILENCIO 1.6] |
+| N3 | N | ¿Y los corregidores? Al dejar el cargo, a cada uno le hacían un juicio. Pero le pagaban al juez… y se iban sin castigo. |
+
+- Fuentes: las mismas frases de la V4e, reescritas (autoridad, 1678 p. 70, tributo p. 67, cajas reales); «fines del siglo diecisiete»
+  cubre 1678. El 1812 (p. 72) va **solo en pantalla**, en la etiqueta del cargo: «en venta desde 1678 / hasta 1812».
+- «hacía de juez» (N5) rima con «le pagaban al juez» (N3): el que juzgaba termina comprando a su juez.
+- La lista de exentos ya no se dice: queda el rótulo «exentos por ley» y las cuatro figuras.
