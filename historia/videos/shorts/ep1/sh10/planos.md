@@ -74,7 +74,7 @@ revisión a 540 × 960.
 
 ## 3. Cambio visible cada 3 s o menos (medido)
 
-Medido sobre el render de revisión (`out/sh10_v3_animatic.mp4`): cuadros cada 0,2 s, tapando la banda del guion. Un cambio es
+Medido sobre el render de revisión (`out/sh10_v3_animatic.mp4`, 219,07 s): cuadros cada 0,2 s, tapando la banda del guion. Un cambio es
 un cuadro que difiere del anterior en más del 0,3 % de los píxeles. El resultado está en `leccion_sh10.md` §2, con los tramos
 que pasan de 3 s y su motivo.
 

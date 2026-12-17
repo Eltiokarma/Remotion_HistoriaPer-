@@ -294,6 +294,7 @@ const P10: React.FC<P> = ({ t }) => {
         <Lugar p={ver} />
         <Obj fig={CORONITA} x={ver.x} y={ver.y - 40} s={1.1} />
         <Lugar p={mad} />
+        <circle cx={bcn.x} cy={bcn.y} r={46 + 20 * k(t, W('F09', 'cayó'), 0.6)} fill="none" stroke={ROJO_APAGADO} strokeWidth={6} opacity={k(t, W('F09', 'cayó'), 0.4)} />
         <g opacity={kb}>
           <Lugar p={bcn} color={ROJO_APAGADO} />
           <path d={`M${bcn.x - 16} ${bcn.y - 16}L${bcn.x + 16} ${bcn.y + 16}M${bcn.x + 16} ${bcn.y - 16}L${bcn.x - 16} ${bcn.y + 16}`} stroke={TINTA.luz} strokeWidth={5} strokeLinecap="round" />
@@ -347,6 +348,9 @@ const P12: React.FC<P> = ({ t }) => {
       <circle cx={S12.x} cy={S12.y - 380} r={320} fill={FONDO3.ocre} opacity={0.35 * kc} />
       {kc > 0.5 ? <Obj fig={SITIAL_ON} x={S12.x} y={S12.y} s={S12.s} /> : null}
       <Plana id="p12-v" fig={a.fig} c={C12} />
+      {/* «una salida a la mano»: el camino de sus deudas al cargo */}
+      <Trazo id="p12-sal" d={`M${a.anclas.palmaD.x + 30} ${a.anclas.palmaD.y}C${a.anclas.palmaD.x + 160} ${a.anclas.palmaD.y - 160} ${S12.x - 260} ${S12.y - 520} ${S12.x - 140} ${S12.y - 420}`}
+        k={tramo(t, W('F11', 'salida'), 1.0, 'natural')} />
       {PILA3.slice(0, 10).map((q, i) => <Pagare key={i} x={q.x - 560} y={q.y + 100} rot={q.rot} s={0.8} />)}
       <Rotulo3 id="p12-deu" texto="deudas" x={96} y={260} ancla={{ x: 230, y: 1250 }} k={k(t, W('F11', 'deudas'), 0.5)} />
       <Rotulo3 id="p12-car" texto="el cargo" x={640} y={600} ancla={{ x: S12.x, y: S12.y - 700 }} k={kc} />
@@ -470,7 +474,9 @@ const P18: React.FC<P> = ({ t }) => {
 
 /* ═══════════════ P19 · F18 la costa: barcos franceses que llegan a Pisco, al sur de Lima ═══════════════ */
 const P19: React.FC<P> = ({ t }) => {
-  const p = useMemo(() => proyeccion(470, [-76.62, -12.9], [670, 860], false), []);
+  // con recorte: sin él, la costa 1:10 m a 470 px/grado es un trazado de miles de km y Chrome no termina de pintarlo en el render
+  // (cuadros en mosaico de 380 px, medido en la 1.ª pasada; leccion_sh10 L11)
+  const p = useMemo(() => proyeccion(470, [-76.62, -12.9], [670, 860], true), []);
   const geo = useMemo(() => geoCostaPeru(p), [p]);
   const lima = en(p, LUGAR.lima);
   const pisco = en(p, LUGAR.pisco);
@@ -660,6 +666,11 @@ const P26: React.FC<P> = ({ t }) => (
   <g>
     <Muro piso={1500} />
     <Grupo t={t} kk={k(t, W('F26', 'comerciantes'), 0.7)} />
+    {/* «ese negocio», aparte y del otro lado de una raya: la carga de contrabando en la que ellos no estaban */}
+    <g opacity={k(t, W('F26', 'negocio'), 0.5)}>
+      <path d="M800 520V1480" stroke={TINTA.tinta} strokeWidth={5} strokeDasharray="14 12" />
+      {[0, 1, 2, 3].map((i) => <g key={i} transform={`translate(${880 + (i % 2) * 100} ${1000 + Math.floor(i / 2) * 100})`}><Fardo w={90} h={90} /></g>)}
+    </g>
     <Rotulo3 id="p26-r" texto="comerciantes de Lima" linea2="en contra del contrabando" x={96} y={260} ancla={{ x: 440, y: 560 }} k={k(t, W('F26', 'lima'), 0.5)}
       k2={k(t, W('F27', 'contra'), 0.5)} />
   </g>
@@ -743,7 +754,8 @@ const SUYA = 3;
 const G = { x0: 216, base: 1260, ancho: 66, paso: 94, alto: 1800 };
 const P31: React.FC<P> = ({ t }) => {
   const b0 = W('F32', 'ocho');
-  const ks = k(t, W('F32', 'altas'), 0.4);
+  const ks = k(t, W('F32', 'él'), 0.4);
+  const kcor = k(t, W('F32', 'altas'), 0.4);
   return (
     <g>
       <rect x={0} y={0} width={W_} height={H_} fill={FONDO3.palacio} />
@@ -762,7 +774,7 @@ const P31: React.FC<P> = ({ t }) => {
         return (
           <g key={i}>
             <rect x={x} y={G.base - h} width={G.ancho} height={h} fill={suya ? TINTA.tinta : TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} strokeLinejoin="round" />
-            {suya ? <Obj fig={CORONITA} x={x + G.ancho / 2} y={G.base - h - 18} s={1} /> : null}
+            {suya && kcor > 0.5 ? <Obj fig={CORONITA} x={x + G.ancho / 2} y={G.base - h - 18} s={1} /> : null}
           </g>
         );
       })}
@@ -828,6 +840,9 @@ const P34: React.FC<P> = ({ t }) => (
     {/* «apeló»: la apelación, sellada, que no tuvo respuesta */}
     <g opacity={k(t, W('F37', 'apeló'))}><Carta x={780} y={1300} rot={8} s={1.6} /></g>
     <Maquina x={780} y={1440} texto="apelación" k={k(t, W('F37', 'apeló'), 0.6)} tam={38} ancla="middle" />
+    {/* «esperaba la respuesta»: el camino de vuelta, punteado y vacío */}
+    <Trazo id="p34-vuelta" d="M860 1240C940 1100 960 960 900 860" k={tramo(t, W('F37', 'respuesta'), 0.9, 'natural')} />
+    <Maquina x={900} y={830} texto="?" k={k(t, W('F37', 'respuesta') + 0.6, 0.3)} tam={70} ancla="middle" />
   </g>
 );
 

@@ -4,7 +4,7 @@ anterior en más del 0,3 % de los píxeles (diferencia de gris > 12). Uso: pytho
 """
 import subprocess, sys, tempfile
 from pathlib import Path
-from PIL import Image, ImageChops
+from PIL import Image, ImageChops, ImageStat
 
 video = sys.argv[1]
 PASO = 0.2
@@ -12,6 +12,15 @@ with tempfile.TemporaryDirectory() as d:
     subprocess.run(['ffmpeg', '-v', 'error', '-i', video, '-vf', f'fps={1/PASO},crop=iw:ih*1600/1920:0:0,scale=270:-1,format=gray',
                     f'{d}/c%05d.png'], check=True)
     fs = sorted(Path(d).glob('c*.png'))
+    # cuadros en MOSAICO (Chrome no terminó de pintar y repitió la primera franja): la franja de arriba y la siguiente iguales,
+    # con contenido (desviación > 8, para no confundir un fondo liso con una falla). Medido a 270 px de ancho: franja de 190 px.
+    mosaico = []
+    for i, f in enumerate(fs):
+        im = Image.open(f)
+        a, b = im.crop((0, 0, im.width, 190)), im.crop((0, 190, im.width, 380))
+        if ImageStat.Stat(ImageChops.difference(a, b)).mean[0] < 2 and ImageStat.Stat(a).stddev[0] > 8:
+            mosaico.append(round(i * PASO, 1))
+    print('cuadros en mosaico:', mosaico if mosaico else 'ninguno')
     cambios = [0.0]
     prev = Image.open(fs[0])
     for i, f in enumerate(fs[1:], 1):
