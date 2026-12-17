@@ -43,14 +43,14 @@ const PabellonBlanco: React.FC = () => {
   const d = `M${x0} ${y0}C${x0 + w * 0.35} ${y0 - 8} ${x0 + w * 0.65} ${y0 + 8} ${x0 + w} ${y0}V${y0 + h}C${x0 + w * 0.65} ${y0 + h + 8} ${x0 + w * 0.35} ${y0 + h - 8} ${x0} ${y0 + h}Z`;
   return <path d={d} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={4} strokeLinejoin="round" />;
 };
-const NaveFrancesa: React.FC<{ x: number; y: number; s: number; rot?: number; espejo?: boolean }> = ({ x, y, s, rot = 0, espejo }) => (
+export const NaveFrancesa: React.FC<{ x: number; y: number; s: number; rot?: number; espejo?: boolean }> = ({ x, y, s, rot = 0, espejo }) => (
   <g transform={espejo ? `translate(${x} ${y}) scale(-1 1) translate(${-x} ${-y})` : undefined}>
     <Nave x={x} y={y} s={s} cabeceo={rot} pabellon={<PabellonBlanco />} />
   </g>
 );
 
 /** Fondo de pared y suelo (el muro del palacio de sh03, sin portada). */
-const Muro: React.FC<{ piso: number }> = ({ piso }) => (
+export const Muro: React.FC<{ piso: number }> = ({ piso }) => (
   <g>
     <rect x={0} y={0} width={W} height={H} fill={FONDO3.palacio} />
     <Con d={R(-20, piso, W + 40, H - piso + 20)} fill={FONDO3.plaza} />
@@ -58,7 +58,7 @@ const Muro: React.FC<{ piso: number }> = ({ piso }) => (
 );
 
 /** Un pagaré: pliego en luz, renglones, la firma y su lacre (rojo apagado). Origen = el centro. */
-const Pagare: React.FC<{ x: number; y: number; rot: number; s?: number }> = ({ x, y, rot, s = 1 }) => (
+export const Pagare: React.FC<{ x: number; y: number; rot: number; s?: number }> = ({ x, y, rot, s = 1 }) => (
   <g transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${rot.toFixed(2)}) scale(${s})`} strokeLinejoin="round" strokeLinecap="round">
     <rect x={-150} y={-44} width={300} height={88} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} />
     <path d="M-124 -20H90M-124 2H60" stroke={TINTA.tinta} strokeWidth={3} />
@@ -68,7 +68,7 @@ const Pagare: React.FC<{ x: number; y: number; rot: number; s?: number }> = ({ x
 );
 
 /** La carta de la denuncia: un pliego doblado con su lacre. Origen = el centro. */
-const Carta: React.FC<{ x: number; y: number; rot: number; s: number }> = ({ x, y, rot, s }) => (
+export const Carta: React.FC<{ x: number; y: number; rot: number; s: number }> = ({ x, y, rot, s }) => (
   <g transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${rot.toFixed(2)}) scale(${s})`} strokeLinejoin="round">
     <rect x={-62} y={-40} width={124} height={80} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={5} />
     <path d="M-62 -40L0 8L62 -40" fill="none" stroke={TINTA.tinta} strokeWidth={4} />
@@ -77,7 +77,7 @@ const Carta: React.FC<{ x: number; y: number; rot: number; s: number }> = ({ x, 
 );
 
 /** Punto de un lugar en un mapa (pantalla): disco de tinta con un anillo. */
-const Lugar: React.FC<{ p: Pt; color?: string; anillo?: boolean }> = ({ p, color = TINTA.tinta, anillo = true }) => (
+export const Lugar: React.FC<{ p: Pt; color?: string; anillo?: boolean }> = ({ p, color = TINTA.tinta, anillo = true }) => (
   <g>
     <circle cx={p.x} cy={p.y} r={15} fill={TINTA.luz} />
     <circle cx={p.x} cy={p.y} r={11} fill={color} />
@@ -86,7 +86,7 @@ const Lugar: React.FC<{ p: Pt; color?: string; anillo?: boolean }> = ({ p, color
 );
 
 /** El virrey con la cara preocupada (la de los tributarios de sh03: ceño, boca hacia abajo), sobre una pose suya. */
-const preocupado = (pose: string): Rig => ({ ...rigDe2('virrey', pose), cara: { ...CARA0, cejaIn: -4, cejaEx: 4, boca: -3, ojeras: 0.5, parpado: 0.15 } });
+export const preocupado = (pose: string): Rig => ({ ...rigDe2('virrey', pose), cara: { ...CARA0, cejaIn: -4, cejaEx: 4, boca: -3, ojeras: 0.5, parpado: 0.15 } });
 
 /* ═════════════════════ 1 · «Lima, mil setecientos siete. Llega un nuevo virrey…» ═════════════════════ */
 /** el medallón de Lima y el Callao (Natural Earth 1:10 m) */
@@ -170,7 +170,7 @@ const L3a: React.FC = () => {
 /* ═════════════════════ 3b · «fuertemente endeudado» ═════════════════════ */
 const C3 = { x: 300, y: 820, s: 1.5 };
 /** la pila de pagarés: 14 pliegos, cada uno un poco corrido y girado (azar con semilla) */
-const PILA3 = (() => {
+export const PILA3 = (() => {
   const r = azar(semillaDe('sh10-l3b-pagares'));
   return Array.from({ length: 14 }, (_, i) => ({ x: 790 + r.rango(-22, 22), y: 1470 - i * 26 + r.rango(-4, 4), rot: r.rango(-7, 7) }));
 })();
