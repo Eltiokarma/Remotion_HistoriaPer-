@@ -18,7 +18,7 @@ import { bolsaObj, corona2 } from '../personajes2/objetos2';
 import { FiguraPlana } from '../personajes2/Personaje2';
 import { useContext } from 'react';
 import { VarianteSh03 } from '../variante';
-import { claveTipo } from '../personajes2/Rotulo2';
+import { claveTipo, medidaRotulo } from '../personajes2/Rotulo2';
 import { Altiplano, Con, FondoPlaza, FondoPueblo, FondoSalon, Liso, SombraPie } from './fondos';
 import { BolsaPunteada, Fondo, Obj } from './PlanosB1B2';
 import { BOCA8, CHUSPA8, Cinta, MonedaL, PalmaCorregidor } from './PlanosB3B4';
@@ -326,9 +326,11 @@ const FIGS9: Fig9[] = [
 ];
 /** variante `exentos` (parte 2): el rótulo sobre los cuatro exentos, en lugar de R10; arriba a la derecha (libre de cintas), con el hilo
  *  bajando a la cabeza del primero */
-const ROT_EXENTOS = { x: 600, y: 300, texto: 'exentos por ley' };
+// Karma (ronda 3): en x 600 la tira se salía por la derecha; ahora su borde derecho queda en el margen de 48 px
+const ROT_EXENTOS = { x: 1032 - medidaRotulo('exentos por ley').w, y: 300, texto: 'exentos por ley' };
 const R9: React.FC<{ f: number }> = ({ f }) => {
-  const { exentos } = useContext(VarianteSh03);
+  // pulido (Karma, ronda 3): las cintas de los exentos van en rojo de culpa (§1.3): es el cobro que la ley no permitía
+  const { exentos, pulido } = useContext(VarianteSh03);
   return (
   <g>
     <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.ocre} /></Fondo>
@@ -354,7 +356,7 @@ const R9: React.FC<{ f: number }> = ({ f }) => {
       const en = g.exento ? BR.eximia + 3 * (3 - i) - 6 : BR.cobraba + 3 * (i - 4);
       return (
         <Cinta key={i} d={`M${cab.x} ${cab.y - 40 * g.c.s}Q${(cab.x + PALMA9.x) / 2 + 80} ${PALMA9.y - 40} ${PALMA9.x + 6} ${PALMA9.y}`}
-          k={tramo(f, en, 16, 'pesado')} ancho={7} punta={false} />
+          k={tramo(f, en, 16, 'pesado')} ancho={7} punta={false} relleno={pulido && g.exento ? TINTA.rojo : undefined} />
       );
     })}
     {exentos > 0.002 ? (

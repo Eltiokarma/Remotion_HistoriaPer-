@@ -50,7 +50,8 @@ const cuelloDe = (pie: number, s: number) => pie - s * (SUELO + 14);
 
 /** Cinta de plata (luz con contorno de tinta) a lo largo de un trazado cualquiera: se dibuja de `a` a `k` (fracciones del largo);
  *  con `punta`, la punta hueca en `k`. Para seguir el camino real (FlechaFlujo solo hace un arco). */
-export const Cinta: React.FC<{ d: string; k: number; a?: number; ancho?: number; punta?: boolean }> = ({ d, k, a = 0, ancho = 22, punta = true }) => {
+/** `relleno`: color del cuerpo de la cinta (por defecto luz, como en la V4e). */
+export const Cinta: React.FC<{ d: string; k: number; a?: number; ancho?: number; punta?: boolean; relleno?: string }> = ({ d, k, a = 0, ancho = 22, punta = true, relleno = TINTA.luz }) => {
   if (k - a <= 0.003) return null;
   const L = getLength(d);
   const largoPunta = 26, anchoPunta = ancho + 22;
@@ -61,10 +62,10 @@ export const Cinta: React.FC<{ d: string; k: number; a?: number; ancho?: number;
   return (
     <g>
       <path d={d} fill="none" stroke={TINTA.tinta} strokeWidth={ancho + 8} pathLength={1} strokeDasharray={dash} />
-      <path d={d} fill="none" stroke={TINTA.luz} strokeWidth={ancho} pathLength={1} strokeDasharray={dash} />
+      <path d={d} fill="none" stroke={relleno} strokeWidth={ancho} pathLength={1} strokeDasharray={dash} />
       {punta ? (
         <g transform={`translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) rotate(${ang.toFixed(2)})`}>
-          <path d={`M0 0L${-largoPunta} ${-anchoPunta / 2}L${-largoPunta} ${anchoPunta / 2}Z`} fill={TINTA.luz} stroke={TINTA.tinta} strokeWidth={4} strokeLinejoin="round" />
+          <path d={`M0 0L${-largoPunta} ${-anchoPunta / 2}L${-largoPunta} ${anchoPunta / 2}Z`} fill={relleno} stroke={TINTA.tinta} strokeWidth={4} strokeLinejoin="round" />
         </g>
       ) : null}
     </g>
