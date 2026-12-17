@@ -4640,7 +4640,7 @@
         "inicio": "2026-12-15",
         "fin": null
       },
-      "bloqueo": "Revisión de Karma de la ronda 10 (viento arreglado, cita de Quiroz, cartel «síguenos para más»). La parte 1 espera sus indicaciones.",
+      "bloqueo": "Aprobación final de Karma de la parte 2 (ronda 11: música +3 dB, marca de agua «Ni Medio Peso», video a 1080 en finales/ de R2). La parte 1 espera sus indicaciones.",
       "evidencia": [
         "historia/public/shorts/ep1/sh03/partido/",
         "historia/src/shorts/animatic/sh03v3/partido/",
@@ -4655,7 +4655,7 @@
         "agente": null,
         "render_s": 287,
         "maquina": "contenedor",
-        "nota": "render de pared medido: parte 2, 300 s (15-dic), 305 s (ronda 1), 307 s (ronda 2), 299 s (ronda 3), 267 s (ronda 4) y 253 s (ronda 5, 17-dic); parte 1 sin medir Ronda 6: render de pared 255 s; 260 s (ronda 7); 243 s (ronda 8). Ronda 9: render de 254 s (más uno de 255 s antes de igualar los efectos y uno solo de audio). Ronda 10: 287 s y 254 s (con cuadros corruptos en 7–12,7 s; ese tramo se empalmó desde cuadros sueltos)."
+        "nota": "render de pared medido: parte 2, 300 s (15-dic), 305 s (ronda 1), 307 s (ronda 2), 299 s (ronda 3), 267 s (ronda 4) y 253 s (ronda 5, 17-dic); parte 1 sin medir Ronda 6: render de pared 255 s; 260 s (ronda 7); 243 s (ronda 8). Ronda 9: render de 254 s (más uno de 255 s antes de igualar los efectos y uno solo de audio). Ronda 10: 287 s y 254 s (con cuadros corruptos en 7–12,7 s; ese tramo se empalmó desde cuadros sueltos). Ronda 11: render a 1080 × 1920 de ~9 min (uno fallido en la mezcla de audio) y ~10 min de cuadros sueltos para reemplazar los corruptos."
       }
     }
   ]
