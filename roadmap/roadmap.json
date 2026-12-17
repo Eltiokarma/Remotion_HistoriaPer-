@@ -1,6 +1,6 @@
 {
   "titulo": "Roadmap del laboratorio y la base de producción",
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "notas": [
     "Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.",
     "Tiempo humano y tokens: null = desconocido (no medido). No se estiman.",
@@ -4656,6 +4656,31 @@
         "render_s": 253,
         "maquina": "contenedor",
         "nota": "render de pared medido: parte 2, 300 s (15-dic), 305 s (ronda 1), 307 s (ronda 2), 299 s (ronda 3), 267 s (ronda 4) y 253 s (ronda 5, 17-dic); parte 1 sin medir"
+      }
+    },
+    {
+      "id": "sh-metodo",
+      "fase": "sh",
+      "titulo": "Condensar el método de los shorts en una guía única (de sh03 a la ronda 10 y la marca de agua)",
+      "entregable": "Pedido de Karma (2026-12-17): sintetizar lo aprendido desde el sh03 de 3:16 hasta la ronda 10 de la parte 2, para no volver a fallar y bajar el tiempo por short. METODO_SHORTS.md: el estándar (conciso, citado, cronológico, color, alineado, profundidad, atmósfera, efectos, música propia, marca), seis pasos con su puerta, la revisión previa mapeada a las rondas de sh03, cómo bajar el tiempo, decisiones tomadas, trampas técnicas y el origen de cada regla. Copia en un Claude Doc para editar y comentar. El ejemplo renderizado (sh01, Huancavelica 1758, el siguiente en el orden de la serie) lo hace aparte una conversación de Code, por decisión de Karma.",
+      "estado": "hecho",
+      "depende_de": [
+        "sh03-partido"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-17",
+        "fin": "2026-12-17"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/shorts/METODO_SHORTS.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
       }
     }
   ]
