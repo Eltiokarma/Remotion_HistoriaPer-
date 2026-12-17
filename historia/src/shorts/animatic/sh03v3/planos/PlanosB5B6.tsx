@@ -46,35 +46,20 @@ const ROT_1678 = 'en venta desde 1678';
 /* ═════════════════════ la etiqueta del cargo (rima con la del sillón, P2) ═════════════════════ */
 /** Coordenadas locales: el OJAL en (0, 0), la punta hacia −x, el cuerpo hacia +x. `letras` = cuántas letras se ven. */
 const ETQ = { w: 760, h: 140, tam: 60 };
-/** ronda 4 (Karma, 2026-12-17: «pon en pantalla… que el cargo se siguió vendiendo hasta esa fecha»): con `pulido`, la etiqueta
- *  tiene una segunda línea; el año va en la negrita de las cifras, como 1678. `letras` cuenta las dos líneas seguidas. */
-const ROT_1812 = 'hasta 1812';
-const H2 = 236;
 const EtiquetaCargo: React.FC<{ letras?: number; texto?: boolean }> = ({ letras = 99, texto = true }) => {
   const { pulido } = useContext(VarianteSh03);
-  const h = pulido ? H2 : ETQ.h;
-  const l1 = ROT_1678.length;
-  const l2 = Math.max(0, Math.min(ROT_1812.length, letras - l1));
   return (
   <g>
-    <path d={`M40 ${-h / 2}H${40 + ETQ.w}V${h / 2}H40L0 ${h / 2 - 34}V${-h / 2 + 34}Z`} fill={TINTA.luz} stroke={TINTA.tinta}
+    <path d={`M40 ${-ETQ.h / 2}H${40 + ETQ.w}V${ETQ.h / 2}H40L0 ${ETQ.h / 2 - 34}V${-ETQ.h / 2 + 34}Z`} fill={TINTA.luz} stroke={TINTA.tinta}
       strokeWidth={5} strokeLinejoin="round" />
     <circle cx={22} cy={0} r={10} fill={FONDO3.ocre} stroke={TINTA.tinta} strokeWidth={3} />
     {texto ? (
       pulido ? (
-        // ronda 2: el año es el dato; el resto, apoyo en regular. Ronda 4: dos líneas alineadas a la izquierda en x 66
-        <>
-          <text x={66} y={-h / 2 + 50 + ETQ.tam * 0.72} fontFamily={fuente.maquina} fontSize={ETQ.tam} fill={TINTA.tinta}>
-            {ROT_1678.slice(0, Math.min(letras, l1 - 4))}
-            {letras > l1 - 4 ? <tspan {...claveTipo(true)}>{ROT_1678.slice(l1 - 4, letras)}</tspan> : null}
-          </text>
-          {l2 > 0 ? (
-            <text x={66} y={-h / 2 + 50 + ETQ.tam * 0.72 + 86} fontFamily={fuente.maquina} fontSize={ETQ.tam} fill={TINTA.tinta}>
-              {ROT_1812.slice(0, Math.min(l2, 6))}
-              {l2 > 6 ? <tspan {...claveTipo(true)}>{ROT_1812.slice(6, l2)}</tspan> : null}
-            </text>
-          ) : null}
-        </>
+        // ronda 2: el año es el dato; el resto, apoyo en regular
+        <text x={66} y={ETQ.tam * 0.36} fontFamily={fuente.maquina} fontSize={ETQ.tam} fill={TINTA.tinta}>
+          {ROT_1678.slice(0, Math.min(letras, ROT_1678.length - 4))}
+          {letras > ROT_1678.length - 4 ? <tspan {...claveTipo(true)}>{ROT_1678.slice(ROT_1678.length - 4, letras)}</tspan> : null}
+        </text>
       ) : (
         <text x={66} y={ETQ.tam * 0.36} fontFamily={fuente.maquina} fontSize={ETQ.tam} fill={TINTA.tinta}>{ROT_1678.slice(0, letras)}</text>
       )
@@ -124,10 +109,7 @@ const R2: React.FC<{ f: number }> = ({ f }) => {
   const t = f / FPS;
   // sigue el balanceo de R1 (acción continuada a través del corte) y se escribe a máquina con la cifra
   const giro = asienta(t, GOLPE_R1 / FPS, 16, 7, 3.5);
-  const { pulido } = useContext(VarianteSh03);
-  // la cifra se escribe con la voz; con `pulido`, «hasta 1812» se escribe después, sin voz (el dato que la pantalla suma)
-  const letras = Math.floor(ROT_1678.length * clamp((f - BR.mil + 4) / 30))
-    + (pulido ? Math.floor(ROT_1812.length * clamp((f - BR.mil + 4 - 36) / 14)) : 0);
+  const letras = Math.floor(ROT_1678.length * clamp((f - BR.mil + 4) / 30));
   return (
     <g>
       <Fondo><Liso x={0} y={0} width={1080} height={1920} fill={FONDO3.cielo} /></Fondo>

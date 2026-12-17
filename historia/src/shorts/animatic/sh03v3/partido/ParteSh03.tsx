@@ -8,6 +8,7 @@ import { tramo } from '../../../../direction/anim';
 import { VARIANTE_V4E, VarianteSh03 } from '../variante';
 import { FINAL_P2, FinalSh03 } from './FinalSh03';
 import { MapaCorregidor } from './MapaCorregidor';
+import { Epilogo1812 } from './Epilogo1812';
 import { SonidoParte2 } from './SonidoParte2';
 import { DURACION_PARTE1_S, DURACION_PARTE2_S, EXENTOS_P2_S, PARTE1, PARTE2, salidaDeV4, v4DeParte } from './tramos';
 
@@ -96,7 +97,8 @@ const MusicaParte1: React.FC = () => {
 const MusicaParte2: React.FC = () => {
   const fin = DURACION_PARTE2_S;
   // golpe = fin de «corregidor.» del golpe (V4e 145,798 − 70,345); n2 = «¿Y» de N3; finVoz = fin de «castigo.»
-  const golpe = 75.453, finVoz = 85.4, sello = FINAL_P2.sello, n2 = 77.1;
+  // ronda 5: golpe = V4e 145,798 − 77,885; n2 = «¿Y» de N6 (69,56); finVoz = fin de «castigo.»
+  const golpe = 67.913, finVoz = 79.2, sello = FINAL_P2.sello, n2 = 69.55;
   const dosCuentas0 = golpe - 58.57; // donde empezaría la pista para quedar con la voz como en la V4e
   const relevo = 33.0;
   const respiro = 22.12; // pausa de párrafo tras «provincia.»: la música sube un momento
@@ -130,6 +132,8 @@ export const ParteSh03: React.FC<{ parte: Parte }> = ({ parte }) => {
           {/* los planos propios de la parte 2 van dentro de la variante: usan las mismas piezas (mapa, fondos, objetos) */}
           {parte === 2 ? <MapaCorregidor t={t} /> : null}
           {parte === 2 ? <FinalSh03 t={t} /> : null}
+          {/* ronda 5: el 1812 en su propia etiqueta, después del sello */}
+          {parte === 2 ? <Epilogo1812 t={t} /> : null}
         </VarianteSh03.Provider>
       </VarianteR7.Provider>
       <Audio src={staticFile(VOZ[parte])} />

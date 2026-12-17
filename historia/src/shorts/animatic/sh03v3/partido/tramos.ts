@@ -34,7 +34,8 @@ export const PARTE1: readonly Tramo[] = [
 export const DURACION_PARTE1_S = 104.8;
 
 /**
- * PARTE 2 · «Las dos cuentas del corregidor» (voz 85,496 s; ronda 4 de Karma, 2026-12-17: «renderiza no ma, como lo propones»).
+ * PARTE 2 · «Las dos cuentas del corregidor» (voz 79,236 s; rondas 4 y 5 de Karma, 2026-12-17). Ronda 5: sin «se llamaba revisita» ni
+ * «la segunda era más corta»; el final es N6 y el 1812 va en su propia etiqueta, al final (`Epilogo1812.tsx`).
  * N5 (0–41,0 s) dice en orden lo que la V4e decía en sus frases 0, 5–9 y 15–19; cada frase de N5 va sobre el plano de la V4e
  * que dice lo mismo, anclado palabra por palabra (Scribe de `parte2.json` contra `v4/voz/palabras.json`):
  *   «Virreinato del Perú, fines del siglo diecisiete.» → P0, el mapa
@@ -46,8 +47,8 @@ export const DURACION_PARTE1_S = 104.8;
  *   «Esa plata tenía que subir a las cajas reales, el tesoro del rey.» → Q10–Q11 (frase 9, desde «esa plata»)
  *   «Pero el corregidor cobraba incluso a los que la ley eximía» → R9, con «exentos por ley»
  *   «y al que no podía pagar… por la fuerza.» → R12–R13 (frase 19); de ahí la V4e corre tal cual: revisita, dos cuentas, golpe
- * Salen el sillón del virrey (P3), R5 («hijos de españoles…»), la lista hablada de los exentos (R11) y la regla hasta 1812 (T5):
- * el 1812 va escrito en la etiqueta del cargo («hasta 1812», variante `pulido`). El final N3 es `FinalSh03.tsx` desde 77,032 s.
+ * Salen el sillón del virrey (P3), R5 («hijos de españoles…»), la lista hablada de los exentos (R11) y la regla hasta 1812 (T5).
+ * el final N6 es `FinalSh03.tsx` desde 69,496 s.
  */
 export const PARTE2: readonly Tramo[] = [
   { que: 'P0 · el mapa del virreinato; se sostiene hasta «En»', anclas: [[0, 0]], hasta: 3.3 },
@@ -59,7 +60,7 @@ export const PARTE2: readonly Tramo[] = [
     hasta: 34.7,
   },
   {
-    que: 'R1–R4 · la etiqueta cae en la vara en la pausa; «Desde 1678» (R2, se escribe y suma «hasta 1812»), la Corona, criollos ricos',
+    que: 'R1–R4 · la etiqueta cae en la vara en la pausa; «Desde 1678» (R2), la Corona, criollos ricos',
     anclas: [[11.45, 76.5], [12.45, 77.585], [12.8, 78.685], [14.5, 80.945], [14.86, 81.405], [16.8, 82.985], [17.28, 83.465]],
     hasta: 83.95,
   },
@@ -81,13 +82,26 @@ export const PARTE2: readonly Tramo[] = [
     hasta: 97.6,
   },
   {
-    que: 'R12 en adelante · la fuerza (el látigo toca el suelo en «fuerza»), la revisita, las dos cuentas y el golpe, quieto en el silencio',
-    anclas: [[36.6, 106.665], [39.34, 109.565], [40.56, 110.885], [41.588, 111.933]],
+    que: 'R12 en adelante · la fuerza (el látigo toca el suelo en «fuerza»), Castelfuerte y «se volvió a contar a los indios»',
+    anclas: [[36.6, 106.665], [39.34, 109.565], [40.56, 110.885], [41.588, 111.933], [49.83, 120.175]],
+    hasta: 120.6,
+  },
+  {
+    // ronda 5: sin «Ese recuento se llamaba revisita»; el rótulo «revisita · recuento de indios» (que se escribe en V4e 122,2) lo
+    // define en pantalla bajo «y la revisita descubrió el truco»; el libro se abre rápido (2,4×) y llega a «Con ayuda» en su cuadro
+    que: 'R8 · la revisita con su rótulo; el libro se abre; las dos cuentas',
+    anclas: [[50.45, 121.95], [51.9, 124.9], [52.0, 126.8], [52.98, 129.205], [63.94, 140.158]],
+    hasta: 147.5,
+  },
+  {
+    // ronda 5: sin «La segunda era más corta»: la línea punteada que compara las dos columnas pasa en el aire antes del golpe (2,8×)
+    que: 'T1–T4 · la comparación de las dos columnas, sin voz; el golpe; quieto en el silencio',
+    anclas: [[64.45, 141.0], [65.293, 143.178]],
     hasta: 147.5,
   },
 ];
-/** voz 85,496 s; «castigo.» termina en 85,38 s; cola de 3,0 s con el sello quieto y el tema que cierra (final triste, Karma) */
-export const DURACION_PARTE2_S = 88.4;
+/** voz 79,236 s; «castigo.» termina en ~79,2 s; el sello en 78,84; desde 80,1 el epílogo del 1812 (`Epilogo1812.tsx`), 4,2 s */
+export const DURACION_PARTE2_S = 84.3;
 /** «ley» de «la ley eximía» (R9): entra el rótulo «exentos por ley» */
 export const EXENTOS_P2_S = 35.32;
 

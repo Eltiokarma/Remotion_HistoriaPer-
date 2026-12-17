@@ -57,7 +57,7 @@ const PAGABAN = palabra('pagaban');
 type Rampa = { entra: number; plena: number; sale0: number; sale1: number };
 /** viento de la puna: planos de campo (el tributo, el cobro, la fila, la revisita); se retira antes de los libros de las dos cuentas */
 // ronda 4: el viento entra con la fila de tributarios («Cada indio», el primer plano de campo), no con el mapa
-const VIENTO: Rampa = { entra: palabra('Cada') - 0.8, plena: palabra('Cada') + 1.2, sale0: palabra('con', 57) - 0.9, sale1: palabra('con', 57) + 0.5 };
+const VIENTO: Rampa = { entra: palabra('Cada') - 0.8, plena: palabra('Cada') + 1.2, sale0: palabra('con', 52) - 0.9, sale1: palabra('con', 52) + 0.5 };
 /** murmullo del salón: desde el corte al plano del juicio; se retira en la última frase para que el sello caiga en aire limpio */
 const SALON: Rampa = { entra: FINAL_P2.corte, plena: FINAL_P2.corte + 0.8, sale0: FINAL_P2.sello - 1.4, sale1: FINAL_P2.sello - 0.25 };
 
