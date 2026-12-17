@@ -64,3 +64,9 @@ Lee `cotejo_v4_2026-12-16.md` (4 bloqueos) y `fe_escribano_v4_2026-12-16.md` (2 
   - las dos excepciones declaradas;
   - la cita de cierre del informe;
   - la definición de Quiroz, con 26 palabras.
+
+## Títulos (Gerson, 2026-12-17)
+
+- Parte A (1560–1749): «Ep. 1 · Parte A: El Perú en venta».
+- Parte B (1758–1821): «Ep. 1 · Parte B: La plata y el mercurio». El prólogo ya lo anuncia así, en sus líneas 339 y 397, y no se toca.
+- Queda cerrado el pendiente de los títulos.

@@ -1,5 +1,6 @@
-# EPISODIO 1 · SEGUNDA PARTE · La plata y el mercurio (1758–1821) · guion de voz v3 (silla Texto)
+# Ep. 1 · Parte B: La plata y el mercurio (1758–1821) · guion de voz v3 (silla Texto)
 
+**Título (decidido por Gerson, 17-XII-2026):** «Ep. 1 · Parte B: La plata y el mercurio». Las líneas 339 y 397 del prólogo (`001-el-hombre/guion-v2.md`), que anuncian «La plata y el mercurio», quedan como están.
 **Serie:** Historia de la corrupción en el Perú (Alfonso W. Quiroz, *Historia de la corrupción en el Perú*, IEP/IDL, 2013) · Ep. 1 · segunda parte
 **Estado:** borrador v3 del 15 de diciembre de 2026, silla Texto, a partir de `guion-p2-v2.md`, con `flujo/vueltas/V0-episodio/decision.md` §4 (E1 a E8), `cotejo_p2_v2_2026-12-15.md` y `fe_escribano_p2_v2_2026-12-15.md`. **Sin fe del Escribano sobre esta v3.** Sin voz, sin imágenes, sin música, sin render, sin créditos gastados, sin commits. No toca `guion-v7.md`, `guion-p2-v1.md` ni `guion-p2-v2.md`.
 **Skills (frase textual y sección):**
