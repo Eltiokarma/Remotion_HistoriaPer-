@@ -50,6 +50,24 @@ const ETIQUETA_VARA = palabra('Desde') + 0.23;
 /** «fuerza.» (de «con amenazas o por la fuerza»): la punta del látigo toca el suelo en el cuadro del inicio de la palabra */
 const LATIGO_SUELO = palabra('fuerza');
 
+/**
+ * RONDA 9 (Karma, 2026-12-17: «más efectos de sonido, por favor»). Cada uno cae en una acción que se ve, medida cuadro a cuadro
+ * (diferencia entre cuadros cada 2, `armado.md`), y va bajo: de acompañamiento, no de golpe. Los cortes que caen con su palabra
+ * llevan el anclaje de la palabra; las acciones dibujadas, el segundo medido con un comentario de qué se ve. Volúmenes igualados
+ * en un render sin voz ni música: pico de cada uno entre −30 y −37 dBFS (50 ms), como el látigo (−32) y el clic de la vara (−34).
+ */
+const CORONA = palabra('corona') - 0.08; // corte a la corona (14,40 s)
+const CRIOLLO = palabra('criollos') + 0.05; // corte al criollo con su cadena (16,87 s)
+const BOLSA_ATA = 18.95; // la etiqueta «en venta desde 1678» se ata a la bolsa y la bolsa se mece
+const MONEDAS = [26.65, 27.27]; // cada moneda cae en la palma abierta (sin acento: la cifra la dice la voz)
+const ARCOS = 29.95; // los arcos de «exentos por ley» salen del corregidor
+const NO_PUEDE = palabra('no', 32) + 0.1; // el tributario abre los brazos: «no podía pagar»
+const LIBRO_ABRE = 48.25; // el libro de la revisita se abre
+const TRAZOS = [49.58, 50.25]; // la línea punteada del cacique y la del cura llegan al libro
+const DIFERENCIA = palabra('diferencia') - 0.01; // la llave roja marca la diferencia entre las dos cajas (61,33 s)
+const PASOS = FINAL_P2.corte + 0.47; // el corregidor camina hasta su lugar en el salón (65,9–66,5 s)
+const ARRASTRE = FINAL_P2.juez + 0.55; // el juez jala la bolsa hacia su lado
+
 /** «pagaban» (final): la bolsa sale en arco hacia la mano del juez */
 const PAGABAN = palabra('pagaban');
 
@@ -105,6 +123,19 @@ export const SonidoParte2: React.FC = () => (
     ) : null}
 
     {/* 5. (ronda 4: el 1812 ya no se dice ni tiene regla; va escrito en la etiqueta del cargo) */}
+
+    {/* ── ronda 9: más efectos, todos sobre una acción visible ── */}
+    <Sfx nombre="higgsfield/50-destello-oro" en={CORONA} fps={FPS} volumen={0.14} dura={1.0} />
+    <Sfx nombre="higgsfield/30-cadena-oro" en={CRIOLLO} fps={FPS} volumen={0.16} />
+    <Sfx nombre="higgsfield/17-monedas-bolsa-b" en={BOLSA_ATA} fps={FPS} volumen={0.2} dura={0.8} />
+    {MONEDAS.map((s, i) => <Sfx key={i} nombre="higgsfield/17-monedas-madera-a" en={s} fps={FPS} volumen={0.12} dura={0.5} />)}
+    <Sfx nombre="higgsfield/60-soplo-cinta" en={ARCOS} fps={FPS} volumen={0.1} />
+    <Sfx nombre="higgsfield/44-roce-tela" en={NO_PUEDE} fps={FPS} volumen={0.16} dura={0.7} />
+    <Sfx nombre="higgsfield/33-hoja-b" en={LIBRO_ABRE} fps={FPS} volumen={0.2} dura={0.6} />
+    {TRAZOS.map((s, i) => <Sfx key={i} nombre="lapiz" en={s} fps={FPS} volumen={0.2} dura={0.5} />)}
+    <Sfx nombre="higgsfield/28-tachon-a" en={DIFERENCIA} fps={FPS} volumen={0.07} dura={0.5} />
+    <Sfx nombre="higgsfield/58-pasos-salon" en={PASOS} fps={FPS} volumen={0.22} dura={1.0} />
+    <Sfx nombre="higgsfield/59-bolsa-monedas" en={ARRASTRE} fps={FPS} volumen={0.2} dura={0.9} />
 
     {/* 6. el final: la bolsa y la mano del juez cruzan el aire (el `saco` de la V4e queda para cuando la mano se cierra, +0,7 s) */}
     <Sfx nombre="higgsfield/44-roce-tela" en={PAGABAN - 0.74} fps={FPS} volumen={0.09} dura={1.4} />
