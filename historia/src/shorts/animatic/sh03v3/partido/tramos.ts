@@ -34,50 +34,62 @@ export const PARTE1: readonly Tramo[] = [
 export const DURACION_PARTE1_S = 104.8;
 
 /**
- * PARTE 2 · «Las dos cuentas del corregidor» (voz 103,116 s; rondas 1 y 2 de Karma del 2026-12-16). N1 (3,80–21,06 s) no tiene imagen propia
- * en la V4e: se arma con los planos de la V4e que dicen lo mismo, cortados en sus palabras (planos cercanos con cortes duros, como sh03):
- *   «En una tierra donde el cargo de virrey se compraba» → P3, el sillón con su precio y el rótulo «virrey»
- *   «en cada provincia, un corregidor» → UN plano: el mapa con los corregimientos y cinco ciudades arriba (70 %) y el corregidor
- *     abajo (30 %), `MapaCorregidor.tsx` (ronda 2: la pausa de 1 s de la ronda 1 era un vacío)
- *   «les exigía a los indios, el pueblo conquistado, de cuatro a nueve pesos al año: el tributo para el rey» → Q5–Q8 (la V4e decía
- *     casi lo mismo: «Era lo que el rey les exigía a los indios, el pueblo vencido en la conquista: de cuatro a nueve pesos al año»)
- *   «Aunque no es de sorprender que este cargo también se comprara» → R1 de B5B6: la etiqueta cae sobre la vara en «comprara»,
- *     como caía en «vendía»; desde ahí la V4e sigue tal cual con «Desde 1678» y, sin la frase 9 (Karma: «Quitar 0.33 al 0.42»), sigue
- *     de corrido hasta R9 («El corregidor cobraba incluso…»), como en la V4e.
- * R10 (la chuspa que se amarra, «No se entiende el 48s») no se dibuja: R9 se sostiene en «es decir, a los que no tenían que pagar» con
- * el rótulo «exentos por ley» (variante `exentos`) y corta a R11 en «Eran».
- * El final (N3, «¿Y los corregidores?… sin castigo.») es un plano propio de la parte: `FinalSh03.tsx`, encima de todo desde 94,656 s.
+ * PARTE 2 · «Las dos cuentas del corregidor» (voz 85,496 s; ronda 4 de Karma, 2026-12-17: «renderiza no ma, como lo propones»).
+ * N5 (0–41,0 s) dice en orden lo que la V4e decía en sus frases 0, 5–9 y 15–19; cada frase de N5 va sobre el plano de la V4e
+ * que dice lo mismo, anclado palabra por palabra (Scribe de `parte2.json` contra `v4/voz/palabras.json`):
+ *   «Virreinato del Perú, fines del siglo diecisiete.» → P0, el mapa
+ *   «En cada provincia mandaba un corregidor.» → `MapaCorregidor.tsx` (mapa 70 % + corregidor 30 %), encima de P10–P11
+ *   «Era la autoridad del rey: hacía de juez, castigaba y podía desterrar.» → P11–P13 (frase 6), y la pausa de párrafo
+ *   «Desde 1678, la Corona vendía ese cargo, sobre todo a criollos ricos» → R1 (la etiqueta cae en la pausa), R2, R3, R4
+ *   «y el que lo compraba esperaba recuperar su plata, cobrando en su provincia.» → R6–R8 (frase 16), y la pausa de párrafo
+ *   «Cada indio varón adulto debía pagar un tributo» → Q4 (frase 7) · «de 4 a 9 pesos al año.» → Q8 (frase 8)
+ *   «Esa plata tenía que subir a las cajas reales, el tesoro del rey.» → Q10–Q11 (frase 9, desde «esa plata»)
+ *   «Pero el corregidor cobraba incluso a los que la ley eximía» → R9, con «exentos por ley»
+ *   «y al que no podía pagar… por la fuerza.» → R12–R13 (frase 19); de ahí la V4e corre tal cual: revisita, dos cuentas, golpe
+ * Salen el sillón del virrey (P3), R5 («hijos de españoles…»), la lista hablada de los exentos (R11) y la regla hasta 1812 (T5):
+ * el 1812 va escrito en la etiqueta del cargo («hasta 1812», variante `pulido`). El final N3 es `FinalSh03.tsx` desde 77,032 s.
  */
 export const PARTE2: readonly Tramo[] = [
-  { que: 'P0 · el mapa del virreinato; se sostiene en la pausa tras «1696»', anclas: [[0, 0]], hasta: 3.06 },
-  { que: 'P3 · el sillón con su precio; el rótulo «virrey» entra con «virrey»', anclas: [[3.86, 8.999], [5.3, 8.999], [6.96, 10.66]], hasta: 11.49 },
-  // 6,96–9,12: lo tapa el plano unido mapa + corregidor (`MapaCorregidor.tsx`); P10 y P11 siguen aquí debajo por sus efectos
-  { que: 'P10 · los corregimientos (debajo de MapaCorregidor)', anclas: [[6.96, 25.2]], hasta: 26.97 },
-  { que: 'P11 · el corregidor (debajo de MapaCorregidor)', anclas: [[8.4, 26.99]], hasta: 29.04 },
+  { que: 'P0 · el mapa del virreinato; se sostiene hasta «En»', anclas: [[0, 0]], hasta: 3.3 },
+  // 4,10–6,64: lo tapa MapaCorregidor; P10 y P11 siguen debajo por sus efectos
+  { que: 'P10 · los corregimientos (debajo de MapaCorregidor)', anclas: [[4.1, 25.2]], hasta: 26.97 },
   {
-    que: 'Q5–Q8 · el tributario, su cara, la fila y los 4 a 9 pesos, palabra por palabra',
-    anclas: [
-      [9.12, 40.167], [9.3, 40.347], [10.14, 41.147], [10.82, 41.827], [11.26, 42.327], [12.36, 44.067], [12.58, 44.267],
-      [13.26, 44.967], [14.16, 45.887], [14.4, 46.147], [16.84, 46.63],
-    ],
-    hasta: 46.64,
+    que: 'P11 · el corregidor y su autoridad (frase 6), palabra por palabra; se sostiene en la pausa tras «desterrar»',
+    anclas: [[5.38, 26.99], [6.64, 28.22], [8.8, 31.14], [9.46, 31.8], [10.82, 33.16]],
+    hasta: 34.7,
   },
   {
-    que: 'R1 de B5B6 · la etiqueta del cargo; luego la V4e tal cual («Desde 1678…», «provincia», R9 «El corregidor cobraba incluso…»); R9 se sostiene con «exentos por ley»',
-    anclas: [[16.86, 75.43], [19.48, 77.585], [19.94, 78.025], [20.272, 78.357]],
-    hasta: 95.27,
+    que: 'R1–R4 · la etiqueta cae en la vara en la pausa; «Desde 1678» (R2, se escribe y suma «hasta 1812»), la Corona, criollos ricos',
+    anclas: [[11.45, 76.5], [12.45, 77.585], [12.8, 78.685], [14.5, 80.945], [14.86, 81.405], [16.8, 82.985], [17.28, 83.465]],
+    hasta: 83.95,
   },
-  { que: 'R11 en adelante · los exentos, la fuerza, la revisita, las dos cuentas y el golpe (T4), quieto en el silencio y en «Y aun así»', anclas: [[40.215, 98.3]], hasta: 147.5 },
   {
-    que: 'T5 · la línea del tiempo hasta 1812, con «la venta de cargos duró hasta mil ochocientos doce»',
-    anclas: [[90.476, 147.558], [92.216, 149.238], [93.616, 150.438]],
-    hasta: 150.93,
+    que: 'R6–R8 · «y el que lo compraba esperaba recuperar su plata, cobrando en su provincia»; se sostiene en la pausa',
+    anclas: [[17.95, 86.665], [18.54, 87.085], [19.66, 88.525], [20.32, 89.205], [21.56, 90.405]],
+    hasta: 91.95,
+  },
+  { que: 'Q4 · la fila: «Cada indio varón adulto debía pagar un tributo»', anclas: [[23.0, 36.03], [23.72, 36.787], [25.3, 38.347]], hasta: 39.4 },
+  { que: 'Q8 · la mano y los 4 a 9 pesos', anclas: [[26.2, 44.067], [27.54, 45.367], [28.06, 45.887]], hasta: 46.64 },
+  {
+    que: 'Q10–Q11 · «Esa plata tenía que subir a las cajas reales, el tesoro del rey.»; se sostiene en el aire',
+    anclas: [[28.8, 48.756], [29.82, 49.847], [30.34, 50.507], [31.64, 51.747], [32.299, 52.367]],
+    hasta: 52.9,
+  },
+  {
+    que: 'R9 · «Pero el corregidor cobraba incluso a los que la ley eximía», con «exentos por ley»',
+    anclas: [[33.0, 92.005], [33.3, 92.145], [34.3, 93.125], [35.32, 94.165], [35.54, 94.345]],
+    hasta: 97.6,
+  },
+  {
+    que: 'R12 en adelante · la fuerza (el látigo toca el suelo en «fuerza»), la revisita, las dos cuentas y el golpe, quieto en el silencio',
+    anclas: [[36.6, 106.665], [39.34, 109.565], [40.56, 110.885], [41.588, 111.933]],
+    hasta: 147.5,
   },
 ];
-/** voz 103,116 s; «castigo.» termina en ~102,95 s; cola de 3,0 s con el sello quieto y el tema que cierra (final triste, Karma) */
-export const DURACION_PARTE2_S = 106.0;
-/** «es decir» (R9 sostenido): entra el rótulo «exentos por ley» */
-export const EXENTOS_P2_S = 37.25;
+/** voz 85,496 s; «castigo.» termina en 85,38 s; cola de 3,0 s con el sello quieto y el tema que cierra (final triste, Karma) */
+export const DURACION_PARTE2_S = 88.4;
+/** «ley» de «la ley eximía» (R9): entra el rótulo «exentos por ley» */
+export const EXENTOS_P2_S = 35.32;
 
 const inicio = (t: Tramo) => t.anclas[0][0];
 

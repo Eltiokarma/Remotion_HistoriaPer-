@@ -79,7 +79,10 @@ const MusicaParte1: React.FC = () => {
 };
 
 /**
- * MÚSICA DE LA PARTE 2 (segundos de la parte; palabras de `parte2.json`; rondas 1 y 2 de Karma, 2026-12-16).
+ * MÚSICA DE LA PARTE 2 (segundos de la parte; palabras de `parte2.json`). Ronda 4 (2026-12-17): la voz se rearmó (N5); el respiro
+ * presente pasa a la pausa de párrafo tras «provincia.» (22,1–23,0), el relevo a «Pero el corregidor cobraba incluso» (33,0), el
+ * golpe a 75,45 y el tema entra con N3 («¿Y los corregidores?», 77,1), que ahora sigue al silencio del golpe. Lo de abajo es la
+ * ronda 1–2, con sus segundos viejos:
  * - aprender-a-medir, bajo, desde el cuadro 0, por el gancho (N1); presente en el respiro tras «provincia» (32,9–33,9), como en la V4e.
  * - «sh03-dos-cuentas» queda alineada con la voz como en la V4e (su golpe en 58,57 s de la pista cae en el golpe de la voz, 87,71):
  *   sin la frase 9 su inicio caería en 29,14 s, dentro del respiro; entra leída desde 4,76 s de la pista, con el relevo de 3,2 s
@@ -92,14 +95,16 @@ const MusicaParte1: React.FC = () => {
  */
 const MusicaParte2: React.FC = () => {
   const fin = DURACION_PARTE2_S;
-  const golpe = 96.732 - 9.019, finVoz = 103.0, sello = FINAL_P2.sello, n2 = 89.28;
+  // golpe = fin de «corregidor.» del golpe (V4e 145,798 − 70,345); n2 = «¿Y» de N3; finVoz = fin de «castigo.»
+  const golpe = 75.453, finVoz = 85.4, sello = FINAL_P2.sello, n2 = 77.1;
   const dosCuentas0 = golpe - 58.57; // donde empezaría la pista para quedar con la voz como en la V4e
-  const relevo = 33.9;
+  const relevo = 33.0;
+  const respiro = 22.12; // pausa de párrafo tras «provincia.»: la música sube un momento
   return (
     <>
       <Pista nombre="música · aprender-a-medir" src={APRENDER} desde={0} hasta={relevo + 3.2} pista={14 / FPS}
         vol={(f) => interpolate(f, [0, 3], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })
-          * db(curva(f, [[0, BAJO], [32.9, BAJO], [33.2, PRESENTE], [33.5, PRESENTE], [33.9, BAJO]]))
+          * db(curva(f, [[0, BAJO], [respiro, BAJO], [respiro + 0.25, PRESENTE], [respiro + 0.6, PRESENTE], [respiro + 0.95, BAJO]]))
           * sale(f, relevo, relevo + 3.2)} />
       <Pista nombre="música · sh03-dos-cuentas_v1 (Suno)" src={HUECO.dosCuentas} desde={relevo} hasta={golpe} pista={relevo - dosCuentas0}
         vol={(f) => db(SUNO) * entra(f, relevo, relevo + 3.2) * sale(f, golpe - 8 / FPS, golpe)} />

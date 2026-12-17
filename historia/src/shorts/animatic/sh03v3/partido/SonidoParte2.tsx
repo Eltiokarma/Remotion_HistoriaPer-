@@ -40,29 +40,24 @@ const palabra = (texto: string, desde = 0): number => {
   return p[1];
 };
 
-/** «virrey» (de «el cargo de virrey se compraba»): el sillón se enciende y entra el rótulo */
-const VIRREY = palabra('virrey');
 /** «en» de «en cada provincia»: el pulso sale de Lima y los 85 puntos se asientan; las cinco ciudades se rotulan de a una desde +0,62 s */
-const EN_PROVINCIA = palabra('en', 6);
+const EN_PROVINCIA = palabra('en', 3);
 const CIUDADES = [0, 1, 2, 3, 4].map((i) => EN_PROVINCIA + 0.62 + i * 0.167);
 /** «un» de «un corregidor»: el panel del corregidor sube (9 cuadros) y se asienta con la palabra */
 const UN = palabra('un', EN_PROVINCIA);
-/** «comprara.»: la etiqueta toca la vara 0,46 s después de empezar la palabra (mismo cuadro que el `hoja` de la V4e, GOLPE_R1) */
-const ETIQUETA_VARA = palabra('comprara') + 0.46;
+/** ronda 4: la etiqueta toca la vara en la pausa antes de «Desde» (tramo R1: V4e 77,585 + 13 cuadros, a 3,1×) */
+const ETIQUETA_VARA = palabra('Desde') + 0.23;
 /** «fuerza.» (de «con amenazas o por la fuerza»): la punta del látigo toca el suelo en el cuadro del inicio de la palabra */
 const LATIGO_SUELO = palabra('fuerza');
-/** «cargos» (de «la venta de cargos duró hasta 1812»): la regla empieza a correr; las siete etiquetas cuelgan al pasar el marcador */
-const CARGOS = palabra('cargos', 88);
+
 /** «pagaban» (final): la bolsa sale en arco hacia la mano del juez */
 const PAGABAN = palabra('pagaban');
 
-/** instante (s) en que la etiqueta del año `a` cuelga de la regla de T5: `BT.cargos + 60·fracción^0,7` cuadros de la V4e (BT.cargos = «cargos» + 0,21 s) */
-const colgar = (a: number) => CARGOS + 0.21 + 2 * ((a - 1696) / 116) ** 0.7;
-const ETIQUETAS_REGLA = [1706, 1719, 1733, 1748, 1764, 1779, 1796].map(colgar);
 
 type Rampa = { entra: number; plena: number; sale0: number; sale1: number };
 /** viento de la puna: planos de campo (el tributo, el cobro, la fila, la revisita); se retira antes de los libros de las dos cuentas */
-const VIENTO: Rampa = { entra: UN - 0.8, plena: UN + 1.2, sale0: palabra('con', 70) - 0.9, sale1: palabra('con', 70) + 0.5 };
+// ronda 4: el viento entra con la fila de tributarios («Cada indio», el primer plano de campo), no con el mapa
+const VIENTO: Rampa = { entra: palabra('Cada') - 0.8, plena: palabra('Cada') + 1.2, sale0: palabra('con', 57) - 0.9, sale1: palabra('con', 57) + 0.5 };
 /** murmullo del salón: desde el corte al plano del juicio; se retira en la última frase para que el sello caiga en aire limpio */
 const SALON: Rampa = { entra: FINAL_P2.corte, plena: FINAL_P2.corte + 0.8, sale0: FINAL_P2.sello - 1.4, sale1: FINAL_P2.sello - 0.25 };
 
@@ -88,8 +83,7 @@ export const SonidoParte2: React.FC = () => (
     <Ambiente nombre="higgsfield/01-viento-puna" amb={VIENTO} vol={0.22} />
     <Ambiente nombre="higgsfield/14-murmullo-juicio" amb={SALON} vol={BAJO_VOZ * 1.15} />
 
-    {/* 1. el sillón se enciende con «virrey»: un destello tenue de oro (valor añadido: el cargo vale) */}
-    <Sfx nombre="higgsfield/50-destello-oro" en={VIRREY - 0.05} fps={FPS} volumen={0.1} dura={1.3} />
+    {/* 1. (ronda 4: sin el sillón del virrey, sin su destello) */}
 
     {/* 2. el mapa: los 85 puntos se asientan (un puñado de piedritas) y cada ciudad cae con su tic */}
     <Sfx nombre="higgsfield/18-piedritas-c" en={EN_PROVINCIA + 0.05} fps={FPS} volumen={0.07} dura={0.8} />
@@ -110,11 +104,7 @@ export const SonidoParte2: React.FC = () => (
       </>
     ) : null}
 
-    {/* 5. «duró hasta 1812»: siete etiquetas cuelgan de la regla, una por cada tramo de años (linealización: el sonido atraviesa
-           los 116 años); la última queda cerca del tic de la V4e al llegar el marcador */}
-    {ETIQUETAS_REGLA.map((s, i) => (
-      <Sfx key={i} nombre={i % 2 ? 'higgsfield/35-clic-madera-b' : 'higgsfield/35-clic-madera-c'} en={s} fps={FPS} volumen={0.05 + 0.004 * i} />
-    ))}
+    {/* 5. (ronda 4: el 1812 ya no se dice ni tiene regla; va escrito en la etiqueta del cargo) */}
 
     {/* 6. el final: la bolsa y la mano del juez cruzan el aire (el `saco` de la V4e queda para cuando la mano se cierra, +0,7 s) */}
     <Sfx nombre="higgsfield/44-roce-tela" en={PAGABAN - 0.74} fps={FPS} volumen={0.09} dura={1.4} />

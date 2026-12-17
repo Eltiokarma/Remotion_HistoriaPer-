@@ -6,7 +6,7 @@ import { MapaCorregimientos } from '../MapaCorregimientos';
 import { rigDe2 } from '../personajes2/elenco';
 
 /**
- * PARTE 2 · «en cada provincia, un corregidor» (6,96–9,12 s) en UN plano (ronda 2 de Karma, 2026-12-16: «entre el segundo 8 y 9,5
+ * PARTE 2 · «En cada provincia mandaba un corregidor» (4,10–6,64 s; ronda 4) en UN plano (ronda 2 de Karma, 2026-12-16: «entre el segundo 8 y 9,5
  * hay un error… hay un vacío… la imagen del corregidor y arriba los corregimientos, sería muy chévere que se unan. No importa si el
  * corregidor sale cortado… arriba que los corregimientos salgan… todos. El corregidor puede ser una proporción de 70-30»).
  *
@@ -15,16 +15,17 @@ import { rigDe2 } from '../personajes2/elenco';
  * cortado por el borde, en su panel ocre con el filo de tinta, como el plano partido del golpe.
  *
  * Tiempo: el mapa de la V4e se dibuja con su propio reloj (cuadros V3) a 1,5× desde la mitad del pulso, para que el zoom y las cinco
- * ciudades terminen antes de «un»: `fMapa = 10 + (t − 6,96) × 45`.
+ * ciudades terminen antes de «un»: `fMapa = 10 + (t − desde) × 45`.
  * | Pieza | Papel | Entra | Movimiento y peso |
  * | pulso y puntos | protagonista (en CADA provincia) | «en» (a media carrera) | como en la V4e |
  * | cámara ×1 → ×2,35 | apoyo | 7,09–7,71 | pesado |
  * | «corregimientos» | apoyo | «provincia» | rótulo |
  * | Trujillo, Cuzco, Arequipa, Puno, La Paz | protagonistas (reconocerse) | 7,58–8,25, de a una | rótulos |
- * | panel del corregidor | protagonista | «un» (8,40) | sube desde el borde, pesado, 9 cuadros |
+ * | panel del corregidor | protagonista | «un» (5,38) | sube desde el borde, pesado, 9 cuadros |
  * | «corregidor» | apoyo | «corregidor» (8,54) | rótulo |
  */
-export const MAPA_P2 = { desde: 6.96, hasta: 9.12, un: 8.4, corregidor: 8.54 } as const;
+// ronda 4 (2026-12-17): «En cada provincia mandaba un corregidor.» de N5; se va con «Era» (la autoridad: P11 de la V4e)
+export const MAPA_P2 = { desde: 4.1, provincia: 4.5, hasta: 6.64, un: 5.38, corregidor: 5.48 } as const;
 const PANEL_Y = 1344;
 const C = { x: 330, y: 1790, s: 1.6 };
 const CORR = armar('corregidor', rigDe2('corregidor', 'quieto'), {}, C);
@@ -32,7 +33,7 @@ const CORR = armar('corregidor', rigDe2('corregidor', 'quieto'), {}, C);
 export const MapaCorregidor: React.FC<{ t: number }> = ({ t }) => {
   if (t < MAPA_P2.desde || t >= MAPA_P2.hasta) return null;
   const fMapa = 10 + (t - MAPA_P2.desde) * 45;
-  const provincia = 10 + (7.36 - MAPA_P2.desde) * 45;
+  const provincia = 10 + (MAPA_P2.provincia - MAPA_P2.desde) * 45;
   const kPanel = tramo(t, MAPA_P2.un - 0.05, 9 / 30, 'pesado');
   const dy = mix(1920 - PANEL_Y + 20, 0, kPanel);
   const cab = CORR.anclas.cabeza;

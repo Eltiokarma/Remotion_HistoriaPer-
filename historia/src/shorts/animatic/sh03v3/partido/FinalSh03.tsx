@@ -31,13 +31,13 @@ import { PalmaCorregidor } from '../planos/PlanosB3B4';
  */
 export const FINAL_P2 = {
   /** corte duro al plano: inicio de la pieza N3 */
-  corte: 94.656,
-  juicio: 98.8,
-  pagaban: 100.22,
-  juez: 100.82,
-  castigo: 102.52,
+  corte: 77.032,
+  juicio: 81.176,
+  pagaban: 82.596,
+  juez: 83.196,
+  castigo: 84.896,
   /** el sello golpea en la sílaba fuerte de «castigo» */
-  sello: 102.68,
+  sello: 85.056,
 } as const;
 
 const C = { x: 360, y: 760, s: 1.55 };
