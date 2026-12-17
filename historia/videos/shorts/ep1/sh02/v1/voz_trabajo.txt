@@ -1,0 +1,39 @@
+# sh02 · El informe secreto · V1 · texto para la voz (NO generado: Karma, 17-dic, «no generes audios»)
+# Una frase por línea: id | bloque | texto. [PAUSA n] y [SILENCIO n] en segundos. Etiquetas de ElevenLabs v4 solo donde hacen falta.
+f00|ancla|Sudamérica, mediados del siglo dieciocho.
+f01|ancla|Dos marinos del rey de España, Jorge Juan y Antonio de Ulloa, escriben un informe confidencial para los ministros del rey.
+f02|ancla|Y en él señalan, con una sola frase, dónde empezaba el abuso en el Perú. [PAUSA 1.0]
+f03|quienes|¿Quiénes eran? Dos oficiales jóvenes de la Armada, la flota de guerra del rey.
+f04|quienes|Hacia mil setecientos treinta y cinco, Ulloa tenía diecinueve años y Jorge Juan, veintidós.
+f05|quienes|Los mandaron a Sudamérica con una misión de ciencia: ayudar a medir la Tierra.
+f06|quienes|Unos sabios franceses querían conocer la forma exacta del planeta, y para eso había que medir, cerca de Quito, un pedazo de su curva.
+f07|quienes|Pero la Corona les dio también otra orden, aparte: anotar cómo se gobernaban esas tierras. [PAUSA 1.0]
+f08|viaje|Durante ocho años, de mil setecientos treinta y seis a mil setecientos cuarenta y cuatro, recorrieron Quito, Lima, Panamá, Cartagena y los puertos de Chile.
+f09|viaje|En Quito chocaron con el que presidía la audiencia, el tribunal más alto de esa región: José de Araujo, que andaba metido en contrabando.
+f10|viaje|Araujo los amenazó con la cárcel.
+f11|viaje|Y por todas partes anotaron lo que veían: el contrabando, que era mercadería que entraba sin pagarle al rey, los sobornos y los abusos de los funcionarios. [PAUSA 1.0]
+f12|informe|De vuelta en España, entre mil setecientos cuarenta y ocho y mil setecientos cuarenta y nueve, por encargo del marqués de la Ensenada, el ministro principal del rey, lo escribieron todo.
+f13|informe|Era un informe confidencial, solo para los ministros del rey Fernando sexto.
+f14|abajo|Cuando el informe llega a los abusos, empieza desde abajo, por los indios.
+f15|abajo|Cada indio varón adulto pagaba un tributo al rey: de cuatro a nueve pesos al año.
+f16|abajo|Lo cobraba el corregidor, el funcionario que gobernaba cada provincia en nombre del rey.
+f17|abajo|Y el corregidor cobraba de más: también a los que la ley eximía, y por la fuerza al que no podía pagar.
+f18|abajo|Además llevaba dos cuentas: declaraba menos indios de los que cobraba, y se quedaba con la diferencia. [PAUSA 1.0]
+f19|arriba|¿Y quién lo castigaba? Al dejar el cargo, a cada uno lo juzgaba un juez del rey.
+f20|arriba|Pero el informe dice que al juez lo sobornaban, y así se salvaban del castigo. Hasta los virreyes lo hacían.
+f21|arriba|El cargo de corregidor, además, tenía precio: desde mil seiscientos setenta y ocho, la Corona lo vendía para pagar sus guerras en Europa.
+f22|arriba|Y si un puesto quedaba vacío, lo conseguía el que le llevaba regalos de valor a quien lo repartía.
+f23|arriba|¿Y quién repartía los puestos? El virrey, que gobernaba el Perú en nombre del rey de España. La autoridad más alta. [PAUSA 0.8]
+f24|golpe|Por eso, casi al final del informe, Jorge Juan y Ulloa escriben esta frase:
+f25|golpe|«Empieza el abuso del Perú desde aquellos que debieran corregirlo.» [SILENCIO 1.6]
+f26|golpe|Aquellos eran los de más arriba: el virrey, coludido, es decir, de acuerdo por debajo, con los grupos de poder de cada lugar.
+f27|golpe|Y el virrey dejaba hacer, porque así gobernaba sin que nadie se le opusiera.
+f28|golpe|Algunos virreyes cobraban por dar cargos y por dictar sentencias. Otros, dice el mismo informe, no aceptaron nada.
+f29|golpe|Por eso no bastaba con poner a unos cuantos funcionarios honrados: había que cambiar las reglas del sistema. [PAUSA 1.2]
+f30|remate|¿Y qué pasó con ese informe confidencial?
+f31|remate|No se imprimió por más de setenta años. Circulaba en copias escritas a mano, entre altos funcionarios del rey.
+f32|remate|Recién en mil ochocientos veintiséis, con el Perú ya independiente, un comerciante inglés, David Barry, lo imprimió en Londres.
+f33|remate|Le puso un título para llamar la atención: «Noticias secretas de América».
+f34|remate|Y el gobierno de España se inquietó: sospechaba que alguien había sacado el original de los archivos del rey. [PAUSA 1.0]
+f35|remate|A Ulloa, la frase lo alcanzó: años después, cuando gobernó una mina del rey en Huancavelica, se enredó en peleas amargas con ese mismo poder.
+f36|remate|Ninguno de los dos vio impreso su informe. Cuando salió, Jorge Juan llevaba más de cincuenta años muerto, y Ulloa, más de treinta. [SILENCIO 2.5]
