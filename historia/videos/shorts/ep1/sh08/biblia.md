@@ -188,3 +188,4 @@ calla 1,6 s después; el tema del canal entra en F29 y su último golpe cae en e
   (reglas 19 y 25); la pregunta final dice qué pregunta (regla 27); el final es lo que les pasó (regla 23) y el 1795 va aparte, en
   su etiqueta (regla 28).
 - 2026-12-17 · Túpac Amaru en silueta llena, sin rasgos (encargo: nada de caras inventadas de personas reales).
+- 2026-12-17 · Karma: F04 se queda «Lo ejecutaron.» (promesa que F22 paga con lugar y fecha; se descarta «Le costó la vida.»).

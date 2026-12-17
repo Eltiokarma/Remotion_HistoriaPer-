@@ -22,7 +22,7 @@ que toca esos archivos queda aquí como propuesta, para que lo fusione quien los
    como regla en `LECCIONES_SHORTS.md`.
 5. **Repetición promesa → pago (regla 19).** «Lo ejecutaron» (F04) y «el rey quitó dos» (F05) se dicen en el gancho y se
    pagan más tarde con dato nuevo (F22: dónde y cuándo; F24: cuáles). No es «decir dos veces» si la segunda trae el dato. La
-   regla 19 debería decir esta excepción, o Karma decide caso por caso (aquí queda F04 «Le costó la vida.» como alternativa).
+   regla 19 debería decir esta excepción, o se decide caso por caso (aquí Karma dejó «Lo ejecutaron.» el 2026-12-17).
 6. **Límites históricos de un mapa sin fuente: no se pintan.** Para 1780 solo costas + cartela («Virreinato del Perú ·
    1780»). Un mapa histórico de intendencias o virreinato con fuente sería pieza común para varios shorts.
 
@@ -46,6 +46,7 @@ que toca esos archivos queda aquí como propuesta, para que lo fusione quien los
   antes.
 - **[VERIFICAR]:** alcabala sobre lo repartido (tasa, C3 cuadro 28, p. 89); reparto en el Cuzco hasta 1795 (C3 pp. 85-86,
   frase cortada por la nota 96; solo va en el epílogo); mapa histórico de 1780.
-- **Decide Karma:** F04 («Lo ejecutaron.» o «Le costó la vida.»); si el dato de que curas y caciques también repartían
+- **Decidido por Karma (2026-12-17):** F04 se queda «Lo ejecutaron.».
+- **Decide Karma:** si el dato de que curas y caciques también repartían
   (C3 p. 85) entra al guion o se queda en la biblia.
 - **Escribano:** la pasada la hice yo; falta la de otro agente (el que escribe no se da fe a sí mismo).

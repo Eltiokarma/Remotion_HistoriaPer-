@@ -109,7 +109,7 @@ Una fila por dato. Si la voz lo dice dos veces, o lo dice cuando la pantalla ya 
 | Mulas (su negocio) | F02 | — (la mula aparece recién en F11, en el reparto) | Promesa: se paga en F11–F17 (regla 5) |
 | Cuatro cargas | F03 (promesa), F07 (señal), F29 (anillo) | la lista de cuatro (P04 en adelante) | **Tres veces, a propósito**: promesa, estructura y cierre del anillo (regla 9). Ninguna dice la lista: la lista la escribe la pantalla |
 | Las cuatro, por nombre | F08–F11, una vez cada una | la lista, que se escribe ítem por ítem con su palabra | Una vez cada una |
-| Ejecución | F04 (promesa: «Lo ejecutaron.») y F22 (cuándo y dónde) | ficha «Cuzco · 18 de mayo de 1781» (P25) | F04 es la promesa y F22 la paga con dato nuevo (lugar y fecha). **A decidir por Karma**: si siente repetición, F04 pasa a «Le costó la vida.» |
+| Ejecución | F04 (promesa: «Lo ejecutaron.») y F22 (cuándo y dónde) | ficha «Cuzco · 18 de mayo de 1781» (P25) | F04 es la promesa y F22 la paga con dato nuevo (lugar y fecha). **Decidido por Karma el 2026-12-17: se queda «Lo ejecutaron.»** |
 | «el rey quitó dos» / «abolió» | F05 (promesa) y F24 (cuándo y cuáles) | tachados en la lista (P06 y P27) | Igual que la ejecución: promesa → pago. F24 ya no dice «dos de las cuatro»: lo muestran los tachados (regla 26) |
 | Tributo, 4 a 9 pesos | F09 | rótulo «4 a 9 pesos al año» (P12) | Una vez |
 | Corregidor cobra el tributo | F08 | — | Una vez (F09 dice a quién se paga, no quién cobra) |
