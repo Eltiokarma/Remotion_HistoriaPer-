@@ -414,8 +414,8 @@ const C4: P = ({ t }) => {
         <Columna x={800} base={1680} alto={1260} k={kL} r={62} contorno />
       </g>
       <Rot t={t} desde={66.6} x={560} y={150} texto="más de 30 000 pesos al año" />
-      <Texto x={800} y={320} texto="según Ulloa" tam={44} k={k(t, 67.0, 0.4)} halo={OCRE} familia={fuente.mono} peso={600} />
-      <Subraya x0={665} x1={935} y={338} k={k(t, 67.4, 0.5, 'tenso')} />
+      <Texto x={780} y={380} texto="según Ulloa" tam={44} k={k(t, 67.0, 0.4)} halo={OCRE} familia={fuente.mono} peso={600} />
+      <Subraya x0={645} x1={915} y={398} k={k(t, 67.4, 0.5, 'tenso')} />
     </g>
   );
 };
@@ -486,7 +486,7 @@ const D2D3: P = ({ t }) => {
           <Columna x={540} base={1820} alto={620} k={1} r={62} />
         </g>
       </g>
-      <Rot t={t} desde={83} x={540} y={90} texto="las más altas autoridades" />
+      <Rot t={t} desde={83} x={540} y={800} texto="las más altas autoridades" />
       {palmas.map((pm, i) => {
         const q = k(t, 86.2 + i * 0.4, 1.3, 'pesado');
         const [x, y] = enArco([540, 1980], [pm[0], pm[1] - 24], q, 300);
@@ -522,7 +522,7 @@ const D5: P = ({ t }) => (
     <PAPEL x={0} y={0} width={W} height={H} fill={TINTA.luz} />
     <path d="M110 560V1110" stroke={TINTA.rojo} strokeWidth={10} />
     {CITA.map((l, i) => <Texto key={i} x={150} y={640 + i * 100} texto={l} tam={62} ancla="start" familia={fuente.libro} k={k(t, 92.3 + i * 0.3, 0.45)} />)}
-    <Texto x={960} y={1260} texto="Quiroz 2013, p. 85" tam={40} ancla="end" k={k(t, 94.2, 0.5)} familia={fuente.maquina} />
+    <Texto x={936} y={1260} texto="Quiroz 2013, p. 85" tam={40} ancla="end" k={k(t, 94.2, 0.5)} familia={fuente.maquina} />
   </g>
 );
 
@@ -571,12 +571,12 @@ const E1E2: P = ({ t }) => {
       <Persona tipo="funcionario" x={540} y={940} s={1.0} sinRostro />
       <Rot t={t} desde={102.4} x={540} y={140} {...FICHA_VEGA} />
       {kS > 0.002 ? (
-        <g transform={`translate(540 450) rotate(-8) scale(${mix(1.3, 1, kS)})`} opacity={kS}>
+        <g transform={`translate(540 560) rotate(-8) scale(${mix(1.3, 1, kS)})`} opacity={kS}>
           <rect x={-340} y={-64} width={680} height={116} fill={TINTA.luz} fillOpacity={0.6} stroke={TINTA.rojo} strokeWidth={10} rx={8} />
           <Texto x={0} y={16} texto="sin juicio registrado" tam={54} color={TINTA.rojo} familia={fuente.mono} peso={600} />
         </g>
       ) : null}
-      <Texto x={540} y={600} texto="Quiroz 2013, pp. 84-87" tam={34} k={k(t, 105.8, 0.5)} halo={OCRE} />
+      <Texto x={540} y={700} texto="Quiroz 2013, pp. 84-87" tam={34} k={k(t, 105.8, 0.5)} halo={OCRE} />
     </g>
   );
 };
@@ -622,7 +622,7 @@ const E4E5: P = ({ t }) => {
         {kX > 0.002 ? <path d={`M150 ${MESA - 40}L${mix(150, 950, kX)} ${mix(MESA - 40, MESA + 220, kX)}`} stroke={TINTA.rojo} strokeWidth={20} strokeLinecap="round" /> : null}
       </g>
       <Rot t={t} desde={115} x={540} y={140} texto="regalos al gobernador" sale={117.4} />
-      <Texto x={540} y={1720} texto="Quiroz 2013, p. 86" tam={34} k={k(t, 117.8, 0.5)} halo={tono(FONDO3.plaza, TINTA.luz, 0.2)} />
+      <Texto x={540} y={1440} texto="Quiroz 2013, p. 86" tam={34} k={k(t, 117.8, 0.5)} halo={tono(FONDO3.plaza, TINTA.luz, 0.2)} />
     </g>
   );
 };

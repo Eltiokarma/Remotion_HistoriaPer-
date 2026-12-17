@@ -94,7 +94,7 @@ export const MapaVirreinato1758: React.FC<{ t: number }> = ({ t }) => {
         </g>
       ) : null}
       <ReglaTinta t={t} entra={0.8} sale={4.6} y={250} />
-      <Ficha t={t} desde={2.0} x={W / 2} y={1660} lineas={['1758 · Virreinato del Perú']} ancho={760} sale={5.0} />
+      <Ficha t={t} desde={2.0} x={W / 2} y={1340} lineas={['1758 · Virreinato del Perú']} ancho={760} sale={5.0} />
     </g>
   );
 };

@@ -234,13 +234,29 @@ export const anclaDe = (tipo: Tipo2, pose: string, nombre: string, x: number, y:
 };
 
 /** Rótulo del estilo aprobado (`RotuloSvg`: tira clara, dato en negrita, hilo al ancla), centrado en x y que aparece en `desde`. */
+/**
+ * ÁREA SEGURA (METODO_SHORTS §3, 2026-12-17): los rótulos van dentro de x 96–936 / y 216–1500 (en 1080 × 1920). Dentro de esa
+ * área, las franjas de arriba (216–256) y de abajo (1460–1500) son de la marca de agua «Ni Medio Peso» (`KitSh01`), así que el
+ * rótulo se encierra en x 96–936 / y 264–1456. Si es más ancho que 840 px, se achica entero (los dos cuerpos a la vez); el hilo
+ * sigue llegando a su ancla.
+ */
+export const SEGURA = { x0: 96, x1: 936, y0: 264, y1: 1456 } as const;
 export const Rot: React.FC<{ t: number; desde: number; x: number; y: number; texto: string; linea2?: string; ancla?: [number, number]; sale?: number }> = ({
   t, desde, x, y, texto, linea2, ancla, sale = Infinity,
 }) => {
   const k = tramo(t, desde, 0.35, 'natural') * (1 - tramo(t, sale, 0.3));
   if (k <= 0.002) return null;
-  const { w } = medidaRotulo(texto, linea2);
-  return <g transform={`translate(0 ${(1 - k) * 14})`}><RotuloSvg x={x - w / 2} y={y} texto={texto} linea2={linea2} ancla={ancla} opacidad={k} /></g>;
+  const { w, h } = medidaRotulo(texto, linea2);
+  const s = Math.min(1, (SEGURA.x1 - SEGURA.x0) / w);
+  const x0 = clamp(x - (w * s) / 2, SEGURA.x0, SEGURA.x1 - w * s);
+  const y0 = clamp(y, SEGURA.y0, SEGURA.y1 - h * s);
+  // el ancla, en las coordenadas del rótulo sin escalar
+  const a: [number, number] | undefined = ancla ? [x0 + (ancla[0] - x0) / s, y0 + (ancla[1] - y0) / s] : undefined;
+  return (
+    <g transform={`translate(0 ${(1 - k) * 14}) translate(${x0} ${y0}) scale(${s}) translate(${-x0} ${-y0})`}>
+      <RotuloSvg x={x0} y={y0} texto={texto} linea2={linea2} ancla={a} opacidad={k} />
+    </g>
+  );
 };
 
 /** Sombra de contacto bajo lo que se apoya (del estilo pulido de sh03). */
