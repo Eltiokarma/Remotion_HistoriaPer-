@@ -20,7 +20,7 @@ const navegador = await openBrowser('chrome', { browserExecutable: process.env.R
 const composition = await selectComposition({ serveUrl, id, puppeteerInstance: navegador });
 for (const c of lista.split(',').map(Number)) {
   const output = path.join(carpeta, `c${String(c).padStart(4, '0')}.${png ? 'png' : 'jpg'}`);
-  await renderStill({ composition, serveUrl, output, frame: c, scale: escala, imageFormat: png ? 'png' : 'jpeg', jpegQuality: 90, puppeteerInstance: navegador, logLevel: 'error' });
+  await renderStill({ composition, serveUrl, output, frame: c, scale: escala, imageFormat: png ? 'png' : 'jpeg', ...(png ? {} : { jpegQuality: 90 }), puppeteerInstance: navegador, logLevel: 'error' });
   console.log(output);
 }
 await navegador.close({ silent: true });
