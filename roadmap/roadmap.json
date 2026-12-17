@@ -4640,7 +4640,7 @@
         "inicio": "2026-12-15",
         "fin": null
       },
-      "bloqueo": "Revisión de Karma de la ronda 8 de la parte 2 y sus indicaciones para la parte 1",
+      "bloqueo": "Revisión de Karma de la ronda 9 (unku de añil del cacique, cruz del cura, música de la biblioteca y 12 efectos nuevos). La parte 1 espera sus indicaciones.",
       "evidencia": [
         "historia/public/shorts/ep1/sh03/partido/",
         "historia/src/shorts/animatic/sh03v3/partido/",
@@ -4653,9 +4653,9 @@
       "tiempo": {
         "humano_min": null,
         "agente": null,
-        "render_s": 243,
+        "render_s": 254,
         "maquina": "contenedor",
-        "nota": "render de pared medido: parte 2, 300 s (15-dic), 305 s (ronda 1), 307 s (ronda 2), 299 s (ronda 3), 267 s (ronda 4) y 253 s (ronda 5, 17-dic); parte 1 sin medir Ronda 6: render de pared 255 s; 260 s (ronda 7); 243 s (ronda 8)."
+        "nota": "render de pared medido: parte 2, 300 s (15-dic), 305 s (ronda 1), 307 s (ronda 2), 299 s (ronda 3), 267 s (ronda 4) y 253 s (ronda 5, 17-dic); parte 1 sin medir Ronda 6: render de pared 255 s; 260 s (ronda 7); 243 s (ronda 8). Ronda 9: render de 254 s (más uno de 255 s antes de igualar los efectos y uno solo de audio)."
       }
     }
   ]
