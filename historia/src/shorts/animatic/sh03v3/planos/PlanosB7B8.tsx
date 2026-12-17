@@ -349,13 +349,17 @@ const RotuloCastelfuerte: React.FC<{ f: number; ancla: Pt }> = ({ f, ancla }) =>
 };
 const C6 = { x: 470, y: 930, s: 1.75, mira: 1 as const };
 const CAST6 = armar('castelfuerte', rigDe2('castelfuerte', 'quieto'), {}, C6);
+/** ronda 7 (parte 2, `pulido`): el virrey con su bastón de mando y galón de oro (lo que dice «virrey» y no solo «militar») */
+const CAST6_AT = armar('castelfuerte', rigDe2('castelfuerte', 'quieto'), { atuendo: true }, C6);
 const R6: React.FC<{ f: number }> = ({ f }) => {
-  const cab = CAST6.anclas.cabeza;
+  const { pulido } = useContext(VarianteSh03);
+  const cast = pulido ? CAST6_AT : CAST6;
+  const cab = cast.anclas.cabeza;
   return (
     <g>
       <Fondo><FondoSalon cx={C6.x + 60} piso={1720} e={1.25} /></Fondo>
       <SombraPie c={C6} op={tramo(f, PLANOS78.R6[0], 10, 'natural')} />
-      <Plana id="v3e-r6-c" fig={CAST6.fig} c={C6} k={tramo(f, PLANOS78.R6[0], 10, 'natural')} caja={[-320, 460]} />
+      <Plana id="v3e-r6-c" fig={cast.fig} c={C6} k={tramo(f, PLANOS78.R6[0], 10, 'natural')} caja={[-320, 460]} />
       <RotuloCastelfuerte f={f} ancla={{ x: cab.x + 60, y: cab.y - 150 }} />
     </g>
   );
@@ -365,7 +369,8 @@ const R7: React.FC<{ f: number }> = ({ f }) => {
   const base = rigDe2('castelfuerte', 'quieto');
   const k = tramo(f, BR.militar, 14, 'solemne');
   const rig: Rig = { ...base, cabeza: mix(base.cabeza, base.cabeza - 7, k), hombros: mix(0, -2, k), cara: { ...base.cara, cejaIn: mix(base.cara.cejaIn, base.cara.cejaIn + 2, k) } };
-  const a = armar('castelfuerte', rig, {}, C7);
+  const { pulido } = useContext(VarianteSh03);
+  const a = armar('castelfuerte', rig, { atuendo: pulido }, C7);
   const cab = a.anclas.cabeza;
   return (
     <g>

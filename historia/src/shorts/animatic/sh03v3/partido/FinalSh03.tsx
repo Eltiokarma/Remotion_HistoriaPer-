@@ -110,8 +110,8 @@ export const FinalSh03: React.FC<{ t: number }> = ({ t }) => {
   // el juez: la mano se abre a un lado con la pregunta; con «pagaban» se tiende, palma arriba
   const kPreg = tramo(t, F.pregunta, 0.4, 'natural');
   const kRecibe = tramo(t, F.pagaban - 0.2, 0.45, 'natural');
-  const rigJ = kRecibe > 0 ? entrePoses2('virrey', 'pregunta', 'cobra', kRecibe) : entrePoses2('virrey', 'quieto', 'pregunta', kPreg);
-  const juez = armar('virrey', rigJ, {}, J);
+  const rigJ = kRecibe > 0 ? entrePoses2('juez', 'pregunta', 'cobra', kRecibe) : entrePoses2('juez', 'quieto', 'pregunta', kPreg);
+  const juez = armar('juez', rigJ, { atuendo: true }, J);
   const palmaC = corr.anclas.palmaD ?? corr.anclas.cabeza, palmaJ = juez.anclas.palmaD ?? juez.anclas.cabeza;
   const kBolsa = tramo(t, F.pagaban + 0.1, 0.6, 'pesado');
   const bx = mix(palmaC.x + 10, palmaJ.x, kBolsa);

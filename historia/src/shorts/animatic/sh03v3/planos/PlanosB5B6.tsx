@@ -141,13 +141,18 @@ const R3: React.FC<{ f: number }> = ({ f }) => {
 const C_R4 = { x: 620, y: 1010, s: 2.0, mira: -1 as const };
 const OP_CRIOLLO: Opciones2 = { bolsa: { abre: 0, lleno: 1 }, rostro: { edad: 26, nariz: 3, ojos: 2, ancho: 0.94, quijada: 0.95 } };
 const CRIOLLO_R4 = armar('comerciante', rigDe2('comerciante', 'quieto'), OP_CRIOLLO, C_R4);
+/** ronda 7 (parte 2, `pulido`): el criollo RICO, con su atuendo de caballero; de cuerpo entero para que la ropilla sea corta y se
+ *  vean calzones y medias (el cuadro lo corta en la rodilla) */
+const CRIOLLO_R4_AT = armar('comerciante', rigDe2('comerciante', 'quieto'), { ...OP_CRIOLLO, entero: true, atuendo: true }, C_R4);
 const R4: React.FC<{ f: number }> = ({ f }) => {
-  const cab = CRIOLLO_R4.anclas.cabeza;
+  const { pulido } = useContext(VarianteSh03);
+  const CRIOLLO = pulido ? CRIOLLO_R4_AT : CRIOLLO_R4;
+  const cab = CRIOLLO.anclas.cabeza;
   return (
     <g>
       <Fondo><FondoPlaza portada={500} e={1.3} piso={1560} /></Fondo>
       <SombraPie c={C_R4} />
-      <Plana id="v3e-r4-cri" fig={CRIOLLO_R4.fig} c={C_R4} />
+      <Plana id="v3e-r4-cri" fig={CRIOLLO.fig} c={C_R4} />
       <Rotulo3 id="v3e-r4-r" texto="criollos ricos" x={110} y={360} ancla={{ x: cab.x - 30, y: cab.y - 150 }} k={tramo(f, BR.criollos, 8, 'ligero')} />
     </g>
   );
@@ -162,6 +167,7 @@ const C_R5 = (() => {
   return { ...c0, y: c0.y + 1780 - pies.y };
 })();
 const CRIOLLO_R5 = armar('comerciante', rigDe2('comerciante', 'quieto'), { ...OP_CRIOLLO, entero: true }, C_R5);
+const CRIOLLO_R5_AT = armar('comerciante', rigDe2('comerciante', 'quieto'), { ...OP_CRIOLLO, entero: true, atuendo: true }, C_R5);
 /**
  * Karma 12-12: la bandera de la nave es la de la Monarquía Hispánica en el s. XVII, la Cruz de Borgoña: aspa roja de troncos
  * nudosos sobre blanco (bandera militar y naval; fuente y cautela en `biblia.md`, Registro 2026-12-12). Ondea hacia atrás (popa,
@@ -219,6 +225,7 @@ export const Nave: React.FC<{ x: number; y: number; s: number; cabeceo: number; 
   </g>
 );
 const R5: React.FC<{ f: number }> = ({ f }) => {
+  const { pulido } = useContext(VarianteSh03);
   const t = f / FPS;
   // en «españoles» la nave llega por el mar con su estela punteada; en «nacidos» el criollo ya está en la orilla, en tierra
   const kN = tramo(f, BR.espanoles - 4, 30, 'pesado');
@@ -238,7 +245,7 @@ const R5: React.FC<{ f: number }> = ({ f }) => {
       <line x1={xN + 170} y1={MAR_Y + 262} x2={1120} y2={MAR_Y + 262} stroke={TINTA.tinta} strokeWidth={6} strokeDasharray="2 22" strokeLinecap="round" />
       <Nave x={xN} y={MAR_Y + 250} s={1.3} cabeceo={cabeceo} ola={5 * Math.sin(t * 3.1)} />
       <SombraPie c={C_R5} op={tramo(f, BR.nacidos - 2, 12, 'natural')} />
-      <Plana id="v3e-r5-cri" fig={CRIOLLO_R5.fig} c={C_R5} k={tramo(f, BR.nacidos - 2, 12, 'natural')} caja={[-300, 700]} />
+      <Plana id="v3e-r5-cri" fig={(pulido ? CRIOLLO_R5_AT : CRIOLLO_R5).fig} c={C_R5} k={tramo(f, BR.nacidos - 2, 12, 'natural')} caja={[-300, 700]} />
     </g>
   );
 };

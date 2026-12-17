@@ -17,7 +17,7 @@ import { figura2, rigDe2, type Opciones2, type Tipo2 } from './elenco';
 /** Fondos: el OCRE DEL CANAL (paleta de los episodios, `escenas.json`) y el papel de la serie. */
 export const FONDO2 = { papel: TINTA.papel, ocre: '#C2A878' } as const;
 /** El ocre de acento de la figura es el mismo del fondo (el ribete del chullo): lo separa el contorno. */
-export const COLOR2: Record<Valor, string> = { tinta: TINTA.tinta, luz: TINTA.luz, ocre: FONDO2.ocre, cuero: TINTA.tinta, tejido: TINTA.luz, tela: TINTA.luz, plata: TINTA.luz };
+export const COLOR2: Record<Valor, string> = { tinta: TINTA.tinta, luz: TINTA.luz, ocre: FONDO2.ocre, cuero: TINTA.tinta, tejido: TINTA.luz, tela: TINTA.luz, plata: TINTA.luz, oro: FONDO2.ocre };
 /**
  * Ronda 2 (`pulido`, Karma: «el látigo y la chuspa parecen una extensión de la mano»): color propio de los OBJETOS, desaturado, de
  * papel y tinta. Contrastes WCAG medidos (parte gráfica ≥ 3:1 contra lo que tocan; el contorno de tinta cierra el resto contra el ocre):
@@ -25,8 +25,10 @@ export const COLOR2: Record<Valor, string> = { tinta: TINTA.tinta, luz: TINTA.lu
  * tejido #3F6A72 (chuspa; azul pizarra, el complementario frío del ocre) 4,95 contra la luz y 2,61 contra el ocre;
  * tela #5F7A52 (bolsa de monedas; verde musgo) 3,96 contra la luz; plata #7A8A94 (monedas, pomo) 4,35 contra la tinta, 2,96 contra la luz.
  * Ninguno se acerca al rojo del canal (#B3261E: 1,3 como máximo en luminancia, y otro matiz). Sin la bandera, `VALOR_BASE`.
+ * Ronda 7 (Karma: «criollos ricos, jueces, virreyes, hay que mejorar el atuendo»): oro #A8822E (galones, cadena, pomo del bastón
+ * de mando), solo en el `atuendo`; va siempre con contorno de tinta o sobre tinta (4,5:1), nunca suelto sobre el fondo ocre.
  */
-export const COLOR_OBJETO: Record<'cuero' | 'tejido' | 'tela' | 'plata', string> = { cuero: '#8E6A46', tejido: '#3F6A72', tela: '#5F7A52', plata: '#7A8A94' };
+export const COLOR_OBJETO: Record<'cuero' | 'tejido' | 'tela' | 'plata' | 'oro', string> = { cuero: '#8E6A46', tejido: '#3F6A72', tela: '#5F7A52', plata: '#7A8A94', oro: '#A8822E' };
 const colorDe = (v: Valor, pulido: boolean): string => (pulido && v in COLOR_OBJETO ? COLOR_OBJETO[v as keyof typeof COLOR_OBJETO] : COLOR2[VALOR_BASE[v]]);
 
 const PiezaSvg: React.FC<{ p: Pieza; silueta?: boolean; pulido: boolean }> = ({ p, silueta, pulido }) => {

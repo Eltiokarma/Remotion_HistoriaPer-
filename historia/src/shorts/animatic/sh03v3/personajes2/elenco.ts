@@ -16,7 +16,7 @@ import { azar } from '../../../../direction/azar';
 
 export type Tipo2 =
   | 'comerciante' | 'corregidor' | 'funcionario' | 'castelfuerte' | 'cura'
-  | 'tributario' | 'muchacho' | 'anciano' | 'muleta' | 'cacique' | 'virrey';
+  | 'tributario' | 'muchacho' | 'anciano' | 'muleta' | 'cacique' | 'virrey' | 'juez';
 
 export type Opciones2 = {
   /** la bolsa del comerciante o la talega del funcionario. `abre`: 0 cerrada → 1 abierta con monedas; 'modo' = la sigue al rig */
@@ -38,6 +38,10 @@ export type Opciones2 = {
   yacolla?: 'listas' | 'franja';
   /** mechones de pelo negro que asoman bajo el chullo */
   peloBajo?: boolean;
+  /** ronda 7 (Karma, 2026-12-17: «criollos ricos, jueces, virreyes, hay que mejorar el atuendo»): las señas de rango y oficio.
+   *  Comerciante → criollo rico (chambergo con pluma, galón y cadena de oro, espada de caballero); castelfuerte → bastón de mando y
+   *  galón de oro; juez → anteojos. Solo la pone la parte 2 (`pulido`); sin ella, la figura aprobada de V4e y de la parte 1 */
+  atuendo?: boolean;
 };
 
 type Cuello = 'golilla' | 'corbatin' | 'alzacuello' | 'ninguno';
@@ -70,6 +74,10 @@ export const CONF: Record<Tipo2, Conf> = {
    *  cobra), con peluca larga y golilla de fines del XVII y la cabeza descubierta (el sombrero es del corregidor), sin capa ni vara:
    *  las manos quedan libres para repartir y recibir. Convención de retrato de autoridad, sin un retrato que copiar [VERIFICAR] */
   virrey: { cuerpo: 'tinta', ancho: 1.04, manga: 'tinta', desnudo: false, pelo: 'peluca', sombrero: 'ninguno', cuello: 'golilla', botones: 'pocos', bigote: true, hem: 520, vuelo: 10, pierna: 'tinta', pie: 'zapato', vista: 'tres' },
+  /** ronda 7: el juez del juicio de residencia (un oidor de la Audiencia). La GARNACHA que la cédula de 1581 mandó llevar a oidores,
+   *  alcaldes y fiscales: ropa talar negra, abierta adelante, con mangas anchas (certeza alta); golilla (alta, la del traje de
+   *  golilla de fines del XVII); canas y arrugas (decisión: mayor que el corregidor); anteojos con `atuendo` (decisión, certeza media) */
+  juez: { cuerpo: 'tinta', ancho: 1.1, manga: 'tinta', desnudo: false, pelo: 'canas', sombrero: 'ninguno', cuello: 'golilla', botones: 'ninguno', arrugas: true, bigote: true, hem: 566, vuelo: 18, pierna: 'tinta', pie: 'zapato', vista: 'tres' },
 };
 
 /* ───────────────────────── objetos en la mano ───────────────────────── */
@@ -191,7 +199,14 @@ export const figura2 = (tipo: Tipo2, r: Rig, o: Opciones2 = {}): Figura2 => {
     const formas: Seg[][] = [];
     if (partes !== 'abajo') formas.push(cap(b.S, d ? 21 : 27, b.E, d ? 18 : 23));
     if (partes !== 'arriba') formas.push(cap(b.E, d ? 18 : 23, b.W, d ? 14 : 18));
-    out.push({ nombre: `brazo${lado}-${partes}`, valor: v, formas });
+    if (tipo === 'juez' && partes !== 'arriba') {
+      // la manga ancha de la garnacha: se abre en campana hacia la muñeca y cuelga un poco; filete de luz en la boca
+      const dir = ang(b.E, b.W);
+      const boca = pol(b.W, -14, dir);
+      formas.push(forma([pol(b.E, 24, dir + 90), pol(boca, 40, dir + 90), suma(pol(boca, 40, dir - 90), [0, 26]), pol(b.E, 24, dir - 90)]));
+      out.push({ nombre: `brazo${lado}-${partes}`, valor: v, formas,
+        lineas: [linea([pol(boca, 36, dir + 90), suma(pol(boca, 36, dir - 90), [0, 22])], { color: 'luz', ancho: 1.1 })] });
+    } else out.push({ nombre: `brazo${lado}-${partes}`, valor: v, formas });
     if (!d && partes !== 'arriba') {
       // puño de la camisa: separa la manga de la mano (claro sobre manga oscura, tinta sobre manga clara)
       const dir = ang(b.E, b.W);
@@ -262,7 +277,31 @@ export const figura2 = (tipo: Tipo2, r: Rig, o: Opciones2 = {}): Figura2 => {
     ropa.lineas!.push({ segs: forma([esq([-26, 6]), esq([26, 6]), [30, 160], esq([34, Math.min(hem, 880) - 2]), esq([-34, Math.min(hem, 880) - 2]), [-30, 160]]), cerrado: true, lleno: 'luz', ancho: 0 });
     ropa.lineas!.push(...[40, 76, 112, 148, 184, 220].map((y) => punto([0, y], 3.6, 'tinta')));
   }
+  const at = !!o.atuendo;
+  if (tipo === 'juez') {
+    // la garnacha abierta adelante: los dos delanteros se leen por un filete de luz; debajo, la sotanilla del mismo negro
+    ropa.lineas!.push(linea([[-26, 8], [-30, 160], [-36, Math.min(hem, 880)]], { color: 'luz', ancho: 0.9 }), linea([[26, 8], [30, 160], [36, Math.min(hem, 880)]], { color: 'luz', ancho: 0.9 }));
+  }
+  if (at && tipo === 'castelfuerte') {
+    // galón de oro en los delanteros de la casaca (el filete de luz pasa a ser galón)
+    ropa.lineas!.push(linea([[-30, 8], [-34, 160], [-40, Math.min(hem, 880)]], { color: 'oro', ancho: 2.6 }), linea([[30, 8], [34, 160], [40, Math.min(hem, 880)]], { color: 'oro', ancho: 2.6 }));
+  }
+  if (at && tipo === 'comerciante') {
+    // ropilla corta de caballero: galón de oro en el ruedo y a los lados de la botonadura
+    const y = Math.min(hem, 880) - 14;
+    ropa.lineas!.push(linea([[-92 * c.ancho - c.vuelo, y], [0, y + 3], [92 * c.ancho + c.vuelo, y]], { color: 'oro', ancho: 3 }));
+    ropa.lineas!.push(linea([[-14, 24], [-14, y - 4]], { color: 'oro', ancho: 2.2 }), linea([[24, 24], [24, y - 4]], { color: 'oro', ancho: 2.2 }));
+  }
   cuerpo.push(ropa);
+  if (at && tipo === 'comerciante') {
+    // la espada de caballero al cinto (cadera de atrás): vaina hacia atrás y abajo, guarda de taza y pomo
+    const G: P = [-74, 318], fin: P = [-150, 620];
+    cuerpo.push({ nombre: 'vaina', valor: 'tinta', formas: [cap(G, 8, fin, 6.5)], halo: true });
+    cuerpo.push({ nombre: 'contera', valor: 'oro', formas: [cap(lerpP(G, fin, 0.92), 7.6, fin, 7)] });
+    cuerpo.push({ nombre: 'puño-espada', valor: 'tinta', formas: [cap(G, 5, [-58, 262], 5)], halo: true });
+    cuerpo.push({ nombre: 'guarda', valor: 'oro', formas: [conExtremos(elipse([-72, 312], 20, 11, -20)), cap([-96, 300], 4.5, [-48, 324], 4.5)] });
+    cuerpo.push({ nombre: 'pomo-espada', valor: 'oro', formas: [conExtremos(circulo([-57, 258], 8))] });
+  }
   if (c.capa) {
     // capa: masa sobre los hombros que cae a los lados; borde abierto en luz. Más angosta que en la prueba (±112, antes ±130)
     const ch = entero ? hem + 6 : 900;
@@ -324,6 +363,13 @@ export const figura2 = (tipo: Tipo2, r: Rig, o: Opciones2 = {}): Figura2 => {
     cuerpo.push({ nombre: 'corbatin', valor: 'luz', formas: [forma([[-30, -12], [0, -16], [30, -12], esq([28, 4]), [0, 8], esq([-28, 4])]), forma([[-9, 2], [9, 2], [12, 34], [0, 44], [-12, 34]])],
       lineas: [linea([[-4, 14], [-6, 32]], { ancho: 0.6 }), linea([[5, 14], [6, 32]], { ancho: 0.6 })] });
   } else if (c.cuello === 'alzacuello') cuerpo.push({ nombre: 'alzacuello', valor: 'luz', formas: [forma([[-30, -10], [0, -14], [30, -10], esq([30, 2]), [0, 5], esq([-30, 2])])] });
+  if (at && tipo === 'comerciante') {
+    // cadena de oro sobre el pecho, de hombro a hombro y alta (que la mano con la bolsa no la tape), con una venera: la riqueza a
+    // la vista. Una cuerda de oro con su filete de tinta, no cuentas sueltas (sueltas se leían como botones)
+    const cad: P[] = Array.from({ length: 9 }, (_, i) => { const u = i / 8; return [-54 + 112 * u, 6 + 62 * (1 - (2 * u - 1) ** 2)] as P; });
+    cuerpo.push({ nombre: 'cadena', valor: 'oro', formas: [], lineas: [linea(cad, { color: 'tinta', ancho: 4.4 }), linea(cad, { color: 'oro', ancho: 2.4 })] });
+    cuerpo.push({ nombre: 'venera', valor: 'oro', formas: [conExtremos(elipse([2, 84], 13, 15))], lineas: [linea([[2, 74], [2, 94]], { ancho: 0.9 }), linea([[-8, 84], [12, 84]], { ancho: 0.9 })] });
+  }
 
   // ── cabeza
   const cabeza: Pieza[] = [];
@@ -351,8 +397,26 @@ export const figura2 = (tipo: Tipo2, r: Rig, o: Opciones2 = {}): Figura2 => {
         : [[[-12, -26], [16, -32], [12, -22], [0, -16], [-10, -8]], [[30, -32], [52, -28], [44, -18], [34, -20]]];
     cabeza.push({ nombre: 'pelo-bajo', valor: 'tinta', formas: mech.map((m) => forma(R(m))) });
   }
+  if (at && tipo === 'juez') {
+    // anteojos de aros redondos sobre los ojos (cara: ojos en F + [-18, -4] y F + [16, -4])
+    const F: P = suma(H0, [14, 6]);
+    cabeza.push({ nombre: 'anteojos', valor: 'luz', formas: [], lineas: [
+      { segs: conExtremos(circulo(suma(F, [-18, -3]), 12)), cerrado: true, ancho: 1.2 },
+      { segs: conExtremos(circulo(suma(F, [17, -3]), 12)), cerrado: true, ancho: 1.2 },
+      linea([suma(F, [-6, -5]), suma(F, [-1, -8]), suma(F, [5, -5])], { ancho: 1.1 }),
+      linea([suma(F, [-30, -5]), suma(F, [-44, -10])], { ancho: 1.1 }),
+    ] });
+  }
+  const somb: Sombrero = at && tipo === 'comerciante' ? 'chambergo' : c.sombrero;
   if (chu) cabeza.push(...chu.adelante);
-  else cabeza.push(...sombrero(H0, c.sombrero, vista));
+  else cabeza.push(...sombrero(H0, somb, vista));
+  if (at && tipo === 'comerciante') {
+    // la pluma del chambergo, que cae hacia atrás: el sombrero de caballero, no la copa alta del comerciante
+    const R = desde(H0);
+    cabeza.push({ nombre: 'pluma', valor: 'luz', formas: [forma(R([[34, -74], [10, -98], [-30, -110], [-70, -100], [-96, -72], [-92, -54], [-74, -76], [-40, -88], [-4, -82]]))],
+      lineas: [linea(R([[30, -76], [-10, -96], [-50, -98], [-86, -66]]), { ancho: 0.9 }), linea(R([[-20, -100], [-34, -90]]), { ancho: 0.7 }), linea(R([[-56, -98], [-66, -86]]), { ancho: 0.7 })] });
+    cabeza.push({ nombre: 'toquilla', valor: 'oro', formas: [forma(R([[-46, -50], [-44, -60], [48, -62], [50, -50]]))] });
+  }
   cuerpo.push(...enCab(cabeza));
   anclas.cabeza = giroCab(H0);
 
@@ -416,7 +480,22 @@ export const figura2 = (tipo: Tipo2, r: Rig, o: Opciones2 = {}): Figura2 => {
     ad.push(...mI.sin);
     ad.push({ nombre: 'pomo-espada', valor: 'luz', formas: [conExtremos(circulo(pomo, 9))] });
     ad.push(...mI.pulgar);
-    ad.push(...brazo('D', bD), ...todo(manoDe('D', bD, r.D)));
+    if (at) {
+      // el bastón de mando del virrey (capitán general): corto, oscuro, con puño de oro, en la mano de adelante
+      // el antebrazo se dobla hacia adelante a la altura de la cintura: el bastón se sostiene, no cuelga
+      const bD2 = brazoFK(SD, { ...r.D, hombro: 84, codo: -34, mano: 0, tipo: 'agarra', escorzo: 0.8 });
+      const mD = manoDe('D', bD2, { ...r.D, mano: 0, tipo: 'agarra' });
+      const F2 = anclas.puñoD;
+      // de punta hacia arriba (como cetro, no colgando como una segunda espada), el puño de oro arriba
+      const G2 = 10;
+      const arriba = girar(suma(F2, [0, -170]), F2, G2), abajo = girar(suma(F2, [0, 46]), F2, G2);
+      ad.push(...brazo('D', bD2), ...mD.sin);
+      ad.push({ nombre: 'baston', valor: 'tinta', formas: [cap(arriba, 7, abajo, 6)], halo: true });
+      ad.push({ nombre: 'baston-pomo', valor: 'oro', formas: [conExtremos(elipse(girar(suma(F2, [0, -182]), F2, G2), 13, 15, G2))] });
+      ad.push({ nombre: 'baston-contera', valor: 'oro', formas: [cap(girar(suma(F2, [0, 30]), F2, G2), 7.4, abajo, 6.6)] });
+      ad.push(...mD.pulgar);
+      anclas.baston = arriba;
+    } else ad.push(...brazo('D', bD), ...todo(manoDe('D', bD, r.D)));
   } else if (tipo === 'cura') {
     ad.push(...brazo('I', bI), ...brazo('D', bD));
     const mI = manoDe('I', bI, r.I), mD = manoDe('D', bD, r.D);
@@ -603,6 +682,8 @@ export const POSES2: Record<Tipo2, Record<string, Rig>> = {
     cobra: { hombros: 0, cabeza: 8, baja: 2, D: br(60, -40, 26, 'abierta', 0.6), I: br(100, 86, 0, 'relajada'),
       cara: { ...CARA0, parpado: 0.4, cejaIn: 4, cejaEx: -4, boca: 2, torcida: 3 } },
   },
+  /** el juez del juicio de residencia: las mismas poses que el virrey (quieto, pregunta, cobra), que actuaba ese papel en la ronda 6 */
+  get juez() { return POSES2.virrey; },
   anciano: {
     quieto: { ...QUIETO_ANDINO({ cejaIn: -3, cejaEx: 3, boca: -3, ojeras: 0.6, parpado: 0.25 }), inclina: 6, baja: 6, I: br(104, 96, 0, 'agarra', 0.85) },
   },
