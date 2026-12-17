@@ -88,7 +88,7 @@ cobraba el juez**, tampoco.
 | f03 | 19 y 22 años hacia 1735; medir un arco del meridiano cerca de Quito | pp. 63-64 (la V0 decía p. 63) | [Q] |
 | f04 | Instrucciones separadas: informar del gobierno y de los habitantes | p. 64 y n. 7 | [Q] |
 | f05 | Lima, Quito, Cartagena, Panamá, puertos de Chile; 1736–1744; contrabando y cohecho | pp. 60, 65 | [Q] |
-| f06 | 1748–1749, por instrucciones de Ensenada, primer secretario de Estado; uso confidencial de los ministros de Fernando VI | p. 60 | [Q]; «ya de vuelta en España» [INF]: Juan volvió en 1744 y Ulloa en 1746 (pp. 65-66); el libro no dice dónde se escribió |
+| f06 | 1748–1749, por instrucciones de Ensenada, primer secretario de Estado; uso confidencial de los ministros de Fernando VI | p. 60 | [Q]. «Ya de vuelta en España» salió de la voz: el libro no dice dónde se escribió (Juan volvió en 1744 y Ulloa en 1746, pp. 65-66) |
 | f07 | «comenzando desde los niveles inferiores» | p. 67 | [Q] |
 | f08 | Varones adultos, 4 a 9 pesos al año | p. 67 | [Q] |
 | f09 | El corregidor cobraba el tributo; «gobernaba cada provincia en nombre del rey» | p. 67; definición aprobada en sh03 (p. 76) | [Q]+[DEF] |
@@ -134,8 +134,7 @@ cobraba el juez**, tampoco.
 2. **Licencia del retrato de Ulloa:** el JPG de R2 trae en su EXIF «© PEPE MORON. TODOS LOS DERECHOS RESERVADOS». La pintura (h. 1856)
    es de dominio público y Commons la publica como PD-Art, pero en España la «mera fotografía» tiene 25 años de protección (LPI
    art. 128). Hasta resolverlo, el animatic lo usa (revisión interna) y el final necesita otra reproducción o la confirmación.
-3. **«Ya de vuelta en España»** (f06): [INF] de pp. 65-66. Si el Escribano no la da por buena, sale «ya de vuelta en España» y la
-   frase empieza en «Por encargo…» (−1,2 s).
+3. ~~«Ya de vuelta en España» (f06)~~: resuelto sacándolo de la voz en la V1b (el libro no dice dónde se escribió).
 
 ## 7. Enseñar
 

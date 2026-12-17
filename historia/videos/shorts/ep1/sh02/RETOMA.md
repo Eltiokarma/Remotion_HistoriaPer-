@@ -16,7 +16,7 @@ Rama `claude/hopeful-pasteur-v6paqi`, hecha desde `claude/project-thread-5qo468`
 ## Falta
 
 1. **Karma:** aprobar la tarjeta y el texto (regla 17) y autorizar la voz.
-2. **Escribano:** norma y ritmo del guion V1b; dar por buena o no «Ya de vuelta en España» (ya salió de la voz) y la resta de f27.
+2. **Escribano:** norma y ritmo del guion V1b; dar por buena la resta de f27 (más de 50 y más de 30 años) y la paráfrasis de f19 («de acuerdo por lo bajo» por «colusión»).
 3. **[VERIFICAR]:** Nueva Granada desde 1739 (solo decide qué no se pinta); **licencia de la foto del retrato de Ulloa** (EXIF
    «© Pepe Morón»).
 4. **Voz** (cuando Karma diga): una toma por tramo, whisper → reemplazar `v1b/mapa_tiempos.json` con el mismo formato; el animatic
