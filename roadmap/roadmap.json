@@ -1,6 +1,6 @@
 {
   "titulo": "Roadmap del laboratorio y la base de producción",
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-17",
   "notas": [
     "Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.",
     "Tiempo humano y tokens: null = desconocido (no medido). No se estiman.",
@@ -4463,6 +4463,32 @@
         "maquina": null
       },
       "nota": "Todas las secciones del índice impreso se encontraron como título en el texto. 153 recuadros, mapas e ilustraciones catalogados; 5 caen en páginas que el OCR no leyó. El índice temático es una búsqueda de palabras, no una lectura; 79 de 82 temas aparecen en el libro. 4.819 enlaces comprobados, ninguno roto."
+    },
+    {
+      "id": "f0-logo-ni-medio-peso-v2",
+      "fase": "f0",
+      "titulo": "Logo del canal «Ni Medio Peso», versión 2 (luz, relieve, textura y atmósfera)",
+      "entregable": "marca/logo/: generador en SVG (generar.mjs), logo completo e ícono en SVG, PNG transparentes (logo, ícono 512 y 48 px) y hojas de revisión.",
+      "estado": "en_curso",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-17",
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "marca/logo/README.md",
+        "marca/logo/revision/hoja-jerarquia.png",
+        "marca/logo/revision/hoja-icono.png"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "nota": "Seis rondas de corrección mirando el render. Falta la revisión de Gerson: decidir la franja del oeste de Brasil que queda visible y si hace falta una variante del texto para fondos oscuros. Sin subir a R2 hasta que lo autorice."
     }
   ]
 }
