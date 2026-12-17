@@ -71,39 +71,36 @@ export const PARTE2: readonly Tramo[] = [
   },
   { que: 'Q4 · la fila: «Cada indio varón adulto debía pagar un tributo»', anclas: [[23.0, 36.03], [23.72, 36.787], [25.3, 38.347]], hasta: 39.4 },
   { que: 'Q8 · la mano y los 4 a 9 pesos', anclas: [[26.2, 44.067], [27.54, 45.367], [28.06, 45.887]], hasta: 46.64 },
-  {
-    que: 'Q10–Q11 · «Esa plata tenía que subir a las cajas reales, el tesoro del rey.»; se sostiene en el aire',
-    anclas: [[28.8, 48.756], [29.82, 49.847], [30.34, 50.507], [31.64, 51.747], [32.299, 52.367]],
-    hasta: 52.9,
-  },
+  // ronda 6 (Karma, 2026-12-17): fuera Q10–Q11 («Esa plata tenía que subir a las cajas reales, el tesoro del rey»); Q8 se
+  // sostiene en la pausa tras «año.» y R9 entra con «Pero»
   {
     que: 'R9 · «Pero el corregidor cobraba incluso a los que la ley eximía», con «exentos por ley»',
-    anclas: [[33.0, 92.005], [33.3, 92.145], [34.3, 93.125], [35.32, 94.165], [35.54, 94.345]],
+    anclas: [[28.91, 92.005], [29.21, 92.145], [30.21, 93.125], [31.23, 94.165], [31.45, 94.345]],
     hasta: 97.6,
   },
   {
     que: 'R12 en adelante · la fuerza (el látigo toca el suelo en «fuerza»), Castelfuerte y «se volvió a contar a los indios»',
-    anclas: [[36.6, 106.665], [39.34, 109.565], [40.56, 110.885], [41.588, 111.933], [49.83, 120.175]],
+    anclas: [[32.51, 106.665], [35.25, 109.565], [36.47, 110.885], [37.498, 111.933], [45.74, 120.175]],
     hasta: 120.6,
   },
   {
     // ronda 5: sin «Ese recuento se llamaba revisita»; el rótulo «revisita · recuento de indios» (que se escribe en V4e 122,2) lo
     // define en pantalla bajo «y la revisita descubrió el truco»; el libro se abre rápido (2,4×) y llega a «Con ayuda» en su cuadro
     que: 'R8 · la revisita con su rótulo; el libro se abre; las dos cuentas',
-    anclas: [[50.45, 121.95], [51.9, 124.9], [52.0, 126.8], [52.98, 129.205], [63.94, 140.158]],
+    anclas: [[46.36, 121.95], [47.81, 124.9], [47.91, 126.8], [48.89, 129.205], [59.85, 140.158]],
     hasta: 147.5,
   },
   {
     // ronda 5: sin «La segunda era más corta»: la línea punteada que compara las dos columnas pasa en el aire antes del golpe (2,8×)
     que: 'T1–T4 · la comparación de las dos columnas, sin voz; el golpe; quieto en el silencio',
-    anclas: [[64.45, 141.0], [65.293, 143.178]],
+    anclas: [[60.36, 141.0], [61.203, 143.178]],
     hasta: 147.5,
   },
 ];
-/** voz 79,236 s; «castigo.» termina en ~79,2 s; el sello en 78,84; desde 80,1 el epílogo del 1812 (`Epilogo1812.tsx`), 4,2 s */
-export const DURACION_PARTE2_S = 84.3;
+/** voz 75,146 s (ronda 6); «castigo.» termina en ~75,0 s; el sello en 74,75; desde 76,05 el epílogo del 1812 (`Epilogo1812.tsx`), 4,2 s */
+export const DURACION_PARTE2_S = 80.21;
 /** «ley» de «la ley eximía» (R9): entra el rótulo «exentos por ley» */
-export const EXENTOS_P2_S = 35.32;
+export const EXENTOS_P2_S = 31.24;
 
 const inicio = (t: Tramo) => t.anclas[0][0];
 

@@ -98,9 +98,10 @@ const MusicaParte2: React.FC = () => {
   const fin = DURACION_PARTE2_S;
   // golpe = fin de «corregidor.» del golpe (V4e 145,798 − 70,345); n2 = «¿Y» de N3; finVoz = fin de «castigo.»
   // ronda 5: golpe = V4e 145,798 − 77,885; n2 = «¿Y» de N6 (69,56); finVoz = fin de «castigo.»
-  const golpe = 67.913, finVoz = 79.2, sello = FINAL_P2.sello, n2 = 69.55;
+  // ronda 6: todo lo que sigue a «Pero» corre 4,09 s antes (sin «Esa plata… el tesoro del rey»)
+  const golpe = 63.823, finVoz = 75.11, sello = FINAL_P2.sello, n2 = 65.46;
   const dosCuentas0 = golpe - 58.57; // donde empezaría la pista para quedar con la voz como en la V4e
-  const relevo = 33.0;
+  const relevo = 28.91;
   const respiro = 22.12; // pausa de párrafo tras «provincia.»: la música sube un momento
   return (
     <>
