@@ -1,0 +1,210 @@
+{
+ "origen": "estimado a 5.8 sílabas/s desde frases.json (sin voz)",
+ "sps": 5.8,
+ "total_s": 172.56,
+ "frases": [
+  {
+   "id": "F01",
+   "entra": 0.1,
+   "sale": 2.17,
+   "silabas": 12,
+   "palabras": 5
+  },
+  {
+   "id": "F02",
+   "entra": 2.57,
+   "sale": 10.16,
+   "silabas": 44,
+   "palabras": 22
+  },
+  {
+   "id": "F03",
+   "entra": 10.51,
+   "sale": 13.61,
+   "silabas": 18,
+   "palabras": 9
+  },
+  {
+   "id": "F04",
+   "entra": 13.96,
+   "sale": 14.99,
+   "silabas": 6,
+   "palabras": 2
+  },
+  {
+   "id": "F05",
+   "entra": 15.69,
+   "sale": 17.59,
+   "silabas": 11,
+   "palabras": 8
+  },
+  {
+   "id": "F06",
+   "entra": 18.09,
+   "sale": 20.68,
+   "silabas": 15,
+   "palabras": 9
+  },
+  {
+   "id": "F07",
+   "entra": 21.88,
+   "sale": 23.26,
+   "silabas": 8,
+   "palabras": 4
+  },
+  {
+   "id": "F08",
+   "entra": 23.56,
+   "sale": 29.24,
+   "silabas": 33,
+   "palabras": 17
+  },
+  {
+   "id": "F09",
+   "entra": 29.59,
+   "sale": 34.77,
+   "silabas": 30,
+   "palabras": 17
+  },
+  {
+   "id": "F10",
+   "entra": 35.12,
+   "sale": 37.53,
+   "silabas": 14,
+   "palabras": 8
+  },
+  {
+   "id": "F11",
+   "entra": 37.88,
+   "sale": 44.26,
+   "silabas": 37,
+   "palabras": 18
+  },
+  {
+   "id": "F12",
+   "entra": 45.26,
+   "sale": 46.81,
+   "silabas": 9,
+   "palabras": 5
+  },
+  {
+   "id": "F13",
+   "entra": 47.21,
+   "sale": 54.28,
+   "silabas": 41,
+   "palabras": 20
+  },
+  {
+   "id": "F14",
+   "entra": 54.63,
+   "sale": 60.15,
+   "silabas": 32,
+   "palabras": 18
+  },
+  {
+   "id": "F15",
+   "entra": 60.5,
+   "sale": 64.46,
+   "silabas": 23,
+   "palabras": 14
+  },
+  {
+   "id": "F16",
+   "entra": 65.46,
+   "sale": 73.22,
+   "silabas": 45,
+   "palabras": 22
+  },
+  {
+   "id": "F17",
+   "entra": 73.57,
+   "sale": 80.64,
+   "silabas": 41,
+   "palabras": 22
+  },
+  {
+   "id": "F18",
+   "entra": 80.99,
+   "sale": 86.85,
+   "silabas": 34,
+   "palabras": 17
+  },
+  {
+   "id": "F19",
+   "entra": 87.85,
+   "sale": 91.3,
+   "silabas": 20,
+   "palabras": 8
+  },
+  {
+   "id": "F20",
+   "entra": 91.65,
+   "sale": 101.48,
+   "silabas": 57,
+   "palabras": 29
+  },
+  {
+   "id": "F21",
+   "entra": 102.48,
+   "sale": 110.07,
+   "silabas": 44,
+   "palabras": 25
+  },
+  {
+   "id": "F22",
+   "entra": 110.42,
+   "sale": 116.28,
+   "silabas": 34,
+   "palabras": 18
+  },
+  {
+   "id": "F23",
+   "entra": 118.28,
+   "sale": 127.93,
+   "silabas": 56,
+   "palabras": 28
+  },
+  {
+   "id": "F24",
+   "entra": 128.28,
+   "sale": 133.11,
+   "silabas": 28,
+   "palabras": 14
+  },
+  {
+   "id": "F25",
+   "entra": 133.71,
+   "sale": 139.57,
+   "silabas": 34,
+   "palabras": 17
+  },
+  {
+   "id": "F26",
+   "entra": 139.92,
+   "sale": 141.82,
+   "silabas": 11,
+   "palabras": 6
+  },
+  {
+   "id": "F27",
+   "entra": 143.32,
+   "sale": 150.04,
+   "silabas": 39,
+   "palabras": 16
+  },
+  {
+   "id": "F28",
+   "entra": 151.64,
+   "sale": 161.3,
+   "silabas": 56,
+   "palabras": 26
+  },
+  {
+   "id": "F29",
+   "entra": 162.3,
+   "sale": 170.06,
+   "silabas": 45,
+   "palabras": 28
+  }
+ ]
+}
