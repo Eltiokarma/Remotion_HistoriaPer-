@@ -127,6 +127,12 @@ después, frase por frase, está en `ep1/sh03/v1/voz_trabajo.txt` y `ep1/sh03/v3
     hasta el remate, se lee como imagen muerta.
 31. **Si se corta la frase que define un término, el término se define en pantalla donde vuelve a sonar** («cajas reales / el
     tesoro del rey» sobre el sello del libro, en «declaraban ante las cajas reales»).
+32. **Cada personaje con poder lleva la seña de su oficio, no solo su color.** Si dos personajes comparten la masa negra
+    (corregidor, virrey, juez), lo que los separa es un objeto o una prenda de su cargo: la vara del corregidor, el bastón de mando
+    y el galón de oro del virrey, la garnacha y los anteojos del juez. Lo rico se dice con oro, pluma y espada, no con una túnica
+    larga (Karma, ronda 7: la túnica blanca del criollo «puede confundir»).
+33. **Después de cortar un tramo, escanear los cortes:** un plano de menos de 0,2 s o el mismo personaje repetido en dos planos
+    seguidos son restos del recorte (ronda 7: 4 cuadros de la chuspa en 32,4 s y 0,6 s de un primer plano repetido en 6,6 s).
 
 ## 1. Los artefactos
 

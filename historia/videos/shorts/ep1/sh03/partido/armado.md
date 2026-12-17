@@ -187,3 +187,26 @@ golpe (67,96–69,56 s) y el fundido final. 32 cortes, ninguno de menos de 0,5 s
 **Medido sobre el MP4 (540 × 960):** 80,213 s; −15,9 LUFS, LRA 4,6 LU, pico −2,3 dBFS; bajo −45 dB de 0,8 s o más: el silencio del
 golpe (63,87–65,47 s) y el fundido final. 31 cortes, ninguno de menos de 0,5 s; el primero en 6,67 s (la apertura ya no corta).
 Render: 255 s. **Nadie lo escuchó.**
+
+## Ronda 7 de Karma sobre la parte 2 (2026-12-17)
+
+| Pedido | Qué se hizo |
+|---|---|
+| Escaneo de tiempos y cuadros | Hoja de contactos a 2 cuadros/s y lista de cortes. Dos restos del recorte de la ronda 6: 4 cuadros de la mano con la chuspa (R10) en 32,40–32,53 s → R9 se sostiene hasta 95,25 (V4e); 0,6 s del mismo corregidor en primer plano con su rótulo repetido (6,64–7,27 s) → el panel del mapa sigue hasta 7,26 s y pasa directo al plano abierto. Los demás cortes (46,37, 47,03, 60,47) duran 0,67–0,9 s y quedan |
+| El corregidor queda igual | Sin cambios |
+| Mejorar la ropa del criollo rico, el juez y el virrey | Bandera nueva `atuendo` en `figura2` (solo la ponen los planos con `pulido`: V4e y la parte 1 no cambian) y color nuevo **oro** #A8822E (4,35:1 contra la tinta, 2,95 contra la luz; nunca suelto sobre el ocre, 1,55). **Criollo** (R4): chambergo con pluma en vez de la copa alta, ropilla corta con galón de oro, calzones y medias, cadena de oro con venera y espada de caballero. **Virrey Castelfuerte** (R12 en adelante): galón de oro en la casaca y bastón de mando con puño de oro, de punta hacia arriba. **Juez** (final): tipo nuevo `juez`, con garnacha (ropa talar negra, abierta, mangas anchas), golilla, canas, arrugas y anteojos |
+
+**Rasgos y certeza** (fuentes de esta ronda):
+
+| Rasgo | Fuente | Certeza |
+|---|---|---|
+| Garnacha del juez (oidor) | Cédula del 13-III-1581 que manda a oidores, alcaldes y fiscales llevar garnacha; «hombres de garnacha» = togados de la Audiencia de Lima (abogacia.es, revista *Abogados* 83, p. 68) | alta |
+| Golilla en el juez y en el criollo | El traje negro de golilla (jubón, ropilla, calzones, capa y espada) es el de fines del XVII; la moda francesa (casaca, corbata) lo va desplazando desde Carlos II | alta |
+| Bastón de mando del virrey | Retratos de virreyes (duque de Linares, Google Arts & Culture) | alta |
+| Galón de oro en la casaca de Castelfuerte | Moda de corte de los 1720; no hay un retrato suyo descrito | media |
+| Cadena con venera, pluma y espada del criollo | Ostentación de la élite criolla (Giorgi, *De la vanidad y de la ostentación*, digitum.um.es) | media (convención, no retrato) |
+| Anteojos del juez | Decisión de lectura (señal de «letrado»); había anteojos en la época | baja: decisión |
+| Oro y no carmesí | Gramática del canal: el rojo es del corrector y de la culpa | decisión |
+
+**Medido sobre el MP4 (540 × 960):** 80,213 s; −15,9 LUFS, LRA 4,6 LU, pico −2,3 dBFS; el primer corte ahora en 7,27 s. Render:
+260 s. **Nadie lo escuchó** (el audio no cambió).
