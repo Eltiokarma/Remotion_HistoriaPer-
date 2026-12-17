@@ -103,11 +103,22 @@ después, frase por frase, está en `ep1/sh03/v1/voz_trabajo.txt` y `ep1/sh03/v3
 21. **Sin casitas de relleno, tampoco de fondo.** Un pueblo, una iglesia o un camino aparecen solo si la voz habla de ese lugar.
     Si no, el fondo es el altiplano liso o un interior que sume al guion (el salón del juicio, la mesa de las cuentas).
 22. **El mapa es para reconocerse.** Cuando la voz dice «en cada provincia», se rotulan unas cinco ciudades que la gente reconoce
-    hoy, siempre una del altiplano (Puno, aunque el corregimiento se llamara Paucarcolla), con el nombre de la ciudad y una
-    pausa de 1 s o más para encontrarlas.
+    hoy, siempre una del altiplano (Puno, aunque el corregimiento se llamara Paucarcolla), con el nombre de la ciudad. Sin pausa
+    agregada para encontrarlas: la de 1 s se sintió como un vacío (Karma, ronda 2); van mientras la voz sigue. Donde se nombra
+    un solo corregimiento (el medallón «su provincia»), no Paucarcolla: otro del altiplano (Azángaro; Karma, ronda 5).
 23. **El final no es un dato: es lo que les pasó.** Un short no termina en la última cifra («duró hasta 1812»), que corta en seco:
     termina con la consecuencia para los personajes (castigo, impunidad, muerte), aunque sea triste, con su sello de la serie,
     el último golpe de la música en ese sello y 2–3 s de cola quieta.
+24. **La apertura es de esta historia.** El ancla de tiempo nombra la época del short («fines del siglo diecisiete»), no el año de
+    otro personaje que el short no presenta (1696 era el del conde, de la parte 1). Ronda 4 de la parte 2.
+25. **Un dato se dice una vez.** Si cuatro frases seguidas dicen «se compra», tres sobran: la cadena va de quién es, a por qué
+    abusa, a la regla que rompe, al abuso. Una frase de más de 25 palabras con cinco conceptos no es un gancho: es un inventario.
+26. **Lo que la imagen ya explica, la voz no lo repite.** Si el rótulo define la palabra («revisita · recuento de indios»), sobra
+    «Ese recuento se llamaba revisita»; si el libro muestra una columna más corta, sobra «La segunda era más corta».
+27. **La pregunta del final dice qué pregunta.** «¿Y los corregidores?» justo después de una frase que termina en «corregidor» suena
+    mal y no dice nada; «¿Y alguna vez castigaron a los corregidores?» abre la respuesta que viene.
+28. **Una etiqueta, un dato.** El principio y el fin de una época no van en la misma etiqueta: el fin va aparte, con otra forma
+    (invertida, más grande) y su propio momento, como epílogo con peso («se siguió vendiendo / hasta 1812», después del sello).
 
 ## 1. Los artefactos
 
