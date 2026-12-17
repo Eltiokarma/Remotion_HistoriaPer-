@@ -77,7 +77,7 @@ export const PARTE2: readonly Tramo[] = [
   {
     que: 'R9 · «Pero el corregidor cobraba incluso a los que la ley eximía», con «exentos por ley»',
     anclas: [[28.91, 92.005], [29.21, 92.145], [30.21, 93.125], [31.23, 94.165], [31.45, 94.345]],
-    hasta: 97.6,
+    hasta: 95.25,
   },
   {
     que: 'R12 en adelante · la fuerza (el látigo toca el suelo en «fuerza»), Castelfuerte y «se volvió a contar a los indios»',
