@@ -515,7 +515,9 @@ const LIB12 = { x: 540, y: 1760, s: 1.55 };
 const C12A = { x: 240, y: 840, s: 1.35, mira: 1 as const };
 const C12B = { x: 830, y: 1020, s: 1.35, mira: -1 as const };
 const CAC12 = armar('cacique', rigDe2('cacique', 'mira'), {}, C12A);
-const CURA12 = armar('cura', rigDe2('cura', 'quieto'), { libro: true }, C12B);
+const CURA12_V4 = armar('cura', rigDe2('cura', 'quieto'), { libro: true }, C12B);
+/** ronda 9: con la cruz grande en el pecho (solo la parte 2) */
+const CURA12_AT = armar('cura', rigDe2('cura', 'quieto'), { libro: true, atuendo: true }, C12B);
 const Punteada: React.FC<{ a: Pt; b: Pt; k: number }> = ({ a, b, k }) => (k <= 0.002 ? null : (
   <g>
     <line x1={a.x} y1={a.y} x2={mix(a.x, b.x, k)} y2={mix(a.y, b.y, k)} stroke={TINTA.tinta} strokeWidth={6} strokeLinecap="round" strokeDasharray="2 16" />
@@ -525,6 +527,7 @@ const Punteada: React.FC<{ a: Pt; b: Pt; k: number }> = ({ a, b, k }) => (k <= 0
 const R12: React.FC<{ f: number }> = ({ f }) => {
   const kA = tramo(f, BR.caciques, 10, 'natural');
   const kB = tramo(f, BR.curas, 10, 'natural');
+  const CURA12 = useContext(VarianteSh03).pulido ? CURA12_AT : CURA12_V4;
   const manoA = CAC12.anclas.palmaI ?? CAC12.anclas.cabeza;
   const manoB = CURA12.anclas.breviario ?? CURA12.anclas.cabeza;
   return (

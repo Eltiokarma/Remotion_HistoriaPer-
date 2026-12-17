@@ -17,7 +17,7 @@ import { figura2, rigDe2, type Opciones2, type Tipo2 } from './elenco';
 /** Fondos: el OCRE DEL CANAL (paleta de los episodios, `escenas.json`) y el papel de la serie. */
 export const FONDO2 = { papel: TINTA.papel, ocre: '#C2A878' } as const;
 /** El ocre de acento de la figura es el mismo del fondo (el ribete del chullo): lo separa el contorno. */
-export const COLOR2: Record<Valor, string> = { tinta: TINTA.tinta, luz: TINTA.luz, ocre: FONDO2.ocre, cuero: TINTA.tinta, tejido: TINTA.luz, tela: TINTA.luz, plata: TINTA.luz, oro: FONDO2.ocre };
+export const COLOR2: Record<Valor, string> = { tinta: TINTA.tinta, luz: TINTA.luz, ocre: FONDO2.ocre, cuero: TINTA.tinta, tejido: TINTA.luz, tela: TINTA.luz, plata: TINTA.luz, oro: FONDO2.ocre, unku: TINTA.luz };
 /**
  * Ronda 2 (`pulido`, Karma: «el látigo y la chuspa parecen una extensión de la mano»): color propio de los OBJETOS, desaturado, de
  * papel y tinta. Contrastes WCAG medidos (parte gráfica ≥ 3:1 contra lo que tocan; el contorno de tinta cierra el resto contra el ocre):
@@ -27,13 +27,16 @@ export const COLOR2: Record<Valor, string> = { tinta: TINTA.tinta, luz: TINTA.lu
  * Ninguno se acerca al rojo del canal (#B3261E: 1,3 como máximo en luminancia, y otro matiz). Sin la bandera, `VALOR_BASE`.
  * Ronda 7 (Karma: «criollos ricos, jueces, virreyes, hay que mejorar el atuendo»): oro #A8822E (galones, cadena, pomo del bastón
  * de mando), solo en el `atuendo`; va siempre con contorno de tinta o sobre tinta (4,5:1), nunca suelto sobre el fondo ocre.
+ * Ronda 9 (Karma: «ropa más representativa a los caciques, ponerles color a esa prenda»): unku de añil #3E5A8A (el azul del tinte
+ * andino, lejos del rojo del canal y del verde azulado de la chuspa por el matiz): 5,4 contra la luz de la piel y la banda de tocapu,
+ * 3,0 contra el fondo ocre; su hilo va en luz, como el de lo tejido.
  */
-export const COLOR_OBJETO: Record<'cuero' | 'tejido' | 'tela' | 'plata' | 'oro', string> = { cuero: '#8E6A46', tejido: '#3F6A72', tela: '#5F7A52', plata: '#7A8A94', oro: '#A8822E' };
+export const COLOR_OBJETO: Record<'cuero' | 'tejido' | 'tela' | 'plata' | 'oro' | 'unku', string> = { cuero: '#8E6A46', tejido: '#3F6A72', tela: '#5F7A52', plata: '#7A8A94', oro: '#A8822E', unku: '#3E5A8A' };
 const colorDe = (v: Valor, pulido: boolean): string => (pulido && v in COLOR_OBJETO ? COLOR_OBJETO[v as keyof typeof COLOR_OBJETO] : COLOR2[VALOR_BASE[v]]);
 
 const PiezaSvg: React.FC<{ p: Pieza; silueta?: boolean; pulido: boolean }> = ({ p, silueta, pulido }) => {
   // el hilo de lo tejido y de la tela va en luz (rayas de la chuspa, pliegues de la bolsa): sobre el color propio la tinta no se lee
-  const hilo = pulido && (p.valor === 'tejido' || p.valor === 'tela');
+  const hilo = pulido && (p.valor === 'tejido' || p.valor === 'tela' || p.valor === 'unku');
   const d = p.formas.map((f) => aD(f)).join('');
   const g = p.grosor ?? 1;
   return (

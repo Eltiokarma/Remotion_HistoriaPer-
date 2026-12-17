@@ -69,7 +69,7 @@ export const CONF: Record<Tipo2, Conf> = {
   muchacho: { cuerpo: 'luz', ancho: 0.9, manga: 'luz', desnudo: true, pelo: 'corto', sombrero: 'ninguno', cuello: 'ninguno', botones: 'ninguno', hem: 410, vuelo: 6, pierna: 'luz', pie: 'ojota', vista: 'frente' },
   anciano: { cuerpo: 'luz', ancho: 0.94, manga: 'luz', desnudo: true, pelo: 'canas', sombrero: 'ninguno', cuello: 'ninguno', botones: 'ninguno', yacolla: true, arrugas: true, hem: 410, vuelo: 8, pierna: 'luz', pie: 'ojota', vista: 'frente' },
   muleta: { cuerpo: 'luz', ancho: 0.96, manga: 'luz', desnudo: true, pelo: 'ninguno', sombrero: 'chullo', cuello: 'ninguno', botones: 'ninguno', yacolla: true, hem: 410, vuelo: 8, pierna: 'luz', pie: 'ojota', vista: 'frente' },
-  cacique: { cuerpo: 'luz', ancho: 0.98, manga: 'luz', desnudo: true, pelo: 'corto', sombrero: 'ninguno', cuello: 'ninguno', botones: 'ninguno', tocapu: true, hem: 410, vuelo: 8, pierna: 'luz', pie: 'ojota', vista: 'frente' },
+  cacique: { cuerpo: 'unku', ancho: 0.98, manga: 'luz', desnudo: true, pelo: 'corto', sombrero: 'ninguno', cuello: 'ninguno', botones: 'ninguno', tocapu: true, hem: 410, vuelo: 8, pierna: 'luz', pie: 'ojota', vista: 'frente' },
   /** sh03 V4e (2026-12-13): EL virrey en general (no Cañete, que no gobernó; no Castelfuerte, que es de 1720). En tinta (manda y
    *  cobra), con peluca larga y golilla de fines del XVII y la cabeza descubierta (el sombrero es del corregidor), sin capa ni vara:
    *  las manos quedan libres para repartir y recibir. Convención de retrato de autoridad, sin un retrato que copiar [VERIFICAR] */
@@ -262,10 +262,12 @@ export const figura2 = (tipo: Tipo2, r: Rig, o: Opciones2 = {}): Figura2 => {
   if (c.tocapu) {
     // tocapu: una banda de cuadros con diseños distintos a la altura de la cintura (rango; Guaman Poma)
     const y0 = 214, y1 = 252, n = 6, x0 = -86 * c.ancho, w = (172 * c.ancho) / n;
-    ropa.lineas!.push(linea([[x0, y0], [-x0, y0]], { ancho: 0.9 }), linea([[x0, y1], [-x0, y1]], { ancho: 0.9 }));
+    // ronda 9: la banda es tela clara propia (sobre el unku de añil los diseños en tinta no se leerían); sin la bandera, luz sobre luz
+    ropa.lineas!.push({ segs: forma([esq([x0, y0]), esq([-x0, y0]), esq([-x0, y1]), esq([x0, y1])]), cerrado: true, lleno: 'luz', ancho: 0 });
+    ropa.lineas!.push(linea([[x0, y0], [-x0, y0]], { color: 'tinta', ancho: 0.9 }), linea([[x0, y1], [-x0, y1]], { color: 'tinta', ancho: 0.9 }));
     for (let i = 0; i < n; i++) {
       const cx = x0 + w * (i + 0.5), cy = (y0 + y1) / 2;
-      if (i > 0) ropa.lineas!.push(linea([[x0 + w * i, y0], [x0 + w * i, y1]], { ancho: 0.9 }));
+      if (i > 0) ropa.lineas!.push(linea([[x0 + w * i, y0], [x0 + w * i, y1]], { color: 'tinta', ancho: 0.9 }));
       const m = i % 3;
       if (m === 0) ropa.lineas!.push({ segs: forma([esq([cx - 8, cy - 9]), esq([cx + 8, cy - 9]), esq([cx + 8, cy + 9]), esq([cx - 8, cy + 9])]), cerrado: true, lleno: 'tinta', ancho: 0 }, punto([cx, cy], 3.5, 'luz'));
       else if (m === 1) ropa.lineas!.push({ segs: forma([esq([cx, cy - 12]), esq([cx + 10, cy]), esq([cx, cy + 12]), esq([cx - 10, cy])]), cerrado: true, lleno: 'tinta', ancho: 0 });
@@ -369,6 +371,18 @@ export const figura2 = (tipo: Tipo2, r: Rig, o: Opciones2 = {}): Figura2 => {
     const cad: P[] = Array.from({ length: 9 }, (_, i) => { const u = i / 8; return [-54 + 112 * u, 6 + 62 * (1 - (2 * u - 1) ** 2)] as P; });
     cuerpo.push({ nombre: 'cadena', valor: 'oro', formas: [], lineas: [linea(cad, { color: 'tinta', ancho: 4.4 }), linea(cad, { color: 'oro', ancho: 2.4 })] });
     cuerpo.push({ nombre: 'venera', valor: 'oro', formas: [conExtremos(elipse([2, 84], 13, 15))], lineas: [linea([[2, 74], [2, 94]], { ancho: 0.9 }), linea([[-8, 84], [12, 84]], { ancho: 0.9 })] });
+  }
+
+  if (at && tipo === 'cura') {
+    // ronda 9 (Karma: «agrandar un poquito la cruz, para que se vea que es de la iglesia católica»): cruz latina en el pecho, colgada
+    // de un cordón. La del breviario no se leía a tamaño de celular. Convención de lectura: la pectoral es de obispo; un doctrinero
+    // llevaba crucifijo o rosario. Brazo largo abajo (latina, no griega) para que no se confunda con un signo más.
+    const C: P = [3, 112];
+    const cruz = (k: number, s: number) => forma([
+      esq(suma(C, [-k, -40])), esq(suma(C, [k, -40])), esq(suma(C, [k, -20])), esq(suma(C, [s, -20])), esq(suma(C, [s, -20 + 2 * k])), esq(suma(C, [k, -20 + 2 * k])),
+      esq(suma(C, [k, 50])), esq(suma(C, [-k, 50])), esq(suma(C, [-k, -20 + 2 * k])), esq(suma(C, [-s, -20 + 2 * k])), esq(suma(C, [-s, -20])), esq(suma(C, [-k, -20]))]);
+    cuerpo.push({ nombre: 'cordon-cruz', valor: 'luz', formas: [], lineas: [linea([[-24, 2], [-10, 40], suma(C, [0, -40])], { color: 'luz', ancho: 1 }), linea([[28, 2], [16, 40], suma(C, [0, -40])], { color: 'luz', ancho: 1 })] });
+    cuerpo.push({ nombre: 'cruz', valor: 'luz', formas: [cruz(7, 27)] });
   }
 
   // ── cabeza
