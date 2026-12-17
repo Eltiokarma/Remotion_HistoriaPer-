@@ -105,9 +105,8 @@ queda aquí como propuesta, para que lo aplique quien integre.
 
 ## Lo que queda para Karma
 
-- Leer `guion.md` (el texto se aprueba antes de generar la voz: regla 17) y decidir si las ~2:30 se quedan o se recorta alguna
-  frase de la lista de `guion.md` §3.
-- Ver el animatic sin voz (`historia/out/sh01_animatic_v1.mp4`, 540 × 960, fuera de git) con la franja de guía.
+- Leer `guion.md` V1b (~2:02; el texto se aprueba antes de generar la voz: regla 17) y lo que salió en el recorte (§6).
+- Ver el animatic sin voz (`historia/out/sh01_animatic_v1b.mp4`, 540 × 960, fuera de git) con la franja de guía.
 - Decidir si se gastan créditos de Higgsfield en 3 cuadros de estilo para la V3 (se cotiza antes).
 
 ## Medido en esta sesión
@@ -124,3 +123,57 @@ queda aquí como propuesta, para que lo aplique quien integre.
 - Las siluetas del elenco son de cuerpo largo (ropa hasta y = 900): en los planos de grupo (D2, D6) quedan delgadas; probar
   medio cuerpo cortado por el borde.
 - Sin música ni efectos (Karma, 17-dic: nada de audio en esta vuelta).
+
+## V1b · recorte a ~2:00 y gráficos al nivel de sh03 (2026-12-17)
+
+Pedidos de Karma: «Recorta a dos minutos» y «mejora la animación, es muy básica, mejores gráficos, como en el video que está
+más avanzado» (sh03, V4e «pulido»).
+
+**L14 · Recortar sin romper la cadena: sacar de la voz lo que la pantalla ya escribe.**
+- Qué pasó: de 760 a 603 sílabas (~2:30 → ~2:02) sin quitar ningún eslabón rey → mina → gobernador → cuentas → Vega → arriba.
+  Lo primero que salió fue lo que se podía escribir en vez de decir (3 600 m, «monopolio», 4 pesos a la semana); después, lo
+  que abría otra historia (el cohecho en la justicia, las partidas de cartas, los adelantos).
+- Regla: antes de recortar, marcar en la tabla de repeticiones qué datos ya tienen rótulo; esos se pueden ir de la voz sin
+  perderse.
+
+**L15 · Al recortar, el tramo largo de voz puede aparecer donde antes no estaba.**
+- Qué pasó: al sacar frases cortas con pausa, el tramo 47–77 s quedó en 30 s sin una pausa de 1 s (máximo 25, §8 de
+  `historia/CLAUDE.md`). Se arregló subiendo a 1,0 s la pausa tras la cifra de los 30 000.
+- Regla: después de cada recorte, recalcular los tramos con `estimar_tiempos.py`, no solo el total.
+- Costo: correr 0,2 s todos los tiempos de los planos posteriores. Con los planos escritos en segundos estimados, fue un
+  reemplazo mecánico (46 números) porque ninguna coordenada del código lleva decimales.
+
+**L16 · Personas reales sin cara inventada, pero con cuerpo del elenco (`sinRostro`).**
+- Qué pasó: la silueta plana de la V1 se veía pobre al lado de las figuras de sh03. La V1b usa el mismo cuerpo del elenco
+  (`castelfuerte` para Ulloa, `funcionario` para Vega, `virrey` para las autoridades), sin las piezas `cara` y `bigote`, con una
+  sombra de tinta sobre la cabeza. Se lee como persona y no inventa un rostro.
+- Propuesta (compartida, para `LECCIONES_SHORTS.md`): llevar `sinRostro` a `personajes2` como opción de `figura2`, para que
+  todos los shorts lo usen igual.
+- Cautela: el traje de `castelfuerte` es el de un virrey de 1724–1736; para Ulloa (marino) es un préstamo de vestuario. Si se
+  verifica el óleo de Commons, el retrato va aparte, con su pie.
+
+**L17 · Reusar el «pulido» de sh03 sin tocar sh03.**
+- Qué pasó: `VarianteSh03.Provider` con `pulido: true` y `sinPueblo: true` da los fondos con material, la viñeta y las sombras
+  de contacto; `comun.tsx` solo reexporta (`MuroMesa`, `FondoSalon`, `SombraContacto`, `Rot` sobre `RotuloSvg`). Ningún archivo
+  de sh03 cambió.
+
+**L18 · Revisar con hojas de cuadros antes de renderizar todo.**
+- Qué pasó: dos hojas de cuadros (2–50 s y 53–121 s) encontraron coronas diminutas (escala 0,55 → 1,3–2,1), el cerro sin
+  contraste con el cielo, la ficha de Vega con el hilo apuntando a nadie (Vega salía antes que su ficha), las líneas de B7
+  sueltas (curvas → rectas punteadas), las autoridades chicas con media pantalla vacía (escala 0,5 → 0,72 y la columna de Vega
+  abajo) y el pie de fuente de E1 encima de Vega. Corregido antes del render.
+- Trampa: `cuadros.mjs --reusar` reusa el paquete anterior y no ve los cambios del código; después de editar, sin `--reusar`.
+- Trampa: en el contenedor no hay `/usr/bin/time`; medir con `date +%s`.
+
+### Medido (V1b)
+
+- Render del animatic V1b: 122,2 s de video (3 665 cuadros) a 540 × 960, **148 s** de reloj con 4 hilos, 5,8 MB, sin audio.
+- Tiempo humano y de agente: no medidos (`null`).
+
+### Lo flojo que queda
+
+- A6 (la bolsa en sombra) es el plano más débil: un objeto solo, sin gesto.
+- En E4–E5 el tachón rojo cruza también las piernas de Ulloa; habría que bajarlo a la altura de la mesa.
+- Falta la auditoría escrita con `estructura-visual-motion` y `alineacion-visual` (`historia/CLAUDE.md` §14).
+- Sin música ni efectos (Karma, 17-dic: nada de audio en esta vuelta).
+
