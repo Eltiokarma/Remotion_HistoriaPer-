@@ -27,6 +27,9 @@ const VOZ: Record<Parte, string> = { 1: 'shorts/ep1/sh03/partido/parte1_voz.mp3'
 const APRENDER = 'videos/001-el-hombre/musica/s05-aprender-a-medir.mp3';
 const CAMA = 'videos/001-el-hombre/musica/s06-puente.mp3';
 const TEMA = 'videos/001-el-hombre/musica/s07-tema.mp3';
+/** ronda 9: biblioteca, familia mi menor (recortes del 005: `musica_v3.json`) */
+const TENSION = 'videos/005-la-plata-y-el-mercurio/musica/s00-m3.mp3'; // ep1-tension_v2 3,3–106,4 s
+const CHACONA = 'videos/005-la-plata-y-el-mercurio/musica/s04-m3.mp3'; // ep1-recorrido_v1 82,9–167 s
 /** el último ataque del tema del canal, medido en su pista (PlanosB11B12) */
 const TEMA_ATAQUE_S = 15.42;
 
@@ -101,17 +104,19 @@ const MusicaParte2: React.FC = () => {
   // ronda 5: golpe = V4e 145,798 − 77,885; n2 = «¿Y» de N6 (69,56); finVoz = fin de «castigo.»
   // ronda 6: todo lo que sigue a «Pero» corre 4,09 s antes (sin «Esa plata… el tesoro del rey»)
   const golpe = 63.823, finVoz = 75.11, sello = FINAL_P2.sello, n2 = 65.46;
-  const dosCuentas0 = golpe - 58.57; // donde empezaría la pista para quedar con la voz como en la V4e
   const relevo = 28.91;
   const respiro = 22.12; // pausa de párrafo tras «provincia.»: la música sube un momento
   return (
     <>
-      <Pista nombre="música · aprender-a-medir" src={APRENDER} desde={0} hasta={relevo + 3.2} pista={14 / FPS}
+      {/* ronda 9 (Karma: «otras canciones… se siente vacío»): la tensión de la biblioteca hasta el relevo y la chacona del
+          recorrido hasta el golpe, las dos en mi menor (correlación 0,99: el empalme no se oye como cambio de tono). Más arriba
+          que antes: −36 LUFS, 20 dB bajo la voz (antes −40,4 y −37,7). */}
+      <Pista nombre="música · ep1-tension_v2 (biblioteca)" src={TENSION} desde={0} hasta={relevo + 3.2} pista={3}
         vol={(f) => interpolate(f, [0, 3], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })
-          * db(curva(f, [[0, BAJO], [respiro, BAJO], [respiro + 0.25, PRESENTE], [respiro + 0.6, PRESENTE], [respiro + 0.95, BAJO]]))
+          * db(curva(f, [[0, 1], [respiro, 1], [respiro + 0.25, 4], [respiro + 0.6, 4], [respiro + 0.95, 1]]))
           * sale(f, relevo, relevo + 3.2)} />
-      <Pista nombre="música · sh03-dos-cuentas_v1 (Suno)" src={HUECO.dosCuentas} desde={relevo} hasta={golpe} pista={relevo - dosCuentas0}
-        vol={(f) => db(SUNO) * entra(f, relevo, relevo + 3.2) * sale(f, golpe - 8 / FPS, golpe)} />
+      <Pista nombre="música · ep1-recorrido_v1, chacona (biblioteca)" src={CHACONA} desde={relevo} hasta={golpe} pista={6}
+        vol={(f) => db(-0.6) * entra(f, relevo, relevo + 3.2) * sale(f, golpe - 8 / FPS, golpe)} />
       <Pista nombre="música · tema del canal" src={TEMA} desde={n2} hasta={fin} pista={n2 - sello + TEMA_ATAQUE_S}
         vol={(f) => db(curva(f, [[n2, -60], [n2 + 0.6, -24], [finVoz, -24], [finVoz + 0.5, -18], [fin - 1.5, -18], [fin, -60]]))} />
     </>
