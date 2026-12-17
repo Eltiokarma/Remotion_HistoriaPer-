@@ -263,3 +263,19 @@ cuadros sueltos. Render: 254 s. **Nadie lo escuchó todavía.**
 
 **Medido sobre el MP4 (540 × 960):** 82,71 s; −15,9 LUFS, pico −2,3 dBFS; sin cuadros sueltos; el silencio del golpe a −82 dB.
 Renders: 287 s y 254 s (dos con cuadros corruptos) más los cuadros sueltos del tramo. **Nadie lo escuchó todavía.**
+
+## Ronda 11 de Karma sobre la parte 2 (2026-12-17): música más arriba, marca de agua y video final
+
+| Pedido | Qué se hizo |
+|---|---|
+| «Puedes subir la música un poco… no está mal presumir» | +3 dB a las tres pistas (tensión, chacona y tema): −33 LUFS, 17 dB bajo la voz. **Rompe a propósito** la regla de 20–24 dB (CLAUDE §6), por pedido de Karma. La voz y los efectos no cambian |
+| Marca de agua arriba y abajo con el nombre del canal, «Ni Medio Peso» | El logo v2 aprobado por Gerson (`marca/logo/`, traído de la rama del logo), reducido a 720 px (`public/compartido/marca/`). Dos copias en diagonal: arriba a la derecha y abajo a la izquierda (recortar un borde no quita las dos), de 250 px de ancho sobre 1080, a 0,75 de opacidad, con un halo de papel para que el texto marrón se lea sobre la tinta (a los 6 s la de abajo cae sobre el corregidor). No tapan rótulos (arriba empiezan en y = 216) ni las placas de las citas (abajo, x 376–1048). Solo la parte 2 |
+| Renderizar para subir a YouTube y TikTok y guardarlo en el lugar adecuado | Render a 1080 × 1920 (`--scale=2 --crf=18`). Carpeta nueva `finales/` (fuera de git, en R2 por `scripts/recursos.mjs`, con su README) |
+
+**Video final** (`finales/shorts/ep1/sh03-parte2_las-dos-cuentas-del-corregidor_1080.mp4`, en R2 y en el manifiesto): 1080 × 1920,
+30 fps, H.264 (high, `+faststart`) + AAC, 82,71 s, 13,5 MB; −15,9 LUFS, pico −2,3 dBFS (YouTube y TikTok normalizan a −14: lo
+subirán ~2 dB, sin recortar). El render a 1080 tuvo dos problemas: (1) la mezcla de audio falló porque la curva de la pista de
+tensión pasaba de 100 condiciones anidadas en el filtro de ffmpeg → se partió en dos tramos; (2) volvieron los cuadros corruptos
+del comienzo (2,8 s, 4,2 s y de 7,8 a 11,1 s, peores a 1080: algunos en mosaico) → los cuadros 80–400 se sacaron sueltos en PNG y
+se empalmaron. Revisado con `cuadros_raros.py`: sin cuadros sueltos; el único plano de menos de 1 s es el cartel del 1812.
+Render: ~9 min a 1080, más ~10 min de cuadros sueltos.

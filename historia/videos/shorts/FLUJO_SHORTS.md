@@ -142,6 +142,11 @@ después, frase por frase, está en `ep1/sh03/v1/voz_trabajo.txt` y `ep1/sh03/v3
 37. **Si `cuadros_raros.py` encuentra cuadros corruptos en el mismo plano en dos renders, no se re-renderiza a ciegas:** ese tramo
     se saca en cuadros sueltos (`cuadros_short.mjs`, que no tiene la falla) y se empalma con ffmpeg (ronda 10: el plano abierto
     del corregidor, 7–12,7 s, falló en tres renders de cuatro; el render suelto del tramo con `--frames` se colgó).
+    Dos cuadros corruptos seguidos no salen como «sueltos» sino como un plano de 0,07 s: todo plano corto que no esté en el guion
+    se mira (ronda 11, 2,83 s).
+38. **El video final va a `finales/` (R2) a 1080 × 1920**: `--scale=2 --crf=18`, revisado con `cuadros_raros.py`, con su nombre
+    largo y `npm run recursos:subir` (ronda 11). Una curva de volumen con muchos tramos puede romper la mezcla de ffmpeg (más
+    de 100 condiciones): se parte la pista en dos `Pista` de la misma lectura.
 
 ## 1. Los artefactos
 
