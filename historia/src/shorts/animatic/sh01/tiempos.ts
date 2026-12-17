@@ -68,5 +68,15 @@ export const aEstimado = (s: number): number => {
 export const SELLO_S = REAL[REAL.length - 1].sale;
 /** Cartel «síguenos para más» (METODO_SHORTS §2·P6.2): 2,5 s más después de la cola; los planos se quedan quietos en E6. */
 export const CARTEL_S = 2.5;
+/** Al revés: de segundo estimado (el de los planos y el sonido) a segundo real del video. Sin voz, es la identidad. */
+export const aReal = (e: number): number => {
+  for (let i = 1; i < NODOS.length; i++) {
+    const [r0, e0] = NODOS[i - 1];
+    const [r1, e1] = NODOS[i];
+    if (e <= e1) return e1 === e0 ? r1 : r0 + ((e - e0) / (e1 - e0)) * (r1 - r0);
+  }
+  return NODOS[NODOS.length - 1][0] + (e - NODOS[NODOS.length - 1][1]);
+};
+
 export const DURACION_S = NODOS[NODOS.length - 1][0] + CARTEL_S;
 export const DURACION_SH01 = Math.ceil(DURACION_S * FPS);

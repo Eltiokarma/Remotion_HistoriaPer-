@@ -12,6 +12,7 @@ import { H, W } from './comun';
 import { PLANOS } from './planos';
 import { aEstimado, CARTEL_S, DURACION_S, FPS, FRASES_ESTIMADAS, SELLO_S } from './tiempos';
 import { KitSh01 } from './KitSh01';
+import { SonidoSh01 } from './SonidoSh01';
 import frases from '../../../../videos/shorts/ep1/sh01/frases.json';
 
 const TEXTO: Record<number, string> = Object.fromEntries((frases as { n: number; t: string }[]).map((f) => [f.n, f.t]));
@@ -44,6 +45,7 @@ export const Sh01: React.FC<{ guia?: boolean }> = ({ guia = true }) => {
           </g>
         ) : null}
       </svg>
+      <SonidoSh01 />
     </AbsoluteFill>
   );
 };
