@@ -51,7 +51,8 @@ export const DURACION_PARTE1_S = 104.8;
  * el final N6 es `FinalSh03.tsx` desde 69,496 s.
  */
 export const PARTE2: readonly Tramo[] = [
-  { que: 'P0 · el mapa del virreinato; se sostiene hasta «En»', anclas: [[0, 0]], hasta: 3.3 },
+  // ronda 6: P0 queda debajo de MapaCorregidor, que ya dibuja este mismo mapa desde el cuadro 0; se deja por el tic del disco (c 29)
+  { que: 'P0 · debajo de MapaCorregidor (solo por sus efectos)', anclas: [[0, 0]], hasta: 3.3 },
   // 4,10–6,64: lo tapa MapaCorregidor; P10 y P11 siguen debajo por sus efectos
   { que: 'P10 · los corregimientos (debajo de MapaCorregidor)', anclas: [[4.1, 25.2]], hasta: 26.97 },
   {

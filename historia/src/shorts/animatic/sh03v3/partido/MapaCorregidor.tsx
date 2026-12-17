@@ -30,8 +30,19 @@ const PANEL_Y = 1344;
 const C = { x: 330, y: 1790, s: 1.6 };
 const CORR = armar('corregidor', rigDe2('corregidor', 'quieto'), {}, C);
 
+/**
+ * Ronda 6 (Karma, 2026-12-17: «se puede aplanar la imagen entre cuando se dice Virreinato del Perú, fines del siglo XVII, y la
+ * siguiente imagen del virreinato, cuando se muestran los corregimientos… hay una transición entre mapa 1 y mapa 2 que no debería
+ * de haber»): el plano empieza en el cuadro 0. Antes, P0 de la V4e (el mapa con su cartela, que se acercaba a Lima) se cortaba en
+ * «En» a este mismo mapa alejado: un salto de cámara hacia atrás. Ahora es UN mapa: entero y quieto con la cartela «Virreinato del
+ * Perú · 1696» mientras se dice «Virreinato del Perú, fines del siglo diecisiete»; la cartela sale en la pausa (3,6 s) y en «En»
+ * el pulso sale de Lima y la cámara se acerca, como antes. El disco de la cartela cae en su cuadro de la V4e (29), con su tic.
+ */
+const CARTELA_SALE = 3.6;
+/** reloj de la cartela (cuadros V3): corre como en la V4e hasta justo antes de su salida (c 77), espera y sale en la pausa */
+const fCartela = (t: number) => (t < CARTELA_SALE ? Math.min(t * 30, 77) : 77 + (t - CARTELA_SALE) * 30);
 export const MapaCorregidor: React.FC<{ t: number }> = ({ t }) => {
-  if (t < MAPA_P2.desde || t >= MAPA_P2.hasta) return null;
+  if (t >= MAPA_P2.hasta) return null;
   const fMapa = 10 + (t - MAPA_P2.desde) * 45;
   const provincia = 10 + (MAPA_P2.provincia - MAPA_P2.desde) * 45;
   const kPanel = tramo(t, MAPA_P2.un - 0.05, 9 / 30, 'pesado');
@@ -41,7 +52,7 @@ export const MapaCorregidor: React.FC<{ t: number }> = ({ t }) => {
     <div style={{ position: 'absolute', inset: 0 }}>
       <svg width="100%" height="100%" viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0 }}>
         <rect x={0} y={0} width={1080} height={1920} fill={TINTA.papel} />
-        <MapaCorregimientos f={fMapa} debajo={0} provincia={provincia} fin={999} Rotulo={Rotulo3} zoomFin={2.35} />
+        <MapaCorregimientos f={fMapa} debajo={0} provincia={provincia} fin={999} Rotulo={Rotulo3} zoomFin={2.35} fVirr={fCartela(t)} />
         {kPanel > 0.002 ? (
           <g transform={`translate(0 ${dy.toFixed(1)})`}>
             <defs>

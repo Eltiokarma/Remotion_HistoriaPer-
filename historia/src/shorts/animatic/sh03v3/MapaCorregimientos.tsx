@@ -291,7 +291,9 @@ export const MapaCorregimientos: React.FC<{
   Rotulo: React.FC<{ id: string; x: number; y: number; texto: string; linea2?: string; ancla?: Pt; k: number }>;
   /** zoom al que llega la cámara (la parte 2 usa 2,35 para que entren todos los puntos encima del panel del corregidor) */
   zoomFin?: number;
-}> = ({ f, debajo, provincia, fin, Rotulo, zoomFin = ZOOM_P10 }) => {
+  /** reloj (cuadros) de la cartela y el «Mar del Sur» del mapa de base; la parte 2 abre con este mismo mapa (ronda 6) y los muestra */
+  fVirr?: number;
+}> = ({ f, debajo, provincia, fin, Rotulo, zoomFin = ZOOM_P10, fVirr = 10_000 }) => {
   const L = MAPA.pantalla;
   const { ciudades } = useContext(VarianteSh03);
   const puntos = useMemo(() => {
@@ -322,7 +324,7 @@ export const MapaCorregimientos: React.FC<{
   void fin;
   return (
     <g>
-      <MapaVirreinato f={10_000} opacidad={1} zoom={z} />
+      <MapaVirreinato f={fVirr} opacidad={1} zoom={z} />
       {/* el pulso del mando: sale de Lima y se apaga al abrirse */}
       {kPulso > 0.002 && kPulso < 0.999 ? (
         <circle cx={L.x} cy={L.y} r={rPulso * z} fill="none" stroke={TINTA.tinta} strokeWidth={4} opacity={0.75 * (1 - kPulso)} />
