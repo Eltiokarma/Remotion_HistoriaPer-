@@ -403,3 +403,6 @@ Gasto: nada (video ≈ $3,11 de $7).
 parecer real». `estudio-clip3-amanecer.mp4` (otra ventana, otra ciudad) deja de usarse. El amanecer se pinta con código sobre el
 último cuadro de `estudio-clip2-ventana.mp4` (`diseno/alba_ventana.py`): máscara del cielo, frente de luz desde el horizonte a la
 derecha, degradado del ocre al azul de la noche. No hay imagen ni modelo nuevo. Gasto: nada (video ≈ $3,11 de $7).
+
+**s10, el próximo episodio (v24, 2026-12-17).** «Ep. 1 · El Perú en venta (1560–1749)»: título y años del plan de la serie dados por
+Gerson; no es un dato del libro. Reemplaza a «La plata y el mercurio · Huancavelica · 1758». Voz: una toma nueva de ElevenLabs.

@@ -576,3 +576,13 @@ luz que sale al amanecer y la noche que cede. Es como si ganara la luz terreno f
 - Queda a la vista: el humo y el cuadro de fondo quedan quietos (es un solo cuadro); de cerca, algunos bordes de los edificios del
   fondo a la derecha se ven recortados.
 El video del estudio vuelve a durar 25,2 s, como en v20. Render `out/prologo-costuras/v23-s01.mp4`. Gasto: nada.
+
+## v24 — el enganche al próximo episodio (2026-12-17)
+
+Gerson: «el próximo episodio ya no va a ser Huancavelica… Ep. 1 · El Perú en venta (1560–1749)… ese va a ser el último cambio».
+- Voz de s10: «Próximo episodio: El Perú en venta.» (antes: «La plata y el mercurio»). Una toma nueva de ElevenLabs con la misma voz y
+  los mismos ajustes (`scripts/narracion.py 001-el-hombre s10`): 3,69 s, guion 100 %.
+- Tarjetón: PRÓXIMO · «El Perú / en venta» · «Ep. 1 · 1560–1749», en el mismo lugar y tamaño que el anterior.
+- Queda a la vista para Gerson: s09 sigue diciendo que Quiroz empieza su último libro «en Huancavelica… en mil setecientos cincuenta
+  y ocho» y que Ulloa «perdió». Es un dato del libro y no se tocó; ya no anuncia el próximo episodio.
+Render completo para el visto bueno: `out/prologo-completo-v24.mp4` (comprimido a menos de 30 MB).

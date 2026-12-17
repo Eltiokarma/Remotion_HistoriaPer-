@@ -6929,7 +6929,7 @@
    "id": "s10",
    "seccion": "cierre",
    "componente": "Mesa",
-   "duracion_s": 3.77,
+   "duracion_s": 3.69,
    "cola_s": 12.5,
    "voz_retraso_s": 2.2,
    "intensidad": 1,
@@ -6940,7 +6940,7 @@
     "cerrar": 0.3,
     "negro": 2.0,
     "tarjeta": 2.5,
-    "fin_musica": 17.87
+    "fin_musica": 17.79
    },
    "props": {
     "capas": [
@@ -9038,8 +9038,8 @@
      {
       "tipo": "texto",
       "texto": [
-       "La plata",
-       "y el mercurio"
+       "El Perú",
+       "en venta"
       ],
       "x": 560,
       "y": 540,
@@ -9051,7 +9051,7 @@
      },
      {
       "tipo": "texto",
-      "texto": "Huancavelica · 1758",
+      "texto": "Ep. 1 · 1560–1749",
       "x": 560,
       "y": 690,
       "w": 700,

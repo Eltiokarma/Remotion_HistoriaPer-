@@ -818,11 +818,12 @@ g10 += [txt("EL VIRREINATO DEL PERÚ", 1640, 190, 560, 0.5, 24, "papel", "mono",
         txt(["LA REPÚBLICA", "DESDE 1821"], 1640, 190, 560, 6.4, 24, "papel", "mono", respaldo=True, sale=7.8)]
 # el tarjetón del próximo episodio (los carteles finales, como en el Cierre): a la izquierda, centrado en el tercio
 VZ = 2.5
-# Gerson (2026-12-12): el título grande es el tema, «La plata y el mercurio»; abajo, el lugar y el año.
+# Gerson (2026-12-17): el próximo es el Ep. 1, «El Perú en venta» (1560–1749), ya no Huancavelica («La plata y el mercurio»).
+# El título grande es el tema; abajo, el número del episodio y sus años, como antes el lugar y el año.
 g10 += [txt("PRÓXIMO", 560, 380, 500, VZ, 26, "ocre", "mono"),
         {"tipo": "caja", "x": 560, "y": 412, "w": 170, "h": 2, "color": "ocre", "en": VZ + 0.1, "entra": "izq", "dura": 0.5},
-        txt(["La plata", "y el mercurio"], 560, 540, 760, VZ + 0.2, 96, "papel", "titulo"),
-        txt("Huancavelica · 1758", 560, 690, 700, VZ + 0.4, 38, "papel", "libro")]
+        txt(["El Perú", "en venta"], 560, 540, 760, VZ + 0.2, 96, "papel", "titulo"),
+        txt("Ep. 1 · 1560–1749", 560, 690, 700, VZ + 0.4, 38, "papel", "libro")]
 s10 = {"capas": g10, "camara": [], "fondo": "#1c1b19"}
 # s10 sin riel (Gerson, 2026-12-12): el riel es para la explicación, no para el cierre; cada pérdida lleva su año en su cartel.
 

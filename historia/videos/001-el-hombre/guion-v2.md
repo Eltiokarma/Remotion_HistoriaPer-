@@ -393,11 +393,11 @@ El libro empieza en Huancavelica, en mil setecientos cincuenta y ocho. [PAUSA 0,
 ## ESC 10 — Cierre
 
 **VO:**
-[PAUSA 2,5s] Próximo episodio: La plata y el mercurio.
+[PAUSA 2,5s] Próximo episodio: El Perú en venta.
 
 **Imagen:**
 - Del negro vuelven las pruebas de imprenta de la ESC 1 y se cierran como libro (`solemne`), en 2 s de quietud. No se limpian: la limpieza queda para el final de la serie [DEFINIR].
-- Fundido a negro. Tarjeta: **PRÓXIMO · HUANCAVELICA, 1758 · LA PLATA Y EL MERCURIO**, con la gota de mercurio que late. La cámara se acerca muy despacio mientras suena el tema (pasada de pulido del 3 de noviembre).
+- Fundido a negro. Tarjeta: **PRÓXIMO · EP. 1 · EL PERÚ EN VENTA · 1560–1749** (Gerson, 2026-12-17: el Ep. 1 ya no es Huancavelica). Hasta el 2026-12-17: «PRÓXIMO · HUANCAVELICA, 1758 · LA PLATA Y EL MERCURIO», con la gota de mercurio que late. La cámara se acerca muy despacio mientras suena el tema (pasada de pulido del 3 de noviembre).
 
 **Sonido:** el tema del canal entra solo, con el negro, unos 3 s antes de la tarjeta, y sigue unos 5 s después del último plano (revisión del director: §2.15).
 

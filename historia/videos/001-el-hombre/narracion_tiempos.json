@@ -608,12 +608,12 @@
   ]
  },
  "s10": {
-  "duracion": 3.77,
+  "duracion": 3.69,
   "frases": [
    {
-    "texto": "Próximo episodio: La plata y el mercurio.",
+    "texto": "Próximo episodio: El Perú en venta.",
     "desde": 0.3,
-    "hasta": 3.44,
+    "hasta": 3.14,
     "cubre": 1.0
    }
   ]
