@@ -100,5 +100,74 @@
    "style": 0.35
   },
   "language_code": "es"
+ },
+ "N4_t1": {
+  "text": "[serious] En cada provincia mandaba un corregidor. Era la autoridad del rey: hacía de juez, castigaba y podía desterrar. Desde mil seiscientos setenta y ocho, la Corona vendía ese cargo, sobre todo a criollos ricos. Y el que lo compraba esperaba recuperar su plata, cobrando en su provincia. [calm] Cada indio varón adulto debía pagar un tributo: de cuatro a nueve pesos al año. Esa plata tenía que subir a las cajas reales, el tesoro del rey. [serious] Pero el corregidor cobraba incluso a los que la ley eximía. Y al que no podía pagar, se lo sacaba igual: con amenazas o por la fuerza.",
+  "previous_text": "Virreinato del Perú, mil seiscientos noventa y seis.",
+  "next_text": "A fines de la década de mil setecientos veinte, con el virrey Castelfuerte, un militar estricto, se volvió a contar a los indios.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35
+  },
+  "language_code": "es"
+ },
+ "N4_t2": {
+  "text": "[serious] En cada provincia mandaba un corregidor. Era la autoridad del rey: hacía de juez, castigaba y podía desterrar. Desde mil seiscientos setenta y ocho, la Corona vendía ese cargo, sobre todo a criollos ricos. Y el que lo compraba esperaba recuperar su plata, cobrando en su provincia. [calm] Cada indio varón adulto debía pagar un tributo: de cuatro a nueve pesos al año. Esa plata tenía que subir a las cajas reales, el tesoro del rey. [serious] Pero el corregidor cobraba incluso a los que la ley eximía. Y al que no podía pagar, se lo sacaba igual: con amenazas o por la fuerza.",
+  "previous_text": "Virreinato del Perú, mil seiscientos noventa y seis.",
+  "next_text": "A fines de la década de mil setecientos veinte, con el virrey Castelfuerte, un militar estricto, se volvió a contar a los indios.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35
+  },
+  "language_code": "es"
+ },
+ "N4_t3": {
+  "text": "[serious] En cada provincia mandaba un corregidor. Era la autoridad del rey: hacía de juez, castigaba y podía desterrar. Desde mil seiscientos setenta y ocho, la Corona vendía ese cargo, sobre todo a criollos ricos. Y el que lo compraba esperaba recuperar su plata, cobrando en su provincia. [calm] Cada indio varón adulto debía pagar un tributo: de cuatro a nueve pesos al año. Esa plata tenía que subir a las cajas reales, el tesoro del rey. [serious] Pero el corregidor cobraba incluso a los que la ley eximía. Y al que no podía pagar, se lo sacaba igual: con amenazas o por la fuerza.",
+  "previous_text": "Virreinato del Perú, mil seiscientos noventa y seis.",
+  "next_text": "A fines de la década de mil setecientos veinte, con el virrey Castelfuerte, un militar estricto, se volvió a contar a los indios.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35
+  },
+  "language_code": "es"
+ },
+ "N5_t1": {
+  "text": "[serious] Virreinato del Perú, fines del siglo diecisiete. En cada provincia mandaba un corregidor. Era la autoridad del rey: hacía de juez, castigaba y podía desterrar. Desde mil seiscientos setenta y ocho, la Corona vendía ese cargo, sobre todo a criollos ricos. Y el que lo compraba esperaba recuperar su plata, cobrando en su provincia. [calm] Cada indio varón adulto debía pagar un tributo: de cuatro a nueve pesos al año. Esa plata tenía que subir a las cajas reales, el tesoro del rey. [serious] Pero el corregidor cobraba incluso a los que la ley eximía. Y al que no podía pagar, se lo sacaba igual: con amenazas o por la fuerza.",
+  "next_text": "A fines de la década de mil setecientos veinte, con el virrey Castelfuerte, un militar estricto, se volvió a contar a los indios.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35
+  },
+  "language_code": "es"
+ },
+ "N5_t2": {
+  "text": "[serious] [slow] Virreinato del Perú, fines del siglo diecisiete. En cada provincia mandaba un corregidor. Era la autoridad del rey: hacía de juez, castigaba y podía desterrar. Desde mil seiscientos setenta y ocho, la Corona vendía ese cargo, sobre todo a criollos ricos. Y el que lo compraba esperaba recuperar su plata, cobrando en su provincia. [calm] [slow] Cada indio varón adulto debía pagar un tributo: de cuatro a nueve pesos al año. Esa plata tenía que subir a las cajas reales, el tesoro del rey. [serious] Pero el corregidor cobraba incluso a los que la ley eximía. Y al que no podía pagar, se lo sacaba igual: con amenazas o por la fuerza.",
+  "next_text": "A fines de la década de mil setecientos veinte, con el virrey Castelfuerte, un militar estricto, se volvió a contar a los indios.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35
+  },
+  "language_code": "es"
+ },
+ "N5_t3": {
+  "text": "[serious] [slow] Virreinato del Perú, fines del siglo diecisiete. En cada provincia mandaba un corregidor. Era la autoridad del rey: hacía de juez, castigaba y podía desterrar. Desde mil seiscientos setenta y ocho, la Corona vendía ese cargo, sobre todo a criollos ricos. Y el que lo compraba esperaba recuperar su plata, cobrando en su provincia. [calm] [slow] Cada indio varón adulto debía pagar un tributo: de cuatro a nueve pesos al año. Esa plata tenía que subir a las cajas reales, el tesoro del rey. [serious] Pero el corregidor cobraba incluso a los que la ley eximía. Y al que no podía pagar, se lo sacaba igual: con amenazas o por la fuerza.",
+  "next_text": "A fines de la década de mil setecientos veinte, con el virrey Castelfuerte, un militar estricto, se volvió a contar a los indios.",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.35
+  },
+  "language_code": "es"
  }
 }
