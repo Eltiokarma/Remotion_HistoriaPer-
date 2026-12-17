@@ -1,0 +1,3175 @@
+{
+ "origen": "ESTIMADO · 5,8 sílabas/s + pausas de voz_v3.txt (sin voz, orden de Karma 2026-12-17)",
+ "duracion_s": 219.04,
+ "frases": [
+  {
+   "id": "F01",
+   "texto": "Lima, mil setecientos siete.",
+   "ini": 0.3,
+   "fin": 2.002,
+   "pausa": 0.3,
+   "palabras": [
+    {
+     "p": "Lima,",
+     "ini": 0.3,
+     "fin": 0.645
+    },
+    {
+     "p": "mil",
+     "ini": 0.795,
+     "fin": 0.967
+    },
+    {
+     "p": "setecientos",
+     "ini": 0.967,
+     "fin": 1.657
+    },
+    {
+     "p": "siete.",
+     "ini": 1.657,
+     "fin": 2.002
+    }
+   ]
+  },
+  {
+   "id": "F02",
+   "texto": "Llega un nuevo virrey, el marqués de Castelldosrius, y llega lleno de deudas.",
+   "ini": 2.302,
+   "fin": 6.568,
+   "pausa": 0.6,
+   "palabras": [
+    {
+     "p": "Llega",
+     "ini": 2.302,
+     "fin": 2.647
+    },
+    {
+     "p": "un",
+     "ini": 2.647,
+     "fin": 2.819
+    },
+    {
+     "p": "nuevo",
+     "ini": 2.819,
+     "fin": 3.164
+    },
+    {
+     "p": "virrey,",
+     "ini": 3.164,
+     "fin": 3.509
+    },
+    {
+     "p": "el",
+     "ini": 3.659,
+     "fin": 3.831
+    },
+    {
+     "p": "marqués",
+     "ini": 3.831,
+     "fin": 4.176
+    },
+    {
+     "p": "de",
+     "ini": 4.176,
+     "fin": 4.349
+    },
+    {
+     "p": "Castelldosrius,",
+     "ini": 4.349,
+     "fin": 5.038
+    },
+    {
+     "p": "y",
+     "ini": 5.188,
+     "fin": 5.361
+    },
+    {
+     "p": "llega",
+     "ini": 5.361,
+     "fin": 5.705
+    },
+    {
+     "p": "lleno",
+     "ini": 5.705,
+     "fin": 6.05
+    },
+    {
+     "p": "de",
+     "ini": 6.05,
+     "fin": 6.223
+    },
+    {
+     "p": "deudas.",
+     "ini": 6.223,
+     "fin": 6.568
+    }
+   ]
+  },
+  {
+   "id": "F03",
+   "texto": "Y aquí terminaría metido en un escándalo que llegó hasta Madrid.",
+   "ini": 7.168,
+   "fin": 11.306,
+   "pausa": 1.0,
+   "palabras": [
+    {
+     "p": "Y",
+     "ini": 7.168,
+     "fin": 7.34
+    },
+    {
+     "p": "aquí",
+     "ini": 7.34,
+     "fin": 7.685
+    },
+    {
+     "p": "terminaría",
+     "ini": 7.685,
+     "fin": 8.547
+    },
+    {
+     "p": "metido",
+     "ini": 8.547,
+     "fin": 9.065
+    },
+    {
+     "p": "en",
+     "ini": 9.065,
+     "fin": 9.237
+    },
+    {
+     "p": "un",
+     "ini": 9.237,
+     "fin": 9.409
+    },
+    {
+     "p": "escándalo",
+     "ini": 9.409,
+     "fin": 10.099
+    },
+    {
+     "p": "que",
+     "ini": 10.099,
+     "fin": 10.271
+    },
+    {
+     "p": "llegó",
+     "ini": 10.271,
+     "fin": 10.616
+    },
+    {
+     "p": "hasta",
+     "ini": 10.616,
+     "fin": 10.961
+    },
+    {
+     "p": "Madrid.",
+     "ini": 10.961,
+     "fin": 11.306
+    }
+   ]
+  },
+  {
+   "id": "F04",
+   "texto": "El virrey gobernaba el Perú en nombre del rey de España, y era la autoridad más alta del virreinato.",
+   "ini": 12.306,
+   "fin": 18.49,
+   "pausa": 0.6,
+   "palabras": [
+    {
+     "p": "El",
+     "ini": 12.306,
+     "fin": 12.478
+    },
+    {
+     "p": "virrey",
+     "ini": 12.478,
+     "fin": 12.823
+    },
+    {
+     "p": "gobernaba",
+     "ini": 12.823,
+     "fin": 13.513
+    },
+    {
+     "p": "el",
+     "ini": 13.513,
+     "fin": 13.685
+    },
+    {
+     "p": "Perú",
+     "ini": 13.685,
+     "fin": 14.03
+    },
+    {
+     "p": "en",
+     "ini": 14.03,
+     "fin": 14.203
+    },
+    {
+     "p": "nombre",
+     "ini": 14.203,
+     "fin": 14.547
+    },
+    {
+     "p": "del",
+     "ini": 14.547,
+     "fin": 14.72
+    },
+    {
+     "p": "rey",
+     "ini": 14.72,
+     "fin": 14.892
+    },
+    {
+     "p": "de",
+     "ini": 14.892,
+     "fin": 15.065
+    },
+    {
+     "p": "España,",
+     "ini": 15.065,
+     "fin": 15.582
+    },
+    {
+     "p": "y",
+     "ini": 15.732,
+     "fin": 15.904
+    },
+    {
+     "p": "era",
+     "ini": 15.904,
+     "fin": 16.249
+    },
+    {
+     "p": "la",
+     "ini": 16.249,
+     "fin": 16.422
+    },
+    {
+     "p": "autoridad",
+     "ini": 16.422,
+     "fin": 17.111
+    },
+    {
+     "p": "más",
+     "ini": 17.111,
+     "fin": 17.284
+    },
+    {
+     "p": "alta",
+     "ini": 17.284,
+     "fin": 17.628
+    },
+    {
+     "p": "del",
+     "ini": 17.628,
+     "fin": 17.801
+    },
+    {
+     "p": "virreinato.",
+     "ini": 17.801,
+     "fin": 18.49
+    }
+   ]
+  },
+  {
+   "id": "F05",
+   "texto": "Por entonces, hasta ese cargo se podía comprar: en la década de mil seiscientos noventa, un virrey del Perú pagó por el suyo.",
+   "ini": 19.09,
+   "fin": 26.609,
+   "pausa": 0.4,
+   "palabras": [
+    {
+     "p": "Por",
+     "ini": 19.09,
+     "fin": 19.262
+    },
+    {
+     "p": "entonces,",
+     "ini": 19.262,
+     "fin": 19.78
+    },
+    {
+     "p": "hasta",
+     "ini": 19.93,
+     "fin": 20.274
+    },
+    {
+     "p": "ese",
+     "ini": 20.274,
+     "fin": 20.619
+    },
+    {
+     "p": "cargo",
+     "ini": 20.619,
+     "fin": 20.964
+    },
+    {
+     "p": "se",
+     "ini": 20.964,
+     "fin": 21.137
+    },
+    {
+     "p": "podía",
+     "ini": 21.137,
+     "fin": 21.654
+    },
+    {
+     "p": "comprar:",
+     "ini": 21.654,
+     "fin": 21.999
+    },
+    {
+     "p": "en",
+     "ini": 22.149,
+     "fin": 22.321
+    },
+    {
+     "p": "la",
+     "ini": 22.321,
+     "fin": 22.493
+    },
+    {
+     "p": "década",
+     "ini": 22.493,
+     "fin": 23.011
+    },
+    {
+     "p": "de",
+     "ini": 23.011,
+     "fin": 23.183
+    },
+    {
+     "p": "mil",
+     "ini": 23.183,
+     "fin": 23.356
+    },
+    {
+     "p": "seiscientos",
+     "ini": 23.356,
+     "fin": 23.873
+    },
+    {
+     "p": "noventa,",
+     "ini": 23.873,
+     "fin": 24.39
+    },
+    {
+     "p": "un",
+     "ini": 24.54,
+     "fin": 24.712
+    },
+    {
+     "p": "virrey",
+     "ini": 24.712,
+     "fin": 25.057
+    },
+    {
+     "p": "del",
+     "ini": 25.057,
+     "fin": 25.23
+    },
+    {
+     "p": "Perú",
+     "ini": 25.23,
+     "fin": 25.574
+    },
+    {
+     "p": "pagó",
+     "ini": 25.574,
+     "fin": 25.919
+    },
+    {
+     "p": "por",
+     "ini": 25.919,
+     "fin": 26.092
+    },
+    {
+     "p": "el",
+     "ini": 26.092,
+     "fin": 26.264
+    },
+    {
+     "p": "suyo.",
+     "ini": 26.264,
+     "fin": 26.609
+    }
+   ]
+  },
+  {
+   "id": "F06",
+   "texto": "Al marqués de Castelldosrius no le hizo falta comprarlo: se lo dieron como premio.",
+   "ini": 27.009,
+   "fin": 31.469,
+   "pausa": 1.0,
+   "palabras": [
+    {
+     "p": "Al",
+     "ini": 27.009,
+     "fin": 27.181
+    },
+    {
+     "p": "marqués",
+     "ini": 27.181,
+     "fin": 27.526
+    },
+    {
+     "p": "de",
+     "ini": 27.526,
+     "fin": 27.699
+    },
+    {
+     "p": "Castelldosrius",
+     "ini": 27.699,
+     "fin": 28.388
+    },
+    {
+     "p": "no",
+     "ini": 28.388,
+     "fin": 28.561
+    },
+    {
+     "p": "le",
+     "ini": 28.561,
+     "fin": 28.733
+    },
+    {
+     "p": "hizo",
+     "ini": 28.733,
+     "fin": 29.078
+    },
+    {
+     "p": "falta",
+     "ini": 29.078,
+     "fin": 29.423
+    },
+    {
+     "p": "comprarlo:",
+     "ini": 29.423,
+     "fin": 29.94
+    },
+    {
+     "p": "se",
+     "ini": 30.09,
+     "fin": 30.262
+    },
+    {
+     "p": "lo",
+     "ini": 30.262,
+     "fin": 30.435
+    },
+    {
+     "p": "dieron",
+     "ini": 30.435,
+     "fin": 30.78
+    },
+    {
+     "p": "como",
+     "ini": 30.78,
+     "fin": 31.125
+    },
+    {
+     "p": "premio.",
+     "ini": 31.125,
+     "fin": 31.469
+    }
+   ]
+  },
+  {
+   "id": "F07",
+   "texto": "En España había guerra por la corona, y él tomó partido.",
+   "ini": 32.469,
+   "fin": 36.24,
+   "pausa": 0.3,
+   "palabras": [
+    {
+     "p": "En",
+     "ini": 32.469,
+     "fin": 32.641
+    },
+    {
+     "p": "España",
+     "ini": 32.641,
+     "fin": 33.159
+    },
+    {
+     "p": "había",
+     "ini": 33.159,
+     "fin": 33.676
+    },
+    {
+     "p": "guerra",
+     "ini": 33.676,
+     "fin": 34.021
+    },
+    {
+     "p": "por",
+     "ini": 34.021,
+     "fin": 34.193
+    },
+    {
+     "p": "la",
+     "ini": 34.193,
+     "fin": 34.366
+    },
+    {
+     "p": "corona,",
+     "ini": 34.366,
+     "fin": 34.883
+    },
+    {
+     "p": "y",
+     "ini": 35.033,
+     "fin": 35.205
+    },
+    {
+     "p": "él",
+     "ini": 35.205,
+     "fin": 35.378
+    },
+    {
+     "p": "tomó",
+     "ini": 35.378,
+     "fin": 35.722
+    },
+    {
+     "p": "partido.",
+     "ini": 35.722,
+     "fin": 36.24
+    }
+   ]
+  },
+  {
+   "id": "F08",
+   "texto": "Como embajador en la corte de Francia, apoyó sin condiciones al nuevo rey, Felipe Quinto, nieto del rey francés.",
+   "ini": 36.54,
+   "fin": 43.197,
+   "pausa": 0.4,
+   "palabras": [
+    {
+     "p": "Como",
+     "ini": 36.54,
+     "fin": 36.885
+    },
+    {
+     "p": "embajador",
+     "ini": 36.885,
+     "fin": 37.574
+    },
+    {
+     "p": "en",
+     "ini": 37.574,
+     "fin": 37.747
+    },
+    {
+     "p": "la",
+     "ini": 37.747,
+     "fin": 37.919
+    },
+    {
+     "p": "corte",
+     "ini": 37.919,
+     "fin": 38.264
+    },
+    {
+     "p": "de",
+     "ini": 38.264,
+     "fin": 38.437
+    },
+    {
+     "p": "Francia,",
+     "ini": 38.437,
+     "fin": 38.781
+    },
+    {
+     "p": "apoyó",
+     "ini": 38.931,
+     "fin": 39.449
+    },
+    {
+     "p": "sin",
+     "ini": 39.449,
+     "fin": 39.621
+    },
+    {
+     "p": "condiciones",
+     "ini": 39.621,
+     "fin": 40.311
+    },
+    {
+     "p": "al",
+     "ini": 40.311,
+     "fin": 40.483
+    },
+    {
+     "p": "nuevo",
+     "ini": 40.483,
+     "fin": 40.828
+    },
+    {
+     "p": "rey,",
+     "ini": 40.828,
+     "fin": 41.0
+    },
+    {
+     "p": "Felipe",
+     "ini": 41.15,
+     "fin": 41.668
+    },
+    {
+     "p": "Quinto,",
+     "ini": 41.668,
+     "fin": 42.012
+    },
+    {
+     "p": "nieto",
+     "ini": 42.162,
+     "fin": 42.507
+    },
+    {
+     "p": "del",
+     "ini": 42.507,
+     "fin": 42.68
+    },
+    {
+     "p": "rey",
+     "ini": 42.68,
+     "fin": 42.852
+    },
+    {
+     "p": "francés.",
+     "ini": 42.852,
+     "fin": 43.197
+    }
+   ]
+  },
+  {
+   "id": "F09",
+   "texto": "Pero esa misma guerra le quitó sus propiedades en Barcelona, cuando la ciudad cayó en manos del partido rival.",
+   "ini": 43.597,
+   "fin": 50.126,
+   "pausa": 1.0,
+   "palabras": [
+    {
+     "p": "Pero",
+     "ini": 43.597,
+     "fin": 43.942
+    },
+    {
+     "p": "esa",
+     "ini": 43.942,
+     "fin": 44.287
+    },
+    {
+     "p": "misma",
+     "ini": 44.287,
+     "fin": 44.631
+    },
+    {
+     "p": "guerra",
+     "ini": 44.631,
+     "fin": 44.976
+    },
+    {
+     "p": "le",
+     "ini": 44.976,
+     "fin": 45.149
+    },
+    {
+     "p": "quitó",
+     "ini": 45.149,
+     "fin": 45.494
+    },
+    {
+     "p": "sus",
+     "ini": 45.494,
+     "fin": 45.666
+    },
+    {
+     "p": "propiedades",
+     "ini": 45.666,
+     "fin": 46.356
+    },
+    {
+     "p": "en",
+     "ini": 46.356,
+     "fin": 46.528
+    },
+    {
+     "p": "Barcelona,",
+     "ini": 46.528,
+     "fin": 47.218
+    },
+    {
+     "p": "cuando",
+     "ini": 47.368,
+     "fin": 47.713
+    },
+    {
+     "p": "la",
+     "ini": 47.713,
+     "fin": 47.885
+    },
+    {
+     "p": "ciudad",
+     "ini": 47.885,
+     "fin": 48.23
+    },
+    {
+     "p": "cayó",
+     "ini": 48.23,
+     "fin": 48.575
+    },
+    {
+     "p": "en",
+     "ini": 48.575,
+     "fin": 48.747
+    },
+    {
+     "p": "manos",
+     "ini": 48.747,
+     "fin": 49.092
+    },
+    {
+     "p": "del",
+     "ini": 49.092,
+     "fin": 49.264
+    },
+    {
+     "p": "partido",
+     "ini": 49.264,
+     "fin": 49.781
+    },
+    {
+     "p": "rival.",
+     "ini": 49.781,
+     "fin": 50.126
+    }
+   ]
+  },
+  {
+   "id": "F10",
+   "texto": "Llegó al Perú con favores por devolver y con un séquito enorme: parientes, criados y muchos franceses.",
+   "ini": 51.126,
+   "fin": 57.116,
+   "pausa": 0.5,
+   "palabras": [
+    {
+     "p": "Llegó",
+     "ini": 51.126,
+     "fin": 51.471
+    },
+    {
+     "p": "al",
+     "ini": 51.471,
+     "fin": 51.643
+    },
+    {
+     "p": "Perú",
+     "ini": 51.643,
+     "fin": 51.988
+    },
+    {
+     "p": "con",
+     "ini": 51.988,
+     "fin": 52.16
+    },
+    {
+     "p": "favores",
+     "ini": 52.16,
+     "fin": 52.678
+    },
+    {
+     "p": "por",
+     "ini": 52.678,
+     "fin": 52.85
+    },
+    {
+     "p": "devolver",
+     "ini": 52.85,
+     "fin": 53.367
+    },
+    {
+     "p": "y",
+     "ini": 53.367,
+     "fin": 53.54
+    },
+    {
+     "p": "con",
+     "ini": 53.54,
+     "fin": 53.712
+    },
+    {
+     "p": "un",
+     "ini": 53.712,
+     "fin": 53.885
+    },
+    {
+     "p": "séquito",
+     "ini": 53.885,
+     "fin": 54.402
+    },
+    {
+     "p": "enorme:",
+     "ini": 54.402,
+     "fin": 54.919
+    },
+    {
+     "p": "parientes,",
+     "ini": 55.069,
+     "fin": 55.586
+    },
+    {
+     "p": "criados",
+     "ini": 55.736,
+     "fin": 56.081
+    },
+    {
+     "p": "y",
+     "ini": 56.081,
+     "fin": 56.254
+    },
+    {
+     "p": "muchos",
+     "ini": 56.254,
+     "fin": 56.598
+    },
+    {
+     "p": "franceses.",
+     "ini": 56.598,
+     "fin": 57.116
+    }
+   ]
+  },
+  {
+   "id": "F11",
+   "texto": "Un hombre con deudas y con el poder de un virrey tenía una salida a la mano: el propio cargo.",
+   "ini": 57.616,
+   "fin": 63.283,
+   "pausa": 0.5,
+   "palabras": [
+    {
+     "p": "Un",
+     "ini": 57.616,
+     "fin": 57.788
+    },
+    {
+     "p": "hombre",
+     "ini": 57.788,
+     "fin": 58.133
+    },
+    {
+     "p": "con",
+     "ini": 58.133,
+     "fin": 58.306
+    },
+    {
+     "p": "deudas",
+     "ini": 58.306,
+     "fin": 58.65
+    },
+    {
+     "p": "y",
+     "ini": 58.65,
+     "fin": 58.823
+    },
+    {
+     "p": "con",
+     "ini": 58.823,
+     "fin": 58.995
+    },
+    {
+     "p": "el",
+     "ini": 58.995,
+     "fin": 59.168
+    },
+    {
+     "p": "poder",
+     "ini": 59.168,
+     "fin": 59.513
+    },
+    {
+     "p": "de",
+     "ini": 59.513,
+     "fin": 59.685
+    },
+    {
+     "p": "un",
+     "ini": 59.685,
+     "fin": 59.857
+    },
+    {
+     "p": "virrey",
+     "ini": 59.857,
+     "fin": 60.202
+    },
+    {
+     "p": "tenía",
+     "ini": 60.202,
+     "fin": 60.719
+    },
+    {
+     "p": "una",
+     "ini": 60.719,
+     "fin": 61.064
+    },
+    {
+     "p": "salida",
+     "ini": 61.064,
+     "fin": 61.582
+    },
+    {
+     "p": "a",
+     "ini": 61.582,
+     "fin": 61.754
+    },
+    {
+     "p": "la",
+     "ini": 61.754,
+     "fin": 61.926
+    },
+    {
+     "p": "mano:",
+     "ini": 61.926,
+     "fin": 62.271
+    },
+    {
+     "p": "el",
+     "ini": 62.421,
+     "fin": 62.594
+    },
+    {
+     "p": "propio",
+     "ini": 62.594,
+     "fin": 62.938
+    },
+    {
+     "p": "cargo.",
+     "ini": 62.938,
+     "fin": 63.283
+    }
+   ]
+  },
+  {
+   "id": "F12",
+   "texto": "El historiador Alfonso Quiroz lo dice con cuidado: tal vez contaba con recuperar su fortuna y enriquecerse en el Perú.",
+   "ini": 63.783,
+   "fin": 71.002,
+   "pausa": 1.5,
+   "palabras": [
+    {
+     "p": "El",
+     "ini": 63.783,
+     "fin": 63.955
+    },
+    {
+     "p": "historiador",
+     "ini": 63.955,
+     "fin": 64.645
+    },
+    {
+     "p": "Alfonso",
+     "ini": 64.645,
+     "fin": 65.162
+    },
+    {
+     "p": "Quiroz",
+     "ini": 65.162,
+     "fin": 65.507
+    },
+    {
+     "p": "lo",
+     "ini": 65.507,
+     "fin": 65.68
+    },
+    {
+     "p": "dice",
+     "ini": 65.68,
+     "fin": 66.024
+    },
+    {
+     "p": "con",
+     "ini": 66.024,
+     "fin": 66.197
+    },
+    {
+     "p": "cuidado:",
+     "ini": 66.197,
+     "fin": 66.714
+    },
+    {
+     "p": "tal",
+     "ini": 66.864,
+     "fin": 67.036
+    },
+    {
+     "p": "vez",
+     "ini": 67.036,
+     "fin": 67.209
+    },
+    {
+     "p": "contaba",
+     "ini": 67.209,
+     "fin": 67.726
+    },
+    {
+     "p": "con",
+     "ini": 67.726,
+     "fin": 67.899
+    },
+    {
+     "p": "recuperar",
+     "ini": 67.899,
+     "fin": 68.588
+    },
+    {
+     "p": "su",
+     "ini": 68.588,
+     "fin": 68.761
+    },
+    {
+     "p": "fortuna",
+     "ini": 68.761,
+     "fin": 69.278
+    },
+    {
+     "p": "y",
+     "ini": 69.278,
+     "fin": 69.45
+    },
+    {
+     "p": "enriquecerse",
+     "ini": 69.45,
+     "fin": 70.312
+    },
+    {
+     "p": "en",
+     "ini": 70.312,
+     "fin": 70.485
+    },
+    {
+     "p": "el",
+     "ini": 70.485,
+     "fin": 70.657
+    },
+    {
+     "p": "Perú.",
+     "ini": 70.657,
+     "fin": 71.002
+    }
+   ]
+  },
+  {
+   "id": "F13",
+   "texto": "En esos años, la Corona española perseguía el contrabando.",
+   "ini": 72.502,
+   "fin": 76.445,
+   "pausa": 0.3,
+   "palabras": [
+    {
+     "p": "En",
+     "ini": 72.502,
+     "fin": 72.674
+    },
+    {
+     "p": "esos",
+     "ini": 72.674,
+     "fin": 73.019
+    },
+    {
+     "p": "años,",
+     "ini": 73.019,
+     "fin": 73.364
+    },
+    {
+     "p": "la",
+     "ini": 73.514,
+     "fin": 73.686
+    },
+    {
+     "p": "Corona",
+     "ini": 73.686,
+     "fin": 74.204
+    },
+    {
+     "p": "española",
+     "ini": 74.204,
+     "fin": 74.893
+    },
+    {
+     "p": "perseguía",
+     "ini": 74.893,
+     "fin": 75.583
+    },
+    {
+     "p": "el",
+     "ini": 75.583,
+     "fin": 75.755
+    },
+    {
+     "p": "contrabando.",
+     "ini": 75.755,
+     "fin": 76.445
+    }
+   ]
+  },
+  {
+   "id": "F14",
+   "texto": "El contrabando era meter mercadería sin pagar los impuestos del rey.",
+   "ini": 76.745,
+   "fin": 80.711,
+   "pausa": 0.3,
+   "palabras": [
+    {
+     "p": "El",
+     "ini": 76.745,
+     "fin": 76.917
+    },
+    {
+     "p": "contrabando",
+     "ini": 76.917,
+     "fin": 77.607
+    },
+    {
+     "p": "era",
+     "ini": 77.607,
+     "fin": 77.952
+    },
+    {
+     "p": "meter",
+     "ini": 77.952,
+     "fin": 78.297
+    },
+    {
+     "p": "mercadería",
+     "ini": 78.297,
+     "fin": 79.159
+    },
+    {
+     "p": "sin",
+     "ini": 79.159,
+     "fin": 79.331
+    },
+    {
+     "p": "pagar",
+     "ini": 79.331,
+     "fin": 79.676
+    },
+    {
+     "p": "los",
+     "ini": 79.676,
+     "fin": 79.848
+    },
+    {
+     "p": "impuestos",
+     "ini": 79.848,
+     "fin": 80.366
+    },
+    {
+     "p": "del",
+     "ini": 80.366,
+     "fin": 80.538
+    },
+    {
+     "p": "rey.",
+     "ini": 80.538,
+     "fin": 80.711
+    }
+   ]
+  },
+  {
+   "id": "F15",
+   "texto": "La palabra lo dice: ir contra un bando, una orden del rey.",
+   "ini": 81.011,
+   "fin": 84.587,
+   "pausa": 0.4,
+   "palabras": [
+    {
+     "p": "La",
+     "ini": 81.011,
+     "fin": 81.183
+    },
+    {
+     "p": "palabra",
+     "ini": 81.183,
+     "fin": 81.701
+    },
+    {
+     "p": "lo",
+     "ini": 81.701,
+     "fin": 81.873
+    },
+    {
+     "p": "dice:",
+     "ini": 81.873,
+     "fin": 82.218
+    },
+    {
+     "p": "ir",
+     "ini": 82.368,
+     "fin": 82.54
+    },
+    {
+     "p": "contra",
+     "ini": 82.54,
+     "fin": 82.885
+    },
+    {
+     "p": "un",
+     "ini": 82.885,
+     "fin": 83.058
+    },
+    {
+     "p": "bando,",
+     "ini": 83.058,
+     "fin": 83.402
+    },
+    {
+     "p": "una",
+     "ini": 83.552,
+     "fin": 83.897
+    },
+    {
+     "p": "orden",
+     "ini": 83.897,
+     "fin": 84.242
+    },
+    {
+     "p": "del",
+     "ini": 84.242,
+     "fin": 84.414
+    },
+    {
+     "p": "rey.",
+     "ini": 84.414,
+     "fin": 84.587
+    }
+   ]
+  },
+  {
+   "id": "F16",
+   "texto": "Y comerciar con barcos extranjeros estaba prohibido, aunque fueran de un país aliado, como Francia.",
+   "ini": 84.987,
+   "fin": 90.977,
+   "pausa": 1.0,
+   "palabras": [
+    {
+     "p": "Y",
+     "ini": 84.987,
+     "fin": 85.159
+    },
+    {
+     "p": "comerciar",
+     "ini": 85.159,
+     "fin": 85.677
+    },
+    {
+     "p": "con",
+     "ini": 85.677,
+     "fin": 85.849
+    },
+    {
+     "p": "barcos",
+     "ini": 85.849,
+     "fin": 86.194
+    },
+    {
+     "p": "extranjeros",
+     "ini": 86.194,
+     "fin": 86.884
+    },
+    {
+     "p": "estaba",
+     "ini": 86.884,
+     "fin": 87.401
+    },
+    {
+     "p": "prohibido,",
+     "ini": 87.401,
+     "fin": 88.09
+    },
+    {
+     "p": "aunque",
+     "ini": 88.24,
+     "fin": 88.585
+    },
+    {
+     "p": "fueran",
+     "ini": 88.585,
+     "fin": 88.93
+    },
+    {
+     "p": "de",
+     "ini": 88.93,
+     "fin": 89.103
+    },
+    {
+     "p": "un",
+     "ini": 89.103,
+     "fin": 89.275
+    },
+    {
+     "p": "país",
+     "ini": 89.275,
+     "fin": 89.62
+    },
+    {
+     "p": "aliado,",
+     "ini": 89.62,
+     "fin": 90.137
+    },
+    {
+     "p": "como",
+     "ini": 90.287,
+     "fin": 90.632
+    },
+    {
+     "p": "Francia.",
+     "ini": 90.632,
+     "fin": 90.977
+    }
+   ]
+  },
+  {
+   "id": "F17",
+   "texto": "Y apenas llegó a Lima, el marqués de Castelldosrius se hizo socio de grandes comerciantes venidos de España.",
+   "ini": 91.977,
+   "fin": 98.334,
+   "pausa": 0.3,
+   "palabras": [
+    {
+     "p": "Y",
+     "ini": 91.977,
+     "fin": 92.149
+    },
+    {
+     "p": "apenas",
+     "ini": 92.149,
+     "fin": 92.667
+    },
+    {
+     "p": "llegó",
+     "ini": 92.667,
+     "fin": 93.011
+    },
+    {
+     "p": "a",
+     "ini": 93.011,
+     "fin": 93.184
+    },
+    {
+     "p": "Lima,",
+     "ini": 93.184,
+     "fin": 93.529
+    },
+    {
+     "p": "el",
+     "ini": 93.679,
+     "fin": 93.851
+    },
+    {
+     "p": "marqués",
+     "ini": 93.851,
+     "fin": 94.196
+    },
+    {
+     "p": "de",
+     "ini": 94.196,
+     "fin": 94.368
+    },
+    {
+     "p": "Castelldosrius",
+     "ini": 94.368,
+     "fin": 95.058
+    },
+    {
+     "p": "se",
+     "ini": 95.058,
+     "fin": 95.23
+    },
+    {
+     "p": "hizo",
+     "ini": 95.23,
+     "fin": 95.575
+    },
+    {
+     "p": "socio",
+     "ini": 95.575,
+     "fin": 95.92
+    },
+    {
+     "p": "de",
+     "ini": 95.92,
+     "fin": 96.093
+    },
+    {
+     "p": "grandes",
+     "ini": 96.093,
+     "fin": 96.437
+    },
+    {
+     "p": "comerciantes",
+     "ini": 96.437,
+     "fin": 97.127
+    },
+    {
+     "p": "venidos",
+     "ini": 97.127,
+     "fin": 97.644
+    },
+    {
+     "p": "de",
+     "ini": 97.644,
+     "fin": 97.817
+    },
+    {
+     "p": "España.",
+     "ini": 97.817,
+     "fin": 98.334
+    }
+   ]
+  },
+  {
+   "id": "F18",
+   "texto": "Esos socios hacían contrabando con barcos franceses que llegaban a Pisco, un puerto al sur de Lima.",
+   "ini": 98.634,
+   "fin": 104.301,
+   "pausa": 0.3,
+   "palabras": [
+    {
+     "p": "Esos",
+     "ini": 98.634,
+     "fin": 98.979
+    },
+    {
+     "p": "socios",
+     "ini": 98.979,
+     "fin": 99.324
+    },
+    {
+     "p": "hacían",
+     "ini": 99.324,
+     "fin": 99.841
+    },
+    {
+     "p": "contrabando",
+     "ini": 99.841,
+     "fin": 100.531
+    },
+    {
+     "p": "con",
+     "ini": 100.531,
+     "fin": 100.703
+    },
+    {
+     "p": "barcos",
+     "ini": 100.703,
+     "fin": 101.048
+    },
+    {
+     "p": "franceses",
+     "ini": 101.048,
+     "fin": 101.565
+    },
+    {
+     "p": "que",
+     "ini": 101.565,
+     "fin": 101.737
+    },
+    {
+     "p": "llegaban",
+     "ini": 101.737,
+     "fin": 102.255
+    },
+    {
+     "p": "a",
+     "ini": 102.255,
+     "fin": 102.427
+    },
+    {
+     "p": "Pisco,",
+     "ini": 102.427,
+     "fin": 102.772
+    },
+    {
+     "p": "un",
+     "ini": 102.922,
+     "fin": 103.094
+    },
+    {
+     "p": "puerto",
+     "ini": 103.094,
+     "fin": 103.439
+    },
+    {
+     "p": "al",
+     "ini": 103.439,
+     "fin": 103.612
+    },
+    {
+     "p": "sur",
+     "ini": 103.612,
+     "fin": 103.784
+    },
+    {
+     "p": "de",
+     "ini": 103.784,
+     "fin": 103.956
+    },
+    {
+     "p": "Lima.",
+     "ini": 103.956,
+     "fin": 104.301
+    }
+   ]
+  },
+  {
+   "id": "F19",
+   "texto": "Y las autoridades del lugar eran cómplices.",
+   "ini": 104.601,
+   "fin": 107.187,
+   "pausa": 0.8,
+   "palabras": [
+    {
+     "p": "Y",
+     "ini": 104.601,
+     "fin": 104.773
+    },
+    {
+     "p": "las",
+     "ini": 104.773,
+     "fin": 104.946
+    },
+    {
+     "p": "autoridades",
+     "ini": 104.946,
+     "fin": 105.808
+    },
+    {
+     "p": "del",
+     "ini": 105.808,
+     "fin": 105.98
+    },
+    {
+     "p": "lugar",
+     "ini": 105.98,
+     "fin": 106.325
+    },
+    {
+     "p": "eran",
+     "ini": 106.325,
+     "fin": 106.67
+    },
+    {
+     "p": "cómplices.",
+     "ini": 106.67,
+     "fin": 107.187
+    }
+   ]
+  },
+  {
+   "id": "F20",
+   "texto": "De tres de esos barcos entró carga ilegal por unos tres millones de pesos.",
+   "ini": 107.987,
+   "fin": 112.125,
+   "pausa": 1.0,
+   "palabras": [
+    {
+     "p": "De",
+     "ini": 107.987,
+     "fin": 108.159
+    },
+    {
+     "p": "tres",
+     "ini": 108.159,
+     "fin": 108.332
+    },
+    {
+     "p": "de",
+     "ini": 108.332,
+     "fin": 108.504
+    },
+    {
+     "p": "esos",
+     "ini": 108.504,
+     "fin": 108.849
+    },
+    {
+     "p": "barcos",
+     "ini": 108.849,
+     "fin": 109.194
+    },
+    {
+     "p": "entró",
+     "ini": 109.194,
+     "fin": 109.539
+    },
+    {
+     "p": "carga",
+     "ini": 109.539,
+     "fin": 109.884
+    },
+    {
+     "p": "ilegal",
+     "ini": 109.884,
+     "fin": 110.401
+    },
+    {
+     "p": "por",
+     "ini": 110.401,
+     "fin": 110.573
+    },
+    {
+     "p": "unos",
+     "ini": 110.573,
+     "fin": 110.918
+    },
+    {
+     "p": "tres",
+     "ini": 110.918,
+     "fin": 111.09
+    },
+    {
+     "p": "millones",
+     "ini": 111.09,
+     "fin": 111.608
+    },
+    {
+     "p": "de",
+     "ini": 111.608,
+     "fin": 111.78
+    },
+    {
+     "p": "pesos.",
+     "ini": 111.78,
+     "fin": 112.125
+    }
+   ]
+  },
+  {
+   "id": "F21",
+   "texto": "Los franceses se llevaban la plata del Perú, y los socios se quedaban con la mercadería.",
+   "ini": 113.125,
+   "fin": 118.275,
+   "pausa": 0.4,
+   "palabras": [
+    {
+     "p": "Los",
+     "ini": 113.125,
+     "fin": 113.297
+    },
+    {
+     "p": "franceses",
+     "ini": 113.297,
+     "fin": 113.815
+    },
+    {
+     "p": "se",
+     "ini": 113.815,
+     "fin": 113.987
+    },
+    {
+     "p": "llevaban",
+     "ini": 113.987,
+     "fin": 114.504
+    },
+    {
+     "p": "la",
+     "ini": 114.504,
+     "fin": 114.677
+    },
+    {
+     "p": "plata",
+     "ini": 114.677,
+     "fin": 115.022
+    },
+    {
+     "p": "del",
+     "ini": 115.022,
+     "fin": 115.194
+    },
+    {
+     "p": "Perú,",
+     "ini": 115.194,
+     "fin": 115.539
+    },
+    {
+     "p": "y",
+     "ini": 115.689,
+     "fin": 115.861
+    },
+    {
+     "p": "los",
+     "ini": 115.861,
+     "fin": 116.034
+    },
+    {
+     "p": "socios",
+     "ini": 116.034,
+     "fin": 116.378
+    },
+    {
+     "p": "se",
+     "ini": 116.378,
+     "fin": 116.551
+    },
+    {
+     "p": "quedaban",
+     "ini": 116.551,
+     "fin": 117.068
+    },
+    {
+     "p": "con",
+     "ini": 117.068,
+     "fin": 117.241
+    },
+    {
+     "p": "la",
+     "ini": 117.241,
+     "fin": 117.413
+    },
+    {
+     "p": "mercadería.",
+     "ini": 117.413,
+     "fin": 118.275
+    }
+   ]
+  },
+  {
+   "id": "F22",
+   "texto": "¿Y el virrey?",
+   "ini": 118.675,
+   "fin": 119.365,
+   "pausa": 0.5,
+   "palabras": [
+    {
+     "p": "¿Y",
+     "ini": 118.675,
+     "fin": 118.847
+    },
+    {
+     "p": "el",
+     "ini": 118.847,
+     "fin": 119.02
+    },
+    {
+     "p": "virrey?",
+     "ini": 119.02,
+     "fin": 119.365
+    }
+   ]
+  },
+  {
+   "id": "F23",
+   "texto": "De cada cuatro pesos de esa carga, uno era suyo.",
+   "ini": 119.865,
+   "fin": 123.118,
+   "pausa": 1.0,
+   "palabras": [
+    {
+     "p": "De",
+     "ini": 119.865,
+     "fin": 120.037
+    },
+    {
+     "p": "cada",
+     "ini": 120.037,
+     "fin": 120.382
+    },
+    {
+     "p": "cuatro",
+     "ini": 120.382,
+     "fin": 120.727
+    },
+    {
+     "p": "pesos",
+     "ini": 120.727,
+     "fin": 121.072
+    },
+    {
+     "p": "de",
+     "ini": 121.072,
+     "fin": 121.244
+    },
+    {
+     "p": "esa",
+     "ini": 121.244,
+     "fin": 121.589
+    },
+    {
+     "p": "carga,",
+     "ini": 121.589,
+     "fin": 121.934
+    },
+    {
+     "p": "uno",
+     "ini": 122.084,
+     "fin": 122.429
+    },
+    {
+     "p": "era",
+     "ini": 122.429,
+     "fin": 122.774
+    },
+    {
+     "p": "suyo.",
+     "ini": 122.774,
+     "fin": 123.118
+    }
+   ]
+  },
+  {
+   "id": "F24",
+   "texto": "Si se saca la cuenta, son unos setecientos cincuenta mil pesos.",
+   "ini": 124.118,
+   "fin": 127.716,
+   "pausa": 0.4,
+   "palabras": [
+    {
+     "p": "Si",
+     "ini": 124.118,
+     "fin": 124.29
+    },
+    {
+     "p": "se",
+     "ini": 124.29,
+     "fin": 124.463
+    },
+    {
+     "p": "saca",
+     "ini": 124.463,
+     "fin": 124.808
+    },
+    {
+     "p": "la",
+     "ini": 124.808,
+     "fin": 124.98
+    },
+    {
+     "p": "cuenta,",
+     "ini": 124.98,
+     "fin": 125.325
+    },
+    {
+     "p": "son",
+     "ini": 125.475,
+     "fin": 125.647
+    },
+    {
+     "p": "unos",
+     "ini": 125.647,
+     "fin": 125.992
+    },
+    {
+     "p": "setecientos",
+     "ini": 125.992,
+     "fin": 126.682
+    },
+    {
+     "p": "cincuenta",
+     "ini": 126.682,
+     "fin": 127.199
+    },
+    {
+     "p": "mil",
+     "ini": 127.199,
+     "fin": 127.371
+    },
+    {
+     "p": "pesos.",
+     "ini": 127.371,
+     "fin": 127.716
+    }
+   ]
+  },
+  {
+   "id": "F25",
+   "texto": "Y no los cobraba él en persona: los cobraba a su nombre un asesor de confianza.",
+   "ini": 128.116,
+   "fin": 132.921,
+   "pausa": 1.0,
+   "palabras": [
+    {
+     "p": "Y",
+     "ini": 128.116,
+     "fin": 128.288
+    },
+    {
+     "p": "no",
+     "ini": 128.288,
+     "fin": 128.461
+    },
+    {
+     "p": "los",
+     "ini": 128.461,
+     "fin": 128.633
+    },
+    {
+     "p": "cobraba",
+     "ini": 128.633,
+     "fin": 129.15
+    },
+    {
+     "p": "él",
+     "ini": 129.15,
+     "fin": 129.323
+    },
+    {
+     "p": "en",
+     "ini": 129.323,
+     "fin": 129.495
+    },
+    {
+     "p": "persona:",
+     "ini": 129.495,
+     "fin": 130.013
+    },
+    {
+     "p": "los",
+     "ini": 130.163,
+     "fin": 130.335
+    },
+    {
+     "p": "cobraba",
+     "ini": 130.335,
+     "fin": 130.852
+    },
+    {
+     "p": "a",
+     "ini": 130.852,
+     "fin": 131.025
+    },
+    {
+     "p": "su",
+     "ini": 131.025,
+     "fin": 131.197
+    },
+    {
+     "p": "nombre",
+     "ini": 131.197,
+     "fin": 131.542
+    },
+    {
+     "p": "un",
+     "ini": 131.542,
+     "fin": 131.714
+    },
+    {
+     "p": "asesor",
+     "ini": 131.714,
+     "fin": 132.232
+    },
+    {
+     "p": "de",
+     "ini": 132.232,
+     "fin": 132.404
+    },
+    {
+     "p": "confianza.",
+     "ini": 132.404,
+     "fin": 132.921
+    }
+   ]
+  },
+  {
+   "id": "F26",
+   "texto": "Pero no todos los comerciantes de Lima estaban en ese negocio.",
+   "ini": 133.921,
+   "fin": 137.714,
+   "pausa": 0.3,
+   "palabras": [
+    {
+     "p": "Pero",
+     "ini": 133.921,
+     "fin": 134.266
+    },
+    {
+     "p": "no",
+     "ini": 134.266,
+     "fin": 134.438
+    },
+    {
+     "p": "todos",
+     "ini": 134.438,
+     "fin": 134.783
+    },
+    {
+     "p": "los",
+     "ini": 134.783,
+     "fin": 134.955
+    },
+    {
+     "p": "comerciantes",
+     "ini": 134.955,
+     "fin": 135.645
+    },
+    {
+     "p": "de",
+     "ini": 135.645,
+     "fin": 135.818
+    },
+    {
+     "p": "Lima",
+     "ini": 135.818,
+     "fin": 136.162
+    },
+    {
+     "p": "estaban",
+     "ini": 136.162,
+     "fin": 136.68
+    },
+    {
+     "p": "en",
+     "ini": 136.68,
+     "fin": 136.852
+    },
+    {
+     "p": "ese",
+     "ini": 136.852,
+     "fin": 137.197
+    },
+    {
+     "p": "negocio.",
+     "ini": 137.197,
+     "fin": 137.714
+    }
+   ]
+  },
+  {
+   "id": "F27",
+   "texto": "Un grupo de ellos estaba en contra de ese contrabando: lo consideraban dañino y lo llamaban «corrupto».",
+   "ini": 138.014,
+   "fin": 144.371,
+   "pausa": 0.4,
+   "palabras": [
+    {
+     "p": "Un",
+     "ini": 138.014,
+     "fin": 138.186
+    },
+    {
+     "p": "grupo",
+     "ini": 138.186,
+     "fin": 138.531
+    },
+    {
+     "p": "de",
+     "ini": 138.531,
+     "fin": 138.704
+    },
+    {
+     "p": "ellos",
+     "ini": 138.704,
+     "fin": 139.048
+    },
+    {
+     "p": "estaba",
+     "ini": 139.048,
+     "fin": 139.566
+    },
+    {
+     "p": "en",
+     "ini": 139.566,
+     "fin": 139.738
+    },
+    {
+     "p": "contra",
+     "ini": 139.738,
+     "fin": 140.083
+    },
+    {
+     "p": "de",
+     "ini": 140.083,
+     "fin": 140.255
+    },
+    {
+     "p": "ese",
+     "ini": 140.255,
+     "fin": 140.6
+    },
+    {
+     "p": "contrabando:",
+     "ini": 140.6,
+     "fin": 141.29
+    },
+    {
+     "p": "lo",
+     "ini": 141.44,
+     "fin": 141.612
+    },
+    {
+     "p": "consideraban",
+     "ini": 141.612,
+     "fin": 142.474
+    },
+    {
+     "p": "dañino",
+     "ini": 142.474,
+     "fin": 142.992
+    },
+    {
+     "p": "y",
+     "ini": 142.992,
+     "fin": 143.164
+    },
+    {
+     "p": "lo",
+     "ini": 143.164,
+     "fin": 143.336
+    },
+    {
+     "p": "llamaban",
+     "ini": 143.336,
+     "fin": 143.854
+    },
+    {
+     "p": "«corrupto».",
+     "ini": 143.854,
+     "fin": 144.371
+    }
+   ]
+  },
+  {
+   "id": "F28",
+   "texto": "Ese grupo denunció al marqués de Castelldosrius ante el Consejo de Indias, que desde Madrid vigilaba las colonias para el rey.",
+   "ini": 144.771,
+   "fin": 151.99,
+   "pausa": 1.2,
+   "palabras": [
+    {
+     "p": "Ese",
+     "ini": 144.771,
+     "fin": 145.116
+    },
+    {
+     "p": "grupo",
+     "ini": 145.116,
+     "fin": 145.461
+    },
+    {
+     "p": "denunció",
+     "ini": 145.461,
+     "fin": 145.978
+    },
+    {
+     "p": "al",
+     "ini": 145.978,
+     "fin": 146.15
+    },
+    {
+     "p": "marqués",
+     "ini": 146.15,
+     "fin": 146.495
+    },
+    {
+     "p": "de",
+     "ini": 146.495,
+     "fin": 146.668
+    },
+    {
+     "p": "Castelldosrius",
+     "ini": 146.668,
+     "fin": 147.357
+    },
+    {
+     "p": "ante",
+     "ini": 147.357,
+     "fin": 147.702
+    },
+    {
+     "p": "el",
+     "ini": 147.702,
+     "fin": 147.874
+    },
+    {
+     "p": "Consejo",
+     "ini": 147.874,
+     "fin": 148.392
+    },
+    {
+     "p": "de",
+     "ini": 148.392,
+     "fin": 148.564
+    },
+    {
+     "p": "Indias,",
+     "ini": 148.564,
+     "fin": 148.909
+    },
+    {
+     "p": "que",
+     "ini": 149.059,
+     "fin": 149.231
+    },
+    {
+     "p": "desde",
+     "ini": 149.231,
+     "fin": 149.576
+    },
+    {
+     "p": "Madrid",
+     "ini": 149.576,
+     "fin": 149.921
+    },
+    {
+     "p": "vigilaba",
+     "ini": 149.921,
+     "fin": 150.611
+    },
+    {
+     "p": "las",
+     "ini": 150.611,
+     "fin": 150.783
+    },
+    {
+     "p": "colonias",
+     "ini": 150.783,
+     "fin": 151.3
+    },
+    {
+     "p": "para",
+     "ini": 151.3,
+     "fin": 151.645
+    },
+    {
+     "p": "el",
+     "ini": 151.645,
+     "fin": 151.818
+    },
+    {
+     "p": "rey.",
+     "ini": 151.818,
+     "fin": 151.99
+    }
+   ]
+  },
+  {
+   "id": "F29",
+   "texto": "Y entonces le pasó algo que casi nunca le pasaba a un virrey.",
+   "ini": 153.19,
+   "fin": 156.983,
+   "pausa": 0.6,
+   "palabras": [
+    {
+     "p": "Y",
+     "ini": 153.19,
+     "fin": 153.362
+    },
+    {
+     "p": "entonces",
+     "ini": 153.362,
+     "fin": 153.88
+    },
+    {
+     "p": "le",
+     "ini": 153.88,
+     "fin": 154.052
+    },
+    {
+     "p": "pasó",
+     "ini": 154.052,
+     "fin": 154.397
+    },
+    {
+     "p": "algo",
+     "ini": 154.397,
+     "fin": 154.742
+    },
+    {
+     "p": "que",
+     "ini": 154.742,
+     "fin": 154.914
+    },
+    {
+     "p": "casi",
+     "ini": 154.914,
+     "fin": 155.259
+    },
+    {
+     "p": "nunca",
+     "ini": 155.259,
+     "fin": 155.604
+    },
+    {
+     "p": "le",
+     "ini": 155.604,
+     "fin": 155.776
+    },
+    {
+     "p": "pasaba",
+     "ini": 155.776,
+     "fin": 156.293
+    },
+    {
+     "p": "a",
+     "ini": 156.293,
+     "fin": 156.466
+    },
+    {
+     "p": "un",
+     "ini": 156.466,
+     "fin": 156.638
+    },
+    {
+     "p": "virrey.",
+     "ini": 156.638,
+     "fin": 156.983
+    }
+   ]
+  },
+  {
+   "id": "F30",
+   "texto": "En mil setecientos nueve, al marqués de Castelldosrius lo separaron del cargo.",
+   "ini": 157.583,
+   "fin": 161.871,
+   "pausa": 1.6,
+   "palabras": [
+    {
+     "p": "En",
+     "ini": 157.583,
+     "fin": 157.755
+    },
+    {
+     "p": "mil",
+     "ini": 157.755,
+     "fin": 157.928
+    },
+    {
+     "p": "setecientos",
+     "ini": 157.928,
+     "fin": 158.617
+    },
+    {
+     "p": "nueve,",
+     "ini": 158.617,
+     "fin": 158.962
+    },
+    {
+     "p": "al",
+     "ini": 159.112,
+     "fin": 159.285
+    },
+    {
+     "p": "marqués",
+     "ini": 159.285,
+     "fin": 159.63
+    },
+    {
+     "p": "de",
+     "ini": 159.63,
+     "fin": 159.802
+    },
+    {
+     "p": "Castelldosrius",
+     "ini": 159.802,
+     "fin": 160.492
+    },
+    {
+     "p": "lo",
+     "ini": 160.492,
+     "fin": 160.664
+    },
+    {
+     "p": "separaron",
+     "ini": 160.664,
+     "fin": 161.354
+    },
+    {
+     "p": "del",
+     "ini": 161.354,
+     "fin": 161.526
+    },
+    {
+     "p": "cargo.",
+     "ini": 161.526,
+     "fin": 161.871
+    }
+   ]
+  },
+  {
+   "id": "F31",
+   "texto": "¿Era corrupto?",
+   "ini": 163.471,
+   "fin": 164.333,
+   "pausa": 0.5,
+   "palabras": [
+    {
+     "p": "¿Era",
+     "ini": 163.471,
+     "fin": 163.816
+    },
+    {
+     "p": "corrupto?",
+     "ini": 163.816,
+     "fin": 164.333
+    }
+   ]
+  },
+  {
+   "id": "F32",
+   "texto": "Quiroz compara a ocho virreyes de distintas épocas, y a él le calcula las ganancias ilegales más altas.",
+   "ini": 164.833,
+   "fin": 171.19,
+   "pausa": 0.3,
+   "palabras": [
+    {
+     "p": "Quiroz",
+     "ini": 164.833,
+     "fin": 165.178
+    },
+    {
+     "p": "compara",
+     "ini": 165.178,
+     "fin": 165.695
+    },
+    {
+     "p": "a",
+     "ini": 165.695,
+     "fin": 165.867
+    },
+    {
+     "p": "ocho",
+     "ini": 165.867,
+     "fin": 166.212
+    },
+    {
+     "p": "virreyes",
+     "ini": 166.212,
+     "fin": 166.73
+    },
+    {
+     "p": "de",
+     "ini": 166.73,
+     "fin": 166.902
+    },
+    {
+     "p": "distintas",
+     "ini": 166.902,
+     "fin": 167.419
+    },
+    {
+     "p": "épocas,",
+     "ini": 167.419,
+     "fin": 167.936
+    },
+    {
+     "p": "y",
+     "ini": 168.086,
+     "fin": 168.259
+    },
+    {
+     "p": "a",
+     "ini": 168.259,
+     "fin": 168.431
+    },
+    {
+     "p": "él",
+     "ini": 168.431,
+     "fin": 168.604
+    },
+    {
+     "p": "le",
+     "ini": 168.604,
+     "fin": 168.776
+    },
+    {
+     "p": "calcula",
+     "ini": 168.776,
+     "fin": 169.293
+    },
+    {
+     "p": "las",
+     "ini": 169.293,
+     "fin": 169.466
+    },
+    {
+     "p": "ganancias",
+     "ini": 169.466,
+     "fin": 169.983
+    },
+    {
+     "p": "ilegales",
+     "ini": 169.983,
+     "fin": 170.673
+    },
+    {
+     "p": "más",
+     "ini": 170.673,
+     "fin": 170.845
+    },
+    {
+     "p": "altas.",
+     "ini": 170.845,
+     "fin": 171.19
+    }
+   ]
+  },
+  {
+   "id": "F33",
+   "texto": "Unos cuatrocientos mil pesos al año, calculados por lo bajo.",
+   "ini": 171.49,
+   "fin": 175.088,
+   "pausa": 0.4,
+   "palabras": [
+    {
+     "p": "Unos",
+     "ini": 171.49,
+     "fin": 171.835
+    },
+    {
+     "p": "cuatrocientos",
+     "ini": 171.835,
+     "fin": 172.524
+    },
+    {
+     "p": "mil",
+     "ini": 172.524,
+     "fin": 172.697
+    },
+    {
+     "p": "pesos",
+     "ini": 172.697,
+     "fin": 173.042
+    },
+    {
+     "p": "al",
+     "ini": 173.042,
+     "fin": 173.214
+    },
+    {
+     "p": "año,",
+     "ini": 173.214,
+     "fin": 173.559
+    },
+    {
+     "p": "calculados",
+     "ini": 173.709,
+     "fin": 174.399
+    },
+    {
+     "p": "por",
+     "ini": 174.399,
+     "fin": 174.571
+    },
+    {
+     "p": "lo",
+     "ini": 174.571,
+     "fin": 174.743
+    },
+    {
+     "p": "bajo.",
+     "ini": 174.743,
+     "fin": 175.088
+    }
+   ]
+  },
+  {
+   "id": "F34",
+   "texto": "Y a esas ganancias, Quiroz las llama el «premio» del virrey.",
+   "ini": 175.488,
+   "fin": 178.741,
+   "pausa": 0.3,
+   "palabras": [
+    {
+     "p": "Y",
+     "ini": 175.488,
+     "fin": 175.66
+    },
+    {
+     "p": "a",
+     "ini": 175.66,
+     "fin": 175.833
+    },
+    {
+     "p": "esas",
+     "ini": 175.833,
+     "fin": 176.178
+    },
+    {
+     "p": "ganancias,",
+     "ini": 176.178,
+     "fin": 176.695
+    },
+    {
+     "p": "Quiroz",
+     "ini": 176.845,
+     "fin": 177.19
+    },
+    {
+     "p": "las",
+     "ini": 177.19,
+     "fin": 177.362
+    },
+    {
+     "p": "llama",
+     "ini": 177.362,
+     "fin": 177.707
+    },
+    {
+     "p": "el",
+     "ini": 177.707,
+     "fin": 177.879
+    },
+    {
+     "p": "«premio»",
+     "ini": 177.879,
+     "fin": 178.224
+    },
+    {
+     "p": "del",
+     "ini": 178.224,
+     "fin": 178.397
+    },
+    {
+     "p": "virrey.",
+     "ini": 178.397,
+     "fin": 178.741
+    }
+   ]
+  },
+  {
+   "id": "F35",
+   "texto": "El cargo se lo habían dado como premio, y él se cobró otro.",
+   "ini": 179.041,
+   "fin": 182.812,
+   "pausa": 1.2,
+   "palabras": [
+    {
+     "p": "El",
+     "ini": 179.041,
+     "fin": 179.213
+    },
+    {
+     "p": "cargo",
+     "ini": 179.213,
+     "fin": 179.558
+    },
+    {
+     "p": "se",
+     "ini": 179.558,
+     "fin": 179.731
+    },
+    {
+     "p": "lo",
+     "ini": 179.731,
+     "fin": 179.903
+    },
+    {
+     "p": "habían",
+     "ini": 179.903,
+     "fin": 180.42
+    },
+    {
+     "p": "dado",
+     "ini": 180.42,
+     "fin": 180.765
+    },
+    {
+     "p": "como",
+     "ini": 180.765,
+     "fin": 181.11
+    },
+    {
+     "p": "premio,",
+     "ini": 181.11,
+     "fin": 181.455
+    },
+    {
+     "p": "y",
+     "ini": 181.605,
+     "fin": 181.777
+    },
+    {
+     "p": "él",
+     "ini": 181.777,
+     "fin": 181.95
+    },
+    {
+     "p": "se",
+     "ini": 181.95,
+     "fin": 182.122
+    },
+    {
+     "p": "cobró",
+     "ini": 182.122,
+     "fin": 182.467
+    },
+    {
+     "p": "otro.",
+     "ini": 182.467,
+     "fin": 182.812
+    }
+   ]
+  },
+  {
+   "id": "F36",
+   "texto": "¿Y recibió algún castigo, además de perder el cargo?",
+   "ini": 184.012,
+   "fin": 187.265,
+   "pausa": 0.5,
+   "palabras": [
+    {
+     "p": "¿Y",
+     "ini": 184.012,
+     "fin": 184.184
+    },
+    {
+     "p": "recibió",
+     "ini": 184.184,
+     "fin": 184.702
+    },
+    {
+     "p": "algún",
+     "ini": 184.702,
+     "fin": 185.046
+    },
+    {
+     "p": "castigo,",
+     "ini": 185.046,
+     "fin": 185.564
+    },
+    {
+     "p": "además",
+     "ini": 185.714,
+     "fin": 186.231
+    },
+    {
+     "p": "de",
+     "ini": 186.231,
+     "fin": 186.403
+    },
+    {
+     "p": "perder",
+     "ini": 186.403,
+     "fin": 186.748
+    },
+    {
+     "p": "el",
+     "ini": 186.748,
+     "fin": 186.921
+    },
+    {
+     "p": "cargo?",
+     "ini": 186.921,
+     "fin": 187.265
+    }
+   ]
+  },
+  {
+   "id": "F37",
+   "texto": "El marqués de Castelldosrius apeló, y murió en Lima al año siguiente, mientras esperaba la respuesta.",
+   "ini": 187.765,
+   "fin": 193.755,
+   "pausa": 1.0,
+   "palabras": [
+    {
+     "p": "El",
+     "ini": 187.765,
+     "fin": 187.937
+    },
+    {
+     "p": "marqués",
+     "ini": 187.937,
+     "fin": 188.282
+    },
+    {
+     "p": "de",
+     "ini": 188.282,
+     "fin": 188.455
+    },
+    {
+     "p": "Castelldosrius",
+     "ini": 188.455,
+     "fin": 189.144
+    },
+    {
+     "p": "apeló,",
+     "ini": 189.144,
+     "fin": 189.662
+    },
+    {
+     "p": "y",
+     "ini": 189.812,
+     "fin": 189.984
+    },
+    {
+     "p": "murió",
+     "ini": 189.984,
+     "fin": 190.329
+    },
+    {
+     "p": "en",
+     "ini": 190.329,
+     "fin": 190.501
+    },
+    {
+     "p": "Lima",
+     "ini": 190.501,
+     "fin": 190.846
+    },
+    {
+     "p": "al",
+     "ini": 190.846,
+     "fin": 191.018
+    },
+    {
+     "p": "año",
+     "ini": 191.018,
+     "fin": 191.363
+    },
+    {
+     "p": "siguiente,",
+     "ini": 191.363,
+     "fin": 191.881
+    },
+    {
+     "p": "mientras",
+     "ini": 192.031,
+     "fin": 192.375
+    },
+    {
+     "p": "esperaba",
+     "ini": 192.375,
+     "fin": 193.065
+    },
+    {
+     "p": "la",
+     "ini": 193.065,
+     "fin": 193.237
+    },
+    {
+     "p": "respuesta.",
+     "ini": 193.237,
+     "fin": 193.755
+    }
+   ]
+  },
+  {
+   "id": "F38",
+   "texto": "Recién en mil setecientos diecisiete llegó su juicio de residencia, el juicio que debía revisar y castigar los abusos de su gobierno.",
+   "ini": 194.755,
+   "fin": 202.664,
+   "pausa": 0.4,
+   "palabras": [
+    {
+     "p": "Recién",
+     "ini": 194.755,
+     "fin": 195.1
+    },
+    {
+     "p": "en",
+     "ini": 195.1,
+     "fin": 195.272
+    },
+    {
+     "p": "mil",
+     "ini": 195.272,
+     "fin": 195.445
+    },
+    {
+     "p": "setecientos",
+     "ini": 195.445,
+     "fin": 196.134
+    },
+    {
+     "p": "diecisiete",
+     "ini": 196.134,
+     "fin": 196.824
+    },
+    {
+     "p": "llegó",
+     "ini": 196.824,
+     "fin": 197.169
+    },
+    {
+     "p": "su",
+     "ini": 197.169,
+     "fin": 197.341
+    },
+    {
+     "p": "juicio",
+     "ini": 197.341,
+     "fin": 197.686
+    },
+    {
+     "p": "de",
+     "ini": 197.686,
+     "fin": 197.858
+    },
+    {
+     "p": "residencia,",
+     "ini": 197.858,
+     "fin": 198.548
+    },
+    {
+     "p": "el",
+     "ini": 198.698,
+     "fin": 198.871
+    },
+    {
+     "p": "juicio",
+     "ini": 198.871,
+     "fin": 199.215
+    },
+    {
+     "p": "que",
+     "ini": 199.215,
+     "fin": 199.388
+    },
+    {
+     "p": "debía",
+     "ini": 199.388,
+     "fin": 199.905
+    },
+    {
+     "p": "revisar",
+     "ini": 199.905,
+     "fin": 200.422
+    },
+    {
+     "p": "y",
+     "ini": 200.422,
+     "fin": 200.595
+    },
+    {
+     "p": "castigar",
+     "ini": 200.595,
+     "fin": 201.112
+    },
+    {
+     "p": "los",
+     "ini": 201.112,
+     "fin": 201.284
+    },
+    {
+     "p": "abusos",
+     "ini": 201.284,
+     "fin": 201.802
+    },
+    {
+     "p": "de",
+     "ini": 201.802,
+     "fin": 201.974
+    },
+    {
+     "p": "su",
+     "ini": 201.974,
+     "fin": 202.146
+    },
+    {
+     "p": "gobierno.",
+     "ini": 202.146,
+     "fin": 202.664
+    }
+   ]
+  },
+  {
+   "id": "F39",
+   "texto": "La mayoría de las veces, esos juicios terminaban en una absolución o en un regaño.",
+   "ini": 203.064,
+   "fin": 208.386,
+   "pausa": 0.4,
+   "palabras": [
+    {
+     "p": "La",
+     "ini": 203.064,
+     "fin": 203.236
+    },
+    {
+     "p": "mayoría",
+     "ini": 203.236,
+     "fin": 203.926
+    },
+    {
+     "p": "de",
+     "ini": 203.926,
+     "fin": 204.098
+    },
+    {
+     "p": "las",
+     "ini": 204.098,
+     "fin": 204.271
+    },
+    {
+     "p": "veces,",
+     "ini": 204.271,
+     "fin": 204.616
+    },
+    {
+     "p": "esos",
+     "ini": 204.766,
+     "fin": 205.111
+    },
+    {
+     "p": "juicios",
+     "ini": 205.111,
+     "fin": 205.455
+    },
+    {
+     "p": "terminaban",
+     "ini": 205.455,
+     "fin": 206.145
+    },
+    {
+     "p": "en",
+     "ini": 206.145,
+     "fin": 206.317
+    },
+    {
+     "p": "una",
+     "ini": 206.317,
+     "fin": 206.662
+    },
+    {
+     "p": "absolución",
+     "ini": 206.662,
+     "fin": 207.352
+    },
+    {
+     "p": "o",
+     "ini": 207.352,
+     "fin": 207.524
+    },
+    {
+     "p": "en",
+     "ini": 207.524,
+     "fin": 207.697
+    },
+    {
+     "p": "un",
+     "ini": 207.697,
+     "fin": 207.869
+    },
+    {
+     "p": "regaño.",
+     "ini": 207.869,
+     "fin": 208.386
+    }
+   ]
+  },
+  {
+   "id": "F40",
+   "texto": "Él ya había muerto, así que respondían sus herederos.",
+   "ini": 208.786,
+   "fin": 212.212,
+   "pausa": 0.6,
+   "palabras": [
+    {
+     "p": "Él",
+     "ini": 208.786,
+     "fin": 208.958
+    },
+    {
+     "p": "ya",
+     "ini": 208.958,
+     "fin": 209.131
+    },
+    {
+     "p": "había",
+     "ini": 209.131,
+     "fin": 209.648
+    },
+    {
+     "p": "muerto,",
+     "ini": 209.648,
+     "fin": 209.993
+    },
+    {
+     "p": "así",
+     "ini": 210.143,
+     "fin": 210.488
+    },
+    {
+     "p": "que",
+     "ini": 210.488,
+     "fin": 210.66
+    },
+    {
+     "p": "respondían",
+     "ini": 210.66,
+     "fin": 211.35
+    },
+    {
+     "p": "sus",
+     "ini": 211.35,
+     "fin": 211.522
+    },
+    {
+     "p": "herederos.",
+     "ini": 211.522,
+     "fin": 212.212
+    }
+   ]
+  },
+  {
+   "id": "F41",
+   "texto": "Y como era de prever, el juicio no los castigó en serio.",
+   "ini": 212.812,
+   "fin": 216.238,
+   "pausa": 2.8,
+   "palabras": [
+    {
+     "p": "Y",
+     "ini": 212.812,
+     "fin": 212.984
+    },
+    {
+     "p": "como",
+     "ini": 212.984,
+     "fin": 213.329
+    },
+    {
+     "p": "era",
+     "ini": 213.329,
+     "fin": 213.674
+    },
+    {
+     "p": "de",
+     "ini": 213.674,
+     "fin": 213.846
+    },
+    {
+     "p": "prever,",
+     "ini": 213.846,
+     "fin": 214.191
+    },
+    {
+     "p": "el",
+     "ini": 214.341,
+     "fin": 214.514
+    },
+    {
+     "p": "juicio",
+     "ini": 214.514,
+     "fin": 214.859
+    },
+    {
+     "p": "no",
+     "ini": 214.859,
+     "fin": 215.031
+    },
+    {
+     "p": "los",
+     "ini": 215.031,
+     "fin": 215.203
+    },
+    {
+     "p": "castigó",
+     "ini": 215.203,
+     "fin": 215.721
+    },
+    {
+     "p": "en",
+     "ini": 215.721,
+     "fin": 215.893
+    },
+    {
+     "p": "serio.",
+     "ini": 215.893,
+     "fin": 216.238
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+# sh10 · V3 · texto para la voz, una frase por línea: ID | frase | pausa después (s). Lo que va entre [] no se lee.
+# Las etiquetas de eleven_v4 ([calm], [slow]…) están en ../guion.md §1; aquí solo el texto y el aire.
+F01 | Lima, mil setecientos siete. | 0.3
+F02 | Llega un nuevo virrey, el marqués de Castelldosrius, y llega lleno de deudas. | 0.6
+F03 | Y aquí terminaría metido en un escándalo que llegó hasta Madrid. | 1.0
+F04 | El virrey gobernaba el Perú en nombre del rey de España, y era la autoridad más alta del virreinato. | 0.6
+F05 | Por entonces, hasta ese cargo se podía comprar: en la década de mil seiscientos noventa, un virrey del Perú pagó por el suyo. | 0.4
+F06 | Al marqués de Castelldosrius no le hizo falta comprarlo: se lo dieron como premio. | 1.0
+F07 | En España había guerra por la corona, y él tomó partido. | 0.3
+F08 | Como embajador en la corte de Francia, apoyó sin condiciones al nuevo rey, Felipe Quinto, nieto del rey francés. | 0.4
+F09 | Pero esa misma guerra le quitó sus propiedades en Barcelona, cuando la ciudad cayó en manos del partido rival. | 1.0
+F10 | Llegó al Perú con favores por devolver y con un séquito enorme: parientes, criados y muchos franceses. | 0.5
+F11 | Un hombre con deudas y con el poder de un virrey tenía una salida a la mano: el propio cargo. | 0.5
+F12 | El historiador Alfonso Quiroz lo dice con cuidado: tal vez contaba con recuperar su fortuna y enriquecerse en el Perú. | 1.5
+F13 | En esos años, la Corona española perseguía el contrabando. | 0.3
+F14 | El contrabando era meter mercadería sin pagar los impuestos del rey. | 0.3
+F15 | La palabra lo dice: ir contra un bando, una orden del rey. | 0.4
+F16 | Y comerciar con barcos extranjeros estaba prohibido, aunque fueran de un país aliado, como Francia. | 1.0
+F17 | Y apenas llegó a Lima, el marqués de Castelldosrius se hizo socio de grandes comerciantes venidos de España. | 0.3
+F18 | Esos socios hacían contrabando con barcos franceses que llegaban a Pisco, un puerto al sur de Lima. | 0.3
+F19 | Y las autoridades del lugar eran cómplices. | 0.8
+F20 | De tres de esos barcos entró carga ilegal por unos tres millones de pesos. | 1.0
+F21 | Los franceses se llevaban la plata del Perú, y los socios se quedaban con la mercadería. | 0.4
+F22 | ¿Y el virrey? | 0.5
+F23 | De cada cuatro pesos de esa carga, uno era suyo. | 1.0
+F24 | Si se saca la cuenta, son unos setecientos cincuenta mil pesos. | 0.4
+F25 | Y no los cobraba él en persona: los cobraba a su nombre un asesor de confianza. | 1.0
+F26 | Pero no todos los comerciantes de Lima estaban en ese negocio. | 0.3
+F27 | Un grupo de ellos estaba en contra de ese contrabando: lo consideraban dañino y lo llamaban «corrupto». | 0.4
+F28 | Ese grupo denunció al marqués de Castelldosrius ante el Consejo de Indias, que desde Madrid vigilaba las colonias para el rey. | 1.2
+F29 | Y entonces le pasó algo que casi nunca le pasaba a un virrey. | 0.6
+F30 | En mil setecientos nueve, al marqués de Castelldosrius lo separaron del cargo. | 1.6
+F31 | ¿Era corrupto? | 0.5
+F32 | Quiroz compara a ocho virreyes de distintas épocas, y a él le calcula las ganancias ilegales más altas. | 0.3
+F33 | Unos cuatrocientos mil pesos al año, calculados por lo bajo. | 0.4
+F34 | Y a esas ganancias, Quiroz las llama el «premio» del virrey. | 0.3
+F35 | El cargo se lo habían dado como premio, y él se cobró otro. | 1.2
+F36 | ¿Y recibió algún castigo, además de perder el cargo? | 0.5
+F37 | El marqués de Castelldosrius apeló, y murió en Lima al año siguiente, mientras esperaba la respuesta. | 1.0
+F38 | Recién en mil setecientos diecisiete llegó su juicio de residencia, el juicio que debía revisar y castigar los abusos de su gobierno. | 0.4
+F39 | La mayoría de las veces, esos juicios terminaban en una absolución o en un regaño. | 0.4
+F40 | Él ya había muerto, así que respondían sus herederos. | 0.6
+F41 | Y como era de prever, el juicio no los castigó en serio. | 2.8
