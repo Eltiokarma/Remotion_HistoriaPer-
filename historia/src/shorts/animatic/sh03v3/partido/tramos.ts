@@ -99,7 +99,8 @@ export const PARTE2: readonly Tramo[] = [
   },
 ];
 /** voz 75,146 s (ronda 6); «castigo.» termina en ~75,0 s; el sello en 74,75; desde 76,05 el epílogo del 1812 (`Epilogo1812.tsx`), 4,2 s */
-export const DURACION_PARTE2_S = 80.21;
+/** ronda 10: +2,5 s para el cartel «síguenos para más» después del 1812 (Epilogo1812) */
+export const DURACION_PARTE2_S = 82.71;
 /** «ley» de «la ley eximía» (R9): entra el rótulo «exentos por ley» */
 export const EXENTOS_P2_S = 31.24;
 

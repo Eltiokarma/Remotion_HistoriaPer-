@@ -19,7 +19,12 @@ import { FINAL_P2 } from './FinalSh03';
  * - La etiqueta cae con peso (`tenso`, 0,4 s), golpea el cordón y se balancea hasta quedar quieta. Composición C (asimetría): la
  *   vara en el tercio izquierdo, la masa de la etiqueta hacia el derecho; las dos líneas alineadas a la izquierda en x local 70.
  */
-export const EPI = { corte: FINAL_P2.sello + 1.3 } as const;
+export const EPI = { corte: FINAL_P2.sello + 1.3, sigue: FINAL_P2.sello + 4.85 } as const;
+// ronda 10 (Karma: «ponle bibliografía de Quiroz igual que la de Ulloa… y al final un cartel de "síguenos para más"»):
+// - la cita va en la misma placa de papel y en el mismo lugar que la de Ulloa del plano anterior (borde derecho en 1048), con la
+//   página del 1812 (p. 72, «sería abolida solo en 1812»); entra cuando la etiqueta se asienta;
+// - el cartel entra 2,9 s después de que la etiqueta toca (tiempo de leerla), en tinta como la etiqueta, con el mismo borde derecho
+//   que la placa, encima de ella; la placa se queda hasta el final (57 caracteres: 3,4 s de lectura a 17 por segundo).
 
 /** el pomo baja respecto de R2 para que la etiqueta quede en el centro óptico (y ≈ 1000), no en el tercio de arriba */
 const POMO = { x: 200, y: 620 };
@@ -57,7 +62,23 @@ export const Epilogo1812: React.FC<{ t: number }> = ({ t }) => {
             hasta <tspan {...claveTipo(true)}>1812</tspan>
           </text>
         </g>
+        {/* cita de Quiroz: placa de papel como la de Ulloa */}
+        <g fontFamily={fuente.maquina} fontSize={32} fill={TINTA.tinta} textAnchor="end"
+          opacity={tramo(t, toca + 0.3, 0.4, 'natural')}>
+          <rect x={376} y={1774} width={672} height={100} rx={6} fill={TINTA.luz} opacity={0.92} stroke={TINTA.tinta} strokeWidth={2} />
+          <text x={1024} y={1810}>Quiroz, Historia de la corrupción</text>
+          <text x={1024} y={1856}>en el Perú (2013), p. 72</text>
+        </g>
+        {/* síguenos para más */}
+        {t >= EPI.sigue ? (
+          <g opacity={tramo(t, EPI.sigue, 0.3, 'natural')} transform={`translate(0 ${(40 * (1 - tramo(t, EPI.sigue, 0.45, 'pesado'))).toFixed(1)})`}>
+            <rect x={218} y={1580} width={830} height={170} rx={10} fill={TINTA.tinta} />
+            <rect x={232} y={1594} width={802} height={142} rx={6} fill="none" stroke={TINTA.luz} strokeWidth={3} opacity={0.55} />
+            <text x={633} y={1690} textAnchor="middle" fontFamily={fuente.maquina} fontSize={64} fill={TINTA.luz}>síguenos para más</text>
+          </g>
+        ) : null}
       </svg>
+      <Sfx nombre="higgsfield/35-clic-madera-a" en={EPI.sigue + 0.25} fps={fps} volumen={0.1} />
       <Sfx nombre="higgsfield/35-clic-madera-c" en={toca - 0.02} fps={fps} volumen={0.1} />
       <Sfx nombre="golpe" en={toca} fps={fps} volumen={0.05} dura={0.6} />
     </div>
