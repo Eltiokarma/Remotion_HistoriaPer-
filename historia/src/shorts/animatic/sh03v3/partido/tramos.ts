@@ -62,7 +62,7 @@ export const PARTE2: readonly Tramo[] = [
   },
   {
     que: 'R1–R4 · la etiqueta cae en la vara en la pausa; «Desde 1678» (R2), la Corona, criollos ricos',
-    anclas: [[11.45, 76.5], [12.45, 77.585], [12.8, 78.685], [14.5, 80.945], [14.86, 81.405], [16.8, 82.985], [17.28, 83.465]],
+    anclas: [[11.75, 76.8], [12.45, 77.585], [12.8, 78.685], [14.5, 80.945], [14.86, 81.405], [16.8, 82.985], [17.28, 83.465]],
     hasta: 83.95,
   },
   {
@@ -70,7 +70,7 @@ export const PARTE2: readonly Tramo[] = [
     anclas: [[17.95, 86.665], [18.54, 87.085], [19.66, 88.525], [20.32, 89.205], [21.56, 90.405]],
     hasta: 91.95,
   },
-  { que: 'Q4 · la fila: «Cada indio varón adulto debía pagar un tributo»', anclas: [[23.0, 36.03], [23.72, 36.787], [25.3, 38.347]], hasta: 39.4 },
+  { que: 'Q4 · la fila: «Cada indio varón adulto debía pagar un tributo»', anclas: [[23.0, 36.03], [23.72, 36.787], [24.8, 38.347]], hasta: 39.4 },
   { que: 'Q8 · la mano y los 4 a 9 pesos', anclas: [[26.2, 44.067], [27.54, 45.367], [28.06, 45.887]], hasta: 46.64 },
   // ronda 6 (Karma, 2026-12-17): fuera Q10–Q11 («Esa plata tenía que subir a las cajas reales, el tesoro del rey»); Q8 se
   // sostiene en la pausa tras «año.» y R9 entra con «Pero»
@@ -88,13 +88,13 @@ export const PARTE2: readonly Tramo[] = [
     // ronda 5: sin «Ese recuento se llamaba revisita»; el rótulo «revisita · recuento de indios» (que se escribe en V4e 122,2) lo
     // define en pantalla bajo «y la revisita descubrió el truco»; el libro se abre rápido (2,4×) y llega a «Con ayuda» en su cuadro
     que: 'R8 · la revisita con su rótulo; el libro se abre; las dos cuentas',
-    anclas: [[46.36, 121.95], [47.81, 124.9], [47.91, 126.8], [48.89, 129.205], [59.85, 140.158]],
-    hasta: 147.5,
+    anclas: [[46.36, 123.35], [47.81, 124.9], [47.91, 126.8], [48.89, 129.205], [59.85, 140.158]],
+    hasta: 140.95,
   },
   {
     // ronda 5: sin «La segunda era más corta»: la línea punteada que compara las dos columnas pasa en el aire antes del golpe (2,8×)
     que: 'T1–T4 · la comparación de las dos columnas, sin voz; el golpe; quieto en el silencio',
-    anclas: [[60.36, 141.0], [61.203, 143.178]],
+    anclas: [[61.2, 143.24]],
     hasta: 147.5,
   },
 ];
