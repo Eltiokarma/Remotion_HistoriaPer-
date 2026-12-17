@@ -21,6 +21,7 @@ import { ArbolSh03 } from './shorts/animatic/sh03v3/ArbolSh03';
 import { DURACION_V4 as DURACION_SH03V4 } from './shorts/animatic/sh03v3/retiempo';
 import { DURACION_PARTE, ParteSh03 } from './shorts/animatic/sh03v3/partido/ParteSh03';
 import { DURACION_SH10_PROPUESTAS, Sh10Propuestas } from './shorts/animatic/sh10/Sh10Propuestas';
+import { DURACION_SH08, Sh08Animatic } from './shorts/animatic/sh08/Sh08Animatic';
 
 /** Valida el JSON, mide la voz de cada escena y calcula la duración total. */
 const calcular: CalculateMetadataFunction<PropsVideo> = async ({ props }) => {
@@ -77,6 +78,8 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="sh03-parte2" component={ParteSh03} defaultProps={{ parte: 2 as const }} durationInFrames={DURACION_PARTE[2]} fps={30} width={540} height={960} />
       {/* sh10 · imágenes propuestas (cuadros fijos, una lámina cada 10 cuadros): videos/shorts/ep1/sh10/v2/propuestas/README.md */}
       <Composition id="sh10-propuestas" component={Sh10Propuestas} defaultProps={{ lamina: '', rejilla: false }} durationInFrames={DURACION_SH10_PROPUESTAS} fps={30} width={540} height={960} />
+      {/* sh08 · animatic sin voz, tiempos estimados: videos/shorts/ep1/sh08/planos.md */}
+      <Composition id="sh08-animatic" component={Sh08Animatic} defaultProps={{ guia: true }} durationInFrames={DURACION_SH08} fps={30} width={540} height={960} />
       {/* hoja de estilo de tinta de la serie (Vuelta S): videos/shorts/ep1/S/README.md */}
       {([1, 2, 3] as const).map((h) => (
         <Still key={h} id={`hoja-tinta-${h}`} component={HojaEstilo} defaultProps={{ hoja: h }} width={1080} height={1920} />

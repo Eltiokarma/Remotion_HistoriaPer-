@@ -40,14 +40,20 @@ const salida = [];
 for (const f of datos.frases) {
   const s = silabas(f.texto);
   const dura = s / SPS;
-  salida.push({ id: f.id, entra: +t.toFixed(2), sale: +(t + dura).toFixed(2), silabas: s, palabras: f.texto.split(/\s+/).length });
+  // cada palabra entra cuando la voz llegó a su primera sílaba (lineal en sílabas: así lo dará whisper, palabra por palabra)
+  let acc = 0;
+  const palabras = f.texto.split(/\s+/).map((p) => { const w = { p: p.replace(/[^\p{L}\p{N}]/gu, '').toLowerCase(), t: +(t + acc / SPS).toFixed(2) }; acc += silabasPalabra(p); return w; });
+  salida.push({ id: f.id, entra: +t.toFixed(2), sale: +(t + dura).toFixed(2), silabas: s, palabras });
   t += dura + (f.aire ?? datos.pausa_defecto);
 }
 const total = +t.toFixed(2);
-fs.writeFileSync(path.join(aqui, 'tiempos_estimados.json'), JSON.stringify({ origen: `estimado a ${SPS} sílabas/s desde frases.json (sin voz)`, sps: SPS, total_s: total, frases: salida }, null, 1) + '\n');
+const mapa = JSON.stringify({ origen: `estimado a ${SPS} sílabas/s desde frases.json (sin voz)`, sps: SPS, total_s: total, frases: salida });
+fs.writeFileSync(path.join(aqui, 'tiempos_estimados.json'), mapa + '\n');
+// la copia que lee el animatic (src no importa de videos/)
+fs.writeFileSync(path.join(aqui, '../../../../src/shorts/animatic/sh08/tiempos.json'), mapa + '\n');
 const sil = salida.reduce((a, b) => a + b.silabas, 0);
 console.log(`${salida.length} frases · ${sil} sílabas · voz ${(sil / SPS).toFixed(1)} s · con pausas y cola ${total} s (${Math.floor(total / 60)}:${String(Math.round(total % 60)).padStart(2, '0')})`);
-for (const f of salida) console.log(`${f.id}  ${f.entra.toFixed(2).padStart(6)} → ${f.sale.toFixed(2).padStart(6)}  ${String(f.silabas).padStart(3)} síl · ${f.palabras} pal`);
+for (const f of salida) console.log(`${f.id}  ${f.entra.toFixed(2).padStart(6)} → ${f.sale.toFixed(2).padStart(6)}  ${String(f.silabas).padStart(3)} síl · ${f.palabras.length} pal`);
 // tramos sin pausa ≥ 1 s (historia/CLAUDE.md §8: ninguno de más de 25 s)
 let desde = INICIO, peor = 0;
 datos.frases.forEach((f, i) => { if ((f.aire ?? 0) >= 1 || i === datos.frases.length - 1) { peor = Math.max(peor, salida[i].sale - desde); desde = salida[i].sale + (f.aire ?? 0); } });
