@@ -25,7 +25,7 @@ import { rigDe2 } from '../personajes2/elenco';
  * | «corregidor» | apoyo | «corregidor» (8,54) | rótulo |
  */
 // ronda 4 (2026-12-17): «En cada provincia mandaba un corregidor.» de N5; se va con «Era» (la autoridad: P11 de la V4e)
-export const MAPA_P2 = { desde: 4.1, provincia: 4.5, hasta: 6.64, un: 5.38, corregidor: 5.48 } as const;
+export const MAPA_P2 = { desde: 4.1, provincia: 4.5, hasta: 7.26, un: 5.38, corregidor: 5.48 } as const;
 const PANEL_Y = 1344;
 const C = { x: 330, y: 1790, s: 1.6 };
 const CORR = armar('corregidor', rigDe2('corregidor', 'quieto'), {}, C);
