@@ -35,6 +35,8 @@ const INCLUIR = [
   /^public\/videos\/[^/]+\/musica\/suno\/.+/,
   /^public\/videos\/[^/]+\/voz\/.+\.wav$/,
   /^public\/compartido\/imagenes\/.+/,
+  // los videos terminados, listos para subir a YouTube y TikTok (Karma, 2026-12-17): finales/<serie o shorts>/…
+  /^finales\/.+\.(mp4|mov|png|jpg)$/,
 ];
 const IGNORAR = /(^|\/)(\.DS_Store|Thumbs\.db|desktop\.ini)$/;
 
@@ -69,6 +71,7 @@ function locales() {
     }
   };
   recorrer(path.join(RAIZ, 'public'));
+  if (fs.existsSync(path.join(RAIZ, 'finales'))) recorrer(path.join(RAIZ, 'finales'));
   return out.sort();
 }
 
