@@ -141,7 +141,7 @@ obtención del puesto», sin decir a quién se pagaba). Por eso la voz dice «pa
 - **Promesa del cuadro 0:** la lista de cuatro cargas con dos tachados en rojo y la silueta de Túpac Amaru. Pregunta implícita:
   «¿y las otras dos?».
 - **Bucle:** el último cuadro (la lista con «intendente» y el reparto destachado) empalma con el mapa del primero.
-- **Duración:** 2:51 estimada (regla 13: la manda la explicación). Recortes posibles sin romper la cadena en `guion.md` §3.
+- **Duración:** 2:53 de voz con pausas y cola (172,6 s; 2:57 con el epílogo) (regla 13: la manda la explicación). Recortes posibles sin romper la cadena en `guion.md` §3.
 - **Predicción para V5:** el nombre de Túpac Amaru en los primeros 10 s es el mejor anclaje en frío de la serie (hipótesis).
 
 ## Estructura visual
@@ -183,7 +183,7 @@ calla 1,6 s después; el tema del canal entra en F29 y su último golpe cae en e
 - 2026-12-11 · Regla de Karma: gancho con lugar, año y nombre; salen Areche y Avilés por nombre (Enseñar). Se conserva: en la voz son
   «los funcionarios del rey que aplastaron la rebelión».
 - 2026-12-11 · Tarjeta de Dirección, aprobada por Karma en `../SERIE_V0.md`. Se conserva el ángulo y el golpe.
-- 2026-12-17 · Reescritura con las reglas 1–28 (encargo de Karma): duración de 60–75 s a ~2:51 (regla 13); entra C3 para contar la
+- 2026-12-17 · Reescritura con las reglas 1–28 (encargo de Karma): duración de 60–75 s a ~2:53 (regla 13); entra C3 para contar la
   cadena del reparto (regla 4, lección G3); la promesa de las mulas se paga (regla 5); la ejecución y el tributo se dicen una vez
   (reglas 19 y 25); la pregunta final dice qué pregunta (regla 27); el final es lo que les pasó (regla 23) y el 1795 va aparte, en
   su etiqueta (regla 28).

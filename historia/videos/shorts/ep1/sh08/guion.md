@@ -104,28 +104,28 @@ Una fila por dato. Si la voz lo dice dos veces, o lo dice cuando la pantalla ya 
 | Dato | La voz lo dice | La pantalla lo escribe | Qué se hizo |
 |---|---|---|---|
 | Lugar y año (Tinta, Cuzco, 1780) | F01 | cartela «Virreinato del Perú · 1780» y rótulos de ciudad en el mapa (P01) | Una vez cada uno. La cartela da lo que la voz no dice (el virreinato) |
-| Nombre: José Gabriel Condorcanqui / Túpac Amaru II | F02 (los dos) | rótulo «José Gabriel Condorcanqui» → «Túpac Amaru II» (P02) | La voz dice los dos una vez; desde ahí, siempre «Túpac Amaru» (regla 8) |
+| Nombre: José Gabriel Condorcanqui / Túpac Amaru II | F02 (los dos) | rótulo «José Gabriel Condorcanqui» → «Túpac Amaru II» (P03) | La voz dice los dos una vez; desde ahí, siempre «Túpac Amaru» (regla 8) |
 | Cacique | F02 | rótulo «cacique · jefe de su comunidad» (P02) | La voz no lo define: lo define el rótulo (regla 26) |
 | Mulas (su negocio) | F02 | — (la mula aparece recién en F11, en el reparto) | Promesa: se paga en F11–F17 (regla 5) |
-| Cuatro cargas | F03 (promesa), F07 (señal), F29 (anillo) | la lista de cuatro (P03 en adelante) | **Tres veces, a propósito**: promesa, estructura y cierre del anillo (regla 9). Ninguna dice la lista: la lista la escribe la pantalla |
+| Cuatro cargas | F03 (promesa), F07 (señal), F29 (anillo) | la lista de cuatro (P04 en adelante) | **Tres veces, a propósito**: promesa, estructura y cierre del anillo (regla 9). Ninguna dice la lista: la lista la escribe la pantalla |
 | Las cuatro, por nombre | F08–F11, una vez cada una | la lista, que se escribe ítem por ítem con su palabra | Una vez cada una |
-| Ejecución | F04 (promesa: «Lo ejecutaron.») y F22 (cuándo y dónde) | ficha «Cuzco · 18 de mayo de 1781» (P17) | F04 es la promesa y F22 la paga con dato nuevo (lugar y fecha). **A decidir por Karma**: si siente repetición, F04 pasa a «Le costó la vida.» |
-| «el rey quitó dos» / «abolió» | F05 (promesa) y F24 (cuándo y cuáles) | tachados en la lista (P20) | Igual que la ejecución: promesa → pago. F24 ya no dice «dos de las cuatro»: lo muestran los tachados (regla 26) |
-| Tributo, 4 a 9 pesos | F09 | rótulo «4 a 9 pesos al año» (P06) | Una vez |
+| Ejecución | F04 (promesa: «Lo ejecutaron.») y F22 (cuándo y dónde) | ficha «Cuzco · 18 de mayo de 1781» (P25) | F04 es la promesa y F22 la paga con dato nuevo (lugar y fecha). **A decidir por Karma**: si siente repetición, F04 pasa a «Le costó la vida.» |
+| «el rey quitó dos» / «abolió» | F05 (promesa) y F24 (cuándo y cuáles) | tachados en la lista (P06 y P27) | Igual que la ejecución: promesa → pago. F24 ya no dice «dos de las cuatro»: lo muestran los tachados (regla 26) |
+| Tributo, 4 a 9 pesos | F09 | rótulo «4 a 9 pesos al año» (P12) | Una vez |
 | Corregidor cobra el tributo | F08 | — | Una vez (F09 dice a quién se paga, no quién cobra) |
-| Reparto = venta forzada | F11 | rótulo «reparto · venta forzada» (P08) | La palabra «venta forzada» vuelve en F26 como pregunta, no como definición |
-| Arancel (lista oficial) | F13 | la hoja del arancel con «1754» (P10) | La voz dice «lista oficial», la pantalla «arancel de 1754» (aporta el nombre y el año) |
-| Precio de la mula | F15 («más del doble») | etiqueta «mercado 12 pesos → reparto 24,6» (P11) | La voz da la relación, la pantalla las cifras. No se repite |
-| Préstamos por el cargo | F16 | rótulo «préstamos con intereses» (P12) | Una vez. F28 lo retoma con «otra vez» (eco a propósito, con dato nuevo: el subdelegado) |
+| Reparto = venta forzada | F11 | rótulo «reparto · venta forzada» (P14) | La palabra «venta forzada» vuelve en F26 como pregunta, no como definición |
+| Arancel (lista oficial) | F13 | la hoja del arancel con «1754» (P16) | La voz dice «lista oficial», la pantalla «arancel de 1754» (aporta el nombre y el año) |
+| Precio de la mula | F15 («más del doble») | etiquetas «mercado 12 pesos» y «reparto 24,6 pesos» (P18) | La voz da la relación, la pantalla las cifras. No se repite |
+| Préstamos por el cargo | F16 | rótulo «préstamo con intereses» (P19) | Una vez. F28 lo retoma con «otra vez» (eco a propósito, con dato nuevo: el subdelegado) |
 | Revende la mula | F17 | — | Una vez |
 | Alcabala | F18 | rótulo «alcabala · impuesto a cada venta» | La voz la define; el rótulo no repite la definición sino el porcentaje, **solo si** el [VERIFICAR] del cuadro 28 se cumple; si no, solo «alcabala» |
-| Vía legal, Audiencia | F20 | rótulo «Audiencia de Lima» (P15) | La voz la define («el tribunal del rey»); el rótulo solo nombra |
-| Apoyo y oposición | F21 | dos grupos con su rótulo (P16) | Una vez |
+| Vía legal, Audiencia | F20 | rótulo «Audiencia de Lima» (P23) | La voz la define («el tribunal del rey»); el rótulo solo nombra |
+| Apoyo y oposición | F21 | dos grupos con su rótulo (P24) | Una vez |
 | La paradoja | F23 | — | Una vez |
-| Intendente y subdelegado | F25 (qué son), F27 (qué hicieron), F28 | la palabra reescrita en la lista (P22) y la cadena (P21) | Tres frases, tres datos distintos |
+| Intendente y subdelegado | F25 (qué son), F27 (qué hicieron), F28 | la palabra reescrita en la lista (P30) y la cadena (P28) | Tres frases, tres datos distintos |
 | «la misma autoridad despótica» | F27 | — (la imagen es el relevo de la palabra; la cita **no** se escribe: el golpe es la palabra, no la frase) | Una vez |
 | Venta del puesto de subdelegado | F28 | rótulo «puesto en venta» | Una vez |
-| El reparto siguió | F29 | el tachado del reparto se borra (P23); epílogo «en el Cuzco, el reparto / siguió hasta 1795» después del sello (regla 28) | La voz no dice 1795: va solo en pantalla, en su propia etiqueta |
+| El reparto siguió | F29 | el tachado del reparto se retira (P31) y el anillo papel/campo (P33); epílogo «en el Cuzco, el reparto / siguió hasta 1795» después del sello (regla 28) | La voz no dice 1795: va solo en pantalla, en su propia etiqueta |
 
 **Términos clave, siempre iguales (regla 10):** corregidor, reparto, tributo, mita, intendente, subdelegado, cargo. No hay sinónimos
 («repartimiento» y «venta forzada» solo en la definición de F11 y en la pregunta de F26).
