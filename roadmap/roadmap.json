@@ -4469,12 +4469,12 @@
       "fase": "f0",
       "titulo": "Logo del canal «Ni Medio Peso», versión 2 (luz, relieve, textura y atmósfera)",
       "entregable": "marca/logo/: generador en SVG (generar.mjs), logo completo e ícono en SVG, PNG transparentes (logo, ícono 512 y 48 px) y hojas de revisión.",
-      "estado": "en_curso",
+      "estado": "hecho",
       "depende_de": [],
       "prevista": null,
       "real": {
         "inicio": "2026-12-17",
-        "fin": null
+        "fin": "2026-12-17"
       },
       "bloqueo": null,
       "evidencia": [
@@ -4488,7 +4488,7 @@
         "render_s": null,
         "maquina": "contenedor"
       },
-      "nota": "Seis rondas de corrección mirando el render. Falta la revisión de Gerson: decidir la franja del oeste de Brasil que queda visible y si hace falta una variante del texto para fondos oscuros. Sin subir a R2 hasta que lo autorice."
+      "nota": "Seis rondas de corrección mirando el render. Aprobado por Gerson el 2026-12-17 tal como está: la franja del oeste de Brasil se queda. Sin subir a R2 (falta su autorización). Pendiente aparte: variante clara del texto si el logo va sobre fondo oscuro."
     }
   ]
 }

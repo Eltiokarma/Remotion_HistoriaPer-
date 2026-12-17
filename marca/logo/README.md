@@ -1,6 +1,6 @@
 # Logo del canal «Ni Medio Peso»
 
-Versión 2 (2026-12-17): la moneda de oro mordida, con luz, relieve y textura. Todo sale de
+Versión 2 (aprobada por Gerson el 2026-12-17): la moneda de oro mordida, con luz, relieve y textura. Todo sale de
 `generar.mjs`; no hay nada dibujado a mano ni generado con IA.
 
 ## Archivos
@@ -52,7 +52,8 @@ Baloo 2 ExtraBold marrón oscuro (`#4A3508`); dos piezas (logo completo e ícono
 
 - **Brasil**: con la mordida de la v1 queda visible una franja del oeste de Brasil (Acre y Amazonas),
   entre Perú/Colombia y el corte. La forma reconocible de Brasil sí cae en la mordida. Para que no
-  quede nada habría que mover el mapa o la mordida, y eso recorta Bolivia. Decide Gerson.
+  quede nada habría que mover el mapa o la mordida, y eso recorta Bolivia. Gerson decidió dejarla
+  así (2026-12-17).
 - **Fondos oscuros**: la moneda funciona; el wordmark marrón no se lee. Si el logo va a ir sobre
   oscuro hace falta una variante clara del texto.
 - A 48 px se lee la luna de oro con canto y una mancha de tierra; el mapa no se reconoce a ese tamaño.

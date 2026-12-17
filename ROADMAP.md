@@ -12,7 +12,7 @@ Actualizado: **2026-12-17**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **123** · 🔄 en curso: **17** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
+✅ hecho: **124** · 🔄 en curso: **16** · ⏳ pendiente: **8** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -63,6 +63,7 @@ gantt
   Cuadros del Compendio (tomos 3 a 5) cotejados y rearmados desde el PDF, y texto cotejado con el PDF :done, f0compendiocuadrospdf, 2026-12-15, 1d
   Convertir Historia del Perú contemporáneo (Contreras y Cueto 2007) a Markdown, limpiando el OCR :done, f0contrerascueto2007markdown, 2026-12-15, 1d
   Índice para navegar Historia del Perú contemporáneo (Contreras y Cueto 2007) y cruce con el Compendio :done, f0contrerascueto2007indice, 2026-12-15, 1d
+  Logo del canal «Ni Medio Peso», versión 2 (luz, relieve, textura y atmósfera) :done, f0logonimediopesov2, 2026-12-17, 1d
   section Fase 1 · Tanda 1 de muestras (5 s)
   01 Diez monedas → 30 % (Manim) :done, t1manim, 2026-11-03, 1d
   02 Cordillera, lago y barco en tinta (SVG + Rough.js) :done, t1tinta, 2026-11-03, 1d
@@ -183,7 +184,7 @@ gantt
   Ep. 2 V0 de diagnóstico con el flujo de los largos (biblia y guion v8) :done, e2v0largos, 2026-12-11, 2d
 ```
 
-Sin fecha (35): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `f0-compendio-figuras` (⛔ bloqueado), `f0-logo-ni-medio-peso-v2` (🔄 en curso), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `e2-v8-regrabar` (⏳ pendiente).
+Sin fecha (34): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `f0-flujo-largos` (🔄 en curso), `f0-compendio-figuras` (⛔ bloqueado), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `e2-v8-regrabar` (⏳ pendiente).
 
 ## Tareas
 
@@ -338,11 +339,11 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Todas las secciones del índice impreso se encontraron como título en el texto. 153 recuadros, mapas e ilustraciones catalogados; 5 caen en páginas que el OCR no leyó. El índice temático es una búsqueda de palabras, no una lectura; 79 de 82 temas aparecen en el libro. 4.819 enlaces comprobados, ninguno roto.
   - Evidencia: [bibliografia/contreras-cueto-2007.md](historia/bibliografia/contreras-cueto-2007.md) · [bibliografia/contreras-2020-compendio.md](historia/bibliografia/contreras-2020-compendio.md)
-- [ ] **Logo del canal «Ni Medio Peso», versión 2 (luz, relieve, textura y atmósfera)** `f0-logo-ni-medio-peso-v2` — 🔄 en curso
+- [x] **Logo del canal «Ni Medio Peso», versión 2 (luz, relieve, textura y atmósfera)** `f0-logo-ni-medio-peso-v2` — ✅ hecho
   - Entregable: marca/logo/: generador en SVG (generar.mjs), logo completo e ícono en SVG, PNG transparentes (logo, ícono 512 y 48 px) y hojas de revisión.
-  - Prevista: — · Real: 2026-12-17 → …
+  - Prevista: — · Real: 2026-12-17
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Seis rondas de corrección mirando el render. Falta la revisión de Gerson: decidir la franja del oeste de Brasil que queda visible y si hace falta una variante del texto para fondos oscuros. Sin subir a R2 hasta que lo autorice.
+  - Nota: Seis rondas de corrección mirando el render. Aprobado por Gerson el 2026-12-17 tal como está: la franja del oeste de Brasil se queda. Sin subir a R2 (falta su autorización). Pendiente aparte: variante clara del texto si el logo va sobre fondo oscuro.
   - Evidencia: [logo/README.md](marca/logo/README.md) · [revision/hoja-jerarquia.png](marca/logo/revision/hoja-jerarquia.png) · [revision/hoja-icono.png](marca/logo/revision/hoja-icono.png)
 
 ### Fase 1 · Tanda 1 de muestras (5 s)
