@@ -64,5 +64,9 @@ export const aEstimado = (s: number): number => {
   return NODOS[NODOS.length - 1][1];
 };
 
-export const DURACION_S = NODOS[NODOS.length - 1][0];
+/** El fin de la voz (el sello) en segundos reales. */
+export const SELLO_S = REAL[REAL.length - 1].sale;
+/** Cartel «síguenos para más» (METODO_SHORTS §2·P6.2): 2,5 s más después de la cola; los planos se quedan quietos en E6. */
+export const CARTEL_S = 2.5;
+export const DURACION_S = NODOS[NODOS.length - 1][0] + CARTEL_S;
 export const DURACION_SH01 = Math.ceil(DURACION_S * FPS);

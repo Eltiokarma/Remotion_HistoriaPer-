@@ -10,7 +10,8 @@ import { fuente } from '../../../estilo/fuentes';
 import { TINTA } from '../../tinta/estilo';
 import { H, W } from './comun';
 import { PLANOS } from './planos';
-import { aEstimado, FPS, FRASES_ESTIMADAS } from './tiempos';
+import { aEstimado, CARTEL_S, DURACION_S, FPS, FRASES_ESTIMADAS, SELLO_S } from './tiempos';
+import { KitSh01 } from './KitSh01';
 import frases from '../../../../videos/shorts/ep1/sh01/frases.json';
 
 const TEXTO: Record<number, string> = Object.fromEntries((frases as { n: number; t: string }[]).map((f) => [f.n, f.t]));
@@ -32,6 +33,7 @@ export const Sh01: React.FC<{ guia?: boolean }> = ({ guia = true }) => {
       {/* el grano del papel, fijo, como en sh03 */}
       <Img src={textura.grano(0)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: 0.06, mixBlendMode: 'multiply' }} />
       <svg viewBox={`0 0 ${W} ${H}`} width="100%" height="100%" style={{ position: 'absolute', inset: 0 }}>
+        <KitSh01 s={f / FPS} sello={SELLO_S} fin={DURACION_S} cartel={CARTEL_S} />
         {guia ? (
           <g>
             <rect x={0} y={H - 150} width={W} height={150} fill={TINTA.tinta} opacity={0.78} />

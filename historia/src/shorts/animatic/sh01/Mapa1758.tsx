@@ -93,7 +93,7 @@ export const MapaVirreinato1758: React.FC<{ t: number }> = ({ t }) => {
           <Texto x={hx + 30} y={hy - 30 - 210 * kAlt} texto="3 600 m" tam={58} ancla="start" k={tramo(t, 5.6, 0.5)} halo={TINTA.luz} />
         </g>
       ) : null}
-      <ReglaTinta t={t} entra={0.8} sale={4.6} y={250} />
+      <ReglaTinta t={t} entra={0.8} sale={4.6} y={330} />
       <Ficha t={t} desde={2.0} x={W / 2} y={1340} lineas={['1758 · Virreinato del Perú']} ancho={760} sale={5.0} />
     </g>
   );

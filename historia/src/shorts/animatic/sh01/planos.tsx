@@ -466,7 +466,7 @@ const D1: P = ({ t }) => (
   </g>
 );
 
-const Y_AUT = 330; // cuello de las autoridades
+const Y_AUT = 420; // cuello de las autoridades (330 → 420: las cabezas entran al área segura, bajo la marca de agua)
 const S_AUT = 0.72;
 const palmas = AUTORIDADES.map((x, i) => anclaDe('virrey', 'cobra', 'palmaD', x, Y_AUT + (i % 2) * 16, S_AUT, i < 2 ? 1 : -1));
 
@@ -486,7 +486,7 @@ const D2D3: P = ({ t }) => {
           <Columna x={540} base={1820} alto={620} k={1} r={62} />
         </g>
       </g>
-      <Rot t={t} desde={83} x={540} y={800} texto="las más altas autoridades" />
+      <Rot t={t} desde={83} x={540} y={890} texto="las más altas autoridades" />
       {palmas.map((pm, i) => {
         const q = k(t, 86.2 + i * 0.4, 1.3, 'pesado');
         const [x, y] = enArco([540, 1980], [pm[0], pm[1] - 24], q, 300);
@@ -633,7 +633,7 @@ const E6: P = ({ t }) => (
     <MuroMesa borde={MESA} />
     <Persona tipo="castelfuerte" x={540} y={560} s={0.85} sinRostro />
     <rect x={0} y={0} width={W} height={420} fill={FONDO3.palacio} opacity={0.85} />
-    <ReglaTinta t={t} entra={119.8} sale={Infinity} y={250} cierra={120.8} />
+    <ReglaTinta t={t} entra={119.8} sale={Infinity} y={330} cierra={120.8} />
   </g>
 );
 
