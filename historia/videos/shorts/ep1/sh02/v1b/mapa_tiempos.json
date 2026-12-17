@@ -1,0 +1,211 @@
+{
+ "estimado": true,
+ "ritmo_sil_s": 5.8,
+ "fin_voz": 162.56,
+ "cola": 2.5,
+ "frases": [
+  {
+   "id": "f00",
+   "bloque": "ancla",
+   "entra": 0.3,
+   "sale": 2.71,
+   "pausa": 0
+  },
+  {
+   "id": "f01",
+   "bloque": "ancla",
+   "entra": 2.86,
+   "sale": 7.17,
+   "pausa": 0
+  },
+  {
+   "id": "f02",
+   "bloque": "ancla",
+   "entra": 7.32,
+   "sale": 13.01,
+   "pausa": 1.0
+  },
+  {
+   "id": "f03",
+   "bloque": "quienes",
+   "entra": 14.16,
+   "sale": 21.57,
+   "pausa": 0
+  },
+  {
+   "id": "f04",
+   "bloque": "quienes",
+   "entra": 21.72,
+   "sale": 26.38,
+   "pausa": 0
+  },
+  {
+   "id": "f05",
+   "bloque": "viaje",
+   "entra": 26.53,
+   "sale": 33.6,
+   "pausa": 1.0
+  },
+  {
+   "id": "f06",
+   "bloque": "informe",
+   "entra": 34.75,
+   "sale": 39.41,
+   "pausa": 1.0
+  },
+  {
+   "id": "f07",
+   "bloque": "abajo",
+   "entra": 40.56,
+   "sale": 42.97,
+   "pausa": 0
+  },
+  {
+   "id": "f08",
+   "bloque": "abajo",
+   "entra": 43.12,
+   "sale": 47.78,
+   "pausa": 1.0
+  },
+  {
+   "id": "f09",
+   "bloque": "abajo",
+   "entra": 48.93,
+   "sale": 53.59,
+   "pausa": 0
+  },
+  {
+   "id": "f10",
+   "bloque": "abajo",
+   "entra": 53.74,
+   "sale": 59.08,
+   "pausa": 0
+  },
+  {
+   "id": "f10b",
+   "bloque": "abajo",
+   "entra": 59.23,
+   "sale": 61.99,
+   "pausa": 0
+  },
+  {
+   "id": "f11",
+   "bloque": "abajo",
+   "entra": 62.14,
+   "sale": 69.04,
+   "pausa": 1.0
+  },
+  {
+   "id": "f12",
+   "bloque": "arriba",
+   "entra": 70.19,
+   "sale": 76.05,
+   "pausa": 1.0
+  },
+  {
+   "id": "f13",
+   "bloque": "arriba",
+   "entra": 77.2,
+   "sale": 82.54,
+   "pausa": 0
+  },
+  {
+   "id": "f14",
+   "bloque": "arriba",
+   "entra": 82.69,
+   "sale": 85.62,
+   "pausa": 0
+  },
+  {
+   "id": "f15",
+   "bloque": "arriba",
+   "entra": 85.77,
+   "sale": 91.98,
+   "pausa": 0
+  },
+  {
+   "id": "f16",
+   "bloque": "arriba",
+   "entra": 92.13,
+   "sale": 97.13,
+   "pausa": 1.0
+  },
+  {
+   "id": "f17",
+   "bloque": "golpe",
+   "entra": 98.28,
+   "sale": 102.25,
+   "pausa": 0.8
+  },
+  {
+   "id": "f18",
+   "bloque": "golpe",
+   "entra": 103.2,
+   "sale": 106.82,
+   "pausa": 1.6
+  },
+  {
+   "id": "f19",
+   "bloque": "golpe",
+   "entra": 108.57,
+   "sale": 114.09,
+   "pausa": 0
+  },
+  {
+   "id": "f20",
+   "bloque": "golpe",
+   "entra": 114.24,
+   "sale": 119.41,
+   "pausa": 0
+  },
+  {
+   "id": "f21",
+   "bloque": "golpe",
+   "entra": 119.56,
+   "sale": 125.08,
+   "pausa": 0
+  },
+  {
+   "id": "f22",
+   "bloque": "golpe",
+   "entra": 125.23,
+   "sale": 130.23,
+   "pausa": 1.2
+  },
+  {
+   "id": "f23",
+   "bloque": "remate",
+   "entra": 131.58,
+   "sale": 133.65,
+   "pausa": 0
+  },
+  {
+   "id": "f24",
+   "bloque": "remate",
+   "entra": 133.8,
+   "sale": 137.08,
+   "pausa": 0
+  },
+  {
+   "id": "f25",
+   "bloque": "remate",
+   "entra": 137.23,
+   "sale": 144.82,
+   "pausa": 1.0
+  },
+  {
+   "id": "f26",
+   "bloque": "remate",
+   "entra": 145.97,
+   "sale": 153.38,
+   "pausa": 0
+  },
+  {
+   "id": "f27",
+   "bloque": "remate",
+   "entra": 153.53,
+   "sale": 159.91,
+   "pausa": 2.5
+  }
+ ]
+}

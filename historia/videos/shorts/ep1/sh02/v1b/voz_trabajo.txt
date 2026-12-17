@@ -1,0 +1,31 @@
+# sh02 · El informe secreto · V1b (recorte de la V1, ~3:29, a ~2:30) · texto para la voz. NO generado (Karma, 17-dic: sin audio).
+# Una frase por línea: id | bloque | texto. [PAUSA n] y [SILENCIO n] en segundos. Porqué de cada cambio: ../guion.md §6.
+f00|ancla|Sudamérica, mediados del siglo dieciocho.
+f01|ancla|Dos marinos del rey de España, Jorge Juan y Antonio de Ulloa, recorren estas tierras.
+f02|ancla|Años después, en un informe confidencial, dirán con una sola frase dónde empezaba el abuso en el Perú. [PAUSA 1.0]
+f03|quienes|Los mandaron jóvenes, de diecinueve y veintidós años, a una misión de ciencia: medir, cerca de Quito, un pedazo de la curva de la Tierra.
+f04|quienes|Pero el rey les dio también otra orden, aparte: anotar cómo se gobernaban esas tierras.
+f05|viaje|Durante ocho años anduvieron por Quito, Lima, Panamá, Cartagena y Chile, y anotaron los sobornos y los abusos de los funcionarios. [PAUSA 1.0]
+f06|informe|Por encargo del ministro principal del rey, lo escribieron todo, solo para los ministros. [PAUSA 1.0]
+f07|abajo|El informe empieza desde abajo: por los indios.
+f08|abajo|Cada indio varón adulto le pagaba al rey un tributo: de cuatro a nueve pesos al año. [PAUSA 1.0]
+f09|abajo|Lo cobraba el corregidor, el funcionario que gobernaba cada provincia en nombre del rey.
+f10|abajo|Y el corregidor cobraba de más: también a los que no tenían que pagar, como los muchachos y los viejos.
+f10b|abajo|Y al que no podía pagar, le cobraba por la fuerza.
+f11|abajo|Además, llevaba dos cuentas: al tesoro del rey le declaraba menos indios de los que cobraba, y se quedaba con la diferencia. [PAUSA 1.0]
+f12|arriba|¿Y nadie lo castigaba? Al dejar el cargo, lo juzgaba un juez del rey. Pero, dice el informe, al juez lo sobornaban. [PAUSA 1.0]
+f13|arriba|Y el cargo de corregidor se compraba: la Corona lo vendía para pagar sus guerras en Europa.
+f14|arriba|Quien lo compraba esperaba recuperar lo que pagó, y más.
+f15|arriba|Y si un puesto quedaba vacío, no lo ganaba el de más méritos, sino el que le llevaba regalos a quien lo repartía.
+f16|arriba|¿Y quién repartía los puestos? El virrey, que gobernaba el Perú en nombre del rey: la autoridad más alta. [PAUSA 1.0]
+f17|golpe|Por eso, hacia el final del informe, Jorge Juan y Ulloa escriben esta frase: [PAUSA 0.8]
+f18|golpe|«Empieza el abuso del Perú desde aquellos que debieran corregirlo.» [SILENCIO 1.6]
+f19|golpe|«Aquellos» eran los de arriba: el virrey, de acuerdo por lo bajo con los grupos de intereses de cada lugar.
+f20|golpe|El virrey dejaba hacer: así gobernaba sin que nadie se le opusiera, y ganaba favores y plata.
+f21|golpe|Algunos virreyes cobraban por dar cargos y por dictar sentencias. Otros, dice el informe, no aceptaron nada.
+f22|golpe|Los dos concluían que no bastaba con poner funcionarios honrados: había que cambiar las reglas. [PAUSA 1.2]
+f23|remate|¿Y qué pasó con ese informe confidencial?
+f24|remate|No se imprimió en más de setenta años: circulaba copiado a mano.
+f25|remate|Recién en mil ochocientos veintiséis, un comerciante inglés lo imprimió en Londres, con un título para llamar la atención: «Noticias secretas de América». [PAUSA 1.0]
+f26|remate|A Ulloa, su frase lo alcanzó: cuando gobernó la mina de mercurio de Huancavelica, se enredó en amargas peleas con los poderosos de ahí.
+f27|remate|Ninguno de los dos vio impreso su informe. Cuando salió, Jorge Juan llevaba más de cincuenta años muerto, y Ulloa, más de treinta. [SILENCIO 2.5]
