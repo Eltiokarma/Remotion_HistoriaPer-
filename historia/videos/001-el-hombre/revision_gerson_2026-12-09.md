@@ -586,3 +586,17 @@ Gerson: «el próximo episodio ya no va a ser Huancavelica… Ep. 1 · El Perú 
 - Queda a la vista para Gerson: s09 sigue diciendo que Quiroz empieza su último libro «en Huancavelica… en mil setecientos cincuenta
   y ocho» y que Ulloa «perdió». Es un dato del libro y no se tocó; ya no anuncia el próximo episodio.
 Render completo para el visto bueno: `out/prologo-completo-v24.mp4` (comprimido a menos de 30 MB).
+
+## v25 — fuera la escena de Huancavelica (2026-12-17)
+
+Gerson: «habría que revisar bien si Quiroz arranca en Huancavelica en 1758, porque tal vez habla algo de antes… deberíamos quitar
+esa parte». Cotejado con el texto del libro (`bibliografia/quiroz-2013-texto/Parte_01_PDF_001-103.md`): el cap. 1 («El fracaso de
+las reformas coloniales, 1750-1820») abre con Ulloa en Huancavelica (p. 59), pero el mismo capítulo habla de antes: los corregidores
+desde «la década de 1560» (p. 68), la venta de cargos desde 1633 (p. 70), Guamán Poma hacia 1615 y Aponte en 1622 (p. 77), Mancera
+en 1645 y la visita de la mina en 1649 (pp. 79–80), la visita de la Audiencia de 1654–1672; el cuadro 1.1 va de 1584 a 1821 (p. 124).
+«El libro empieza en Huancavelica, en 1758» llevaba a pensar que su historia empieza ahí: no es así.
+- s09 sale entera (voz e imagen). s08 («Eso haremos.») pasa directo al mapa del Virreinato de s10 con el corte del canal.
+- El Prólogo queda en 13 643 cuadros: 7:34,8 (antes 7:56,1).
+- Queda a la vista para Gerson: s08 dice «seguiremos su libro en orden, desde mil setecientos cincuenta», y la regla y el primer
+  tramo dicen «1750–1820». Eso es el título del cap. 1, pero choca con el Ep. 1 (1560–1749). No se tocó: cambia la voz de s08.
+Render de la unión: `out/prologo-costuras/v25-union-s08-s10.mp4`. Gasto: nada.

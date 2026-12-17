@@ -1033,6 +1033,14 @@ for e in esc.values():
     for t_ in e.get("tramos", []):
         if t_["componente"] == "Mesa":
             a_carriles(t_["props"].get("rotulos", []), 999)
-viejo["escenas"] = [esc[e["id"]] for e in viejo["escenas"]]
+# s09 fuera (Gerson, 2026-12-17): «El libro empieza en Huancavelica, en 1758» engañaba. El cap. 1 abre con Ulloa (p. 59), pero el
+# mismo capítulo vuelve a los corregidores «desde el establecimiento mismo de su cargo en la década de 1560» (p. 68), a la venta de
+# cargos de 1633 (p. 70), a Guamán Poma hacia 1615 (p. 77) y al cuadro 1.1 desde 1584 (p. 124); y el Ep. 1 cubre 1560–1749. Se quita
+# la escena entera (voz e imagen); su construcción de arriba queda como registro.
+QUITADAS = {"s09"}
+viejo["escenas"] = [esc[e["id"]] for e in viejo["escenas"] if e["id"] not in QUITADAS]
+for x in viejo["excepciones"]:
+    x["escenas"] = [i for i in x.get("escenas", []) if i not in QUITADAS]
+viejo["excepciones"] = [x for x in viejo["excepciones"] if x["escenas"]]
 (AQUI / "escenas.json").write_text(json.dumps(viejo, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print("escenas.json del Prólogo:", sum(len(e["props"].get("capas", [])) + sum(len(t["props"].get("capas", [])) for t in e.get("tramos", [])) for e in viejo["escenas"]), "capas")

@@ -366,7 +366,9 @@ Marcos Cueto firmó su prólogo semanas después de la muerte de su amigo. [PAUS
 
 ---
 
-## ESC 9 — Huancavelica, 1758
+## ESC 9 — Huancavelica, 1758 (QUITADA el 2026-12-17)
+
+> **Quitada por Gerson el 2026-12-17.** «El libro empieza en Huancavelica, en 1758» engañaba: el cap. 1 abre con Ulloa (p. 59), pero el mismo capítulo vuelve a los corregidores «desde el establecimiento mismo de su cargo en la década de 1560» (p. 68), a la venta de cargos «introducido en el virreinato peruano en 1633» (p. 70), a Guamán Poma «hacia 1615» (p. 77), a Aponte en 1622, a Mancera en 1645 y a la visita de Huancavelica de 1649 (pp. 77–80), y su cuadro 1.1 empieza en 1584 (p. 124). Además, el Ep. 1 ahora cubre 1560–1749. Del Prólogo sale la escena entera, voz e imagen; Ulloa queda para su episodio. Lo de abajo es registro.
 
 Es el puente al Ep. 1. «Intentó limpiarla. Y perdió.» viene del 000 (ESC 10), por la propuesta del `arco-estructura.md`.
 
