@@ -131,3 +131,15 @@ comparados) y la parte 1 no cambia.
 
 **Medido sobre el MP4 (540 × 960):** 106,005 s; −16,0 LUFS integrados, LRA 4,6 LU, pico −4,4 dBFS; tramos bajo −45 dB de 0,8 s
 o más: el silencio del golpe (87,76–89,31 s) y el fundido final (104,96–106,0 s). Render: 307 s de pared. **Nadie lo escuchó.**
+
+## Ronda 3 de Karma sobre la parte 2 (2026-12-17)
+
+| Pedido | Qué se hizo |
+|---|---|
+| «exentos por ley» se salía por la derecha (37–38 s) | El borde derecho de la tira queda a 48 px del borde (x = 1032 − ancho) |
+| Las cintas de los exentos, de otro color | Con `pulido`, las cuatro cintas de los exentos van en rojo de culpa (§1.3: es el cobro que la ley no permitía); las demás siguen en luz. La V4e no cambia |
+| El viento («estática») un poco fuerte al entrar | Viento de la puna de 0,40 a 0,22 (≈ −5 dB; queda ≈ 27 dB bajo la voz) y entrada de 2 s en vez de 1 s |
+| Ponle sonido al látigo | Revierte la decisión de la V4e («no se sonoriza la violencia»): un chasquido de látigo en «fuerza» (52,8 s) con un golpe sordo bajo. `sfx/higgsfield/57-latigo`: Epidemic Sound «Weapons, Whip, Bull Whip, Short, Classic Whip Crack» (`f454005c-…`), bajado por Higgsfield, recortado a 0,79 s. Licencia: la de Epidemic Sound vía Higgsfield, como los demás efectos del catálogo [VERIFICAR antes de publicar] |
+
+**Medido sobre el MP4 (540 × 960):** 106,005 s; −16,0 LUFS integrados, LRA 4,6 LU, pico −4,4 dBFS; el látigo llega a −8,7 dBFS.
+Render: 299 s de pared. **Nadie lo escuchó.**
