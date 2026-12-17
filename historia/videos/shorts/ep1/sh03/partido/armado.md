@@ -210,3 +210,14 @@ Render: 255 s. **Nadie lo escuchó.**
 
 **Medido sobre el MP4 (540 × 960):** 80,213 s; −15,9 LUFS, LRA 4,6 LU, pico −2,3 dBFS; el primer corte ahora en 7,27 s. Render:
 260 s. **Nadie lo escuchó** (el audio no cambió).
+
+## Ronda 8 de Karma sobre la parte 2 (2026-12-17): destellos y el pase de la bolsa
+
+| Pedido | Qué se hizo |
+|---|---|
+| Un destello en los primeros 30 s | Cuadros 335–337 (11,2 s) corruptos en el render de la ronda 7: el cuadro salía con una copia reducida de sí mismo. Sacados sueltos, salían bien (falla del render, no del código); el render nuevo no los tiene. Detector nuevo: `scripts/cuadros_raros.py` (cuadros que no se parecen a sus vecinos + planos cortos) |
+| Planos de menos de 1 s | 10,47–11,47: el corregidor abierto («desterrar») duraba 1 s entre dos primeros planos → R1 entra en 11,75 s (abierto 1,28 s, primer plano 1,03 s). 25,33–26,2: el indio con la chuspa, 0,87 s → entra en 24,8 s (1,4 s). 46,37–47,93: el padrón de cerca 0,67 s + la fila 0,9 s → sale el padrón de cerca; la fila sigue con su rótulo «revisita» (1,57 s). 60,47–61,23: el acercamiento al libro, 0,77 s → sale; el libro de R8 se sostiene hasta 61,2 s y entra T3 |
+| El pase de la bolsa no se entiende y se ve feo | Las manos se encontraban en el aire, se enredaban, y la bolsa aparecía flotando, subía sobre las cabezas y caía en el nudo. Ahora una acción por persona y la mesa entre los dos: el corregidor saca la bolsa colgada del puño tras el paso de «juicio»; en «pagaban» la lleva y la deja en el borde de la mesa (saco al tocar) y retira la mano; el juez baja la suya antes (no se cruzan) y en «juez» la agarra del cuello y la jala a su lado. Poses calculadas para que el puño caiga en el cuello de la bolsa; la mano del juez va delante de la mesa solo cuando está arriba o agarra |
+
+**Medido sobre el MP4 (540 × 960):** 80,213 s; −15,9 LUFS, LRA 4,6 LU, pico −2,3 dBFS. 32 cambios de plano, ninguno de menos de
+1 s salvo el cartel de 1812 que entra en el epílogo (0,6 s, mismo plano). Sin cuadros sueltos. Render: 243 s.

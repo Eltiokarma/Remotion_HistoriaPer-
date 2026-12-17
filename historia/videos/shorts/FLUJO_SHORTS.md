@@ -133,6 +133,10 @@ después, frase por frase, está en `ep1/sh03/v1/voz_trabajo.txt` y `ep1/sh03/v3
     larga (Karma, ronda 7: la túnica blanca del criollo «puede confundir»).
 33. **Después de cortar un tramo, escanear los cortes:** un plano de menos de 0,2 s o el mismo personaje repetido en dos planos
     seguidos son restos del recorte (ronda 7: 4 cuadros de la chuspa en 32,4 s y 0,6 s de un primer plano repetido en 6,6 s).
+34. **Ningún plano de menos de 1 s, y el MP4 se revisa con `scripts/cuadros_raros.py` antes de entregarlo.** Un plano corto se
+    lee como destello; un cuadro corrupto del render no sale en los cuadros sueltos, solo en el MP4 (ronda 8: 11,2 s).
+35. **Un pase de un objeto entre dos personas: una acción por persona y algo entre ellas.** Uno lo deja (en la mesa), el otro lo
+    toma; las manos no se encuentran en el aire y el objeto no aparece de la nada (ronda 8, la bolsa al juez).
 
 ## 1. Los artefactos
 
