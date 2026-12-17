@@ -75,7 +75,10 @@ const PAGABAN = palabra('pagaban');
 type Rampa = { entra: number; plena: number; sale0: number; sale1: number };
 /** viento de la puna: planos de campo (el tributo, el cobro, la fila, la revisita); se retira antes de los libros de las dos cuentas */
 // ronda 4: el viento entra con la fila de tributarios («Cada indio», el primer plano de campo), no con el mapa
-const VIENTO: Rampa = { entra: palabra('Cada') - 0.8, plena: palabra('Cada') + 1.2, sale0: palabra('con', 48) - 0.9, sale1: palabra('con', 48) + 0.5 };
+// ronda 10 (bug): `palabra('Cada')` encontraba el «cada» de «en cada provincia» (4,5 s) y el viento sonaba desde el mapa; se busca
+// desde 20 s, el «Cada indio» de la fila (23,08 s)
+const CADA_INDIO = palabra('Cada', 20);
+const VIENTO: Rampa = { entra: CADA_INDIO - 0.8, plena: CADA_INDIO + 1.2, sale0: palabra('con', 48) - 0.9, sale1: palabra('con', 48) + 0.5 };
 /** murmullo del salón: desde el corte al plano del juicio; se retira en la última frase para que el sello caiga en aire limpio */
 const SALON: Rampa = { entra: FINAL_P2.corte, plena: FINAL_P2.corte + 0.8, sale0: FINAL_P2.sello - 1.4, sale1: FINAL_P2.sello - 0.25 };
 
@@ -98,7 +101,9 @@ export const SonidoParte2: React.FC = () => (
   <>
     {/* ── ambientes ── */}
     {/* Karma (ronda 3): el viento sonaba fuerte, «como estática», al entrar: −5 dB más (0,22 ≈ −13 dB) y entrada de 2 s */}
-    <Ambiente nombre="higgsfield/01-viento-puna" amb={VIENTO} vol={0.22} />
+    {/* ronda 10 (Karma: «el viento es más fuerte que la música»): −4 dB más (0,14). Medido: −41,4 LUFS de viento contra −36 de
+        música, pero el viento es ruido ancho que la voz no tapa y la música grave sí; además sonaba desde el mapa (bug de arriba) */}
+    <Ambiente nombre="higgsfield/01-viento-puna" amb={VIENTO} vol={0.14} />
     <Ambiente nombre="higgsfield/14-murmullo-juicio" amb={SALON} vol={BAJO_VOZ * 1.15} />
 
     {/* 1. (ronda 4: sin el sillón del virrey, sin su destello) */}
