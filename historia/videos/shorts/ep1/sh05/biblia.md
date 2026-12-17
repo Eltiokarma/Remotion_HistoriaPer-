@@ -7,7 +7,7 @@ de 1750 y los años de Ulloa en Huancavelica, 1758–1764) · publicación n.º 
 sobre la tarjeta aprobada en `../SERIE_V0.md` (el quinto se cobraba al sellar la barra, p. 92; los oficiales «exigían el pago del
 mercurio con plata piña», p. 92; el rey dejaba de cobrar el quinto y el impuesto de la venta, pp. 92-93 y 122). La V0 de Dirección
 (2026-12-11) se conserva en git (`c94e5a8`) y su registro de decisiones sigue abajo. **Pendiente de Karma:** el guion
-(`guion.md`) y dos decisiones marcadas **[DECIDE KARMA]** (la rebaja de 1735 ya la decidió el 2026-12-17: se queda). **Sin voz:** restricción de Karma del 17-dic.
+(`guion.md`) y una decisión marcada **[DECIDE KARMA]** (el cierre). Ya decididas el 2026-12-17: la rebaja de 1735 se queda y la duración, ~2:40. **Sin voz:** restricción de Karma del 17-dic.
 
 Abreviaturas: **Q** = Quiroz 2013 (página impresa, `bibliografia/quiroz-2013-texto/`); **C** = Contreras (ed.) 2020, tomo 3, cap. 5 de
 Flores Guzmán (`bibliografia/contreras-2020-tomo3-texto/05_…`); **[INF]** = deducción nuestra, dicha como deducción; **[EXT]/[DEF]** =
@@ -123,7 +123,7 @@ a los 93 s, y el anillo la cierra con la misma frase.
   pantalla algo que la voz todavía no dijo (regla 18): esa pareja va en F14 y vuelve en el anillo.
 - **Bucle:** el último cuadro (piña y barra sobre el mapa de minas) empalma con el mapa del cuadro 0.
 - **Duración estimada:** 2:41 de voz con el conteo conservador (sin sinalefa) y 2:28 con sinalefa; con cola y epílogo, **~2:35–2:47**.
-  Si Karma lo quiere más corto, `guion.md` §Recortables lista −20 s sin romper la cadena.
+  Karma la aprobó el 2026-12-17 (~2:40, sin recortes).
 - **Predicción para V5:** el mecanismo se entiende solo; el riesgo es la mitad del medio (caja, quinto, oficiales), que es explicación
   pura entre el proceso y el golpe.
 
@@ -156,7 +156,7 @@ baja en «El minero se ahorraba…». Efectos: el sello que golpea la barra (F10
 
 ## Encargo de la vuelta siguiente
 
-1. Karma aprueba el texto (`guion.md`) y las dos decisiones **[DECIDE KARMA]** que quedan.
+1. Karma aprueba el texto (`guion.md`) y la decisión **[DECIDE KARMA]** que queda (el cierre).
 2. Con su sí: voz de trabajo por tramo; se mide y se reemplaza `tiempos_estimados.json` por los tiempos reales (el animatic se retima
    solo; `src/shorts/animatic/sh05/tiempos.ts`).
 3. Cerrar los [VERIFICAR] 1–3.
@@ -172,6 +172,7 @@ baja en «El minero se ahorraba…». Efectos: el sello que golpea la barra (F10
 - 2026-12-17 · **Fuera de la voz por la regla 26:** «en forma de cono» (lo muestra la piña), el cuarto cargo de la caja por nombre (lo
   rotula la pantalla), el año 1633 (va en la etiqueta del cargo), «Tribunal del Consulado» (rótulo).
 - 2026-12-17 · **Karma: la rebaja de 1735 se queda en la voz** (quinto real → diezmo, C p. 336; regla 7: el dato de la fuente con su filo). Reemplaza la cautela «sin tasa» de la V0.
-- 2026-12-17 · **[DECIDE KARMA]** (2) la duración (~2:40 o recortar a ~2:20);
+- 2026-12-17 · **Karma: la duración se queda en ~2:40** (2:28–2:41 de voz estimada); no se aplica ningún recortable. Regla 13: la duración la manda la explicación.
+- 2026-12-17 · **[DECIDE KARMA]**
   (3) el cierre en Ulloa (personaje que entra al final) o solo en la impunidad de los oficiales («En la fuente no aparece ni un nombre
   ni un castigo» + anillo, −15 s).

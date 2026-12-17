@@ -124,7 +124,7 @@ Ancla → **por eso** hay que saber cómo nace la piña → **pero** la piña no
 | Anillo | F02 = F36 | — | Repetición deliberada (regla 9) |
 | Epílogo | — | etiqueta propia | Solo en pantalla (regla 28) |
 
-## 10. Recortables (si Karma lo quiere más corto)
+## 10. Recortables (no se usan: Karma dejó la duración en ~2:40, 2026-12-17)
 
 - F16 (el veedor): −4 s.
 - «que traían barcos franceses, ingleses y holandeses» (F25): −3 s; queda en pantalla.
