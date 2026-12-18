@@ -35,7 +35,7 @@ Actualizado: **2026-12-16**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 - `f0-compendio-figuras` Gráficos, mapas e imágenes del Compendio (tomos 2 a 5) extraídos del PDF: Tomos 3 a 5: las 95 figuras ya están recortadas del PDF (23, 6 y 66; 7,4 MB) y guardadas en la carpeta compartida del proyecto, pero R2 no responde desde la sesión que las hizo y falta decidir si se suben a R2 o al repositorio. Tomo 2: falta su PDF.
 - `sh-construir` Construir, renderizar y auditar los 9 shorts: Revisión de Gerson (silencio en sh04–sh09, rojo de sh09, etc.)
 - `sh-ep1` Rehacer los shorts del Ep. 1 (1–2 min): dirección con la mesa de skills, guiones, un short de muestra: Revisión de Karma del animatic V4e de sh03 (voz aprobada; párrafo del virrey y pistas de Suno sh03-dos-cuentas y sh03-sillon-vacio montadas, sin escuchar)
-- `sh03-partido` Partir sh03 (Ep. 1, el conde de Cañete) en dos shorts que se sostengan solos y armar los videos: Aprobación final de Karma de la parte 2 (ronda 11: música +3 dB, marca de agua «Ni Medio Peso», video a 1080 en finales/ de R2). La parte 1 espera sus indicaciones.
+- `sh03-partido` Partir sh03 (Ep. 1, el conde de Cañete) en dos shorts que se sostengan solos y armar los videos: Parte 2 aprobada por Karma el 2026-12-18 (finales/ en R2, lista para YouTube y TikTok). Falta la parte 1: espera sus indicaciones.
 
 ## Vista temporal
 
@@ -1287,7 +1287,7 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Depende de: `sh-ep1`
   - Prevista: — · Real: 2026-12-15 → …
   - Tiempo: H ¿? · A ¿? · R 287 s en contenedor · tokens ¿?
-  - Bloqueo: Aprobación final de Karma de la parte 2 (ronda 11: música +3 dB, marca de agua «Ni Medio Peso», video a 1080 en finales/ de R2). La parte 1 espera sus indicaciones.
+  - Bloqueo: Parte 2 aprobada por Karma el 2026-12-18 (finales/ en R2, lista para YouTube y TikTok). Falta la parte 1: espera sus indicaciones.
   - Evidencia: [partido/](historia/public/shorts/ep1/sh03/partido/) · [partido/](historia/src/shorts/animatic/sh03v3/partido/) · [shorts/FLUJO_SHORTS.md](historia/videos/shorts/FLUJO_SHORTS.md) · [shorts/LECCIONES_SHORTS.md](historia/videos/shorts/LECCIONES_SHORTS.md) · [partido/armado.md](historia/videos/shorts/ep1/sh03/partido/armado.md) · [partido/guiones.md](historia/videos/shorts/ep1/sh03/partido/guiones.md) · [voz/README.md](historia/videos/shorts/ep1/sh03/partido/voz/README.md)
 
 ## Máquinas

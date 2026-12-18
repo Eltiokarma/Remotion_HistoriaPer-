@@ -279,3 +279,5 @@ tensión pasaba de 100 condiciones anidadas en el filtro de ffmpeg → se parti�
 del comienzo (2,8 s, 4,2 s y de 7,8 a 11,1 s, peores a 1080: algunos en mosaico) → los cuadros 80–400 se sacaron sueltos en PNG y
 se empalmaron. Revisado con `cuadros_raros.py`: sin cuadros sueltos; el único plano de menos de 1 s es el cartel del 1812.
 Render: ~9 min a 1080, más ~10 min de cuadros sueltos.
+
+**Aprobada por Karma el 2026-12-18 («Aprobada para subir»).** Lista para YouTube y TikTok.
